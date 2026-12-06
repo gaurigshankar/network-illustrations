@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "topic_id": "T005",
+  "inputs_hash": "sha256:2f1c36baf013e6ccc09e3fc36bd228bd2f7f88ce94a5ee815908554321bd7d5e",
+  "titles": [
+    "Why is the radio at the top of a cell tower?",
+    "Why cell towers put the radio next to the antenna",
+    "Coax vs fibre: why the radio moved up the tower"
+  ],
+  "descriptions": {
+    "youtube": "Why does a cell site put the radio unit at the top of the tower, right next to the antenna, instead of in the cabinet on the ground? A long coax run weakens the signal, so the radio moved up, a short jumper is all that is left, and one thin fibre cable replaces many coax cables.\n\nThe signal bar in the video is an illustration, not a measurement. Narration is synthetic (text-to-speech).\n\nSources: CommScope, What is a Remote Radio Head?; Fiber Optic Association, Fiber To The Antenna; author RRU field guide.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Why is the radio at the top of a cell tower? Less loss in long coax, and one thin fibre replaces many cables. Narration is synthetic.",
+    "tiktok": "Why do cell towers put the radio at the top, next to the antenna? Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#celltower",
+    "#5G",
+    "#LTE",
+    "#fibre",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: CommScope (What is a Remote Radio Head?), the Fiber Optic Association page on fiber to the antenna, and my RRU field guide. The signal bar is illustrative, not measured. Narration is synthetic. Corrections welcome.",
+  "engagement_question": "Have you seen a radio unit or its jumper cable up close on a tower? What stood out?",
+  "references": [
+    "CommScope Blog, CommScope Definitions: What is a Remote Radio Head? https://www.commscope.com/Blog/CommScope-Definitions-What-is-a-Remote-Radio-Head/",
+    "The Fiber Optic Association, Fiber To The Antenna for Wireless. https://FoA.org/tech/ref/appln/FTTA.html",
+    "Author RRU field guide: docs/rru-field-guide.html (this repository)"
+  ],
+  "related_topic_ids": [
+    "T013",
+    "T014"
+  ],
+  "cover_file": "renders/T005-radio-on-the-tower/20261206T163617Z-ecb699/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

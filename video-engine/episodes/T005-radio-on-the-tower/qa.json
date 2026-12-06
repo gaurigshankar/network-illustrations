@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "topic_id": "T005",
+  "inputs_hash": "sha256:2f1c36baf013e6ccc09e3fc36bd228bd2f7f88ce94a5ee815908554321bd7d5e",
+  "checks": [
+    {
+      "name": "npm run check (28 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "7/7 excerpts verified (CommScope blog, FOA page, author RRU guide)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.4 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 41.1 s"
+    },
+    {
+      "name": "caption_coverage",
+      "result": "pass",
+      "detail": "30 caption cues; word timings 3/124 interpolated (<15%)"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440 (cabinet bottom at 1420); captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow pulses and one radio slide"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims c01-c07 with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 asks why the radio is on the tower; payoff b06 answers via c02 and c04"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "both external sources are interested parties; open minor f1, no neutral source found yet"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Author approved script and storyboard (gates 1, 2). Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}
