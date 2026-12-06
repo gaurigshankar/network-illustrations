@@ -226,7 +226,7 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 | # | Item | Effort | Exit |
 |---|---|---|---|
 | P0-0 | **Pick the first 12 topics and a rough 30-topic candidate list** (6 lead / 4 bridge / 2 exploration), each with scene requirements. **DONE 2026-12-05:** `03-topic-candidates.md` + `data/topic-candidates.json`; awaiting author review | 0.5 d author + me | List committed; feeds P0-7a |
-| P0-1 | Render spike (§5.3): three options on one cabinet beat; validate on Canvas and greenfield | 5–8 d | Choice made; authoring, render time, disk, memory, recovery, edit latency recorded |
+| P0-1 | Render spike (§5.3): three options on one cabinet beat; validate on Canvas and greenfield. **PARTIAL 2026-12-05:** Playwright virtual-clock capture works and is deterministic for SVG/DOM when CSS animations are off; canvas visually identical (PSNR ~68 dB); ~150 ms/frame. Encode, seek(t) scene and other options still open. See `docs/04-p0-1-render-spike.md` | 5–8 d | Choice made; authoring, render time, disk, memory, recovery, edit latency recorded |
 | P0-2b | Read the page behind the Feb 2027 terms; recheck TTS disclosure; TikTok/Meta rules; write `policy-checklist.md` (P0-2a done) | 1 h | Checklist |
 | P0-3 | Freeze one voice after P0-5 | 0.5 h author | Voice frozen |
 | P0-4 | Workbook fix (§5.1); gitignore for `renders/<episode>/<run-id>/`. **DONE 2026-12-05:** shared schema in `tools/lib/workbook-schema.mjs`, builder imports the 30 candidates, `npm run workbook:sync` assigns permanent plain-value IDs and computes priority, 9 tests pass (`npm test`) | 0.5 d | IDs stable; plain values; new columns |
