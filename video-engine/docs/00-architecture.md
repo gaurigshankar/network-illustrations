@@ -9,7 +9,7 @@ Status: **proposal v0.1** (foundation phase). Decisions marked ⚠ are unvalidat
 | `docs/lte-signal-chain.html` | 72 KB | D3 v7 (CDN), `requestAnimationFrame` loop, CSS keyframes | Best POC candidate: linear packet/signal flow |
 | `docs/cabinet-interior.html` | 105 KB | D3 v7 (CDN), particle loop with `Math.random()`, zoom transitions | Good for "zoom into hardware" scenes |
 | `docs/rru-field-guide.html` | 56 KB | D3 v7 (CDN), rAF, zoom transitions | Good for component reveal / LED diagnosis |
-| `docs/lte-site-isometric.html` | 48 KB | Canvas + rAF, d3-zoom | Present in `docs/` though HEAD history shows a delete commit; confirm intent |
+| `docs/lte-site-isometric.html` | 48 KB | Canvas + rAF, d3-zoom | Still tracked in `docs/`; commit 7f507f9 deleted a different copy at the repo root |
 | `docs/index.html` | 8 KB | none | Landing page only |
 
 Findings that shape the design:

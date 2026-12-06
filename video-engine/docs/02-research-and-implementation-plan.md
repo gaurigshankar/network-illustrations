@@ -1,101 +1,189 @@
-# Plan for architect review — research completion and implementation
+# Plan — research completion and implementation (v0.2)
 
-Status: **DRAFT FOR REVIEW. Nothing in this plan has been implemented.** Items marked ❓ are decisions or inputs needed from the architect/author. Date: 2026-12-05. Evidence base: `01-research-findings.md`.
+Status: **REVISED AFTER ARCHITECT REVIEW. Nothing in this plan has been implemented.** v0.1 was reviewed on PR #2 (comment by an outside Opus reviewer, 2026-12-05). Changes are listed in the review log (§9); items marked ❓ need a decision from the author or architect, and ⚠ marks claims that came from the reviewer's general knowledge and still need verification.
 
-## 0. Review asks (read this first)
-1. Is the **render approach** (Playwright frame capture of time-seekable scene modules + ffmpeg) acceptable, or does the architect prefer Remotion? (arch doc §2)
-2. Is the **lead pillar** decision rule in §3.4 acceptable? (data decides, not our existing assets)
-3. **Monetization framing**: given the Shorts 10M-views/90-days statement (effective Feb 1, 2027, unresolved), do we plan Shorts as an *audience-building* channel and put revenue on companion products? ❓ author must check Studio.
-4. **Template risk**: is the architect comfortable with the mitigations in §5?
-5. Hosting of human gates: spreadsheet cells only, or also a review UI later?
+## 0. Review asks (revised)
+1. **Render approach:** run a spike comparing three options on one scene — (a) virtual-clock capture of a lightly adapted page, (b) hand-ported `seek(t)` module, (c) Remotion — and pick on measured porting hours, not preference. (was: two-way choice)
+2. **Lead-pillar rule:** accept the scored-portfolio rule in §4.4 in place of "demand first".
+3. **Monetization framing:** Shorts is an audience funnel; revenue planning waits on §4.1 (author's Studio check). Do not decide this ask before then.
+4. **Template risk:** accept the strengthened mitigations in §6, including author voice as the preferred narration.
+5. **Human gates:** spreadsheet cells plus content-hash binding (§5.3).
+6. **LLM execution model and budget ceiling** (new): see §7 Q1–Q2.
 
-## 1. What is known / unknown
+## 1. What is known / unknown (revised)
 
 | Area | Known (source quality) | Unknown / blocked |
 |---|---|---|
-| Platform policy | YouTube inauthentic-content wording read from official page (A) | AI-disclosure rule; pre-2027 Shorts eligibility; Instagram/TikTok policies |
-| Career hypothesis | BLS: architects +8%, admins −4% (A, relayed) | Evidence for physical/RF infrastructure resilience |
-| Retention science | Info-gap and PACE theory (B, abstracts only) | Effect sizes; any networking-specific retention data |
+| Platform policy | YouTube inauthentic-content wording read from official page (A) | AI-disclosure rule; what the "10M Shorts views" line means (see §4.1); Instagram/TikTok/Meta policies and payout rules |
+| Career hypothesis | BLS: architects +8%, admins −4% (**B**: relayed by a fetch agent, not verified against tables) | Telecom installer/repairer outlook; evidence for physical/RF resilience; non-US data |
+| Retention science | Info-gap and PACE theory (B, abstracts only). These concern memory, not watch time | Effect sizes; networking-specific retention data |
 | Framework attribution | Illusion of Novelty exists (C) | Original source/author |
-| Demand | Directional only (C) | **All quantitative demand**; Shorts benchmarks |
-| Competitors | Long-form creators named (C) | Shorts-format analysis; subscriber/view facts verified at source |
+| Demand | Directional only (C) | All quantitative demand; Shorts benchmarks |
+| Competitors | Long-form creators named (C) | Shorts-format analysis; verified channel stats |
+| **Technical (new)** | Existing pages are monolithic, landscape, mixed animation mechanisms | Hours to port one scene to 9:16; render time per video; TTS quality on telecom jargon; LLM cost; author hours per video; font determinism |
 
-## 2. Principles for the remaining work
-- Collect **first-party** data wherever the search tool can't (Trends, YouTube search, Studio).
-- Log every sample in `analytics/` with date, method, and who collected it so analysis is reproducible.
-- No conclusion drawn from fewer than the sample sizes below; label as hypothesis otherwise.
-- Research outputs follow the existing `research.json` contract where they are per-topic; market research stays in markdown + CSV.
+## 2. Principles
+- Collect first-party data wherever the search tool cannot.
+- Log every sample in `analytics/` with date, method, collector.
+- **Prefer measuring our own results over modelling the market.** Desk demand research produces a *prior*; published videos update it (§4.2, §4.7).
+- No conclusion from samples below the stated sizes; label as hypothesis.
+- Keep the path to a first published video short (minimum viable pipeline, brief §14).
 
-## 3. Remaining research — method and exit criteria
+## 3. Sequencing change
+v0.1 ran research first and render later. **Revised: P0 spikes run in parallel with a slimmed research pass**, because scene porting effort and policy status are the two facts most likely to change the whole plan. No stage runners or POCs start until the P0 exits are met.
 
-### 3.1 Policy verification (author, ~30 min)
-- Check Studio → Earn for the exact Shorts eligibility shown for this account.
-- Read YouTube's altered/synthetic-content disclosure page and general YPP thresholds.
-- Skim Instagram and TikTok monetization/AI-label policies.
-- **Exit:** a one-page `docs/policy-checklist.md` with URLs, dates and the rules we must enforce in QA.
+## 4. Remaining research — method and exit criteria
 
-### 3.2 Demand measurement (author-assisted, ~2 h)
-For ~40 candidate topics, one per candidate row in a scratch CSV:
-- Google Trends: compare in batches of 5 sharing an anchor term; category *Computers & Electronics*; 12 months; worldwide and US/India. Record relative index.
-- YouTube search autocomplete + top-result view counts for "<topic> explained" and "<topic> shorts".
-- Reddit (r/networking, r/ccna, r/telecom, r/sysadmin): search each topic, record count of threads per year and top-question wording.
-- **Exit:** `analytics/demand-sample.csv` with ≥40 topics and ≥3 independent signals each; scores 1–5 for the workbook's demand column derived by a documented formula.
+### 4.1 Policy verification (author, ~1 h)
+- Studio → Earn: record exactly what eligibility this account shows. ❓ Reviewer's understanding (⚠ unverified) is that "10M Shorts views in 90 days" has been a YPP *eligibility path* alongside 1,000 subscribers, so the Feb 1, 2027 line may be a revenue rule, an eligibility rule, or both. Resolve before Review Ask 3.
+- Read: synthetic/altered-content disclosure page; the general YPP eligibility page; TikTok Creator Rewards length/eligibility rules; Meta Reels payout availability by region.
+- **Exit:** `video-engine/docs/policy-checklist.md` (explicit path; repo-root `docs/` is the published explainer site) with URLs, dates, and rules the QA stage must enforce.
 
-### 3.3 Shorts analysis (author-assisted, ~2 h)
-- Sample 20 Shorts across: IP networking (≥8), security-flavoured networking (≥4), telecom/5G (≥4), general "X in 60 seconds" tech (≥4).
-- Record: channel, URL, date, views, likes, comments, length, hook type (framework), first-3-second visual, narration style, caption style, on-screen diagram type, loop ending (y/n), CTA.
-- **Exit:** `analytics/shorts-sample.csv` plus a short synthesis separating *observed patterns* (≥ 5 videos agree) from *anecdotes*. Not claimed as causal.
+### 4.2 Demand measurement (author-assisted, ~6–10 h; was 40 topics × 3 signals)
+- **~20 candidate topics × 2 signals:** Google Trends (batches of 5 sharing an anchor term, category Computers & Electronics, 12 months) and top-result YouTube views with video age.
+- Add YouTube Studio Research/Inspiration tab if the channel exists.
+- Reviewer's caveats accepted: Trends is relative so broad terms always beat specific ones; autocomplete has no volume; Reddit counts mostly reflect subreddit size. Reddit is used only for question *wording*, not volume.
+- Output is a **prior** for the backlog, not a verdict. The real demand signal is the test batch in §4.7.
+- **Exit:** `analytics/demand-sample.csv`, scores documented, caveats stated.
 
-### 3.4 Lead-pillar decision rule
-Pick the lead pillar by this order: (1) demand index from 3.2, (2) Shorts sample shows room for our format (<~3 comparable visual-explainer channels in the sample), (3) asset reuse cost. Assets alone never decide. Ties go to the pillar with cheaper production. ❓ Architect to confirm or change weights.
+### 4.3 Shorts analysis (author-assisted, ~4 h)
+- Sample 20 Shorts across IP networking (≥8), security-flavoured (≥4), telecom/5G (≥4), general tech explainers (≥4).
+- **For each channel record subscriber count and also sample 1–2 of its weak Shorts**, so views can be normalised by followers and survivorship bias is visible.
+- Record the fields from v0.1 (length, hook type, first-3-s visual, narration, captions, diagram type, loop, CTA).
+- The "<~3 comparable channels" saturation test is **dropped as a quantitative rule**; saturation becomes a qualitative note (§4.4).
+- **Exit:** `analytics/shorts-sample.csv` + synthesis separating patterns (≥5 videos agree) from anecdotes.
 
-### 3.5 Remaining strategy documents (writing only)
-- `03-audience-personas.md` (from prompt §2)
-- `04-topic-prioritization.md` (scoring method; replaces the provisional workbook weights after 3.2 data)
-- `05-framework-library.md` (Illusion of Novelty, curiosity gap, misconception buster, prediction & reveal, failure story, interview challenge, seamless loop; each with when-to-use, anti-patterns, example, evidence tag)
-- `06-content-pillars-and-series.md` (pillars, series, learning ladders)
-- `07-monetization-phases.md` (phased; trust before revenue; contingent on 3.1)
-- `08-experimentation-plan.md` (hypotheses, metrics, sample sizes, stop rules)
-- **Backlog:** ≥50 topics into the workbook, each with pillar, series, misconception, assigned framework, candidate scene reuse. Scores filled only after 3.2.
+### 4.4 Lead-pillar rule (replaces demand-first ordering)
+Score each candidate pillar: **demand × (1 − saturation) × fit**, each 1–5 normalised, where *fit* = author expertise + asset reuse. Rationale: strict demand-first always favours saturated generic IP topics and ignores author credibility, which also supports the policy's "original insight" requirement.
 
-## 4. Implementation plan (not started; proposed order after review)
+First 12 videos run as a **portfolio**: ~50% lead pillar, ~30% bridge pillar (e.g. "how your phone actually gets data", joining RAN assets to a mass-audience question), ~20% exploration. Own results decide by week 8 (§4.7). ❓ Architect to confirm split.
 
-| Phase | Deliverable | Depends on | Exit criteria |
-|---|---|---|---|
-| 1 Environment | Install ffmpeg + Playwright Chromium; vendor D3 locally | Architect approval of render approach; `sudo` for ffmpeg ❓ | `ffmpeg -version`, headless screenshot works |
-| 2 Render spike | One scene, 9:16, `seek(t)` deterministic, rendered twice with identical frame hashes | Phase 1 | Hash match; 30 fps 1080×1920 mp4 |
-| 3 Voice spike | Local TTS comparison (≥2 engines) with word timings | Phase 1 | Author picks a voice after blind listen ❓ |
-| 4 Caption sync | Word timings → on-screen captions in-scene | 2, 3 | Caption drift < 1 frame on test script |
-| 5 Stage runners | Node CLIs per stage reading the workbook and writing episode files, with JSON Schema validation | Schemas finalized in review | Dry run on sample row, validation passes |
-| 6 QA automation | Checks: claim-to-source traceability, WPS pacing, safe zones, loudness, duration cap | 5 | Fails on a seeded bad episode |
-| 7 POC episodes ×3 | Full package each, human gates exercised | 2–6, 3.x research | Author approves ≥2 of 3 for publishing |
-| 8 Analytics import | Studio CSV → `analytics/` → workbook metrics | First uploads | Round-trip import works |
+### 4.5 Strategy documents (writing only)
+Retained from v0.1: personas, prioritization, framework library, pillars/series, monetization phases, experimentation plan. **Added** (brief §11 items the review found missing):
+- visual design / brand guidelines (incl. safe-zone constants)
+- research and fact-checking standards
+- render pipeline
+- QA checklist
+- publishing workflow
+- cost model (LLM, compute, time per video)
 
-Candidate POC episodes (from existing assets; to be re-ranked after demand data): `lte-signal-chain` (packet path), `rru-field-guide` (LED diagnosis → troubleshooting story), `cabinet-interior` (power failure story). Weakness: all telecom. ❓ Consider one IP-networking POC with new scenes (e.g. TCP handshake) to test the lead-pillar assumption.
+**Backlog:** ≥50 topics with *rough* scores now (all 9 Stage-1 criteria, §5.1), corrected after §4.2 — the backlog is no longer blocked on the weakest research step.
 
-## 5. Risks and mitigations
+### 4.6 Evidence upgrades
+- Downgrade BLS figures to B in all docs until a human checks the tables.
+- Add BLS telecommunications equipment installers/repairers; note US-only scope.
+- Shorts RPM: ⚠ reviewer says typically very low; verify from real Studio data when available, and do not model ad revenue as a goal.
+- Locate original Illusion of Novelty video.
+
+### 4.7 Test batch (new, replaces desk research as the main demand signal)
+After spikes: publish **10–15 cheap test Shorts** across the three portfolio buckets, ≥2 formats and 2 lengths (≈25–35 s vs 45–60 s). Collect Viewed-vs-swiped, average % viewed, shares/saves per §8 of the brief. Treat results as exploratory; no causal claims from <30 videos. This depends on at least P0-1 and P0-4 being done.
+
+## 5. Design changes accepted from review
+
+### 5.1 Workbook (to fix in P0)
+- **Topic ID** becomes a plain value assigned permanently by the runner (not a row formula), so sort/insert/delete cannot renumber topics or orphan `episodes/T###-slug/`.
+- Do not rely on formula cell values in Node (exceljs stores no cached results): the runner computes priority itself and writes plain values; workbook formulas are display only.
+- Scoring columns cover all nine Stage-1 criteria: audience relevance, search demand/interest, educational value, novelty, visual potential, interview relevance, shareability, production complexity, monetization potential.
+- The workbook is an **input form and view**; episode folders hold real state. Note Excel write-lock and binary-diff issues in the Read-me.
+
+### 5.2 Schemas (P1)
+Add or change: `inputs_hash` on every file; beat-ID based storyboard (scenes reference script beat IDs and optional cue words, not absolute ms); caption track; claim `quote` + `locator` (RFC section / 3GPP clause); pronunciation hints in script; `cta`/`loop` beat roles; `cover` in publish; `end_ms > start_ms` and `missing_module` structure; `words.json` and render-manifest schemas; run metadata (prompt version, model, framework, duration) so analytics can attribute results; ajv validation with fixture tests.
+
+### 5.3 Human gates
+Approval stored once, bound to a content hash: `approved_hash` per gate, reset automatically when the script/video hash changes. Self-approval of the POCs is not a success metric; see P7.
+
+### 5.4 Render and audio design
+- Determinism claim narrowed: **same-machine** hash match with pinned Chromium, vendored fonts (`document.fonts.ready`) and vendored D3; cross-machine uses SSIM ≥ 0.99.
+- Audio: synthesise TTS **per beat**, measure each, compute the timeline, captions from word timings (engine output or forced alignment, fit unchecked); mix bed/ducking; loudness target ≈ −14 LUFS via `loudnorm`.
+- ffmpeg: use a static build or `ffmpeg-static` (no sudo); Playwright `--with-deps` may still need system libraries.
+- TTS: license check per voice engine and model ⚠ (Piper licence, Kokoro runtime language); jargon pronunciation lexicon; **author voice is a first-class candidate** (≈10 min per video, addresses quality, jargon and policy risk together).
+
+## 6. Risks (revised)
 
 | Risk | Likelihood / impact | Mitigation |
 |---|---|---|
-| Inauthentic-content demonetization (template look) | Medium / High | Original script per video; scene variety; vary structure by framework; keep human review log; avoid daily mass output until channel has distinct identity |
-| Shorts revenue threshold unreachable | Medium / High | Treat Shorts as funnel; plan companion products (§3.5 doc 07) |
-| Telecom niche demand too small | Unknown / High | Lead-pillar rule §3.4; include IP-networking POC |
-| Local TTS sounds robotic, hurting retention | Medium / Medium | Voice spike with blind test; fallback author voice |
-| Factual error in a technical video | Medium / High (credibility) | Source-per-claim contract; human technical gate; corrections policy in pinned comment |
-| Research sample bias (manual, small) | High / Medium | Label as hypotheses; re-run after first 10 uploads using own analytics |
-| Cost creep | Low / Medium | Local/free tools only; any recurring cost needs author approval |
+| **Scene porting effort exceeds budget** (new) | High / High | P0-1 spike with recorded hours; keep approach only if a scene ports in <2 days, else reconsider Remotion |
+| Inauthentic-content demonetization | Medium / High | In order of strength: author voice and real field artefacts (photos, equipment, failure stories); structure varied by framework; low cadence (≤3/week); no AI persona; keep human review log |
+| Shorts revenue threshold or tiny RPM | Medium / High | Shorts as funnel; companion long-form, premium explainers, interview-prep material |
+| Telecom demand too small | Unknown / High | Portfolio (§4.4) with bridge and IP-networking videos |
+| TTS robotic or mispronounces jargon | Medium / Medium | Jargon test, lexicon, author voice fallback |
+| Invented or unverifiable citations (new) | Medium / High | Citation checker: URL resolves and quote matches |
+| Author is single point of failure at both gates (new) | High / Medium | Hash-bound approvals; external SME for IP/cloud topics ❓ |
+| Copyright on reproduced 3GPP/vendor figures (new) | Low–Medium / Medium | Redraw originals; cite, don't copy |
+| TTS voice-model licence (new) | Medium / Medium | Check per voice before use |
+| Chromium/font drift changes renders (new) | Medium / Low | Pin versions, vendor fonts |
+| Research bias from small manual samples | High / Medium | Weak-video controls, hypotheses only, replace with own data |
+| Cost creep incl. LLM API spend (was "low") | Medium / Medium | Cost model (§4.5); decide execution mode (§7 Q1) |
 
-## 6. Open questions for author and architect
-1. ❓ Which Studio eligibility does the author's account show today?
-2. ❓ Author time available for the manual sampling in 3.2/3.3 (~4 h)?
-3. ❓ Target publishing cadence for the first 8 weeks (suggest ≤3/week to protect quality; unvalidated)?
-4. ❓ Is a narrator persona acceptable? (Recommendation: unnamed voice, no pretend-expert persona.)
-5. ❓ Instagram/TikTok in scope from day one, or YouTube-only for the first 10 videos?
-6. ❓ Languages: English only?
-7. ❓ Who is the human technical reviewer (author, or an external SME)?
+## 7. Open questions
+1. ❓ **How are LLM stages executed?** Interactive Claude Code (no extra money, not automated) vs API (automated, recurring cost). Conflicts with "local/free only" if API.
+2. ❓ Budget ceiling per video / per month?
+3. ❓ **Will the author narrate?** (Recommended.)
+4. ❓ Author hours per week; does the YouTube channel already exist?
+5. ❓ Studio eligibility shown for the account (§4.1).
+6. ❓ Cadence for the first 8 weeks (≤3/week suggested, agreed by reviewer, unvalidated).
+7. ❓ Instagram/TikTok: **YouTube-only for the first 10 videos**, cross-post later (reviewer recommendation; accepted unless author objects). Note TikTok Creator Rewards may require >1 min ⚠, conflicting with the 60 s cap.
+8. ❓ Is long-form in scope? Reviewer suggests 5 Shorts → one ~8-minute compilation as the likely revenue path.
+9. ❓ Technical reviewer: author for RAN; external SME for IP/cloud?
+10. ❓ Languages: English only?
+11. ❓ Accept the portfolio split in §4.4?
 
-## 7. Change control
-Feedback from the architect review is recorded under a dated heading below, and this plan is revised before any phase in §4 starts.
+## 8. Implementation plan (not started)
 
-### Review log
-_(empty — to be filled during architect review)_
+**P0 — before any runners or POCs** (reviewer's estimates, unvalidated)
+| # | Item | Effort | Exit |
+|---|---|---|---|
+| P0-1 | Render spike on `cabinet-interior` (portrait layout): virtual clock vs hand-ported `seek(t)` vs Remotion, vendored fonts + D3 | 2–3 d | Porting hours recorded; 30 fps 1080×1920 mp4; same-machine hash match |
+| P0-2 | Author policy check and checklist (§4.1) | 1 h | `policy-checklist.md` |
+| P0-3 | Decide LLM execution model and cost ceiling | 1 h | §7 Q1–Q2 answered |
+| P0-4 | Workbook fix (§5.1) | 0.5 d | IDs stable under sort/delete; runner reads plain values |
+| P0-5 | Voice spike: ≥2 local engines + author voice, jargon lexicon test, licence check | 1 d | Voice chosen; ❓ more than one listener |
+
+**P1**
+| # | Item | Effort |
+|---|---|---|
+| P1-6 | Schema revision + ajv + fixtures (§5.2) | 1–2 d |
+| P1-7 | Per-beat TTS → timeline → captions → loudnorm mux | 2–3 d |
+| P1-8 | Slimmed demand pass and Shorts sample (§4.2, 4.3) | ~6 h author |
+| P1-9 | Portfolio rule adopted (§4.4) | 1 h |
+| P1-10 | 3 POCs: two telecom, one bridge/IP (TCP handshake) | 1–2 w |
+| P1-11 | Citation checker (URL resolves, quote matches) | 1 d |
+
+**P2**
+| # | Item | Effort |
+|---|---|---|
+| P2-12 | Missing docs (§4.5) | 2 d |
+| P2-13 | Analytics import and episode→metrics link | 2 d |
+| P2-14 | Long-form compilation path + monetization doc | 1 d |
+| P2-15 | Grow the component kit as patterns repeat | ongoing |
+
+**MVP path (brief §14):** P0-1, P0-3, P0-4, P0-5, then P1-6/7 minimal, one manual episode, then the §4.7 test batch. Full automation (P1-11, P2) follows evidence. **Revised Phase-7 success criterion:** episode *published* and 7-day metrics recorded, not author approval.
+
+## 9. Review log
+
+### 2026-12-05 — outside architect review (PR #2)
+| Reviewer point | Decision | Where |
+|---|---|---|
+| Porting effort is the real render risk | **Accepted** | §0, §3, §6, P0-1 |
+| Add virtual-clock option; consider Remotion fairly | **Accepted** | §0 Ask 1, P0-1. Not yet tested on these pages ⚠ |
+| Demand method can't decide the lead pillar alone | **Accepted**; reduced scope, test batch added | §4.2, §4.7 |
+| Cut to ~20 topics × 2 signals; hours 6–10 | **Accepted** | §4.2 |
+| Shorts sample needs weak-video controls; drop saturation count | **Accepted** | §4.3 |
+| Lead-pillar rule and 50/30/20 portfolio | **Accepted, pending architect confirm of split** | §4.4, Q11 |
+| BLS figures should be B | **Accepted**; also corrected in `01-research-findings.md` | §1, §4.6 |
+| "10M views" may be eligibility, not revenue | **Noted, unverified**; blocks Ask 3 | §4.1 |
+| Author voice as main policy mitigation | **Accepted** as recommendation; author decides | §6, Q3 |
+| ffmpeg needs no sudo | **Accepted** (static build) | §5.4 |
+| Frame hashes only same-machine; fonts not vendored | **Accepted**; verified fonts unvendored in repo | §5.4 |
+| Per-beat TTS, beat-ID storyboard, loudness | **Accepted** | §5.2, §5.4 |
+| Topic ID formula, no cached values, 3 of 9 criteria | **Accepted** (verified defects) | §5.1, P0-4 |
+| Schema gaps (inputs_hash, quote/locator, metadata, etc.) | **Accepted** | §5.2 |
+| Hash-bound approvals | **Accepted** | §5.3 |
+| Missing docs from brief §11 and cost model | **Accepted** | §4.5 |
+| Backlog shouldn't wait for demand data | **Accepted** | §4.5 |
+| P7 self-approval is not a metric | **Accepted** | §8 |
+| Reviewer claims on Remotion/Piper/Playwright/TikTok/RPM | **Not adopted as fact**; each tagged ⚠ for verification | §5.4, §7 |
+| Fix architecture doc isometric-file note | **Accepted**; corrected in `00-architecture.md` | — |
+| Order: spike alongside research | **Accepted** | §3 |
+
+**Not changed:** the Node/Playwright/ffmpeg baseline stays the working assumption until P0-1 reports; YouTube Shorts remains the primary platform.
