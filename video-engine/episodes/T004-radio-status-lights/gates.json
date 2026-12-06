@@ -10,7 +10,10 @@
       "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:63e3024d3ab315b7af9adcf77e99812014118e6ff2ef7b3f608b4fc1ad97420b",
+      "approved_at": "2026-12-06T18:51:23Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
