@@ -56,8 +56,8 @@
   "human_review": {
     "technical_accuracy": "pending",
     "final_approval": "pending",
-    "phone_check": "pending",
-    "reviewer_notes": "Author approved script and storyboard (gates 1, 2). Phone check and technical accuracy sign-off pending."
+    "phone_check": "pass",
+    "reviewer_notes": "Author approved script, storyboard and final video (gates 1, 2, 4). Phone check: author watched on one phone via the Claude mobile app preview and said all looks perfect. Not yet checked as an unlisted YouTube upload on two devices; technical_accuracy sign-off still pending."
   },
   "escapes": []
 }
