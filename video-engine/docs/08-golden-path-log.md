@@ -45,3 +45,6 @@ A Codex consult (docs/12, triage in docs/13) led to three accuracy-wording scrip
 
 ## T008 pilot re-cut (consequence-first, ~31 s)
 After re-approval of all three episodes, T008 was re-cut as the panel pilot: the hook now opens on the stale-SYN consequence (old SYN, mismatched SYN + ACK, RST) and the video pays it off at the end; 6 beats, 30.8 s, claims unchanged (c06 dropped from the script). The approved 47 s version is in git history (commit before this one) and the MP4 stays at renders/T008-tcp-handshake/20261206T200537Z-df832c/. Gates are pending again; the storyboard review was cleared and needs a fresh pass if the author keeps this cut.
+
+## T006 three sectors (third existing-explainer POC, first built to the panel craft rules)
+New scene `sector-map` (top-down wedges; a different visual grammar from the sequence diagram, tower-feeder and LED panel). Consequence-first hook (the clover is on screen from frame 1), 6 beats, 34.9 s, no subtitle or readout layers. 7 claims: five from three Wikipedia pages, one from the author's LTE explainer, all checked by `npm run citations`. Review round 1: minors only; f1 (Wikipedia is tertiary, find a primary source before upload) is the main open item. Gates pending. Render: renders/T006-three-sectors/20261206T232822Z-08a8ed/final.mp4.

@@ -28,3 +28,6 @@ Foundation done. Research rounds 1-2 done; plan v0.6 (`docs/02-research-and-impl
 - Node ESM (`.mjs`), no TypeScript for now. `npm run workbook:build -- --force` rebuilds the workbook with the candidate topics (discards edits); `npm run workbook:sync` assigns IDs and priority. IDs and priority are plain values, never formulas.
 - Episode folder name: `T###-kebab-slug`.
 - Record non-obvious decisions in `docs/` with date and rationale.
+
+## Craft rules from the external panel review (apply to every new episode)
+See docs/12 and docs/13. Open on the visible consequence in the first frame and pay it off at the end; target 25-35 s; no permanent grey subtitle or yellow readout layers; vary scene grammar per upload; verify any reviewer suggestion against the cited source before applying (a model suggested a wrong TCP state); put vendor-variance caveats before the specifics; keep author-confirmed insights. T008 re-cut is the reference.
