@@ -37,3 +37,6 @@ Licence for monetised use is the gate for every one of these; check before any d
 ## Implications for the plan
 - Multi-language is a new scope item: needs a decision on which languages (Hindi first?), who reviews technical accuracy in each, per-language caption fonts (Devanagari etc.; DejaVu Sans lacks most), and jargon handling (terms stay in English). It also multiplies the review burden on a one-person author, so it should wait until the English golden path ships.
 - The Kokoro result shows the English pipeline is viable on CPU at about 1x realtime with sub-minute edit latency.
+
+## Decision (2026-12-05)
+Author chose Kokoro `af_heart`; voice frozen in `config/voice.json` (P0-3). Licence (read via fetch summary, grade B): model card states Apache-2.0 and welcomes commercial deployment; kokoro-onnx is MIT; no per-voice terms for af_heart; no output attribution rule stated. Verba-TTS dropped by the author. Indic languages: deferred until the English channel ships.

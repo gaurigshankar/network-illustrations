@@ -228,11 +228,11 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 | P0-0 | **Pick the first 12 topics and a rough 30-topic candidate list** (6 lead / 4 bridge / 2 exploration), each with scene requirements. **DONE 2026-12-05:** `03-topic-candidates.md` + `data/topic-candidates.json`; awaiting author review | 0.5 d author + me | List committed; feeds P0-7a |
 | P0-1 | Render spike (§5.3): three options on one cabinet beat; validate on Canvas and greenfield. **PARTIAL 2026-12-05:** Playwright virtual-clock capture works and is deterministic for SVG/DOM when CSS animations are off; canvas visually identical (PSNR ~68 dB); ~150 ms/frame. Encode, seek(t) scene and other options still open. See `docs/04-p0-1-render-spike.md` | 5–8 d | Choice made; authoring, render time, disk, memory, recovery, edit latency recorded |
 | P0-2b | Read the page behind the Feb 2027 terms; recheck TTS disclosure; TikTok/Meta rules; write `policy-checklist.md` (P0-2a done) | 1 h | Checklist |
-| P0-3 | Freeze one voice after P0-5 | 0.5 h author | Voice frozen |
+| P0-3 | Freeze one voice after P0-5. **DONE 2026-12-05:** Kokoro `af_heart`, speed 1.0, author approved the sound (1 listener; 2 more still advised); `config/voice.json`. Licence per model card: weights Apache-2.0, kokoro-onnx MIT (read via fetch summary, grade B) | 0.5 h author | Voice frozen |
 | P0-4 | Workbook fix (§5.1); gitignore for `renders/<episode>/<run-id>/`. **DONE 2026-12-05:** shared schema in `tools/lib/workbook-schema.mjs`, builder imports the 30 candidates, `npm run workbook:sync` assigns permanent plain-value IDs and computes priority, 9 tests pass (`npm test`) | 0.5 d | IDs stable; plain values; new columns |
 | P0-5 | Voice spike (§5.3): full 45-second sample with timings, captions, mux, loudness, two revisions. **PARTIAL 2026-12-05:** Kokoro English pipeline built and measured (`docs/05-p0-5-voice-spike.md`); listener test and Indic candidate pending | 3–5 d | Voice chosen; timings stable |
 | P0-6 | Create the **Hop by Bit** channel: domain and formal trademark search, account readiness (§4.1), branding, About page | 0.5 d author | Channel and identity ready |
-| P0-7a | **Provisional sizing:** scene inventory from P0-0, component-kit spec, provisional capacity model (separate lines, §5.6) | 1 d | Written provisional model |
+| P0-7a | **DONE 2026-12-05 (`docs/06-provisional-sizing.md`).** **Provisional sizing:** scene inventory from P0-0, component-kit spec, provisional capacity model (separate lines, §5.6) | 1 d | Written provisional model |
 | P0-7b | **Measured sizing** after Wave 0: session usage, author minutes, render minutes, disk; calendar; confirm pre-launch scope | 1 d | Measured model; author sets hour budget |
 
 **P1**
