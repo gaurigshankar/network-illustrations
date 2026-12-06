@@ -94,9 +94,12 @@ video-engine/
 
 ## 6. Human gates (non-negotiable)
 
-1. Script approved (technical accuracy) — `Script approval status = Approved`.
-2. Final video approved before publish — `Video approval status = Approved`.
-The runner refuses to advance past these without the cell set.
+Each gate stores an `approved_hash` and resets if the content changes (see plan v0.5 §5.4).
+1. Script approved (technical accuracy, author insight present) — `Script approval status`.
+2. Storyboard approved after lens review — `Storyboard approval status`.
+3. Draft render approved (or folded into gate 4 if a full render is quick) — `Draft-render approval status`.
+4. Final video approved before publish — `Video approval status`.
+The runner refuses to advance past a gate without its cell set. Full render does not start before gate 3.
 
 ## 7. Risks
 
