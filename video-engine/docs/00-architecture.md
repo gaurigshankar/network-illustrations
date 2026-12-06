@@ -116,3 +116,6 @@ The runner refuses to advance past a gate without its cell set. Full render does
 3. **Three POC episodes** (candidates: signal chain → "Follow the Packet"-style; RRU LEDs → troubleshooting; cabinet power → failure story).
 4. **Automation of stage runners**, QA checks, analytics import.
 5. **Publishing & experimentation**, then monetization.
+
+## Scene contract and safe zones (as built, 2026-12-05)
+Scene module `scenes/<name>/scene.js` exports `mount(root, params) -> {seek(t), duration}` (t in seconds, `duration` = natural length). It must draw into a 1080x1920 box, be a pure function of `t`, use no CSS animation/timers/unseeded randomness/CDN. The renderer maps each storyboard beat to the window between its first word and the next beat's first word and retimes the scene by `natural/window` (clamped 0.5-2x; a warning is emitted outside that range). **Safe zone:** keep scene content between y=200 and y=1440; captions sit at y~1470-1590 and the platform UI covers the bottom ~330 px.

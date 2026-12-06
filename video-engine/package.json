@@ -7,7 +7,7 @@
   "scripts": {
     "workbook:build": "node tools/build-workbook.mjs",
     "workbook:sync": "node tools/workbook-sync.mjs",
-    "check":"node tools/check-episode.mjs","review:plan":"node tools/review-plan.mjs","workbook:check": "node tools/workbook-sync.mjs --check",
+    "check":"node tools/check-episode.mjs","review:plan":"node tools/review-plan.mjs","voice":"node tools/voice.mjs","render":"node tools/render.mjs","workbook:check": "node tools/workbook-sync.mjs --check",
     "test": "node --test tools/tests/*.test.mjs"
   },
   "dependencies": {
