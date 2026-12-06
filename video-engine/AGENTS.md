@@ -20,6 +20,10 @@ See architecture doc §5. Prompt templates in `prompts/`, one per stage. Existin
 ## Current status
 Foundation done. Research rounds 1-2 done; plan v0.6 (`docs/02-research-and-implementation-plan.md`) is under review and **nothing is implemented**. P0-0 done: `docs/03-topic-candidates.md`. P0-4 done: workbook fixed. P0-3 voice frozen (`config/voice.json`). P0-7a provisional sizing done (`docs/06-provisional-sizing.md`). P1-1, P1-2, P1-3, P1-5, P1-6 done; golden path T001 drafted, waiting for author gate 1 (docs/08-golden-path-log.md). Channel name: Hop by Bit (handle free per author; formal trademark search and domain open). Playwright, ffmpeg-static and d3 are installed as devDependencies; P0-1 spike partly done (`docs/04-p0-1-render-spike.md`, scene in `scenes/hop-path/`).
 
+## Commands
+`npm test` · `npm run check -- <ep>` (mechanical checks) · `npm run citations -- <ep>` · `npm run episode -- status <ep>` (what is next, who owns it) · `npm run voice -- <ep>` · `npm run render -- <ep> <voice-run> [--draft]` · `npm run review:plan -- <review.json>`.
+**Agents must never run `npm run approve`** (author-only, needs `AUTHOR_APPROVAL=1`). Always start a session with `npm run episode -- status <ep>`.
+
 ## Conventions
 - Node ESM (`.mjs`), no TypeScript for now. `npm run workbook:build -- --force` rebuilds the workbook with the candidate topics (discards edits); `npm run workbook:sync` assigns IDs and priority. IDs and priority are plain values, never formulas.
 - Episode folder name: `T###-kebab-slug`.

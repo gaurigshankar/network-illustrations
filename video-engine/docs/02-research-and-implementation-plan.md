@@ -243,11 +243,11 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 | P1-3 (GP) | Four-review core kit: prompts, precedence, delta re-review. **DONE 2026-12-05:** `prompts/00-common.md`, stage prompts 01-06 revised to the new schemas, `prompts/review/*` (4 lenses), `tools/review-plan.mjs` (delta re-review, round cap), 57 tests | 1–2 d |
 | P1-5 (GP) | Per-beat TTS → timeline → captions → loudnorm mux. **DONE 2026-12-05:** `npm run voice -- <episode>` (`tools/voice/synth.py`, cached per beat, schema-valid `words.json`, ASS captions, −14 LUFS) | 3–5 d |
 | P1-6 | Draft render (conditional). **Renderer DONE 2026-12-05:** `npm run render -- <episode> <voice-run> [--draft]` (storyboard + words + voice → MP4 + schema-valid manifest, identical frame digest on re-render, ~44 s wall for an 11 s clip). Conditional draft gate stays folded into final while renders are short | 1–2 d |
-| P1-7 | Citation checker, RFC-first (§5.8) | 4–8 d |
+| P1-7 | Citation checker, RFC-first (§5.8). **DONE 2026-12-06:** `npm run citations -- <ep> [--offline]` (excerpt present in source, hash match, RFC URL auto-derived, cached fetch); T001 passes against the repo explainer | 4–8 d |
 | P1-8 | Brand guide, fact-check standards, QA checklist, publishing workflow | 2 d |
 | P1-9 | Run metadata and analytics contract/import (§4.10) | 2–3 d |
 | P1-10 | Cover image spec and template | 1 d |
-| P1-11 | Orchestrator command per episode | 1–2 d |
+| P1-11 | Orchestrator command per episode. **DONE 2026-12-06:** `npm run episode -- status <ep>` (state machine: next step and owner), `AUTHOR_APPROVAL=1 npm run approve -- <ep> <gate>` (hash-bound, author-only); 70 tests | 1–2 d |
 | P1-12 | Slimmed demand pass and Shorts sample | ~6–10 h author |
 | P1-13 | Strategy docs, ≥50-topic backlog, hook/framework library, experimentation plan | 3–4 d |
 | P1-14 | **GP drafted 2026-12-06, waiting at gate 1 (author insight + approval): `docs/08-golden-path-log.md`.** **Wave 0:** golden-path episode, then 3 POCs from existing assets, then 1 greenfield IP episode | 2–4 w after GP |
