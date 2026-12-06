@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "topic_id": "T999",
+  "inputs_hash": "sha256:117a6fae85c934732b7c513d9232202ad81130c67df1cabf1d7374a26d2c6312",
+  "checks": [
+    {
+      "name": "loudness",
+      "result": "pass"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending"
+  }
+}

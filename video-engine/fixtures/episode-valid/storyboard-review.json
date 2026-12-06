@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "topic_id": "T999",
+  "inputs_hash": "sha256:117a6fae85c934732b7c513d9232202ad81130c67df1cabf1d7374a26d2c6312",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "beat_ids_match_script",
+      "result": "pass"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "changes_requested",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "vague",
+          "fix": "name the hop",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

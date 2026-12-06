@@ -1,8 +1,10 @@
-{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"script","type":"object",
- "required":["schema_version","topic_id","learning_outcome","beats","approx_duration_s"],
- "properties":{"schema_version":{"const":1},"topic_id":{"type":"string"},"learning_outcome":{"type":"string"},
-  "approx_duration_s":{"type":"number","maximum":60},
-  "beats":{"type":"array","minItems":4,"items":{"type":"object","required":["role","narration","claim_ids"],
-   "properties":{"role":{"enum":["hook","context","curiosity","explanation","proof","takeaway"]},
-    "narration":{"type":"string"},"claim_ids":{"type":"array","items":{"type":"string"}}}}},
-  "cta":{"type":"string"}}}
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"script","title":"script","type":"object","additionalProperties":false,
+ "required":["schema_version","topic_id","inputs_hash","learning_outcome","beats","approx_duration_s"],
+ "properties":{"schema_version":{"const":1},"topic_id":{"$ref":"common#/$defs/topicId"},"inputs_hash":{"$ref":"common#/$defs/sha256"},
+  "learning_outcome":{"type":"string"},"approx_duration_s":{"type":"number","exclusiveMinimum":0,"maximum":60},
+  "author_insight":{"type":"object","additionalProperties":false,"required":["text","beat_id"],"properties":{"text":{"type":"string","minLength":10},"beat_id":{"$ref":"common#/$defs/beatId"}}},
+  "beats":{"type":"array","minItems":4,"items":{"type":"object","additionalProperties":false,"required":["id","role","narration","claim_ids"],
+   "properties":{"id":{"$ref":"common#/$defs/beatId"},"role":{"$ref":"common#/$defs/role"},"narration":{"type":"string","minLength":3},
+    "claim_ids":{"type":"array","items":{"$ref":"common#/$defs/claimId"}},
+    "pronunciation":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["term","say"],"properties":{"term":{"type":"string"},"say":{"type":"string"}}}}}}},
+  "cta":{"type":"string"},"loop_note":{"type":"string"}}}

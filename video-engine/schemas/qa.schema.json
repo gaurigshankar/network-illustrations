@@ -1,8 +1,6 @@
-{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"qa","type":"object",
- "required":["schema_version","topic_id","checks","human_review"],
- "properties":{"schema_version":{"const":1},"topic_id":{"type":"string"},
-  "checks":{"type":"array","items":{"type":"object","required":["name","result"],
-   "properties":{"name":{"type":"string"},"result":{"enum":["pass","fail","skipped"]},"detail":{"type":"string"}}}},
-  "human_review":{"type":"object","required":["technical_accuracy","final_approval"],
-   "properties":{"technical_accuracy":{"enum":["pending","approved","changes_requested"]},
-    "final_approval":{"enum":["pending","approved","changes_requested"]},"reviewer_notes":{"type":"string"}}}}}
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"qa","title":"qa","type":"object","additionalProperties":false,
+ "required":["schema_version","topic_id","inputs_hash","checks","human_review"],
+ "properties":{"schema_version":{"const":1},"topic_id":{"$ref":"common#/$defs/topicId"},"inputs_hash":{"$ref":"common#/$defs/sha256"},
+  "checks":{"type":"array","items":{"type":"object","required":["name","result"],"properties":{"name":{"type":"string"},"result":{"enum":["pass","fail","skipped"]},"detail":{"type":"string"}}}},
+  "human_review":{"type":"object","required":["technical_accuracy","final_approval"],"properties":{"technical_accuracy":{"$ref":"common#/$defs/approval"},"final_approval":{"$ref":"common#/$defs/approval"},"phone_check":{"enum":["pending","pass","fail"]},"reviewer_notes":{"type":"string"}}},
+  "escapes":{"type":"array","items":{"type":"object","required":["description","found_by","lens_that_missed"],"properties":{"description":{"type":"string"},"found_by":{"type":"string"},"lens_that_missed":{"type":"string"}}}}}}

@@ -238,7 +238,7 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 **P1**
 | # | Item | Effort |
 |---|---|---|
-| P1-1 (GP) | Schemas, ajv, fixtures, retention policy (§5.2, §5.3) | 2 d |
+| P1-1 (GP) | Schemas, ajv, fixtures, retention policy (§5.2, §5.3). **DONE 2026-12-05:** 12 schemas, `tools/lib/validate.mjs`, synthetic fixtures, 38 passing tests, `docs/07-artifacts-and-retention.md` | 2 d |
 | P1-2 (GP) | Minimum mechanical checks | 2 d |
 | P1-3 (GP) | Four-review core kit: prompts, precedence, delta re-review | 1–2 d |
 | P1-5 (GP) | Per-beat TTS → timeline → captions → loudnorm mux | 3–5 d |
