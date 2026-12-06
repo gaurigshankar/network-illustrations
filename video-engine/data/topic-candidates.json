@@ -1,571 +1,1482 @@
 {
-  "schema_version": 1,
-  "status": "candidate list, rough, not researched; hook seeds are hypotheses; source leads are to be verified",
-  "topics": [
-    {
-      "id": "T001",
-      "bucket": "lead",
-      "title": "When mains power fails at a cell site: what keeps it up, and what trips",
-      "series": "Why Your Network Failed",
-      "framework": "Failure story",
-      "asset": "docs/cabinet-interior.html",
-      "reuse": "high",
-      "primitives": [
-        "powerflow-dc",
-        "state-timeline",
-        "alarm-chain"
-      ],
-      "complexity": "M",
-      "author_insight": "required",
-      "wave": "GP/W0/launch",
-      "hook_seed": "What does a cell site do in the first seconds after the power goes out?",
-      "source_leads": "vendor rectifier/battery docs; 3GPP not needed"
-    },
-    {
-      "id": "T002",
-      "bucket": "lead",
-      "title": "Follow one IP packet from your phone up to the core network",
-      "series": "Follow the Packet",
-      "framework": "Follow the packet / prediction & reveal",
-      "asset": "docs/lte-signal-chain.html",
-      "reuse": "high",
-      "primitives": [
-        "hop-path",
-        "packet",
-        "layer-stack"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "W0/launch",
-      "hook_seed": "Your phone sends one packet. How many different forms does it take before it leaves the site?",
-      "source_leads": "3GPP TS 36.300, TS 23.401 (verify)"
-    },
-    {
-      "id": "T003",
-      "bucket": "lead",
-      "title": "Slow throughput, no service, one sector down: three faults, three different places",
-      "series": "Why Your Network Failed",
-      "framework": "Failure story / interview challenge",
-      "asset": "docs/lte-signal-chain.html",
-      "reuse": "high",
-      "primitives": [
-        "hop-path",
-        "fault-toggle",
-        "symptom-map"
-      ],
-      "complexity": "M",
-      "author_insight": "required",
-      "wave": "launch",
-      "hook_seed": "Three complaints, one site. Where would you look first for each?",
-      "source_leads": "3GPP/vendor troubleshooting docs (verify)"
-    },
-    {
-      "id": "T004",
-      "bucket": "lead",
-      "title": "The status lights on a radio unit: what each one tells a technician",
-      "series": "Telecom Explained Visually",
-      "framework": "Misconception buster / troubleshooting",
-      "asset": "docs/rru-field-guide.html",
-      "reuse": "high",
-      "primitives": [
-        "led-panel",
-        "component-callout",
-        "zoom"
-      ],
-      "complexity": "S",
-      "author_insight": "required",
-      "wave": "W0/launch",
-      "hook_seed": "Green is good, red is bad. Is that the whole story?",
-      "source_leads": "vendor RRU hardware guides (verify)"
-    },
-    {
-      "id": "T005",
-      "bucket": "lead",
-      "title": "Why the radio sits on the tower, not in the cabinet",
-      "series": "Telecom Explained Visually",
-      "framework": "New reveal + contrast",
-      "asset": "docs/rru-field-guide.html",
-      "reuse": "partial",
-      "primitives": [
-        "hop-path",
-        "loss-bar",
-        "component-callout"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "launch",
-      "hook_seed": "Why put the radio at the top of a tall tower, right next to the antenna?",
-      "source_leads": "3GPP/CPRI/vendor docs (verify)"
-    },
-    {
-      "id": "T006",
-      "bucket": "lead",
-      "title": "Three sectors, one tower: why a site looks like a three-leaf clover",
-      "series": "Telecom Explained Visually",
-      "framework": "Common misconception",
-      "asset": "docs/lte-site-isometric.html",
-      "reuse": "partial",
-      "primitives": [
-        "sector-pattern",
-        "top-down-map",
-        "zoom"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "buffer",
-      "hook_seed": "One tower, three antennas. Why not one antenna facing everywhere?",
-      "source_leads": "3GPP TS 36.300, antenna vendor docs (verify)"
-    },
-    {
-      "id": "T007",
-      "bucket": "bridge",
-      "title": "From the tower to a website: the rest of the packet's trip",
-      "series": "Inside the Internet",
-      "framework": "Follow the packet",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "hop-path",
-        "packet",
-        "layer-stack"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "launch",
-      "hook_seed": "The packet left the tower. What happens before a server answers?",
-      "source_leads": "RFC 791; vendor docs (verify)"
-    },
-    {
-      "id": "T008",
-      "bucket": "bridge",
-      "title": "The TCP handshake, one hop at a time",
-      "series": "Networking in 60 Seconds",
-      "framework": "Prediction & reveal",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "sequence-diagram",
-        "packet",
-        "state-timeline"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "W0/launch (greenfield)",
-      "hook_seed": "Three messages before any data moves. Why three, and not two?",
-      "source_leads": "RFC 9293 (TCP); RFC 793 (verify current)"
-    },
-    {
-      "id": "T009",
-      "bucket": "bridge",
-      "title": "What actually happens when you tap a link",
-      "series": "What Actually Happens When...",
-      "framework": "Follow the packet",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "sequence-diagram",
-        "hop-path",
-        "layer-stack"
-      ],
-      "complexity": "L",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "Tap a link. DNS, TCP, TLS, HTTP: what happens in the first second?",
-      "source_leads": "RFC 1034/1035, 9293, 8446, 9110 (verify)"
-    },
-    {
-      "id": "T010",
-      "bucket": "bridge",
-      "title": "Connected to Wi-Fi but nothing loads: where the chain breaks",
-      "series": "Why Your Network Failed",
-      "framework": "Interview challenge / troubleshooting",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "decision-tree",
-        "hop-path",
-        "fault-toggle"
-      ],
-      "complexity": "M",
-      "author_insight": "required",
-      "wave": "buffer",
-      "hook_seed": "Wi-Fi shows connected, pages won't load. What did your phone not get?",
-      "source_leads": "RFC 2131 (DHCP), 1034 (DNS)"
-    },
-    {
-      "id": "T011",
-      "bucket": "explore",
-      "title": "Interview challenge: a user can't reach a website, what do you check?",
-      "series": "Networking Interview Challenges",
-      "framework": "Interview challenge",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "decision-tree",
-        "hop-path"
-      ],
-      "complexity": "S",
-      "author_insight": "required",
-      "wave": "launch",
-      "hook_seed": "Eight minutes to find the fault. Which check first, and why?",
-      "source_leads": "vendor/IETF troubleshooting references (verify)"
-    },
-    {
-      "id": "T012",
-      "bucket": "explore",
-      "title": "Bandwidth vs latency: why a faster plan doesn't fix lag",
-      "series": "Things Network Engineers Get Wrong",
-      "framework": "Misconception buster",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "bar-compare",
-        "hop-path",
-        "timeline"
-      ],
-      "complexity": "S",
-      "author_insight": "optional",
-      "wave": "launch",
-      "hook_seed": "You doubled your speed and the lag is the same. Why?",
-      "source_leads": "RFC 1242/2544 (verify); measurement sources"
-    },
-    {
-      "id": "T013",
-      "bucket": "lead",
-      "title": "What the baseband unit actually does",
-      "series": "Telecom Explained Visually",
-      "framework": "New reveal",
-      "asset": "docs/cabinet-interior.html",
-      "reuse": "partial",
-      "primitives": [
-        "component-callout",
-        "layer-stack",
-        "zoom"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "Inside the cabinet, one box schedules everyone. What does it decide?",
-      "source_leads": "3GPP TS 36.300/36.321 (verify)"
-    },
-    {
-      "id": "T014",
-      "bucket": "lead",
-      "title": "CPRI over fibre: what travels between the cabinet and the radio",
-      "series": "Telecom Explained Visually",
-      "framework": "New reveal",
-      "asset": "docs/lte-signal-chain.html",
-      "reuse": "partial",
-      "primitives": [
-        "hop-path",
-        "packet",
-        "bit-grid"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "The fibre between cabinet and tower carries no IP packets. What does it carry?",
-      "source_leads": "CPRI/eCPRI specifications (verify)"
-    },
-    {
-      "id": "T015",
-      "bucket": "lead",
-      "title": "Uplink and downlink are two different problems",
-      "series": "Telecom Explained Visually",
-      "framework": "Contrast",
-      "asset": "docs/lte-signal-chain.html",
-      "reuse": "high",
-      "primitives": [
-        "hop-path",
-        "dual-track",
-        "loss-bar"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "buffer",
-      "hook_seed": "Your phone shouts; the tower whispers. Why does that matter?",
-      "source_leads": "3GPP TS 36.300 (verify)"
-    },
-    {
-      "id": "T016",
-      "bucket": "lead",
-      "title": "Backhaul: the link nobody talks about until it fails",
-      "series": "Why Your Network Failed",
-      "framework": "Failure story",
-      "asset": "docs/lte-site-isometric.html",
-      "reuse": "partial",
-      "primitives": [
-        "hop-path",
-        "fault-toggle",
-        "state-timeline"
-      ],
-      "complexity": "M",
-      "author_insight": "required",
-      "wave": "catalogue",
-      "hook_seed": "The radio is fine, the site is \"up\", and nobody can use it. Why?",
-      "source_leads": "vendor transmission docs (verify)"
-    },
-    {
-      "id": "T017",
-      "bucket": "lead",
-      "title": "Batteries and the low-voltage disconnect: why a battery isn't drained to zero",
-      "series": "Telecom Explained Visually",
-      "framework": "Common misconception",
-      "asset": "docs/cabinet-interior.html",
-      "reuse": "high",
-      "primitives": [
-        "powerflow-dc",
-        "state-timeline",
-        "gauge"
-      ],
-      "complexity": "M",
-      "author_insight": "required",
-      "wave": "buffer",
-      "hook_seed": "The site has batteries. Why does the cabinet cut the load before they're empty?",
-      "source_leads": "battery/rectifier vendor docs (verify)"
-    },
-    {
-      "id": "T018",
-      "bucket": "lead",
-      "title": "Grounding and surge protection: what the earth lug is protecting",
-      "series": "Telecom Explained Visually",
-      "framework": "New reveal",
-      "asset": "docs/rru-field-guide.html",
-      "reuse": "partial",
-      "primitives": [
-        "component-callout",
-        "current-path",
-        "zoom"
-      ],
-      "complexity": "M",
-      "author_insight": "required",
-      "wave": "catalogue",
-      "hook_seed": "A strip of copper, a lug, a bolt. What happens when it's missing?",
-      "source_leads": "grounding standards (verify, e.g. IEC/ITU guidance)"
-    },
-    {
-      "id": "T019",
-      "bucket": "lead",
-      "title": "Antenna tilt: how a few degrees change who gets signal",
-      "series": "Telecom Explained Visually",
-      "framework": "Prediction & reveal",
-      "asset": "docs/rru-field-guide.html",
-      "reuse": "partial",
-      "primitives": [
-        "sector-pattern",
-        "side-view",
-        "slider"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "Tilt the antenna down two degrees. Who loses coverage, and who gains?",
-      "source_leads": "antenna vendor/3GPP docs (verify)"
-    },
-    {
-      "id": "T020",
-      "bucket": "lead",
-      "title": "How a dry-contact alarm becomes a ticket",
-      "series": "Why Your Network Failed",
-      "framework": "Follow the signal",
-      "asset": "docs/cabinet-interior.html",
-      "reuse": "high",
-      "primitives": [
-        "alarm-chain",
-        "hop-path",
-        "state-timeline"
-      ],
-      "complexity": "S",
-      "author_insight": "required",
-      "wave": "catalogue",
-      "hook_seed": "A cabinet door opens at a site far from anyone. How does the operator find out?",
-      "source_leads": "vendor/NMS docs (verify)"
-    },
-    {
-      "id": "T021",
-      "bucket": "lead",
-      "title": "One sector down is not the same as the site down",
-      "series": "Why Your Network Failed",
-      "framework": "Contrast",
-      "asset": "docs/lte-site-isometric.html",
-      "reuse": "partial",
-      "primitives": [
-        "sector-pattern",
-        "fault-toggle",
-        "top-down-map"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "Two thirds of a site works. What do users near the dead sector see?",
-      "source_leads": "3GPP/vendor docs (verify)"
-    },
-    {
-      "id": "T022",
-      "bucket": "bridge",
-      "title": "DHCP: how your phone gets an address",
-      "series": "What Actually Happens When...",
-      "framework": "Prediction & reveal",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "sequence-diagram",
-        "packet"
-      ],
-      "complexity": "S",
-      "author_insight": "optional",
-      "wave": "buffer",
-      "hook_seed": "You join a network with no address. How do you ask for one?",
-      "source_leads": "RFC 2131"
-    },
-    {
-      "id": "T023",
-      "bucket": "bridge",
-      "title": "NAT: why your phone and laptop share one address",
-      "series": "Networking in 60 Seconds",
-      "framework": "New reveal",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "table-rewrite",
-        "hop-path",
-        "packet"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "Dozens of devices, one public address. How do replies find the right one?",
-      "source_leads": "RFC 3022, RFC 1918"
-    },
-    {
-      "id": "T024",
-      "bucket": "bridge",
-      "title": "ARP: how a packet finds the next device",
-      "series": "Networking in 60 Seconds",
-      "framework": "Prediction & reveal",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "sequence-diagram",
-        "table-rewrite"
-      ],
-      "complexity": "S",
-      "author_insight": "optional",
-      "wave": "buffer",
-      "hook_seed": "You know the IP address. The wire wants something else. What?",
-      "source_leads": "RFC 826"
-    },
-    {
-      "id": "T025",
-      "bucket": "bridge",
-      "title": "Next hop: how a router decides, one packet at a time",
-      "series": "Follow the Packet",
-      "framework": "Follow the packet",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "hop-path",
-        "table-rewrite",
-        "packet"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "A router has never seen your destination. How does it still choose?",
-      "source_leads": "RFC 791, vendor routing docs"
-    },
-    {
-      "id": "T026",
-      "bucket": "bridge",
-      "title": "The default gateway, explained as a door",
-      "series": "Networking in 60 Seconds",
-      "framework": "Real-world analogy",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "hop-path",
-        "decision-tree"
-      ],
-      "complexity": "S",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "Why does your laptop send everything \"elsewhere\" to one address?",
-      "source_leads": "RFC 1122 (verify)"
-    },
-    {
-      "id": "T027",
-      "bucket": "explore",
-      "title": "Interview challenge: subnetting in one picture",
-      "series": "Networking Interview Challenges",
-      "framework": "Interview challenge",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "bit-grid",
-        "slider",
-        "decision-tree"
-      ],
-      "complexity": "M",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "Is 10.1.3.77 inside 10.1.2.0/23? Answer in five seconds.",
-      "source_leads": "RFC 4632"
-    },
-    {
-      "id": "T028",
-      "bucket": "explore",
-      "title": "Interview challenge: BGP or OSPF, and when",
-      "series": "Networking Interview Challenges",
-      "framework": "Interview challenge",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "topology-map",
-        "table-rewrite",
-        "decision-tree"
-      ],
-      "complexity": "L",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "Two routing protocols, one network. How do you choose?",
-      "source_leads": "RFC 4271, RFC 2328"
-    },
-    {
-      "id": "T029",
-      "bucket": "explore",
-      "title": "Real-world failure: when a routing change takes sites offline",
-      "series": "Why Your Network Failed",
-      "framework": "Failure story",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "topology-map",
-        "state-timeline",
-        "hop-path"
-      ],
-      "complexity": "L",
-      "author_insight": "required",
-      "wave": "catalogue",
-      "hook_seed": "One configuration change, and whole services vanished. How?",
-      "source_leads": "public post-incident reports (verify each case)"
-    },
-    {
-      "id": "T030",
-      "bucket": "explore",
-      "title": "\"Ping fails, so the server is down\": why that is wrong",
-      "series": "Things Network Engineers Get Wrong",
-      "framework": "Misconception buster",
-      "asset": "new",
-      "reuse": "none",
-      "primitives": [
-        "sequence-diagram",
-        "decision-tree"
-      ],
-      "complexity": "S",
-      "author_insight": "optional",
-      "wave": "catalogue",
-      "hook_seed": "Ping timed out. Name three reasons the server is fine.",
-      "source_leads": "RFC 792 (ICMP), vendor firewall docs"
-    }
-  ]
+ "schema_version": 1,
+ "status": "candidate list, rough, not researched; hook seeds are hypotheses; source leads are to be verified. T031-T050 are backlog entries added 2026-12-06 (titles and seeds are hypotheses). `scores` are HEURISTIC placeholders from bucket, complexity and visual richness, not research; demand is null until the P1-12 demand pass.",
+ "topics": [
+  {
+   "id": "T001",
+   "bucket": "lead",
+   "title": "When mains power fails at a cell site: what keeps it up, and what trips",
+   "series": "Why Your Network Failed",
+   "framework": "Failure story",
+   "asset": "docs/cabinet-interior.html",
+   "reuse": "high",
+   "primitives": [
+    "powerflow-dc",
+    "state-timeline",
+    "alarm-chain"
+   ],
+   "complexity": "M",
+   "author_insight": "required",
+   "wave": "GP/W0/launch",
+   "hook_seed": "What does a cell site do in the first seconds after the power goes out?",
+   "source_leads": "vendor rectifier/battery docs; 3GPP not needed",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T002",
+   "bucket": "lead",
+   "title": "Follow one IP packet from your phone up to the core network",
+   "series": "Follow the Packet",
+   "framework": "Follow the packet / prediction & reveal",
+   "asset": "docs/lte-signal-chain.html",
+   "reuse": "high",
+   "primitives": [
+    "hop-path",
+    "packet",
+    "layer-stack"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "W0/launch",
+   "hook_seed": "Your phone sends one packet. How many different forms does it take before it leaves the site?",
+   "source_leads": "3GPP TS 36.300, TS 23.401 (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T003",
+   "bucket": "lead",
+   "title": "Slow throughput, no service, one sector down: three faults, three different places",
+   "series": "Why Your Network Failed",
+   "framework": "Failure story / interview challenge",
+   "asset": "docs/lte-signal-chain.html",
+   "reuse": "high",
+   "primitives": [
+    "hop-path",
+    "fault-toggle",
+    "symptom-map"
+   ],
+   "complexity": "M",
+   "author_insight": "required",
+   "wave": "launch",
+   "hook_seed": "Three complaints, one site. Where would you look first for each?",
+   "source_leads": "3GPP/vendor troubleshooting docs (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T004",
+   "bucket": "lead",
+   "title": "The status lights on a radio unit: what each one tells a technician",
+   "series": "Telecom Explained Visually",
+   "framework": "Misconception buster / troubleshooting",
+   "asset": "docs/rru-field-guide.html",
+   "reuse": "high",
+   "primitives": [
+    "led-panel",
+    "component-callout",
+    "zoom"
+   ],
+   "complexity": "S",
+   "author_insight": "required",
+   "wave": "W0/launch",
+   "hook_seed": "Green is good, red is bad. Is that the whole story?",
+   "source_leads": "vendor RRU hardware guides (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T005",
+   "bucket": "lead",
+   "title": "Why the radio sits on the tower, not in the cabinet",
+   "series": "Telecom Explained Visually",
+   "framework": "New reveal + contrast",
+   "asset": "docs/rru-field-guide.html",
+   "reuse": "partial",
+   "primitives": [
+    "hop-path",
+    "loss-bar",
+    "component-callout"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "launch",
+   "hook_seed": "Why put the radio at the top of a tall tower, right next to the antenna?",
+   "source_leads": "3GPP/CPRI/vendor docs (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T006",
+   "bucket": "lead",
+   "title": "Three sectors, one tower: why a site looks like a three-leaf clover",
+   "series": "Telecom Explained Visually",
+   "framework": "Common misconception",
+   "asset": "docs/lte-site-isometric.html",
+   "reuse": "partial",
+   "primitives": [
+    "sector-pattern",
+    "top-down-map",
+    "zoom"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "buffer",
+   "hook_seed": "One tower, three antennas. Why not one antenna facing everywhere?",
+   "source_leads": "3GPP TS 36.300, antenna vendor docs (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T007",
+   "bucket": "bridge",
+   "title": "From the tower to a website: the rest of the packet's trip",
+   "series": "Inside the Internet",
+   "framework": "Follow the packet",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "packet",
+    "layer-stack"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "launch",
+   "hook_seed": "The packet left the tower. What happens before a server answers?",
+   "source_leads": "RFC 791; vendor docs (verify)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T008",
+   "bucket": "bridge",
+   "title": "The TCP handshake, one hop at a time",
+   "series": "Networking in 60 Seconds",
+   "framework": "Prediction & reveal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "sequence-diagram",
+    "packet",
+    "state-timeline"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "W0/launch (greenfield)",
+   "hook_seed": "Three messages before any data moves. Why three, and not two?",
+   "source_leads": "RFC 9293 (TCP); RFC 793 (verify current)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T009",
+   "bucket": "bridge",
+   "title": "What actually happens when you tap a link",
+   "series": "What Actually Happens When...",
+   "framework": "Follow the packet",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "sequence-diagram",
+    "hop-path",
+    "layer-stack"
+   ],
+   "complexity": "L",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "Tap a link. DNS, TCP, TLS, HTTP: what happens in the first second?",
+   "source_leads": "RFC 1034/1035, 9293, 8446, 9110 (verify)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 5,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T010",
+   "bucket": "bridge",
+   "title": "Connected to Wi-Fi but nothing loads: where the chain breaks",
+   "series": "Why Your Network Failed",
+   "framework": "Interview challenge / troubleshooting",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "decision-tree",
+    "hop-path",
+    "fault-toggle"
+   ],
+   "complexity": "M",
+   "author_insight": "required",
+   "wave": "buffer",
+   "hook_seed": "Wi-Fi shows connected, pages won't load. What did your phone not get?",
+   "source_leads": "RFC 2131 (DHCP), 1034 (DNS)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T011",
+   "bucket": "explore",
+   "title": "Interview challenge: a user can't reach a website, what do you check?",
+   "series": "Networking Interview Challenges",
+   "framework": "Interview challenge",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "decision-tree",
+    "hop-path"
+   ],
+   "complexity": "S",
+   "author_insight": "required",
+   "wave": "launch",
+   "hook_seed": "Eight minutes to find the fault. Which check first, and why?",
+   "source_leads": "vendor/IETF troubleshooting references (verify)",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 5,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T012",
+   "bucket": "explore",
+   "title": "Bandwidth vs latency: why a faster plan doesn't fix lag",
+   "series": "Things Network Engineers Get Wrong",
+   "framework": "Misconception buster",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "bar-compare",
+    "hop-path",
+    "timeline"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "launch",
+   "hook_seed": "You doubled your speed and the lag is the same. Why?",
+   "source_leads": "RFC 1242/2544 (verify); measurement sources",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T013",
+   "bucket": "lead",
+   "title": "What the baseband unit actually does",
+   "series": "Telecom Explained Visually",
+   "framework": "New reveal",
+   "asset": "docs/cabinet-interior.html",
+   "reuse": "partial",
+   "primitives": [
+    "component-callout",
+    "layer-stack",
+    "zoom"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "Inside the cabinet, one box schedules everyone. What does it decide?",
+   "source_leads": "3GPP TS 36.300/36.321 (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T014",
+   "bucket": "lead",
+   "title": "CPRI over fibre: what travels between the cabinet and the radio",
+   "series": "Telecom Explained Visually",
+   "framework": "New reveal",
+   "asset": "docs/lte-signal-chain.html",
+   "reuse": "partial",
+   "primitives": [
+    "hop-path",
+    "packet",
+    "bit-grid"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "The fibre between cabinet and tower carries no IP packets. What does it carry?",
+   "source_leads": "CPRI/eCPRI specifications (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T015",
+   "bucket": "lead",
+   "title": "Uplink and downlink are two different problems",
+   "series": "Telecom Explained Visually",
+   "framework": "Contrast",
+   "asset": "docs/lte-signal-chain.html",
+   "reuse": "high",
+   "primitives": [
+    "hop-path",
+    "dual-track",
+    "loss-bar"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "buffer",
+   "hook_seed": "Your phone shouts; the tower whispers. Why does that matter?",
+   "source_leads": "3GPP TS 36.300 (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T016",
+   "bucket": "lead",
+   "title": "Backhaul: the link nobody talks about until it fails",
+   "series": "Why Your Network Failed",
+   "framework": "Failure story",
+   "asset": "docs/lte-site-isometric.html",
+   "reuse": "partial",
+   "primitives": [
+    "hop-path",
+    "fault-toggle",
+    "state-timeline"
+   ],
+   "complexity": "M",
+   "author_insight": "required",
+   "wave": "catalogue",
+   "hook_seed": "The radio is fine, the site is \"up\", and nobody can use it. Why?",
+   "source_leads": "vendor transmission docs (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T017",
+   "bucket": "lead",
+   "title": "Batteries and the low-voltage disconnect: why a battery isn't drained to zero",
+   "series": "Telecom Explained Visually",
+   "framework": "Common misconception",
+   "asset": "docs/cabinet-interior.html",
+   "reuse": "high",
+   "primitives": [
+    "powerflow-dc",
+    "state-timeline",
+    "gauge"
+   ],
+   "complexity": "M",
+   "author_insight": "required",
+   "wave": "buffer",
+   "hook_seed": "The site has batteries. Why does the cabinet cut the load before they're empty?",
+   "source_leads": "battery/rectifier vendor docs (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T018",
+   "bucket": "lead",
+   "title": "Grounding and surge protection: what the earth lug is protecting",
+   "series": "Telecom Explained Visually",
+   "framework": "New reveal",
+   "asset": "docs/rru-field-guide.html",
+   "reuse": "partial",
+   "primitives": [
+    "component-callout",
+    "current-path",
+    "zoom"
+   ],
+   "complexity": "M",
+   "author_insight": "required",
+   "wave": "catalogue",
+   "hook_seed": "A strip of copper, a lug, a bolt. What happens when it's missing?",
+   "source_leads": "grounding standards (verify, e.g. IEC/ITU guidance)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T019",
+   "bucket": "lead",
+   "title": "Antenna tilt: how a few degrees change who gets signal",
+   "series": "Telecom Explained Visually",
+   "framework": "Prediction & reveal",
+   "asset": "docs/rru-field-guide.html",
+   "reuse": "partial",
+   "primitives": [
+    "sector-pattern",
+    "side-view",
+    "slider"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "Tilt the antenna down two degrees. Who loses coverage, and who gains?",
+   "source_leads": "antenna vendor/3GPP docs (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T020",
+   "bucket": "lead",
+   "title": "How a dry-contact alarm becomes a ticket",
+   "series": "Why Your Network Failed",
+   "framework": "Follow the signal",
+   "asset": "docs/cabinet-interior.html",
+   "reuse": "high",
+   "primitives": [
+    "alarm-chain",
+    "hop-path",
+    "state-timeline"
+   ],
+   "complexity": "S",
+   "author_insight": "required",
+   "wave": "catalogue",
+   "hook_seed": "A cabinet door opens at a site far from anyone. How does the operator find out?",
+   "source_leads": "vendor/NMS docs (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T021",
+   "bucket": "lead",
+   "title": "One sector down is not the same as the site down",
+   "series": "Why Your Network Failed",
+   "framework": "Contrast",
+   "asset": "docs/lte-site-isometric.html",
+   "reuse": "partial",
+   "primitives": [
+    "sector-pattern",
+    "fault-toggle",
+    "top-down-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "Two thirds of a site works. What do users near the dead sector see?",
+   "source_leads": "3GPP/vendor docs (verify)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 4,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T022",
+   "bucket": "bridge",
+   "title": "DHCP: how your phone gets an address",
+   "series": "What Actually Happens When...",
+   "framework": "Prediction & reveal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "sequence-diagram",
+    "packet"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "buffer",
+   "hook_seed": "You join a network with no address. How do you ask for one?",
+   "source_leads": "RFC 2131",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T023",
+   "bucket": "bridge",
+   "title": "NAT: why your phone and laptop share one address",
+   "series": "Networking in 60 Seconds",
+   "framework": "New reveal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "table-rewrite",
+    "hop-path",
+    "packet"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "Dozens of devices, one public address. How do replies find the right one?",
+   "source_leads": "RFC 3022, RFC 1918",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T024",
+   "bucket": "bridge",
+   "title": "ARP: how a packet finds the next device",
+   "series": "Networking in 60 Seconds",
+   "framework": "Prediction & reveal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "sequence-diagram",
+    "table-rewrite"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "buffer",
+   "hook_seed": "You know the IP address. The wire wants something else. What?",
+   "source_leads": "RFC 826",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T025",
+   "bucket": "bridge",
+   "title": "Next hop: how a router decides, one packet at a time",
+   "series": "Follow the Packet",
+   "framework": "Follow the packet",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "table-rewrite",
+    "packet"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "A router has never seen your destination. How does it still choose?",
+   "source_leads": "RFC 791, vendor routing docs",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T026",
+   "bucket": "bridge",
+   "title": "The default gateway, explained as a door",
+   "series": "Networking in 60 Seconds",
+   "framework": "Real-world analogy",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "decision-tree"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "Why does your laptop send everything \"elsewhere\" to one address?",
+   "source_leads": "RFC 1122 (verify)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T027",
+   "bucket": "explore",
+   "title": "Interview challenge: subnetting in one picture",
+   "series": "Networking Interview Challenges",
+   "framework": "Interview challenge",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "bit-grid",
+    "slider",
+    "decision-tree"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "Is 10.1.3.77 inside 10.1.2.0/23? Answer in five seconds.",
+   "source_leads": "RFC 4632",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 5,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T028",
+   "bucket": "explore",
+   "title": "Interview challenge: BGP or OSPF, and when",
+   "series": "Networking Interview Challenges",
+   "framework": "Interview challenge",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "topology-map",
+    "table-rewrite",
+    "decision-tree"
+   ],
+   "complexity": "L",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "Two routing protocols, one network. How do you choose?",
+   "source_leads": "RFC 4271, RFC 2328",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 5,
+    "shareability": 3,
+    "complexity": 5,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T029",
+   "bucket": "explore",
+   "title": "Real-world failure: when a routing change takes sites offline",
+   "series": "Why Your Network Failed",
+   "framework": "Failure story",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "topology-map",
+    "state-timeline",
+    "hop-path"
+   ],
+   "complexity": "L",
+   "author_insight": "required",
+   "wave": "catalogue",
+   "hook_seed": "One configuration change, and whole services vanished. How?",
+   "source_leads": "public post-incident reports (verify each case)",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 5,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T030",
+   "bucket": "explore",
+   "title": "\"Ping fails, so the server is down\": why that is wrong",
+   "series": "Things Network Engineers Get Wrong",
+   "framework": "Misconception buster",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "sequence-diagram",
+    "decision-tree"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "catalogue",
+   "hook_seed": "Ping timed out. Name three reasons the server is fine.",
+   "source_leads": "RFC 792 (ICMP), vendor firewall docs",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T031",
+   "bucket": "lead",
+   "title": "What a gNB is, and how it differs from an eNodeB",
+   "series": "Telecom Explained Visually",
+   "framework": "Contrast",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "layer-stack",
+    "component-callout"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "backlog",
+   "hook_seed": "Same job, new name. What actually changed between 4G and 5G base stations?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T032",
+   "bucket": "lead",
+   "title": "5G non-standalone: why early 5G still leaned on a 4G core",
+   "series": "Telecom Explained Visually",
+   "framework": "Misconception buster",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "topology-map",
+    "sequence-diagram"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "backlog",
+   "hook_seed": "Your phone said 5G. Was the whole network 5G?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T033",
+   "bucket": "lead",
+   "title": "What a network slice is, in one picture",
+   "series": "Telecom Explained Visually",
+   "framework": "Real-world analogy",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "topology-map",
+    "layer-stack"
+   ],
+   "complexity": "M",
+   "author_insight": "none",
+   "wave": "backlog",
+   "hook_seed": "One physical network, several logical ones. How?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T034",
+   "bucket": "lead",
+   "title": "How a phone finds and picks a cell",
+   "series": "What Actually Happens When...",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "top-down-map",
+    "state-timeline"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "backlog",
+   "hook_seed": "Your phone has no idea where the towers are. How does it find one?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T035",
+   "bucket": "lead",
+   "title": "Handover: what happens as you drive between two towers",
+   "series": "What Actually Happens When...",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "sector-pattern",
+    "state-timeline",
+    "hop-path"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "backlog",
+   "hook_seed": "You never drop the call between towers. Who hands you over, and when?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 5,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T036",
+   "bucket": "lead",
+   "title": "Why a cell site has more than one antenna per sector",
+   "series": "Telecom Explained Visually",
+   "framework": "Prediction & reveal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "component-callout",
+    "sector-pattern"
+   ],
+   "complexity": "M",
+   "author_insight": "required",
+   "wave": "backlog",
+   "hook_seed": "Look closely at a tower: why are there several antennas per face?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T037",
+   "bucket": "lead",
+   "title": "Reading a site alarm list: which alarm do you chase first",
+   "series": "Why Your Network Failed",
+   "framework": "Interview challenge",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "alarm-chain",
+    "decision-tree"
+   ],
+   "complexity": "M",
+   "author_insight": "required",
+   "wave": "backlog",
+   "hook_seed": "Five alarms at once. Which one is the cause and which are symptoms?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T038",
+   "bucket": "lead",
+   "title": "Fibre or microwave: two ways to backhaul a site",
+   "series": "Telecom Explained Visually",
+   "framework": "Contrast",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "topology-map",
+    "bar-compare"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "backlog",
+   "hook_seed": "Two ways to reach the core. When does each one win?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 5,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T039",
+   "bucket": "bridge",
+   "title": "DNS, one lookup at a time",
+   "series": "Follow the Packet",
+   "framework": "Follow the packet",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "table-rewrite"
+   ],
+   "complexity": "M",
+   "author_insight": "none",
+   "wave": "backlog",
+   "hook_seed": "You typed a name. Who turned it into a number?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T040",
+   "bucket": "bridge",
+   "title": "What a firewall actually checks",
+   "series": "Networking in 60 Seconds",
+   "framework": "Misconception buster",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "decision-tree",
+    "packet"
+   ],
+   "complexity": "S",
+   "author_insight": "none",
+   "wave": "backlog",
+   "hook_seed": "A firewall is not a wall. What does it look at?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T041",
+   "bucket": "bridge",
+   "title": "TLS: how your browser trusts a server it has never met",
+   "series": "What Actually Happens When...",
+   "framework": "Follow the packet",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "sequence-diagram",
+    "state-timeline"
+   ],
+   "complexity": "M",
+   "author_insight": "none",
+   "wave": "backlog",
+   "hook_seed": "How does your browser trust a server it has never met?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T042",
+   "bucket": "bridge",
+   "title": "Load balancers: one address, many servers",
+   "series": "Inside the Internet",
+   "framework": "Real-world analogy",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "topology-map"
+   ],
+   "complexity": "M",
+   "author_insight": "none",
+   "wave": "backlog",
+   "hook_seed": "Millions of users, one address. Where do they all go?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T043",
+   "bucket": "bridge",
+   "title": "Containers talking to each other: the pod network, simply",
+   "series": "Inside the Internet",
+   "framework": "Follow the packet",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "table-rewrite"
+   ],
+   "complexity": "M",
+   "author_insight": "none",
+   "wave": "backlog",
+   "hook_seed": "Two containers on different machines talk as if they were neighbours. How?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T044",
+   "bucket": "bridge",
+   "title": "VLANs: one cable, several networks",
+   "series": "Networking in 60 Seconds",
+   "framework": "Real-world analogy",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "layer-stack",
+    "packet"
+   ],
+   "complexity": "S",
+   "author_insight": "none",
+   "wave": "backlog",
+   "hook_seed": "One cable, three separate networks. What keeps them apart?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T045",
+   "bucket": "bridge",
+   "title": "How a VPN changes the path of your packets",
+   "series": "Follow the Packet",
+   "framework": "Contrast",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "layer-stack"
+   ],
+   "complexity": "M",
+   "author_insight": "none",
+   "wave": "backlog",
+   "hook_seed": "Same laptop, same Wi-Fi, different path. What did the VPN change?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T046",
+   "bucket": "explore",
+   "title": "Interview challenge: explain what happens when you type a URL (in 60 seconds)",
+   "series": "Networking Interview Challenges",
+   "framework": "Interview challenge",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "sequence-diagram"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "backlog",
+   "hook_seed": "The classic interview question. Can you answer it in a minute?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 5,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T047",
+   "bucket": "explore",
+   "title": "Interview challenge: packet loss on one link, how do you find where",
+   "series": "Networking Interview Challenges",
+   "framework": "Interview challenge",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "decision-tree"
+   ],
+   "complexity": "S",
+   "author_insight": "required",
+   "wave": "backlog",
+   "hook_seed": "Packet loss somewhere on the path. Where do you look first?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 5,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T048",
+   "bucket": "explore",
+   "title": "Things network engineers get wrong about MTU",
+   "series": "Things Network Engineers Get Wrong",
+   "framework": "Misconception buster",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "packet",
+    "bar-compare"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "backlog",
+   "hook_seed": "Everything works except large transfers. Suspect the MTU?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T049",
+   "bucket": "explore",
+   "title": "Why traceroute shows stars, and what they do not mean",
+   "series": "Things Network Engineers Get Wrong",
+   "framework": "Misconception buster",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path",
+    "table-rewrite"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "backlog",
+   "hook_seed": "Three stars in traceroute. Is that hop broken?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T050",
+   "bucket": "explore",
+   "title": "Latency budgets: where the milliseconds go on a mobile connection",
+   "series": "Things Network Engineers Get Wrong",
+   "framework": "Prediction & reveal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "timeline",
+    "bar-compare"
+   ],
+   "complexity": "M",
+   "author_insight": "none",
+   "wave": "backlog",
+   "hook_seed": "Where do the milliseconds actually go between your phone and a server?",
+   "source_leads": "to research (no leads gathered yet)",
+   "scores": {
+    "relevance": 3,
+    "demand": null,
+    "educational": 4,
+    "novelty": 3,
+    "visual": 4,
+    "interview": 3,
+    "shareability": 3,
+    "complexity": 3,
+    "monetization": 3
+   }
+  }
+ ]
 }

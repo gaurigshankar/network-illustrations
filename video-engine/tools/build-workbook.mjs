@@ -44,6 +44,7 @@ function candidateRows() {
     series: t.series,
     status: 'Idea',
     author_insight: '', // must be author-written; left blank on purpose
+    ...Object.fromEntries(Object.entries(t.scores ?? {}).filter(([, v]) => v != null).map(([k, v]) => ['score_' + k, v])),
   }));
 }
 
@@ -135,7 +136,7 @@ help.columns = [{ width: 120 }];
   '',
   'IDs and priority are plain values, not formulas, so sorting, filtering, inserting or deleting rows never renumbers topics. Deleted IDs are never reused (counter on the hidden Meta sheet).',
   'Overall priority: weighted average of the nine score columns (production complexity inverted, 5 = hardest). Provisional weights: relevance .15, demand .20, educational .10, novelty .15, visual .15, interview .05, shareability .10, complexity .05, monetization .05. Needs at least 4 scores; missing scores are skipped and weights renormalised. Recalibrate once real analytics exist.',
-  'Candidate rows were imported from data/topic-candidates.json (judgement, not researched). Hook seeds are hypotheses; research references marked LEADS are unverified.',
+  'Candidate rows were imported from data/topic-candidates.json (judgement, not researched). Score columns are HEURISTIC placeholders (bucket, complexity, visual richness); Search demand is blank until the demand pass; replace scores with your own judgement. Hook seeds are hypotheses; research references marked LEADS are unverified.',
   'Colour key: blue = you, green = runner/system, yellow = metrics.',
   'Rebuild a blank or candidate workbook: npm run workbook:build -- --force [--blank]  (discards your edits).',
 ].forEach((t, i) => { help.getCell(i + 1, 1).value = t; help.getCell(i + 1, 1).alignment = { wrapText: true }; if (i === 0) help.getCell(1, 1).font = { bold: true, size: 14 }; });

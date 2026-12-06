@@ -12,7 +12,7 @@ Status: **v0.6, revised after three outside reviews (two Opus rounds and one Cod
 7. **Launch ≈9 videos on day 1, then keep adding.** First-month catalogue target: **30 videos** (author confirmed).
 8. **Paid voice only on explicit per-case approval**; **$20/month soft ceiling confirmed** for paid voice and stock audio. Default non-LLM spend $0.
 9. **External SME as needed**, asking the author first.
-10. **Long-form not yet**; decide after audience response.
+10. **Long-form not yet**; decide after audience response. (**Revisit flagged 2026-12-06:** the 2027 YPP entry thresholds make watch hours, i.e. long-form, the practical route; see `docs/10-analytics-and-experiments.md` section 3.)
 11. **Author-insight field and equipment photos as needed** (§6).
 12. **Review hours per video unknown**; measured in Wave 0 (§5.6).
 13. **Recommendations adopted (2026-12-05):** funnel destination = audience validation plus links to the interactive explainers, with an email waitlist later (§4.9); overload rule (§5.6); smaller-launch rule if measured cost demands it (§5.6); **golden path first, then Wave 0** (§9 item 12).
@@ -244,12 +244,12 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 | P1-5 (GP) | Per-beat TTS → timeline → captions → loudnorm mux. **DONE 2026-12-05:** `npm run voice -- <episode>` (`tools/voice/synth.py`, cached per beat, schema-valid `words.json`, ASS captions, −14 LUFS) | 3–5 d |
 | P1-6 | Draft render (conditional). **Renderer DONE 2026-12-05:** `npm run render -- <episode> <voice-run> [--draft]` (storyboard + words + voice → MP4 + schema-valid manifest, identical frame digest on re-render, ~44 s wall for an 11 s clip). Conditional draft gate stays folded into final while renders are short | 1–2 d |
 | P1-7 | Citation checker, RFC-first (§5.8). **DONE 2026-12-06:** `npm run citations -- <ep> [--offline]` (excerpt present in source, hash match, RFC URL auto-derived, cached fetch); T001 passes against the repo explainer | 4–8 d |
-| P1-8 | Brand guide, fact-check standards, QA checklist, publishing workflow | 2 d |
-| P1-9 | Run metadata and analytics contract/import (§4.10) | 2–3 d |
-| P1-10 | Cover image spec and template | 1 d |
+| P1-8 | Brand guide, fact-check standards, QA checklist, publishing workflow. **DONE 2026-12-06:** `docs/09-brand-and-standards.md` (palette and font still to be approved by the author) | 2 d |
+| P1-9 | Run metadata and analytics contract/import (§4.10). **DONE 2026-12-06:** `run-meta` and `analytics-snapshot` schemas, `tools/analytics-import.mjs`, `docs/10-analytics-and-experiments.md`; Studio column mapping UNVERIFIED until the author supplies one real CSV | 2–3 d |
+| P1-10 | Cover image spec and template. **DONE 2026-12-06:** spec in doc 09; renderer writes `cover.png` | 1 d |
 | P1-11 | Orchestrator command per episode. **DONE 2026-12-06:** `npm run episode -- status <ep>` (state machine: next step and owner), `AUTHOR_APPROVAL=1 npm run approve -- <ep> <gate>` (hash-bound, author-only); 70 tests | 1–2 d |
 | P1-12 | Slimmed demand pass and Shorts sample | ~6–10 h author |
-| P1-13 | Strategy docs, ≥50-topic backlog, hook/framework library, experimentation plan | 3–4 d |
+| P1-13 | Strategy docs, ≥50-topic backlog, hook/framework library, experimentation plan. **DONE 2026-12-06 (drafts):** 50 topics (T031-T050 new, scores heuristic, demand blank), docs 09, 10, 11 | 3–4 d |
 | P1-14 | **GP drafted 2026-12-06, waiting at gate 1 (author insight + approval): `docs/08-golden-path-log.md`.** **Wave 0:** golden-path episode, then 3 POCs from existing assets, then 1 greenfield IP episode | 2–4 w after GP |
 | P1-15 | Phase B review expansion decisions from the escapes log (§5.5) | as needed |
 

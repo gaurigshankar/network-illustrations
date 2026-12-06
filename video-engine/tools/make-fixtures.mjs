@@ -25,5 +25,6 @@ const manifest = { schema_version: 1, topic_id: T, run_id: '20261205T100000Z-a1b
 const runmeta = { schema_version: 1, topic_id: T, stage: 'script', prompt_version: '03-script@1', model: 'claude-sonnet-5-5', framework: 'Misconception buster', lenses_used: [], inputs_hash: hashJson(hooks), started_at: '2026-12-05T09:00:00Z', duration_s: 95 };
 const qa = { schema_version: 1, topic_id: T, inputs_hash: sbh, checks: [{ name: 'loudness', result: 'pass' }], human_review: { technical_accuracy: 'pending', final_approval: 'pending', phone_check: 'pending' } };
 const publish = { schema_version: 1, topic_id: T, inputs_hash: sbh, titles: ['A', 'B', 'C'], descriptions: { youtube: 'd' }, hashtags: ['#networking'], references: ['RFC 1812'], disclosures: { synthetic_voice: true, altered_content_label: true } };
-Object.entries({ research, hooks, script, storyboard, words, 'storyboard-review': review, gates, 'render-manifest': manifest, 'run-meta': runmeta, qa, publish }).forEach(([k, v]) => w(`${k}.json`, v));
+const analytics = { schema_version: 1, topic_id: T, video_id: 'fixture123', window: '7d', captured_at: '2026-12-12T10:00:00Z', source: 'studio_csv_export', format: 'short-45', metrics: { views: 1200, viewed_pct: 63.5, avg_view_duration_s: 18.2 } };
+Object.entries({ 'analytics-snapshot': analytics, research, hooks, script, storyboard, words, 'storyboard-review': review, gates, 'render-manifest': manifest, 'run-meta': runmeta, qa, publish }).forEach(([k, v]) => w(`${k}.json`, v));
 console.log('fixtures written');
