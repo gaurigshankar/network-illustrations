@@ -35,3 +35,4 @@ Script revised after review (old duplicate SYN and RST mechanism, claims c07 and
 
 ## Wave 0 POC 1: T005 radio on the tower (2026-12-06)
 Drafted to gate 1 from the author's RRU guide plus two external sources (CommScope blog, FOA page; both interested parties, flagged f1). New primitive `tower-feeder` (radio moves between cabinet and tower top; pulses dim along coax). 7 claims verified, voice 41 s, render 41.6 s clip in 148 s wall (3.6x). Review: no blockers or majors, four minors (same-context lenses). Next owner: author (gate 1).
+T005 completed (gates 1, 2, 4 approved by the author); QA and publish package recorded. Phone check and manual upload remain. Open minor f1: no neutral source for the coax-loss claim.
