@@ -4,7 +4,7 @@ const NS = 'http://www.w3.org/2000/svg';
 const el = (n, a = {}, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p && p.appendChild(e); return e; };
 const COL = { off: '#334155', green: '#34d399', red: '#f87171', amber: '#fbbf24' };
 export function mount(root, params = {}) {
-  const W = 1080, H = 1920, labels = params.labels ?? ['RUN', 'ALM', 'RF'], leds = params.leds ?? labels.map(() => ({ steps: [{ t: 0, color: 'off' }] }));
+  const W = 1080, H = 1920, labels = params.labels ?? ['RUN', 'ALM', 'RF'], leds = params.leds ?? [{ steps: [{ t: 0, color: 'off' }, { t: 0.5, color: 'green' }] }, { steps: [{ t: 0, color: 'off' }, { t: 2, color: 'red', blink: true }] }, { steps: [{ t: 0, color: 'off' }] }];
   const readout = params.readout ?? [], next = params.next ?? [], natural = params.duration ?? 8;
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, style: 'display:block;background:#0f172a;font-family:"DejaVu Sans",Arial,sans-serif' }, root);
   el('text', { x: W / 2, y: 250, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 60, 'font-weight': 700 }, svg).textContent = params.title ?? '';
