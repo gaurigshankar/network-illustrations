@@ -10,7 +10,7 @@ const research = { schema_version: 1, topic_id: T, inputs_hash: ih, claims: [
   { id: 'c02', text: 'Each router forwards on the destination address.', kind: 'fact', source: src('RFC 1812'), verification: 'excerpt_checked', confidence: 'high' }], misconceptions: ['The packet flies straight to the server.'] };
 const rh = hashJson(research);
 const hooks = { schema_version: 1, topic_id: T, inputs_hash: rh, candidates: [1,2,3,4,5].map((i) => ({ id: `h${i}`, text: `Hook ${i}`, framework: 'Misconception buster', payoff_beat: 'b04', supporting_claim_ids: ['c01'], scores: { curiosity: 4, clarity: 4, relevance: 4, novelty: 3, credibility: 5, payoff: 4 } })), selected_id: 'h2', rationale: 'clearest payoff' };
-const script = { schema_version: 1, topic_id: T, inputs_hash: hashJson(hooks), learning_outcome: 'Explain hop-by-hop forwarding', approx_duration_s: 40, author_insight: { text: 'A field note supplied by the author.', beat_id: 'b03' }, beats: [
+const script = { schema_version: 1, topic_id: T, inputs_hash: hashJson(hooks), learning_outcome: 'Explain hop-by-hop forwarding', approx_duration_s: 14, author_insight: { text: 'A field note supplied by the author.', beat_id: 'b03' }, beats: [
   { id: 'b01', role: 'hook', narration: 'Your message never flies straight to the server.', claim_ids: ['c01'] },
   { id: 'b02', role: 'explanation', narration: 'It hops from router to router.', claim_ids: ['c01'] },
   { id: 'b03', role: 'proof', narration: 'Each one reads the destination and picks the next hop.', claim_ids: ['c02'] },
