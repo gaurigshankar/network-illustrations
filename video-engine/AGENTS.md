@@ -18,7 +18,7 @@ Goal: turn a topic in `data/topics.xlsx` into an original, technically accurate 
 See architecture doc §5. Prompt templates in `prompts/`, one per stage. Existing interactive explainers live in `../docs/` — treat as source material to extract from, don't edit them for video needs.
 
 ## Current status
-Foundation done. Research rounds 1-2 done; plan v0.6 (`docs/02-research-and-implementation-plan.md`) is under review and **nothing is implemented**. Channel name: Hop by Bit (handle free per author; formal trademark search and domain open). Playwright and ffmpeg are **not installed** yet.
+Foundation done. Research rounds 1-2 done; plan v0.6 (`docs/02-research-and-implementation-plan.md`) is under review and **nothing is implemented**. P0-0 done: `docs/03-topic-candidates.md`. Channel name: Hop by Bit (handle free per author; formal trademark search and domain open). Playwright and ffmpeg are **not installed** yet.
 
 ## Conventions
 - Node ESM (`.mjs`), no TypeScript for now. `npm run workbook:build` regenerates a blank workbook (`--force` discards edits).

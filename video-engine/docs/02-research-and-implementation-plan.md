@@ -15,6 +15,9 @@ Status: **v0.6, revised after three outside reviews (two Opus rounds and one Cod
 10. **Long-form not yet**; decide after audience response.
 11. **Author-insight field and equipment photos as needed** (§6).
 12. **Review hours per video unknown**; measured in Wave 0 (§5.6).
+13. **Recommendations adopted (2026-12-05):** funnel destination = audience validation plus links to the interactive explainers, with an email waitlist later (§4.9); overload rule (§5.6); smaller-launch rule if measured cost demands it (§5.6); **golden path first, then Wave 0** (§9 item 12).
+14. **Monetization is a long-term outcome, not a planning input** (author, 2026-12-05): the author expects YPP to require substantial content and expects thresholds to rise in 2027. The 2027 change is not yet read (§4.1), so "higher limits" is unverified; the plan optimises for audience and content depth first.
+15. **P0-0 done:** first 12 and 30-topic candidate list in `03-topic-candidates.md` (rough, judgement-based, awaiting author review).
 
 ## 0. Review asks
 1. **Render approach:** spike three options on one cabinet beat, then validate the winner on a Canvas beat and a greenfield primitive (§5.3, P0-1).
@@ -222,7 +225,7 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 **P0**
 | # | Item | Effort | Exit |
 |---|---|---|---|
-| P0-0 | **Pick the first 12 topics and a rough 30-topic candidate list** (6 lead / 4 bridge / 2 exploration), each with scene requirements | 0.5 d author + me | List committed; feeds P0-7a |
+| P0-0 | **Pick the first 12 topics and a rough 30-topic candidate list** (6 lead / 4 bridge / 2 exploration), each with scene requirements. **DONE 2026-12-05:** `03-topic-candidates.md` + `data/topic-candidates.json`; awaiting author review | 0.5 d author + me | List committed; feeds P0-7a |
 | P0-1 | Render spike (§5.3): three options on one cabinet beat; validate on Canvas and greenfield | 5–8 d | Choice made; authoring, render time, disk, memory, recovery, edit latency recorded |
 | P0-2b | Read the page behind the Feb 2027 terms; recheck TTS disclosure; TikTok/Meta rules; write `policy-checklist.md` (P0-2a done) | 1 h | Checklist |
 | P0-3 | Freeze one voice after P0-5 | 0.5 h author | Voice frozen |
@@ -258,15 +261,15 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 1. ✅ LLM execution in Claude Code (⚠ headless limits unverified).
 2. ✅ TTS only; ✅ $20/month soft ceiling confirmed.
 3. ✅ Name Hop by Bit; handle free (author); no known trademark. ❓ Domain, formal trademark search, `hopbits.io` read.
-4. ✅ ≥3/week; ≈9 at launch; 30-video catalogue target. ❓ **Capacity budget and overload rule** after Wave 0 (§5.6).
-5. ❓ **Funnel destination** (§4.9; recommendation (a)+(b)).
-6. ❓ **Pre-launch scope rule** (launch smaller if measured cost demands it; §5.6).
+4. ✅ ≥3/week; ≈9 at launch; 30-video catalogue target; ✅ overload rule adopted. ❓ **Weekly hour budget**, stated by the author after Wave 0 (§5.6).
+5. ✅ Funnel destination: audience validation plus links to the interactive explainers; email waitlist later (§4.9).
+6. ✅ Pre-launch scope rule adopted: launch smaller if measured cost demands it (§5.6).
 7. ✅ Portfolio 50/30/20 (launch 5/2/2; first 12 at 6/4/2).
 8. ✅ Review plan approved; phased four-review core first (§5.5). ❓ Author to note any objection to starting with four.
 9. ✅ SME as needed; ✅ long-form later; ✅ author insight/photos as needed.
 10. ✅ Platforms: YouTube only for the first 10 published; ⚠ TikTok Creator Rewards may need >1 min.
 11. ❓ Languages: English only by default.
-12. ❓ Choose the true MVP before work starts: golden path first, then Wave 0 (my recommendation), versus a full 15-video system.
+12. ✅ MVP: golden path first, then Wave 0.
 
 ## 10. Review log
 
