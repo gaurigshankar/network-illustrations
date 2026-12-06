@@ -32,3 +32,6 @@ Frame review found one bug (default arrows showing on beats with no messages): f
 
 ## T008 completed to publish package (2026-12-06)
 Script revised after review (old duplicate SYN and RST mechanism, claims c07 and c08 from RFC 9293 3.5.1) and re-approved by the author; storyboard (gate 2) and final video (gate 4) approved by the author. Draft gate folded into the final render (161 s wall for a 45.9 s clip). QA recorded in `qa.json` (-14.4 LUFS, 30 checks pass); `publish.json` written with synthetic-voice disclosure. Remaining human steps: phone check on two devices, manual upload, record URL in the workbook. Review lenses ran same-context both cycles.
+
+## Wave 0 POC 1: T005 radio on the tower (2026-12-06)
+Drafted to gate 1 from the author's RRU guide plus two external sources (CommScope blog, FOA page; both interested parties, flagged f1). New primitive `tower-feeder` (radio moves between cabinet and tower top; pulses dim along coax). 7 claims verified, voice 41 s, render 41.6 s clip in 148 s wall (3.6x). Review: no blockers or majors, four minors (same-context lenses). Next owner: author (gate 1).

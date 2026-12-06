@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T005",
+  "inputs_hash": "sha256:2f1c36baf013e6ccc09e3fc36bd228bd2f7f88ce94a5ee815908554321bd7d5e",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "7/7 excerpts verified (CommScope blog, FOA page, author RRU guide)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Both external sources are interested parties (a cable vendor blog and a fibre trade association); no 3GPP or neutral engineering reference supports the loss mechanism, and no dB figure for long coax runs is quoted.",
+          "fix": "Add a neutral source (standard, paper or operator guide) before publish if one is found; the video deliberately gives no numbers for coax loss.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The signal bar is a qualitative picture; it could be read as a measurement.",
+          "fix": "Subtitle already reads Illustrative, not to scale on the bar beats.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "High frequency and coax are not defined for a cold viewer.",
+          "fix": "Coax cable is labelled on screen; accepted for v1.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "Seven seconds of the same picture with fibre highlighted; only the pulses move.",
+          "fix": "Accepted; the fibre label and the thin-versus-thick contrast carry the beat.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Radio-at-the-tower is covered by vendor explainers; the originality here is the animated move of the radio and the dimming pulses. Author insight (a real site observation) would strengthen it and is optional.",
+          "fix": "Author may add an insight beat, for example what a technician sees when a jumper is damaged.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}
