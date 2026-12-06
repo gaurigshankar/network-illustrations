@@ -64,3 +64,25 @@ Verdict: **partially supported; needs rewording.** The data splits by role.
 3. Analyse 15–20 top Shorts in the niche for hook type, length, visual style (sample logged in `analytics/`).
 4. Locate the original Illusion of Novelty video; confirm attribution and steps.
 5. Then: backlog of ≥50 scored topics, hook/framework library, monetization phases.
+
+---
+
+# Round 2 — demand data and Shorts analysis (2026-12-05)
+
+**Headline: the available search tool cannot produce real demand numbers.** It returned no Google Trends values, no Shorts view counts and no Reddit threads. Everything below is directional (confidence C). The measurements the plan depends on must be collected by hand or with first-party tools; see `02-research-and-implementation-plan.md` §3.
+
+## Demand signals found
+
+| Signal | Finding | Conf. | Source |
+|---|---|---|---|
+| Learner pain: subnetting | Recurring struggles: powers of 2/binary, knowing what to calculate, host-vs-subnet counts, judging whether an address falls in a range, speed fading after the exam. Forum posts are mostly 2003–2018, not current Reddit. | C | [Skool CCNA group](https://www.skool.com/cisco-ccna-study-group-9934/mistake-i-see-students-make-with-subnetting), [Cisco community](https://community.cisco.com/t5/ipv6/subnetting-help/m-p/3732010) |
+| Interview demand | 2026 prep guides put troubleshooting, BGP and fundamentals first, then OSPF. Common prompts: BGP vs OSPF, OSPF adjacency not forming, BGP peering states, TCP three-way handshake and teardown, "user can't reach a website". "What happens when you type a URL" was **not** confirmed as a common networking-loop question. | C | [thisisanitsupportgroup](https://thisisanitsupportgroup.com/blog/network-engineer-interview-questions-guide-2026), [ophyai](https://ophyai.com/blog/interview-tips/networking-interview-questions) |
+| Existing short explainers | Fireship "Computer Networking in 100 Seconds" listed at ~373K views (aggregator, unverified). Confirms broad-intro networking can reach a general audience; says nothing about Shorts. | C | [listing](https://rosetta.to/u/fireship/computer-networking-in-100-seconds) |
+| Telecom/RAN supply | Found 3G4G (large, slide/lecture-style library), MathWorks "5G Explained" (deep PHY, not Shorts-friendly), Asia Open RAN Academy, TelecomHall. **No animated, Shorts-format telecom channel surfaced.** Search tool limits mean absence is not proof. | C | [3G4G on SlideShare](https://www.slideshare.net/slideshow/beginners-different-types-of-ran-architectures-distributed-centralized-cloud/249608150), [MathWorks](https://www.mathworks.com/videos/series/5g-explained.html), [TelecomHall](https://www.telecomhall.net/t/5g-explained-in-7-minutes-what-is-5g-how-5g-works-5g-the-next-gen-network/26989) |
+| General search climate | Google reported "How do I…" searches at an all-time high (+25% YoY) in 2025. Trends scores are relative (0–100), so niche terms need a head-to-head comparison. | B | [Year in Search 2025](https://blog.google/products/search/year-in-search-2025/) |
+
+## What this does and does not change
+- **Supports (weakly):** hooks built around *interview prompts*, *subnetting pain*, and *troubleshooting scenarios* match what learners and interview guides emphasise.
+- **Contradicts nothing yet**, but the "telecom visuals are an underserved niche" idea is still **an untested hypothesis**: absence in a limited search is weak evidence. It could equally mean low demand.
+- **Risk surfaced:** telecom content may have smaller demand than IP-networking content. Our assets favour telecom. Lead pillar must be decided with measured data (plan §3), not by assets alone.
+- **Not obtainable here:** Shorts hook-type/length/visual analysis of top videos. Needs manual sampling in the YouTube app (plan §3.3).
