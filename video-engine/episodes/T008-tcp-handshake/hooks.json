@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "topic_id": "T008",
-  "inputs_hash": "sha256:ff5f3a3fda22e986988db47c91b547463383dae9b7c8ca0442dc7e90163a891a",
+  "inputs_hash": "sha256:8cebc4031da9ad01814010e83736f9f34481121343568e01c1df0e99dfaf31de",
   "candidates": [
     {
       "id": "h1",
       "text": "Three messages before any data moves. Why three, and not two?",
       "framework": "Prediction & reveal",
-      "payoff_beat": "b06",
+      "payoff_beat": "b07",
       "supporting_claim_ids": [
         "c02"
       ],
@@ -24,7 +24,7 @@
       "id": "h2",
       "text": "Your browser sends three messages before it asks for anything. Why?",
       "framework": "Open loop",
-      "payoff_beat": "b06",
+      "payoff_beat": "b07",
       "supporting_claim_ids": [
         "c01"
       ],
@@ -41,7 +41,7 @@
       "id": "h3",
       "text": "The handshake is not just saying hello.",
       "framework": "Misconception buster",
-      "payoff_beat": "b06",
+      "payoff_beat": "b07",
       "supporting_claim_ids": [
         "c02"
       ],
@@ -58,7 +58,7 @@
       "id": "h4",
       "text": "Could a connection open with only two messages?",
       "framework": "Interview challenge",
-      "payoff_beat": "b06",
+      "payoff_beat": "b07",
       "supporting_claim_ids": [
         "c02"
       ],

@@ -4,10 +4,7 @@
   "slug": "tcp-handshake",
   "gates": {
     "script": {
-      "status": "approved",
-      "approved_hash": "sha256:01f422f1275fb04a6cbc0f753806e5b99d5dafbc33efcdcfd1d0f05baf530086",
-      "approved_at": "2026-12-06T07:51:33Z",
-      "by": "author"
+      "status": "pending"
     },
     "storyboard": {
       "status": "pending"

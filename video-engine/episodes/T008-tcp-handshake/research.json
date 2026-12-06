@@ -110,6 +110,42 @@
       },
       "verification": "excerpt_checked",
       "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "When an old duplicate SYN arrives, the receiving peer cannot tell it is old and responds normally.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5.1, Figure 8 text",
+        "excerpt": "TCP Peer B cannot tell that this is an old duplicate, so it responds normally",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The other peer detects the incorrect ACK field and returns a RST, and the receiving peer returns to LISTEN.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5.1, Figure 8 text",
+        "excerpt": "TCP Peer A detects that the ACK field is incorrect and returns a RST (reset) with its SEQ field selected to make the segment believable. TCP Peer B, on receiving the RST, returns to the LISTEN state.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
     }
   ],
   "misconceptions": [
