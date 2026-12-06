@@ -4,16 +4,10 @@
   "slug": "radio-status-lights",
   "gates": {
     "script": {
-      "status": "approved",
-      "approved_hash": "sha256:8a4ee71d1a6de101095e47ea35d0c264fe7c7ae8231b1c9b15f480df60cc3221",
-      "approved_at": "2026-12-06T18:47:44Z",
-      "by": "author"
+      "status": "pending"
     },
     "storyboard": {
-      "status": "approved",
-      "approved_hash": "sha256:63e3024d3ab315b7af9adcf77e99812014118e6ff2ef7b3f608b4fc1ad97420b",
-      "approved_at": "2026-12-06T18:51:23Z",
-      "by": "author"
+      "status": "pending"
     },
     "draft_render": {
       "status": "pending"

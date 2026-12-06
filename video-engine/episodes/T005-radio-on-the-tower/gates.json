@@ -4,25 +4,16 @@
   "slug": "radio-on-the-tower",
   "gates": {
     "script": {
-      "status": "approved",
-      "approved_hash": "sha256:deea9364c31eedf728429b044686d6d50875d4834c080fbd6a530ce32275c4bf",
-      "approved_at": "2026-12-06T18:04:18Z",
-      "by": "author"
+      "status": "pending"
     },
     "storyboard": {
-      "status": "approved",
-      "approved_hash": "sha256:2f1c36baf013e6ccc09e3fc36bd228bd2f7f88ce94a5ee815908554321bd7d5e",
-      "approved_at": "2026-12-06T18:32:05Z",
-      "by": "author"
+      "status": "pending"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "approved",
-      "approved_hash": "sha256:2f1c36baf013e6ccc09e3fc36bd228bd2f7f88ce94a5ee815908554321bd7d5e",
-      "approved_at": "2026-12-06T18:32:57Z",
-      "by": "author"
+      "status": "pending"
     }
   }
 }

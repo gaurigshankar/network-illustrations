@@ -12,3 +12,5 @@ spikes/p0-5/out/
 tools/voice/.venv/
 tools/voice/models/
 data/source-cache/
+.gstack/
+.context/

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T004",
-  "inputs_hash": "sha256:63e3024d3ab315b7af9adcf77e99812014118e6ff2ef7b3f608b4fc1ad97420b",
+  "inputs_hash": "sha256:d12c7a3340430d6e0c30095bb4c95d7e77ae644064f2ef62852424e1b8c007b3",
   "titles": [
     "What do the lights on a radio unit really mean?",
     "Steady green, blinking green, red: radio unit status lights",
@@ -29,7 +29,7 @@
     "T005",
     "T013"
   ],
-  "cover_file": "renders/T004-radio-status-lights/20261206T184201Z-f8598a/cover.png",
+  "cover_file": "renders/T004-radio-status-lights/20261206T201147Z-d0fd79/cover.png",
   "disclosures": {
     "synthetic_voice": true,
     "altered_content_label": true

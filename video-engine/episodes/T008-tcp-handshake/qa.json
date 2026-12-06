@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T008",
-  "inputs_hash": "sha256:de1cdee760f3a5a041736729d07ef7c3cf73795a68dbfe85ac4a77776c0ee003",
+  "inputs_hash": "sha256:805bf8ebbc6287409573caa0d7d3020f4fb1220fa3b1aa0b32b56c8c310295a4",
   "checks": [
     {
       "name": "npm run check (28 checks)",
@@ -20,12 +20,12 @@
     {
       "name": "format",
       "result": "pass",
-      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 45.9 s"
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:45.47"
     },
     {
       "name": "caption_coverage",
       "result": "pass",
-      "detail": "31 caption cues; word timings 7/90 interpolated (<15%)"
+      "detail": "31 caption cues; word timings 8/126 interpolated"
     },
     {
       "name": "safe_zones",
@@ -56,8 +56,8 @@
   "human_review": {
     "technical_accuracy": "pending",
     "final_approval": "pending",
-    "phone_check": "pass",
-    "reviewer_notes": "Author approved script, storyboard and final video (gates 1, 2, 4). Phone check: author watched on one phone via the Claude mobile app preview and said all looks perfect. Not yet checked as an unlisted YouTube upload on two devices; technical_accuracy sign-off still pending."
+    "phone_check": "pending",
+    "reviewer_notes": "Re-rendered after the external panel review fixes (docs/13-panel-review-triage.md); all author approvals reset. Phone check and technical accuracy sign-off pending."
   },
   "escapes": []
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T005",
-  "inputs_hash": "sha256:2f1c36baf013e6ccc09e3fc36bd228bd2f7f88ce94a5ee815908554321bd7d5e",
+  "inputs_hash": "sha256:22f977645544abbf5284ab9f6b01a3a3164db3331cb849d5a2e873ae361f3776",
   "checks": [
     {
       "name": "npm run check (28 checks)",
@@ -20,12 +20,12 @@
     {
       "name": "format",
       "result": "pass",
-      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 41.1 s"
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:41.66"
     },
     {
       "name": "caption_coverage",
       "result": "pass",
-      "detail": "30 caption cues; word timings 3/124 interpolated (<15%)"
+      "detail": "30 caption cues; word timings 2/125 interpolated"
     },
     {
       "name": "safe_zones",
@@ -57,7 +57,7 @@
     "technical_accuracy": "pending",
     "final_approval": "pending",
     "phone_check": "pending",
-    "reviewer_notes": "Author approved script and storyboard (gates 1, 2). Phone check and technical accuracy sign-off pending."
+    "reviewer_notes": "Re-rendered after the external panel review fixes (docs/13-panel-review-triage.md); all author approvals reset. Phone check and technical accuracy sign-off pending."
   },
   "escapes": []
 }

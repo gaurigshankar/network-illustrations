@@ -24,7 +24,7 @@
     {
       "id": "b03",
       "role": "explanation",
-      "narration": "First, the client sends a SYN, announcing the sequence numbers it will start from.",
+      "narration": "First, the client sends a SYN, saying which sequence number it will start from.",
       "claim_ids": [
         "c03"
       ]

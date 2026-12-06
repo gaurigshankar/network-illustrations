@@ -39,3 +39,6 @@ T005 completed (gates 1, 2, 4 approved by the author); QA and publish package re
 
 ## Wave 0 POC 2: T004 radio status lights (2026-12-06)
 Chosen instead of T017: T017 is marked author_insight required and overlaps T001's LVD beat. T004 is grounded in the author's RRU guide only (9 claims; vendor semantics hedged with "usually"). New primitive `led-panel`. Voice 45 s; render 45 s clip in ~150 s wall. Review: one major (RF light unexplained) fixed, four minors open. Next owner: author (gate 1; confirm the insight).
+
+## External panel review applied (2026-12-06)
+A Codex consult (docs/12, triage in docs/13) led to three accuracy-wording script revisions (T008 b03, T005 b06, T004 b02). Scripts changed, so all three episodes were re-voiced, re-rendered and their script, storyboard and final-video gates reset to pending for re-approval. Structural suggestions (hooks, 25-35 s cuts, text layers, sound, grammar variety) are held for the author.

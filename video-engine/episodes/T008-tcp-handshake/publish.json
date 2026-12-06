@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T008",
-  "inputs_hash": "sha256:de1cdee760f3a5a041736729d07ef7c3cf73795a68dbfe85ac4a77776c0ee003",
+  "inputs_hash": "sha256:805bf8ebbc6287409573caa0d7d3020f4fb1220fa3b1aa0b32b56c8c310295a4",
   "titles": [
     "Why does TCP need three messages, not two?",
     "The TCP three-way handshake in 45 seconds",
@@ -28,7 +28,7 @@
     "T009",
     "T010"
   ],
-  "cover_file": "renders/T008-tcp-handshake/20261206T160420Z-be4c60/cover.png",
+  "cover_file": "renders/T008-tcp-handshake/20261206T200537Z-df832c/cover.png",
   "disclosures": {
     "synthetic_voice": true,
     "altered_content_label": true
