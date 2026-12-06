@@ -1,0 +1,8 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"qa","type":"object",
+ "required":["schema_version","topic_id","checks","human_review"],
+ "properties":{"schema_version":{"const":1},"topic_id":{"type":"string"},
+  "checks":{"type":"array","items":{"type":"object","required":["name","result"],
+   "properties":{"name":{"type":"string"},"result":{"enum":["pass","fail","skipped"]},"detail":{"type":"string"}}}},
+  "human_review":{"type":"object","required":["technical_accuracy","final_approval"],
+   "properties":{"technical_accuracy":{"enum":["pending","approved","changes_requested"]},
+    "final_approval":{"enum":["pending","approved","changes_requested"]},"reviewer_notes":{"type":"string"}}}}}

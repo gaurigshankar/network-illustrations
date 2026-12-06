@@ -1,0 +1,8 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"publish","type":"object",
+ "required":["schema_version","topic_id","titles","descriptions","hashtags","references"],
+ "properties":{"schema_version":{"const":1},"topic_id":{"type":"string"},
+  "titles":{"type":"array","minItems":3,"items":{"type":"string","maxLength":100}},
+  "descriptions":{"type":"object","properties":{"youtube":{"type":"string"},"instagram":{"type":"string"},"tiktok":{"type":"string"}}},
+  "hashtags":{"type":"array","items":{"type":"string"}},"pinned_comment":{"type":"string"},
+  "engagement_question":{"type":"string"},"references":{"type":"array","items":{"type":"string"}},
+  "related_topic_ids":{"type":"array","items":{"type":"string"}}}}

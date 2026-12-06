@@ -1,0 +1,13 @@
+{
+  "name": "video-engine",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Spreadsheet-driven short-form video pipeline for networking explainers",
+  "scripts": {
+    "workbook:build": "node tools/build-workbook.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
