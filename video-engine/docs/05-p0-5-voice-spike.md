@@ -17,12 +17,15 @@ Pipeline (`voice.py`, `finish.py`): per-beat TTS cached by content hash -> faste
 | Loudness | -22.3 LUFS raw -> **-14.5 LUFS**, true peak -1.47 dB |
 | Jargon | Respelling lexicon (`lexicon.json`) works: "E node B", "G node B", "S one U" heard correctly by ASR. `CPRI` came back as "CPRE" and "see pree" needs a listener check |
 | Captions | Fixed: libass defaults to a 384x288 canvas, so style numbers were wrong; explicit ASS PlayRes solved it |
-| Listeners | **0 of the required 3. Not done; author must listen to `spikes/p0-5/out/v3/sample.mp4`** |
+| Listeners | **1 of the required 3**: the author listened to `spikes/p0-5/out/v3/sample.mp4` and judged the voice good. Two more listeners still needed |
 
 Caveat: ASR alignment is only as good as `tiny.en`; this is an approximation, not true forced alignment, and the 5 interpolated words are where it matters.
 
-## Candidate 2: "verba-tts indic-zero" (suggested by the author)
-**Could not find it.** Two web searches found nothing under "verba-tts" or "indic-zero". I will not guess at its licence, size or quality. Need from the author: the Hugging Face/GitHub link or exact model ID.
+## Candidate 2: Verba-TTS-Indic-Zero (suggested by the author)
+Source: project page https://suryatk.in/work/verba-tts (the URL the author gave, `/verba-tts`, is only a demo page with no details). Evidence grade B: read via a fetch agent's summary, not first-hand.
+- Stated: 1.8 M parameters, 7.6 MB weights; 12 languages (English, Hindi, Kannada, Tamil, Telugu, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Odia, Assamese); 24 preset voices (one female, one male per language); 16 kHz audio; adjustable speed; runs on CPU. Page itself calls it "a research model, so voices can sound robotic". Larger "Mini" and "Pro" variants are announced as coming soon.
+- **Not stated: licence, commercial/monetised use, download location (no Hugging Face/GitHub repo linked), word timestamps, CPU speed, quality metrics.** Cannot be adopted for the channel until the author of the model confirms a licence permitting monetised use. Contact route: https://suryatk.in/contact.
+- 16 kHz is below the 24 kHz of Kokoro; expect a lower quality ceiling. Not tested because the weights are not obtainable from the page.
 
 Verifiable Indic-capable alternatives that surfaced (not yet tested, claims from search snippets, grade C):
 - DhVaani-0.5 (ARTPARK-IISc): zero-shot, 27 Indian languages, ~123M params (ZipVoice base), CPU-runnable per its quick-start; gated download.
