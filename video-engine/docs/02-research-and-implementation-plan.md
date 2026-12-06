@@ -1,14 +1,21 @@
-# Plan — research completion and implementation (v0.2)
+# Plan — research completion and implementation (v0.3)
 
-Status: **REVISED AFTER ARCHITECT REVIEW. Nothing in this plan has been implemented.** v0.1 was reviewed on PR #2 (comment by an outside Opus reviewer, 2026-12-05). Changes are listed in the review log (§9); items marked ❓ need a decision from the author or architect, and ⚠ marks claims that came from the reviewer's general knowledge and still need verification.
+Status: **REVISED AFTER ARCHITECT REVIEW AND AUTHOR DECISIONS. Nothing in this plan has been implemented.** v0.1 was reviewed on PR #2 (outside Opus reviewer, 2026-12-05); v0.3 adds the author's decisions (§7) and a storyboard-first, multi-lens review stage (§5.5). Changes are listed in the review log (§9); items marked ❓ need a decision, and ⚠ marks claims from the reviewer's general knowledge that still need verification.
+
+## Author decisions (2026-12-05, recorded)
+1. **LLM stages run interactively in Claude Code, not via the API.** No API spend; stages are triggered by the author in-session, not by an unattended scheduler.
+2. **Author will not narrate (voice or face).** Narration is local TTS; no human on camera.
+3. **A new YouTube channel must be created** (does not exist yet).
+4. **Use the recommended portfolio split** (50% lead pillar / 30% bridge / 20% exploration).
+5. **Every video gets a storyboard first, reviewed through several lenses, before any video creation starts** (§5.5).
 
 ## 0. Review asks (revised)
 1. **Render approach:** run a spike comparing three options on one scene — (a) virtual-clock capture of a lightly adapted page, (b) hand-ported `seek(t)` module, (c) Remotion — and pick on measured porting hours, not preference. (was: two-way choice)
 2. **Lead-pillar rule:** accept the scored-portfolio rule in §4.4 in place of "demand first".
 3. **Monetization framing:** Shorts is an audience funnel; revenue planning waits on §4.1 (author's Studio check). Do not decide this ask before then.
-4. **Template risk:** accept the strengthened mitigations in §6, including author voice as the preferred narration.
-5. **Human gates:** spreadsheet cells plus content-hash binding (§5.3).
-6. **LLM execution model and budget ceiling** (new): see §7 Q1–Q2.
+4. **Template risk:** accept the revised mitigations in §6. Because the author will not narrate, the strongest mitigation the reviewer named is unavailable; §6 replaces it with other differentiators and flags the residual risk honestly.
+5. **Human gates:** spreadsheet cells plus content-hash binding (§5.3), now with a storyboard gate.
+6. **Storyboard review stage** (new): approve the lens set, severity rules and round cap in §5.5.
 
 ## 1. What is known / unknown (revised)
 
@@ -35,7 +42,7 @@ v0.1 ran research first and render later. **Revised: P0 spikes run in parallel w
 ## 4. Remaining research — method and exit criteria
 
 ### 4.1 Policy verification (author, ~1 h)
-- Studio → Earn: record exactly what eligibility this account shows. ❓ Reviewer's understanding (⚠ unverified) is that "10M Shorts views in 90 days" has been a YPP *eligibility path* alongside 1,000 subscribers, so the Feb 1, 2027 line may be a revenue rule, an eligibility rule, or both. Resolve before Review Ask 3.
+- **The channel does not exist yet**, so there is no Studio view of this account. Create it first (P0-6), then record what Studio → Earn shows for a zero-subscriber channel. Until then the Shorts thresholds below are read from public pages only. ❓ Reviewer's understanding (⚠ unverified) is that "10M Shorts views in 90 days" has been a YPP *eligibility path* alongside 1,000 subscribers, so the Feb 1, 2027 line may be a revenue rule, an eligibility rule, or both. Resolve before Review Ask 3.
 - Read: synthetic/altered-content disclosure page; the general YPP eligibility page; TikTok Creator Rewards length/eligibility rules; Meta Reels payout availability by region.
 - **Exit:** `video-engine/docs/policy-checklist.md` (explicit path; repo-root `docs/` is the published explainer site) with URLs, dates, and rules the QA stage must enforce.
 
@@ -56,7 +63,7 @@ v0.1 ran research first and render later. **Revised: P0 spikes run in parallel w
 ### 4.4 Lead-pillar rule (replaces demand-first ordering)
 Score each candidate pillar: **demand × (1 − saturation) × fit**, each 1–5 normalised, where *fit* = author expertise + asset reuse. Rationale: strict demand-first always favours saturated generic IP topics and ignores author credibility, which also supports the policy's "original insight" requirement.
 
-First 12 videos run as a **portfolio**: ~50% lead pillar, ~30% bridge pillar (e.g. "how your phone actually gets data", joining RAN assets to a mass-audience question), ~20% exploration. Own results decide by week 8 (§4.7). ❓ Architect to confirm split.
+First 12 videos run as a **portfolio**: ~50% lead pillar, ~30% bridge pillar (e.g. "how your phone actually gets data", joining RAN assets to a mass-audience question), ~20% exploration. Own results decide by week 8 (§4.7). **Author adopted this split (2026-12-05).** In 12 videos that is ~6 / ~4 / ~2. The lead pillar itself is still chosen by the score above.
 
 ### 4.5 Strategy documents (writing only)
 Retained from v0.1: personas, prioritization, framework library, pillars/series, monetization phases, experimentation plan. **Added** (brief §11 items the review found missing):
@@ -92,21 +99,65 @@ Add or change: `inputs_hash` on every file; beat-ID based storyboard (scenes ref
 ### 5.3 Human gates
 Approval stored once, bound to a content hash: `approved_hash` per gate, reset automatically when the script/video hash changes. Self-approval of the POCs is not a success metric; see P7.
 
+**Gates, in order (revised):** (1) script approved → (2) **storyboard approved after lens review (§5.5)** → (3) animatic approved → (4) final video approved. Render of the full video does not start before gate 3. Workbook gains a `Storyboard approval status` column alongside script and video approval.
+
+### 5.5 Storyboard-first production with multi-lens review (new)
+
+**Why:** a storyboard is the cheapest place to catch a wrong diagram, a hook that is not paid off, or an unreadable layout. Fixing these after rendering wastes the most expensive step (porting scenes, TTS, frame capture).
+
+**Pipeline order per video (revised):**
+`research → hook → script (gate 1) → storyboard draft → lens review → revise → [loop ≤2 rounds] → storyboard approved (gate 2) → animatic → animatic approved (gate 3) → full render → QA → final approval (gate 4) → publish package`
+
+**Storyboard contents** (extends brief Stage 5): per scene — beat ID, narration, duration estimate, on-screen text, visual elements, animation, transition, viewport movement, sfx, caption timing, scene module (or `missing_module` spec), and the **claim IDs each scene depends on**. Reviewers see the storyboard plus script plus `research.json`.
+
+**Review lenses.** Each lens has a fixed checklist and returns findings with a severity. Lenses run as separate, fresh-context review passes in Claude Code (e.g. one subagent per lens, started by the author in-session), so one reviewer's framing does not bias another. This is interactive, not API-automated.
+
+| # | Lens | What it asks | Typical blockers |
+|---|---|---|---|
+| 1 | **Technical accuracy** | Is every statement and every diagram element correct vs sources (RFC/3GPP/vendor)? Are numbers, names, directions of flow right? Does each scene cite claim IDs? | Wrong protocol step, unsourced number, simplification that becomes false |
+| 2 | **Pedagogy / learning outcome** | One learning outcome? Terms introduced progressively? Does the visual teach rather than decorate? Is a beginner not lost, an expert not insulted? | Two ideas in one video, jargon before definition |
+| 3 | **Hook and retention** | Is the first 3 s clear and relevant? Are there open loops and pattern interrupts at sensible points? Is the pacing right, with no dead scene longer than a few seconds? | Slow start, no payoff before the end |
+| 4 | **Honesty and payoff** | Does the video deliver exactly what the hook promises? No fake urgency, exaggeration or overclaim? | Hook not delivered, misleading framing |
+| 5 | **Mobile visual legibility** | Safe zones, text size, contrast, density at 9:16 on a small screen; no element hidden under platform UI | Text under the caption/UI zone, labels too small |
+| 6 | **Audio / narration** | Does the script read naturally aloud? Sentence length, jargon pronunciation (lexicon entries), numbers and acronyms spelled for TTS? | Tongue-twisting acronyms, unpronounceable strings |
+| 7 | **Originality and platform policy** | Does this scene sequence look templated or repeated from earlier videos? Is there original insight and a clear narrative arc? Any copyrighted figures or music? | Same structure as the last 3 videos, reused vendor diagram |
+| 8 | **Production feasibility** | Do the scene modules exist? Estimated porting hours, render time, risky animations? | Needs a module that doesn't exist, effort over budget |
+| 9 | **Accessibility** (advisory) | Captions complete, colour not the only signal, no flashing | Colour-only distinction |
+
+**Severity and rules**
+- `blocker`: must be fixed; storyboard cannot be approved while any blocker is open.
+- `major`: fix or record a justified waiver.
+- `minor`/`nit`: advisory.
+- Round cap: **two automated revise-and-re-review rounds**, then the author decides. This prevents endless loops and spend.
+- Lenses 1 and 4 are always run; the others scale with risk (a telecom-failure story needs 1,2,3,4,5,7; a quick re-cut may skip some). The runner records which lenses were skipped and why.
+- A reviewer may not approve; only the author sets the gate. Reviewer output is evidence, not a decision.
+- Cross-video check (lens 7) compares against the previous N storyboards so repetition is visible.
+
+**Output:** `episodes/<id>-<slug>/storyboard-review.json` (schema to add in P1-6): lens, findings[] (scene/beat ID, severity, issue, suggested fix, claim IDs), disposition per finding (fixed / waived with reason / open), round number, hash of the reviewed storyboard. Gate 2 stores `approved_hash` = hash of the reviewed storyboard; any later edit invalidates it.
+
+**Animatic (cheap preview, new):** after gate 2, build a low-fidelity animatic: one still frame per scene (rendered from the scene module at a representative `t`), draft TTS audio per beat, burned captions, assembled to the real timeline. Purpose: catch timing, caption and pacing problems before spending full render time. Author watches on a phone. Gate 3 approves it.
+
+**Learning loop:** review findings are tagged and counted per lens. Recurring blocker types update the storyboard prompt (`prompts/04-storyboard.md`) and the lens checklists; this feeds the brief's §9 feedback loop with data from before publication, not only after.
+
+**Cost and interactivity (decision 1):** all review passes run inside the author's Claude Code session, so they use session usage, not API billing. To keep that bounded: review all selected lenses in one batch per round, cap at two rounds, and skip optional lenses for low-risk videos. If session usage becomes the constraint, merge lenses 2+3 and 5+9 first. ❓ Author to say how many videos per week this must sustain.
+
+**Risks of this stage:** reviewers are the same model family as the author and share blind spots, especially for technical accuracy. Lens 1 therefore requires source quotes (not just claim IDs), and the **human technical gate stays**. The lens set is a hypothesis; revisit after the first 10 videos by checking which lenses caught real defects and which found nothing.
+
 ### 5.4 Render and audio design
 - Determinism claim narrowed: **same-machine** hash match with pinned Chromium, vendored fonts (`document.fonts.ready`) and vendored D3; cross-machine uses SSIM ≥ 0.99.
 - Audio: synthesise TTS **per beat**, measure each, compute the timeline, captions from word timings (engine output or forced alignment, fit unchecked); mix bed/ducking; loudness target ≈ −14 LUFS via `loudnorm`.
 - ffmpeg: use a static build or `ffmpeg-static` (no sudo); Playwright `--with-deps` may still need system libraries.
-- TTS: license check per voice engine and model ⚠ (Piper licence, Kokoro runtime language); jargon pronunciation lexicon; **author voice is a first-class candidate** (≈10 min per video, addresses quality, jargon and policy risk together).
+- TTS: **author will not narrate (decision 2), so local TTS is the plan.** License check per voice engine and model ⚠ (Piper licence, Kokoro runtime language); jargon pronunciation lexicon; the voice spike picks the best-sounding licensed local voice. Quality on jargon (eNodeB, gNB, CPRI, S1-U) is a go/no-go criterion; if no voice passes, the fallback is a paid TTS (needs author approval as a recurring cost) or captions-only with music.
 
 ## 6. Risks (revised)
 
 | Risk | Likelihood / impact | Mitigation |
 |---|---|---|
 | **Scene porting effort exceeds budget** (new) | High / High | P0-1 spike with recorded hours; keep approach only if a scene ports in <2 days, else reconsider Remotion |
-| Inauthentic-content demonetization | Medium / High | In order of strength: author voice and real field artefacts (photos, equipment, failure stories); structure varied by framework; low cadence (≤3/week); no AI persona; keep human review log |
+| Inauthentic-content demonetization (**raised: author voice/face unavailable**) | Medium–High / High | The reviewer's strongest mitigation is off the table, so lean on the rest: original per-video insight (specific misconception, failure case, interview trap) not generic definitions; sourced claims shown on screen; original diagrams made for the channel, not stock; structure varied by framework and checked in lens 7; low cadence (≤3/week) so each video is reviewed; no AI persona or fake expert; documented human review log; consistent named channel identity (brand, not persona). Residual risk remains and will be tested early with the first 10 videos |
 | Shorts revenue threshold or tiny RPM | Medium / High | Shorts as funnel; companion long-form, premium explainers, interview-prep material |
 | Telecom demand too small | Unknown / High | Portfolio (§4.4) with bridge and IP-networking videos |
-| TTS robotic or mispronounces jargon | Medium / Medium | Jargon test, lexicon, author voice fallback |
+| TTS robotic or mispronounces jargon | Medium / Medium | Jargon test, lexicon, licensed local voice; paid TTS fallback needs author approval |
 | Invented or unverifiable citations (new) | Medium / High | Citation checker: URL resolves and quote matches |
 | Author is single point of failure at both gates (new) | High / Medium | Hash-bound approvals; external SME for IP/cloud topics ❓ |
 | Copyright on reproduced 3GPP/vendor figures (new) | Low–Medium / Medium | Redraw originals; cite, don't copy |
@@ -116,17 +167,20 @@ Approval stored once, bound to a content hash: `approved_hash` per gate, reset a
 | Cost creep incl. LLM API spend (was "low") | Medium / Medium | Cost model (§4.5); decide execution mode (§7 Q1) |
 
 ## 7. Open questions
-1. ❓ **How are LLM stages executed?** Interactive Claude Code (no extra money, not automated) vs API (automated, recurring cost). Conflicts with "local/free only" if API.
-2. ❓ Budget ceiling per video / per month?
-3. ❓ **Will the author narrate?** (Recommended.)
-4. ❓ Author hours per week; does the YouTube channel already exist?
-5. ❓ Studio eligibility shown for the account (§4.1).
+1. ✅ **LLM execution: interactive Claude Code, not API** (decided 2026-12-05).
+2. ❓ Budget ceiling per video / per month for any non-LLM cost (paid TTS fallback, stock audio)?
+3. ✅ **Author will not narrate** (voice or face); TTS plan (decided).
+4. ❓ Author hours per week? ✅ Channel does not exist; **must be created** (P0-6).
+5. ❓ Studio eligibility: can only be read after the channel exists (§4.1).
+5a. ❓ Videos per week the review stage must sustain (affects session-usage budget in §5.5).
+5b. ❓ Channel name, niche positioning statement and brand identity (needed before P0-6).
 6. ❓ Cadence for the first 8 weeks (≤3/week suggested, agreed by reviewer, unvalidated).
 7. ❓ Instagram/TikTok: **YouTube-only for the first 10 videos**, cross-post later (reviewer recommendation; accepted unless author objects). Note TikTok Creator Rewards may require >1 min ⚠, conflicting with the 60 s cap.
 8. ❓ Is long-form in scope? Reviewer suggests 5 Shorts → one ~8-minute compilation as the likely revenue path.
 9. ❓ Technical reviewer: author for RAN; external SME for IP/cloud?
 10. ❓ Languages: English only?
-11. ❓ Accept the portfolio split in §4.4?
+11. ✅ Portfolio split 50/30/20 adopted (decided).
+12. ❓ Approve the lens set, severity rules and two-round cap in §5.5?
 
 ## 8. Implementation plan (not started)
 
@@ -135,14 +189,17 @@ Approval stored once, bound to a content hash: `approved_hash` per gate, reset a
 |---|---|---|---|
 | P0-1 | Render spike on `cabinet-interior` (portrait layout): virtual clock vs hand-ported `seek(t)` vs Remotion, vendored fonts + D3 | 2–3 d | Porting hours recorded; 30 fps 1080×1920 mp4; same-machine hash match |
 | P0-2 | Author policy check and checklist (§4.1) | 1 h | `policy-checklist.md` |
-| P0-3 | Decide LLM execution model and cost ceiling | 1 h | §7 Q1–Q2 answered |
+| P0-3 | ~~Decide LLM execution model~~ **Resolved: interactive Claude Code.** Remaining: non-LLM cost ceiling (§7 Q2) | 0.5 h | Q2 answered |
 | P0-4 | Workbook fix (§5.1) | 0.5 d | IDs stable under sort/delete; runner reads plain values |
-| P0-5 | Voice spike: ≥2 local engines + author voice, jargon lexicon test, licence check | 1 d | Voice chosen; ❓ more than one listener |
+| P0-5 | Voice spike: ≥2 local TTS engines (no author voice), jargon lexicon test, licence check | 1 d | Voice chosen or fallback decided; ❓ more than one listener |
+| P0-6 | **Create the YouTube channel** (name, handle, description, branding, positioning statement; new Google/brand account) and record Studio eligibility view | 0.5 d author | Channel exists; `policy-checklist.md` updated with Studio facts |
 
 **P1**
 | # | Item | Effort |
 |---|---|---|
-| P1-6 | Schema revision + ajv + fixtures (§5.2) | 1–2 d |
+| P1-6 | Schema revision + ajv + fixtures (§5.2), **plus `storyboard-review.json` schema and gate/approved_hash fields (§5.5)** | 2 d |
+| P1-6a | **Storyboard review kit:** lens checklists and prompt templates (one per lens), consolidation step, severity/round rules, cross-video repetition check, animatic spec | 2 d |
+| P1-6b | Animatic builder (stills + draft TTS + captions on real timeline) — depends on P0-1, P0-5 | 1–2 d |
 | P1-7 | Per-beat TTS → timeline → captions → loudnorm mux | 2–3 d |
 | P1-8 | Slimmed demand pass and Shorts sample (§4.2, 4.3) | ~6 h author |
 | P1-9 | Portfolio rule adopted (§4.4) | 1 h |
@@ -157,7 +214,7 @@ Approval stored once, bound to a content hash: `approved_hash` per gate, reset a
 | P2-14 | Long-form compilation path + monetization doc | 1 d |
 | P2-15 | Grow the component kit as patterns repeat | ongoing |
 
-**MVP path (brief §14):** P0-1, P0-3, P0-4, P0-5, then P1-6/7 minimal, one manual episode, then the §4.7 test batch. Full automation (P1-11, P2) follows evidence. **Revised Phase-7 success criterion:** episode *published* and 7-day metrics recorded, not author approval.
+**MVP path (brief §14):** P0-1, P0-4, P0-5, P0-6, then P1-6/6a/7 minimal, one manual episode run through the full storyboard-review loop (§5.5), then the §4.7 test batch. (P0-3 is resolved: interactive Claude Code.) The storyboard review applies to every video from the first; the lens set shrinks or grows from evidence after 10 videos. Full automation (P1-11, P2) follows evidence. **Revised Phase-7 success criterion:** episode *published* and 7-day metrics recorded, not author approval.
 
 ## 9. Review log
 
@@ -185,5 +242,14 @@ Approval stored once, bound to a content hash: `approved_hash` per gate, reset a
 | Reviewer claims on Remotion/Piper/Playwright/TikTok/RPM | **Not adopted as fact**; each tagged ⚠ for verification | §5.4, §7 |
 | Fix architecture doc isometric-file note | **Accepted**; corrected in `00-architecture.md` | — |
 | Order: spike alongside research | **Accepted** | §3 |
+
+### 2026-12-05 — author decisions
+| Decision | Effect on plan |
+|---|---|
+| LLM stages run in interactive Claude Code, no API | P0-3 resolved; automation is author-triggered; review lenses run as in-session passes with batching and a round cap (§5.5); cost model uses session usage, not API billing |
+| Author will not narrate (voice or face) | TTS-only; author-voice mitigation removed; §6 policy risk raised and re-mitigated; voice spike excludes author voice; TTS jargon quality is go/no-go |
+| Create a new YouTube channel | New P0-6; Studio eligibility check deferred until channel exists; open questions 5b added |
+| Use the recommended portfolio split | 50/30/20 adopted (§4.4) |
+| Storyboard first, multi-lens review before video creation; improvise | New §5.5: nine lenses, severity rules, two-round cap, hash-bound gate, **animatic** gate before full render, review findings fed back into prompts; new P1-6a/6b; gates now four (§5.3) |
 
 **Not changed:** the Node/Playwright/ffmpeg baseline stays the working assumption until P0-1 reports; YouTube Shorts remains the primary platform.
