@@ -10,6 +10,7 @@ const CHAIN = [['hooks', 'research'], ['script', 'hooks'], ['storyboard', 'scrip
 export function runChecks(a, ctx = {}) {
   const out = []; const add = (name, errs, okDetail = '') => out.push({ name, result: errs.length ? 'fail' : 'pass', detail: errs.length ? errs.join('; ') : okDetail });
   for (const f of FILES) if (a[f]) { const r = validate(f, a[f]); add(`schema:${f}`, r.errors); }
+  if (out.some((c) => c.result === 'fail')) { out.push({ name: 'cross_checks', result: 'skipped', detail: 'skipped: fix schema errors first' }); return out; }
   const { research, hooks, script, storyboard, words, gates } = a;
 
   // hash chain: downstream inputs_hash must equal hash of the upstream artifact

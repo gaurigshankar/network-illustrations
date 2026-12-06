@@ -1,1 +1,14 @@
-{ "eNodeB": "E node B", "gNB": "G node B", "CPRI": "see pree", "S1-U": "S one U", "LTE": "L T E", "5G": "five G", "RRU": "R R U", "BBU": "B B U" }
+{
+ "eNodeB": "E node B",
+ "gNB": "G node B",
+ "CPRI": "see pree",
+ "S1-U": "S one U",
+ "LTE": "L T E",
+ "5G": "five G",
+ "RRU": "R R U",
+ "BBU": "B B U",
+ "AC": "A C",
+ "DC": "D C",
+ "LVD": "L V D",
+ "NOC": "N O C"
+}

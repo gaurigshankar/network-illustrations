@@ -250,7 +250,7 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 | P1-11 | Orchestrator command per episode | 1–2 d |
 | P1-12 | Slimmed demand pass and Shorts sample | ~6–10 h author |
 | P1-13 | Strategy docs, ≥50-topic backlog, hook/framework library, experimentation plan | 3–4 d |
-| P1-14 | **Wave 0:** golden-path episode, then 3 POCs from existing assets, then 1 greenfield IP episode | 2–4 w after GP |
+| P1-14 | **GP drafted 2026-12-06, waiting at gate 1 (author insight + approval): `docs/08-golden-path-log.md`.** **Wave 0:** golden-path episode, then 3 POCs from existing assets, then 1 greenfield IP episode | 2–4 w after GP |
 | P1-15 | Phase B review expansion decisions from the escapes log (§5.5) | as needed |
 
 **P2:** long-form path and monetization doc after audience response (decision 10); different-family model on the accuracy review; grow the kit as patterns repeat; seeded-defect testing if needed.

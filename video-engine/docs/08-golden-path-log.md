@@ -1,0 +1,27 @@
+# Golden path T001 "When mains power fails at a cell site" (2026-12-06)
+
+Status: **stopped at gate 1 (script) awaiting the author.** Everything the system may do alone is done; nothing was approved or published.
+
+## Done (drafts, validated)
+`episodes/T001-mains-failure/`: `research.json` (6 claims), `hooks.json` (5 candidates, h1 selected), `script.json` (6 beats, ~45 s), `storyboard.json` (6 beats, 2 reusable primitives), `words.json` (real TTS timings), `gates.json` (all pending). `npm run check -- episodes/T001-mains-failure`: 22 pass, 1 fail by design.
+
+## What the author must do
+1. **Author insight (required for T001):** write 1-3 sentences from field experience (e.g. what a technician actually checks first, or a failure you saw) in `script.json -> author_insight {text, beat_id}`; the `author_insight_present` check fails until then. I cannot invent it.
+2. **Accuracy of sources.** All six claims are sourced from the author's own explainer (`docs/cabinet-interior.html`, excerpts verified present, file hash recorded). That page says its figures are representative, so the script avoids numbers. Before publishing, consider adding an external citation (an ETSI/Telcordia power-system standard or a vendor manual) for the "rectifiers / battery / LVD" behaviour; I did not fetch one.
+3. **Gate 1:** set `gates.json -> gates.script` to approved with the hash of `script.json` (`node -e` helper or ask me to record it once you say "approved").
+
+## Measurements for P0-7b (unmeasured items marked)
+| Stage | Measured |
+|---|---|
+| Voice (6 beats, 40 s audio), from scratch | 53 s wall |
+| Full render, 40.5 s clip, 1080x1920 30 fps | 140 s wall (3.5x clip) |
+| Machine time for a first pass | ~3.3 min |
+| Claude session usage, this episode's drafting | **not measured** (no usage counter available to me) |
+| Author minutes | **not measured**; to be recorded in `run-meta.author_minutes` |
+| New primitives built for this episode | 2 (`powerflow-dc`, `state-timeline`) plus the `hop-path` already existing; effort not timed |
+
+## Known weaknesses of the draft video (for the review lenses)
+- Visual is clean but sparse (diagram only, no equipment photo; `docs` explainer has richer art to port).
+- No music or sfx; hard cuts between beats; no cover polish.
+- Fonts are system DejaVu Sans (not vendored) and the render is only reproducible on this machine until fonts are vendored.
+- Draft renders predate the powerflow link fix; re-render after gate 1.

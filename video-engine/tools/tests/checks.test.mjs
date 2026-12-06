@@ -17,7 +17,7 @@ test('explanation beat without claims', () => { const a = base(); a.script.beats
 test('unhedged hypothesis', () => { const a = base(); a.research.claims[0].kind = 'hypothesis'; assert.ok(failing(a).includes('hypothesis_claims_not_stated_as_fact')); });
 test('unverified fact', () => { const a = base(); a.research.claims[0].verification = 'unverified'; assert.ok(failing(a).includes('claims_have_sources')); });
 test('over 60 s estimate', () => { const a = base(); a.script.beats[1].narration = 'word '.repeat(170); assert.ok(failing(a).includes('estimated_duration_le_60s')); });
-test('storyboard beat missing / extra', () => { const a = base(); a.storyboard.beats.pop(); assert.ok(failing(a).includes('beat_ids_script_storyboard')); });
+test('storyboard beat missing / extra', () => { const a = base(); a.storyboard.beats[3].beat_id = 'b09'; assert.ok(failing(a).includes('beat_ids_script_storyboard')); });
 test('scene module not found', () => { const a = base(); a.storyboard.beats[0].scene_module = 'nope'; assert.ok(failing(a).includes('scene_modules_exist')); });
 test('long on-screen text', () => { const a = base(); a.storyboard.beats[0].on_screen_text = 'w '.repeat(15).trim(); assert.ok(failing(a).includes('on_screen_text_short')); });
 test('open major finding blocks', () => { const a = base(); a.review.lenses[0].findings[0] = { ...a.review.lenses[0].findings[0], severity: 'major', status: 'open' }; assert.ok(failing(a).includes('no_open_blocker_or_major')); });
@@ -36,3 +36,5 @@ test('delta re-review: only lenses with non-minor findings, plus accuracy if nar
   assert.deepEqual(planRereview(rv(1, { orig: [f('minor')] })).rerun, []);
 });
 test('delta re-review: round 2 escalates to the author', () => { const p = planRereview(rv(2, { ped: [f('major')] })); assert.equal(p.escalate, true); assert.deepEqual(p.rerun, []); });
+
+test('schema-invalid input is reported, not thrown', () => { const a = base(); a.storyboard.beats[0].claim_ids = 'oops'; const r = runChecks(a, ctx); assert.ok(r.some((c) => c.name === 'schema:storyboard' && c.result === 'fail')); assert.ok(r.some((c) => c.name === 'cross_checks' && c.result === 'skipped')); });

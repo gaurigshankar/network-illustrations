@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "topic_id": "T001",
+  "inputs_hash": "sha256:3a10d6fd07ade4a845df268ac4b714c28255239745d1d6bda9b154229b124025",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Power out at a cell site",
+    "scene_module": "powerflow-dc",
+    "params": {
+      "title": "Power out at a cell site"
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4,
+      "scene_module": "powerflow-dc",
+      "params": {
+        "title": "Power out",
+        "stages": [
+          {
+            "t": 0.5,
+            "label": "Mains healthy",
+            "mains": true,
+            "rect": true,
+            "batt": "charge",
+            "load": true
+          }
+        ],
+        "duration": 4
+      },
+      "on_screen_text": "Power out",
+      "visual": "Powered chain: mains, rectifiers, bus, load",
+      "animation": "dots flow along links",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "powerflow-dc",
+      "params": {
+        "title": "Normal operation",
+        "stages": [
+          {
+            "t": 0.5,
+            "label": "Mains healthy",
+            "mains": true,
+            "rect": true,
+            "batt": "charge",
+            "load": true
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Rectifiers: AC to DC",
+      "visual": "Mains to rectifiers to DC bus; battery charging",
+      "animation": "dots flow along links",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8,
+      "scene_module": "powerflow-dc",
+      "params": {
+        "title": "Mains fails",
+        "stages": [
+          {
+            "t": 0.3,
+            "label": "Mains healthy",
+            "mains": true,
+            "rect": true,
+            "batt": "charge",
+            "load": true
+          },
+          {
+            "t": 1.5,
+            "label": "Mains fails",
+            "mains": false,
+            "rect": true,
+            "batt": "idle",
+            "load": true
+          },
+          {
+            "t": 2.8,
+            "label": "Rectifiers drop out",
+            "mains": false,
+            "rect": false,
+            "batt": "idle",
+            "load": true
+          },
+          {
+            "t": 4.2,
+            "label": "Batteries take the load",
+            "mains": false,
+            "rect": false,
+            "batt": "discharge",
+            "load": true
+          }
+        ],
+        "duration": 8
+      },
+      "on_screen_text": "Batteries take over",
+      "visual": "mains link goes dark, rectifiers drop out, battery discharges to the bus",
+      "animation": "links dim then battery dots reverse",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 9,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "What the site does",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "Mains fails"
+          },
+          {
+            "t": 2,
+            "label": "Batteries carry the load"
+          },
+          {
+            "t": 4,
+            "label": "Voltage sags",
+            "detail": "low voltage warning"
+          },
+          {
+            "t": 6,
+            "label": "Alarm to the NOC",
+            "detail": "first sign for remote sites"
+          }
+        ],
+        "duration": 9
+      },
+      "on_screen_text": "Alarm sent to NOC",
+      "visual": "timeline of stages with highlight",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8,
+      "scene_module": "powerflow-dc",
+      "params": {
+        "title": "Load shed",
+        "stages": [
+          {
+            "t": 0.3,
+            "label": "Batteries draining",
+            "mains": false,
+            "rect": false,
+            "batt": "discharge",
+            "load": true
+          },
+          {
+            "t": 3,
+            "label": "Low-voltage disconnect: load shed",
+            "mains": false,
+            "rect": false,
+            "batt": "discharge",
+            "load": false
+          }
+        ],
+        "duration": 8
+      },
+      "on_screen_text": "Disconnect protects the batteries",
+      "visual": "load link goes dark",
+      "animation": "load link dims",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "The real fix",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "Restore the mains"
+          },
+          {
+            "t": 3,
+            "label": "Not a reset at the cabinet"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Restore the mains",
+      "visual": "two-step statement",
+      "animation": "highlight",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}
