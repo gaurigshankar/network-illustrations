@@ -75,8 +75,8 @@
           "severity": "minor",
           "beat_id": "b07",
           "issue": "Author insight is the guide own field tip (shade the window); the author should confirm it is theirs to claim and add a real site story if they have one.",
-          "fix": "Author to confirm at gate 1.",
-          "status": "open"
+          "fix": "Author confirmed at gate 1 that the shade-the-window tip is theirs to claim.",
+          "status": "fixed"
         }
       ]
     }

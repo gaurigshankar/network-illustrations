@@ -4,7 +4,10 @@
   "slug": "radio-status-lights",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:8a4ee71d1a6de101095e47ea35d0c264fe7c7ae8231b1c9b15f480df60cc3221",
+      "approved_at": "2026-12-06T18:47:44Z",
+      "by": "author"
     },
     "storyboard": {
       "status": "pending"
