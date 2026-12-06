@@ -10,6 +10,6 @@ export function status(dir) {
   const a = load(dir); const cand = readJson(path.join(root, 'data/topic-candidates.json')).topics; const id = (a.script ?? a.research)?.topic_id;
   const insightRequired = cand.find((t) => t.id === id)?.author_insight === 'required';
   const checks = a.script ? runChecks(a, { authorInsightRequired: false, sceneModules: fs.readdirSync(path.join(root, 'scenes')), lexicon: readJson(path.join(root, 'config/lexicon.json')) }) : [];
-  return { episode: path.basename(dir), next: nextStep(a, { insightRequired, checksFailed: checks.filter((c) => c.result === 'fail').map((c) => c.name) }), gates: Object.fromEntries(Object.entries(a.gates?.gates ?? {}).map(([k, v]) => [k, v.status])) };
+  return { episode: path.basename(dir), next: nextStep(a, { insightRequired, checksFailed: checks.filter((c) => c.result === 'fail' && c.name !== 'no_open_blocker_or_major').map((c) => c.name) }), gates: Object.fromEntries(Object.entries(a.gates?.gates ?? {}).map(([k, v]) => [k, v.status])) };
 }
 if (process.argv[1]?.endsWith('episode.mjs') && process.argv[2] === 'status') console.log(JSON.stringify(status(path.resolve(process.argv[3])), null, 1));

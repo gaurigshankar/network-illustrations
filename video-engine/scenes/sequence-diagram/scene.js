@@ -13,7 +13,7 @@ export function mount(root, params = {}) {
   const rows = msgs.map((m, k) => { const y = top + 90 + k * step; const x1 = X[m.from], x2 = X[m.to], dir = Math.sign(x2 - x1);
     const line = el('line', { x1, y1: y, x2: x1, y2: y, stroke: '#38bdf8', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg);
     const head = el('path', { d: '', fill: '#38bdf8' }, svg); const lab = el('text', { x: (x1 + x2) / 2, y: y - 26, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 48, 'font-weight': 700 }, svg); lab.textContent = m.label;
-    const sub = el('text', { x: (x1 + x2) / 2, y: y + 52, 'text-anchor': 'middle', fill: '#94a3b8', 'font-size': 32 }, svg); sub.textContent = m.sub ?? ''; return { m, y, x1, x2, dir, line, head, lab, sub }; });
+    const sub = el('text', { x: (x1 + x2) / 2, y: y + 52, 'text-anchor': 'middle', fill: '#94a3b8', 'font-size': 40 }, svg); sub.textContent = m.sub ?? ''; return { m, y, x1, x2, dir, line, head, lab, sub }; });
   const st = states.map((s) => { const y = Y1 + 20; const t = el('text', { x: X[s.actor], y: y + 50, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 40, 'font-weight': 700 }, svg); t.textContent = s.label; return { s, t }; });
   const stateRows = [0, 1].map((a) => states.filter((s) => s.actor === a));
   function seek(t) {
