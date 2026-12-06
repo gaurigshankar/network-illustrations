@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "topic_id": "T008",
+  "inputs_hash": "sha256:01f422f1275fb04a6cbc0f753806e5b99d5dafbc33efcdcfd1d0f05baf530086",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Why three messages?",
+    "scene_module": "sequence-diagram",
+    "params": {
+      "title": "Why three messages?",
+      "messages": [
+        {
+          "t": 0.5,
+          "from": 0,
+          "to": 1,
+          "label": "SYN",
+          "sub": "seq = x"
+        },
+        {
+          "t": 3,
+          "from": 1,
+          "to": 0,
+          "label": "SYN + ACK",
+          "sub": "seq = y, ack = x + 1"
+        },
+        {
+          "t": 5.5,
+          "from": 0,
+          "to": 1,
+          "label": "ACK",
+          "sub": "ack = y + 1"
+        }
+      ],
+      "states": [
+        {
+          "t": 0,
+          "actor": 0,
+          "label": "CLOSED"
+        },
+        {
+          "t": 0.5,
+          "actor": 0,
+          "label": "SYN-SENT"
+        },
+        {
+          "t": 5.5,
+          "actor": 0,
+          "label": "ESTABLISHED"
+        },
+        {
+          "t": 0,
+          "actor": 1,
+          "label": "LISTEN"
+        },
+        {
+          "t": 1.5,
+          "actor": 1,
+          "label": "SYN-RECEIVED"
+        },
+        {
+          "t": 6.5,
+          "actor": 1,
+          "label": "ESTABLISHED"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Why three messages?",
+        "messages": [],
+        "duration": 4
+      },
+      "on_screen_text": "Why three, not two?",
+      "visual": "Two empty lifelines",
+      "animation": "lifelines fade in",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "TCP handshake",
+        "messages": [],
+        "states": [
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "CLOSED"
+          },
+          {
+            "t": 0,
+            "actor": 1,
+            "label": "LISTEN"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "Open a connection first",
+      "visual": "Client and server in CLOSED/LISTEN",
+      "animation": "states shown",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "1. SYN",
+        "messages": [
+          {
+            "t": 0.5,
+            "from": 0,
+            "to": 1,
+            "label": "SYN",
+            "sub": "seq = x"
+          }
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "CLOSED"
+          },
+          {
+            "t": 0.5,
+            "actor": 0,
+            "label": "SYN-SENT"
+          },
+          {
+            "t": 5.5,
+            "actor": 0,
+            "label": "ESTABLISHED"
+          },
+          {
+            "t": 0,
+            "actor": 1,
+            "label": "LISTEN"
+          },
+          {
+            "t": 1.5,
+            "actor": 1,
+            "label": "SYN-RECEIVED"
+          },
+          {
+            "t": 6.5,
+            "actor": 1,
+            "label": "ESTABLISHED"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "SYN: where my numbering starts",
+      "visual": "first arrow travels right",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "2. SYN + ACK",
+        "messages": [
+          {
+            "t": 0,
+            "from": 0,
+            "to": 1,
+            "label": "SYN",
+            "sub": "seq = x"
+          },
+          {
+            "t": 1.2,
+            "from": 1,
+            "to": 0,
+            "label": "SYN + ACK",
+            "sub": "seq = y, ack = x + 1"
+          }
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "CLOSED"
+          },
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "SYN-SENT"
+          },
+          {
+            "t": 5,
+            "actor": 0,
+            "label": "ESTABLISHED"
+          },
+          {
+            "t": 0,
+            "actor": 1,
+            "label": "LISTEN"
+          },
+          {
+            "t": 1,
+            "actor": 1,
+            "label": "SYN-RECEIVED"
+          },
+          {
+            "t": 6,
+            "actor": 1,
+            "label": "ESTABLISHED"
+          }
+        ],
+        "duration": 8
+      },
+      "on_screen_text": "SYN + ACK: one message, two jobs",
+      "visual": "second arrow returns",
+      "animation": "arrow travels back",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "3. ACK",
+        "messages": [
+          {
+            "t": 0,
+            "from": 0,
+            "to": 1,
+            "label": "SYN",
+            "sub": "seq = x"
+          },
+          {
+            "t": 0.8,
+            "from": 1,
+            "to": 0,
+            "label": "SYN + ACK",
+            "sub": "seq = y, ack = x + 1"
+          },
+          {
+            "t": 2,
+            "from": 0,
+            "to": 1,
+            "label": "ACK",
+            "sub": "ack = y + 1"
+          }
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "CLOSED"
+          },
+          {
+            "t": 0.5,
+            "actor": 0,
+            "label": "SYN-SENT"
+          },
+          {
+            "t": 3,
+            "actor": 0,
+            "label": "ESTABLISHED"
+          },
+          {
+            "t": 0,
+            "actor": 1,
+            "label": "LISTEN"
+          },
+          {
+            "t": 1.5,
+            "actor": 1,
+            "label": "SYN-RECEIVED"
+          },
+          {
+            "t": 3,
+            "actor": 1,
+            "label": "ESTABLISHED"
+          }
+        ],
+        "duration": 8
+      },
+      "on_screen_text": "ACK takes no sequence number",
+      "visual": "third arrow, both ESTABLISHED",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Why three?",
+        "messages": [
+          {
+            "t": 0,
+            "from": 0,
+            "to": 1,
+            "label": "SYN",
+            "sub": "seq = x"
+          },
+          {
+            "t": 0,
+            "from": 1,
+            "to": 0,
+            "label": "SYN + ACK",
+            "sub": "seq = y, ack = x + 1"
+          },
+          {
+            "t": 0,
+            "from": 0,
+            "to": 1,
+            "label": "ACK",
+            "sub": "ack = y + 1"
+          }
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "CLOSED"
+          },
+          {
+            "t": 0.1,
+            "actor": 0,
+            "label": "SYN-SENT"
+          },
+          {
+            "t": 0.1,
+            "actor": 0,
+            "label": "ESTABLISHED"
+          },
+          {
+            "t": 0,
+            "actor": 1,
+            "label": "LISTEN"
+          },
+          {
+            "t": 0.1,
+            "actor": 1,
+            "label": "SYN-RECEIVED"
+          },
+          {
+            "t": 0.1,
+            "actor": 1,
+            "label": "ESTABLISHED"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Stops old duplicate requests",
+      "visual": "full exchange held on screen",
+      "animation": "static hold",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    }
+  ]
+}

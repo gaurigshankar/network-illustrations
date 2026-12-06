@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T008",
+  "inputs_hash": "sha256:913cd3957c36af6c449cf9cf724aceb198132fb8a85caa5fe298d99dde9b7eb1",
+  "learning_outcome": "Explain the three TCP handshake messages and why a third message is needed.",
+  "approx_duration_s": 36,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Three messages before any data moves. Why three, and not two?",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Before two computers exchange data, they open a TCP connection with a three way handshake.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "First, the client sends a SYN, announcing the sequence numbers it will start from.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "The server replies with a SYN of its own, and acknowledges the client's SYN. One message, two jobs.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "The client answers with an ACK. Notice that the ACK itself takes up no sequence number.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So why three? The main reason is to stop old, duplicate connection requests from causing confusion.",
+      "claim_ids": [
+        "c02"
+      ]
+    }
+  ]
+}

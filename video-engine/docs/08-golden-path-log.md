@@ -25,3 +25,7 @@ Status: **stopped at gate 1 (script) awaiting the author.** Everything the syste
 - No music or sfx; hard cuts between beats; no cover polish.
 - Fonts are system DejaVu Sans (not vendored) and the render is only reproducible on this machine until fonts are vendored.
 - Draft renders predate the powerflow link fix; re-render after gate 1.
+
+# T008 "The TCP handshake, one hop at a time" (Wave 0 greenfield, drafted 2026-12-06)
+Drafted to gate 1 with **real primary sources**: all 6 claims quote RFC 9293 section 3.5 and `npm run citations` verifies every excerpt against the live RFC text (fetched and cached). New primitive: `sequence-diagram`. Voice 33.6 s (43 s wall), render 34 s clip in 119 s wall (3.5x). Author insight optional. Next owner: **author (gate 1: approve script)**. `words.json` and manifests are regenerated after approval (hash chain).
+Frame review found one bug (default arrows showing on beats with no messages): fixed by passing `messages: []`; re-render after gate 1.

@@ -4,6 +4,7 @@ import { chromium } from 'playwright'; import { root } from '../lib/run.mjs';
 const scenes = fs.readdirSync(path.join(root, 'scenes')).filter((d) => fs.existsSync(path.join(root, 'scenes', d, 'scene.js')));
 test('scene contract', { timeout: 120000 }, async () => {
   const b = await chromium.launch(); const errs = [];
+  try {
   for (const s of scenes) {
     const src = fs.readFileSync(path.join(root, 'scenes', s, 'scene.js'), 'utf8');
     assert.ok(!/setTimeout|setInterval|requestAnimationFrame|Math\.random|Date\.now|performance\.now|https?:\/\//.test(src.replace(/http:\/\/www\.w3\.org\/2000\/svg/g, '')), `${s}: forbidden API or URL in source`);
@@ -21,5 +22,6 @@ test('scene contract', { timeout: 120000 }, async () => {
     assert.ok(r.maxY <= 1440, `${s}: content reaches y=${r.maxY.toFixed(0)}, over safe zone 1440`);
     await page.close();
   }
-  await b.close(); assert.deepEqual(errs, []);
+  } finally { await b.close(); }
+  assert.deepEqual(errs, []);
 });

@@ -10,5 +10,8 @@
  "AC": "A C",
  "DC": "D C",
  "LVD": "L V D",
- "NOC": "N O C"
+ "NOC": "N O C",
+ "TCP": "T C P",
+ "SYN": "sin",
+ "ACK": "ack"
 }

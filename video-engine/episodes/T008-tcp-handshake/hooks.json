@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T008",
+  "inputs_hash": "sha256:ff5f3a3fda22e986988db47c91b547463383dae9b7c8ca0442dc7e90163a891a",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Three messages before any data moves. Why three, and not two?",
+      "framework": "Prediction & reveal",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your browser sends three messages before it asks for anything. Why?",
+      "framework": "Open loop",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "The handshake is not just saying hello.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Could a connection open with only two messages?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "One reply does two jobs at once. Which one?",
+      "framework": "Contrast",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 3,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Direct question whose answer (old duplicate SYNs, c02) lands in the final beat; h1 mirrors the candidate seed."
+}
