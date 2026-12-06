@@ -230,7 +230,7 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 | P0-2b | Read the page behind the Feb 2027 terms; recheck TTS disclosure; TikTok/Meta rules; write `policy-checklist.md` (P0-2a done) | 1 h | Checklist |
 | P0-3 | Freeze one voice after P0-5 | 0.5 h author | Voice frozen |
 | P0-4 | Workbook fix (§5.1); gitignore for `renders/<episode>/<run-id>/`. **DONE 2026-12-05:** shared schema in `tools/lib/workbook-schema.mjs`, builder imports the 30 candidates, `npm run workbook:sync` assigns permanent plain-value IDs and computes priority, 9 tests pass (`npm test`) | 0.5 d | IDs stable; plain values; new columns |
-| P0-5 | Voice spike (§5.3): full 45-second sample with timings, captions, mux, loudness, two revisions | 3–5 d | Voice chosen; timings stable |
+| P0-5 | Voice spike (§5.3): full 45-second sample with timings, captions, mux, loudness, two revisions. **PARTIAL 2026-12-05:** Kokoro English pipeline built and measured (`docs/05-p0-5-voice-spike.md`); listener test and Indic candidate pending | 3–5 d | Voice chosen; timings stable |
 | P0-6 | Create the **Hop by Bit** channel: domain and formal trademark search, account readiness (§4.1), branding, About page | 0.5 d author | Channel and identity ready |
 | P0-7a | **Provisional sizing:** scene inventory from P0-0, component-kit spec, provisional capacity model (separate lines, §5.6) | 1 d | Written provisional model |
 | P0-7b | **Measured sizing** after Wave 0: session usage, author minutes, render minutes, disk; calendar; confirm pre-launch scope | 1 d | Measured model; author sets hour budget |

@@ -6,3 +6,6 @@ node_modules/
 ~$*.xlsx
 spikes/p0-1/out/
 .spike-tmp/
+spikes/p0-5/.venv/
+spikes/p0-5/models/
+spikes/p0-5/out/
