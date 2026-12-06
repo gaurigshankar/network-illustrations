@@ -4,7 +4,10 @@
   "slug": "radio-on-the-tower",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:deea9364c31eedf728429b044686d6d50875d4834c080fbd6a530ce32275c4bf",
+      "approved_at": "2026-12-06T18:04:18Z",
+      "by": "author"
     },
     "storyboard": {
       "status": "pending"
