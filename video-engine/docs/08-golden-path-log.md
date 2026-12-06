@@ -29,3 +29,6 @@ Status: **stopped at gate 1 (script) awaiting the author.** Everything the syste
 # T008 "The TCP handshake, one hop at a time" (Wave 0 greenfield, drafted 2026-12-06)
 Drafted to gate 1 with **real primary sources**: all 6 claims quote RFC 9293 section 3.5 and `npm run citations` verifies every excerpt against the live RFC text (fetched and cached). New primitive: `sequence-diagram`. Voice 33.6 s (43 s wall), render 34 s clip in 119 s wall (3.5x). Author insight optional. Next owner: **author (gate 1: approve script)**. `words.json` and manifests are regenerated after approval (hash chain).
 Frame review found one bug (default arrows showing on beats with no messages): fixed by passing `messages: []`; re-render after gate 1.
+
+## T008 completed to publish package (2026-12-06)
+Script revised after review (old duplicate SYN and RST mechanism, claims c07 and c08 from RFC 9293 3.5.1) and re-approved by the author; storyboard (gate 2) and final video (gate 4) approved by the author. Draft gate folded into the final render (161 s wall for a 45.9 s clip). QA recorded in `qa.json` (-14.4 LUFS, 30 checks pass); `publish.json` written with synthetic-voice disclosure. Remaining human steps: phone check on two devices, manual upload, record URL in the workbook. Review lenses ran same-context both cycles.
