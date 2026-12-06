@@ -240,7 +240,7 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 |---|---|---|
 | P1-1 (GP) | Schemas, ajv, fixtures, retention policy (§5.2, §5.3). **DONE 2026-12-05:** 12 schemas, `tools/lib/validate.mjs`, synthetic fixtures, 38 passing tests, `docs/07-artifacts-and-retention.md` | 2 d |
 | P1-2 (GP) | Minimum mechanical checks. **DONE 2026-12-05:** `tools/lib/checks.mjs` (29 checks incl. hash chain, claim refs, duration, jargon, gate staleness, template similarity), `npm run check -- <episode dir>`, 55 tests passing | 2 d |
-| P1-3 (GP) | Four-review core kit: prompts, precedence, delta re-review | 1–2 d |
+| P1-3 (GP) | Four-review core kit: prompts, precedence, delta re-review. **DONE 2026-12-05:** `prompts/00-common.md`, stage prompts 01-06 revised to the new schemas, `prompts/review/*` (4 lenses), `tools/review-plan.mjs` (delta re-review, round cap), 57 tests | 1–2 d |
 | P1-5 (GP) | Per-beat TTS → timeline → captions → loudnorm mux | 3–5 d |
 | P1-6 | Draft render (conditional) | 1–2 d |
 | P1-7 | Citation checker, RFC-first (§5.8) | 4–8 d |

@@ -26,3 +26,13 @@ test('jargon without pronunciation', () => { const a = base(); a.script.beats[0]
 test('template similarity (>=2 identical sequences)', () => { const a = base(); const o = [{ id: 'T001', sb: a.storyboard }, { id: 'T002', sb: a.storyboard }]; assert.ok(failing(a, { ...ctx, otherStoryboards: o }).includes('template_similarity')); });
 test('gate order violated', () => { const a = base(); a.gates.gates.script = { status: 'pending' }; a.gates.gates.storyboard = { status: 'approved', approved_hash: hashJson(a.storyboard), approved_at: '2026-12-05T10:00:00Z', by: 'author' }; assert.ok(failing(a).includes('gates_consistent')); });
 test('summarize counts', () => { const s = summarize(runChecks(base(), ctx)); assert.equal(s.failed, 0); assert.ok(s.passed > 20); });
+
+import { planRereview } from '../review-plan.mjs';
+const rv = (round, findings) => ({ round, lenses: [{ lens: 'accuracy', findings: findings.accuracy ?? [] }, { lens: 'pedagogy_cold_viewer', findings: findings.ped ?? [] }, { lens: 'hook_retention_payoff', findings: [] }, { lens: 'originality_accessibility', findings: findings.orig ?? [] }] });
+const f = (severity, status = 'fixed') => ({ id: 'x', severity, status });
+test('delta re-review: only lenses with non-minor findings, plus accuracy if narration changed', () => {
+  assert.deepEqual(planRereview(rv(1, { ped: [f('major')] })).rerun, ['pedagogy_cold_viewer']);
+  assert.deepEqual(planRereview(rv(1, { ped: [f('major')] }), { narrationChanged: true }).rerun, ['accuracy', 'pedagogy_cold_viewer']);
+  assert.deepEqual(planRereview(rv(1, { orig: [f('minor')] })).rerun, []);
+});
+test('delta re-review: round 2 escalates to the author', () => { const p = planRereview(rv(2, { ped: [f('major')] })); assert.equal(p.escalate, true); assert.deepEqual(p.rerun, []); });

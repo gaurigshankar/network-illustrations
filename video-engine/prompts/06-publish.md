@@ -1,4 +1,3 @@
-# Stage 7 — Publishing package
-Input: approved script, `qa.json`. Output: `publish.json`.
-
->=3 title variants (<=100 chars, no misleading claims), platform-specific descriptions, hashtags, pinned comment, one engagement question, technical references, related topics. Only run after both approvals are set.
+# Stage 7: Publishing package  (prepend `00-common.md`)
+Input: approved script, storyboard, `qa.json`, gates (script, storyboard and final video approved). Output: `publish.json`.
+>=3 title variants (<= 100 chars, no misleading claims), platform descriptions, hashtags (with #), pinned comment, one engagement question, technical references (the sources behind the claims), related topic ids, link to the existing explainer page if one exists, cover file. **Disclosures:** `synthetic_voice: true`; `altered_content_label` per the author's decision in `docs/policy-checklist.md`. Run only after the final gate is approved.
