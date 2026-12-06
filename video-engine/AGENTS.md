@@ -18,7 +18,7 @@ Goal: turn a topic in `data/topics.xlsx` into an original, technically accurate 
 See architecture doc §5. Prompt templates in `prompts/`, one per stage. Existing interactive explainers live in `../docs/` — treat as source material to extract from, don't edit them for video needs.
 
 ## Current status
-Foundation done. Research rounds 1-2 done; plan v0.6 (`docs/02-research-and-implementation-plan.md`) is under review and **nothing is implemented**. P0-0 done: `docs/03-topic-candidates.md`. P0-4 done: workbook fixed (`npm run workbook:sync`). Channel name: Hop by Bit (handle free per author; formal trademark search and domain open). Playwright and ffmpeg are **not installed** yet.
+Foundation done. Research rounds 1-2 done; plan v0.6 (`docs/02-research-and-implementation-plan.md`) is under review and **nothing is implemented**. P0-0 done: `docs/03-topic-candidates.md`. P0-4 done: workbook fixed (`npm run workbook:sync`). Channel name: Hop by Bit (handle free per author; formal trademark search and domain open). Playwright, ffmpeg-static and d3 are installed as devDependencies; P0-1 spike partly done (`docs/04-p0-1-render-spike.md`, scene in `scenes/hop-path/`).
 
 ## Conventions
 - Node ESM (`.mjs`), no TypeScript for now. `npm run workbook:build -- --force` rebuilds the workbook with the candidate topics (discards edits); `npm run workbook:sync` assigns IDs and priority. IDs and priority are plain values, never formulas.
