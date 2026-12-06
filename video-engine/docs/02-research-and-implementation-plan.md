@@ -102,7 +102,7 @@ Define **which YouTube Studio fields exist** (viewed-vs-swiped, average view dur
 ## 5. Design
 
 ### 5.1 Workbook (P0-4)
-Plain-value permanent Topic IDs assigned by the runner; no reliance on formula values in Node; all nine Stage-1 scoring columns; new columns `Storyboard approval status`, `Draft-render approval status`, `Author insight`; the workbook is an input form and view, episode folders hold state. The current generator still has formula IDs, three scores and two gates, so **it is unsafe to use until P0-4**.
+Plain-value permanent Topic IDs assigned by the runner; no reliance on formula values in Node; all nine Stage-1 scoring columns; new columns `Storyboard approval status`, `Draft-render approval status`, `Author insight`; the workbook is an input form and view, episode folders hold state. **Implemented in P0-4.** Verified by tests: IDs survive reordering, deleted IDs are never reused, formulas are rejected, priority is blank under 4 scores. Author action: after adding topics or scores in Excel, close the file and run `npm run workbook:sync`.
 
 ### 5.2 Schemas (P1-1, GP)
 `inputs_hash` everywhere; beat-ID storyboard (no absolute ms); caption track; claim **source record**: title, publication/version, locator, excerpt, retrieval date, content hash, verification status; pronunciation hints; `cta`/`loop` roles; `author_insight`; `cover`; `missing_module`; `end_ms > start_ms`; `words.json`, render manifest, run metadata (prompt version, model, framework, duration, lenses used); `storyboard-review.json`; gates with `approved_hash`; ajv validation with fixtures.
@@ -229,7 +229,7 @@ Effort figures are reviewer estimates until P0-7b. GP marks the golden path.
 | P0-1 | Render spike (§5.3): three options on one cabinet beat; validate on Canvas and greenfield | 5–8 d | Choice made; authoring, render time, disk, memory, recovery, edit latency recorded |
 | P0-2b | Read the page behind the Feb 2027 terms; recheck TTS disclosure; TikTok/Meta rules; write `policy-checklist.md` (P0-2a done) | 1 h | Checklist |
 | P0-3 | Freeze one voice after P0-5 | 0.5 h author | Voice frozen |
-| P0-4 | Workbook fix (§5.1); gitignore for `renders/<episode>/<run-id>/` | 0.5 d | IDs stable; plain values; new columns |
+| P0-4 | Workbook fix (§5.1); gitignore for `renders/<episode>/<run-id>/`. **DONE 2026-12-05:** shared schema in `tools/lib/workbook-schema.mjs`, builder imports the 30 candidates, `npm run workbook:sync` assigns permanent plain-value IDs and computes priority, 9 tests pass (`npm test`) | 0.5 d | IDs stable; plain values; new columns |
 | P0-5 | Voice spike (§5.3): full 45-second sample with timings, captions, mux, loudness, two revisions | 3–5 d | Voice chosen; timings stable |
 | P0-6 | Create the **Hop by Bit** channel: domain and formal trademark search, account readiness (§4.1), branding, About page | 0.5 d author | Channel and identity ready |
 | P0-7a | **Provisional sizing:** scene inventory from P0-0, component-kit spec, provisional capacity model (separate lines, §5.6) | 1 d | Written provisional model |

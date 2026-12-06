@@ -5,7 +5,10 @@
   "version": "0.1.0",
   "description": "Spreadsheet-driven short-form video pipeline for networking explainers",
   "scripts": {
-    "workbook:build": "node tools/build-workbook.mjs"
+    "workbook:build": "node tools/build-workbook.mjs",
+    "workbook:sync": "node tools/workbook-sync.mjs",
+    "workbook:check": "node tools/workbook-sync.mjs --check",
+    "test": "node --test tools/tests/*.test.mjs"
   },
   "dependencies": {
     "exceljs": "^4.4.0"

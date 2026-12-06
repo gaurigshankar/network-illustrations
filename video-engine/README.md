@@ -13,5 +13,8 @@ Start here: `docs/00-architecture.md`, then `AGENTS.md`. Source brief: `../promp
 ## Quick start
 ```
 npm install
-npm run workbook:build -- --force   # blank workbook (discards edits)
+npm test                              # workbook tests
+npm run workbook:build -- --force     # rebuild with the 30 candidates (--blank for empty; discards edits)
+npm run workbook:sync                 # assign permanent topic IDs, compute priority (close Excel first)
+npm run workbook:check                # dry run of sync
 ```
