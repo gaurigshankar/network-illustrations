@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T004",
+  "inputs_hash": "sha256:862f08d5924e3c9919f0c17ec944709aedfde42eb61638a9e7498f885eadc2c5",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Green is good, red is bad. Is that the whole story with a radio unit's lights?",
+      "framework": "Misconception buster",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "A radio unit with every light dark is not what you think.",
+      "framework": "Open loop",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Four small lights tell a technician where to look first.",
+      "framework": "Curiosity",
+      "payoff_beat": "b07",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Can you tell a dead radio from a dead power feed?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Steady red does not mean what you think it means.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Mirrors the candidate seed; the answer (the LED only says an alarm exists) lands in b05."
+}
