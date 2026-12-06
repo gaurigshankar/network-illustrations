@@ -42,3 +42,6 @@ Chosen instead of T017: T017 is marked author_insight required and overlaps T001
 
 ## External panel review applied (2026-12-06)
 A Codex consult (docs/12, triage in docs/13) led to three accuracy-wording script revisions (T008 b03, T005 b06, T004 b02). Scripts changed, so all three episodes were re-voiced, re-rendered and their script, storyboard and final-video gates reset to pending for re-approval. Structural suggestions (hooks, 25-35 s cuts, text layers, sound, grammar variety) are held for the author.
+
+## T008 pilot re-cut (consequence-first, ~31 s)
+After re-approval of all three episodes, T008 was re-cut as the panel pilot: the hook now opens on the stale-SYN consequence (old SYN, mismatched SYN + ACK, RST) and the video pays it off at the end; 6 beats, 30.8 s, claims unchanged (c06 dropped from the script). The approved 47 s version is in git history (commit before this one) and the MP4 stays at renders/T008-tcp-handshake/20261206T200537Z-df832c/. Gates are pending again; the storyboard review was cleared and needs a fresh pass if the author keeps this cut.

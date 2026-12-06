@@ -5,17 +5,18 @@
   "candidates": [
     {
       "id": "h1",
-      "text": "Three messages before any data moves. Why three, and not two?",
-      "framework": "Prediction & reveal",
-      "payoff_beat": "b07",
+      "text": "A stale message can try to open a connection by itself. TCP stops it with three messages.",
+      "framework": "Consequence first",
+      "payoff_beat": "b06",
       "supporting_claim_ids": [
-        "c02"
+        "c02",
+        "c07"
       ],
       "scores": {
         "curiosity": 5,
-        "clarity": 5,
+        "clarity": 4,
         "relevance": 4,
-        "novelty": 3,
+        "novelty": 4,
         "credibility": 5,
         "payoff": 5
       }
@@ -90,5 +91,5 @@
     }
   ],
   "selected_id": "h1",
-  "rationale": "Direct question whose answer (old duplicate SYNs, c02) lands in the final beat; h1 mirrors the candidate seed."
+  "rationale": "Panel re-cut pilot: open on the visible consequence (an old SYN arriving) and pay it off at the end. Candidates h2-h5 are unchanged alternatives."
 }

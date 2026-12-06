@@ -4,25 +4,16 @@
   "slug": "tcp-handshake",
   "gates": {
     "script": {
-      "status": "approved",
-      "approved_hash": "sha256:1c8f7659ad6287a413fe321c10a2afd7900b6ac1751e0b1423cfe5e574935f9d",
-      "approved_at": "2026-12-06T21:27:20Z",
-      "by": "author"
+      "status": "pending"
     },
     "storyboard": {
-      "status": "approved",
-      "approved_hash": "sha256:805bf8ebbc6287409573caa0d7d3020f4fb1220fa3b1aa0b32b56c8c310295a4",
-      "approved_at": "2026-12-06T21:27:20Z",
-      "by": "author"
+      "status": "pending"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "approved",
-      "approved_hash": "sha256:805bf8ebbc6287409573caa0d7d3020f4fb1220fa3b1aa0b32b56c8c310295a4",
-      "approved_at": "2026-12-06T21:27:20Z",
-      "by": "author"
+      "status": "pending"
     }
   }
 }

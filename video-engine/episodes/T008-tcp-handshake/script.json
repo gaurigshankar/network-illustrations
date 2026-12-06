@@ -1,63 +1,56 @@
 {
   "schema_version": 1,
   "topic_id": "T008",
-  "inputs_hash": "sha256:b4c1c23aea558313d3d3da6d5ce479945ea15144c4e488eeb6bb39e89bf6da70",
+  "inputs_hash": "sha256:be85e1b444fac422203b49c62918f5888cde6ce7e8b028a4f96576df790911cd",
   "learning_outcome": "Explain the three TCP handshake messages and why a third message is needed.",
-  "approx_duration_s": 47,
+  "approx_duration_s": 34,
   "beats": [
     {
       "id": "b01",
       "role": "hook",
-      "narration": "Three messages before any data moves. Why three, and not two?",
+      "narration": "A stale message can try to open a connection by itself. TCP stops it with three messages.",
       "claim_ids": [
-        "c02"
+        "c02",
+        "c07"
       ]
     },
     {
       "id": "b02",
-      "role": "context",
-      "narration": "Before two computers exchange data, they open a TCP connection with a three way handshake.",
-      "claim_ids": [
-        "c01"
-      ]
-    },
-    {
-      "id": "b03",
       "role": "explanation",
-      "narration": "First, the client sends a SYN, saying which sequence number it will start from.",
+      "narration": "The client sends a SYN, saying which sequence number it starts from.",
       "claim_ids": [
         "c03"
       ]
     },
     {
-      "id": "b04",
+      "id": "b03",
       "role": "explanation",
-      "narration": "The server replies with a SYN of its own, and acknowledges the client's SYN. One message, two jobs.",
+      "narration": "The server answers with its own SYN, and acknowledges the client's. One message, two jobs.",
       "claim_ids": [
         "c04"
       ]
     },
     {
-      "id": "b05",
+      "id": "b04",
       "role": "explanation",
-      "narration": "The client answers with an ACK that carries no data. Notice that the ACK itself takes up no sequence number.",
+      "narration": "The client sends an ACK, and the connection is established.",
       "claim_ids": [
         "c05",
-        "c06"
+        "c01"
       ]
     },
     {
-      "id": "b06",
+      "id": "b05",
       "role": "explanation",
-      "narration": "Now say an old, duplicate SYN reaches the server. It cannot tell the SYN is old, so it replies as normal.",
+      "narration": "Now an old SYN arrives. The server cannot tell it is old, so it replies as normal.",
       "claim_ids": [
         "c07"
       ]
     },
     {
-      "id": "b07",
+      "id": "b06",
       "role": "takeaway",
-      "narration": "The client sees the wrong acknowledgment and sends a reset, so the server goes back to listening. Preventing this confusion is the main reason for three messages.",
+      "narration": "The client sees the wrong acknowledgment and sends a reset. The server goes back to listening.",
       "claim_ids": [
         "c08",
         "c02"

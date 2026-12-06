@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T008",
-  "inputs_hash": "sha256:1c8f7659ad6287a413fe321c10a2afd7900b6ac1751e0b1423cfe5e574935f9d",
+  "inputs_hash": "sha256:b17e0108aa6d0a30c80cd01dcb44a452cf4c7e752824a82b74acec7da428fc2e",
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -71,58 +71,71 @@
   "beats": [
     {
       "beat_id": "b01",
-      "duration_hint_s": 4,
       "scene_module": "sequence-diagram",
-      "params": {
-        "title": "Why three messages?",
-        "messages": [],
-        "duration": 4
-      },
-      "on_screen_text": "Why three, not two?",
-      "visual": "Two empty lifelines",
-      "animation": "lifelines fade in",
       "caption_style": "default",
-      "claim_ids": [
-        "c02"
-      ]
-    },
-    {
-      "beat_id": "b02",
-      "duration_hint_s": 6,
-      "scene_module": "sequence-diagram",
+      "duration_hint_s": 8,
       "params": {
-        "title": "TCP handshake",
-        "messages": [],
+        "title": "A stale SYN arrives",
+        "messages": [
+          {
+            "t": 0.2,
+            "from": 0,
+            "to": 1,
+            "label": "old SYN",
+            "sub": "from an earlier attempt",
+            "kind": "old"
+          },
+          {
+            "t": 1.2,
+            "from": 1,
+            "to": 0,
+            "label": "SYN + ACK",
+            "sub": "ack does not match"
+          },
+          {
+            "t": 2.4,
+            "from": 0,
+            "to": 1,
+            "label": "RST",
+            "sub": "reset: abandon this attempt",
+            "kind": "reset"
+          }
+        ],
         "states": [
           {
             "t": 0,
             "actor": 0,
-            "label": "CLOSED"
+            "label": "SYN-SENT"
           },
           {
             "t": 0,
             "actor": 1,
-            "label": "CLOSED"
+            "label": "LISTEN"
           },
           {
-            "t": 2.5,
+            "t": 1.2,
+            "actor": 1,
+            "label": "SYN-RECEIVED"
+          },
+          {
+            "t": 3.6,
             "actor": 1,
             "label": "LISTEN"
           }
         ],
-        "duration": 6
+        "duration": 8
       },
-      "on_screen_text": "Open a connection first",
-      "visual": "Client and server in CLOSED/LISTEN",
-      "animation": "states shown",
-      "caption_style": "default",
+      "on_screen_text": "Stale SYN: stopped",
+      "visual": "old SYN, SYN + ACK, red RST, server back to LISTEN",
+      "animation": "arrows travel; RST in red",
       "claim_ids": [
-        "c01"
+        "c02",
+        "c07"
       ]
     },
     {
-      "beat_id": "b03",
-      "duration_hint_s": 6,
+      "beat_id": "b02",
+      "duration_hint_s": 5,
       "scene_module": "sequence-diagram",
       "params": {
         "title": "1. SYN",
@@ -178,8 +191,8 @@
       ]
     },
     {
-      "beat_id": "b04",
-      "duration_hint_s": 8,
+      "beat_id": "b03",
+      "duration_hint_s": 6,
       "scene_module": "sequence-diagram",
       "params": {
         "title": "2. SYN + ACK",
@@ -242,8 +255,8 @@
       ]
     },
     {
-      "beat_id": "b05",
-      "duration_hint_s": 8,
+      "beat_id": "b04",
+      "duration_hint_s": 5,
       "scene_module": "sequence-diagram",
       "params": {
         "title": "3. ACK",
@@ -304,20 +317,20 @@
         ],
         "duration": 8
       },
-      "on_screen_text": "ACK takes no sequence number",
+      "on_screen_text": "ACK: connection open",
       "visual": "third arrow, both ESTABLISHED",
       "animation": "arrow travels",
       "caption_style": "default",
       "claim_ids": [
         "c05",
-        "c06"
+        "c01"
       ]
     },
     {
-      "beat_id": "b06",
+      "beat_id": "b05",
       "scene_module": "sequence-diagram",
       "caption_style": "default",
-      "duration_hint_s": 7,
+      "duration_hint_s": 6,
       "params": {
         "title": "An old duplicate SYN",
         "messages": [
@@ -364,10 +377,10 @@
       ]
     },
     {
-      "beat_id": "b07",
+      "beat_id": "b06",
       "scene_module": "sequence-diagram",
       "caption_style": "default",
-      "duration_hint_s": 10,
+      "duration_hint_s": 8,
       "params": {
         "title": "Wrong ACK, so reset",
         "messages": [
@@ -419,7 +432,7 @@
         ],
         "duration": 10
       },
-      "on_screen_text": "Old SYN stopped: that is why three",
+      "on_screen_text": "Wrong ACK, so reset",
       "visual": "same exchange, then a red RST returns and the server goes back to LISTEN",
       "animation": "arrows travel; RST in red",
       "claim_ids": [

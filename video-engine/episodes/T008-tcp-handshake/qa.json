@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T008",
-  "inputs_hash": "sha256:805bf8ebbc6287409573caa0d7d3020f4fb1220fa3b1aa0b32b56c8c310295a4",
+  "inputs_hash": "sha256:0eb55d580c771a5958540050f8a01ff2f72c653d384d28da76b4505e904ce099",
   "checks": [
     {
       "name": "npm run check (28 checks)",
@@ -20,7 +20,7 @@
     {
       "name": "format",
       "result": "pass",
-      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:45.47"
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:30.81"
     },
     {
       "name": "caption_coverage",
