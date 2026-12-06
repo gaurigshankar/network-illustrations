@@ -1,13 +1,16 @@
-# Plan — research completion and implementation (v0.3)
+# Plan — research completion and implementation (v0.4)
 
-Status: **REVISED AFTER ARCHITECT REVIEW AND AUTHOR DECISIONS. Nothing in this plan has been implemented.** v0.1 was reviewed on PR #2 (outside Opus reviewer, 2026-12-05); v0.3 adds the author's decisions (§7) and a storyboard-first, multi-lens review stage (§5.5). Changes are listed in the review log (§9); items marked ❓ need a decision, and ⚠ marks claims from the reviewer's general knowledge that still need verification.
+Status: **v0.4: REVISED AFTER ARCHITECT REVIEW AND AUTHOR DECISIONS (two rounds). Nothing in this plan has been implemented.** v0.1 was reviewed on PR #2 (outside Opus reviewer, 2026-12-05); v0.3 adds the author's decisions (§7) and a storyboard-first, multi-lens review stage (§5.5). Changes are listed in the review log (§9); items marked ❓ need a decision, and ⚠ marks claims from the reviewer's general knowledge that still need verification.
 
 ## Author decisions (2026-12-05, recorded)
 1. **LLM stages run interactively in Claude Code, not via the API.** No API spend; stages are triggered by the author in-session, not by an unattended scheduler.
 2. **Author will not narrate (voice or face).** Narration is local TTS; no human on camera.
 3. **A new YouTube channel must be created** (does not exist yet).
 4. **Use the recommended portfolio split** (50% lead pillar / 30% bridge / 20% exploration).
-5. **Every video gets a storyboard first, reviewed through several lenses, before any video creation starts** (§5.5).
+5. **Every video gets a storyboard first, reviewed through several lenses, before any video creation starts** (§5.5). **Approved** (lens set, severity rules, two-round cap).
+6. **Cadence:** at least 3 videos per week in steady state. **Bootstrap:** produce 30 videos before launch so the channel opens with content on day 1 (§5.6).
+7. **Channel identity** chosen by the plan author as content-strategy expert: **"Hop by Hop"** (§4.8). Handle availability still to be checked by the author.
+8. **Paid voice is allowed only on explicit per-case author approval**, and from a low-cost source that still meets the quality bar (§5.4). Local TTS is tried first.
 
 ## 0. Review asks (revised)
 1. **Render approach:** run a spike comparing three options on one scene — (a) virtual-clock capture of a lightly adapted page, (b) hand-ported `seek(t)` module, (c) Remotion — and pick on measured porting hours, not preference. (was: two-way choice)
@@ -82,8 +85,23 @@ Retained from v0.1: personas, prioritization, framework library, pillars/series,
 - Shorts RPM: ⚠ reviewer says typically very low; verify from real Studio data when available, and do not model ad revenue as a goal.
 - Locate original Illusion of Novelty video.
 
+### 4.8 Channel identity (decided; author to verify handle)
+
+**Name: Hop by Hop.**
+- *Why:* "hop-by-hop" is real networking vocabulary (packets are forwarded one hop at a time) and also describes the phone → tower → backhaul → core → internet path, so it covers both IP networking and telecom without locking into either. It suits the planned series "Follow the Packet", "What Actually Happens When...", "Inside the Internet" and "Telecom Explained Visually". It is a brand, not a persona, which keeps us clear of the AI-expert-persona rule.
+- *Checks done:* one web search found no channel by that name; search coverage is weak, so **this is not proof of availability.** ❓ Author must check YouTube handle `@hopbyhop` (and fallbacks such as `@hopbyhopnet`, `@hopbyhoplearn`), the domain, and trademark conflicts on other platforms before creating the channel. Known nearby names to avoid confusion with: Packet Pushers and Plaintext Packets.
+- *Fallback names if taken:* "Packet Trail", "Layer by Layer" (check both).
+
+**Positioning statement (draft):** *Networks and telecom, followed one hop at a time. Short visual explainers of how the internet and mobile networks actually work, built from the specs, with the sources on screen.*
+
+**Audience promise:** every video follows one concrete thing (a packet, a call, a signal, a failure) through the real path, shows the diagram, and names the source. Accurate enough for engineers, clear enough for beginners.
+
+**Differentiators to protect (also the policy defence):** sourced claims on screen; original diagrams; one learning outcome per video; a recurring "where it can break" beat that ties to troubleshooting and interviews; no hype claims.
+
+**Identity elements to define (P0-6):** logo/wordmark, colour palette and typography (extracted from the existing explainers' visual language), a two-second sonic/visual sting, channel banner, channel description and links, series playlists, and an About page that states how videos are made (AI-assisted visuals/voice, human-reviewed for accuracy). Be transparent about the voice being synthetic if the platform disclosure rule requires it (verify, §4.1).
+
 ### 4.7 Test batch (new, replaces desk research as the main demand signal)
-After spikes: publish **10–15 cheap test Shorts** across the three portfolio buckets, ≥2 formats and 2 lengths (≈25–35 s vs 45–60 s). Collect Viewed-vs-swiped, average % viewed, shares/saves per §8 of the brief. Treat results as exploratory; no causal claims from <30 videos. This depends on at least P0-1 and P0-4 being done.
+After spikes: the **30-video bootstrap batch (§5.6) is the test batch.** It spans the three portfolio buckets, ≥2 formats and 2 lengths (≈25–35 s vs 45–60 s). Collect Viewed-vs-swiped, average % viewed, shares/saves per §8 of the brief. Treat results as exploratory; with 30 videos, compare buckets and lengths descriptively, no causal claims. This depends on P0-1, P0-4, P0-5 and P0-6 being done.
 
 ## 5. Design changes accepted from review
 
@@ -141,20 +159,42 @@ Approval stored once, bound to a content hash: `approved_hash` per gate, reset a
 
 **Cost and interactivity (decision 1):** all review passes run inside the author's Claude Code session, so they use session usage, not API billing. To keep that bounded: review all selected lenses in one batch per round, cap at two rounds, and skip optional lenses for low-risk videos. If session usage becomes the constraint, merge lenses 2+3 and 5+9 first. ❓ Author to say how many videos per week this must sustain.
 
+### 5.6 Bootstrap batch: 30 videos before launch (new)
+
+**Decision:** open the channel with 30 videos on day 1; afterwards at least 3 per week.
+
+**What it requires**
+- A backlog of ≥30 topics with approved scripts and storyboards before any batch render (the backlog target of ≥50 is unchanged).
+- A **scene component kit** that makes the 30th video much cheaper than the first. Without it, scene porting dominates (reviewer estimated up to ~2 days per scene ⚠). The kit's size is decided by the P0-1 spike; the batch cannot be scheduled until that cost is known.
+- Review throughput (§5.5): 30 storyboards × the lens set is the largest session-usage item in the plan. Mitigation: tier videos by risk (full lens set for failure stories and protocol-detail videos; 1+4+5+6 for simple definition/intro cuts), batch reviews per round, cap at two rounds, and review in groups of ~5 so lessons from lens findings improve the next group's storyboards.
+- A human technical-accuracy pass for each video (gate 1 and gate 4). 30 videos of author review time is substantial. ❓ Author to say how many hours this can take, and whether an external SME reviews IP/cloud videos.
+
+**Risk: a day-1 dump of 30 similar videos looks like mass production**, which is the YouTube pattern the inauthentic-content policy names, and reviewers can look at the newest videos. Mitigations built in:
+1. Make the 30 genuinely heterogeneous: spread across the 50/30/20 portfolio (≈15 lead / 9 bridge / 6 exploration), at least 5 different series, at least 4 storytelling frameworks, and mixed lengths. Lens 7 runs a cross-video repetition check over the whole batch, not just against the previous video.
+2. Each video must pass the "original insight" test (a specific misconception, failure case or interview trap), not just a definition.
+3. Keep the human review log and the sources on screen.
+4. Group into playlists so the channel looks like a curriculum, not a feed.
+
+**Alternative the author may prefer (not adopted, offered):** produce all 30 up front, but publish ~10 on day 1 and schedule the rest over the following 2–3 weeks. It gives the channel a full shelf while reducing the "burst upload" look and the YouTube-algorithm cold-start cost of 30 simultaneous videos. ❓ Author to decide; either way production is done before launch. We have no evidence either way, so treat the launch pattern as an experiment and record it.
+
+**Capacity check (honest):** 30 videos before launch is a large amount of work and the timeline cannot be estimated until P0-1 (porting cost), P0-5 (voice) and the review-hours answer exist. The plan sets no date; the P0 results produce one.
+
+**Bootstrap exit criteria:** 30 videos approved at all four gates, every video with `qa.json` passed, batch repetition report clean, channel assets ready, policy checklist complete. Launch is a human decision.
+
 **Risks of this stage:** reviewers are the same model family as the author and share blind spots, especially for technical accuracy. Lens 1 therefore requires source quotes (not just claim IDs), and the **human technical gate stays**. The lens set is a hypothesis; revisit after the first 10 videos by checking which lenses caught real defects and which found nothing.
 
 ### 5.4 Render and audio design
 - Determinism claim narrowed: **same-machine** hash match with pinned Chromium, vendored fonts (`document.fonts.ready`) and vendored D3; cross-machine uses SSIM ≥ 0.99.
 - Audio: synthesise TTS **per beat**, measure each, compute the timeline, captions from word timings (engine output or forced alignment, fit unchecked); mix bed/ducking; loudness target ≈ −14 LUFS via `loudnorm`.
 - ffmpeg: use a static build or `ffmpeg-static` (no sudo); Playwright `--with-deps` may still need system libraries.
-- TTS: **author will not narrate (decision 2), so local TTS is the plan.** License check per voice engine and model ⚠ (Piper licence, Kokoro runtime language); jargon pronunciation lexicon; the voice spike picks the best-sounding licensed local voice. Quality on jargon (eNodeB, gNB, CPRI, S1-U) is a go/no-go criterion; if no voice passes, the fallback is a paid TTS (needs author approval as a recurring cost) or captions-only with music.
+- TTS: **author will not narrate (decision 2), so local TTS is the plan.** License check per voice engine and model ⚠ (Piper licence, Kokoro runtime language); jargon pronunciation lexicon; the voice spike picks the best-sounding licensed local voice. Quality on jargon (eNodeB, gNB, CPRI, S1-U) is a go/no-go criterion; if no voice passes, the fallback is a **paid TTS, permitted on explicit author approval per case, chosen from the cheapest source that still passes the quality bar** (decision 8): compare ≥2 low-cost providers on the same jargon script, record price per minute of audio and licence terms (commercial use, monetization, attribution), estimate the cost of 30 videos plus 3 per week, and present it for approval. Voice and licence terms must be re-checked before any switch. Other fallback: captions-only with music.
 
 ## 6. Risks (revised)
 
 | Risk | Likelihood / impact | Mitigation |
 |---|---|---|
 | **Scene porting effort exceeds budget** (new) | High / High | P0-1 spike with recorded hours; keep approach only if a scene ports in <2 days, else reconsider Remotion |
-| Inauthentic-content demonetization (**raised: author voice/face unavailable**) | Medium–High / High | The reviewer's strongest mitigation is off the table, so lean on the rest: original per-video insight (specific misconception, failure case, interview trap) not generic definitions; sourced claims shown on screen; original diagrams made for the channel, not stock; structure varied by framework and checked in lens 7; low cadence (≤3/week) so each video is reviewed; no AI persona or fake expert; documented human review log; consistent named channel identity (brand, not persona). Residual risk remains and will be tested early with the first 10 videos |
+| Inauthentic-content demonetization (**raised: author voice/face unavailable**) | Medium–High / High | The reviewer's strongest mitigation is off the table, so lean on the rest: original per-video insight (specific misconception, failure case, interview trap) not generic definitions; sourced claims shown on screen; original diagrams made for the channel, not stock; structure varied by framework and checked in lens 7; cadence of ≥3/week held to a reviewed standard (no skipped gates to hit the number); a heterogeneous, not templated, launch batch (§5.6); no AI persona or fake expert; documented human review log; consistent named channel identity (brand, not persona). Residual risk remains and will be tested early with the first 10 videos |
 | Shorts revenue threshold or tiny RPM | Medium / High | Shorts as funnel; companion long-form, premium explainers, interview-prep material |
 | Telecom demand too small | Unknown / High | Portfolio (§4.4) with bridge and IP-networking videos |
 | TTS robotic or mispronounces jargon | Medium / Medium | Jargon test, lexicon, licensed local voice; paid TTS fallback needs author approval |
@@ -168,19 +208,19 @@ Approval stored once, bound to a content hash: `approved_hash` per gate, reset a
 
 ## 7. Open questions
 1. ✅ **LLM execution: interactive Claude Code, not API** (decided 2026-12-05).
-2. ❓ Budget ceiling per video / per month for any non-LLM cost (paid TTS fallback, stock audio)?
+2. ◐ Paid voice allowed on explicit per-case approval from a low-cost source (decided). ❓ Still open: a monthly ceiling for non-LLM cost (paid TTS, stock audio)?
 3. ✅ **Author will not narrate** (voice or face); TTS plan (decided).
 4. ❓ Author hours per week? ✅ Channel does not exist; **must be created** (P0-6).
 5. ❓ Studio eligibility: can only be read after the channel exists (§4.1).
-5a. ❓ Videos per week the review stage must sustain (affects session-usage budget in §5.5).
-5b. ❓ Channel name, niche positioning statement and brand identity (needed before P0-6).
-6. ❓ Cadence for the first 8 weeks (≤3/week suggested, agreed by reviewer, unvalidated).
+5a. ✅ ≥3 videos/week steady state; 30-video bootstrap before launch (decided). ❓ Author hours per video for human review, to size the bootstrap (§5.6).
+5b. ◐ Name "Hop by Hop" and positioning proposed (§4.8). ❓ Author verifies handle/domain/trademark and approves, or picks a fallback.
+6. ✅ Cadence: ≥3/week (decided; replaces the earlier ≤3 suggestion). Launch pattern (all 30 on day 1 vs ~10 + drip) is open, §5.6.
 7. ❓ Instagram/TikTok: **YouTube-only for the first 10 videos**, cross-post later (reviewer recommendation; accepted unless author objects). Note TikTok Creator Rewards may require >1 min ⚠, conflicting with the 60 s cap.
 8. ❓ Is long-form in scope? Reviewer suggests 5 Shorts → one ~8-minute compilation as the likely revenue path.
 9. ❓ Technical reviewer: author for RAN; external SME for IP/cloud?
 10. ❓ Languages: English only?
 11. ✅ Portfolio split 50/30/20 adopted (decided).
-12. ❓ Approve the lens set, severity rules and two-round cap in §5.5?
+12. ✅ Lens set, severity rules and two-round cap approved (decided).
 
 ## 8. Implementation plan (not started)
 
@@ -192,7 +232,8 @@ Approval stored once, bound to a content hash: `approved_hash` per gate, reset a
 | P0-3 | ~~Decide LLM execution model~~ **Resolved: interactive Claude Code.** Remaining: non-LLM cost ceiling (§7 Q2) | 0.5 h | Q2 answered |
 | P0-4 | Workbook fix (§5.1) | 0.5 d | IDs stable under sort/delete; runner reads plain values |
 | P0-5 | Voice spike: ≥2 local TTS engines (no author voice), jargon lexicon test, licence check | 1 d | Voice chosen or fallback decided; ❓ more than one listener |
-| P0-6 | **Create the YouTube channel** (name, handle, description, branding, positioning statement; new Google/brand account) and record Studio eligibility view | 0.5 d author | Channel exists; `policy-checklist.md` updated with Studio facts |
+| P0-6 | **Create the YouTube channel "Hop by Hop"** (verify handle/trademark first; description, branding per §4.8; new Google/brand account) and record Studio eligibility view | 0.5 d author | Channel exists; `policy-checklist.md` updated with Studio facts |
+| P0-7 | **Bootstrap sizing:** from P0-1/P0-5 results and the author's review hours, produce a batch estimate for 30 videos (scene kit size, production hours, review hours, TTS cost) and a launch-pattern decision (§5.6) | 0.5 d | Written estimate; author decides launch pattern |
 
 **P1**
 | # | Item | Effort |
@@ -242,6 +283,14 @@ Approval stored once, bound to a content hash: `approved_hash` per gate, reset a
 | Reviewer claims on Remotion/Piper/Playwright/TikTok/RPM | **Not adopted as fact**; each tagged ⚠ for verification | §5.4, §7 |
 | Fix architecture doc isometric-file note | **Accepted**; corrected in `00-architecture.md` | — |
 | Order: spike alongside research | **Accepted** | §3 |
+
+### 2026-12-05 — author decisions, round 2 (for architect review of v0.3)
+| Decision | Effect on plan |
+|---|---|
+| ≥3 videos/week; 30 videos on day 1 to bootstrap | New §5.6 and P0-7; cadence now a floor, not a cap; the bootstrap batch doubles as the test batch (§4.7); **new risk** of a burst of 30 videos looking mass-produced, with heterogeneity mitigations and an offered alternative (10 on day 1 + drip) |
+| Channel name and positioning left to the plan author | "Hop by Hop" proposed with positioning, differentiators, fallback names and identity tasks (§4.8); availability unverified |
+| Lens set, severity rules and two-round cap approved | §7 Q12 closed |
+| Paid voice allowed on explicit approval from a cheaper, quality source | §5.4 paid fallback procedure: compare ≥2 low-cost providers, price per minute, licence terms, per-case approval |
 
 ### 2026-12-05 — author decisions
 | Decision | Effect on plan |
