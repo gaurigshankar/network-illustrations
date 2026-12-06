@@ -6,8 +6,8 @@ Start here: `docs/00-architecture.md`, then `AGENTS.md`. Source brief: `../promp
 
 ## Decisions so far (confirmed with author, 2026-12-05)
 - First priority: foundation (audit, architecture, workbook, agent docs) before research/POC.
-- Rendering: Playwright frame capture + ffmpeg (not yet installed).
-- Narration: free/local TTS.
+- Rendering: Playwright frame capture + ffmpeg (not yet installed); final choice after the render spike (plan v0.6 §5.3).
+- Narration: local TTS first; paid TTS only on explicit approval within a $20/month soft ceiling; no author voice.
 - Primary platform: YouTube Shorts; repurpose to Reels/TikTok.
 
 ## Quick start

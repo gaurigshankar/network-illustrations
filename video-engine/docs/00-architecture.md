@@ -71,7 +71,7 @@ Per-topic working directory: `episodes/<topic_id>-<slug>/`
 | 2 hook | `research.json` | `hooks.json` (≥5 candidates, scores, selected) | `schemas/hooks.schema.json` |
 | 3 script | selected hook, research | `script.json` + `script.md` | `schemas/script.schema.json` |
 | 4 storyboard | script | `storyboard.json` (scenes with start/end ms, scene id, params) | `schemas/storyboard.schema.json` |
-| 5 render | storyboard, scene modules | `audio.wav`, `words.json`, `frames/`, `video.mp4` | — |
+| 5 render | storyboard, scene modules | `words.json` and a render manifest in the episode folder; `audio.wav`, `frames/`, `video.mp4` under gitignored `renders/<episode>/<run-id>/` | — |
 | 6 QA | everything | `qa.json` | `schemas/qa.schema.json` |
 | 7 publish | all | `publish.json` | `schemas/publish.schema.json` |
 
@@ -105,7 +105,7 @@ The runner refuses to advance past a gate without its cell set. Full render does
 
 - **Platform policy on automated/repetitive content** (YouTube "inauthentic content"): mitigated by original scripts, distinct visuals per topic, human review. Needs verification against current YouTube policy during research. ⚠
 - **Scene authoring cost**: every new topic needs visuals. Mitigate with a small kit of reusable components (packet, link, node, header-field, timeline, sequence diagram).
-- **TTS quality** may cap retention. Fallback: author-recorded voice.
+- **TTS quality** may cap retention. Fallback: paid TTS on explicit author approval within the $20/month soft ceiling (the author will not narrate; see plan v0.6 §5.3).
 - **LTE-heavy asset base** vs IP-networking demand: validate which pillar to lead with in research, don't assume.
 
 ## 8. Phases
