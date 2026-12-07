@@ -1,0 +1,28 @@
+{
+ "beats": [
+  {
+   "id": "b1",
+   "text": "When your phone talks to a tower, the tower is not one box. In LTE, the base station is called an eNodeB."
+  },
+  {
+   "id": "b2",
+   "text": "In 5G, the same job belongs to a gNB. The names differ, but both connect your phone's radio link to the rest of the network."
+  },
+  {
+   "id": "b3",
+   "text": "Inside a site, a link called CPRI can carry the raw radio samples between the radio unit and the baseband unit over fibre."
+  },
+  {
+   "id": "b4",
+   "text": "Further in, user traffic travels over the S1-U interface, from the eNodeB toward the core network."
+  },
+  {
+   "id": "b5",
+   "text": "So next time your signal drops, remember: there is a whole chain of equipment between your phone and the internet."
+  },
+  {
+   "id": "b6",
+   "text": "Next time, we follow one packet from that tower all the way to a website, one hop at a time."
+  }
+ ]
+}

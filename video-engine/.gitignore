@@ -1,0 +1,16 @@
+renders/
+episodes/**/frames/
+*.mp4
+*.wav
+node_modules/
+~$*.xlsx
+spikes/p0-1/out/
+.spike-tmp/
+spikes/p0-5/.venv/
+spikes/p0-5/models/
+spikes/p0-5/out/
+tools/voice/.venv/
+tools/voice/models/
+data/source-cache/
+.gstack/
+.context/

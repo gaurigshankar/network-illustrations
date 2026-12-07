@@ -1,0 +1,33 @@
+# Agent instructions — video-engine
+
+Goal: turn a topic in `data/topics.xlsx` into an original, technically accurate 9:16 educational video package, with human approval gates. Read `docs/00-architecture.md` first.
+
+## Ground rules
+- **Accuracy over engagement.** Every technical claim in a script needs a source in `research.json` (RFC, 3GPP spec, vendor doc, reputable paper). Unsourced claim → drop it or mark as hypothesis.
+- **Hooks must be paid off.** No clickbait, fake urgency, or promises the video doesn't deliver.
+- **Never overwrite author input.** Only fill empty cells in the workbook.
+- **Never advance past approval gates** (script, storyboard, draft-render, final video: each `Approved`, hash-bound). Never publish.
+- **Storyboard first:** no video creation before the storyboard passes the lens review (see `docs/02-research-and-implementation-plan.md` §5.5).
+- **Distinguish evidence from hypothesis** in all strategy/research docs; cite source + date.
+- **Be original.** Extract principles from other creators; don't copy structure, wording, or visuals.
+- Stages communicate only via files in `episodes/<id>-<slug>/` validated against `schemas/`.
+- Scenes must be deterministic: `seek(t)` only, seeded RNG, no wall-clock, vendored libs (no CDN).
+- Keep cost low: prefer local/free tools; flag any recurring cost before adding it.
+
+## Layout
+See architecture doc §5. Prompt templates in `prompts/`, one per stage. Existing interactive explainers live in `../docs/` — treat as source material to extract from, don't edit them for video needs.
+
+## Current status
+Foundation done. Research rounds 1-2 done; plan v0.6 (`docs/02-research-and-implementation-plan.md`) is under review and **nothing is implemented**. P0-0 done: `docs/03-topic-candidates.md`. P0-4 done: workbook fixed. P0-3 voice frozen (`config/voice.json`). P0-7a provisional sizing done (`docs/06-provisional-sizing.md`). P1-1, P1-2, P1-3, P1-5, P1-6 done; golden path T001 drafted, waiting for author gate 1 (docs/08-golden-path-log.md). Channel name: Hop by Bit (handle free per author; formal trademark search and domain open). Playwright, ffmpeg-static and d3 are installed as devDependencies; P0-1 spike partly done (`docs/04-p0-1-render-spike.md`, scene in `scenes/hop-path/`).
+
+## Commands
+`npm test` · `npm run check -- <ep>` (mechanical checks) · `npm run citations -- <ep>` · `npm run episode -- status <ep>` (what is next, who owns it) · `npm run voice -- <ep>` · `npm run render -- <ep> <voice-run> [--draft]` · `npm run review:plan -- <review.json>`.
+**Agents must never run `npm run approve`** (author-only, needs `AUTHOR_APPROVAL=1`). Always start a session with `npm run episode -- status <ep>`.
+
+## Conventions
+- Node ESM (`.mjs`), no TypeScript for now. `npm run workbook:build -- --force` rebuilds the workbook with the candidate topics (discards edits); `npm run workbook:sync` assigns IDs and priority. IDs and priority are plain values, never formulas.
+- Episode folder name: `T###-kebab-slug`.
+- Record non-obvious decisions in `docs/` with date and rationale.
+
+## Craft rules from the external panel review (apply to every new episode)
+See docs/12 and docs/13. Open on the visible consequence in the first frame and pay it off at the end; target 25-35 s; no permanent grey subtitle or yellow readout layers; vary scene grammar per upload; verify any reviewer suggestion against the cited source before applying (a model suggested a wrong TCP state); put vendor-variance caveats before the specifics; keep author-confirmed insights. T008 re-cut is the reference.

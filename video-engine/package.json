@@ -1,0 +1,23 @@
+{
+  "name": "video-engine",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Spreadsheet-driven short-form video pipeline for networking explainers",
+  "scripts": {
+    "workbook:build": "node tools/build-workbook.mjs",
+    "workbook:sync": "node tools/workbook-sync.mjs",
+    "check":"node tools/check-episode.mjs","review:plan":"node tools/review-plan.mjs","voice":"node tools/voice.mjs","render":"node tools/render.mjs","citations":"node tools/check-citations.mjs","episode":"node tools/episode.mjs","approve":"node tools/approve.mjs","workbook:check": "node tools/workbook-sync.mjs --check",
+    "test": "node --test tools/tests/*.test.mjs"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "d3": "^7.9.2",
+    "ffmpeg-static": "^5.3.0",
+    "playwright": "^1.65.2"
+  }
+}

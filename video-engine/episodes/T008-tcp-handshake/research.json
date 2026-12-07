@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "topic_id": "T008",
+  "inputs_hash": "sha256:0faecc13f224a11c0c3e0dd6e1095b06d660e0784109005bf61d30e32d5d859d",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The three-way handshake is the procedure used to establish a TCP connection.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5",
+        "excerpt": "The \"three-way handshake\" is the procedure used to establish a connection.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The principal reason for the three-way handshake is to prevent old duplicate connection initiations from causing confusion.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5",
+        "excerpt": "The principal reason for the three-way handshake is to prevent old duplicate connection initiations from causing confusion.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The first peer sends a SYN indicating the sequence numbers it will use.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5, Figure 6 text",
+        "excerpt": "TCP Peer A begins by sending a SYN segment indicating that it will use sequence numbers starting with sequence number 100.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The second peer replies with its own SYN and acknowledges the first SYN.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5, Figure 6 text",
+        "excerpt": "TCP Peer B sends a SYN and acknowledges the SYN it received from TCP Peer A.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The first peer then answers with an ACK for the second peer's SYN.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5, Figure 6 text",
+        "excerpt": "TCP Peer A responds with an empty segment containing an ACK for TCP Peer B's SYN",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The ACK itself does not occupy sequence number space.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5, Figure 6 text",
+        "excerpt": "the ACK does not occupy sequence number space",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "When an old duplicate SYN arrives, the receiving peer cannot tell it is old and responds normally.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5.1, Figure 8 text",
+        "excerpt": "TCP Peer B cannot tell that this is an old duplicate, so it responds normally",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The other peer detects the incorrect ACK field and returns a RST, and the receiving peer returns to LISTEN.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9293: Transmission Control Protocol (TCP)",
+        "type": "rfc",
+        "publication": "IETF, August 2022 (STD 7)",
+        "version": "RFC 9293",
+        "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+        "locator": "Section 3.5.1, Figure 8 text",
+        "excerpt": "TCP Peer A detects that the ACK field is incorrect and returns a RST (reset) with its SEQ field selected to make the segment believable. TCP Peer B, on receiving the RST, returns to the LISTEN state.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:924d366f2ab5440c325d65886339e8ec7d0d1b717273e4b4c7b673e2e49b8d8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "Two messages would be enough to open a connection.",
+    "The handshake only exists to say hello."
+  ],
+  "surprising_facts": [
+    "The reply SYN and the acknowledgment travel in one segment, so three messages do the work of four."
+  ],
+  "visual_opportunities": [
+    "sequence-diagram: three arrows between client and server with states"
+  ]
+}

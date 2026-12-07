@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T009",
+  "inputs_hash": "sha256:21c774afb6be22fc04e7f12047270d1be443317aba7b190d06071275f36adabf",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Before it can retrieve the website, the browser looks at the DNS to find the website IP address.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works",
+        "title": "MDN: How the web works",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "The other parts of the toolbox",
+        "excerpt": "the browser looks at the DNS to find the website's IP address",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a378629ec35d91df59e90e5f1b1a8e9be7c1366bdaaa9314949339033d86b26f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "DNS uses special servers that match the web address you type to the website real IP address.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works",
+        "title": "MDN: How the web works",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "DNS explained",
+        "excerpt": "This system uses special servers that match up a web address you type into your browser",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a378629ec35d91df59e90e5f1b1a8e9be7c1366bdaaa9314949339033d86b26f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The browser sends an HTTP request message to the server, asking it to send a copy of the website to the client.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works",
+        "title": "MDN: How the web works",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "So what happens, exactly?",
+        "excerpt": "The browser sends an HTTP request message to the server, asking it to send a copy of the website to the client.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a378629ec35d91df59e90e5f1b1a8e9be7c1366bdaaa9314949339033d86b26f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The server then starts sending the website files to the browser as a series of small chunks called packets.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works",
+        "title": "MDN: How the web works",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "So what happens, exactly?",
+        "excerpt": "then starts sending the website's files to the browser as a series of small chunks called",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a378629ec35d91df59e90e5f1b1a8e9be7c1366bdaaa9314949339033d86b26f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The browser assembles the small chunks into a complete web page and displays it to you.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works",
+        "title": "MDN: How the web works",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "So what happens, exactly?",
+        "excerpt": "The browser assembles the small chunks into a complete web page and displays it to you.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a378629ec35d91df59e90e5f1b1a8e9be7c1366bdaaa9314949339033d86b26f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "Tapping a link sends the page straight to your phone."
+  ],
+  "surprising_facts": [
+    "The page arrives as many small chunks, and the first step is an address lookup."
+  ],
+  "visual_opportunities": [
+    "waterfall: four rows (look up, ask, receive, assemble) filling in turn; the receive row drawn as small chunks"
+  ]
+}

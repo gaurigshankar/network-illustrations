@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T009",
+  "inputs_hash": "sha256:ac2be6f6f665a78572f62fcfb16fe7255cf8f9d219f06faf50008bd1c3b62cc6",
+  "titles": [
+    "What happens in the seconds after you tap a link?",
+    "Tap a link: look up, ask, receive, assemble",
+    "How a web page reaches your phone, in four steps"
+  ],
+  "descriptions": {
+    "youtube": "You tap a link. Before the page appears, four things happen: the browser looks up the server address with DNS, sends an HTTP request, receives the page as small packets, and assembles it.\n\nBar lengths and the number of chunks are illustrations, not measurements. A connection is also set up between the lookup and the request; see the TCP handshake short for that. Narration is synthetic (text-to-speech).\n\nSource: MDN Web Docs, How the web works.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Tap a link: look up, ask, receive, assemble. Narration is synthetic.",
+    "tiktok": "What happens after you tap a link? Four steps. Narration is synthetic."
+  },
+  "hashtags": [
+    "#networking",
+    "#DNS",
+    "#HTTP",
+    "#internet",
+    "#computernetworks",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: MDN Web Docs, How the web works. Bar lengths are illustrative. Narration is synthetic. Corrections welcome.",
+  "engagement_question": "Which of the four steps do you think is slowest on a bad connection?",
+  "references": [
+    "MDN Web Docs, How the web works. https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works"
+  ],
+  "related_topic_ids": [
+    "T008",
+    "T012"
+  ],
+  "cover_file": "renders/T009-tap-a-link/20261207T031221Z-a465a4/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

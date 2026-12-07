@@ -1,0 +1,5 @@
+# Stage 4: Storyboard  (prepend `00-common.md`)
+Input: approved `script.json`, `scenes/` inventory. Output: `storyboard.json` (1080x1920, 30 fps).
+One entry per script beat, keyed by `beat_id`. **No absolute milliseconds**: give `duration_hint_s`; real durations come from `words.json` (TTS timings), and the renderer fits scenes to them. For each beat: `scene_module` + `params` **or** `missing_module {name, reason, effort}` (never both, never invented params), `on_screen_text` (<= 14 words), `visual`, `animation`, `transition`, `viewport`, `sfx`, `caption_style`, `claim_ids` (subset of the script beat's). Add a `cover` (title text <= 60 chars + scene).
+Visuals must explain, not decorate; keep text inside safe zones (top 200 px, bottom 330 px reserved for UI and captions). Vary structure from recent episodes: the template-similarity check fails on >=2 identical scene sequences.
+Then run the feasibility pre-check: list missing modules with effort, estimated render time (about 3.3x clip length), and any scene that needs author-supplied photos.

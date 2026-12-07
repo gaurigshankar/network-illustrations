@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "topic_id": "T002",
+  "inputs_hash": "sha256:c2b36d0cecda31f979454ddd62eea2af3194ead8a00d4db0467e777507993eca",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "One packet, three forms",
+    "scene_module": "form-chain",
+    "params": {
+      "title": "One packet, three forms",
+      "stops": [
+        {
+          "t": 0,
+          "station": 2,
+          "form": "samples"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 8,
+      "scene_module": "form-chain",
+      "params": {
+        "duration": 8,
+        "title": "One packet, three forms",
+        "stops": [
+          {
+            "t": 0,
+            "station": 0,
+            "form": "packet"
+          },
+          {
+            "t": 2.4,
+            "station": 1,
+            "form": "wave"
+          },
+          {
+            "t": 4.6,
+            "station": 3,
+            "form": "samples"
+          },
+          {
+            "t": 6.8,
+            "station": 4,
+            "form": "packet"
+          }
+        ]
+      },
+      "on_screen_text": "One packet, three forms",
+      "visual": "the dot rides down the chain while the token changes packet, wave, samples, packet",
+      "animation": "dot moves, token changes",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "form-chain",
+      "params": {
+        "duration": 5,
+        "title": "Phone: packet to radio wave",
+        "stops": [
+          {
+            "t": 0,
+            "station": 0,
+            "form": "packet"
+          },
+          {
+            "t": 2.2,
+            "station": 1,
+            "form": "wave"
+          }
+        ]
+      },
+      "on_screen_text": "Phone makes a radio wave",
+      "visual": "dot leaves the phone and the packet becomes a wave",
+      "animation": "packet turns into a wave",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 9,
+      "scene_module": "form-chain",
+      "params": {
+        "duration": 9,
+        "title": "Radio unit: wave to numbers",
+        "stops": [
+          {
+            "t": 0,
+            "station": 1,
+            "form": "wave"
+          },
+          {
+            "t": 3,
+            "station": 2,
+            "form": "samples"
+          }
+        ]
+      },
+      "on_screen_text": "Radio unit makes numbers",
+      "visual": "wave reaches the antenna, then the radio unit where it becomes I/Q samples",
+      "animation": "wave turns into samples",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5,
+      "scene_module": "form-chain",
+      "params": {
+        "duration": 5,
+        "title": "Fibre to the baseband unit",
+        "stops": [
+          {
+            "t": 0,
+            "station": 2,
+            "form": "samples"
+          },
+          {
+            "t": 2.2,
+            "station": 3,
+            "form": "samples"
+          }
+        ]
+      },
+      "on_screen_text": "Samples ride the fibre",
+      "visual": "samples unchanged from radio unit to baseband unit",
+      "animation": "dot moves down",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8,
+      "scene_module": "form-chain",
+      "params": {
+        "duration": 8,
+        "title": "Back to a packet",
+        "stops": [
+          {
+            "t": 0,
+            "station": 3,
+            "form": "samples"
+          },
+          {
+            "t": 2,
+            "station": 3,
+            "form": "packet"
+          },
+          {
+            "t": 5.2,
+            "station": 4,
+            "form": "packet"
+          }
+        ]
+      },
+      "on_screen_text": "Back to the original packet",
+      "visual": "samples decode into the packet, which moves on to the core",
+      "animation": "samples turn into a packet",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

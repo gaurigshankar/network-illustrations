@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T005",
+  "inputs_hash": "sha256:eb15e5634e356935bb3431b11fb56a9f6f90858874741865ca3bc799149a1648",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Why put the radio at the top of a tall tower, right next to the antenna?",
+      "framework": "Open loop",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The radio is bolted to the tower, not kept in the cabinet. Why?",
+      "framework": "Contrast",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A cell tower carries one thin fibre where it once carried many heavy cables. Why?",
+      "framework": "Surprising fact",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Where should the radio live: in the cabinet, or on the tower?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Most of a radio signal can be lost before it reaches the antenna.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Direct question; the answer (less coax loss, lighter cable) lands in the final beat. h3 overclaims (\"most\") so it is rejected."
+}

@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T006",
+  "inputs_hash": "sha256:ae3de47258c3bfa5a1e917b853141d80fed6b0117c31fe720d68790fdeaeb9d8",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Each tower has three sets of directional antennas aimed in three directions, 120 degrees for each cell, totalling 360 degrees.",
+      "kind": "fact",
+      "source": {
+        "title": "Wikipedia: Cellular network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "url": "https://en.wikipedia.org/wiki/Cellular_network",
+        "locator": "Cell layout paragraph",
+        "excerpt": "Each tower has three sets of directional antennas aimed in three different directions with 120 degrees for each cell (totaling 360 degrees)",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:369cdc55e740509ea88c3a1ba1670e469593ee71c9f5221002e26e90cb01b317"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "For a typical three-sector antenna the signal is half strength (3 dB down) at 33 degrees either side of centre, a horizontal beamwidth of about 66 degrees.",
+      "kind": "fact",
+      "source": {
+        "title": "Wikipedia: Sector antenna",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "url": "https://en.wikipedia.org/wiki/Sector_antenna",
+        "locator": "Radiation pattern paragraph",
+        "excerpt": "the signal strength at the ±33° directions is half (3 dB down) from its peak value at the center",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:de213a7dcddaa55f6118d910abb6d811fe318118e76dd5f0d7526f1d0507d949"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "A sector antenna has a fan-shaped pattern, wide in the horizontal direction and relatively narrow in the vertical direction.",
+      "kind": "fact",
+      "source": {
+        "title": "Wikipedia: Sector antenna",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "url": "https://en.wikipedia.org/wiki/Sector_antenna",
+        "locator": "Radiation pattern paragraph",
+        "excerpt": "wide in the horizontal direction and relatively narrow in the vertical direction",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:de213a7dcddaa55f6118d910abb6d811fe318118e76dd5f0d7526f1d0507d949"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "With sectorised antennas on a tower, the strength and angle can be varied for each sector depending on coverage from other towers.",
+      "kind": "fact",
+      "source": {
+        "title": "Wikipedia: Cell site",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "url": "https://en.wikipedia.org/wiki/Cell_site",
+        "locator": "Coverage paragraph",
+        "excerpt": "it is possible to vary the strength and angle for each sector depending on the coverage from other towers in the area",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:c9affd45b8206ce63d4e774e31968e924e95df8542ac4a2433e53c23a24948b0"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "Towers can be drawn at the corners of the hexagons where three cells converge.",
+      "kind": "fact",
+      "source": {
+        "title": "Wikipedia: Cellular network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "url": "https://en.wikipedia.org/wiki/Cellular_network",
+        "locator": "Cell layout paragraph",
+        "excerpt": "towers located at the corners of the hexagons where three cells converge",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:369cdc55e740509ea88c3a1ba1670e469593ee71c9f5221002e26e90cb01b317"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "The tower serves three different cells, which greatly increases the chance of a usable signal from at least one direction.",
+      "kind": "fact",
+      "source": {
+        "title": "Wikipedia: Cellular network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "url": "https://en.wikipedia.org/wiki/Cellular_network",
+        "locator": "Cell layout paragraph",
+        "excerpt": "greatly increases the chances of receiving a usable signal from at least one direction",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:369cdc55e740509ea88c3a1ba1670e469593ee71c9f5221002e26e90cb01b317"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "In the author explainer a typical site has sectors at 0, 120 and 240 degrees azimuth.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's LTE site explainer (docs/lte-site-isometric.html)",
+        "type": "author",
+        "publication": "repo explainer, sector table",
+        "url": "docs/lte-site-isometric.html",
+        "locator": "sector table",
+        "excerpt": "0° / 120° / 240° azimuth (typical)",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:123e7f075d5659c3e2932504fca1d84a69cfb0223991827d60ad5625cb0bfc69"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "One omnidirectional antenna on top of the tower covers everything around it."
+  ],
+  "surprising_facts": [
+    "A tower sits where three cells meet and serves all three."
+  ],
+  "visual_opportunities": [
+    "sector-map: top-down clover of three wedges; beam width; per-sector tuning; hexagon cells meeting at the tower"
+  ]
+}

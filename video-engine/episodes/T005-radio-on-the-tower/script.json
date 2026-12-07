@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "topic_id": "T005",
+  "inputs_hash": "sha256:5ecd5353ed377a6a8589fcbd81e5732f1a8a32be06807b473cf75a8865e845ba",
+  "learning_outcome": "Explain why the radio unit is mounted at the tower top and what the fibre run replaces.",
+  "approx_duration_s": 47,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Why put the radio at the top of a tall tower, right next to the antenna?",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Older sites kept the radio in a cabinet on the ground. A long coax cable carried its signal all the way up the tower.",
+      "claim_ids": [
+        "c01",
+        "c06"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "But coax weakens high frequency signals along the way, so the radio needed extra power just to make up for the loss.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "So the radio moved up beside the antenna. Now only a short coax jumper remains, and its loss is tiny.",
+      "claim_ids": [
+        "c01",
+        "c05",
+        "c07"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "The long run down to the ground is fibre instead, thin and light. One fibre cable can replace many coax cables.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "That is why the radio sits on the tower: less signal lost in cable, and far less cable weight up the mast.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    }
+  ]
+}

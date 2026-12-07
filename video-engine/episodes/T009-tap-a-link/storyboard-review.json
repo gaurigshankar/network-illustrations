@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "topic_id": "T009",
+  "inputs_hash": "sha256:ac2be6f6f665a78572f62fcfb16fe7255cf8f9d219f06faf50008bd1c3b62cc6",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified in MDN How the web works"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The video skips the connection setup (TCP, and TLS for HTTPS) that sits between the lookup and the request; MDN lists only the four steps shown.",
+          "fix": "Description notes that a connection is set up first; link T008 (handshake) as related.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Eight chunks on screen are a picture; a real page is far more packets.",
+          "fix": "Description says the chunk count is illustrative.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "Bars are all about equal length though real steps differ a lot in time.",
+          "fix": "Description says bar lengths are not measured times.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Row labels are 44 px, at the guideline; colour is paired with a text label per row.",
+          "fix": "None needed.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

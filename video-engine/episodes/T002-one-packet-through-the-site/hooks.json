@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T002",
+  "inputs_hash": "sha256:49f876bc6bad336b2d3951aae14f186d6c6f28c27ed5fd01d62ac342f837fe3e",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone sends one packet. Before it leaves the cell site, it is a radio wave, then numbers, then a packet again.",
+      "framework": "Consequence first",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your phone sends one packet. How many different forms does it take before it leaves the site?",
+      "framework": "Prediction & reveal",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A packet is never sent over the air as a packet.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Where does a packet from your phone stop being a packet?",
+      "framework": "Open loop",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Radio wave, fibre, numbers: the three lives of one packet.",
+      "framework": "Contrast",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Consequence-first: the viewer sees the packet change form in the first seconds and the last beat pays it off. h3 says \"never\", an overclaim, so it is a scored alternative only."
+}

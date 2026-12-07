@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "topic_id": "T004",
+  "inputs_hash": "sha256:b645311ea14aea93f2e2d17ce843a63361581de64a8ed9d76495e7aab3aa0756",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "What the radio lights mean",
+    "scene_module": "led-panel",
+    "params": {
+      "title": "What the radio lights mean",
+      "note": "Labels vary by vendor",
+      "leds": [
+        {
+          "steps": [
+            {
+              "t": 0,
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "steps": [
+            {
+              "t": 0,
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "steps": [
+            {
+              "t": 0,
+              "color": "off"
+            }
+          ]
+        }
+      ],
+      "readout": [
+        {
+          "t": 0,
+          "text": "Is colour the whole story?"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5,
+      "scene_module": "led-panel",
+      "params": {
+        "duration": 5,
+        "title": "Green good, red bad?",
+        "note": "Is that the whole story?",
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 1.5,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 1.5,
+            "text": "Is colour the whole story?"
+          }
+        ]
+      },
+      "on_screen_text": "Is colour the whole story?",
+      "visual": "status window; green then red light up",
+      "animation": "lights switch on",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "led-panel",
+      "params": {
+        "duration": 6,
+        "title": "The status window",
+        "note": "Labels vary by vendor: RUN / ALM / RF",
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1.5,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 2.5,
+                "color": "amber"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 3.5,
+                "color": "green"
+              }
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Three or four small lights",
+      "visual": "recessed window with three lights coming on in turn",
+      "animation": "lights come on one by one",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c08",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8,
+      "scene_module": "led-panel",
+      "params": {
+        "duration": 8,
+        "title": "Green",
+        "note": "RUN light",
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0.3,
+                "color": "green"
+              },
+              {
+                "t": 4,
+                "color": "green",
+                "blink": true
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Steady: running normally"
+          },
+          {
+            "t": 4,
+            "text": "Blinking: starting or loading"
+          }
+        ]
+      },
+      "on_screen_text": "Steady vs blinking green",
+      "visual": "RUN light steady then blinking",
+      "animation": "light changes state",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 8,
+      "scene_module": "led-panel",
+      "params": {
+        "duration": 8,
+        "title": "Red and amber",
+        "note": "ALM light",
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0.3,
+                "color": "red"
+              },
+              {
+                "t": 4,
+                "color": "amber",
+                "blink": true
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Steady red: an alarm"
+          },
+          {
+            "t": 4,
+            "text": "Amber or blinking: warning"
+          }
+        ]
+      },
+      "on_screen_text": "Red alarm; amber warning",
+      "visual": "ALM light steady red then blinking amber",
+      "animation": "light changes state",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8,
+      "scene_module": "led-panel",
+      "params": {
+        "duration": 8,
+        "title": "A light is not a diagnosis",
+        "note": "ALM light",
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "It only says an alarm exists"
+          }
+        ],
+        "next": [
+          {
+            "t": 3,
+            "text": "Next: read the alarm at the baseband unit"
+          }
+        ]
+      },
+      "on_screen_text": "Read the actual alarm",
+      "visual": "red light with a next-step line appearing",
+      "animation": "next step appears",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 7,
+      "scene_module": "led-panel",
+      "params": {
+        "duration": 7,
+        "title": "All lights dark",
+        "note": "Think power first",
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 1.2,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "amber"
+              },
+              {
+                "t": 1.2,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 1.2,
+                "color": "off"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 1.5,
+            "text": "Dark: a power problem first"
+          }
+        ],
+        "next": [
+          {
+            "t": 3.5,
+            "text": "Start at the cabinet breaker"
+          }
+        ]
+      },
+      "on_screen_text": "All dark: check power first",
+      "visual": "lights go out, breaker next step appears",
+      "animation": "lights switch off",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b07",
+      "duration_hint_s": 9,
+      "scene_module": "led-panel",
+      "params": {
+        "duration": 9,
+        "title": "A clue, not a diagnosis",
+        "note": "Shade the window, then read the alarm",
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0.5,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 1.5,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 2.5,
+            "text": "The light is a clue"
+          }
+        ],
+        "next": [
+          {
+            "t": 4,
+            "text": "Then read the alarm"
+          }
+        ]
+      },
+      "on_screen_text": "Clue, not diagnosis",
+      "visual": "green and red lights lit; takeaway lines appear",
+      "animation": "lines appear in turn",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c07"
+      ]
+    }
+  ]
+}

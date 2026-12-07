@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T006",
+  "inputs_hash": "sha256:a5d227d5ee9459e14fca6e3e8948922d86653f3f5fcefac9020c39ae25281880",
+  "titles": [
+    "Why does a cell tower have three antennas?",
+    "The three-leaf clover on every cell tower",
+    "Cell tower sectors explained in 35 seconds"
+  ],
+  "descriptions": {
+    "youtube": "From above, one cell tower looks like a three-leaf clover: three sector antennas, about 120 degrees each. This short shows the sectors, a sector antenna beam, why each sector can be tuned on its own, and how a tower sits where three cells meet.\n\nWedge and hexagon shapes are illustrations, not coverage maps. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia (Cellular network, Sector antenna, Cell site); author LTE site explainer.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "One tower, three antennas: the clover on every cell site, explained. Narration is synthetic.",
+    "tiktok": "Why does a cell tower have three antennas? Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#celltower",
+    "#5G",
+    "#LTE",
+    "#antenna",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia pages on Cellular network, Sector antenna and Cell site, and my LTE site explainer. Shapes are illustrative, not measured coverage. Narration is synthetic. Corrections welcome.",
+  "engagement_question": "Which way does the nearest cell tower to you point? Can you spot all three antennas?",
+  "references": [
+    "Wikipedia, Cellular network. https://en.wikipedia.org/wiki/Cellular_network",
+    "Wikipedia, Sector antenna. https://en.wikipedia.org/wiki/Sector_antenna",
+    "Wikipedia, Cell site. https://en.wikipedia.org/wiki/Cell_site",
+    "Author LTE site explainer: docs/lte-site-isometric.html (this repository)"
+  ],
+  "related_topic_ids": [
+    "T005",
+    "T004"
+  ],
+  "cover_file": "renders/T006-three-sectors/20261206T232822Z-08a8ed/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

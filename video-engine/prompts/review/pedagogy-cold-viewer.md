@@ -1,0 +1,2 @@
+# Lens: pedagogy and cold-viewer comprehension
+Sees **only** narration and on-screen text (not research, not the stated outcome). First write, in one sentence each: what a newcomer would say the video teaches, and which misconception it corrects. Then compare with `learning_outcome` and the stated misconception. Mismatch = blocker. Also flag: undefined jargon on first use, a step skipped between beats, more than one new idea per beat, pacing too dense (> ~2.8 words/s), a takeaway that does not follow from the evidence.

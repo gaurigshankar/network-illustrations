@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "topic_id": "T004",
+  "inputs_hash": "sha256:d12c7a3340430d6e0c30095bb4c95d7e77ae644064f2ef62852424e1b8c007b3",
+  "checks": [
+    {
+      "name": "npm run check (29 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "9/9 excerpts verified in the author RRU guide"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.4 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:46.73"
+    },
+    {
+      "name": "caption_coverage",
+      "result": "pass",
+      "detail": "36 caption cues; word timings 0/135 interpolated"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content ends about y 1290; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "LEDs blink at 1 Hz (two states per second), below the 3 flashes per second threshold; no full-frame flashes"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims c01-c09 with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 asks whether colour is the whole story; payoff b05 answers via c05"
+    },
+    {
+      "name": "source_independence",
+      "result": "skipped",
+      "detail": "single author source; no vendor hardware guide fetched (open minor f1)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Re-rendered after the external panel review fixes (docs/13-panel-review-triage.md); all author approvals reset. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

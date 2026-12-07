@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T007",
+  "inputs_hash": "sha256:d057e7c8a5dcfab42ceaeb20a545a21ef6ceca366da18ff08f0978c42765259c",
+  "titles": [
+    "After the cell tower: how a packet reaches a website",
+    "From tower to website: the packet's trip",
+    "Why the Internet is a network of networks"
+  ],
+  "descriptions": {
+    "youtube": "Your packet has left the cell tower. It still crosses the mobile core, then a chain of ISP networks, to reach one website. Routers keep forwarding instructions for whole groups of addresses, and that whole infrastructure of networks is the Internet.\n\nThe stations shown are simplified; real paths have more hops. Narration is synthetic (text-to-speech).\n\nSources: MDN Web Docs, How does the Internet work; author LTE signal-chain explainer.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "After the tower, your packet crosses a network of networks. Narration is synthetic.",
+    "tiktok": "How a packet gets from the cell tower to a website. Narration is synthetic."
+  },
+  "hashtags": [
+    "#networking",
+    "#internet",
+    "#ISP",
+    "#routers",
+    "#telecom",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: MDN Web Docs (How does the Internet work) and my LTE signal-chain explainer. The path is simplified. Narration is synthetic. Corrections welcome.",
+  "engagement_question": "Have you ever run traceroute? How many hops did you see?",
+  "references": [
+    "MDN Web Docs, How does the Internet work? https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+    "Author LTE signal-chain explainer: docs/lte-signal-chain.html (this repository)"
+  ],
+  "related_topic_ids": [
+    "T002",
+    "T009"
+  ],
+  "cover_file": "renders/T007-tower-to-website/20261207T031521Z-a90841/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

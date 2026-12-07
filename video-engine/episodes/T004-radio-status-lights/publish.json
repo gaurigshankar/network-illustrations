@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T004",
+  "inputs_hash": "sha256:d12c7a3340430d6e0c30095bb4c95d7e77ae644064f2ef62852424e1b8c007b3",
+  "titles": [
+    "What do the lights on a radio unit really mean?",
+    "Steady green, blinking green, red: radio unit status lights",
+    "Dead radio or dead power? Read the lights the right way"
+  ],
+  "descriptions": {
+    "youtube": "Green is good, red is bad: is that the whole story with the status lights on a cell site radio unit? Steady green usually means running normally, blinking green means starting up or loading software, steady red means an alarm has been raised, and amber or blinking red means a warning or degraded state. But the light only says an alarm exists: read the actual alarm at the baseband unit before touching hardware. If every light is dark, think power first and start at the cabinet breaker.\n\nLED labels and meanings vary by vendor. Narration is synthetic (text-to-speech).\n\nSource: author RRU field guide.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Green good, red bad? Not the whole story. A radio unit light is a clue, not a diagnosis. Labels vary by vendor. Narration is synthetic.",
+    "tiktok": "What do the lights on a cell radio unit mean? Labels vary by vendor. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#celltower",
+    "#5G",
+    "#LTE",
+    "#fieldtech",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: my RRU field guide. LED colours and labels vary by vendor, so check your own hardware manual. Narration is synthetic. Corrections welcome.",
+  "engagement_question": "What is the strangest thing a status light has told you, or failed to tell you?",
+  "references": [
+    "Author RRU field guide, status LED cluster: docs/rru-field-guide.html (this repository)"
+  ],
+  "related_topic_ids": [
+    "T005",
+    "T013"
+  ],
+  "cover_file": "renders/T004-radio-status-lights/20261206T201147Z-d0fd79/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

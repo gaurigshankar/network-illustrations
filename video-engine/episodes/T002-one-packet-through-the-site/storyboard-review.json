@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T002",
+  "inputs_hash": "sha256:fcf61ab71e3a895439fc6fe99b79478b79f50a215b432daa373936f9ecd63b0f",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "7/7 excerpts verified in the author LTE signal-chain explainer"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Every claim comes from one source, the author explainer (no neutral source yet); it covers the uplink path only and says its values are representative.",
+          "fix": "Add a 3GPP or vendor source for the baseband/radio split before upload.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "\"Three forms\" counts packet, radio wave and I/Q samples; the packet form returns at the end. Fibre carries the samples as bits, so it is not a fourth form.",
+          "fix": "Description explains the counting; no change to narration.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "\"Samples\" and \"radio unit\" are not defined for a newcomer; the screen shows example number pairs, which are illustrative, not real samples.",
+          "fix": "Description says the numbers are illustrative.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The hook beat names the answer; the remaining beats explain how, which keeps the payoff early (30 s total).",
+          "fix": "None needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Form is shown by shape and by a text label, not by colour alone.",
+          "fix": "None needed.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

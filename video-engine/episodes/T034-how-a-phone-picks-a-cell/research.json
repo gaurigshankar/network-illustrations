@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T034",
+  "inputs_hash": "sha256:f4ccf6f8e867e5cf6486c4cd5a06d5cefc2ece26d0f1f5005a3a54b513366b9b",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Cell search and selection is the first step a UE takes when trying to gain access to an LTE network.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.mathworks.com/help/wireless-hdl/ug/lte-hdl-cell-search.html",
+        "title": "MathWorks: LTE HDL Cell Search",
+        "type": "vendor",
+        "publication": "MathWorks documentation (Wireless HDL Toolbox)",
+        "locator": "Introduction",
+        "excerpt": "Cell search and selection is the first step taken by User Equipment (UE) in attempting to gain access to an LTE network.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ed2bbb0b63ae74163ffdca7d66037a1e4b6c07885f0470ee9066c599305e7af5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The procedure involves detecting candidate eNodeB signals and then selecting one to synchronize to.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.mathworks.com/help/wireless-hdl/ug/lte-hdl-cell-search.html",
+        "title": "MathWorks: LTE HDL Cell Search",
+        "type": "vendor",
+        "publication": "MathWorks documentation (Wireless HDL Toolbox)",
+        "locator": "Introduction",
+        "excerpt": "The cell search and selection procedure involves detecting candidate eNodeB signals and then selecting one to synchronize to.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ed2bbb0b63ae74163ffdca7d66037a1e4b6c07885f0470ee9066c599305e7af5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The cell ID of the eNodeB is encoded in the PSS and SSS synchronization signals.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.mathworks.com/help/wireless-hdl/ug/lte-hdl-cell-search.html",
+        "title": "MathWorks: LTE HDL Cell Search",
+        "type": "vendor",
+        "publication": "MathWorks documentation (Wireless HDL Toolbox)",
+        "locator": "Appendix A",
+        "excerpt": "The cell ID of the eNodeB is encoded in the PSS and SSS.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ed2bbb0b63ae74163ffdca7d66037a1e4b6c07885f0470ee9066c599305e7af5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "There are 3 times 168, so 504, possible cell IDs.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.mathworks.com/help/wireless-hdl/ug/lte-hdl-cell-search.html",
+        "title": "MathWorks: LTE HDL Cell Search",
+        "type": "vendor",
+        "publication": "MathWorks documentation (Wireless HDL Toolbox)",
+        "locator": "Appendix A",
+        "excerpt": "there are 3 * 168 = 504 possible cell IDs",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ed2bbb0b63ae74163ffdca7d66037a1e4b6c07885f0470ee9066c599305e7af5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In this implementation the PSS detection aims to pick the strongest cell by taking the maximum PSS correlation metric within a 10 ms window.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.mathworks.com/help/wireless-hdl/ug/lte-hdl-cell-search.html",
+        "title": "MathWorks: LTE HDL Cell Search",
+        "type": "vendor",
+        "publication": "MathWorks documentation (Wireless HDL Toolbox)",
+        "locator": "Appendix B",
+        "excerpt": "The PSS detection algorithm aims to pick the strongest cell by picking the maximum PSS correlation metric within a 10 ms time window.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ed2bbb0b63ae74163ffdca7d66037a1e4b6c07885f0470ee9066c599305e7af5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "Once cell search completes, the UE can demodulate the cell OFDM signal and recover its Master Information Block (MIB).",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.mathworks.com/help/wireless-hdl/ug/lte-hdl-cell-search.html",
+        "title": "MathWorks: LTE HDL Cell Search",
+        "type": "vendor",
+        "publication": "MathWorks documentation (Wireless HDL Toolbox)",
+        "locator": "Introduction",
+        "excerpt": "the UE can demodulate the OFDM signal transmitted by the cell and recover its Master Information Block (MIB)",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ed2bbb0b63ae74163ffdca7d66037a1e4b6c07885f0470ee9066c599305e7af5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "A phone simply connects to the nearest tower."
+  ],
+  "surprising_facts": [
+    "Each cell announces an ID through two synchronization signals, one of 504 values."
+  ],
+  "visual_opportunities": [
+    "cell-pick: three towers, phone hears all, reads IDs, picks the strongest, reads the broadcast"
+  ]
+}
