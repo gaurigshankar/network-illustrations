@@ -4,16 +4,25 @@
   "slug": "tower-to-website",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a2fdd2e69dce48054172db0e9d48c2b00a7f15be939a8a2c2837a35705e980e7",
+      "approved_at": "2026-12-07T03:59:22Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d057e7c8a5dcfab42ceaeb20a545a21ef6ceca366da18ff08f0978c42765259c",
+      "approved_at": "2026-12-07T03:59:22Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d057e7c8a5dcfab42ceaeb20a545a21ef6ceca366da18ff08f0978c42765259c",
+      "approved_at": "2026-12-07T03:59:23Z",
+      "by": "author"
     }
   }
 }
