@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T002",
+  "inputs_hash": "sha256:fcf61ab71e3a895439fc6fe99b79478b79f50a215b432daa373936f9ecd63b0f",
+  "titles": [
+    "What happens to a packet from your phone at the cell site?",
+    "One packet, three forms: from your phone to the baseband unit",
+    "Your phone packet becomes a radio wave, then numbers, then a packet"
+  ],
+  "descriptions": {
+    "youtube": "Your phone sends one packet. Before it leaves the cell site it has been a radio wave, then digital samples, then a packet again. This short follows the uplink path: phone, antenna, radio unit, fibre, baseband unit, core network.\n\nThe number pairs on screen are illustrative, not real samples. \"Three forms\" counts packet, radio wave and I/Q samples. Narration is synthetic (text-to-speech).\n\nSource: the author LTE signal-chain explainer in this project.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "One phone packet becomes a radio wave, then numbers, then a packet again. Narration is synthetic.",
+    "tiktok": "What happens to a packet from your phone at the cell site? Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#LTE",
+    "#5G",
+    "#networking",
+    "#celltower",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: my LTE signal-chain explainer. The sample numbers on screen are illustrative. Narration is synthetic. Corrections welcome.",
+  "engagement_question": "Where in this chain would you look first if uploads were slow but downloads were fine?",
+  "references": [
+    "Author LTE signal-chain explainer: docs/lte-signal-chain.html (this repository)"
+  ],
+  "related_topic_ids": [
+    "T005",
+    "T004"
+  ],
+  "cover_file": "renders/T002-one-packet-through-the-site/20261207T025405Z-3800c2/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

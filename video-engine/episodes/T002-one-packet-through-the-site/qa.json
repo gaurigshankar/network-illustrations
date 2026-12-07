@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T002",
+  "inputs_hash": "sha256:fcf61ab71e3a895439fc6fe99b79478b79f50a215b432daa373936f9ecd63b0f",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "7/7 excerpts verified (author LTE signal-chain explainer)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.5 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:29.39"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow wedge transitions"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims c01-c07 with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 shows the packet changing form; payoff b05 returns it to a packet (c06, c07)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "single author source for all claims; open minor f1"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Existing-explainer episode on a new scene (form-chain). Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

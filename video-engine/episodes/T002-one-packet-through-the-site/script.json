@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "topic_id": "T002",
+  "inputs_hash": "sha256:e03e253b7ed56f84d271b150d6872408b5dbd2d5b54e81006ae74e22b5ae0977",
+  "learning_outcome": "Describe how an uplink packet changes form on its way from the phone to the baseband unit.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone sends one packet. Before it leaves the cell site, it is a radio wave, then numbers, then a packet again.",
+      "claim_ids": [
+        "c01",
+        "c04",
+        "c06"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "First, the phone modulates the packet onto a radio signal and sends it.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The antenna captures the very weak wave, and a short coax jumper carries it to the radio unit, which turns it into numbers.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Fibre carries those samples to the baseband unit, bit for bit.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "There they are decoded back into the original packet, which goes on to the core network unchanged.",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

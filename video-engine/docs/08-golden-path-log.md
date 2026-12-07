@@ -51,3 +51,6 @@ New scene `sector-map` (top-down wedges; a different visual grammar from the seq
 
 ## T006 and T008 approved; T012 greenfield episode
 Author approved T006 (all three gates) and the T008 re-cut (all three gates). T012 "bandwidth vs latency" is the greenfield IP episode (no existing explainer): new scene `pipe-trip`, consequence-first hook, 6 beats, 35.9 s, claims from MDN (neutral) plus one Wikipedia-backed hypothesis (c06, hedged in the narration; review f1 asks for a direct source). Gates pending. Render: renders/T012-bandwidth-vs-latency/20261207T022410Z-f533b6/final.mp4.
+
+## T012 approved; T002 one packet through the site
+Author approved T012 (all three gates). T002 drafted from the author's LTE signal-chain explainer (uplink path): new scene `form-chain` (a dot rides down five stations while a token changes between IP packet, radio wave and I/Q samples), consequence-first hook, 5 beats, 29.4 s, 7 claims all from the single author source (review f1: add a neutral 3GPP or vendor source before upload). Gates pending. Render: renders/T002-one-packet-through-the-site/20261207T025405Z-3800c2/final.mp4.
