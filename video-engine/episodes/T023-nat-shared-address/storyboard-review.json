@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T023",
+  "inputs_hash": "sha256:6f7534294514defdd1b5a2fc5d0b6ef1b3f2b96cba472591e4bdb36819070157",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified in Wikipedia Network address translation"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Wikipedia is a tertiary source; the narration avoids port numbers, which the page says are rewritten for TCP and UDP (so the picture is simplified). \"Only when the conversation starts inside\" describes basic one-to-many NAT; the page notes other NAT types and traversal techniques.",
+          "fix": "Add RFC 2663 or RFC 3022 as a primary source before upload.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The \"dropped\" outcome is our reading of \"no table entry\"; the source says outside browsers cannot reach a site inside and that translation tables are set up by the outbound packet.",
+          "fix": "Say \"cannot start one\" in the description; keep narration at the source wording.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "A newcomer may not know the difference between private and public addresses; the on-screen example addresses are documentation examples.",
+          "fix": "Description explains it; the labels show the two addresses.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The table beat is static for about 7 s.",
+          "fix": "Animate rows appearing in a later revision.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Token labels are 40 px, just under the 44 px guideline; colour is not the only cue.",
+          "fix": "Raise the label size in a scene revision.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

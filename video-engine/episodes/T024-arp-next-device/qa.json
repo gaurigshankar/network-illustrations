@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T024",
+  "inputs_hash": "sha256:afacd01a9d27d4d5bde99c589389926e5fb8ae84d0352d300f9d3773bfc4817b",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified (Wikipedia ARP, MDN)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.5 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:28.19"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow expanding rings"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 shows the question rippling; payoff b04 shows the single reply (c01, c02)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "Wikipedia and MDN only; RFC 826 not yet cited (open minor f1)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Existing-topic backlog episode on a new scene (lan-ask). Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

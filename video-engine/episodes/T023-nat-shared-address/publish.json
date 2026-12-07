@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T023",
+  "inputs_hash": "sha256:6f7534294514defdd1b5a2fc5d0b6ef1b3f2b96cba472591e4bdb36819070157",
+  "titles": [
+    "How your phone and laptop share one public address",
+    "NAT explained in one picture",
+    "Why replies find the right device behind your router"
+  ],
+  "descriptions": {
+    "youtube": "Your phone and laptop share one public address, yet replies still find the right device. The router rewrites each outgoing packet source to its public address, tracks each active connection, and uses that table to deliver the reply to the right private address.\n\nAddresses on screen are documentation examples. The picture leaves out port numbers, which real NAT also rewrites. Narration is synthetic (text-to-speech).\n\nSource: Wikipedia, Network address translation.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "How one public address serves many devices: NAT. Narration is synthetic.",
+    "tiktok": "Why your phone and laptop share one address. Narration is synthetic."
+  },
+  "hashtags": [
+    "#networking",
+    "#NAT",
+    "#router",
+    "#IP",
+    "#computernetworks",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: Wikipedia, Network address translation. Addresses are examples; ports are left out for simplicity. Narration is synthetic. Corrections welcome.",
+  "engagement_question": "Have you ever had to open a port on your router? What for?",
+  "references": [
+    "Wikipedia, Network address translation. https://en.wikipedia.org/wiki/Network_address_translation"
+  ],
+  "related_topic_ids": [
+    "T008",
+    "T007"
+  ],
+  "cover_file": "renders/T023-nat-shared-address/20261207T040614Z-dc78a1/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T024",
+  "inputs_hash": "sha256:8945accd44811c733831433b77853ac4ec3be7abdbab79e4d783c03e38a50234",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The host broadcasts a request containing the target node's IP address, and the node with that IP address replies with its MAC address.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol",
+        "title": "Wikipedia: Address Resolution Protocol",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Overview",
+        "excerpt": "The host broadcasts a request containing the target node's IP address, and the node with that IP address replies with its MAC address.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ea3ac0e3c50a0a14bce7de2ee4a0b9ad22f96fdba0bceda3530a2975bd7e1485"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "All nodes of the network receive the ARP request message.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol",
+        "title": "Wikipedia: Address Resolution Protocol",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Example",
+        "excerpt": "All nodes of the network receive the message",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ea3ac0e3c50a0a14bce7de2ee4a0b9ad22f96fdba0bceda3530a2975bd7e1485"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "A network node typically maintains a lookup cache that associates IP and MAC addresses.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol",
+        "title": "Wikipedia: Address Resolution Protocol",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Example",
+        "excerpt": "cache that associates IP and MAC addresses",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ea3ac0e3c50a0a14bce7de2ee4a0b9ad22f96fdba0bceda3530a2975bd7e1485"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "With the lookup cached, the host would not need to broadcast the ARP request.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol",
+        "title": "Wikipedia: Address Resolution Protocol",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Example",
+        "excerpt": "then it would not need to broadcast the ARP request",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:ea3ac0e3c50a0a14bce7de2ee4a0b9ad22f96fdba0bceda3530a2975bd7e1485"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "To pass a packet to the next router along the way, a router must still identify which device on the shared network should receive it, so routers need MAC addresses too.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+        "title": "MDN: How does the Internet work?",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "MAC addresses and routers",
+        "excerpt": "to pass a packet to the next router along the way, a router must still identify which device on the shared network should receive it",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:56fbd491f8856bd52054a8fd809cefdb035e97e4134ea4fc395fb2faf4381e11"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "An IP address is enough to deliver a packet to the next device on the local network."
+  ],
+  "surprising_facts": [
+    "The host shouts the question to every device on the network."
+  ],
+  "visual_opportunities": [
+    "lan-ask: four hosts on a shared line; a ripple from one host; only the owner replies; the asker caches the answer"
+  ]
+}

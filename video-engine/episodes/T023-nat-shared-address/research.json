@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T023",
+  "inputs_hash": "sha256:2f8df1f6ccf98b6dfa24653045d413d35b799295180adbac121281cde9019010",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Most network address translators map multiple private hosts to one publicly exposed IP address.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Network_address_translation",
+        "title": "Wikipedia: Network address translation",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "One-to-many NAT",
+        "excerpt": "Most network address translators map multiple private hosts to one publicly exposed IP address.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:be7af9b36a268e51947337690921585dfc1a75c7bad442c25634b4253a622597"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "As traffic passes from the private network to the Internet, NAT translates the source address in each packet from a private address to the router's public address.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Network_address_translation",
+        "title": "Wikipedia: Network address translation",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "One-to-many NAT",
+        "excerpt": "NAT translates the source address in each packet from a private address to the router's public address.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:be7af9b36a268e51947337690921585dfc1a75c7bad442c25634b4253a622597"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The NAT facility tracks each active connection.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Network_address_translation",
+        "title": "Wikipedia: Network address translation",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "One-to-many NAT",
+        "excerpt": "The NAT facility tracks each active connection.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:be7af9b36a268e51947337690921585dfc1a75c7bad442c25634b4253a622597"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "When inbound traffic arrives, the router uses the connection tracking data from the outbound phase to decide which private address gets the reply.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Network_address_translation",
+        "title": "Wikipedia: Network address translation",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "One-to-many NAT",
+        "excerpt": "it uses the connection tracking data obtained during the outbound phase to determine to which private address it should forward the reply.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:be7af9b36a268e51947337690921585dfc1a75c7bad442c25634b4253a622597"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "To avoid ambiguity in how replies are translated, further modifications to the packets are required.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Network_address_translation",
+        "title": "Wikipedia: Network address translation",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "One-to-many NAT",
+        "excerpt": "To avoid ambiguity in how replies are translated, further modifications to the packets are required.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:be7af9b36a268e51947337690921585dfc1a75c7bad442c25634b4253a622597"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "This method allows communication through the router only when the conversation originates in the private network, because the initial transmission establishes the information in the translation tables.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Network_address_translation",
+        "title": "Wikipedia: Network address translation",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "One-to-many NAT",
+        "excerpt": "since the initial originating transmission establishes the required information in the translation tables",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:be7af9b36a268e51947337690921585dfc1a75c7bad442c25634b4253a622597"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "Every device at home has its own public address."
+  ],
+  "surprising_facts": [
+    "A reply finds the right device because the router remembers each connection."
+  ],
+  "visual_opportunities": [
+    "nat-table: a packet leaves a phone, its source address is rewritten at the router, the table remembers, the reply is rewritten back"
+  ]
+}

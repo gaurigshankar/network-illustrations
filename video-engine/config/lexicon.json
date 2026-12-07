@@ -21,5 +21,9 @@
  "PSS": "P S S",
  "SSS": "S S S",
  "MIB": "mib",
- "ID": "I D"
+ "ID": "I D",
+ "NAT": "nat",
+ "ARP": "arp",
+ "MAC": "mack",
+ "IP": "I P"
 }

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T024",
+  "inputs_hash": "sha256:afacd01a9d27d4d5bde99c589389926e5fb8ae84d0352d300f9d3773bfc4817b",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified (Wikipedia ARP, MDN)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Sources are Wikipedia and MDN, both secondary; ARP is defined in RFC 826 (IPv4) and IPv6 uses Neighbor Discovery instead, which the video does not mention.",
+          "fix": "Add RFC 826 as a primary source and a note that IPv6 uses a different mechanism.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The MDN sentence covers routers passing a packet to the next router; the video words it as \"even a router needs this\".",
+          "fix": "Wording matches the source; keep.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "MAC address is not defined on screen; the host IP and MAC example values are illustrative.",
+          "fix": "Define MAC in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "b02 is a static picture for about 6 s.",
+          "fix": "Animate the four hosts lighting in turn in a later revision.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The replying host is teal; the text bubble also says so, not colour alone.",
+          "fix": "None needed.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T023",
+  "inputs_hash": "sha256:6f7534294514defdd1b5a2fc5d0b6ef1b3f2b96cba472591e4bdb36819070157",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia NAT)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.6 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:28.22"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow token moves"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 shows the shared address and a reply returning; payoff b04 explains the table (c04)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "single tertiary source (Wikipedia); open minor f1"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Existing-topic backlog episode on a new scene (nat-table). Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

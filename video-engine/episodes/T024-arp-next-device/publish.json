@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T024",
+  "inputs_hash": "sha256:afacd01a9d27d4d5bde99c589389926e5fb8ae84d0352d300f9d3773bfc4817b",
+  "titles": [
+    "How does a packet find the next device? ARP explained",
+    "ARP: the question your computer shouts before it sends",
+    "IP address to MAC address in one picture"
+  ],
+  "descriptions": {
+    "youtube": "Your computer knows the next device IP address but not its MAC address, so it broadcasts a request. Every node receives it, only the owner replies with its MAC address, and the host caches the answer.\n\nHost names and addresses on screen are illustrations. This describes ARP for IPv4; IPv6 uses a different mechanism. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, Address Resolution Protocol; MDN Web Docs, How does the Internet work.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "ARP: how your computer finds the next device. Narration is synthetic.",
+    "tiktok": "How a packet finds the next device on the network. Narration is synthetic."
+  },
+  "hashtags": [
+    "#networking",
+    "#ARP",
+    "#MAC",
+    "#IP",
+    "#computernetworks",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (Address Resolution Protocol) and MDN (How does the Internet work). Addresses are examples; this is IPv4 ARP. Narration is synthetic. Corrections welcome.",
+  "engagement_question": "Have you ever looked at your ARP table with arp -a? What did you find?",
+  "references": [
+    "Wikipedia, Address Resolution Protocol. https://en.wikipedia.org/wiki/Address_Resolution_Protocol",
+    "MDN Web Docs, How does the Internet work? https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work"
+  ],
+  "related_topic_ids": [
+    "T007",
+    "T023"
+  ],
+  "cover_file": "renders/T024-arp-next-device/20261207T040759Z-e4b6c4/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

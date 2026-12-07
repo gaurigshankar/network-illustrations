@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "topic_id": "T024",
+  "inputs_hash": "sha256:1d1821008c0afd8889bddfb1ad5f1265d32434c59c7016f2c54828d89ab0aa8e",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "How a packet finds the next device",
+    "scene_module": "lan-ask",
+    "params": {
+      "title": "How a packet finds the next device",
+      "stages": [
+        {
+          "t": 0,
+          "view": "ask"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "lan-ask",
+      "params": {
+        "duration": 7,
+        "title": "Asking the whole network",
+        "stages": [
+          {
+            "t": 0,
+            "view": "ask"
+          }
+        ]
+      },
+      "on_screen_text": "Who has this IP?",
+      "visual": "ripples from You across the shared line",
+      "animation": "rings expand",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "lan-ask",
+      "params": {
+        "duration": 6,
+        "title": "Why a MAC address",
+        "stages": [
+          {
+            "t": 0,
+            "view": "idle"
+          }
+        ]
+      },
+      "on_screen_text": "Needs a MAC address",
+      "visual": "four hosts on a shared line, no question yet",
+      "animation": "static",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5,
+      "scene_module": "lan-ask",
+      "params": {
+        "duration": 5,
+        "title": "Broadcast request",
+        "stages": [
+          {
+            "t": 0,
+            "view": "ask"
+          }
+        ]
+      },
+      "on_screen_text": "Broadcast request",
+      "visual": "ripples and the question text",
+      "animation": "rings expand",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "lan-ask",
+      "params": {
+        "duration": 7,
+        "title": "Only the owner replies",
+        "stages": [
+          {
+            "t": 0,
+            "view": "ask"
+          },
+          {
+            "t": 2.2,
+            "view": "reply"
+          }
+        ]
+      },
+      "on_screen_text": "Host B replies",
+      "visual": "rings reach everyone, then a dot returns from Host B",
+      "animation": "reply dot travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "lan-ask",
+      "params": {
+        "duration": 6,
+        "title": "Remember the answer",
+        "stages": [
+          {
+            "t": 0,
+            "view": "reply"
+          },
+          {
+            "t": 1.5,
+            "view": "cache"
+          }
+        ]
+      },
+      "on_screen_text": "Cache the answer",
+      "visual": "the cache card appears under the line",
+      "animation": "card appears",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}
