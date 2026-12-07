@@ -4,16 +4,25 @@
   "slug": "x2-handover",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2ae8d0d26a66efdba3f0ec9b2c1d3707ff41a50e117de952a33a0ba54bf6422c",
+      "approved_at": "2026-12-07T06:05:41Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c8c9e0e53efb4091d04a2eb5a07fbc576f429535cb765cb37679b447d2cb2f5e",
+      "approved_at": "2026-12-07T06:05:42Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c8c9e0e53efb4091d04a2eb5a07fbc576f429535cb765cb37679b447d2cb2f5e",
+      "approved_at": "2026-12-07T06:05:42Z",
+      "by": "author"
     }
   }
 }

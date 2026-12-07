@@ -4,16 +4,25 @@
   "slug": "gnb-vs-enodeb",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:af2fb6687184a267b775d560e8272cfe18cec3fd7aec63565c2708023a93122a",
+      "approved_at": "2026-12-07T06:05:42Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:85c24352399433c8d461fbae1af4d2d261624dac5555eb4969d5b5aae7c48875",
+      "approved_at": "2026-12-07T06:05:43Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:85c24352399433c8d461fbae1af4d2d261624dac5555eb4969d5b5aae7c48875",
+      "approved_at": "2026-12-07T06:05:43Z",
+      "by": "author"
     }
   }
 }
