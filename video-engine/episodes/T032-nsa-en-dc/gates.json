@@ -4,16 +4,25 @@
   "slug": "nsa-en-dc",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:40f4d620e896fee5d21127fd7277ea988194a78d136edd1502b3dbcab6d94c3e",
+      "approved_at": "2026-12-07T06:24:05Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:90406bf132fd60f46c557cb7b82ce5d5a480dbd406558f2df624628f08ec2831",
+      "approved_at": "2026-12-07T06:24:05Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:90406bf132fd60f46c557cb7b82ce5d5a480dbd406558f2df624628f08ec2831",
+      "approved_at": "2026-12-07T06:24:06Z",
+      "by": "author"
     }
   }
 }
