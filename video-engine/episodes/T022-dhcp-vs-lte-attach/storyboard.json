@@ -1,27 +1,31 @@
 {
   "schema_version": 1,
   "topic_id": "T022",
-  "inputs_hash": "sha256:7a5549fce598d63144f6f74daeae2e18ffd5c9556f39b23ab95d6ddac20de5a5",
+  "inputs_hash": "sha256:3877d244ea52a146c15a1a7b54e0a4dab38d800702cc5538fe5d001e2ccedd89",
   "fps": 30,
   "width": 1080,
   "height": 1920,
   "cover": {
-    "title_text": "Wi-Fi vs LTE: getting an address",
+    "title_text": "DHCPv4 vs LTE attach",
     "scene_module": "sequence-diagram",
     "params": {
-      "title": "Wi-Fi vs LTE: getting an address",
+      "title": "DHCPv4 vs LTE attach",
+      "actors": [
+        "Client",
+        "Server"
+      ],
       "messages": [
         {
           "t": 0,
           "from": 0,
           "to": 1,
-          "label": "DISCOVER"
+          "label": "DHCPDISCOVER"
         },
         {
           "t": 0.1,
           "from": 1,
           "to": 0,
-          "label": "OFFER"
+          "label": "DHCPOFFER"
         }
       ],
       "duration": 4
@@ -34,37 +38,30 @@
       "scene_module": "sequence-diagram",
       "params": {
         "duration": 7,
-        "title": "Two ways to get an address",
+        "title": "DHCPv4 vs LTE attach",
         "actors": [
-          "Phone",
-          "Network"
+          "Client",
+          "Server"
         ],
         "messages": [
           {
             "t": 0.3,
             "from": 0,
             "to": 1,
-            "label": "DHCP discover",
-            "sub": "Wi-Fi"
+            "label": "DHCPDISCOVER",
+            "sub": "IPv4 LAN, broadcast"
           },
           {
             "t": 2.2,
             "from": 1,
             "to": 0,
-            "label": "IP address",
-            "sub": "from a DHCP server"
-          },
-          {
-            "t": 4.2,
-            "from": 0,
-            "to": 1,
-            "label": "Attach request",
-            "sub": "LTE"
+            "label": "DHCPOFFER",
+            "sub": "proposed address"
           }
         ]
       },
-      "on_screen_text": "Wi-Fi vs LTE",
-      "visual": "phone sends a DHCP discover, gets an address, then an LTE attach request starts",
+      "on_screen_text": "IPv4 LAN: DHCPv4",
+      "visual": "a DHCPv4 discover and offer are shown first",
       "animation": "arrows travel",
       "caption_style": "default",
       "claim_ids": [
@@ -78,7 +75,7 @@
       "scene_module": "sequence-diagram",
       "params": {
         "duration": 6,
-        "title": "Wi-Fi: DHCP discover",
+        "title": "DHCPv4: discover",
         "actors": [
           "Client",
           "Server"
@@ -88,19 +85,19 @@
             "t": 0.4,
             "from": 0,
             "to": 1,
-            "label": "DISCOVER",
+            "label": "DHCPDISCOVER",
             "sub": "broadcast"
           },
           {
             "t": 2.8,
             "from": 1,
             "to": 0,
-            "label": "OFFER",
-            "sub": "an address"
+            "label": "DHCPOFFER",
+            "sub": "proposed address"
           }
         ]
       },
-      "on_screen_text": "Broadcast: any DHCP server?",
+      "on_screen_text": "Broadcast discover",
       "visual": "discover broadcast, offer returns",
       "animation": "arrows travel",
       "caption_style": "default",
@@ -124,21 +121,21 @@
             "t": 0.3,
             "from": 1,
             "to": 0,
-            "label": "OFFER",
+            "label": "DHCPOFFER",
             "sub": "one of several"
           },
           {
             "t": 2.1,
             "from": 0,
             "to": 1,
-            "label": "REQUEST",
-            "sub": "accept this one"
+            "label": "DHCPREQUEST",
+            "sub": "selects one offer"
           },
           {
             "t": 4,
             "from": 1,
             "to": 0,
-            "label": "ACK",
+            "label": "DHCPACK",
             "sub": "includes the lease time"
           }
         ]
@@ -158,27 +155,28 @@
       "scene_module": "sequence-diagram",
       "params": {
         "duration": 6,
-        "title": "LTE: ask during attach",
+        "title": "LTE: attach and default bearer",
         "actors": [
-          "Phone",
-          "Network"
+          "UE",
+          "MME"
         ],
         "messages": [
           {
             "t": 0.4,
             "from": 0,
             "to": 1,
-            "label": "Attach request",
-            "sub": "may ask for an IP address"
+            "label": "Attach",
+            "sub": "combined with default PDN connectivity"
           }
         ]
       },
-      "on_screen_text": "Attach request",
-      "visual": "one arrow from phone to network",
+      "on_screen_text": "Attach + default PDN connectivity",
+      "visual": "one arrow from the UE toward the MME",
       "animation": "arrow travels",
       "caption_style": "default",
       "claim_ids": [
-        "c05"
+        "c05",
+        "c06"
       ]
     },
     {
@@ -187,33 +185,27 @@
       "scene_module": "sequence-diagram",
       "params": {
         "duration": 7,
-        "title": "Attach: default bearer",
+        "title": "Default bearer is part of attach",
         "actors": [
-          "Phone",
-          "Network"
+          "UE",
+          "MME"
         ],
         "messages": [
           {
-            "t": 0.3,
+            "t": 0.4,
             "from": 0,
             "to": 1,
-            "label": "Attach request"
-          },
-          {
-            "t": 2.2,
-            "from": 1,
-            "to": 0,
-            "label": "Default bearer",
-            "sub": "gives IP connectivity"
+            "label": "Attach",
+            "sub": "default bearer set up as part of it"
           }
         ]
       },
-      "on_screen_text": "Default bearer = IP connectivity",
-      "visual": "attach request then default bearer reply",
-      "animation": "arrows travel",
+      "on_screen_text": "Not a separate step",
+      "visual": "same arrow, repeated for the takeaway",
+      "animation": "arrow travels",
       "caption_style": "default",
       "claim_ids": [
-        "c06"
+        "c05"
       ]
     }
   ]

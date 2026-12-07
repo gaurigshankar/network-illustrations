@@ -73,7 +73,7 @@
     },
     {
       "id": "c05",
-      "text": "The UE may request an IP address allocation during the LTE attach procedure.",
+      "text": "In LTE the UE initial attach procedure is combined with default PDN (IP) connectivity.",
       "kind": "fact",
       "source": {
         "url": "https://rcrwireless.com/20140509/fundamentals/lte-attach-procedure",
@@ -81,7 +81,7 @@
         "type": "other",
         "publication": "RCR Wireless News (secondary explainer citing Wired n Wireless)",
         "locator": "LTE attach",
-        "excerpt": "The UE may also make a request for an IP address allocation during the LTE attach procedure.",
+        "excerpt": "The attach procedure for LTE is combined with (default) PDN (IP) connectivity.",
         "retrieved": "2026-12-07",
         "content_hash": "sha256:9b722dc2153e5a992760b3a69e4d5c73bab1345bd26aa10425b1bdc45282fdf8"
       },
@@ -90,7 +90,7 @@
     },
     {
       "id": "c06",
-      "text": "Establishing a default EPS bearer during network attachment enables IP connectivity for the UE.",
+      "text": "This default connectivity is always of non-guaranteed bit rate type and is called the default bearer.",
       "kind": "fact",
       "source": {
         "url": "https://rcrwireless.com/20140509/fundamentals/lte-attach-procedure",
@@ -98,7 +98,7 @@
         "type": "other",
         "publication": "RCR Wireless News (secondary explainer citing Wired n Wireless)",
         "locator": "LTE attach",
-        "excerpt": "establishing a default EPS bearer during the network attachment will enable IP connectivity for the UE of the EPS.",
+        "excerpt": "This default connectivity is always of non-guaranteed bit rate type and is called",
         "retrieved": "2026-12-07",
         "content_hash": "sha256:9b722dc2153e5a992760b3a69e4d5c73bab1345bd26aa10425b1bdc45282fdf8"
       },
@@ -107,12 +107,12 @@
     }
   ],
   "misconceptions": [
-    "A phone gets its address the same way on Wi-Fi and on mobile data."
+    "A phone gets IP connectivity the same way on a LAN and on LTE."
   ],
   "surprising_facts": [
-    "On LTE the address request can ride along with attach, which also sets up the default bearer."
+    "In LTE the default bearer is set up as part of attach."
   ],
   "visual_opportunities": [
-    "sequence-diagram: DHCP discover/offer/request/ack on Wi-Fi, then an LTE attach exchange"
+    "sequence-diagram: DHCPv4 discover/offer/request/ack, then an LTE attach arrow"
   ]
 }

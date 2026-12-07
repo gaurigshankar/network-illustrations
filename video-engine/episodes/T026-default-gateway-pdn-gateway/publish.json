@@ -1,36 +1,35 @@
 {
   "schema_version": 1,
   "topic_id": "T026",
-  "inputs_hash": "sha256:99668f94ebbaeba423bd6827ac7cd9803f8a1e3406941e991e1d3eb6eb3c9f5e",
+  "inputs_hash": "sha256:5733dadeb7cc7223f070feebe356f79ba614dda71f25c8f8ae089050e7dd602d",
   "titles": [
-    "What is a phone's default gateway? The PDN gateway",
-    "Default gateway vs PDN gateway in LTE",
-    "SGi and the PDN gateway in one minute"
+    "Where does mobile data exit the network? The PDN gateway",
+    "UE to P-GW: the LTE user plane path",
+    "What SGi connects, in one minute"
   ],
   "descriptions": {
-    "youtube": "A default gateway is the access point to other networks. In an LTE core the PDN gateway is the point of exit and entry for the phone traffic, and the SGi interface connects it to outside networks such as the Internet. You can think of the PDN gateway as the phone default gateway; a phone may even use more than one.\n\nThis is a simplified comparison for LTE (EPC). 5G uses a UPF. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, Default gateway; Wikipedia, Evolved Packet Core.\n\nHop by Bit: networking and telecom, one hop at a time.",
-    "instagram": "Default gateway vs PDN gateway: the phone exit door. Narration is synthetic.",
-    "tiktok": "What is a phone's default gateway? Narration is synthetic."
+    "youtube": "In LTE (EPC) your phone user data goes from the eNodeB to the serving gateway, which routes and forwards user data packets, and on to the PDN gateway, the point of exit and entry for that traffic. SGi is its interface to external networks such as the Internet or a corporate network. A phone may hold connections to more than one packet data network, so more than one PDN gateway can be involved.\n\nThis is a simplified user-plane path: GTP-U tunnels and the control plane (MME) are not drawn. LTE only; 5G uses a UPF. Narration is synthetic (text-to-speech).\n\nSource: Wikipedia, Evolved Packet Core.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Where mobile data exits the network: the P-GW. Narration is synthetic.",
+    "tiktok": "UE to P-GW: the LTE user plane path. Narration is synthetic."
   },
   "hashtags": [
     "#telecom",
     "#LTE",
-    "#PDNgateway",
+    "#EPC",
+    "#PGW",
     "#networking",
-    "#5G",
     "#shorts"
   ],
-  "pinned_comment": "Sources: Wikipedia (Default gateway, Evolved Packet Core). The comparison is simplified and LTE-only; telecom engineers, please correct me. Narration is synthetic.",
-  "engagement_question": "Telecom engineers: how would you explain the PGW to an IP engineer?",
+  "pinned_comment": "Source: Wikipedia (Evolved Packet Core). Simplified, LTE-only user-plane path; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Telecom engineers: would you add GTP-U tunnel labels to this path?",
   "references": [
-    "Wikipedia, Default gateway. https://en.wikipedia.org/wiki/Default_gateway",
     "Wikipedia, Evolved Packet Core. https://en.wikipedia.org/wiki/Evolved_Packet_Core"
   ],
   "related_topic_ids": [
     "T022",
     "T007"
   ],
-  "cover_file": "renders/T026-default-gateway-pdn-gateway/20261207T042158Z-d6550c/cover.png",
+  "cover_file": "renders/T026-default-gateway-pdn-gateway/20261207T053558Z-d9221b/cover.png",
   "disclosures": {
     "synthetic_voice": true,
     "altered_content_label": true

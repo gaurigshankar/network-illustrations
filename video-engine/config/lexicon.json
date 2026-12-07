@@ -34,5 +34,10 @@
  "UE": "U E",
  "EPS": "E P S",
  "PDN": "P D N",
- "DISCOVER": "discover"
+ "DISCOVER": "discover",
+ "IPv4": "I P version four",
+ "LAN": "lan",
+ "DHCPv4": "D H C P version four",
+ "MME": "M M E",
+ "IPv6": "I P version six"
 }

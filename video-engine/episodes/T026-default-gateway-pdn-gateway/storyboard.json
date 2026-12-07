@@ -1,38 +1,43 @@
 {
   "schema_version": 1,
   "topic_id": "T026",
-  "inputs_hash": "sha256:ac050405aed2408207a1a2b782b7630d8638f57ffe2aaf09b76c26cbe82d1d7e",
+  "inputs_hash": "sha256:850ccbd7ecc75ed047a5ae1f62c2279b9600c3319c20e5b9c8f1640057285248",
   "fps": 30,
   "width": 1080,
   "height": 1920,
   "cover": {
-    "title_text": "A phone's default gateway",
+    "title_text": "Where mobile data exits",
     "scene_module": "hop-path",
     "params": {
-      "title": "A phone's default gateway",
+      "title": "Where mobile data exits",
       "nodes": [
         {
           "id": "n0",
-          "label": "Phone"
+          "label": "UE"
         },
         {
           "id": "n1",
-          "label": "Radio network"
+          "label": "eNodeB"
         },
         {
           "id": "n2",
-          "label": "PDN gateway"
+          "label": "S-GW"
         },
         {
           "id": "n3",
-          "label": "Internet"
+          "label": "P-GW"
+        },
+        {
+          "id": "n4",
+          "label": "External network"
         }
       ],
       "hopTimes": [
         0,
         0.2,
         0.4,
-        0.6
+        0.6,
+        0.8
       ],
       "showHop": false,
       "duration": 4
@@ -45,35 +50,40 @@
       "scene_module": "hop-path",
       "params": {
         "duration": 7,
-        "title": "Out through a gateway",
+        "title": "Out through the P-GW",
         "nodes": [
           {
             "id": "n0",
-            "label": "Phone"
+            "label": "UE"
           },
           {
             "id": "n1",
-            "label": "Radio network"
+            "label": "eNodeB"
           },
           {
             "id": "n2",
-            "label": "PDN gateway"
+            "label": "S-GW"
           },
           {
             "id": "n3",
-            "label": "Internet"
+            "label": "P-GW"
+          },
+          {
+            "id": "n4",
+            "label": "External network"
           }
         ],
         "hopTimes": [
           0.2,
-          1.6,
-          3.2,
+          1.4,
+          2.6,
+          3.8,
           5
         ],
         "showHop": false
       },
-      "on_screen_text": "Exit through a gateway",
-      "visual": "dot travels phone, radio network, PDN gateway, Internet",
+      "on_screen_text": "Exit through the P-GW",
+      "visual": "dot travels UE, eNodeB, S-GW, P-GW, external network",
       "animation": "dot hops",
       "caption_style": "default",
       "claim_ids": [
@@ -82,34 +92,34 @@
     },
     {
       "beat_id": "b02",
-      "duration_hint_s": 6,
+      "duration_hint_s": 7,
       "scene_module": "hop-path",
       "params": {
-        "duration": 6,
-        "title": "Default gateway",
+        "duration": 7,
+        "title": "eNodeB to S-GW (S1-U)",
         "nodes": [
           {
             "id": "n0",
-            "label": "Host"
+            "label": "eNodeB"
           },
           {
             "id": "n1",
-            "label": "Default gateway"
+            "label": "S-GW"
           },
           {
             "id": "n2",
-            "label": "Other network"
+            "label": "P-GW"
           }
         ],
         "hopTimes": [
           0.3,
-          2.4,
-          4.5
+          2.5,
+          4.7
         ],
         "showHop": false
       },
-      "on_screen_text": "Access point to other networks",
-      "visual": "dot passes the default gateway to another network",
+      "on_screen_text": "S-GW forwards user data",
+      "visual": "dot from the eNodeB through the S-GW toward the P-GW",
       "animation": "dot hops",
       "caption_style": "default",
       "claim_ids": [
@@ -123,15 +133,15 @@
       "scene_module": "hop-path",
       "params": {
         "duration": 6,
-        "title": "LTE: PDN gateway",
+        "title": "P-GW: exit and entry",
         "nodes": [
           {
             "id": "n0",
-            "label": "Phone"
+            "label": "S-GW"
           },
           {
             "id": "n1",
-            "label": "PDN gateway"
+            "label": "P-GW"
           }
         ],
         "hopTimes": [
@@ -141,7 +151,7 @@
         "showHop": false
       },
       "on_screen_text": "Point of exit and entry",
-      "visual": "dot from the phone to the PDN gateway",
+      "visual": "dot from the S-GW to the P-GW",
       "animation": "dot moves",
       "caption_style": "default",
       "claim_ids": [
@@ -154,15 +164,15 @@
       "scene_module": "hop-path",
       "params": {
         "duration": 6,
-        "title": "SGi to outside networks",
+        "title": "SGi to external networks",
         "nodes": [
           {
             "id": "n0",
-            "label": "PDN gateway"
+            "label": "P-GW"
           },
           {
             "id": "n1",
-            "label": "Internet"
+            "label": "External network"
           }
         ],
         "hopTimes": [
@@ -171,8 +181,8 @@
         ],
         "showHop": false
       },
-      "on_screen_text": "SGi: PDN gateway to outside",
-      "visual": "dot from the gateway to the Internet",
+      "on_screen_text": "SGi: P-GW to outside",
+      "visual": "dot from the P-GW to the external network",
       "animation": "dot moves",
       "caption_style": "default",
       "claim_ids": [
@@ -185,39 +195,43 @@
       "scene_module": "hop-path",
       "params": {
         "duration": 7,
-        "title": "Phone default gateway?",
+        "title": "More than one PDN connection",
         "nodes": [
           {
             "id": "n0",
-            "label": "Phone"
+            "label": "UE"
           },
           {
             "id": "n1",
-            "label": "Radio network"
+            "label": "eNodeB"
           },
           {
             "id": "n2",
-            "label": "PDN gateway"
+            "label": "S-GW"
           },
           {
             "id": "n3",
-            "label": "Internet"
+            "label": "P-GW"
+          },
+          {
+            "id": "n4",
+            "label": "External network"
           }
         ],
         "hopTimes": [
           0.2,
           1.4,
           2.6,
-          3.8
+          3.8,
+          5
         ],
         "showHop": false
       },
-      "on_screen_text": "Think: PDN gateway = default gateway",
+      "on_screen_text": "More than one P-GW possible",
       "visual": "full path replayed",
       "animation": "dot hops",
       "caption_style": "default",
       "claim_ids": [
-        "c06",
         "c05"
       ]
     }

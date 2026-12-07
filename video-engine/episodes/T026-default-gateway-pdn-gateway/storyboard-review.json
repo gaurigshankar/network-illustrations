@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T026",
-  "inputs_hash": "sha256:99668f94ebbaeba423bd6827ac7cd9803f8a1e3406941e991e1d3eb6eb3c9f5e",
+  "inputs_hash": "sha256:5733dadeb7cc7223f070feebe356f79ba614dda71f25c8f8ae089050e7dd602d",
   "round": 1,
   "mechanical": [
     {
@@ -12,27 +12,35 @@
     {
       "name": "npm run citations",
       "result": "pass",
-      "detail": "6/6 excerpts verified (Wikipedia Default gateway, Evolved Packet Core)"
+      "detail": "5/5 excerpts verified (Wikipedia Evolved Packet Core)"
     }
   ],
   "lenses": [
     {
       "lens": "accuracy",
-      "verdict": "changes_requested",
+      "verdict": "pass",
       "findings": [
         {
           "id": "f1",
           "severity": "major",
           "beat_id": "b05",
-          "issue": "The PDN gateway is not literally the phone default gateway: the UE routes uplink traffic through its bearer toward the network, and the PDN gateway is the network-side exit point. The comparison is ours (hypothesis c06, narrated with \"can think of\"); a telecom engineer should confirm the wording is fair.",
-          "fix": "Have a telecom engineer review; add 3GPP TS 23.401 / 29.061 as a primary source.",
-          "status": "open"
+          "issue": "External telecom-architect review (Codex, docs/14) said v1 was DO NOT PUBLISH: \"PDN gateway = the phone default gateway\" is misleading for telecom engineers (the UE does not run an Ethernet-style default gateway over the radio bearer), the path omitted the eNodeB and S-GW, and \"more than one PDN gateway\" needed the multiple-PDN-connection qualifier.",
+          "fix": "Applied: the comparison is removed from narration, titles, cover and takeaway; the path is now UE, eNodeB, S-GW, P-GW, external network; multi-P-GW is stated as connections to more than one packet data network. The topic is no longer \"default gateway explained as a door\".",
+          "status": "fixed"
         },
         {
           "id": "f2",
           "severity": "minor",
-          "beat_id": "b03",
-          "issue": "The video covers the LTE (EPC) PDN gateway only; 5G uses a UPF, which the video does not mention.",
+          "beat_id": "b02",
+          "issue": "The reviewer is an AI with no web access; claims rest on Wikipedia EPC and are not checked against 3GPP TS 23.401 / 29.281. GTP-U tunnel labels and the user/control plane split (the MME is not in the user path) are not drawn.",
+          "fix": "Before upload: have a human telecom engineer or the 3GPP text confirm; consider a follow-up showing GTP-U tunnels and the control plane.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "LTE (EPC) only; 5G uses a UPF.",
           "fix": "Description states LTE only; a 5G variant is a candidate follow-up.",
           "status": "open"
         }
@@ -43,10 +51,10 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f3",
+          "id": "f4",
           "severity": "minor",
           "beat_id": "b04",
-          "issue": "SGi and PDN are not expanded for a newcomer.",
+          "issue": "SGi, PDN, S-GW and P-GW are not expanded for a newcomer.",
           "fix": "Define in the description.",
           "status": "open"
         }
@@ -57,10 +65,10 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f4",
+          "id": "f5",
           "severity": "minor",
           "beat_id": "b02",
-          "issue": "Four of five beats are the same hop-path style.",
+          "issue": "All beats are the same hop-path style.",
           "fix": "Vary in a later revision.",
           "status": "open"
         }
@@ -71,7 +79,7 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f5",
+          "id": "f6",
           "severity": "minor",
           "beat_id": "b01",
           "issue": "Station labels are 40 px, just under the 44 px guideline.",

@@ -5,34 +5,34 @@
   "claims": [
     {
       "id": "c01",
-      "text": "A gateway is a network node that serves as an access point to another network.",
+      "text": "The Serving Gateway routes and forwards user data packets.",
       "kind": "fact",
       "source": {
-        "url": "https://en.wikipedia.org/wiki/Default_gateway",
-        "title": "Wikipedia: Default gateway",
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
         "type": "other",
         "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
-        "locator": "Role",
-        "excerpt": "is a network node that serves as an access point to another network, often involving not only a change of addressing, but also a different networking technology",
+        "locator": "SGW",
+        "excerpt": "The Serving Gateway routes and forwards user data packets",
         "retrieved": "2026-12-07",
-        "content_hash": "sha256:790f35c82f8433ecaad1a59c0a633a7ff989dc1943f4f4bb2505e656ca41c093"
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
       },
       "verification": "excerpt_checked",
       "confidence": "high"
     },
     {
       "id": "c02",
-      "text": "The default gateway forwards packets to other networks when no other route specification matches the destination.",
+      "text": "The S-GW supports the S1-U interface with the eNodeB and the S5/S8 data plane interface with the PGW.",
       "kind": "fact",
       "source": {
-        "url": "https://en.wikipedia.org/wiki/Default_gateway",
-        "title": "Wikipedia: Default gateway",
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
         "type": "other",
         "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
-        "locator": "Introduction",
-        "excerpt": "to other networks when no other route specification matches the destination",
+        "locator": "Protocols",
+        "excerpt": "SGW supports the S1-U interface with eNodeB and S5/S8 data plane interface with PGW",
         "retrieved": "2026-12-07",
-        "content_hash": "sha256:790f35c82f8433ecaad1a59c0a633a7ff989dc1943f4f4bb2505e656ca41c093"
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
       },
       "verification": "excerpt_checked",
       "confidence": "high"
@@ -87,23 +87,6 @@
       },
       "verification": "excerpt_checked",
       "confidence": "high"
-    },
-    {
-      "id": "c06",
-      "text": "The PDN gateway plays a role comparable to a default gateway: it is the exit point from the mobile network to other networks. This comparison is ours, built from c02 and c03.",
-      "kind": "hypothesis",
-      "source": {
-        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
-        "title": "Wikipedia: Evolved Packet Core",
-        "type": "other",
-        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
-        "locator": "PGW",
-        "excerpt": "by being its point of exit and entry of traffic",
-        "retrieved": "2026-12-07",
-        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
-      },
-      "verification": "excerpt_checked",
-      "confidence": "medium"
     }
   ],
   "misconceptions": [
@@ -113,6 +96,6 @@
     "A phone can be connected to more than one PDN gateway at once."
   ],
   "visual_opportunities": [
-    "hop-path: phone, radio network, PDN gateway, internet"
+    "hop-path: UE, eNodeB, S-GW, P-GW, external network"
   ]
 }

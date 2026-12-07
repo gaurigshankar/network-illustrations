@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T022",
-  "inputs_hash": "sha256:a2d12ac31520fc7ea7970ade6f594878743915a628aa6c909e36f51a3acc502d",
+  "inputs_hash": "sha256:33cdd2e36463a2aea4a8d0ee28f9a4251a28c6af67a95c2656a6707c653c8bc5",
   "round": 1,
   "mechanical": [
     {
@@ -18,22 +18,22 @@
   "lenses": [
     {
       "lens": "accuracy",
-      "verdict": "changes_requested",
+      "verdict": "pass",
       "findings": [
         {
           "id": "f1",
           "severity": "major",
           "beat_id": "b04",
-          "issue": "The LTE half rests on one secondary explainer (RCR Wireless, citing another site) and is deliberately limited to \"may request an IP address during attach\". It is not checked against 3GPP TS 23.401 / 24.301; it does not say whether DHCP is ever used on LTE (it can be, for example behind the PDN gateway), and the video must not imply otherwise.",
-          "fix": "Have a telecom engineer or the 3GPP text confirm before upload; add TS 23.401 as a primary source.",
-          "status": "open"
+          "issue": "External telecom-architect review (Codex, docs/14) said v1 was DO NOT PUBLISH: \"the phone may request an IP address during attach\" is misleading (the UE requests PDN connectivity; the P-GW allocates the address), the fake \"Default bearer\" reply arrow was wrong, and the generic \"Network\" actor hid the MME and P-GW roles.",
+          "fix": "Applied: that thesis is gone; the LTE half now says only that attach is combined with default PDN connectivity (RCR Wireless); actors renamed UE and MME; no reply arrow; the Wi-Fi half is scoped to DHCPv4 with protocol message names.",
+          "status": "fixed"
         },
         {
           "id": "f2",
           "severity": "minor",
-          "beat_id": "b01",
-          "issue": "The hook contrasts Wi-Fi/DHCP with LTE attach; the sources define each separately and do not compare them, so the contrast is our framing.",
-          "fix": "Narration states each fact separately; keep.",
+          "beat_id": "b04",
+          "issue": "The reviewer is an AI with no web access; the LTE half still rests on one secondary explainer and is not checked against 3GPP TS 23.401 / 24.301. The video no longer says how the address is allocated (P-GW, NAS vs DHCPv4, IPv6 SLAAC are left out on purpose).",
+          "fix": "Before upload: have a human telecom engineer or the 3GPP text confirm; a follow-up episode can cover address allocation properly.",
           "status": "open"
         }
       ]
@@ -45,8 +45,8 @@
         {
           "id": "f3",
           "severity": "minor",
-          "beat_id": "b05",
-          "issue": "Newcomers may not know \"bearer\"; the video does not define it.",
+          "beat_id": "b04",
+          "issue": "Newcomers may not know UE, MME, PDN or bearer.",
           "fix": "Define in the description.",
           "status": "open"
         }
@@ -59,9 +59,9 @@
         {
           "id": "f4",
           "severity": "minor",
-          "beat_id": "b02",
-          "issue": "Same diagram style as T008.",
-          "fix": "Acceptable for a message exchange; vary in future.",
+          "beat_id": "b05",
+          "issue": "b04 and b05 show the same single arrow.",
+          "fix": "Merge into one beat in a later cut.",
           "status": "open"
         }
       ]

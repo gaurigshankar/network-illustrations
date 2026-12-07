@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "topic_id": "T022",
-  "inputs_hash": "sha256:77af555834a9970e139706a292445cadeccdc3715de196cb5db79173f2775271",
+  "inputs_hash": "sha256:eb1749c7b9e5066c4feb479280ccaaf68685dfacf5736bd74b69b54b83ff8a1f",
   "candidates": [
     {
       "id": "h1",
-      "text": "On Wi-Fi, a DHCP server hands your phone an address. On LTE, the phone asks during attach.",
+      "text": "On an IPv4 LAN, DHCP assigns an address. In LTE, attach is combined with default PDN connectivity.",
       "framework": "Contrast",
       "payoff_beat": "b05",
       "supporting_claim_ids": [
@@ -13,35 +13,17 @@
         "c05"
       ],
       "scores": {
-        "curiosity": 5,
-        "clarity": 5,
+        "curiosity": 4,
+        "clarity": 4,
         "relevance": 5,
         "novelty": 4,
-        "credibility": 4,
+        "credibility": 5,
         "payoff": 5
       }
     },
     {
       "id": "h2",
-      "text": "Your phone gets an IP address twice a day in two different ways.",
-      "framework": "Open loop",
-      "payoff_beat": "b04",
-      "supporting_claim_ids": [
-        "c01",
-        "c05"
-      ],
-      "scores": {
-        "curiosity": 4,
-        "clarity": 3,
-        "relevance": 4,
-        "novelty": 3,
-        "credibility": 2,
-        "payoff": 3
-      }
-    },
-    {
-      "id": "h3",
-      "text": "How does a phone get an IP address on mobile data?",
+      "text": "How does an LTE phone get connectivity when it attaches?",
       "framework": "Open loop",
       "payoff_beat": "b04",
       "supporting_claim_ids": [
@@ -58,8 +40,8 @@
       }
     },
     {
-      "id": "h4",
-      "text": "DHCP is a four message conversation. What replaces it on LTE?",
+      "id": "h3",
+      "text": "DHCPv4 is a four message conversation. What does LTE attach do instead?",
       "framework": "Interview challenge",
       "payoff_beat": "b04",
       "supporting_claim_ids": [
@@ -71,16 +53,17 @@
         "clarity": 4,
         "relevance": 5,
         "novelty": 3,
-        "credibility": 3,
+        "credibility": 4,
         "payoff": 4
       }
     },
     {
-      "id": "h5",
-      "text": "Attach does more than join a network. It sets up your IP connectivity.",
+      "id": "h4",
+      "text": "In LTE the default bearer is part of attach, not a separate step.",
       "framework": "Surprising fact",
       "payoff_beat": "b05",
       "supporting_claim_ids": [
+        "c05",
         "c06"
       ],
       "scores": {
@@ -88,11 +71,29 @@
         "clarity": 4,
         "relevance": 4,
         "novelty": 4,
-        "credibility": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Two ways a device gets IP connectivity, and they are not equivalent.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
         "payoff": 4
       }
     }
   ],
   "selected_id": "h1",
-  "rationale": "Telecom-audience episode: contrasts the IT view (DHCP on a LAN) with the mobile view (address request during LTE attach). h2 is a made-up cadence and scores low; kept only as an alternative. The video does NOT claim DHCP is unused in LTE; it states only what the sources say."
+  "rationale": "Revised after the external telecom-architect review (docs/14): the earlier thesis that the LTE phone asks for an IP address during attach was dropped as misleading; the LTE half now states only that attach is combined with default PDN connectivity (the default bearer). Telecom-audience episode contrasting an IT mechanism with the mobile one."
 }

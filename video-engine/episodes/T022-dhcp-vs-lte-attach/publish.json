@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "topic_id": "T022",
-  "inputs_hash": "sha256:a2d12ac31520fc7ea7970ade6f594878743915a628aa6c909e36f51a3acc502d",
+  "inputs_hash": "sha256:33cdd2e36463a2aea4a8d0ee28f9a4251a28c6af67a95c2656a6707c653c8bc5",
   "titles": [
-    "Wi-Fi vs LTE: how your phone gets an IP address",
-    "DHCP on Wi-Fi, attach on LTE",
-    "How an LTE phone gets its IP address"
+    "DHCPv4 vs LTE attach: not the same thing",
+    "In LTE, the default bearer is part of attach",
+    "How LTE attach differs from a DHCP exchange"
   ],
   "descriptions": {
-    "youtube": "On a local network a DHCP server assigns your phone an address through discover, offer, request and acknowledge. On LTE the phone may request an IP address during the attach procedure, and attach sets up the default bearer that gives it IP connectivity.\n\nThis is a simplified comparison; it does not say DHCP is never used in mobile networks. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, Dynamic Host Configuration Protocol; RCR Wireless, LTE attach procedure.\n\nHop by Bit: networking and telecom, one hop at a time.",
-    "instagram": "DHCP on Wi-Fi vs attach on LTE: how a phone gets an IP address. Narration is synthetic.",
-    "tiktok": "How your phone gets an IP address on Wi-Fi vs LTE. Narration is synthetic."
+    "youtube": "On an IPv4 LAN a DHCP server assigns an address through discover, offer, request and acknowledge, and the acknowledgement carries the lease time. In LTE the UE initial attach is combined with default PDN connectivity, called the default bearer, so it is set up as part of attach and not as a separate step.\n\nThis video deliberately does not explain how the UE address is allocated (P-GW allocation, NAS versus DHCPv4, IPv6). Diagram nodes are simplified. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, Dynamic Host Configuration Protocol; RCR Wireless, LTE attach procedure.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "DHCPv4 vs LTE attach: not the same thing. Narration is synthetic.",
+    "tiktok": "In LTE the default bearer is part of attach. Narration is synthetic."
   },
   "hashtags": [
     "#telecom",
     "#LTE",
     "#DHCP",
     "#networking",
-    "#5G",
+    "#EPC",
     "#shorts"
   ],
   "pinned_comment": "Sources: Wikipedia (DHCP) and RCR Wireless (LTE attach procedure). Simplified; telecom engineers, please correct me. Narration is synthetic.",
-  "engagement_question": "Telecom engineers: where in your core does the UE address actually come from?",
+  "engagement_question": "Telecom engineers: which part of address allocation would you want a follow-up on?",
   "references": [
     "Wikipedia, Dynamic Host Configuration Protocol. https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
     "RCR Wireless, LTE attach procedure. https://rcrwireless.com/20140509/fundamentals/lte-attach-procedure"
@@ -30,7 +30,7 @@
     "T034",
     "T026"
   ],
-  "cover_file": "renders/T022-dhcp-vs-lte-attach/20261207T042409Z-af89b3/cover.png",
+  "cover_file": "renders/T022-dhcp-vs-lte-attach/20261207T053402Z-843f7f/cover.png",
   "disclosures": {
     "synthetic_voice": true,
     "altered_content_label": true

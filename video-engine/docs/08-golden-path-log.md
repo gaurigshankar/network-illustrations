@@ -63,3 +63,6 @@ Author approved T007, T009 and T034 (all gates). T023 "NAT" (new scene `nat-tabl
 
 ## T023, T024 approved; T022 DHCP vs LTE attach and T026 default gateway vs PDN gateway drafted (telecom framing)
 Author approved T023 and T024 (all gates). The author said the channel is for telecom network engineers and asked for more telecom-specific content (saved as memory project-channel-audience-telecom). T022 (Wi-Fi DHCP vs the address request during LTE attach, RCR Wireless plus Wikipedia, 31 s) and T026 (default gateway vs the PDN gateway and SGi, Wikipedia EPC, 31 s) were framed through that lens. Both carry an open MAJOR review finding (telecom claims not yet confirmed against 3GPP or by a telecom engineer), so check-episode blocks approval until it is resolved or the author waives it. Gates pending. Lexicon gained DHCP, SGi, PGW, UE, EPS, PDN.
+
+## T022 and T026 revised after the Codex telecom-architect review
+Codex (prompted as a principal EPC/5GC architect) rated both v1 drafts DO NOT PUBLISH (docs/14). Both were rewritten to claims their sources support: T022 is now "DHCPv4 vs LTE attach" (35 s) and T026 is now "Where mobile data exits: UE, eNodeB, S-GW, P-GW" (31 s). Majors marked fixed with the applied changes; an open minor asks for a human telecom or 3GPP check before upload. Gates pending. Lexicon gained IPv4, IPv6, LAN, DHCPv4, MME.

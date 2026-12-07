@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "topic_id": "T022",
-  "inputs_hash": "sha256:528500f49d7540089bb07b5a53c8db2303cbf4b6bd70938d02547efbc5dcbe35",
-  "learning_outcome": "Contrast how a device gets an IP address from a DHCP server on a local network with the address request during LTE attach.",
+  "inputs_hash": "sha256:d6320ef3e13e8d50861a34a0a9f6bc0adbdf38b224cecbe351a8dd8a2dbcbdf6",
+  "learning_outcome": "Contrast DHCPv4 on an IPv4 LAN with LTE attach, which is combined with default PDN connectivity.",
   "approx_duration_s": 30,
   "beats": [
     {
       "id": "b01",
       "role": "hook",
-      "narration": "On Wi-Fi, a DHCP server hands your phone an address. On LTE, the phone asks during attach.",
+      "narration": "On an IPv4 LAN, DHCP assigns an address. In LTE, attach is combined with default PDN connectivity.",
       "claim_ids": [
         "c01",
         "c05"
@@ -17,7 +17,7 @@
     {
       "id": "b02",
       "role": "explanation",
-      "narration": "On a local network, the client broadcasts a discover message, and DHCP servers answer.",
+      "narration": "With DHCPv4, the client broadcasts a discover message, and DHCP servers answer.",
       "claim_ids": [
         "c02"
       ]
@@ -34,17 +34,18 @@
     {
       "id": "b04",
       "role": "explanation",
-      "narration": "On LTE, the phone may request an IP address during the attach procedure.",
+      "narration": "In LTE, the attach is combined with default PDN connectivity, which is called the default bearer.",
       "claim_ids": [
-        "c05"
+        "c05",
+        "c06"
       ]
     },
     {
       "id": "b05",
       "role": "takeaway",
-      "narration": "Attach also sets up a default bearer, and that bearer is what gives the phone IP connectivity.",
+      "narration": "So the default bearer is set up as part of attach, not as a separate step.",
       "claim_ids": [
-        "c06"
+        "c05"
       ]
     }
   ]

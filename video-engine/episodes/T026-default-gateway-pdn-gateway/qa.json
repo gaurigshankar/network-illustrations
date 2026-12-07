@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T026",
-  "inputs_hash": "sha256:99668f94ebbaeba423bd6827ac7cd9803f8a1e3406941e991e1d3eb6eb3c9f5e",
+  "inputs_hash": "sha256:5733dadeb7cc7223f070feebe356f79ba614dda71f25c8f8ae089050e7dd602d",
   "checks": [
     {
       "name": "npm run check (27 checks)",
@@ -10,17 +10,17 @@
     {
       "name": "citations",
       "result": "pass",
-      "detail": "6/6 excerpts verified (Wikipedia default gateway, EPC)"
+      "detail": "5/5 excerpts verified (Wikipedia EPC)"
     },
     {
       "name": "loudness",
       "result": "pass",
-      "detail": "-14.7 LUFS integrated (target -14)"
+      "detail": "-14.6 LUFS integrated (target -14)"
     },
     {
       "name": "format",
       "result": "pass",
-      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:30.82"
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:30.95"
     },
     {
       "name": "safe_zones",
@@ -40,19 +40,19 @@
     {
       "name": "hook_payoff_alignment",
       "result": "pass",
-      "detail": "hook b01 shows the exit through a gateway; payoff b05 names the PDN gateway as the phone default gateway (hedged)"
+      "detail": "hook b01 shows the exit through the P-GW; payoff b05 notes multiple PDN connections (c05)"
     },
     {
       "name": "source_neutrality",
       "result": "skipped",
-      "detail": "Wikipedia only; open major f1 needs a telecom expert check"
+      "detail": "Wikipedia only; 3GPP not yet cited (open minor f2); AI telecom review applied (docs/14)"
     }
   ],
   "human_review": {
     "technical_accuracy": "pending",
     "final_approval": "pending",
     "phone_check": "pending",
-    "reviewer_notes": "Telecom-audience episode; the comparison needs a telecom engineer check before upload. Phone check and technical accuracy sign-off pending."
+    "reviewer_notes": "Revised after the external AI telecom review; a human telecom check is still recommended before upload. Phone check and technical accuracy sign-off pending."
   },
   "escapes": []
 }
