@@ -4,16 +4,25 @@
   "slug": "network-slice",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:316932e5d79548ec936bdfbe1bb9194ac7ea55499e1b7c6ffa471081a7d54a2f",
+      "approved_at": "2026-12-07T18:33:59Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:65f53b074497763c5435c00a8c432c433efd512eeb32db1d58a5741cf0394082",
+      "approved_at": "2026-12-07T18:33:59Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:65f53b074497763c5435c00a8c432c433efd512eeb32db1d58a5741cf0394082",
+      "approved_at": "2026-12-07T18:34:00Z",
+      "by": "author"
     }
   }
 }
