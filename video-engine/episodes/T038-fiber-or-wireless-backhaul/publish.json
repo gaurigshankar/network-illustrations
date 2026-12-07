@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T038",
+  "inputs_hash": "sha256:8bc0a0ecac5d3a946f7f8511b396f99f6d142327ecedfc535caa64a08344adad",
+  "titles": [
+    "Fiber or wireless backhaul: how to choose",
+    "Two common ways to link a cell site to the core",
+    "Backhaul trade-offs in 30 seconds"
+  ],
+  "descriptions": {
+    "youtube": "Mobile backhaul connects a cell site towards the core network. The two common methods are fiber-based and wireless point-to-point. Fiber can provide very high capacity but requires investment in fiber and optical equipment; point-to-point wireless is easy to deploy and can reach multiple gigabits per second; where wired is too costly or impractical, as in remote areas, wireless can be the better fit. Planners weigh capacity, cost and reach, among other factors.\n\nSimplified: line of sight, spectrum, availability and latency, aggregation, and fronthaul or midhaul in a split RAN are not covered. Narration is synthetic (text-to-speech).\n\nSource: Wikipedia, Backhaul (telecommunications).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Fiber or wireless backhaul. Narration is synthetic.",
+    "tiktok": "Two ways to link a cell site to the core. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#backhaul",
+    "#5G",
+    "#fiber",
+    "#RAN",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: Wikipedia (Backhaul). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Transport engineers: when do you pick microwave over fiber?",
+  "references": [
+    "Wikipedia, Backhaul (telecommunications). https://en.wikipedia.org/wiki/Backhaul_(telecommunications)"
+  ],
+  "related_topic_ids": [
+    "T002",
+    "T007"
+  ],
+  "cover_file": "renders/T038-fiber-or-wireless-backhaul/20261207T060913Z-c60e34/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

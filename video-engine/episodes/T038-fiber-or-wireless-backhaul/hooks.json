@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T038",
+  "inputs_hash": "sha256:859f18e5a7be73f896da548b1a087c513b315b5dd4145b2cf32a1601647d2e5b",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A cell site needs a backhaul link toward the core, and two common choices are fiber and point-to-point wireless.",
+      "framework": "Contrast",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Fiber or wireless: which backhaul wins for a remote site?",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Wireless backhaul can reach multiple gigabits per second.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Fiber gives practically endless capacity, but someone has to lay it.",
+      "framework": "Consequence first",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Not every cell site sits on fiber.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the external telecom-architect review (docs/16): dropped practically endless, scoped fiber and point-to-point wireless as two common choices, hedged the remote-area claim, drew a transport node instead of a direct site-to-core link, and named the factors as examples. Telecom-audience episode on mobile backhaul: fiber vs wireless point-to-point. Wikipedia only (flagged by Wikipedia as needing citations); needs the external telecom review before the author sees renders. Microwave is not named as a claim because the fetched text names it only in a picture caption and a general sentence."
+}

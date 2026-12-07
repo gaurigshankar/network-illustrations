@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T038",
+  "inputs_hash": "sha256:8bc0a0ecac5d3a946f7f8511b396f99f6d142327ecedfc535caa64a08344adad",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia Backhaul)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "External telecom-architect review (Codex, docs/16) said v1 was FIX FIRST: \"practically endless\" capacity is misleading; \"two main ways\" and a direct site-to-core link over-simplify (S1/NG, fronthaul/midhaul, aggregation); wireless \"easy\" and \"multi-Gbit/s\" depend on line of sight, spectrum and availability design; fiber is not inherently expensive or impossible; capacity, cost and reach omit latency, availability and resilience.",
+          "fix": "Applied: narration reworded to what the source says with hedges (two common choices, very high capacity, can be the better fit, among other factors); a transport node replaces the direct link; line of sight, spectrum, availability and latency are named as not covered in the description. The Wikipedia excerpts remain the only evidence.",
+          "status": "fixed"
+        },
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Wikipedia only (flagged there as needing citations); no standards or transport-vendor source. Microwave line of sight, spectrum, availability, latency, aggregation, fronthaul and midhaul are not covered; the Codex-cited ITU-T G.8300 section 6 was not opened.",
+          "fix": "External AI telecom review before upload; human check recommended.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Backhaul, core and point-to-point are not defined for a newcomer.",
+          "fix": "Define in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The hook promises two ways; the payoff is a list of factors, not a verdict.",
+          "fix": "Accept: there is no single winner.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "State cards are sparse.",
+          "fix": "Revisit the scene.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

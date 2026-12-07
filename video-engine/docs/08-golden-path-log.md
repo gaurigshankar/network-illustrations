@@ -69,3 +69,6 @@ Codex (prompted as a principal EPC/5GC architect) rated both v1 drafts DO NOT PU
 
 ## T035 (X2 handover) and T031 (gNodeB vs eNodeB)
 Drafted, sent to Codex as a telecom architect, and rewritten before any render was shown (docs/15). T031 was rated DO NOT PUBLISH for the "gNB built on an LTE base station" model; replaced by EN-DC (eNB plus en-gNB). T035 rated FIX FIRST; reworded. Scenes: sequence-diagram (T035) and state-timeline (T031). Gates pending. T022 and T026 approved by the author this session.
+
+## T038 (fiber or wireless backhaul)
+Drafted, Codex-reviewed (FIX FIRST, docs/16), reworded, rendered. Mixed scenes: hop-path plus state-timeline (build.mjs picks state-timeline per beat when params.states is set) to pass template_similarity. T035 and T031 approved by the author. Gates pending.
