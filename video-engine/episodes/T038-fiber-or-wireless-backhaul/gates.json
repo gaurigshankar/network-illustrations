@@ -4,16 +4,25 @@
   "slug": "fiber-or-wireless-backhaul",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:1c2d9b269b84fedff4db81f9dc36d6139cc058e561f506d31fe671b551427f0d",
+      "approved_at": "2026-12-07T06:16:04Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:8bc0a0ecac5d3a946f7f8511b396f99f6d142327ecedfc535caa64a08344adad",
+      "approved_at": "2026-12-07T06:16:04Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:8bc0a0ecac5d3a946f7f8511b396f99f6d142327ecedfc535caa64a08344adad",
+      "approved_at": "2026-12-07T06:16:04Z",
+      "by": "author"
     }
   }
 }
