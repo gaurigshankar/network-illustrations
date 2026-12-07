@@ -4,16 +4,25 @@
   "slug": "three-sectors",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:17c1357089af778097d1287c79bf49a54243df8c64798cb2a8dd7dcf09911630",
+      "approved_at": "2026-12-07T02:18:03Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a5d227d5ee9459e14fca6e3e8948922d86653f3f5fcefac9020c39ae25281880",
+      "approved_at": "2026-12-07T02:18:03Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a5d227d5ee9459e14fca6e3e8948922d86653f3f5fcefac9020c39ae25281880",
+      "approved_at": "2026-12-07T02:18:04Z",
+      "by": "author"
     }
   }
 }

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T012",
+  "inputs_hash": "sha256:2bfb9b50fdefddaaa34c417d74377d8963a454c449d78a8b7bf99250e93b6056",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Bandwidth is the measure of how much information can pass through a data connection in a given amount of time.",
+      "kind": "fact",
+      "source": {
+        "title": "MDN Glossary: Bandwidth",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/Bandwidth",
+        "locator": "definition",
+        "excerpt": "is the measure of how much information can pass through a data connection in a given amount of time",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:452005176b745357cbe409aa357c1908526cc7525297b37c4be1820dc2d7f118"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Bandwidth is usually measured in multiples of bits per second, such as megabits per second.",
+      "kind": "fact",
+      "source": {
+        "title": "MDN Glossary: Bandwidth",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/Bandwidth",
+        "locator": "definition",
+        "excerpt": "It is usually measured in multiples of bits-per-second (bps), for example megabits-per-second (Mbps)",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:452005176b745357cbe409aa357c1908526cc7525297b37c4be1820dc2d7f118"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Latency is the network time it takes for a requested resource to reach its destination.",
+      "kind": "fact",
+      "source": {
+        "title": "MDN Glossary: Latency",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/Latency",
+        "locator": "definition",
+        "excerpt": "is the network time it takes for a requested resource to reach its destination",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:42fbad4f9d08c241356d496533476950d7c6162a9b337b1773ae66d2d8cbe1d2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Websites involve multiple requests; the greater the number and size of the requests, the greater the impact of high latency on user experience.",
+      "kind": "fact",
+      "source": {
+        "title": "MDN: Understanding latency",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Understanding_latency",
+        "locator": "What is latency",
+        "excerpt": "But websites generally involve multiple requests: the HTML includes requests for multiple CSS, scripts, and media files. The greater the number and size of these requests, the greater the impact of high latency on user experience.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:46e83114e4d754a1f78c0a56a14a6acdff8f0e8ed41d4b2175295e8461153304"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Subsequent requests have less latency than the first because the connection to the server is already set.",
+      "kind": "fact",
+      "source": {
+        "title": "MDN: Understanding latency",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Understanding_latency",
+        "locator": "What is latency",
+        "excerpt": "Subsequent requests will have less latency because the connection to the server is already set.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:46e83114e4d754a1f78c0a56a14a6acdff8f0e8ed41d4b2175295e8461153304"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Latency limits total throughput in reliable two-way communication, as described by the bandwidth-delay product; the page does not say a bigger plan alone removes a latency limit, which is our reading.",
+      "kind": "hypothesis",
+      "source": {
+        "title": "Wikipedia: Latency (engineering)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "url": "https://en.wikipedia.org/wiki/Latency_(engineering)",
+        "locator": "Packet-switched networks",
+        "excerpt": "Latency limits total",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:74b4f6a8e212334f9a1adc242df0e7ef24e074fbbf3a2679f266732161f70c71"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A faster internet plan makes everything feel faster."
+  ],
+  "surprising_facts": [
+    "A page is many small requests, so every one pays the trip time."
+  ],
+  "visual_opportunities": [
+    "pipe-trip: a pipe that widens while a tracked packet still takes the same trip; then separate request rows with their own trips"
+  ]
+}

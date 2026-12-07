@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "topic_id": "T012",
+  "inputs_hash": "sha256:cad663e8abb9b5648d64b84cf24a9bf6094c82b3cc500fe017e8875a4c28f7a2",
+  "titles": [
+    "Bandwidth vs latency: why a faster plan can feel the same",
+    "Wider pipe, same trip: bandwidth vs latency",
+    "Why your fast internet plan still feels slow"
+  ],
+  "descriptions": {
+    "youtube": "A faster internet plan widens the pipe (bandwidth), but each request still has to make the trip (latency). This short separates the two, shows why a web page is many requests, and why the first request on a connection pays extra.\n\nThe pipe and packets are illustrations; no real speeds are implied. The link between plan size and latency is our reading of the cited definitions. Narration is synthetic (text-to-speech).\n\nSources: MDN Web Docs (Bandwidth, Latency, Understanding latency); Wikipedia (Latency (engineering)).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Bandwidth is the width of the pipe. Latency is the length of the trip. Narration is synthetic.",
+    "tiktok": "Why a faster plan can still feel slow: bandwidth vs latency. Narration is synthetic."
+  },
+  "hashtags": [
+    "#networking",
+    "#bandwidth",
+    "#latency",
+    "#internet",
+    "#computernetworks",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: MDN Web Docs (Bandwidth, Latency, Understanding latency) and Wikipedia (Latency (engineering)). Pipe and packets are illustrative. Narration is synthetic. Corrections welcome.",
+  "engagement_question": "When did a faster plan not fix a slow page for you? What did fix it?",
+  "references": [
+    "MDN Web Docs, Bandwidth (Glossary). https://developer.mozilla.org/en-US/docs/Glossary/Bandwidth",
+    "MDN Web Docs, Latency (Glossary). https://developer.mozilla.org/en-US/docs/Glossary/Latency",
+    "MDN Web Docs, Understanding latency. https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Understanding_latency",
+    "Wikipedia, Latency (engineering). https://en.wikipedia.org/wiki/Latency_(engineering)"
+  ],
+  "related_topic_ids": [
+    "T008"
+  ],
+  "cover_file": "renders/T012-bandwidth-vs-latency/20261207T022410Z-f533b6/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

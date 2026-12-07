@@ -48,3 +48,6 @@ After re-approval of all three episodes, T008 was re-cut as the panel pilot: the
 
 ## T006 three sectors (third existing-explainer POC, first built to the panel craft rules)
 New scene `sector-map` (top-down wedges; a different visual grammar from the sequence diagram, tower-feeder and LED panel). Consequence-first hook (the clover is on screen from frame 1), 6 beats, 34.9 s, no subtitle or readout layers. 7 claims: five from three Wikipedia pages, one from the author's LTE explainer, all checked by `npm run citations`. Review round 1: minors only; f1 (Wikipedia is tertiary, find a primary source before upload) is the main open item. Gates pending. Render: renders/T006-three-sectors/20261206T232822Z-08a8ed/final.mp4.
+
+## T006 and T008 approved; T012 greenfield episode
+Author approved T006 (all three gates) and the T008 re-cut (all three gates). T012 "bandwidth vs latency" is the greenfield IP episode (no existing explainer): new scene `pipe-trip`, consequence-first hook, 6 beats, 35.9 s, claims from MDN (neutral) plus one Wikipedia-backed hypothesis (c06, hedged in the narration; review f1 asks for a direct source). Gates pending. Render: renders/T012-bandwidth-vs-latency/20261207T022410Z-f533b6/final.mp4.

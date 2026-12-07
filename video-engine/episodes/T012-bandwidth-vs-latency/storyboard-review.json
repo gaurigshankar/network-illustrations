@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T012",
+  "inputs_hash": "sha256:cad663e8abb9b5648d64b84cf24a9bf6094c82b3cc500fe017e8875a4c28f7a2",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (MDN x3 pages, Wikipedia)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The claim that a bigger plan can leave the wait untouched is our reading of two definitions plus the bandwidth-delay product, not a sentence in a source (c06 is marked hypothesis; narration hedges with \"can\").",
+          "fix": "Find a source that says it directly (an MDN or standards-body page) before upload.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "\"Pays to set up the connection\" simplifies MDN, which lists DNS lookup, TCP handshake and TLS negotiation; the video deliberately avoids the jargon.",
+          "fix": "Optional: link T008 (handshake) in the description; already in related topics.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Row packets are all the same trip time; real requests differ in size and server time, so the picture shows only the latency part.",
+          "fix": "Description says the picture is illustrative with no real speeds.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Runs 36.4 s, slightly over the 25-35 s panel target.",
+          "fix": "Trim b04 or b05 in a later cut if retention data shows a drop.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Row labels are 36 px, below the 44 px body guideline.",
+          "fix": "Raise to 44 px in a scene revision (does not change claims).",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

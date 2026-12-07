@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "topic_id": "T012",
+  "inputs_hash": "sha256:f069de65966cd98d90290ecd1f1a1c40641124f76933c5dc8e410953c1d9ff2a",
+  "learning_outcome": "Tell bandwidth from latency and explain why a faster plan does not always make pages feel faster.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A faster internet plan widens the pipe. It does not shorten the trip.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "Bandwidth is how much data can pass through a connection in a given time, usually in bits per second.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Latency is the time it takes for a requested resource to reach its destination.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "A web page is many requests: the page itself, scripts, images. The more requests, the more that wait matters.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "The first request pays to set up the connection. Later requests have less latency, because it is already set.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So a bigger plan can leave that wait untouched. Bandwidth is the pipe width. Latency is the trip length.",
+      "claim_ids": [
+        "c06",
+        "c01",
+        "c03"
+      ]
+    }
+  ]
+}
