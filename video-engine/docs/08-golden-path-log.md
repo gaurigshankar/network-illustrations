@@ -66,3 +66,6 @@ Author approved T023 and T024 (all gates). The author said the channel is for te
 
 ## T022 and T026 revised after the Codex telecom-architect review
 Codex (prompted as a principal EPC/5GC architect) rated both v1 drafts DO NOT PUBLISH (docs/14). Both were rewritten to claims their sources support: T022 is now "DHCPv4 vs LTE attach" (35 s) and T026 is now "Where mobile data exits: UE, eNodeB, S-GW, P-GW" (31 s). Majors marked fixed with the applied changes; an open minor asks for a human telecom or 3GPP check before upload. Gates pending. Lexicon gained IPv4, IPv6, LAN, DHCPv4, MME.
+
+## T035 (X2 handover) and T031 (gNodeB vs eNodeB)
+Drafted, sent to Codex as a telecom architect, and rewritten before any render was shown (docs/15). T031 was rated DO NOT PUBLISH for the "gNB built on an LTE base station" model; replaced by EN-DC (eNB plus en-gNB). T035 rated FIX FIRST; reworded. Scenes: sequence-diagram (T035) and state-timeline (T031). Gates pending. T022 and T026 approved by the author this session.

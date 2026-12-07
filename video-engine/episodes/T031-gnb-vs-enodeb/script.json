@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "topic_id": "T031",
+  "inputs_hash": "sha256:ae27dbb753f9a9980fb8fba5b4bbb3a4095088b70d8cb6814ffffd8476bd276d",
+  "learning_outcome": "Place the eNodeB and the gNodeB, and say that non-standalone 5G adds an en-gNB alongside an LTE eNB while standalone 5G uses a 5G Core.",
+  "approx_duration_s": 31,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A 5G icon can mean 5G radio is added beside LTE, not that one base station became the other.",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "An eNodeB is the LTE base station. It talks to phones by radio and interfaces with the evolved packet core.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "A gNodeB is the 5G base station. It transmits radio data to, and receives it from, user equipment.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In non-standalone mode, the LTE eNB still controls the phone while an en-gNB adds radio resources.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "In standalone mode, 5G runs on a 5G core, not LTE infrastructure.",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

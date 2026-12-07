@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T035",
+  "inputs_hash": "sha256:5945f9cd5850704e5dd18db9e64ed8aa4d5a70a04ed7103b6df65f70e8b21a7c",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Before your phone changes cell, two eNBs prepare the move over X2.",
+      "framework": "Consequence first",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In an X2 handover, when does the MME get involved?",
+      "framework": "Open loop",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c08",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Who prepares the target cell in an LTE handover?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The MME is not asked to prepare an X2 handover.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Handover is not decided by the core; the base stations negotiate it.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 2,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the external telecom-architect review (docs/15): dropped the universal claim that the call survives, said forwarding is optional, said the source passes the radio command to the UE, and put the UE arrival before the path switch. Telecom-audience episode on the LTE X2 handover. Scoped to the ordinary successful X2 case; S1 handover, failures and 5G Xn handover are left out and said so. Single secondary tutorial source (cites 3GPP 36.423/36.413); needs the external telecom review."
+}

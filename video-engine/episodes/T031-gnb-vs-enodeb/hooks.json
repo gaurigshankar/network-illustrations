@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T031",
+  "inputs_hash": "sha256:88b73fb913c9625a957e98b89d3199b0fa1b224847d7966ae5650b03b2a10a82",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A 5G icon can mean 5G radio is added alongside LTE, not that one base station became the other.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04",
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "eNodeB versus gNodeB: what changes and what does not?",
+      "framework": "Open loop",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Which base station does a 5G phone talk to?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "In non-standalone 5G, an LTE eNB keeps control while another node adds radio resources.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A gNB is not just an eNB renamed.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the external telecom-architect review (docs/15): dropped the model of a gNB built on an LTE base station and the claim that a coverage area is a cell, which a telecom engineer would reject; NSA is now EN-DC (an eNB plus an en-gNB). Telecom-audience episode. Scoped to what the sources support: eNB is the LTE base station facing the EPC; gNB is the 5G base station; NSA is an eNB plus an en-gNB; SA uses a 5G Core. NG/Xn interfaces and the CU/DU split are left out of the video because no citable source was fetchable (3GPP TS 38.401 is a PDF)."
+}

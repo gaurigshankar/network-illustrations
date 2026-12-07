@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T031",
+  "inputs_hash": "sha256:85c24352399433c8d461fbae1af4d2d261624dac5555eb4969d5b5aae7c48875",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia eNodeB, 5G NR, 5G; ShareTechnote X2AP)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "External telecom-architect review (Codex, docs/15) said v1 was DO NOT PUBLISH: \"gNodeB built on an LTE base station\" is architecturally wrong (NSA is EN-DC: an LTE eNB master node plus a separate NR en-gNB over X2), and \"a gNB coverage area is a cell\" is wrong (a gNB can serve several cells).",
+          "fix": "Applied: the \"built on\" and \"cell\" claims are removed; NSA is now stated as the eNB still controlling the phone while an en-gNB adds radio resources (ShareTechnote X2AP); standalone is stated as running on a 5G core. NG interface, CU/DU split, S1 labels are left out.",
+          "status": "fixed"
+        },
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Wikipedia and one ShareTechnote tutorial only; NSA is shown as two state cards, not a diagram of the X2 link. 3GPP TS 38.401 / 37.340 not cited.",
+          "fix": "External AI telecom review applied; human or 3GPP check before upload.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "UE, EPC, NSA, SA are not expanded for a newcomer.",
+          "fix": "Define in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The hook is NSA; the takeaway is SA.",
+          "fix": "Accept; both modes are named.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Station labels are 40 px, just under the 44 px guideline.",
+          "fix": "Raise in a scene revision.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

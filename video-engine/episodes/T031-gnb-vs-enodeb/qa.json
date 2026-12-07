@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T031",
+  "inputs_hash": "sha256:85c24352399433c8d461fbae1af4d2d261624dac5555eb4969d5b5aae7c48875",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia, ShareTechnote)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.7 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:37.41"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; state cards change, no motion beyond a progress bar"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 says 5G radio can be added alongside LTE; payoff b04 states the eNB plus en-gNB arrangement (c04, c05)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "Wikipedia only; 3GPP not cited; AI telecom review applied (docs/15)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Human telecom check recommended before upload. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}
