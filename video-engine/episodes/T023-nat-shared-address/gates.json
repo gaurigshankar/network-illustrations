@@ -4,16 +4,25 @@
   "slug": "nat-shared-address",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:5267eec3d37e0c7e38028e4f7182305b8951165bc6c59c9a19b621a4dcf62d4a",
+      "approved_at": "2026-12-07T04:17:10Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6f7534294514defdd1b5a2fc5d0b6ef1b3f2b96cba472591e4bdb36819070157",
+      "approved_at": "2026-12-07T04:17:10Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6f7534294514defdd1b5a2fc5d0b6ef1b3f2b96cba472591e4bdb36819070157",
+      "approved_at": "2026-12-07T04:17:11Z",
+      "by": "author"
     }
   }
 }

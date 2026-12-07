@@ -4,16 +4,25 @@
   "slug": "arp-next-device",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:1d1821008c0afd8889bddfb1ad5f1265d32434c59c7016f2c54828d89ab0aa8e",
+      "approved_at": "2026-12-07T04:17:11Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:afacd01a9d27d4d5bde99c589389926e5fb8ae84d0352d300f9d3773bfc4817b",
+      "approved_at": "2026-12-07T04:17:12Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:afacd01a9d27d4d5bde99c589389926e5fb8ae84d0352d300f9d3773bfc4817b",
+      "approved_at": "2026-12-07T04:17:12Z",
+      "by": "author"
     }
   }
 }
