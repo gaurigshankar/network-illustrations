@@ -4,16 +4,25 @@
   "slug": "dhcp-vs-lte-attach",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:3877d244ea52a146c15a1a7b54e0a4dab38d800702cc5538fe5d001e2ccedd89",
+      "approved_at": "2026-12-07T05:43:22Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:33cdd2e36463a2aea4a8d0ee28f9a4251a28c6af67a95c2656a6707c653c8bc5",
+      "approved_at": "2026-12-07T05:43:22Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:33cdd2e36463a2aea4a8d0ee28f9a4251a28c6af67a95c2656a6707c653c8bc5",
+      "approved_at": "2026-12-07T05:43:23Z",
+      "by": "author"
     }
   }
 }

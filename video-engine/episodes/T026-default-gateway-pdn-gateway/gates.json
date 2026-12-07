@@ -4,16 +4,25 @@
   "slug": "default-gateway-pdn-gateway",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:850ccbd7ecc75ed047a5ae1f62c2279b9600c3319c20e5b9c8f1640057285248",
+      "approved_at": "2026-12-07T05:43:23Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:5733dadeb7cc7223f070feebe356f79ba614dda71f25c8f8ae089050e7dd602d",
+      "approved_at": "2026-12-07T05:43:23Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:5733dadeb7cc7223f070feebe356f79ba614dda71f25c8f8ae089050e7dd602d",
+      "approved_at": "2026-12-07T05:43:24Z",
+      "by": "author"
     }
   }
 }
