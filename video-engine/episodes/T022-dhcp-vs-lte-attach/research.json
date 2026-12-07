@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:db1fc4b375fb86d0e038a08505e3019296847a53f8d0238029f86c3fb52dd34f",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Within a local network, a DHCP server assigns a local IP address to each device.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+        "title": "Wikipedia: Dynamic Host Configuration Protocol",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "Within a local network, a DHCP server assigns a local IP address to each device.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a47a3cab0cdce86dd34b9d1ec3e58265d7d7184c306a5c08ef7bd3bf35ad0d1d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The DHCP client broadcasts a DHCPDISCOVER message on the network subnet.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+        "title": "Wikipedia: Dynamic Host Configuration Protocol",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Discovery",
+        "excerpt": "The DHCP client broadcasts a DHCPDISCOVER message on the network subnet",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a47a3cab0cdce86dd34b9d1ec3e58265d7d7184c306a5c08ef7bd3bf35ad0d1d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "A client can receive DHCP offers from multiple servers, but it will accept only one.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+        "title": "Wikipedia: Dynamic Host Configuration Protocol",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Request",
+        "excerpt": "A client can receive DHCP offers from multiple servers, but it will accept only one DHCP offer.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a47a3cab0cdce86dd34b9d1ec3e58265d7d7184c306a5c08ef7bd3bf35ad0d1d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The acknowledgement packet includes the lease duration and any other configuration information the client requested.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+        "title": "Wikipedia: Dynamic Host Configuration Protocol",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Acknowledgement",
+        "excerpt": "This packet includes the lease duration and any other configuration information that the client might have requested.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a47a3cab0cdce86dd34b9d1ec3e58265d7d7184c306a5c08ef7bd3bf35ad0d1d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The UE may request an IP address allocation during the LTE attach procedure.",
+      "kind": "fact",
+      "source": {
+        "url": "https://rcrwireless.com/20140509/fundamentals/lte-attach-procedure",
+        "title": "RCR Wireless: LTE attach procedure",
+        "type": "other",
+        "publication": "RCR Wireless News (secondary explainer citing Wired n Wireless)",
+        "locator": "LTE attach",
+        "excerpt": "The UE may also make a request for an IP address allocation during the LTE attach procedure.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:9b722dc2153e5a992760b3a69e4d5c73bab1345bd26aa10425b1bdc45282fdf8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "Establishing a default EPS bearer during network attachment enables IP connectivity for the UE.",
+      "kind": "fact",
+      "source": {
+        "url": "https://rcrwireless.com/20140509/fundamentals/lte-attach-procedure",
+        "title": "RCR Wireless: LTE attach procedure",
+        "type": "other",
+        "publication": "RCR Wireless News (secondary explainer citing Wired n Wireless)",
+        "locator": "LTE attach",
+        "excerpt": "establishing a default EPS bearer during the network attachment will enable IP connectivity for the UE of the EPS.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:9b722dc2153e5a992760b3a69e4d5c73bab1345bd26aa10425b1bdc45282fdf8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A phone gets its address the same way on Wi-Fi and on mobile data."
+  ],
+  "surprising_facts": [
+    "On LTE the address request can ride along with attach, which also sets up the default bearer."
+  ],
+  "visual_opportunities": [
+    "sequence-diagram: DHCP discover/offer/request/ack on Wi-Fi, then an LTE attach exchange"
+  ]
+}

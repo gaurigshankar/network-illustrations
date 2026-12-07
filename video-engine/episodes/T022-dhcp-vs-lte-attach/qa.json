@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:a2d12ac31520fc7ea7970ade6f594878743915a628aa6c909e36f51a3acc502d",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia DHCP, RCR Wireless)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.5 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:31.27"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; arrows travel slowly"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 shows both ways; payoff b05 ties attach to the default bearer (c06)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "Wikipedia and one secondary trade explainer; 3GPP not yet cited (open major f1: needs telecom expert check)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Telecom-audience episode; the LTE half needs a telecom engineer check before upload. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

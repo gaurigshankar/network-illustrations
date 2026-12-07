@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:a2d12ac31520fc7ea7970ade6f594878743915a628aa6c909e36f51a3acc502d",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia DHCP, RCR Wireless)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "changes_requested",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The LTE half rests on one secondary explainer (RCR Wireless, citing another site) and is deliberately limited to \"may request an IP address during attach\". It is not checked against 3GPP TS 23.401 / 24.301; it does not say whether DHCP is ever used on LTE (it can be, for example behind the PDN gateway), and the video must not imply otherwise.",
+          "fix": "Have a telecom engineer or the 3GPP text confirm before upload; add TS 23.401 as a primary source.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The hook contrasts Wi-Fi/DHCP with LTE attach; the sources define each separately and do not compare them, so the contrast is our framing.",
+          "fix": "Narration states each fact separately; keep.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "Newcomers may not know \"bearer\"; the video does not define it.",
+          "fix": "Define in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "Same diagram style as T008.",
+          "fix": "Acceptable for a message exchange; vary in future.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Message labels are 44 px or larger; sub-labels 40 px.",
+          "fix": "None needed.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

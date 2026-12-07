@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T026",
+  "inputs_hash": "sha256:99668f94ebbaeba423bd6827ac7cd9803f8a1e3406941e991e1d3eb6eb3c9f5e",
+  "titles": [
+    "What is a phone's default gateway? The PDN gateway",
+    "Default gateway vs PDN gateway in LTE",
+    "SGi and the PDN gateway in one minute"
+  ],
+  "descriptions": {
+    "youtube": "A default gateway is the access point to other networks. In an LTE core the PDN gateway is the point of exit and entry for the phone traffic, and the SGi interface connects it to outside networks such as the Internet. You can think of the PDN gateway as the phone default gateway; a phone may even use more than one.\n\nThis is a simplified comparison for LTE (EPC). 5G uses a UPF. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, Default gateway; Wikipedia, Evolved Packet Core.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Default gateway vs PDN gateway: the phone exit door. Narration is synthetic.",
+    "tiktok": "What is a phone's default gateway? Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#LTE",
+    "#PDNgateway",
+    "#networking",
+    "#5G",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (Default gateway, Evolved Packet Core). The comparison is simplified and LTE-only; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Telecom engineers: how would you explain the PGW to an IP engineer?",
+  "references": [
+    "Wikipedia, Default gateway. https://en.wikipedia.org/wiki/Default_gateway",
+    "Wikipedia, Evolved Packet Core. https://en.wikipedia.org/wiki/Evolved_Packet_Core"
+  ],
+  "related_topic_ids": [
+    "T022",
+    "T007"
+  ],
+  "cover_file": "renders/T026-default-gateway-pdn-gateway/20261207T042158Z-d6550c/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

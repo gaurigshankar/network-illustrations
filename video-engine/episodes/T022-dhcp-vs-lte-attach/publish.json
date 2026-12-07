@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:a2d12ac31520fc7ea7970ade6f594878743915a628aa6c909e36f51a3acc502d",
+  "titles": [
+    "Wi-Fi vs LTE: how your phone gets an IP address",
+    "DHCP on Wi-Fi, attach on LTE",
+    "How an LTE phone gets its IP address"
+  ],
+  "descriptions": {
+    "youtube": "On a local network a DHCP server assigns your phone an address through discover, offer, request and acknowledge. On LTE the phone may request an IP address during the attach procedure, and attach sets up the default bearer that gives it IP connectivity.\n\nThis is a simplified comparison; it does not say DHCP is never used in mobile networks. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, Dynamic Host Configuration Protocol; RCR Wireless, LTE attach procedure.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "DHCP on Wi-Fi vs attach on LTE: how a phone gets an IP address. Narration is synthetic.",
+    "tiktok": "How your phone gets an IP address on Wi-Fi vs LTE. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#LTE",
+    "#DHCP",
+    "#networking",
+    "#5G",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (DHCP) and RCR Wireless (LTE attach procedure). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Telecom engineers: where in your core does the UE address actually come from?",
+  "references": [
+    "Wikipedia, Dynamic Host Configuration Protocol. https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+    "RCR Wireless, LTE attach procedure. https://rcrwireless.com/20140509/fundamentals/lte-attach-procedure"
+  ],
+  "related_topic_ids": [
+    "T034",
+    "T026"
+  ],
+  "cover_file": "renders/T022-dhcp-vs-lte-attach/20261207T042409Z-af89b3/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

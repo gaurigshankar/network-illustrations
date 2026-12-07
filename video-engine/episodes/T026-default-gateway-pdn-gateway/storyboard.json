@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "topic_id": "T026",
+  "inputs_hash": "sha256:ac050405aed2408207a1a2b782b7630d8638f57ffe2aaf09b76c26cbe82d1d7e",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "A phone's default gateway",
+    "scene_module": "hop-path",
+    "params": {
+      "title": "A phone's default gateway",
+      "nodes": [
+        {
+          "id": "n0",
+          "label": "Phone"
+        },
+        {
+          "id": "n1",
+          "label": "Radio network"
+        },
+        {
+          "id": "n2",
+          "label": "PDN gateway"
+        },
+        {
+          "id": "n3",
+          "label": "Internet"
+        }
+      ],
+      "hopTimes": [
+        0,
+        0.2,
+        0.4,
+        0.6
+      ],
+      "showHop": false,
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 7,
+        "title": "Out through a gateway",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Phone"
+          },
+          {
+            "id": "n1",
+            "label": "Radio network"
+          },
+          {
+            "id": "n2",
+            "label": "PDN gateway"
+          },
+          {
+            "id": "n3",
+            "label": "Internet"
+          }
+        ],
+        "hopTimes": [
+          0.2,
+          1.6,
+          3.2,
+          5
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Exit through a gateway",
+      "visual": "dot travels phone, radio network, PDN gateway, Internet",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "Default gateway",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Host"
+          },
+          {
+            "id": "n1",
+            "label": "Default gateway"
+          },
+          {
+            "id": "n2",
+            "label": "Other network"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          2.4,
+          4.5
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Access point to other networks",
+      "visual": "dot passes the default gateway to another network",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "LTE: PDN gateway",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Phone"
+          },
+          {
+            "id": "n1",
+            "label": "PDN gateway"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          3.5
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Point of exit and entry",
+      "visual": "dot from the phone to the PDN gateway",
+      "animation": "dot moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "SGi to outside networks",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "PDN gateway"
+          },
+          {
+            "id": "n1",
+            "label": "Internet"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          3.5
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "SGi: PDN gateway to outside",
+      "visual": "dot from the gateway to the Internet",
+      "animation": "dot moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 7,
+        "title": "Phone default gateway?",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Phone"
+          },
+          {
+            "id": "n1",
+            "label": "Radio network"
+          },
+          {
+            "id": "n2",
+            "label": "PDN gateway"
+          },
+          {
+            "id": "n3",
+            "label": "Internet"
+          }
+        ],
+        "hopTimes": [
+          0.2,
+          1.4,
+          2.6,
+          3.8
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Think: PDN gateway = default gateway",
+      "visual": "full path replayed",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c05"
+      ]
+    }
+  ]
+}

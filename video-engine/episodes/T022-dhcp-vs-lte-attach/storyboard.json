@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:7a5549fce598d63144f6f74daeae2e18ffd5c9556f39b23ab95d6ddac20de5a5",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Wi-Fi vs LTE: getting an address",
+    "scene_module": "sequence-diagram",
+    "params": {
+      "title": "Wi-Fi vs LTE: getting an address",
+      "messages": [
+        {
+          "t": 0,
+          "from": 0,
+          "to": 1,
+          "label": "DISCOVER"
+        },
+        {
+          "t": 0.1,
+          "from": 1,
+          "to": 0,
+          "label": "OFFER"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 7,
+        "title": "Two ways to get an address",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "DHCP discover",
+            "sub": "Wi-Fi"
+          },
+          {
+            "t": 2.2,
+            "from": 1,
+            "to": 0,
+            "label": "IP address",
+            "sub": "from a DHCP server"
+          },
+          {
+            "t": 4.2,
+            "from": 0,
+            "to": 1,
+            "label": "Attach request",
+            "sub": "LTE"
+          }
+        ]
+      },
+      "on_screen_text": "Wi-Fi vs LTE",
+      "visual": "phone sends a DHCP discover, gets an address, then an LTE attach request starts",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "Wi-Fi: DHCP discover",
+        "actors": [
+          "Client",
+          "Server"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "DISCOVER",
+            "sub": "broadcast"
+          },
+          {
+            "t": 2.8,
+            "from": 1,
+            "to": 0,
+            "label": "OFFER",
+            "sub": "an address"
+          }
+        ]
+      },
+      "on_screen_text": "Broadcast: any DHCP server?",
+      "visual": "discover broadcast, offer returns",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 7,
+        "title": "Offer, request, acknowledge",
+        "actors": [
+          "Client",
+          "Server"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "OFFER",
+            "sub": "one of several"
+          },
+          {
+            "t": 2.1,
+            "from": 0,
+            "to": 1,
+            "label": "REQUEST",
+            "sub": "accept this one"
+          },
+          {
+            "t": 4,
+            "from": 1,
+            "to": 0,
+            "label": "ACK",
+            "sub": "includes the lease time"
+          }
+        ]
+      },
+      "on_screen_text": "Lease time comes with ACK",
+      "visual": "offer, request, ack",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "LTE: ask during attach",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Attach request",
+            "sub": "may ask for an IP address"
+          }
+        ]
+      },
+      "on_screen_text": "Attach request",
+      "visual": "one arrow from phone to network",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 7,
+        "title": "Attach: default bearer",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Attach request"
+          },
+          {
+            "t": 2.2,
+            "from": 1,
+            "to": 0,
+            "label": "Default bearer",
+            "sub": "gives IP connectivity"
+          }
+        ]
+      },
+      "on_screen_text": "Default bearer = IP connectivity",
+      "visual": "attach request then default bearer reply",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

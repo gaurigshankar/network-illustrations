@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "topic_id": "T026",
+  "inputs_hash": "sha256:4063a523020753fd5ed9bb22807ef3b744937bf99ae337800a071af34216daff",
+  "learning_outcome": "Relate a default gateway to the PDN gateway as the exit and entry point of a phone traffic, and name the SGi interface.",
+  "approx_duration_s": 28,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone's traffic to the Internet leaves the mobile network through a gateway.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "A default gateway is the access point to other networks. It forwards packets when no other route matches.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In an LTE core, the PDN gateway is the point of exit and entry for the phone's traffic.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "The interface between the PDN gateway and outside networks, such as the Internet, is called SGi.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So you can think of the PDN gateway as the phone default gateway. A phone may even use more than one.",
+      "claim_ids": [
+        "c06",
+        "c05"
+      ]
+    }
+  ]
+}

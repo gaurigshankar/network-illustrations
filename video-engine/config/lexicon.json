@@ -25,5 +25,14 @@
  "NAT": "nat",
  "ARP": "arp",
  "MAC": "mack",
- "IP": "I P"
+ "IP": "I P",
+ "DHCP": "D H C P",
+ "SGi": "S G I",
+ "P-GW": "P G W",
+ "PGW": "P G W",
+ "S-GW": "S G W",
+ "UE": "U E",
+ "EPS": "E P S",
+ "PDN": "P D N",
+ "DISCOVER": "discover"
 }

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:77af555834a9970e139706a292445cadeccdc3715de196cb5db79173f2775271",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "On Wi-Fi, a DHCP server hands your phone an address. On LTE, the phone asks during attach.",
+      "framework": "Contrast",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your phone gets an IP address twice a day in two different ways.",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 2,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h3",
+      "text": "How does a phone get an IP address on mobile data?",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "DHCP is a four message conversation. What replaces it on LTE?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c02",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 3,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Attach does more than join a network. It sets up your IP connectivity.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Telecom-audience episode: contrasts the IT view (DHCP on a LAN) with the mobile view (address request during LTE attach). h2 is a made-up cadence and scores low; kept only as an alternative. The video does NOT claim DHCP is unused in LTE; it states only what the sources say."
+}

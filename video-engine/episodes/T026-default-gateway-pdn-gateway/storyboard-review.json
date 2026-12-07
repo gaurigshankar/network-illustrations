@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T026",
+  "inputs_hash": "sha256:99668f94ebbaeba423bd6827ac7cd9803f8a1e3406941e991e1d3eb6eb3c9f5e",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia Default gateway, Evolved Packet Core)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "changes_requested",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The PDN gateway is not literally the phone default gateway: the UE routes uplink traffic through its bearer toward the network, and the PDN gateway is the network-side exit point. The comparison is ours (hypothesis c06, narrated with \"can think of\"); a telecom engineer should confirm the wording is fair.",
+          "fix": "Have a telecom engineer review; add 3GPP TS 23.401 / 29.061 as a primary source.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The video covers the LTE (EPC) PDN gateway only; 5G uses a UPF, which the video does not mention.",
+          "fix": "Description states LTE only; a 5G variant is a candidate follow-up.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "SGi and PDN are not expanded for a newcomer.",
+          "fix": "Define in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "Four of five beats are the same hop-path style.",
+          "fix": "Vary in a later revision.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Station labels are 40 px, just under the 44 px guideline.",
+          "fix": "Raise in a scene revision.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:528500f49d7540089bb07b5a53c8db2303cbf4b6bd70938d02547efbc5dcbe35",
+  "learning_outcome": "Contrast how a device gets an IP address from a DHCP server on a local network with the address request during LTE attach.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "On Wi-Fi, a DHCP server hands your phone an address. On LTE, the phone asks during attach.",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "On a local network, the client broadcasts a discover message, and DHCP servers answer.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The client can get offers from several servers but accepts only one, and the acknowledgement carries the lease time.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "On LTE, the phone may request an IP address during the attach procedure.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Attach also sets up a default bearer, and that bearer is what gives the phone IP connectivity.",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

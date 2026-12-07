@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T026",
+  "inputs_hash": "sha256:72a7aeb3309a3ae8f17f36120e0ab9a6e62070936bee7a42f979b3e03e6a0e00",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A gateway is a network node that serves as an access point to another network.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Default_gateway",
+        "title": "Wikipedia: Default gateway",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Role",
+        "excerpt": "is a network node that serves as an access point to another network, often involving not only a change of addressing, but also a different networking technology",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:790f35c82f8433ecaad1a59c0a633a7ff989dc1943f4f4bb2505e656ca41c093"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The default gateway forwards packets to other networks when no other route specification matches the destination.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Default_gateway",
+        "title": "Wikipedia: Default gateway",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "to other networks when no other route specification matches the destination",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:790f35c82f8433ecaad1a59c0a633a7ff989dc1943f4f4bb2505e656ca41c093"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The PDN Gateway provides connectivity from the UE to external packet data networks by being its point of exit and entry of traffic.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "PGW",
+        "excerpt": "provides connectivity from the User Equipment (UE) to external packet data networks (PDNs) by being its point of exit and entry of traffic",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "SGi is the interface between the P-GW and external networks, for example Internet access or corporate access.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Interfaces",
+        "excerpt": "SGi: this interface is defined between the P-GW and external networks, for example, Internet access, corporate access, etc.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "A UE may have simultaneous connectivity with more than one PDN gateway for accessing multiple packet data networks.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "PGW",
+        "excerpt": "A piece of User Equipment may have simultaneous connectivity with more than one Packet Data Network Gateway for accessing multiple packet data networks.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The PDN gateway plays a role comparable to a default gateway: it is the exit point from the mobile network to other networks. This comparison is ours, built from c02 and c03.",
+      "kind": "hypothesis",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "PGW",
+        "excerpt": "by being its point of exit and entry of traffic",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A phone has a default gateway like a home PC does."
+  ],
+  "surprising_facts": [
+    "A phone can be connected to more than one PDN gateway at once."
+  ],
+  "visual_opportunities": [
+    "hop-path: phone, radio network, PDN gateway, internet"
+  ]
+}
