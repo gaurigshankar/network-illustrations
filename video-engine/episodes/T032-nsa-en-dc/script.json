@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "topic_id": "T032",
+  "inputs_hash": "sha256:7d319c0b1d0d9e02d2c39d061d09fd54bd5a4bd3e076d85aee1300959b9562cd",
+  "learning_outcome": "Describe how EN-DC adds a 5G radio leg: eNB asks the en-gNB, en-gNB acknowledges, eNB configures the phone, EPC stays the core.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Non-standalone 5G can leave the LTE core in place.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "In EN-DC, the LTE eNB and an en-gNB coordinate the added 5G leg over X2.",
+      "claim_ids": [
+        "c02",
+        "c06"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "First, the eNB asks the en-gNB to prepare NR resources.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "If it admits the request, the en-gNB returns the admitted bearers and its NR configuration.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "Then the eNB configures the phone over LTE RRC.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Throughout, the EPC remains the core network in EN-DC.",
+      "claim_ids": [
+        "c02"
+      ]
+    }
+  ]
+}

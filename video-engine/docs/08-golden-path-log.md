@@ -72,3 +72,6 @@ Drafted, sent to Codex as a telecom architect, and rewritten before any render w
 
 ## T038 (fiber or wireless backhaul)
 Drafted, Codex-reviewed (FIX FIRST, docs/16), reworded, rendered. Mixed scenes: hop-path plus state-timeline (build.mjs picks state-timeline per beat when params.states is set) to pass template_similarity. T035 and T031 approved by the author. Gates pending.
+
+## T032 (non-standalone 5G, EN-DC)
+Drafted, Codex-reviewed (FIX FIRST, docs/17), reworded, rendered (mixed sequence-diagram and state-timeline). T038 approved by the author. Gates pending.

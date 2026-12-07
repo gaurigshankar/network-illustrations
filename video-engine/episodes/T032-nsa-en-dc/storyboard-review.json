@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T032",
+  "inputs_hash": "sha256:90406bf132fd60f46c557cb7b82ce5d5a480dbd406558f2df624628f08ec2831",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (ShareTechnote X2AP, Wikipedia 5G)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "External telecom-architect review (Codex, docs/17) said v1 was FIX FIRST: a 5G icon does not prove NSA, EN-DC or an EPC core (NSA also includes 5GC options 4 and 7); the acknowledge only follows if the SgNB admits the request; the UE then completes the LTE RRC reconfiguration and performs NR random access, which the video omits; X2-C, MeNB/SgNB role names and exact message names were loose.",
+          "fix": "Applied: the icon claim is gone from the hook and cards; the hook now says non-standalone 5G can leave the LTE core in place; \"if it admits the request\" added; the video is explicitly limited to EN-DC. Not shown (description says so): UE reconfiguration complete, SgNB reconfiguration complete, NR random access, bearer split options 3/3a/3x, and options 4 and 7.",
+          "status": "fixed"
+        },
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Single tutorial source plus Wikipedia; 3GPP TS 37.340 and 36.423 not read directly. The simplified order omits the SgNB addition message names beyond a label, the UE NR random access, the bearer split options and the S1-U path to the S-GW.",
+          "fix": "External AI telecom review applied; human or 3GPP check before upload.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "EN-DC, en-gNB, MeNB, EPC are not expanded for a newcomer.",
+          "fix": "Define in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "Hook asks whether the whole network is 5G; payoff says EPC remains the core.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "Actor boxes are generic; labels at 44 px.",
+          "fix": "None needed.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}
