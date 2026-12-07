@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T033",
+  "inputs_hash": "sha256:65f53b074497763c5435c00a8c432c433efd512eeb32db1d58a5741cf0394082",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia, ShareTechnote)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "External telecom-architect review (Codex, docs/18) said v1 was FIX FIRST: slices are not necessarily isolated, dedicated to one application, or end to end across five mandatory stages; a shorter lane can be a valid slice subnet; 3GPP also standardises management models (TS 28.530) and selection involves the AMF and NSSF, not only signalling definitions.",
+          "fix": "Applied: isolation, \"not end to end\" and five-stage claims removed; three illustrative domains; wording hedged (\"can be tailored\"); 3GPP stated as covering selection signalling and management/orchestration. S-NSSAI/NSSAI, AMF/NSSF selection, DNN, 5QI, private networks and isolation levels are not covered and the description says so.",
+          "status": "fixed"
+        },
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "Wikipedia and one tutorial; 3GPP TS 23.501, 24.501 and 28.530 not read directly. Slice identifiers (S-NSSAI), slice selection and isolation levels are not covered.",
+          "fix": "External AI telecom review applied; human or 3GPP check before upload.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Stage names are generic and the lanes are illustrative; UE, RAN, MVNO are not expanded.",
+          "fix": "State in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The hook is a definition; the payoff is who defines what.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Stage labels are 36 px, under the 44 px guideline.",
+          "fix": "Raise in a scene revision.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

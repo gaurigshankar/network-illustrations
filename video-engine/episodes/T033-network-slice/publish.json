@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T033",
+  "inputs_hash": "sha256:65f53b074497763c5435c00a8c432c433efd512eeb32db1d58a5741cf0394082",
+  "titles": [
+    "What a 5G network slice is, in one picture",
+    "One physical network, several logical ones",
+    "Network slicing in 30 seconds"
+  ],
+  "descriptions": {
+    "youtube": "A 5G network slice multiplexes independent logical networks on the same physical network infrastructure. A slice can be tailored to what a particular application needs, by splitting the resources along the data path into sets optimized for specific UEs or use cases; the RAN, transport and core are sliced separately and then joined. Standards define how a slice is identified and selected; how it is built is an implementation matter, with 3GPP covering management and orchestration.\n\nThe lanes and the three domains are illustrative; slices may share resources and isolation is an operator choice. S-NSSAI/NSSAI, AMF and NSSF selection, DNN, 5QI and private networks are not covered. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, 5G network slicing; ShareTechnote, 5G Network Slicing (references 3GPP TS 23.501, 24.501, 28.530).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "What a 5G network slice is. Narration is synthetic.",
+    "tiktok": "One physical network, several logical ones. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#5G",
+    "#networkslicing",
+    "#core",
+    "#RAN",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (5G network slicing) and ShareTechnote. Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Core engineers: what would you add to the slice picture?",
+  "references": [
+    "Wikipedia, 5G network slicing. https://en.wikipedia.org/wiki/Network_slicing",
+    "ShareTechnote, 5G Network Slicing. https://www.sharetechnote.com/html/5G/5G_NetworkSlicing.html"
+  ],
+  "related_topic_ids": [
+    "T032",
+    "T031"
+  ],
+  "cover_file": "renders/T033-network-slice/20261207T062854Z-6fd564/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

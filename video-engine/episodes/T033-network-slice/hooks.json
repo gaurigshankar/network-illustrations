@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T033",
+  "inputs_hash": "sha256:43f7b0af4e4a7c19577004581d35303f4bf2c88378b8d8e3d382665ca9ab07ee",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "One physical 5G infrastructure can support several logical networks, called slices.",
+      "framework": "Real-world analogy",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "One physical network, several logical ones. How?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A slice only exists once the RAN, transport and core all agree.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Who defines how a 5G slice is built?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A network slice is not a separate physical network.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the external telecom-architect review (docs/18): dropped the claims that a slice is isolated, always end to end across five stages, or dedicated to one application; three illustrative domains (RAN, transport, core) replace the five-stage path; 3GPP is said to cover signalling and management, not construction. Telecom-audience episode. New slice-lanes scene: one physical path of five stages with three coloured slice lanes. Sources: Wikipedia (definition) and ShareTechnote (data-path definition, five stages, what 3GPP does and does not define). Needs the external telecom review."
+}

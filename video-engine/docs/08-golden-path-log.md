@@ -75,3 +75,6 @@ Drafted, Codex-reviewed (FIX FIRST, docs/16), reworded, rendered. Mixed scenes: 
 
 ## T032 (non-standalone 5G, EN-DC)
 Drafted, Codex-reviewed (FIX FIRST, docs/17), reworded, rendered (mixed sequence-diagram and state-timeline). T038 approved by the author. Gates pending.
+
+## T033 (what a network slice is)
+New scene slice-lanes (names param). Codex rated the first draft FIX FIRST (docs/18); isolation, end-to-end and five-stage claims removed. T032 approved by the author. Gates pending.

@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "topic_id": "T033",
+  "inputs_hash": "sha256:316932e5d79548ec936bdfbe1bb9194ac7ea55499e1b7c6ffa471081a7d54a2f",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "What a network slice is",
+    "scene_module": "slice-lanes",
+    "params": {
+      "title": "What a network slice is",
+      "names": [
+        "RAN",
+        "Transport",
+        "Core"
+      ],
+      "stages": [
+        {
+          "t": 0,
+          "view": "e2e"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "slice-lanes",
+      "params": {
+        "duration": 7,
+        "title": "One path, several slices",
+        "names": [
+          "RAN",
+          "Transport",
+          "Core"
+        ],
+        "stages": [
+          {
+            "t": 0,
+            "view": "physical"
+          },
+          {
+            "t": 3,
+            "view": "split"
+          }
+        ]
+      },
+      "on_screen_text": "One physical network",
+      "visual": "grey path, then three slice lanes appear",
+      "animation": "lanes grow",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "slice-lanes",
+      "params": {
+        "duration": 6,
+        "title": "Tailored to an application",
+        "names": [
+          "RAN",
+          "Transport",
+          "Core"
+        ],
+        "stages": [
+          {
+            "t": 0,
+            "view": "e2e"
+          }
+        ]
+      },
+      "on_screen_text": "Tailored, not separate hardware",
+      "visual": "three lanes with moving dots",
+      "animation": "dots travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "slice-lanes",
+      "params": {
+        "duration": 7,
+        "title": "Resources along the path",
+        "names": [
+          "RAN",
+          "Transport",
+          "Core"
+        ],
+        "stages": [
+          {
+            "t": 0,
+            "view": "e2e"
+          }
+        ]
+      },
+      "on_screen_text": "Resources split along the path",
+      "visual": "three lanes through three domains",
+      "animation": "dots travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "slice-lanes",
+      "params": {
+        "duration": 6,
+        "title": "Three domains, joined",
+        "names": [
+          "RAN",
+          "Transport",
+          "Core"
+        ],
+        "stages": [
+          {
+            "t": 0,
+            "view": "e2e"
+          }
+        ]
+      },
+      "on_screen_text": "RAN, transport, core",
+      "visual": "three lanes through three domains",
+      "animation": "dots travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "slice-lanes",
+      "params": {
+        "duration": 7,
+        "title": "Selected vs built",
+        "names": [
+          "RAN",
+          "Transport",
+          "Core"
+        ],
+        "stages": [
+          {
+            "t": 0,
+            "view": "e2e"
+          }
+        ]
+      },
+      "on_screen_text": "Selection standardised, build is not",
+      "visual": "three lanes through three domains",
+      "animation": "dots travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}
