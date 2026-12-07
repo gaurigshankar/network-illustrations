@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "topic_id": "T007",
+  "stage": "review",
+  "prompt_version": "review-kit@1",
+  "model": "claude-sonnet-5-5",
+  "framework": "Consequence first",
+  "lenses_used": [
+    "accuracy",
+    "pedagogy_cold_viewer",
+    "hook_retention_payoff",
+    "originality_accessibility"
+  ],
+  "inputs_hash": "sha256:d057e7c8a5dcfab42ceaeb20a545a21ef6ceca366da18ff08f0978c42765259c",
+  "started_at": "2026-12-07T04:00:00Z",
+  "duration_s": 0,
+  "session_usage_note": "all four lenses ran in the SAME context as the storyboard author, not as fresh independent passes"
+}

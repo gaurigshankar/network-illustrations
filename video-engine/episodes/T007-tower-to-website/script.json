@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "topic_id": "T007",
+  "inputs_hash": "sha256:9a37109f2dc97312855aa2b30f6ea71b2a518e256e1de607f9b68bd23d0a7c55",
+  "learning_outcome": "Describe the packet path after the cell site: backhaul, mobile core, a chain of ISP networks, the destination.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "After the tower, your packet still has to cross many networks to reach one website.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "First, backhaul carries it unchanged to the mobile core, which routes it onward.",
+      "claim_ids": [
+        "c05",
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "From there, it is carried through a chain of ISP networks to the destination network.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Each router can keep forwarding instructions for a whole group of addresses, not for every computer.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "That whole infrastructure of networks is what we call the Internet.",
+      "claim_ids": [
+        "c04"
+      ]
+    }
+  ]
+}

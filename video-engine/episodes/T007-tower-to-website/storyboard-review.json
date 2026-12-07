@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "topic_id": "T007",
+  "inputs_hash": "sha256:d057e7c8a5dcfab42ceaeb20a545a21ef6ceca366da18ff08f0978c42765259c",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified (MDN, author explainer)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The tower-to-core step comes from the author explainer (uplink); MDN covers only the ISP part. The mobile core to ISP hand-off is shown but not described in detail.",
+          "fix": "Add a neutral mobile-core source before upload.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The \"Router 1/2/3\" picture shows hops but not the prefix idea itself.",
+          "fix": "A prefix visual would need a new scene; narration carries the idea.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Beats b01, b03 and b05 look alike (a dot hopping down a chain).",
+          "fix": "Vary per beat in a later revision, for example highlight the ISP stage.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Station labels are 40 px, slightly under the 44 px guideline; each node also lights up, not colour alone.",
+          "fix": "Raise label size in a scene revision.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

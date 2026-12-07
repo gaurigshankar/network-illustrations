@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T034",
+  "inputs_hash": "sha256:302eae0efa1e5fd6946d851ad5c4b0c024bce028397d74db35c8a00c001f806f",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone hears several cells at once, and picks one in moments.",
+      "framework": "Consequence first",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c02",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "How does your phone choose which tower to talk to?",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c02",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Your phone does not just connect to the nearest tower.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 2,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Every cell has an ID. How does a phone read it?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 3,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "One of 504 IDs tells your phone which cell it is hearing.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 3,
+        "novelty": 5,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Consequence-first: the phone is hearing three cells from the first frame. h3 claims \"nearest\" is wrong; the source says strongest, not nearest, so it is only an alternative. The picture is of the LTE initial search as implemented in the cited MathWorks design, not every device."
+}

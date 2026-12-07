@@ -14,5 +14,12 @@
  "TCP": "T C P",
  "SYN": "sin",
  "ACK": "ack",
- "coax": "co ax"
+ "coax": "co ax",
+ "DNS": "D N S",
+ "HTTP": "H T T P",
+ "ISP": "I S P",
+ "PSS": "P S S",
+ "SSS": "S S S",
+ "MIB": "mib",
+ "ID": "I D"
 }

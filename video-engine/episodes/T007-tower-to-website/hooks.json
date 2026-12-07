@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T007",
+  "inputs_hash": "sha256:1cd197318fe744c9d461627c049fb83e679258c8179b063bc83943d19720f8a8",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "After the tower, your packet still has to cross many networks to reach one website.",
+      "framework": "Consequence first",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The packet left the tower. What happens before a server answers?",
+      "framework": "Open loop",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Your packet does not go straight from the tower to the website.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c02",
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "How does a router know where to send a packet it has never seen?",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "The Internet is not one network. It is a network of networks.",
+      "framework": "Contrast",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Consequence-first: the dot is already hopping across six stations in the first seconds. Neutral MDN source for the ISP and router claims; the tower-to-core step uses the author explainer."
+}

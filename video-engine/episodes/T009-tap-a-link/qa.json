@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T009",
+  "inputs_hash": "sha256:ac2be6f6f665a78572f62fcfb16fe7255cf8f9d219f06faf50008bd1c3b62cc6",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified (MDN How the web works)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.6 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:25.25"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; bars fill slowly"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 starts the look-up bar; payoff b05 completes the page (c05)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "pass",
+      "detail": "single neutral source (MDN)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Existing-explainer-free episode on a new scene (waterfall). Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

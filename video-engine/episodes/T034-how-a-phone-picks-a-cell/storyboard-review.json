@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T034",
+  "inputs_hash": "sha256:9a8b6486e26c62d24b58c7872722d2af13ed84f555e26d4d38ec535e8afd0be6",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified in the MathWorks cell-search page"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The \"strongest PSS match\" rule is from one vendor design example; real cell selection also applies suitability checks (for example signal level thresholds and operator selection) that this video omits.",
+          "fix": "Narration says \"in this design\"; add a 3GPP TS 36.304 source for the selection criteria before upload.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Cell IDs shown (1 to 3) are illustrative; real IDs run from 0 to 503.",
+          "fix": "Description says the IDs and strengths are pictures only.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "PSS and SSS are never expanded on screen (primary and secondary synchronization signal).",
+          "fix": "Define them in the description; consider an on-screen gloss.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "b01 and b02 share the same scan view for about 12 s.",
+          "fix": "Merge b01 and b02 in a later cut.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The chosen cell is amber and the others fade; thickness and opacity change as well, not colour alone.",
+          "fix": "None needed.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 // hop-path scene: a packet travels node to node. Pure function of t (seconds): no timers, no CSS animation, no randomness.
-// params: { nodes:[{id,label}], hopTimes:[seconds each node is reached], title }
+// params: { nodes:[{id,label}], hopTimes:[seconds each node is reached], title, showHop?:boolean (default true; false hides the Hop n of m line) }
 const NS = 'http://www.w3.org/2000/svg';
 const el = (n, a = {}, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p && p.appendChild(e); return e; };
 const ease = (x) => (x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x));
@@ -11,7 +11,7 @@ export function mount(root, params) {
   const hopTimes = params.hopTimes ?? nodes.map((_, i) => 0.5 + (i * (natural - 2)) / (nodes.length - 1));
   const title = params.title ?? '';
   const W = 1080, H = 1920;
-  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, style: 'display:block;background:#0f172a;font-family:Inter,Arial,sans-serif' }, root);
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, style: 'display:block;background:#0f172a;font-family:"DejaVu Sans",Arial,sans-serif' }, root);
   el('text', { x: W / 2, y: 260, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 64, 'font-weight': 700 }, svg).textContent = title;
   const pos = nodes.map((_, i) => [W / 2 + (i % 2 ? 180 : -180), 470 + i * (800 / (nodes.length - 1))]);
   const segs = pos.slice(1).map((p, i) => el('line', { x1: pos[i][0], y1: pos[i][1], x2: p[0], y2: p[1], stroke: '#334155', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg));
@@ -33,7 +33,7 @@ export function mount(root, params) {
     lit.forEach((l, i) => { const g = i < seg ? 1 : i === seg ? (started ? f : 0) : 0; l.setAttribute('x2', pos[i][0] + (pos[i + 1][0] - pos[i][0]) * g); l.setAttribute('y2', pos[i][1] + (pos[i + 1][1] - pos[i][1]) * g); });
     circles.forEach((c, i) => { const on = t >= hopTimes[i]; c.setAttribute('fill', on ? '#0369a1' : '#1e293b'); c.setAttribute('stroke', on ? '#38bdf8' : '#475569'); });
     const reached = hopTimes.filter((h) => t >= h).length;
-    hop.textContent = reached ? `Hop ${Math.max(0, reached - 1)} of ${nodes.length - 1}` : '';
+    hop.textContent = reached && params.showHop !== false ? `Hop ${Math.max(0, reached - 1)} of ${nodes.length - 1}` : '';
   }
   seek(0);
   return { seek, duration: hopTimes[hopTimes.length - 1] + 1.5 };

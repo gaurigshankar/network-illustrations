@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T007",
+  "inputs_hash": "sha256:0c7e1da56c2b625a1fbcb4a9406dbf7d64de8e7a1a38df5611ea65a0e25d9d38",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The packet is carried unchanged across the backhaul network and delivered into the mobile core for routing onward.",
+      "kind": "fact",
+      "source": {
+        "url": "docs/lte-signal-chain.html",
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "locator": "uplink: backhaul and core",
+        "excerpt": "delivered into the mobile core for routing onward",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "The message is carried through the network of ISP networks to the destination network.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+        "title": "MDN: How does the Internet work?",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "ISP section",
+        "excerpt": "So the message from our network is carried through the network of ISP networks to the destination network.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:56fbd491f8856bd52054a8fd809cefdb035e97e4134ea4fc395fb2faf4381e11"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "A router can store forwarding instructions for a whole group of addresses without learning where every computer is.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+        "title": "MDN: How does the Internet work?",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "IP addresses and routers",
+        "excerpt": "A router can therefore store forwarding instructions for a whole group of addresses",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:56fbd491f8856bd52054a8fd809cefdb035e97e4134ea4fc395fb2faf4381e11"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The Internet consists of this whole infrastructure of networks.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+        "title": "MDN: How does the Internet work?",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "ISP section",
+        "excerpt": "The Internet consists of this whole infrastructure of networks.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:56fbd491f8856bd52054a8fd809cefdb035e97e4134ea4fc395fb2faf4381e11"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The packet is carried unchanged across the backhaul network from the cell site.",
+      "kind": "fact",
+      "source": {
+        "url": "docs/lte-signal-chain.html",
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "locator": "uplink: backhaul",
+        "excerpt": "carried unchanged back across the backhaul network",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "The packet goes straight from the tower to the website."
+  ],
+  "surprising_facts": [
+    "A router stores one instruction for a whole group of addresses."
+  ],
+  "visual_opportunities": [
+    "hop-path: one dot hops cell site, core, ISP routers, website"
+  ]
+}
