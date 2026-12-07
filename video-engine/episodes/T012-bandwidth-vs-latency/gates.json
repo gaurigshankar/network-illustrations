@@ -4,16 +4,25 @@
   "slug": "bandwidth-vs-latency",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:15b7b430f8ba7a9626bdf938c715f7513ce68e26aed205a33e26648bec82eae1",
+      "approved_at": "2026-12-07T02:50:28Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:cad663e8abb9b5648d64b84cf24a9bf6094c82b3cc500fe017e8875a4c28f7a2",
+      "approved_at": "2026-12-07T02:50:28Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:cad663e8abb9b5648d64b84cf24a9bf6094c82b3cc500fe017e8875a4c28f7a2",
+      "approved_at": "2026-12-07T02:50:29Z",
+      "by": "author"
     }
   }
 }
