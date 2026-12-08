@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "topic_id": "T030",
+  "slug": "ping-fails-is-it-down",
+  "gates": {
+    "script": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

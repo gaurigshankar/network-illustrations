@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T050",
+  "inputs_hash": "sha256:6dd2a7ba0ee400e17cf3e0600f50454911f2c2e0689377f606777b4630078e04",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "3/3 excerpts verified"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "Article review (docs/20, Codex): the ITU-R IMT-2020 radio targets (4 ms eMBB, 1 ms URLLC) invite the false \"5G equals 1 ms\" claim, and \"latency usually dominates page loads\" is not universal.",
+          "fix": "Applied: neither claim is in the video; it states only that latency is a sum of delay pieces, that fibre is slower than vacuum light, and that the route is not straight.",
+          "status": "fixed"
+        },
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Wikipedia only; no ITU or IETF source, no radio-access latency numbers. The 5 microseconds-per-km figure is not cited because its sentence spans HTML tags in the source.",
+          "fix": "External check before upload.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Acronyms are expanded only in the description, not on screen.",
+          "fix": "Accept for a 30 s short; defined in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The payoff is a rule of thumb, not a measured result.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Illustrative scene only; no real measurements.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

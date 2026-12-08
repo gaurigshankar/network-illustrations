@@ -1,0 +1,403 @@
+{
+ "schema_version": 1,
+ "playlist_id": "telecom-interview-basics",
+ "title": "Telecom engineering basics for an interview: from the phone to the website",
+ "article": "docs/19-telecom-interview-basics-article.md",
+ "article_review": "docs/20-telecom-expert-review-article.md",
+ "parts": 12,
+ "description": "A 12-part series that follows one request from a phone, through the cell site, backhaul and core, to a website, then covers how to troubleshoot and how to answer in an interview. Each video is about 30 seconds. Watch in order; the playlist order and part numbers carry the story.\n\nSimplified for learners; telecom engineers, please correct us. Narration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+ "note": "Continuity lives in playlist order, titles with part numbers, the pinned comment and the description. Approved episodes are not re-cut, because any script edit resets the gates.",
+ "videos": [
+  {
+   "position": 1,
+   "id": "T046",
+   "folder": "T046-tap-to-website-path",
+   "part": 1,
+   "part_title": "Roadmap",
+   "optional": false,
+   "origin": "new for this playlist",
+   "title": "What happens when a phone opens a website? (1/12)",
+   "gates": {
+    "script": "pending",
+    "storyboard": "pending",
+    "draft_render": "pending",
+    "final_video": "pending"
+   },
+   "continuity": "Playlist position 1 of 21. Next: Why is the radio at the top of a cell tower?."
+  },
+  {
+   "position": 2,
+   "id": "T005",
+   "folder": "T005-radio-on-the-tower",
+   "part": 2,
+   "part_title": "Power and radios",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "Why is the radio at the top of a cell tower?",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 2 of 21. Previous: What happens when a phone opens a website? (1/12). Next: What do the lights on a radio unit really mean?."
+  },
+  {
+   "position": 3,
+   "id": "T004",
+   "folder": "T004-radio-status-lights",
+   "part": 2,
+   "part_title": "Power and radios",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "What do the lights on a radio unit really mean?",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 3 of 21. Previous: Why is the radio at the top of a cell tower?. Next: Why does a cell tower have three antennas?."
+  },
+  {
+   "position": 4,
+   "id": "T006",
+   "folder": "T006-three-sectors",
+   "part": 3,
+   "part_title": "Sectors and cells",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "Why does a cell tower have three antennas?",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 4 of 21. Previous: What do the lights on a radio unit really mean?. Next: What happens to a packet from your phone at the cell site?."
+  },
+  {
+   "position": 5,
+   "id": "T002",
+   "folder": "T002-one-packet-through-the-site",
+   "part": 4,
+   "part_title": "Baseband and backhaul",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "What happens to a packet from your phone at the cell site?",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 5 of 21. Previous: Why does a cell tower have three antennas?. Next: Fiber or wireless backhaul: how to choose."
+  },
+  {
+   "position": 6,
+   "id": "T038",
+   "folder": "T038-fiber-or-wireless-backhaul",
+   "part": 4,
+   "part_title": "Baseband and backhaul",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "Fiber or wireless backhaul: how to choose",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 6 of 21. Previous: What happens to a packet from your phone at the cell site?. Next: How does a packet find the next device? ARP explained."
+  },
+  {
+   "position": 7,
+   "id": "T007",
+   "folder": "T007-tower-to-website",
+   "part": 4,
+   "part_title": "Bonus: the rest of the trip",
+   "optional": true,
+   "origin": "existing episode",
+   "title": "After the cell tower: how a packet reaches a website",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Bonus video: watch after the main series, or after Part 4."
+  },
+  {
+   "position": 8,
+   "id": "T024",
+   "folder": "T024-arp-next-device",
+   "part": 5,
+   "part_title": "ARP, gateway, next hop",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "How does a packet find the next device? ARP explained",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 7 of 21. Previous: Fiber or wireless backhaul: how to choose. Next: How a router picks the next hop (5/12)."
+  },
+  {
+   "position": 9,
+   "id": "T025",
+   "folder": "T025-next-hop-longest-prefix",
+   "part": 5,
+   "part_title": "ARP, gateway, next hop",
+   "optional": false,
+   "origin": "new for this playlist",
+   "title": "How a router picks the next hop (5/12)",
+   "gates": {
+    "script": "pending",
+    "storyboard": "pending",
+    "draft_render": "pending",
+    "final_video": "pending"
+   },
+   "continuity": "Playlist position 8 of 21. Previous: How does a packet find the next device? ARP explained. Next: How your phone and laptop share one public address."
+  },
+  {
+   "position": 10,
+   "id": "T023",
+   "folder": "T023-nat-shared-address",
+   "part": 6,
+   "part_title": "NAT and TCP",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "How your phone and laptop share one public address",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 9 of 21. Previous: How a router picks the next hop (5/12). Next: Why does TCP need three messages, not two?."
+  },
+  {
+   "position": 11,
+   "id": "T008",
+   "folder": "T008-tcp-handshake",
+   "part": 6,
+   "part_title": "NAT and TCP",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "Why does TCP need three messages, not two?",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 10 of 21. Previous: How your phone and laptop share one public address. Next: DHCPv4 vs LTE attach: not the same thing."
+  },
+  {
+   "position": 12,
+   "id": "T022",
+   "folder": "T022-dhcp-vs-lte-attach",
+   "part": 7,
+   "part_title": "Phone address, S-GW, P-GW",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "DHCPv4 vs LTE attach: not the same thing",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 11 of 21. Previous: Why does TCP need three messages, not two?. Next: Where does mobile data exit the network? The PDN gateway."
+  },
+  {
+   "position": 13,
+   "id": "T026",
+   "folder": "T026-default-gateway-pdn-gateway",
+   "part": 7,
+   "part_title": "Phone address, S-GW, P-GW",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "Where does mobile data exit the network? The PDN gateway",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 12 of 21. Previous: DHCPv4 vs LTE attach: not the same thing. Next: gNodeB vs eNodeB: what actually changes."
+  },
+  {
+   "position": 14,
+   "id": "T031",
+   "folder": "T031-gnb-vs-enodeb",
+   "part": 8,
+   "part_title": "eNB, gNB, EN-DC",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "gNodeB vs eNodeB: what actually changes",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 13 of 21. Previous: Where does mobile data exit the network? The PDN gateway. Next: Non-standalone 5G can keep the LTE core: how EN-DC works."
+  },
+  {
+   "position": 15,
+   "id": "T032",
+   "folder": "T032-nsa-en-dc",
+   "part": 8,
+   "part_title": "eNB, gNB, EN-DC",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "Non-standalone 5G can keep the LTE core: how EN-DC works",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 14 of 21. Previous: gNodeB vs eNodeB: what actually changes. Next: How does your phone pick a cell tower?."
+  },
+  {
+   "position": 16,
+   "id": "T034",
+   "folder": "T034-how-a-phone-picks-a-cell",
+   "part": 9,
+   "part_title": "Cell selection and handover",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "How does your phone pick a cell tower?",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 15 of 21. Previous: Non-standalone 5G can keep the LTE core: how EN-DC works. Next: LTE X2 handover: who talks to whom."
+  },
+  {
+   "position": 17,
+   "id": "T035",
+   "folder": "T035-x2-handover",
+   "part": 9,
+   "part_title": "Cell selection and handover",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "LTE X2 handover: who talks to whom",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 16 of 21. Previous: How does your phone pick a cell tower?. Next: What a 5G network slice is, in one picture."
+  },
+  {
+   "position": 18,
+   "id": "T033",
+   "folder": "T033-network-slice",
+   "part": 10,
+   "part_title": "Network slices",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "What a 5G network slice is, in one picture",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 17 of 21. Previous: LTE X2 handover: who talks to whom. Next: Bandwidth vs latency: why a faster plan can feel the same."
+  },
+  {
+   "position": 19,
+   "id": "T012",
+   "folder": "T012-bandwidth-vs-latency",
+   "part": 11,
+   "part_title": "Bandwidth and latency",
+   "optional": false,
+   "origin": "existing episode",
+   "title": "Bandwidth vs latency: why a faster plan can feel the same",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Playlist position 18 of 21. Previous: What a 5G network slice is, in one picture. Next: Latency combines several delays (11/12)."
+  },
+  {
+   "position": 20,
+   "id": "T050",
+   "folder": "T050-latency-budget",
+   "part": 11,
+   "part_title": "Bandwidth and latency",
+   "optional": false,
+   "origin": "new for this playlist",
+   "title": "Latency combines several delays (11/12)",
+   "gates": {
+    "script": "pending",
+    "storyboard": "pending",
+    "draft_render": "pending",
+    "final_video": "pending"
+   },
+   "continuity": "Playlist position 19 of 21. Previous: Bandwidth vs latency: why a faster plan can feel the same. Next: A user cannot reach a website: your method (12a/12)."
+  },
+  {
+   "position": 21,
+   "id": "T051",
+   "folder": "T051-troubleshooting-method",
+   "part": 12,
+   "part_title": "Troubleshooting and answering",
+   "optional": false,
+   "origin": "new for this playlist",
+   "title": "A user cannot reach a website: your method (12a/12)",
+   "gates": {
+    "script": "pending",
+    "storyboard": "pending",
+    "draft_render": "pending",
+    "final_video": "pending"
+   },
+   "continuity": "Playlist position 20 of 21. Previous: Latency combines several delays (11/12). Next: Ping failed: is the server down? (12b/12)."
+  },
+  {
+   "position": 22,
+   "id": "T030",
+   "folder": "T030-ping-fails-is-it-down",
+   "part": 12,
+   "part_title": "Troubleshooting and answering",
+   "optional": false,
+   "origin": "new for this playlist",
+   "title": "Ping failed: is the server down? (12b/12)",
+   "gates": {
+    "script": "pending",
+    "storyboard": "pending",
+    "draft_render": "pending",
+    "final_video": "pending"
+   },
+   "continuity": "Playlist position 21 of 21. Previous: A user cannot reach a website: your method (12a/12). This is the last video in the series."
+  },
+  {
+   "position": 23,
+   "id": "T009",
+   "folder": "T009-tap-a-link",
+   "part": null,
+   "part_title": "Bonus: what happens when you tap a link",
+   "optional": true,
+   "origin": "existing episode",
+   "title": "What happens in the seconds after you tap a link?",
+   "gates": {
+    "script": "approved",
+    "storyboard": "approved",
+    "draft_render": "pending",
+    "final_video": "approved"
+   },
+   "continuity": "Bonus video: watch after the main series, or after Part 1."
+  }
+ ]
+}

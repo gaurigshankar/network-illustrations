@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T051",
+  "inputs_hash": "sha256:c9969547e42e9e654f41e804cc34aaafc224c78c1d362d7adb94e3032c6b8415",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A user says the website will not load. Start by defining the symptom.",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Interview question: a user cannot reach a website. Where do you start?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Guessing the culprit is not troubleshooting.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Fixing it is only half the job. The other half is proving it.",
+      "framework": "Consequence first",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Part twelve of twelve: the method behind every answer.",
+      "framework": "Series",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the Codex draft review (docs/21): path visual is one labelled example (no radio/backhaul/core verdict); \"cause or causes\"; no unsourced hypothesis/rule-out/write-it-down steps. T011 needs author insight so the method is its own topic T051. Part 12 (method) of the playlist (docs/19-20). Wikipedia Troubleshooting only. The article review (docs/20) required: scope narrows hypotheses but does not prove the owning layer; \"if the site router reaches the core it is not the backhaul\" is wrong; ping and traceroute are probes, not proof. So the video states the generic method, with the telecom path only as the visual, and leaves probe caveats to T030."
+}

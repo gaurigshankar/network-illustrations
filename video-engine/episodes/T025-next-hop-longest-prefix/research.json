@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T025",
+  "inputs_hash": "sha256:998251a498f81991016ead57f3a64f2de9238eef1b703539fd59c0b52b58845b",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A routing table contains network and next-hop associations.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Routing_table",
+        "title": "Wikipedia: Routing table",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Routing table",
+        "excerpt": "The routing table contains network/next hop associations.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:47fa24734c28b41d99b0179d090982bd206b00c5150817a978fb428aaf96d40c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "One destination address may match more than one forwarding table entry.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Longest_prefix_match",
+        "title": "Wikipedia: Longest prefix match",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Introduction",
+        "excerpt": "one destination address may match more than one forwarding table entry",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:61b2fcee5a9ecfd45ad90419094f5f6f52a2bdf4a287c2cd6df2d53126dd12ce"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The entry with the largest number of leading address bits matching the destination is the longest prefix match.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Longest_prefix_match",
+        "title": "Wikipedia: Longest prefix match",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Introduction",
+        "excerpt": "It is called this because it is also the entry where the largest number of leading address bits of the destination address match those in the table entry.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:61b2fcee5a9ecfd45ad90419094f5f6f52a2bdf4a287c2cd6df2d53126dd12ce"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "The TTL field is set by the sender and reduced by every router on the route.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Time_to_live",
+        "title": "Wikipedia: Time to live",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "IPv4 header",
+        "excerpt": "The TTL field is set by the sender of the datagram, and reduced by every",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:1a00aa98ab3d6400be7b7291f5bb8d18eddd66d77bf9bcaf92e106aa8b0ce7d5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "Hop-by-hop forwarding is the fundamental characteristic of IP routing.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Routing_table",
+        "title": "Wikipedia: Routing table",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Routing table",
+        "excerpt": "Hop-by-hop is the fundamental characteristic of the IP",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:47fa24734c28b41d99b0179d090982bd206b00c5150817a978fb428aaf96d40c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A router knows the full path to the destination."
+  ],
+  "surprising_facts": [
+    "Several table entries can match one address; the most specific wins."
+  ],
+  "visual_opportunities": [
+    "hop-path across routers; state cards for table lookup"
+  ]
+}

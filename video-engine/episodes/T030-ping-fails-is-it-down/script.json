@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "topic_id": "T030",
+  "inputs_hash": "sha256:39cd73a5acf1481dd539b821f81a363b5a0e809e78243562ba951ff7b0ff68a1",
+  "learning_outcome": "Explain why a failed ping does not prove a server is down.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Ping got no reply, so the server is down? Not necessarily.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "Ping sends echo messages to a destination, and they are echoed back to the source.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "If no echo comes back, remember that a firewall may be blocking ICMP traffic.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Traceroute shows an asterisk when a probe gets no answer in the expected interval.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Packets need not share a route, so one probe may not show the whole picture.",
+      "claim_ids": [
+        "c04"
+      ]
+    }
+  ]
+}

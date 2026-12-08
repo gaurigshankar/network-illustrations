@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T030",
+  "inputs_hash": "sha256:38dcc7828066485f5fcdcbacd1882dcdf5d4c59463c4424a46c805b99fdfaf03",
+  "titles": [
+    "Ping failed: is the server down? (12b/12)",
+    "Ping is a probe, not proof",
+    "Telecom basics: why ping lies sometimes"
+  ],
+  "descriptions": {
+    "youtube": "Part 12b of 12 (wrap-up): Telecom engineering basics for an interview. Ping sends echo messages (ICMP, Internet Control Message Protocol) to a destination and they are echoed back to the source. If nothing comes back, a firewall may be blocking ICMP traffic. Traceroute shows an asterisk when a probe gets no answer in the expected interval, and packets need not take the same route, so one probe may not show the whole picture.\n\nSimplified: ICMP filtering and rate limiting by devices, per-VRF source selection and the many other reasons a probe can fail are not covered; ping and traceroute are probes, not proof of user-plane health. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia (Ping, Traceroute).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Ping failed: is it down? Narration is synthetic.",
+    "tiktok": "Ping is a probe, not proof. Narration is synthetic."
+  },
+  "hashtags": [
+    "#networking",
+    "#ping",
+    "#troubleshooting",
+    "#interview",
+    "#telecom",
+    "#shorts"
+  ],
+  "pinned_comment": "Part 12b of 12 in the playlist. Simplified; please correct me. Narration is synthetic.",
+  "engagement_question": "What is the strangest ping result you have chased?",
+  "references": [
+    "Wikipedia, Ping (networking utility). https://en.wikipedia.org/wiki/Ping_(networking_utility)",
+    "Wikipedia, Traceroute. https://en.wikipedia.org/wiki/Traceroute"
+  ],
+  "related_topic_ids": [
+    "T011",
+    "T049"
+  ],
+  "cover_file": "renders/T030-ping-fails-is-it-down/20261208T053924Z-003027/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

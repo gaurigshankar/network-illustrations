@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "topic_id": "T050",
+  "inputs_hash": "sha256:800c28a1ca770a74792e20236eb9e79e4218c83309d9f71d3ba65338ed3fed3c",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Propagation, serialization, queuing and processing delays combine into a complex and variable network latency profile.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Latency_(engineering)",
+        "title": "Wikipedia: Latency (engineering)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Network latency",
+        "excerpt": "The combination of propagation, serialization, queuing, and processing delays often produces a complex and variable network latency profile.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:74b4f6a8e212334f9a1adc242df0e7ef24e074fbbf3a2679f266732161f70c71"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "Light travels at about two thirds of its vacuum speed in a fibre cable.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Latency_(engineering)",
+        "title": "Wikipedia: Latency (engineering)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Fiber optic",
+        "excerpt": "light travels at about two thirds of its vacuum speed in the cable",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:74b4f6a8e212334f9a1adc242df0e7ef24e074fbbf3a2679f266732161f70c71"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "Calculating latency needs the distance travelled by the fibre, which is rarely a straight line.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Latency_(engineering)",
+        "title": "Wikipedia: Latency (engineering)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Fiber optic",
+        "excerpt": "To calculate the latency of a connection, one has to know the distance traveled by the fiber, which is rarely a straight line",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:74b4f6a8e212334f9a1adc242df0e7ef24e074fbbf3a2679f266732161f70c71"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "Latency is one number a faster plan can lower."
+  ],
+  "surprising_facts": [
+    "The fibre path is rarely a straight line."
+  ],
+  "visual_opportunities": [
+    "waterfall of delay pieces; state cards"
+  ]
+}

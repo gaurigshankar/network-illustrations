@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "topic_id": "T051",
+  "inputs_hash": "sha256:56a6c6a36037ce084b9b9b541126d5f34c5cb691285ab8a9850c878d06315929",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Cannot reach the website",
+    "scene_module": "state-timeline",
+    "params": {
+      "title": "Cannot reach the website",
+      "states": [
+        {
+          "t": 0.5,
+          "label": "Symptom",
+          "detail": "what is wrong"
+        },
+        {
+          "t": 2,
+          "label": "Cause",
+          "detail": "where it is"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "12a Cannot reach it",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "User"
+          },
+          {
+            "id": "n1",
+            "label": "Access"
+          },
+          {
+            "id": "n2",
+            "label": "Network"
+          },
+          {
+            "id": "n3",
+            "label": "Website"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          1.5,
+          2.8,
+          4.1
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Define the symptom",
+      "visual": "dot travels one example path and stops short",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 5,
+        "title": "What it is",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Logical",
+            "detail": "a reasoned search"
+          },
+          {
+            "t": 2,
+            "label": "Systematic",
+            "detail": "for the source of a problem"
+          }
+        ]
+      },
+      "on_screen_text": "Logical, systematic search",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Step 1: the symptom",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Symptom",
+            "detail": "unexpected or undesirable behaviour"
+          },
+          {
+            "t": 2.6,
+            "label": "Then",
+            "detail": "look for the cause"
+          }
+        ]
+      },
+      "on_screen_text": "Name the symptom",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Step 2: isolate",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Search",
+            "detail": "logical and systematic"
+          },
+          {
+            "t": 2.6,
+            "label": "Isolate",
+            "detail": "the specific cause or causes"
+          }
+        ]
+      },
+      "on_screen_text": "Isolate the cause",
+      "visual": "three states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "Not an algorithm",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Strategy"
+          },
+          {
+            "id": "n1",
+            "label": "Adapt"
+          },
+          {
+            "id": "n2",
+            "label": "Solution"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          2.2,
+          4.1
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "A guide, not a script",
+      "visual": "dot moves strategy to adapt to solution",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 5,
+        "title": "Step 3: confirm",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Fix"
+          },
+          {
+            "id": "n1",
+            "label": "Confirm"
+          },
+          {
+            "id": "n2",
+            "label": "Working"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          1.8,
+          3.2
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Confirm the fix",
+      "visual": "dot moves from fix to working state",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

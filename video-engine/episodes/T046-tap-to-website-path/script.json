@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "topic_id": "T046",
+  "inputs_hash": "sha256:43e49a77f8594c4719c30de7d48b96c9c6ec90c101baf018bd01d2c59734a0cd",
+  "learning_outcome": "Describe the path a request can take from a phone toward a website.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "One tap on a phone starts a trip with several stops.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "DNS translates the memorable name into a numerical address.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In an LTE example, the radio unit digitises the signal back into samples for the baseband.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In that example, the packet is carried across the backhaul network and delivered into the mobile core.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "The message can then be carried through ISP networks to the destination network. Next: power and radio at the site.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

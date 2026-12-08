@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T050",
+  "inputs_hash": "sha256:6dd2a7ba0ee400e17cf3e0600f50454911f2c2e0689377f606777b4630078e04",
+  "titles": [
+    "Latency combines several delays (11/12)",
+    "Where does latency come from?",
+    "Telecom basics 11/12: the latency budget"
+  ],
+  "descriptions": {
+    "youtube": "Part 11 of 12 (companion): Telecom engineering basics for an interview. Latency is not one delay. Propagation, serialization, queuing and processing delays often combine into a complex and variable network latency profile. Light travels at about two thirds of its vacuum speed in fibre, and the fibre route is rarely a straight line.\n\nSimplified: radio-access latency, protocol round trips and 5G latency targets are not covered (those targets apply under defined conditions and are not end-to-end guarantees). Narration is synthetic (text-to-speech).\n\nSource: Wikipedia, Latency (engineering).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Latency combines several delays. Narration is synthetic.",
+    "tiktok": "Where do the milliseconds go? Narration is synthetic."
+  },
+  "hashtags": [
+    "#networking",
+    "#latency",
+    "#telecom",
+    "#interview",
+    "#5G",
+    "#shorts"
+  ],
+  "pinned_comment": "Part 11 of 12 in the playlist. Simplified; please correct me. Narration is synthetic.",
+  "engagement_question": "Which delay bites you most?",
+  "references": [
+    "Wikipedia, Latency (engineering). https://en.wikipedia.org/wiki/Latency_(engineering)"
+  ],
+  "related_topic_ids": [
+    "T012",
+    "T016"
+  ],
+  "cover_file": "renders/T050-latency-budget/20261208T054520Z-94b1af/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

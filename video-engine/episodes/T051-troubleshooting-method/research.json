@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T051",
+  "inputs_hash": "sha256:36858a6fa7e0e9e4038fc63463f320dd485353fdecba61cc45b7cdef57ba6a6c",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Troubleshooting is a logical, systematic search for the source of a problem in order to make the product or process operational again.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Troubleshooting",
+        "title": "Wikipedia: Troubleshooting",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Introduction",
+        "excerpt": "It is a logical, systematic search for the source of a problem in order to solve it and make the product or process operational again.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:e1b2737b6b70b5227dc87f18e8825afa9b3e7c96cd9a055e1ee073344593c9d9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "Any unexpected or undesirable behaviour is a symptom.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Troubleshooting",
+        "title": "Wikipedia: Troubleshooting",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Introduction",
+        "excerpt": "Any unexpected or undesirable behavior is a symptom.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:e1b2737b6b70b5227dc87f18e8825afa9b3e7c96cd9a055e1ee073344593c9d9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "Troubleshooting is the process of isolating the specific cause or causes of the symptom.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Troubleshooting",
+        "title": "Wikipedia: Troubleshooting",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Introduction",
+        "excerpt": "Troubleshooting is the process of isolating the specific cause or causes of the symptom.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:e1b2737b6b70b5227dc87f18e8825afa9b3e7c96cd9a055e1ee073344593c9d9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "Strategies should not be viewed as algorithms inflexibly followed to solutions.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Troubleshooting",
+        "title": "Wikipedia: Troubleshooting",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Strategies",
+        "excerpt": "Strategies should not be viewed as algorithms, inflexibly followed to solutions.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:e1b2737b6b70b5227dc87f18e8825afa9b3e7c96cd9a055e1ee073344593c9d9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "Troubleshooting requires confirmation that the solution restores the product or process to its working state.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Troubleshooting",
+        "title": "Wikipedia: Troubleshooting",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Introduction",
+        "excerpt": "troubleshooting requires confirmation that the solution restores the product or process to its working state.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:e1b2737b6b70b5227dc87f18e8825afa9b3e7c96cd9a055e1ee073344593c9d9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "Troubleshooting is guessing the likely culprit."
+  ],
+  "surprising_facts": [
+    "A strategy is not an algorithm."
+  ],
+  "visual_opportunities": [
+    "state cards for the method; hop-path of the user path"
+  ]
+}

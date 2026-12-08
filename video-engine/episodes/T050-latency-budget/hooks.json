@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T050",
+  "inputs_hash": "sha256:c7069855c3bd1067abf92b14e575c4a84a815ccddd1619627ee3f2626daff78d",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Latency is not one delay. It can be several, combined.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Where do the milliseconds go on a connection?",
+      "framework": "Open loop",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Light in fibre is slower than light in a vacuum.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The fibre route is rarely a straight line.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Part eleven of twelve: spend the latency budget.",
+      "framework": "Series",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the Codex draft review (docs/21): removed the unsourced advice (\"find the big piece\", \"not the whole plan\") and the absolute \"is several\". Part 11 companion (docs/19-20). Wikipedia Latency (engineering) only. The article review (docs/20) required: do not imply 5G equals 1 ms; the ITU-R IMT-2020 radio numbers need their conditions, so they are left out of the video; page-load latency dominance is not universal, so the video stays at \"pieces of a budget\". Complements T012."
+}

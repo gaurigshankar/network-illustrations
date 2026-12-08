@@ -1477,6 +1477,35 @@
     "complexity": 3,
     "monetization": 3
    }
+  },
+  {
+   "id": "T051",
+   "bucket": "explore",
+   "title": "The troubleshooting method: symptom, isolate, confirm",
+   "series": "Networking Interview Challenges",
+   "framework": "Method",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "state-timeline",
+    "hop-path"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "playlist",
+   "hook_seed": "A user says the website will not load. What do you do first?",
+   "source_leads": "Wikipedia Troubleshooting; added 2026-12-07 for the interview-basics playlist (docs/19-20) because T011 needs author insight",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 4,
+    "novelty": 2,
+    "visual": 3,
+    "interview": 5,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
   }
  ]
 }

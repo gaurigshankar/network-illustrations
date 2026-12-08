@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T051",
+  "inputs_hash": "sha256:afe10dc4d93d5f1b84612d4b1742ee0ef4140e84699e0ca9f30b1bc29c75d1d3",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "blocker",
+          "beat_id": "b04",
+          "issue": "Article review (docs/20, Codex): \"if the site router reaches the core, it is not the backhaul\" and \"scope proves the layer\" were wrong; ping and traceroute are probes, not proof.",
+          "fix": "Applied: the video states only the generic, sourced method (symptom, systematic isolation, confirmation) and does not name layers as verdicts; probe caveats are in T030.",
+          "status": "fixed"
+        },
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The source is a general troubleshooting article, not a telecom runbook; telecom steps (alarms, KPIs, transport, bearers) are shown only as the path visual.",
+          "fix": "External telecom check before upload.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Acronyms are expanded only in the description, not on screen.",
+          "fix": "Accept for a 30 s short; defined in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The payoff is a rule of thumb, not a measured result.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Illustrative scene only; no real measurements.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "topic_id": "T025",
+  "inputs_hash": "sha256:52b07dafc44262fb9a4e573be703850f3ad05032244a11c162348354e1bafbb1",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "The next hop",
+    "scene_module": "hop-path",
+    "params": {
+      "title": "The next hop",
+      "nodes": [
+        {
+          "id": "n0",
+          "label": "Router A"
+        },
+        {
+          "id": "n1",
+          "label": "Router B"
+        }
+      ],
+      "hopTimes": [
+        0,
+        0.4
+      ],
+      "showHop": false,
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "5/12 Hop by hop",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Router A"
+          },
+          {
+            "id": "n1",
+            "label": "Router B"
+          },
+          {
+            "id": "n2",
+            "label": "Router C"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          2.2,
+          4.1
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Hop by hop",
+      "visual": "dot moves router to router",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Routing table",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Network",
+            "detail": "a destination group"
+          },
+          {
+            "t": 2.2,
+            "label": "Next hop",
+            "detail": "where to send it next"
+          }
+        ]
+      },
+      "on_screen_text": "Network, next hop",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 8,
+        "title": "Longest prefix match",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Several match",
+            "detail": "one address, many entries"
+          },
+          {
+            "t": 3,
+            "label": "Longest prefix",
+            "detail": "most leading bits shared"
+          }
+        ]
+      },
+      "on_screen_text": "Longest prefix match",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 5,
+        "title": "Time to live",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Sender"
+          },
+          {
+            "id": "n1",
+            "label": "Router"
+          },
+          {
+            "id": "n2",
+            "label": "Router"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          1.9,
+          3.5
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "IPv4 TTL reduced per router",
+      "visual": "dot hops, hop counter rises",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Hop by hop",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "At a router",
+            "detail": "lookup, then forward"
+          },
+          {
+            "t": 1.8,
+            "label": "Next router",
+            "detail": "again, hop by hop"
+          },
+          {
+            "t": 3.3,
+            "label": "Delivered",
+            "detail": "at the destination"
+          }
+        ]
+      },
+      "on_screen_text": "Fundamental to IP",
+      "visual": "three states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

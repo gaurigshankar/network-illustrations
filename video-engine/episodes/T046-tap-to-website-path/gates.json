@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "topic_id": "T046",
+  "slug": "tap-to-website-path",
+  "gates": {
+    "script": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

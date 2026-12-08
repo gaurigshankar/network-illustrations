@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "topic_id": "T046",
+  "inputs_hash": "sha256:b183844b86a3b0bc95d3e1202450477dc86a412450c2da707c627a7f265295d2",
+  "titles": [
+    "What happens when a phone opens a website? (1/12)",
+    "One tap, many stops: the phone-to-website trip",
+    "Telecom basics 1/12: the path in 30 seconds"
+  ],
+  "descriptions": {
+    "youtube": "Part 1 of 12: Telecom engineering basics for an interview. A tap on a phone starts a trip: DNS (Domain Name System) turns the name into a numerical address; in the LTE (Long Term Evolution) example used here, the radio unit digitises the signal back into samples for the baseband, and the packet is carried across the backhaul network and delivered into the mobile core, from where it can be carried through ISP networks to the destination network.\n\nSimplified: this is one example path. DNS answers may already be cached, radio and baseband can be arranged differently (integrated, split, centralised), and the control plane and user plane, GTP-U tunnels, the core gateway (P-GW in 4G, UPF in 5G) and the reply path are covered in later parts. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia (Domain Name System), MDN (How does the Internet work?), the author LTE signal-chain explainer.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Telecom basics 1/12: one tap, many stops. Narration is synthetic.",
+    "tiktok": "What happens when a phone opens a website? 1/12. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#networking",
+    "#5G",
+    "#interview",
+    "#RAN",
+    "#shorts"
+  ],
+  "pinned_comment": "Part 1 of 12 in the playlist. Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "What stop would you add to this path?",
+  "references": [
+    "Wikipedia, Domain Name System. https://en.wikipedia.org/wiki/Domain_Name_System",
+    "MDN, How does the Internet work. https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work"
+  ],
+  "related_topic_ids": [
+    "T002",
+    "T007",
+    "T009"
+  ],
+  "cover_file": "renders/T046-tap-to-website-path/20261208T053150Z-7cf7ca/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

@@ -78,3 +78,7 @@ Drafted, Codex-reviewed (FIX FIRST, docs/17), reworded, rendered (mixed sequence
 
 ## T033 (what a network slice is)
 New scene slice-lanes (names param). Codex rated the first draft FIX FIRST (docs/18); isolation, end-to-end and five-stage claims removed. T032 approved by the author. Gates pending.
+
+## 2026-12-07: interview-basics playlist (T046, T025, T050, T051, T030)
+
+Request: a long interview-prep article on telecom basics, written by the architect (Opus) agent and reviewed with Codex, then a playlist of videos covering it. Article: docs/19; Codex review of it: docs/20 (5 blockers, many majors, all applied). Playlist: docs/22 and data/playlists/telecom-interview-basics.json (21 main videos in 12 parts plus 2 bonus; 16 existing approved episodes plus 5 new). New episodes, each with a Codex draft review before render (docs/21): T046 roadmap (1/12), T025 next hop (5/12), T050 latency (11/12), T051 troubleshooting method (12a/12, new topic because T011 needs author insight), T030 ping (12b/12). All five pass `npm run check` (30 checks) and the citation verifier, loudness about -14 LUFS, 24 to 28 s. Gates pending for the author. The `ICMP` pronunciation was added to config/lexicon.json.
