@@ -20,6 +20,9 @@ See architecture doc §5. Prompt templates in `prompts/`, one per stage. Existin
 ## Current status
 Foundation done. Research rounds 1-2 done; plan v0.6 (`docs/02-research-and-implementation-plan.md`) is under review and **nothing is implemented**. P0-0 done: `docs/03-topic-candidates.md`. P0-4 done: workbook fixed. P0-3 voice frozen (`config/voice.json`). P0-7a provisional sizing done (`docs/06-provisional-sizing.md`). P1-1, P1-2, P1-3, P1-5, P1-6 done; golden path T001 drafted, waiting for author gate 1 (docs/08-golden-path-log.md). Channel name: Hop by Bit (handle free per author; formal trademark search and domain open). Playwright, ffmpeg-static and d3 are installed as devDependencies; P0-1 spike partly done (`docs/04-p0-1-render-spike.md`, scene in `scenes/hop-path/`).
 
+## Where things stand (updated 2026-12-07)
+Read `docs/24-agent-playbook-and-state.md` first after any context clear: standing rules, approved/pending episode lists, the proven episode build loop (`tools/spec-builder/`), the Codex review recipe and lessons. Interview-basics playlist: `docs/19`-`22`, `data/playlists/telecom-interview-basics.json`. Competitor and reel research with a proposed next-10 list: `docs/23`. 18 episodes are author-approved; T046, T025, T050, T051, T030 await the author's gates.
+
 ## Commands
 `npm test` · `npm run check -- <ep>` (mechanical checks) · `npm run citations -- <ep>` · `npm run episode -- status <ep>` (what is next, who owns it) · `npm run voice -- <ep>` · `npm run render -- <ep> <voice-run> [--draft]` · `npm run review:plan -- <review.json>`.
 **Agents must never run `npm run approve`** (author-only, needs `AUTHOR_APPROVAL=1`). Always start a session with `npm run episode -- status <ep>`.
