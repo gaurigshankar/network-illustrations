@@ -4,16 +4,25 @@
   "slug": "tap-to-website-path",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:485108cd5d523efa31301be03f18054c6a659ae212938ca9a279975f0f3e7e72",
+      "approved_at": "2026-12-19T23:38:19Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b183844b86a3b0bc95d3e1202450477dc86a412450c2da707c627a7f265295d2",
+      "approved_at": "2026-12-19T23:38:20Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b183844b86a3b0bc95d3e1202450477dc86a412450c2da707c627a7f265295d2",
+      "approved_at": "2026-12-19T23:38:21Z",
+      "by": "author"
     }
   }
 }

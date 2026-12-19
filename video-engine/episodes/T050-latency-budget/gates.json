@@ -4,16 +4,25 @@
   "slug": "latency-budget",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:fd3b1f1cabd61abf304de7af0f34b8111bab7229c5f1c3f952565ff3c3fc1b32",
+      "approved_at": "2026-12-19T23:38:24Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6dd2a7ba0ee400e17cf3e0600f50454911f2c2e0689377f606777b4630078e04",
+      "approved_at": "2026-12-19T23:38:24Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6dd2a7ba0ee400e17cf3e0600f50454911f2c2e0689377f606777b4630078e04",
+      "approved_at": "2026-12-19T23:38:25Z",
+      "by": "author"
     }
   }
 }

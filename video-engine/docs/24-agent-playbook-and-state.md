@@ -11,7 +11,7 @@ Last updated 2026-12-07. Branch `research/content-strategy`, PR #2. Channel work
 
 ## 2. Current state
 - Approved by the author (gates script, storyboard, final_video): T002, T004, T005, T006, T007, T008, T009, T012, T022, T023, T024, T026, T031, T032, T033, T034, T035, T038 (18).
-- Drafted and rendered, gates PENDING the author: T046 (1/12), T025 (5/12), T050 (11/12), T051 (12a/12), T030 (12b/12).
+- Approved by the author 2026-12-19 (script, storyboard, final_video): T046 (1/12), T025 (5/12), T050 (11/12), T051 (12a/12), T030 (12b/12). Whole 23-video playlist is now approved; technical_accuracy sign-off and a human telecom check remain author-side.
 - Blocked on the author's insight text: T001, T003, T010, T011, T036, T047 and other `author_insight: required` topics.
 - Playlist: `data/playlists/telecom-interview-basics.json`, plan in `docs/22`. Article `docs/19`, its Codex review `docs/20`, the five-episode review `docs/21`. Competitor and reel research, and a proposed next-10 list: `docs/23`.
 - Author-only tasks: uploads, phone check on two devices, technical_accuracy sign-off, channel creation, insight text, a real Studio CSV.

@@ -4,16 +4,25 @@
   "slug": "next-hop-longest-prefix",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:52b07dafc44262fb9a4e573be703850f3ad05032244a11c162348354e1bafbb1",
+      "approved_at": "2026-12-19T23:38:21Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a50e119068d3f9c88bc77dc55c6e8a1ba43dc14c87eb0cd1acc284cb24d34d4d",
+      "approved_at": "2026-12-19T23:38:22Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a50e119068d3f9c88bc77dc55c6e8a1ba43dc14c87eb0cd1acc284cb24d34d4d",
+      "approved_at": "2026-12-19T23:38:23Z",
+      "by": "author"
     }
   }
 }

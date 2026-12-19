@@ -4,16 +4,25 @@
   "slug": "troubleshooting-method",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:56a6c6a36037ce084b9b9b541126d5f34c5cb691285ab8a9850c878d06315929",
+      "approved_at": "2026-12-19T23:38:26Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:afe10dc4d93d5f1b84612d4b1742ee0ef4140e84699e0ca9f30b1bc29c75d1d3",
+      "approved_at": "2026-12-19T23:38:27Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:afe10dc4d93d5f1b84612d4b1742ee0ef4140e84699e0ca9f30b1bc29c75d1d3",
+      "approved_at": "2026-12-19T23:38:27Z",
+      "by": "author"
     }
   }
 }
