@@ -14,3 +14,6 @@ tools/voice/models/
 data/source-cache/
 .gstack/
 .context/
+.env
+.env.*
+!.env.example
