@@ -34,7 +34,8 @@ for (const [wave, ids] of order) {
     const angle = v.optional ? 'Networking and telecom basics, in one short animated explainer.' : 'A common telecom and network engineer interview topic, explained in under a minute.';
     const desc = angle + '\n\n' + pj.descriptions.youtube + `\n\n${part}. Full playlist: ${PL}\n\n` + pj.hashtags.join(' ') + ' #networkinterview';
     const pin = `${part}: ${PL}\n${pj.pinned_comment}\n${pj.engagement_question}`;
-    md += `### ${n}. ${id} (${part}) — \`renders/upload-queue/${String(n).padStart(2, '0')}-${id}.mp4\`\n\n**Title** (${title.length} chars)\n\n    ${title}\n\n**Description**\n\n${desc.split('\n').map(l => '    ' + l).join('\n')}\n\n**Pinned comment**\n\n${pin.split('\n').map(l => '    ' + l).join('\n')}\n\n**After both neighbours are live, add:** ${v.continuity}\n\n`;
+    const ig = pj.descriptions.instagram + '\nSource and details: see the YouTube channel Hop by Bit.\nSynthetic narration.\n' + pj.hashtags.filter(h => h !== '#shorts').join(' ') + ' #networkinterview #reels';
+    md += `### ${n}. ${id} (${part}) — \`renders/upload-queue/${String(n).padStart(2, '0')}-${id}.mp4\`\n\n**Title** (${title.length} chars)\n\n    ${title}\n\n**Description**\n\n${desc.split('\n').map(l => '    ' + l).join('\n')}\n\n**Instagram caption**\n\n${ig.split('\n').map(l => '    ' + l).join('\n')}\n\n**Pinned comment**\n\n${pin.split('\n').map(l => '    ' + l).join('\n')}\n\n**After both neighbours are live, add:** ${v.continuity}\n\n`;
   }
 }
 fs.writeFileSync(root + 'docs/28-upload-sheet.md', md); console.log('wrote', n);

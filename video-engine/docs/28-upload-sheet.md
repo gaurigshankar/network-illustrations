@@ -28,6 +28,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #networking #NAT #router #IP #computernetworks #shorts #networkinterview
 
+**Instagram caption**
+
+    How one public address serves many devices: NAT. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #networking #NAT #router #IP #computernetworks #networkinterview #reels
+
 **Pinned comment**
 
     Part 6 of 12: <PLAYLIST LINK>
@@ -57,6 +64,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 5 of 12. Full playlist: <PLAYLIST LINK>
     
     #networking #ARP #MAC #IP #computernetworks #shorts #networkinterview
+
+**Instagram caption**
+
+    ARP: how your computer finds the next device. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #networking #ARP #MAC #IP #computernetworks #networkinterview #reels
 
 **Pinned comment**
 
@@ -88,6 +102,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #telecom #networking #5G #interview #RAN #shorts #networkinterview
 
+**Instagram caption**
+
+    Telecom basics 1/12: one tap, many stops. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #networking #5G #interview #RAN #networkinterview #reels
+
 **Pinned comment**
 
     Part 1 of 12: <PLAYLIST LINK>
@@ -117,6 +138,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 12 of 12. Full playlist: <PLAYLIST LINK>
     
     #networking #ping #troubleshooting #interview #telecom #shorts #networkinterview
+
+**Instagram caption**
+
+    Ping failed: is it down? Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #networking #ping #troubleshooting #interview #telecom #networkinterview #reels
 
 **Pinned comment**
 
@@ -148,6 +176,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #telecom #5G #ENDC #NSA #RAN #shorts #networkinterview
 
+**Instagram caption**
+
+    Non-standalone 5G can keep the LTE core. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #5G #ENDC #NSA #RAN #networkinterview #reels
+
 **Pinned comment**
 
     Part 8 of 12: <PLAYLIST LINK>
@@ -177,6 +212,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 7 of 12. Full playlist: <PLAYLIST LINK>
     
     #telecom #LTE #DHCP #networking #EPC #shorts #networkinterview
+
+**Instagram caption**
+
+    DHCPv4 vs LTE attach: not the same thing. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #LTE #DHCP #networking #EPC #networkinterview #reels
 
 **Pinned comment**
 
@@ -208,6 +250,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #telecom #celltower #5G #LTE #antenna #shorts #networkinterview
 
+**Instagram caption**
+
+    One tower, three antennas: the clover on every cell site, explained. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #celltower #5G #LTE #antenna #networkinterview #reels
+
 **Pinned comment**
 
     Part 3 of 12: <PLAYLIST LINK>
@@ -237,6 +286,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 6 of 12. Full playlist: <PLAYLIST LINK>
     
     #TCP #networking #computernetworks #handshake #shorts #networkinterview
+
+**Instagram caption**
+
+    Why three messages and not two? An old duplicate SYN is the reason. Source: RFC 9293. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #TCP #networking #computernetworks #handshake #networkinterview #reels
 
 **Pinned comment**
 
@@ -268,6 +324,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #networking #routing #interview #telecom #CCNA #shorts #networkinterview
 
+**Instagram caption**
+
+    How a router picks the next hop. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #networking #routing #interview #telecom #CCNA #networkinterview #reels
+
 **Pinned comment**
 
     Part 5 of 12: <PLAYLIST LINK>
@@ -297,6 +360,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 11 of 12. Full playlist: <PLAYLIST LINK>
     
     #networking #bandwidth #latency #internet #computernetworks #shorts #networkinterview
+
+**Instagram caption**
+
+    Bandwidth is the width of the pipe. Latency is the length of the trip. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #networking #bandwidth #latency #internet #computernetworks #networkinterview #reels
 
 **Pinned comment**
 
@@ -328,6 +398,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #networking #troubleshooting #interview #telecom #CCNA #shorts #networkinterview
 
+**Instagram caption**
+
+    A user cannot reach a website: the method. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #networking #troubleshooting #interview #telecom #CCNA #networkinterview #reels
+
 **Pinned comment**
 
     Part 12 of 12: <PLAYLIST LINK>
@@ -358,6 +435,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #networking #latency #telecom #interview #5G #shorts #networkinterview
 
+**Instagram caption**
+
+    Latency combines several delays. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #networking #latency #telecom #interview #5G #networkinterview #reels
+
 **Pinned comment**
 
     Part 11 of 12: <PLAYLIST LINK>
@@ -387,6 +471,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 8 of 12. Full playlist: <PLAYLIST LINK>
     
     #telecom #5G #LTE #gNB #RAN #shorts #networkinterview
+
+**Instagram caption**
+
+    gNodeB vs eNodeB. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #5G #LTE #gNB #RAN #networkinterview #reels
 
 **Pinned comment**
 
@@ -420,6 +511,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #telecom #celltower #5G #LTE #fibre #shorts #networkinterview
 
+**Instagram caption**
+
+    Why is the radio at the top of a cell tower? Less loss in long coax, and one thin fibre replaces many cables. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #celltower #5G #LTE #fibre #networkinterview #reels
+
 **Pinned comment**
 
     Part 2 of 12: <PLAYLIST LINK>
@@ -449,6 +547,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 4 of 12. Full playlist: <PLAYLIST LINK>
     
     #telecom #LTE #5G #networking #celltower #shorts #networkinterview
+
+**Instagram caption**
+
+    One phone packet becomes a radio wave, then numbers, then a packet again. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #LTE #5G #networking #celltower #networkinterview #reels
 
 **Pinned comment**
 
@@ -480,6 +585,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #telecom #backhaul #5G #fiber #RAN #shorts #networkinterview
 
+**Instagram caption**
+
+    Fiber or wireless backhaul. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #backhaul #5G #fiber #RAN #networkinterview #reels
+
 **Pinned comment**
 
     Part 4 of 12: <PLAYLIST LINK>
@@ -509,6 +621,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 7 of 12. Full playlist: <PLAYLIST LINK>
     
     #telecom #LTE #EPC #PGW #networking #shorts #networkinterview
+
+**Instagram caption**
+
+    Where mobile data exits the network: the P-GW. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #LTE #EPC #PGW #networking #networkinterview #reels
 
 **Pinned comment**
 
@@ -540,6 +659,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #LTE #telecom #5G #celltower #networking #shorts #networkinterview
 
+**Instagram caption**
+
+    How a phone finds and picks a cell. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #LTE #telecom #5G #celltower #networking #networkinterview #reels
+
 **Pinned comment**
 
     Part 9 of 12: <PLAYLIST LINK>
@@ -569,6 +695,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 2 of 12. Full playlist: <PLAYLIST LINK>
     
     #telecom #celltower #5G #LTE #fieldtech #shorts #networkinterview
+
+**Instagram caption**
+
+    Green good, red bad? Not the whole story. A radio unit light is a clue, not a diagnosis. Labels vary by vendor. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #celltower #5G #LTE #fieldtech #networkinterview #reels
 
 **Pinned comment**
 
@@ -602,6 +735,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #telecom #LTE #handover #X2 #RAN #shorts #networkinterview
 
+**Instagram caption**
+
+    LTE X2 handover: who talks to whom. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #LTE #handover #X2 #RAN #networkinterview #reels
+
 **Pinned comment**
 
     Part 9 of 12: <PLAYLIST LINK>
@@ -631,6 +771,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Part 10 of 12. Full playlist: <PLAYLIST LINK>
     
     #telecom #5G #networkslicing #core #RAN #shorts #networkinterview
+
+**Instagram caption**
+
+    What a 5G network slice is. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #telecom #5G #networkslicing #core #RAN #networkinterview #reels
 
 **Pinned comment**
 
@@ -662,6 +809,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     
     #networking #internet #ISP #routers #telecom #shorts #networkinterview
 
+**Instagram caption**
+
+    After the tower, your packet crosses a network of networks. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #networking #internet #ISP #routers #telecom #networkinterview #reels
+
 **Pinned comment**
 
     Bonus video: <PLAYLIST LINK>
@@ -691,6 +845,13 @@ Per upload: set audience "No, not made for kids"; tick the altered/synthetic con
     Bonus video. Full playlist: <PLAYLIST LINK>
     
     #networking #DNS #HTTP #internet #computernetworks #shorts #networkinterview
+
+**Instagram caption**
+
+    Tap a link: look up, ask, receive, assemble. Narration is synthetic.
+    Source and details: see the YouTube channel Hop by Bit.
+    Synthetic narration.
+    #networking #DNS #HTTP #internet #computernetworks #networkinterview #reels
 
 **Pinned comment**
 
