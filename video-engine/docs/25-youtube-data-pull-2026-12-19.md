@@ -1,6 +1,6 @@
 # YouTube Data API pull, 2026-12-19
 
-Real numbers, replacing the judgement in docs/23. Script: `tools/research/yt-competitors.mjs` (read-only, key in `.env`, never printed). Raw data: `data/research/yt-competitors-2026-12-19.json`. 20 searches (10 queries x short/medium), 299 videos, 208 channels. Cost about 2,100 of 10,000 daily quota units.
+Real numbers, replacing the judgement in docs/23. Script: `tools/research/yt-competitors.mjs` (read-only, key in `.env`, never printed). Raw data: `data/research/yt-competitors-2026-12-20.json`. 20 searches (10 queries x short/medium), 299 videos, 208 channels. Cost about 2,100 of 10,000 daily quota units.
 
 ## Caveats
 - Search relevance sample, not a census. Views are lifetime totals, so older videos have a head start.
@@ -21,3 +21,7 @@ Real numbers, replacing the judgement in docs/23. Script: `tools/research/yt-com
 2. Title with the plain question people search ("What is NAT?"), and keep the interview angle in the description and the playlist title.
 3. Keep Shorts at or under 60 s where possible. Ours run 23 to 28 s, which fits.
 4. Re-pull in 4 to 6 weeks and compare with our own Studio numbers.
+
+## Correction (architect review, docs/26)
+- The API's `videoDuration=short` means under 4 minutes, not Shorts. Only 40 of the 249 telecom-ish videos are 60 s or less, so the Shorts figures above rest on a thin base.
+- The raw file is named with the UTC date, 2026-12-20.
