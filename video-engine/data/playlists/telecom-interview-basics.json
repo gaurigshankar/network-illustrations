@@ -23,7 +23,7 @@
     "draft_render": "pending",
     "final_video": "pending"
    },
-   "continuity": "Playlist position 1 of 21. Next: Why is the radio at the top of a cell tower?."
+   "continuity": "Next: Why is the radio at the top of a cell tower?."
   },
   {
    "position": 2,
@@ -40,7 +40,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 2 of 21. Previous: What happens when a phone opens a website? (1/12). Next: What do the lights on a radio unit really mean?."
+   "continuity": "Previous: What happens when a phone opens a website?. Next: What do the lights on a radio unit really mean?."
   },
   {
    "position": 3,
@@ -57,7 +57,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 3 of 21. Previous: Why is the radio at the top of a cell tower?. Next: Why does a cell tower have three antennas?."
+   "continuity": "Previous: Why is the radio at the top of a cell tower?. Next: Why does a cell tower have three antennas?."
   },
   {
    "position": 4,
@@ -74,7 +74,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 4 of 21. Previous: What do the lights on a radio unit really mean?. Next: What happens to a packet from your phone at the cell site?."
+   "continuity": "Previous: What do the lights on a radio unit really mean?. Next: What happens to a packet from your phone at the cell site?."
   },
   {
    "position": 5,
@@ -91,7 +91,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 5 of 21. Previous: Why does a cell tower have three antennas?. Next: Fiber or wireless backhaul: how to choose."
+   "continuity": "Previous: Why does a cell tower have three antennas?. Next: Fiber or wireless backhaul: how to choose."
   },
   {
    "position": 6,
@@ -108,7 +108,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 6 of 21. Previous: What happens to a packet from your phone at the cell site?. Next: How does a packet find the next device? ARP explained."
+   "continuity": "Previous: What happens to a packet from your phone at the cell site?. Next: How does a packet find the next device? ARP explained."
   },
   {
    "position": 7,
@@ -142,7 +142,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 7 of 21. Previous: Fiber or wireless backhaul: how to choose. Next: How a router picks the next hop (5/12)."
+   "continuity": "Previous: Fiber or wireless backhaul: how to choose. Next: How a router picks the next hop."
   },
   {
    "position": 9,
@@ -159,7 +159,7 @@
     "draft_render": "pending",
     "final_video": "pending"
    },
-   "continuity": "Playlist position 8 of 21. Previous: How does a packet find the next device? ARP explained. Next: How your phone and laptop share one public address."
+   "continuity": "Previous: How does a packet find the next device? ARP explained. Next: How your phone and laptop share one public address."
   },
   {
    "position": 10,
@@ -176,7 +176,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 9 of 21. Previous: How a router picks the next hop (5/12). Next: Why does TCP need three messages, not two?."
+   "continuity": "Previous: How a router picks the next hop. Next: Why does TCP need three messages, not two?."
   },
   {
    "position": 11,
@@ -193,7 +193,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 10 of 21. Previous: How your phone and laptop share one public address. Next: DHCPv4 vs LTE attach: not the same thing."
+   "continuity": "Previous: How your phone and laptop share one public address. Next: DHCPv4 vs LTE attach: not the same thing."
   },
   {
    "position": 12,
@@ -210,7 +210,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 11 of 21. Previous: Why does TCP need three messages, not two?. Next: Where does mobile data exit the network? The PDN gateway."
+   "continuity": "Previous: Why does TCP need three messages, not two?. Next: Where does mobile data exit the network? The PDN gateway."
   },
   {
    "position": 13,
@@ -227,7 +227,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 12 of 21. Previous: DHCPv4 vs LTE attach: not the same thing. Next: gNodeB vs eNodeB: what actually changes."
+   "continuity": "Previous: DHCPv4 vs LTE attach: not the same thing. Next: gNodeB vs eNodeB: what actually changes."
   },
   {
    "position": 14,
@@ -244,7 +244,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 13 of 21. Previous: Where does mobile data exit the network? The PDN gateway. Next: Non-standalone 5G can keep the LTE core: how EN-DC works."
+   "continuity": "Previous: Where does mobile data exit the network? The PDN gateway. Next: Non-standalone 5G can keep the LTE core: how EN-DC works."
   },
   {
    "position": 15,
@@ -261,7 +261,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 14 of 21. Previous: gNodeB vs eNodeB: what actually changes. Next: How does your phone pick a cell tower?."
+   "continuity": "Previous: gNodeB vs eNodeB: what actually changes. Next: How does your phone pick a cell tower?."
   },
   {
    "position": 16,
@@ -278,7 +278,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 15 of 21. Previous: Non-standalone 5G can keep the LTE core: how EN-DC works. Next: LTE X2 handover: who talks to whom."
+   "continuity": "Previous: Non-standalone 5G can keep the LTE core: how EN-DC works. Next: LTE X2 handover: who talks to whom."
   },
   {
    "position": 17,
@@ -295,7 +295,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 16 of 21. Previous: How does your phone pick a cell tower?. Next: What a 5G network slice is, in one picture."
+   "continuity": "Previous: How does your phone pick a cell tower?. Next: What a 5G network slice is, in one picture."
   },
   {
    "position": 18,
@@ -312,7 +312,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 17 of 21. Previous: LTE X2 handover: who talks to whom. Next: Bandwidth vs latency: why a faster plan can feel the same."
+   "continuity": "Previous: LTE X2 handover: who talks to whom. Next: Bandwidth vs latency: why a faster plan can feel the same."
   },
   {
    "position": 19,
@@ -329,7 +329,7 @@
     "draft_render": "pending",
     "final_video": "approved"
    },
-   "continuity": "Playlist position 18 of 21. Previous: What a 5G network slice is, in one picture. Next: Latency combines several delays (11/12)."
+   "continuity": "Previous: What a 5G network slice is, in one picture. Next: Latency combines several delays."
   },
   {
    "position": 20,
@@ -346,7 +346,7 @@
     "draft_render": "pending",
     "final_video": "pending"
    },
-   "continuity": "Playlist position 19 of 21. Previous: Bandwidth vs latency: why a faster plan can feel the same. Next: A user cannot reach a website: your method (12a/12)."
+   "continuity": "Previous: Bandwidth vs latency: why a faster plan can feel the same. Next: A user cannot reach a website: your method."
   },
   {
    "position": 21,
@@ -363,7 +363,7 @@
     "draft_render": "pending",
     "final_video": "pending"
    },
-   "continuity": "Playlist position 20 of 21. Previous: Latency combines several delays (11/12). Next: Ping failed: is the server down? (12b/12)."
+   "continuity": "Previous: Latency combines several delays. Next: Ping failed: is the server down?."
   },
   {
    "position": 22,
@@ -380,7 +380,7 @@
     "draft_render": "pending",
     "final_video": "pending"
    },
-   "continuity": "Playlist position 21 of 21. Previous: A user cannot reach a website: your method (12a/12). This is the last video in the series."
+   "continuity": "Previous: A user cannot reach a website: your method. This is the last video in the series."
   },
   {
    "position": 23,
