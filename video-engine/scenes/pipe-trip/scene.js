@@ -1,22 +1,23 @@
 // pipe-trip: a pipe between "You" and "Server" to separate bandwidth (pipe width) from latency (trip time).
 // Pure function of t (seconds); no timers, CSS animation or randomness. Illustrative only: no real speeds are implied.
+// Horizontal safe margin: keep content within x 90..990 (phones crop the sides of 9:16 video). Title at y>=300 clears the app's top icons.
 // params: { title?, stages:[{t, view:'pipe'|'wide'|'requests'|'setup'}], labelPipe?, labelTrip?, duration? }
 const NS = 'http://www.w3.org/2000/svg';
 const el = (n, a = {}, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p && p.appendChild(e); return e; };
 const ease = (x) => (x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x));
 const clamp = (x) => Math.max(0, Math.min(1, x));
-const X0 = 230, X1 = 850, TT = 2.0, LANE = 62;
+const X0 = 285, X1 = 780, TT = 2.0, LANE = 62;
 const ROWS = ['HTML', 'script', 'image', 'image'];
 export function mount(root, params = {}) {
   const W = 1080, H = 1920, CY = 800;
   const stages = params.stages ?? [{ t: 0, view: 'pipe' }, { t: 1, view: 'wide' }], natural = params.duration ?? ((stages.at(-1)?.t ?? 0) + 4);
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, style: 'display:block;background:#0f172a;font-family:"DejaVu Sans",Arial,sans-serif' }, root);
-  el('text', { x: W / 2, y: 250, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 60, 'font-weight': 700 }, svg).textContent = params.title ?? '';
+  el('text', { x: W / 2, y: 340, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 56, 'font-weight': 700 }, svg).textContent = params.title ?? '';
   // flow group: one pipe whose width changes
   const flow = el('g', {}, svg);
   const pipe = el('rect', { x: X0, rx: 30, fill: '#1e293b', stroke: '#64748b', 'stroke-width': 8 }, flow);
-  const box = (x, label, y) => { el('rect', { x: x - 100, y: y - 70, width: 200, height: 140, rx: 24, fill: '#1e293b', stroke: '#38bdf8', 'stroke-width': 8 }, flow); el('text', { x, y: y + 14, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 40, 'font-weight': 700 }, flow).textContent = label; };
-  box(110, 'You', CY); box(970, 'Server', CY);
+  const box = (x, label, y) => { el('rect', { x: x - 85, y: y - 70, width: 170, height: 140, rx: 24, fill: '#1e293b', stroke: '#38bdf8', 'stroke-width': 8 }, flow); el('text', { x, y: y + 14, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 36, 'font-weight': 700 }, flow).textContent = label; };
+  box(180, 'You', CY); box(900, 'Server', CY);
   const dots = []; for (let l = 0; l < 4; l++) for (let k = 0; k < 4; k++) dots.push({ l, k, e: el('circle', { r: 20, fill: '#38bdf8' }, flow) });
   const gold = el('circle', { r: 26, fill: '#fbbf24', stroke: '#0f172a', 'stroke-width': 6 }, flow);
   const barBg = el('rect', { x: X0, y: 1130, width: X1 - X0, height: 28, rx: 14, fill: '#1e293b' }, flow), bar = el('rect', { x: X0, y: 1130, height: 28, rx: 14, fill: '#fbbf24' }, flow);
@@ -24,8 +25,8 @@ export function mount(root, params = {}) {
   const lt = el('text', { x: W / 2, y: 1230, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 48, 'font-weight': 700 }, flow); lt.textContent = params.labelTrip ?? '';
   // rows group: separate requests, each with its own trip
   const rowsG = el('g', {}, svg), RY = [520, 720, 920, 1120];
-  const rows = ROWS.map((name, i) => { el('rect', { x: X0, y: RY[i] - 36, width: X1 - X0, height: 72, rx: 22, fill: '#1e293b', stroke: '#64748b', 'stroke-width': 6 }, rowsG); const lab = el('text', { x: 150, y: RY[i] + 14, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 36, 'font-weight': 700 }, rowsG); lab.textContent = name;
-    return { lab, p: el('circle', { r: 24, fill: '#fbbf24', stroke: '#0f172a', 'stroke-width': 6 }, rowsG), ok: el('text', { x: 930, y: RY[i] + 14, 'text-anchor': 'middle', fill: '#34d399', 'font-size': 44, 'font-weight': 700 }, rowsG) }; });
+  const rows = ROWS.map((name, i) => { el('rect', { x: X0, y: RY[i] - 36, width: X1 - X0, height: 72, rx: 22, fill: '#1e293b', stroke: '#64748b', 'stroke-width': 6 }, rowsG); const lab = el('text', { x: 175, y: RY[i] + 14, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 36, 'font-weight': 700 }, rowsG); lab.textContent = name;
+    return { lab, p: el('circle', { r: 24, fill: '#fbbf24', stroke: '#0f172a', 'stroke-width': 6 }, rowsG), ok: el('text', { x: 900, y: RY[i] + 14, 'text-anchor': 'middle', fill: '#34d399', 'font-size': 44, 'font-weight': 700 }, rowsG) }; });
   rows.forEach((r) => { r.ok.textContent = 'OK'; });
   const setup = el('circle', { r: 24, fill: '#38bdf8', stroke: '#0f172a', 'stroke-width': 6 }, rowsG);
   const note = el('text', { x: W / 2, y: 1300, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 46 }, rowsG);
