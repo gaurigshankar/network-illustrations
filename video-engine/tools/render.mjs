@@ -24,6 +24,8 @@ export async function render(episodeDir, voiceRunId, { draft = false } = {}) {
   const errs = []; page.on('pageerror', (e) => errs.push(String(e))); await page.goto('file://' + hostFile);
   const info = await page.evaluate(async ({ src, beats, cover, win }) => {
     const mods = {}; for (const [k, s] of Object.entries(src)) mods[k] = await import(URL.createObjectURL(new Blob([s], { type: 'text/javascript' })));
+    // Safe-margin fitter: shrink any centered SVG text that would cross x 90..990 (phones crop the sides of 9:16 video). Pure function of the text, so renders stay deterministic.
+    window.fit = (d) => { for (const t of d.querySelectorAll('svg text')) { if (t.getAttribute('text-anchor') !== 'middle') continue; if (!t.dataset.fs0) t.dataset.fs0 = t.getAttribute('font-size'); t.setAttribute('font-size', t.dataset.fs0); const x = +t.getAttribute('x'), bb = t.getBBox(); if (!bb.width) continue; const half = Math.min(x - 90, 990 - x); if (bb.width / 2 > half) t.setAttribute('font-size', (+t.dataset.fs0 * (half * 2) / bb.width * 0.98).toFixed(2)); } };
     const root = document.getElementById('r'); window.L = [];
     const mk = (mod, params) => { const d = document.createElement('div'); d.className = 'l'; d.style.display = 'none'; root.appendChild(d); const inst = mods[mod].mount(d, params ?? {}); return { d, inst }; };
     window.cover = mk(cover.scene_module, { title: cover.title_text, ...(cover.params ?? {}) });
@@ -36,13 +38,13 @@ export async function render(episodeDir, voiceRunId, { draft = false } = {}) {
   const hashes = [];
   for (let i = 0; i < N; i++) {
     const t = i / FPS;
-    await page.evaluate(({ t, info, win }) => { let k = win.findIndex((w) => t >= w.start && t < w.end); if (k < 0) k = win.length - 1; window.L.forEach((l, j) => { l.d.style.display = j === k ? 'block' : 'none'; }); const sp = Math.min(2, Math.max(0.5, info[k] / (win[k].end - win[k].start))); window.L[k].inst.seek(Math.min(info[k], (t - win[k].start) * sp)); }, { t, info, win });
+    await page.evaluate(({ t, info, win }) => { let k = win.findIndex((w) => t >= w.start && t < w.end); if (k < 0) k = win.length - 1; window.L.forEach((l, j) => { l.d.style.display = j === k ? 'block' : 'none'; }); const sp = Math.min(2, Math.max(0.5, info[k] / (win[k].end - win[k].start))); window.L[k].inst.seek(Math.min(info[k], (t - win[k].start) * sp)); window.fit(window.L[k].d); }, { t, info, win });
     const buf = await page.screenshot({ type: 'png' }); hashes.push(crypto.createHash('sha256').update(buf).digest('hex').slice(0, 16));
     if (!enc.stdin.write(buf)) await new Promise((r) => enc.stdin.once('drain', r));
   }
   enc.stdin.end(); await new Promise((r) => enc.on('close', r));
   // cover (full-res frame at t=0 of the cover scene)
-  if (!draft) { await page.evaluate(() => { window.L.forEach((l) => { l.d.style.display = 'none'; }); window.cover.d.style.display = 'block'; window.cover.inst.seek(2); }); fs.writeFileSync(path.join(out, 'cover.png'), await page.screenshot({ type: 'png' })); }
+  if (!draft) { await page.evaluate(() => { window.L.forEach((l) => { l.d.style.display = 'none'; }); window.cover.d.style.display = 'block'; window.cover.inst.seek(2); window.fit(window.cover.d); }); fs.writeFileSync(path.join(out, 'cover.png'), await page.screenshot({ type: 'png' })); }
   const chromiumV = browser.version(); await browser.close();
   const final = path.join(out, `${kind}.mp4`);
   const vf = `ass=${ass}${draft ? ',scale=540:960' : ''}`;

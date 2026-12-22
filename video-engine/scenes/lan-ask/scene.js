@@ -12,7 +12,11 @@ export function mount(root, params = {}) {
   el('line', { x1: HX[0], y1: BUS, x2: HX[3], y2: BUS, stroke: '#475569', 'stroke-width': 12, 'stroke-linecap': 'round' }, svg);
   const hosts = HX.map((x, i) => { el('line', { x1: x, y1: HY + 60, x2: x, y2: BUS, stroke: '#475569', 'stroke-width': 8 }, svg);
     const r = el('rect', { x: x - 90, y: HY - 60, width: 180, height: 120, rx: 22, fill: '#1e293b', stroke: i === 0 ? '#38bdf8' : '#64748b', 'stroke-width': 8 }, svg); el('text', { x, y: HY + 14, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 38, 'font-weight': 700 }, svg).textContent = NAMES[i]; return r; });
-  const rings = [0, 1, 2].map(() => el('circle', { cx: HX[0], cy: BUS, fill: 'none', stroke: '#fbbf24', 'stroke-width': 8 }, svg));
+  const CLIP_ID = 'safeclip' + (globalThis.__lanAskN = (globalThis.__lanAskN ?? 0) + 1); // unique per mount: several scene instances share one document
+  // clip the decorative rings to the phone-safe width so they never run off the screen edge
+  const clip = el('clipPath', { id: CLIP_ID }, el('defs', {}, svg)); el('rect', { x: 90, y: 200, width: 900, height: 1240 }, clip);
+  const ringG = el('g', { 'clip-path': `url(#${CLIP_ID})` }, svg);
+  const rings = [0, 1, 2].map(() => el('circle', { cx: HX[0], cy: BUS, fill: 'none', stroke: '#fbbf24', 'stroke-width': 8 }, ringG));
   const q = el('text', { x: W / 2, y: 560, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 48, 'font-weight': 700 }, svg);
   const reply = el('circle', { r: 24, fill: '#2dd4bf', stroke: '#0f172a', 'stroke-width': 6 }, svg), rt = el('text', { x: W / 2, y: 1160, 'text-anchor': 'middle', fill: '#2dd4bf', 'font-size': 46, 'font-weight': 700 }, svg);
   const card = el('g', {}, svg); el('rect', { x: 120, y: 1230, width: 840, height: 120, rx: 22, fill: '#0b1220', stroke: '#2dd4bf', 'stroke-width': 6 }, card);

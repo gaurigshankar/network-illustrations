@@ -14,7 +14,7 @@ export function mount(root, params = {}) {
   el('text', { x: W / 2, y: 250, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 60, 'font-weight': 700 }, svg).textContent = params.title ?? '';
   const rows = labels.map((l, i) => {
     const y = Y0 + i * RH;
-    el('text', { x: 60, y: y + 16, fill: '#e2e8f0', 'font-size': 44, 'font-weight': 700 }, svg).textContent = l;
+    el('text', { x: 90, y: y + 16, fill: '#e2e8f0', 'font-size': 40, 'font-weight': 700 }, svg).textContent = l;
     el('rect', { x: X0, y: y - 30, width: X1 - X0, height: 60, rx: 18, fill: '#1e293b', stroke: '#334155', 'stroke-width': 4 }, svg);
     if (i === seg) { const bars = Array.from({ length: SEG }, (_, k) => el('rect', { x: X0 + 6 + k * ((X1 - X0 - 12) / SEG), y: y - 24, width: (X1 - X0 - 12) / SEG - 8, height: 48, rx: 10, fill: COLS[i] }, svg)); return { y, bars }; }
     return { y, bar: el('rect', { x: X0 + 6, y: y - 24, height: 48, rx: 14, fill: COLS[i] }, svg) };
