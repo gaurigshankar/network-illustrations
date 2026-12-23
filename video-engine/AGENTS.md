@@ -23,7 +23,7 @@ Foundation done. Research rounds 1-2 done; plan v0.6 (`docs/02-research-and-impl
 ## Where things stand (updated 2026-12-07)
 Read `docs/24-agent-playbook-and-state.md` first after any context clear: standing rules, approved/pending episode lists, the proven episode build loop (`tools/spec-builder/`), the Codex review recipe and lessons. Interview-basics playlist: `docs/19`-`22`, `data/playlists/telecom-interview-basics.json`. Competitor and reel research with a proposed next-10 list: `docs/23`. 18 episodes are author-approved; T046, T025, T050, T051, T030 await the author's gates.
 
-Series trackers (expert-provided topic lists, not yet generated): `data/series/*.json`, currently `3g-wcdma.json` (6 chapters, all `not_started`). Update a chapter's status only when the files prove it.
+Series trackers (expert-provided topic lists, not yet generated): `data/series/*.json`, currently `3g-wcdma.json` (6 chapters, all `not_started`). Update a chapter's status only when the files prove it. Decisions (2026-12-23): one playlist per chapter; start with chapter 2; fact-check with web (Claude fetch plus `codex --search`), see the tracker `decisions` block.
 
 ## Commands
 `npm test` · `npm run check -- <ep>` (mechanical checks) · `npm run citations -- <ep>` · `npm run episode -- status <ep>` (what is next, who owns it) · `npm run voice -- <ep>` · `npm run render -- <ep> <voice-run> [--draft]` · `npm run review:plan -- <review.json>`.
