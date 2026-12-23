@@ -33,8 +33,8 @@ test('built workbook has candidates, plain-value IDs and no formulas', async () 
   const wb = await load(make());
   const ws = wb.getWorksheet('Topics');
   const t = topics(ws);
-  assert.equal(t.length, 50);
-  assert.deepEqual(t.map((x) => x.id), Array.from({ length: 50 }, (_, i) => `T${String(i + 1).padStart(3, '0')}`));
+  assert.equal(t.length, 51);
+  assert.deepEqual(t.map((x) => x.id), Array.from({ length: 51 }, (_, i) => `T${String(i + 1).padStart(3, '0')}`));
   ws.eachRow((row) => row.eachCell((c) => assert.ok(!(c.value && typeof c.value === 'object' && 'formula' in c.value), `formula at ${c.address}`)));
   const headers = ws.getRow(1).values.slice(1);
   for (const h of ['Storyboard approval status', 'Draft-render approval status', 'Author insight', 'Monetization potential (1-5)', 'Interview relevance (1-5)'])
@@ -64,13 +64,13 @@ test('deleted IDs are never reused', async () => {
   const f = make();
   const wb = await load(f);
   const ws = wb.getWorksheet('Topics');
-  ws.spliceRows(51, 1); // delete T050
-  ws.getRow(51).getCell(colOf(ws, 'topic_name')).value = 'A brand new topic';
+  ws.spliceRows(52, 1); // delete T051 (last row)
+  ws.getRow(52).getCell(colOf(ws, 'topic_name')).value = 'A brand new topic';
   await wb.xlsx.writeFile(f);
   const c = await syncWorkbook(f);
   assert.equal(c.ids.length, 1);
   const t = topics((await load(f)).getWorksheet('Topics')).find((x) => x.name === 'A brand new topic');
-  assert.equal(t.id, 'T051');
+  assert.equal(t.id, 'T052');
 });
 
 test('sync never overwrites an existing ID', async () => {

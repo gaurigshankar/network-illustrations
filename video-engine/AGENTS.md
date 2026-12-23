@@ -27,6 +27,14 @@ Read `docs/24-agent-playbook-and-state.md` first after any context clear: standi
 `npm test` · `npm run check -- <ep>` (mechanical checks) · `npm run citations -- <ep>` · `npm run episode -- status <ep>` (what is next, who owns it) · `npm run voice -- <ep>` · `npm run render -- <ep> <voice-run> [--draft]` · `npm run review:plan -- <review.json>`.
 **Agents must never run `npm run approve`** (author-only, needs `AUTHOR_APPROVAL=1`). Always start a session with `npm run episode -- status <ep>`.
 
+## Phone-safe layout rules (permanent; learned 2026-12-22 from T012 being cropped on a real phone)
+Phones taller than 9:16 crop about 50 px off each side of a Short, and the app's top icons cover about the first 300 px. Every new scene and storyboard must obey:
+- **Horizontal:** all scene content inside **x 90..990** of 1080. No box, label, ring, bar or title may touch the side edges. Decorative shapes that grow (rings, glows) must be clipped to x 90..990 and y 200..1440 (give each clipPath a unique id per mount, because several scene instances share one document).
+- **Vertical:** scene content in y 200..1440; captions occupy about 1470..1590. Put titles at **y >= 300** in new scenes (older scenes use y 250 and can brush the app's top icons).
+- **Text width:** a title is at most about 26 characters at 56 px. Keep on-screen text short. `tools/render.mjs` shrinks centred text that would cross the margins as a safety net; do not rely on it, shorten the text.
+- **Enforced:** `npm run check -- <ep>` runs `edge_margin` on the newest final render (`tools/lib/edge-margin.mjs`, 70 px margin, 2 frames a second). It fails the episode if content touches the sides. `SKIP_EDGE=1` skips it while iterating; never skip it for a final. Standalone: `node tools/edge-check.mjs <final.mp4>`.
+- Test the look on a tall phone (the author's) before upload; the 16:9 desktop preview hides this class of bug.
+
 ## Conventions
 - Node ESM (`.mjs`), no TypeScript for now. `npm run workbook:build -- --force` rebuilds the workbook with the candidate topics (discards edits); `npm run workbook:sync` assigns IDs and priority. IDs and priority are plain values, never formulas.
 - Episode folder name: `T###-kebab-slug`.
