@@ -1,0 +1,126 @@
+{
+ "schema_version": 1,
+ "series_id": "3g-wcdma",
+ "title": "3G (WCDMA)",
+ "provided_by": "Telecom expert contact of the author",
+ "provided_on": "2026-12-22",
+ "status_values": ["not_started", "topic_added", "researched", "scripted", "storyboarded", "rendered", "gates_pending", "approved", "uploaded"],
+ "how_to_use": "Tracker only. Nothing here is generated yet. To start a chapter: add a row to data/topic-candidates.json (new T### id, author_insight optional), set topic_id and status below, then follow docs/24 (sources first, spec, Codex telecom review on the draft, render, author gates). Never advance a status past what the files prove. The expert's wording below is kept verbatim in `expert_brief`; our own notes are in `agent_notes`.",
+ "rules": [
+  "Each Short covers one idea in 25-35 s. A chapter is a topic area, not one video: split it (see suggested_shorts) before scripting.",
+  "Every claim needs a source with a literal excerpt the citation checker can find. The checker reads HTML only: use Wikipedia/ShareTechnote/ETSI or 3GPP HTML pages, not PDFs, until the PDF upgrade (docs/24 open items) is done.",
+  "Run the Codex principal-architect telecom review on every draft. Ask the expert to review final scripts too: the author is not a telecom engineer.",
+  "Follow the phone-safe layout rules in AGENTS.md. Vary scene grammar per episode (template_similarity check).",
+  "Use our own illustrations or scenes. Do not copy another channel's visuals."
+ ],
+ "chapters": [
+  {
+   "chapter": 1,
+   "id": "3G-01",
+   "title": "3G Basics & Why 3G Mattered",
+   "status": "not_started",
+   "topic_id": null,
+   "episode_folder": null,
+   "expert_brief": {
+    "points": ["What came before (2G recap)", "3G goals: data, internet, early smartphones"],
+    "visuals": "tower evolution + early smartphones + simple data flow"
+   },
+   "agent_notes": {
+    "suggested_shorts": ["What 2G could and could not do, and why data needed a new network", "What 3G set out to fix: data, internet access, early smartphones"],
+    "accuracy_risks": ["Avoid exact speed claims unless sourced per release (R99, HSPA)", "Dates and launch years vary by country; keep to cited facts"],
+    "good_sources_to_find": ["Wikipedia: 3G, UMTS", "ETSI/3GPP overview pages (HTML)"]
+   }
+  },
+  {
+   "chapter": 2,
+   "id": "3G-02",
+   "title": "3G Architecture: Core & RAN",
+   "status": "not_started",
+   "topic_id": null,
+   "episode_folder": null,
+   "expert_brief": {
+    "points": ["Nodes: Node B, RNC, MSC, SGSN/GGSN", "Call/data flow, high level"],
+    "visuals": "show Node B towers, RNC \"brain\" box"
+   },
+   "agent_notes": {
+    "suggested_shorts": ["Node B and RNC: what each does in the radio network", "Voice path vs data path: MSC (circuit) vs SGSN/GGSN (packet)", "Follow one 3G data session from phone to the internet"],
+    "accuracy_risks": ["Keep circuit-switched (MSC) and packet-switched (SGSN/GGSN) domains separate", "Do not map 3G nodes onto 4G/5G names (see the NSA/EPC lesson in docs/24)", "Soft handover involves the RNC; do not oversimplify who decides"],
+    "good_sources_to_find": ["3GPP TS 23.002 network architecture (HTML if available)", "Wikipedia: UMTS, Radio Network Controller, GPRS core network"]
+   }
+  },
+  {
+   "chapter": 3,
+   "id": "3G-03",
+   "title": "3G Radio & Spectrum",
+   "status": "not_started",
+   "topic_id": null,
+   "episode_folder": null,
+   "expert_brief": {
+    "points": ["Basics: WCDMA, spreading, codes", "Why it mattered: higher capacity, better voice/data mix"],
+    "visuals": "radio waves, spectrum blocks, coverage animations"
+   },
+   "agent_notes": {
+    "suggested_shorts": ["What spreading codes are: many users sharing the same frequency", "Why WCDMA coverage shrinks as load grows (cell breathing), only if sourced"],
+    "accuracy_risks": ["Highest-risk chapter for oversimplification: spreading vs scrambling vs channelisation codes", "Chip rate, 5 MHz carrier and bands vary; cite exact figures", "Do not claim 'higher capacity' without a source and a comparison basis"],
+    "good_sources_to_find": ["Wikipedia: W-CDMA (UMTS)", "ShareTechnote UMTS pages"]
+   }
+  },
+  {
+   "chapter": 4,
+   "id": "3G-04",
+   "title": "3G Services & Use Cases",
+   "status": "not_started",
+   "topic_id": null,
+   "episode_folder": null,
+   "expert_brief": {
+    "points": ["Mobile internet, email, basic video, early apps", "\"Before 4G, this felt new\" comparison"],
+    "visuals": "simple UI, browsing scenes, early smartphones"
+   },
+   "agent_notes": {
+    "suggested_shorts": ["What you could do on 3G: browsing, email, video calling, early apps"],
+    "accuracy_risks": ["Consumer-history claims need sources too; avoid unsourced nostalgia", "Illustrate with our own drawn phones and screens, never real brand UI or logos"],
+    "good_sources_to_find": ["Wikipedia: 3G, Mobile broadband, video call"]
+   }
+  },
+  {
+   "chapter": 5,
+   "id": "3G-05",
+   "title": "3G Troubleshooting Essentials",
+   "status": "not_started",
+   "topic_id": null,
+   "episode_folder": null,
+   "expert_brief": {
+    "points": ["High-level faults: no service, weak signal, drop calls", "What to check: coverage, handover basics, interference"],
+    "visuals": "coverage holes, signal bars changing"
+   },
+   "agent_notes": {
+    "suggested_shorts": ["Dropped call on 3G: coverage, handover or interference?", "Weak signal vs no service: what each points to"],
+    "accuracy_risks": ["Troubleshooting advice must be framed as clues, not diagnoses (LED and ping lessons)", "Vendor and operator tools differ; put variance caveats first", "Needs the expert's review: this is the most practice-based chapter"],
+    "good_sources_to_find": ["Operator/vendor optimisation guides (HTML), 3GPP handover descriptions", "Wikipedia: Handover, Soft handover"]
+   }
+  },
+  {
+   "chapter": 6,
+   "id": "3G-06",
+   "title": "3G to 4G Transition Preview",
+   "status": "not_started",
+   "topic_id": null,
+   "episode_folder": null,
+   "expert_brief": {
+    "points": ["Why 4G came: speed, latency, better IP data", "High-level differences: 3G vs 4G"],
+    "visuals": "side-by-side comparison, traffic speed, streaming, latency"
+   },
+   "agent_notes": {
+    "suggested_shorts": ["Why the industry moved to 4G: all-IP, lower latency", "3G vs 4G side by side: RNC and circuit domain vs a flatter all-IP network"],
+    "accuracy_risks": ["Compare architectures, not marketing speeds; any figure needs a cited basis", "Links to existing episodes: T026 (PDN gateway), T031 (gNB vs eNB), T022 (attach), T034/T035 (cells, handover)"],
+    "good_sources_to_find": ["Wikipedia: LTE (telecommunication), Evolved Packet Core"]
+   }
+  }
+ ],
+ "open_questions": [
+  "Does the author want one 6-part playlist (about 12-14 Shorts) or one Short per chapter?",
+  "Will the expert review scripts before they are approved, and in what form?",
+  "Does the expert have preferred reference documents (3GPP specs, books) to cite?",
+  "A long-form 3G explainer could reuse these chapters (see docs/29)."
+ ]
+}
