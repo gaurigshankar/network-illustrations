@@ -4,14 +4,25 @@
  "title": "3G (WCDMA)",
  "provided_by": "Telecom expert contact of the author",
  "provided_on": "2026-12-22",
- "status_values": ["not_started", "topic_added", "researched", "scripted", "storyboarded", "rendered", "gates_pending", "approved", "uploaded"],
+ "status_values": [
+  "not_started",
+  "topic_added",
+  "researched",
+  "scripted",
+  "storyboarded",
+  "rendered",
+  "gates_pending",
+  "approved",
+  "uploaded"
+ ],
  "how_to_use": "Tracker only. Nothing here is generated yet. To start a chapter: add a row to data/topic-candidates.json (new T### id, author_insight optional), set topic_id and status below, then follow docs/24 (sources first, spec, Codex telecom review on the draft, render, author gates). Never advance a status past what the files prove. The expert's wording below is kept verbatim in `expert_brief`; our own notes are in `agent_notes`.",
  "rules": [
-  "Each Short covers one idea in 25-35 s. A chapter is a topic area, not one video: split it (see suggested_shorts) before scripting.",
+  "Each Short covers one idea in 25-35 s. The author wants at least 10 to 15 Shorts per chapter; `shorts` lists candidates, which are proposals until the expert and a Codex review confirm scope and wording.",
   "Every claim needs a source with a literal excerpt the citation checker can find. The checker reads HTML only: use Wikipedia/ShareTechnote/ETSI or 3GPP HTML pages, not PDFs, until the PDF upgrade (docs/24 open items) is done.",
   "Run the Codex principal-architect telecom review on every draft. Ask the expert to review final scripts too: the author is not a telecom engineer.",
   "Follow the phone-safe layout rules in AGENTS.md. Vary scene grammar per episode (template_similarity check).",
-  "Use our own illustrations or scenes. Do not copy another channel's visuals."
+  "Use our own illustrations or scenes. Do not copy another channel's visuals.",
+  "Several ideas are deliberately scoped to avoid false absolutes found in review (e.g. 'conventional CS voice', 'normal measurement-based handover'). Keep that scoping in scripts."
  ],
  "chapters": [
   {
@@ -22,14 +33,184 @@
    "topic_id": null,
    "episode_folder": null,
    "expert_brief": {
-    "points": ["What came before (2G recap)", "3G goals: data, internet, early smartphones"],
+    "points": [
+     "What came before (2G recap)",
+     "3G goals: data, internet, early smartphones"
+    ],
     "visuals": "tower evolution + early smartphones + simple data flow"
    },
    "agent_notes": {
-    "suggested_shorts": ["What 2G could and could not do, and why data needed a new network", "What 3G set out to fix: data, internet access, early smartphones"],
-    "accuracy_risks": ["Avoid exact speed claims unless sourced per release (R99, HSPA)", "Dates and launch years vary by country; keep to cited facts"],
-    "good_sources_to_find": ["Wikipedia: 3G, UMTS", "ETSI/3GPP overview pages (HTML)"]
-   }
+    "accuracy_risks": [
+     "Avoid exact speed claims unless sourced per release (R99, HSPA)",
+     "Dates and launch years vary by country; keep to cited facts"
+    ],
+    "good_sources_to_find": [
+     "Wikipedia: 3G, UMTS",
+     "ETSI/3GPP overview pages (HTML)"
+    ]
+   },
+   "shorts": [
+    {
+     "id": "3G-01-01",
+     "title": "What is 3G, really? UMTS, WCDMA and HSPA in plain words",
+     "idea": "Separate the marketing label 3G from UMTS (the system), WCDMA (the radio) and HSPA (the speed upgrade).",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-01-02",
+     "title": "2G recap: GSM was built for circuit-switched voice",
+     "idea": "GSM was optimised for circuit-switched voice; SMS travels over signalling; circuit-switched data reserved a traffic channel.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-01-03",
+     "title": "Why circuit-switched data was inefficient for bursty traffic",
+     "idea": "A circuit-switched data call held a traffic channel (a time slot, not a whole carrier) for the whole session, while web traffic comes in bursts.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-01-04",
+     "title": "GPRS and EDGE: the bridge between 2G and 3G",
+     "idea": "Packet data arrived on the 2G network (GPRS) and EDGE sped up the radio before 3G.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-01-05",
+     "title": "What 3G set out to fix: common goals, not one radio standard",
+     "idea": "Shared goals (packet data, higher rates, internet access) pursued by a family of technologies, not one global air interface.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-01-06",
+     "title": "IMT-2000: the ITU's list of what counts as 3G",
+     "idea": "IMT-2000 is the ITU's family of requirements; several technologies were accepted. Play this before 01-07.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-01-07",
+     "title": "Two 3G families: UMTS and CDMA2000",
+     "idea": "Both families are CDMA-based but they are different systems from different bodies; do not imply they interoperate.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-01-08",
+     "title": "Who is 3GPP, and what is a Release?",
+     "idea": "3GPP writes the specs in numbered Releases. Release 99 is the first 3GPP 3G release (the WCDMA/UTRAN baseline); UMTS work predates the release naming.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-01-09",
+     "title": "The 3G Release timeline: R99, R5 HSDPA, R6 HSUPA, R7 HSPA+",
+     "idea": "One line each with the exact mapping and no speed hype. Mechanisms are explained in later Shorts (03-16, 04-10, 06-09).",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-01-10",
+     "title": "Why WCDMA needed a new 5 MHz radio carrier, even when operators refarmed spectrum",
+     "idea": "New 5 MHz carriers could sit in new paired bands or in refarmed bands such as 900 MHz; GSM radio could not simply be upgraded.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-01-11",
+     "title": "Voice and data on one network: how 3G split them",
+     "idea": "Circuit domain for voice, packet domain for data, side by side.",
+     "accuracy_risk": "low",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "bridge to Chapter 2"
+    },
+    {
+     "id": "3G-01-15",
+     "title": "What changed in Release 99: UTRAN plus CS and PS core domains",
+     "idea": "The new radio network (UTRAN) joined a circuit-switched and a packet-switched core domain.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-01-12",
+     "title": "Always-on data: the idea behind a packet session",
+     "idea": "A PDP context is session state in the packet core and can stay active while the phone releases its dedicated radio connection (RRC DCH); always-on does not mean always radio-connected.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-01-16",
+     "title": "Attach, PDP context and radio connection: three different things",
+     "idea": "Registration, an IP session and a radio link are separate states; set up the vocabulary for Chapter 2.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-01-13",
+     "title": "Why early smartphones needed 3G",
+     "idea": "Apps assumed always-on IP access; connect this to the data design, not to brand history.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-01-14",
+     "title": "The three boxes of a 3G network: phone, radio network, core",
+     "idea": "UE, UTRAN and core network: the map for the rest of the series.",
+     "accuracy_risk": "low",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "bridge to Chapter 2"
+    }
+   ],
+   "short_count": 16
   },
   {
    "chapter": 2,
@@ -39,14 +220,222 @@
    "topic_id": null,
    "episode_folder": null,
    "expert_brief": {
-    "points": ["Nodes: Node B, RNC, MSC, SGSN/GGSN", "Call/data flow, high level"],
+    "points": [
+     "Nodes: Node B, RNC, MSC, SGSN/GGSN",
+     "Call/data flow, high level"
+    ],
     "visuals": "show Node B towers, RNC \"brain\" box"
    },
    "agent_notes": {
-    "suggested_shorts": ["Node B and RNC: what each does in the radio network", "Voice path vs data path: MSC (circuit) vs SGSN/GGSN (packet)", "Follow one 3G data session from phone to the internet"],
-    "accuracy_risks": ["Keep circuit-switched (MSC) and packet-switched (SGSN/GGSN) domains separate", "Do not map 3G nodes onto 4G/5G names (see the NSA/EPC lesson in docs/24)", "Soft handover involves the RNC; do not oversimplify who decides"],
-    "good_sources_to_find": ["3GPP TS 23.002 network architecture (HTML if available)", "Wikipedia: UMTS, Radio Network Controller, GPRS core network"]
-   }
+    "accuracy_risks": [
+     "Keep circuit-switched (MSC) and packet-switched (SGSN/GGSN) domains separate",
+     "Do not map 3G nodes onto 4G/5G names (see the NSA/EPC lesson in docs/24)",
+     "Soft handover involves the RNC; do not oversimplify who decides"
+    ],
+    "good_sources_to_find": [
+     "3GPP TS 23.002 network architecture (HTML if available)",
+     "Wikipedia: UMTS, Radio Network Controller, GPRS core network"
+    ]
+   },
+   "shorts": [
+    {
+     "id": "3G-02-05",
+     "title": "UTRAN vs core network: where the radio ends",
+     "idea": "Boundary at the Iu interface; what each side is responsible for.",
+     "accuracy_risk": "low",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-02-01",
+     "title": "What is a Node B? The 3G base station",
+     "idea": "The base station that handles the physical radio for one or more cells; one site can hold several sectors. Under HSPA it also gained fast scheduling and HARQ.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T031 gNB vs eNB",
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-02",
+     "title": "What is an RNC? The UTRAN controller",
+     "idea": "Controls RRC, admission and load control, mobility and radio bearers for its Node Bs. Avoid the 'brain' metaphor: HSPA moved fast scheduling to the Node B.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-03",
+     "title": "Node B vs RNC: who decides what?",
+     "idea": "Split of radio decisions between Node B (physical layer, HSPA scheduling and HARQ) and RNC (RRC, admission, mobility).",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-04",
+     "title": "The 3G interfaces: Uu, Iub, Iur, Iu-CS and Iu-PS",
+     "idea": "Phone to Node B (Uu), Node B to RNC (Iub), RNC to RNC (Iur), RNC to the CS core (Iu-CS) and to the SGSN (Iu-PS). Never show Iu as one link.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-14",
+     "title": "Serving, drift and controlling RNC",
+     "idea": "SRNC and DRNC are roles of a connection; CRNC is the controlling role for a cell. Not all three are always distinct. Explains Iur.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-19",
+     "title": "Why Iur matters: soft handover across RNCs",
+     "idea": "Different RNCs can hold links of the same connection.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-02-16",
+     "title": "Iu-CS vs Iu-PS: one RNC, two core-domain exits",
+     "idea": "The same RNC connects to the CS core and to the SGSN over different interfaces.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-02-06",
+     "title": "What is an MSC? CS call control and mobility",
+     "idea": "Circuit-switched call control and mobility with its VLR; SMS involves an SMSC and signalling; from Release 4 the MSC can split into MSC Server and Media Gateway.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-07",
+     "title": "What are SGSN and GGSN? The data path in 3G",
+     "idea": "SGSN serves the phone, GGSN is the exit to external IP networks.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T026 PDN gateway"
+    },
+    {
+     "id": "3G-02-08",
+     "title": "HLR, VLR and the USIM: how the network knows you",
+     "idea": "Subscriber data, visiting records and the SIM-side identity.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-02-09",
+     "title": "3G authentication: why the network proves itself too",
+     "idea": "UMTS AKA gives mutual authentication; contrast with 2G, only if sourced.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-02-12",
+     "title": "PDP context: how a 3G phone gets an IP session",
+     "idea": "A PDP context holds PDP type and address, APN, negotiated QoS and core-network context, not just 'an IP session'.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T022 DHCP vs attach",
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-13",
+     "title": "What is an APN? How the phone asks for a service",
+     "idea": "The phone requests an APN naming an external network or service; the SGSN applies subscription and selection rules and selects the GGSN. A wrong APN breaks data.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-17",
+     "title": "Radio bearer, RAB and PDP context: three layers people confuse",
+     "idea": "Radio bearer (radio), RAB (RNC to core) and PDP context (packet core session).",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-02-18",
+     "title": "Gn/Gp and GTP: how the SGSN reaches the GGSN",
+     "idea": "Tunnelled user data between SGSN and GGSN; link to T026.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true,
+     "links": "compare T026"
+    },
+    {
+     "id": "3G-02-10",
+     "title": "After setup: where a 3G voice bearer runs",
+     "idea": "Assumes registration, RRC and RAB setup and CS call control are done; shows the user-plane path only.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-11",
+     "title": "After PDP activation: where an IP packet runs",
+     "idea": "Assumes attach and PDP context activation are done; shows phone, Node B, RNC, SGSN, GGSN, internet.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T046 and T022",
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-02-15",
+     "title": "Why early UTRAN commonly used ATM, and how IP transport entered later",
+     "idea": "Migration timing was operator and vendor specific; state only sourced facts.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T038 backhaul",
+     "reviewed": "codex-2026-12-22"
+    }
+   ],
+   "short_count": 19
   },
   {
    "chapter": 3,
@@ -56,14 +445,225 @@
    "topic_id": null,
    "episode_folder": null,
    "expert_brief": {
-    "points": ["Basics: WCDMA, spreading, codes", "Why it mattered: higher capacity, better voice/data mix"],
+    "points": [
+     "Basics: WCDMA, spreading, codes",
+     "Why it mattered: higher capacity, better voice/data mix"
+    ],
     "visuals": "radio waves, spectrum blocks, coverage animations"
    },
    "agent_notes": {
-    "suggested_shorts": ["What spreading codes are: many users sharing the same frequency", "Why WCDMA coverage shrinks as load grows (cell breathing), only if sourced"],
-    "accuracy_risks": ["Highest-risk chapter for oversimplification: spreading vs scrambling vs channelisation codes", "Chip rate, 5 MHz carrier and bands vary; cite exact figures", "Do not claim 'higher capacity' without a source and a comparison basis"],
-    "good_sources_to_find": ["Wikipedia: W-CDMA (UMTS)", "ShareTechnote UMTS pages"]
-   }
+    "accuracy_risks": [
+     "Highest-risk chapter for oversimplification: spreading vs scrambling vs channelisation codes",
+     "Chip rate, 5 MHz carrier and bands vary; cite exact figures",
+     "Do not claim 'higher capacity' without a source and a comparison basis"
+    ],
+    "good_sources_to_find": [
+     "Wikipedia: W-CDMA (UMTS)",
+     "ShareTechnote UMTS pages"
+    ]
+   },
+   "shorts": [
+    {
+     "id": "3G-03-01",
+     "title": "What is WCDMA? One paragraph, no maths",
+     "idea": "Wideband CDMA: users share the same frequency and are told apart by codes.",
+     "accuracy_risk": "low",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-03-02",
+     "title": "CDMA with an analogy: why many users can share one channel",
+     "idea": "Careful analogy; state where it breaks down.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-03-03",
+     "title": "What is spreading? Multiplying symbols by a faster code",
+     "idea": "Spreading is applied to modulated symbols; channel coding is separate.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-04",
+     "title": "Chip rate 3.84 Mcps: what the number means",
+     "idea": "Chips per second versus bits per second; the 5 MHz carrier.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-03-05",
+     "title": "Spreading factor and processing gain",
+     "idea": "Higher spreading factor means lower symbol rate and more processing gain, not automatic error protection.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-06",
+     "title": "Channelisation codes: separate physical channels",
+     "idea": "Downlink channels of a cell are orthogonal; uplink users are not orthogonal in the same way.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-07",
+     "title": "Scrambling codes: cells in the downlink, UEs in the uplink",
+     "idea": "Downlink scrambling is cell-specific; uplink scrambling is normally UE-specific. Different job from channelisation.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-08",
+     "title": "Frequency reuse of 1: why neighbouring cells share a carrier",
+     "idea": "Reuse of 1 depends on despreading plus strict power control and interference management; scrambling does not remove inter-cell interference.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-10",
+     "title": "The near-far problem in CDMA",
+     "idea": "The symptom: a close phone can drown a far one. Teach this before 03-09.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-09",
+     "title": "Power control: why the phone and Node B keep adjusting power",
+     "idea": "The remedy: closed-loop fast power control (about 1500 times a second, only if sourced).",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-11",
+     "title": "RAKE receiver: using echoes instead of fighting them",
+     "idea": "Multipath combined in the receiver.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-03-12",
+     "title": "Soft handover: one or more active-set cells",
+     "idea": "UTRA FDD: a UE can have several cells in its active set; softer handover is between sectors of one Node B.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T035 handover",
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-17",
+     "title": "CPICH: the pilot a UE measures",
+     "idea": "The common pilot channel and why phones use it for cell measurements.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-03-18",
+     "title": "RRC states: Idle, Cell_FACH and Cell_DCH",
+     "idea": "What each state means for the radio connection.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-03-20",
+     "title": "RACH: how a UE first asks for uplink access",
+     "idea": "Random access to start a connection.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-03-13",
+     "title": "Cell breathing: why coverage shrinks as load grows",
+     "idea": "Interference-limited uplink; only if the source supports it.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-03-14",
+     "title": "3G spectrum: Band I, Band VIII and refarming",
+     "idea": "Band I is common but not universal; UMTS also used Bands II, V and VIII; cite exact ranges.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-15",
+     "title": "FDD and TDD in UMTS: what is different",
+     "idea": "UTRA-FDD (WCDMA) is the one most networks used.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-03-16",
+     "title": "HSDPA in one picture: the Node B schedules",
+     "idea": "MAC-hs in the Node B, 2 ms TTI, HARQ and adaptive modulation and coding. Purpose: the mechanism (04-10 is user impact, 06-09 is HSPA+).",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-03-19",
+     "title": "HSUPA: what changed on the uplink",
+     "idea": "Enhanced uplink in Release 6, kept to sourced features.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    }
+   ],
+   "short_count": 20
   },
   {
    "chapter": 4,
@@ -73,14 +673,180 @@
    "topic_id": null,
    "episode_folder": null,
    "expert_brief": {
-    "points": ["Mobile internet, email, basic video, early apps", "\"Before 4G, this felt new\" comparison"],
+    "points": [
+     "Mobile internet, email, basic video, early apps",
+     "\"Before 4G, this felt new\" comparison"
+    ],
     "visuals": "simple UI, browsing scenes, early smartphones"
    },
    "agent_notes": {
-    "suggested_shorts": ["What you could do on 3G: browsing, email, video calling, early apps"],
-    "accuracy_risks": ["Consumer-history claims need sources too; avoid unsourced nostalgia", "Illustrate with our own drawn phones and screens, never real brand UI or logos"],
-    "good_sources_to_find": ["Wikipedia: 3G, Mobile broadband, video call"]
-   }
+    "accuracy_risks": [
+     "Consumer-history claims need sources too; avoid unsourced nostalgia",
+     "Illustrate with our own drawn phones and screens, never real brand UI or logos"
+    ],
+    "good_sources_to_find": [
+     "Wikipedia: 3G, Mobile broadband, video call"
+    ]
+   },
+   "shorts": [
+    {
+     "id": "3G-04-01",
+     "title": "What you could do on 3G: browsing, email, video calls",
+     "idea": "A sourced list of early 3G services and what each needed.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-04-12",
+     "title": "Why data bursts suited packet networks",
+     "idea": "Web traffic is bursty; packet sessions share capacity.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-04-04",
+     "title": "Mobile internet before smartphones: WAP to full web",
+     "idea": "WAP, then HTML browsers; tie to sourced history only.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-04-07",
+     "title": "3G QoS classes: four traffic classes, not app categories",
+     "idea": "Conversational, streaming, interactive, background are abstractions with attributes; apps do not map one to one.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-04-13",
+     "title": "RAB and QoS: how a service request becomes a radio bearer",
+     "idea": "Service request, QoS attributes, RAB, radio bearer.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-04-08",
+     "title": "Why conventional 3G voice was usually circuit-switched",
+     "idea": "R99 telephony commonly used the CS domain; later networks could use IMS packet voice.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-04-15",
+     "title": "IMS packet voice versus conventional CS voice",
+     "idea": "Two ways to carry voice on UMTS.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-04-09",
+     "title": "AMR: the speech codec used across GSM and UMTS",
+     "idea": "Not unique to 3G; AMR-WB is separate; mode adaptation is controlled by the network and terminal.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-04-02",
+     "title": "3G-324M: the circuit-switched video-call model",
+     "idea": "3G-324M is a circuit-switched multimedia framework; packet video calls also existed.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-04-03",
+     "title": "How MMS typically used the packet-data path to an MMSC",
+     "idea": "Typically a WAP/HTTP path over a packet bearer; history varies.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-04-05",
+     "title": "Push email on a phone",
+     "idea": "How push email differed from checking manually; mention Wi-Fi and 3G both.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-04-06",
+     "title": "Streaming on 3G: what the network had to deliver",
+     "idea": "Unicast streaming and the traffic class it maps to loosely; QoS behaviour varied.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-04-16",
+     "title": "MBMS versus unicast streaming",
+     "idea": "Broadcast in the radio versus one stream per user.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-04-10",
+     "title": "HSPA: when 3G became mobile broadband",
+     "idea": "What users noticed: HSPA let the same network feel like mobile broadband. Mechanism is 03-16; avoid marketing speeds.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-04-11",
+     "title": "USB dongles and tethering: 3G for laptops",
+     "idea": "Mobile broadband for PCs.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-04-14",
+     "title": "3G versus Wi-Fi: why phones used both",
+     "idea": "Different jobs, different coverage and cost; keep neutral and sourced.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    }
+   ],
+   "short_count": 16
   },
   {
    "chapter": 5,
@@ -90,14 +856,225 @@
    "topic_id": null,
    "episode_folder": null,
    "expert_brief": {
-    "points": ["High-level faults: no service, weak signal, drop calls", "What to check: coverage, handover basics, interference"],
+    "points": [
+     "High-level faults: no service, weak signal, drop calls",
+     "What to check: coverage, handover basics, interference"
+    ],
     "visuals": "coverage holes, signal bars changing"
    },
    "agent_notes": {
-    "suggested_shorts": ["Dropped call on 3G: coverage, handover or interference?", "Weak signal vs no service: what each points to"],
-    "accuracy_risks": ["Troubleshooting advice must be framed as clues, not diagnoses (LED and ping lessons)", "Vendor and operator tools differ; put variance caveats first", "Needs the expert's review: this is the most practice-based chapter"],
-    "good_sources_to_find": ["Operator/vendor optimisation guides (HTML), 3GPP handover descriptions", "Wikipedia: Handover, Soft handover"]
-   }
+    "accuracy_risks": [
+     "Troubleshooting advice must be framed as clues, not diagnoses (LED and ping lessons)",
+     "Vendor and operator tools differ; put variance caveats first",
+     "Needs the expert's review: this is the most practice-based chapter"
+    ],
+    "good_sources_to_find": [
+     "Operator/vendor optimisation guides (HTML), 3GPP handover descriptions",
+     "Wikipedia: Handover, Soft handover"
+    ]
+   },
+   "shorts": [
+    {
+     "id": "3G-05-03",
+     "title": "What CPICH RSCP means: pilot signal strength",
+     "idea": "Received signal code power of the common pilot.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-05-04",
+     "title": "What CPICH Ec/No means: pilot quality against total received power",
+     "idea": "Pilot chip energy relative to total received power density, including interference and noise.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-05-05",
+     "title": "CPICH RSCP vs Ec/No: strong pilot, poor quality",
+     "idea": "Why signal bars can mislead.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-05-01",
+     "title": "3G, step one: what 'no service' means",
+     "idea": "Out of coverage, SIM, network selection or a registration problem.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-05-02",
+     "title": "No service vs weak signal: what each points to",
+     "idea": "Different symptoms, different first checks.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-05-06",
+     "title": "Coverage holes: where 3G signal disappears",
+     "idea": "Buildings, terrain, tunnels and a first-look checklist.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-05-07",
+     "title": "Why indoor 3G is weak: building loss",
+     "idea": "Walls reduce signal; mention frequency effect only if sourced.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-05-08",
+     "title": "Pilot pollution: too many strong cells",
+     "idea": "Operational definition: several comparable CPICHs, an oversized active set and extra handovers and interference; not an automatic explanation for bad Ec/No.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-05-09",
+     "title": "Uplink interference: when the Node B hears too much noise",
+     "idea": "Rise over thermal; what it does to coverage.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-05-19",
+     "title": "Downlink interference versus uplink noise rise",
+     "idea": "Different symptoms and different measurements.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-05-11",
+     "title": "A missing neighbour can prevent normal measurement-based handover",
+     "idea": "Directed and blind procedures and implementations differ, so do not say the phone cannot use it.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-05-18",
+     "title": "Active set and soft-handover failure",
+     "idea": "What the active set is and how a failure looks.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-05-12",
+     "title": "Call setup failure vs dropped call",
+     "idea": "Failed to start versus failed midway; different causes.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-05-10",
+     "title": "Four radio-side hypotheses to test first when calls drop",
+     "idea": "Coverage, interference, neighbours, handover; transport, core, parameters and the phone also cause drops.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-05-13",
+     "title": "Uplink limits: noise rise and UE power",
+     "idea": "Uplink capacity is interference and power limited.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-05-17",
+     "title": "Downlink limits: Node B power and the code tree",
+     "idea": "Downlink resources are transmit power and channelisation codes; HSDPA shares resources differently.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-05-15",
+     "title": "Idle reselection vs connected-mode 2G/3G handover",
+     "idea": "Different procedures with different triggers.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-05-14",
+     "title": "3G icon but no data: do not guess the cause",
+     "idea": "APN, PDP context, backhaul or core; list checks, claim none.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T030 and T051"
+    },
+    {
+     "id": "3G-05-20",
+     "title": "A radio problem or a packet-core problem? First isolation steps",
+     "idea": "Separate radio from core before blaming either.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true,
+     "links": "compare T051 and T030"
+    },
+    {
+     "id": "3G-05-16",
+     "title": "How drive tests and KPIs complement each other",
+     "idea": "KPI definitions are local to operator and vendor.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    }
+   ],
+   "short_count": 20
   },
   {
    "chapter": 6,
@@ -107,20 +1084,172 @@
    "topic_id": null,
    "episode_folder": null,
    "expert_brief": {
-    "points": ["Why 4G came: speed, latency, better IP data", "High-level differences: 3G vs 4G"],
+    "points": [
+     "Why 4G came: speed, latency, better IP data",
+     "High-level differences: 3G vs 4G"
+    ],
     "visuals": "side-by-side comparison, traffic speed, streaming, latency"
    },
    "agent_notes": {
-    "suggested_shorts": ["Why the industry moved to 4G: all-IP, lower latency", "3G vs 4G side by side: RNC and circuit domain vs a flatter all-IP network"],
-    "accuracy_risks": ["Compare architectures, not marketing speeds; any figure needs a cited basis", "Links to existing episodes: T026 (PDN gateway), T031 (gNB vs eNB), T022 (attach), T034/T035 (cells, handover)"],
-    "good_sources_to_find": ["Wikipedia: LTE (telecommunication), Evolved Packet Core"]
-   }
+    "accuracy_risks": [
+     "Compare architectures, not marketing speeds; any figure needs a cited basis",
+     "Links to existing episodes: T026 (PDN gateway), T031 (gNB vs eNB), T022 (attach), T034/T035 (cells, handover)"
+    ],
+    "good_sources_to_find": [
+     "Wikipedia: LTE (telecommunication), Evolved Packet Core"
+    ]
+   },
+   "shorts": [
+    {
+     "id": "3G-06-01",
+     "title": "Why 4G came: the problems 3G left",
+     "idea": "Data demand, complexity and latency; every claim sourced.",
+     "accuracy_risk": "med",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-06-09",
+     "title": "HSPA+: the bridge from WCDMA to LTE",
+     "idea": "Release 7 features, carefully scoped; the only HSPA+ Short.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-06-02",
+     "title": "3G vs 4G in one picture: where the architecture changed",
+     "idea": "LTE has a flatter RAN, an MME for control, S-GW and P-GW for user plane; do not say flat all-IP casually.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-06-03",
+     "title": "What LTE changed in the radio network: the RNC's roles move",
+     "idea": "The eNodeB owns RRC and much radio control; the MME holds mobility, session and security control.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T031",
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-06-14",
+     "title": "LTE control plane versus user plane: eNodeB, MME, S-GW, P-GW",
+     "idea": "Who handles signalling and who carries packets.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22",
+     "added_by_review": true
+    },
+    {
+     "id": "3G-06-06",
+     "title": "From SGSN and GGSN to MME, S-GW and P-GW: not a two-for-two swap",
+     "idea": "MME takes major control functions, S-GW anchors user plane, P-GW is closest to the GGSN; SGSN/GGSN can remain for 2G/3G.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T026",
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-06-04",
+     "title": "WCDMA vs LTE radio: downlink OFDMA, uplink SC-FDMA",
+     "idea": "Different ways to share the air in each direction.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-06-05",
+     "title": "Latency: why 4G feels more responsive",
+     "idea": "Only with a sourced comparison basis.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T012 and T050"
+    },
+    {
+     "id": "3G-06-07",
+     "title": "CSFB, VoLTE and SRVCC: three different voice stories",
+     "idea": "Keep three mechanisms separate.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-06-08",
+     "title": "Idle reselection vs connected-mode inter-RAT handover, 3G to 4G",
+     "idea": "Different procedures; deployment dependent.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "links": "compare T035",
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-06-10",
+     "title": "Why a 3G subscription often carried into LTE, and what had to be provisioned",
+     "idea": "Needs suitable USIM and operator provisioning; HSS data and authentication are operator specific.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-06-13",
+     "title": "Rough functional analogies, not one-to-one replacements",
+     "idea": "RNC to eNodeB is partial; SGSN splits into MME and S-GW; GGSN is closest to P-GW.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null,
+     "reviewed": "codex-2026-12-22"
+    },
+    {
+     "id": "3G-06-11",
+     "title": "Reusing spectrum: refarming 3G to 4G",
+     "idea": "Why old bands got new technologies.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    },
+    {
+     "id": "3G-06-12",
+     "title": "3G shutdowns: why networks switched it off",
+     "idea": "Spectrum and cost; cite operator or regulator sources.",
+     "accuracy_risk": "high",
+     "status": "not_started",
+     "topic_id": null,
+     "episode_folder": null
+    }
+   ],
+   "short_count": 14
   }
  ],
  "open_questions": [
-  "Does the author want one 6-part playlist (about 12-14 Shorts) or one Short per chapter?",
   "Will the expert review scripts before they are approved, and in what form?",
   "Does the expert have preferred reference documents (3GPP specs, books) to cite?",
   "A long-form 3G explainer could reuse these chapters (see docs/29)."
- ]
+ ],
+ "short_count_total": 105,
+ "status_note": "Candidate Shorts drafted by the agent on 2026-12-22, reviewed by Codex the same day (docs/30; fixes applied) and NOT yet reviewed by the expert. `shorts` are in teaching order. IDs are stable; added_by_review marks new ones. Risk: low = common knowledge, med = needs one good source, high = version-dependent or easy to get wrong (literal source excerpt plus expert/Codex review before scripting)."
 }
