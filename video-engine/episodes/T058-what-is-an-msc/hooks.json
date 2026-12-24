@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T058",
+  "inputs_hash": "sha256:5592d7e7cb628d7ae2d279c3594ae1ca331a996d77dcecd2e1d4ad7666e4590f",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In 3G, who manages a voice call? The MSC.",
+      "framework": "Open loop",
+      "payoff_beat": "b01",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The 3G circuit core has a call manager: the MSC.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What does an MSC do in a 3G network?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Calls leave the 3G core through the Gateway MSC.",
+      "framework": "Consequence first",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "The MSC is not a radio node: it is the circuit core.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b01",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G chapter 2 series (3G-02-06). Scoped to what the Electronics Notes UMTS architecture page and Wikipedia state; deliberately does not mention SMS routing or the Release 4 MSC Server and media gateway split (web-enabled Codex review of the topic list flagged both as too loose). Needs web-enabled review and a human telecom check."
+}

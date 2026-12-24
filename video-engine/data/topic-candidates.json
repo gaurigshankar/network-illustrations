@@ -1674,6 +1674,90 @@
     "complexity": 2,
     "monetization": 3
    }
+  },
+  {
+   "id": "T058",
+   "bucket": "explore",
+   "title": "What is an MSC? The 3G call manager",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Who manages a 3G voice call in the core network?",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Electronics Notes UMTS network architecture; Wikipedia Mobile switching center",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T059",
+   "bucket": "explore",
+   "title": "SGSN and GGSN: the 3G packet core",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Two nodes carry 3G data: SGSN and GGSN. What does each do?",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Electronics Notes UMTS network architecture",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T060",
+   "bucket": "explore",
+   "title": "HLR, AuC and EIR: the 3G subscriber databases",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Where does a 3G network keep your secret key and last location?",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Electronics Notes UMTS network architecture",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
   }
  ]
 }

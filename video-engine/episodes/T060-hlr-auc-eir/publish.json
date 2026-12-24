@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "topic_id": "T060",
+  "inputs_hash": "sha256:5ede56e76e6e3ed1a46fd91cf479cc17f97d39d7aef364cebdbb616ab4d153a6",
+  "titles": [
+    "HLR, AuC and EIR in 3G",
+    "Where a 3G network keeps your secret key",
+    "The three 3G subscriber databases"
+  ],
+  "descriptions": {
+    "youtube": "In the 3G UMTS core network, the home location register (HLR) contained the administrative information about each subscriber and their last known location, The authentication centre (AuC) was a protected database holding the secret key also contained in the user's USIM card. The equipment identity register (EIR) helps the network decide whether equipment, identified by its IMEI, is allowed onto the network.\n\nSimplified: the authentication procedure, the VLR and the white, grey and black equipment lists are not covered; in 3GPP terms the current location detail sits in the VLR, not the HLR. Narration is synthetic (text-to-speech).\n\nSource: Electronics Notes, 3G UMTS network architecture.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "HLR, AuC and EIR in 3G. Narration is synthetic.",
+    "tiktok": "Where a 3G network keeps your secret key. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#HLR",
+    "#USIM",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: Electronics Notes (3G UMTS network architecture). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Core engineers: how did you keep HLR and AuC data in sync in your network?",
+  "references": [
+    "Electronics Notes, 3G UMTS network architecture. https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php"
+  ],
+  "related_topic_ids": [
+    "T058",
+    "T059"
+  ],
+  "cover_file": "renders/T060-hlr-auc-eir/20261224T061138Z-887e14/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

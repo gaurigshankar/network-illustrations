@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T058",
+  "inputs_hash": "sha256:b91ce32e81a5e7e7dd5ded802607ba8971969d563b3c04c157a50354e77a186f",
+  "titles": [
+    "What is an MSC in 3G?",
+    "The 3G voice call manager",
+    "MSC and GMSC in the 3G core"
+  ],
+  "descriptions": {
+    "youtube": "In the classic 3G UMTS core network, the mobile switching centre (MSC) managed the circuit switched calls under way. It also handles mobility and hand-over during a call. The Gateway MSC (GMSC) was effectively the interface to the external networks.\n\nSimplified: describes the classic circuit-switched core; the Release 4 split into an MSC Server (call control) and a media gateway, and the charging role, are not covered. Narration is synthetic (text-to-speech).\n\nSources: Electronics Notes, 3G UMTS network architecture; Wikipedia, Mobile switching center.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "What is an MSC in 3G? Narration is synthetic.",
+    "tiktok": "The 3G voice call manager. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#MSC",
+    "#UMTS",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Electronics Notes (3G UMTS network architecture) and Wikipedia (Mobile switching center). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Core engineers: did your 3G network use a combined MSC or an MSC Server with media gateways?",
+  "references": [
+    "Electronics Notes, 3G UMTS network architecture. https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+    "Wikipedia, Mobile switching center. https://en.wikipedia.org/wiki/Mobile_switching_center"
+  ],
+  "related_topic_ids": [
+    "T052",
+    "T056"
+  ],
+  "cover_file": "renders/T058-what-is-an-msc/20261224T061335Z-e13230/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

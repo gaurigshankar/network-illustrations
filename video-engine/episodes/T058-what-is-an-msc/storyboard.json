@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "topic_id": "T058",
+  "inputs_hash": "sha256:fa170d357d3c9186d071c0d6b3b8dde7ef856c25d36690e4c1e2ddc029742a37",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "What is an MSC?",
+    "scene_module": "net-map",
+    "params": {
+      "title": "What is an MSC?",
+      "reveal": {
+        "utran": 9
+      },
+      "labels": {
+        "cs": "MSC"
+      },
+      "focus": [
+        {
+          "t": 0,
+          "ids": [
+            "cs"
+          ]
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "Who manages the call?",
+        "labels": {
+          "cs": "MSC"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "cs"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "The MSC",
+      "visual": "CS core cloud lit",
+      "animation": "cloud glows",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "MSC: call manager",
+        "labels": {
+          "cs": "MSC"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iucs",
+              "cs"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Manages CS calls",
+      "visual": "RNC to the CS core",
+      "animation": "dots flow down Iu-CS",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "MSC: mobility",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "Mobility",
+            "detail": "during the call"
+          },
+          {
+            "t": 2.8,
+            "label": "Hand-over",
+            "detail": "during the call"
+          }
+        ]
+      },
+      "on_screen_text": "Mobility and hand-over",
+      "visual": "two items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "Gateway MSC",
+        "labels": {
+          "cs": "GMSC"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "cs"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Gateway MSC: external interface",
+      "visual": "CS cloud relabelled GMSC",
+      "animation": "cloud glows",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "MSC and GMSC",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "MSC",
+            "detail": "manages circuit switched calls"
+          },
+          {
+            "t": 3,
+            "label": "GMSC",
+            "detail": "interface to external networks"
+          }
+        ]
+      },
+      "on_screen_text": "MSC and GMSC recap",
+      "visual": "two items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

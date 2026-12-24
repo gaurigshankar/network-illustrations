@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T060",
+  "inputs_hash": "sha256:5ede56e76e6e3ed1a46fd91cf479cc17f97d39d7aef364cebdbb616ab4d153a6",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "4/4 excerpts verified"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.6 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:34.83"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow movement and card highlights"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 names three core functions; payoff b03 says the AuC holds the secret key also in the USIM (c03)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "tertiary sources; AI telecom review applied (docs/19, docs/20)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Part of the 12-part interview-basics playlist (docs/19, docs/20). Human telecom check recommended before upload. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T060",
+  "inputs_hash": "sha256:cf904265a44ed7a25d97763362decf772181541a6956dfc28c6715b343f7f9f5",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The HLR database contained the administrative information about each subscriber along with their last known location (3GPP: the VLR holds the current location detail).",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Shared elements",
+        "excerpt": "This database contained all the administrative information about each subscriber along with their last known location",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "Each UE had an International Mobile Equipment Identity (IMEI), which the network checked during registration.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Shared elements",
+        "excerpt": "This number, as mentioned above, was installed in the equipment and was checked by the network during registration",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The AuC was a protected database that contained the secret key also contained in the user's USIM card.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Shared elements",
+        "excerpt": "The AuC was a protected database that contained the secret key also contained in the user's USIM card",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "The EIR was the entity that decided whether a given UE equipment could be allowed onto the network (3GPP: it stores IMEI status, white, grey or black listed, which the network uses to screen devices).",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Shared elements",
+        "excerpt": "decided whether a given UE equipment could be allowed onto the network",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "One database holds everything about a subscriber."
+  ],
+  "surprising_facts": [
+    "The secret key sits both in the AuC and in the USIM card."
+  ],
+  "visual_opportunities": [
+    "state-timeline: HLR, AuC, EIR highlighted one by one"
+  ]
+}

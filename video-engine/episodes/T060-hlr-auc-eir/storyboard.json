@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "topic_id": "T060",
+  "inputs_hash": "sha256:8887ce558aba36a705dead4ca21359ff773a9c83e134996a7325eed630d4015a",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "HLR, AuC and EIR",
+    "scene_module": "state-timeline",
+    "params": {
+      "title": "HLR, AuC and EIR",
+      "states": [
+        {
+          "t": 0.3,
+          "label": "HLR",
+          "detail": "subscriber info and location"
+        },
+        {
+          "t": 1.3,
+          "label": "AuC",
+          "detail": "secret key, also in the USIM"
+        },
+        {
+          "t": 2.3,
+          "label": "EIR",
+          "detail": "is this equipment allowed?"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Three core functions",
+        "states": [
+          {
+            "t": 1,
+            "label": "HLR",
+            "detail": "subscriber info and location"
+          },
+          {
+            "t": 2.5,
+            "label": "AuC",
+            "detail": "secret key, also in the USIM"
+          },
+          {
+            "t": 4,
+            "label": "EIR",
+            "detail": "is this equipment allowed?"
+          }
+        ]
+      },
+      "on_screen_text": "HLR, AuC and EIR",
+      "visual": "three items appear in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "HLR: subscriber data",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "HLR",
+            "detail": "administrative subscriber info"
+          },
+          {
+            "t": 2.8,
+            "label": "Last known location",
+            "detail": "recorded with it"
+          }
+        ]
+      },
+      "on_screen_text": "HLR: subscriber info, last known location",
+      "visual": "HLR lit, then location",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "AuC: the secret key",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "AuC",
+            "detail": "protected database"
+          },
+          {
+            "t": 2.8,
+            "label": "Secret key",
+            "detail": "also in the USIM card"
+          }
+        ]
+      },
+      "on_screen_text": "AuC holds the key also in the USIM",
+      "visual": "AuC lit, then key",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 8,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 8,
+        "title": "EIR: equipment check",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "IMEI",
+            "detail": "number of the equipment"
+          },
+          {
+            "t": 2.8,
+            "label": "EIR",
+            "detail": "helps decide if it is allowed"
+          }
+        ]
+      },
+      "on_screen_text": "IMEI and the EIR",
+      "visual": "IMEI lit, then EIR",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Data, key, equipment",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "HLR",
+            "detail": "subscriber data"
+          },
+          {
+            "t": 2.2,
+            "label": "AuC",
+            "detail": "the secret key"
+          },
+          {
+            "t": 3.9,
+            "label": "EIR",
+            "detail": "equipment status"
+          }
+        ]
+      },
+      "on_screen_text": "HLR, AuC, EIR recap",
+      "visual": "three items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T059",
+  "inputs_hash": "sha256:57337c06b79cc6005a0a596d0b192193ddd5f11aefd6a929299d78eabf25c174",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Two key nodes in the 3G packet core: SGSN and GGSN.",
+      "framework": "Open loop",
+      "payoff_beat": "b01",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The GGSN works like a gateway router.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "SGSN vs GGSN: what is the difference?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "For an active session, the GGSN passes user data to the serving SGSN.",
+      "framework": "Consequence first",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "The SGSN and GGSN are not the same box doing the same job.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G chapter 2 series (3G-02-07). Every claim is a literal Electronics Notes UMTS architecture statement. Scoped to \"the data arrived at the GGSN and was forwarded to the SGSN serving the UE\"; it does not describe GTP tunnelling or the Gn interface, which are separate Shorts. Needs web-enabled review and a human telecom check."
+}

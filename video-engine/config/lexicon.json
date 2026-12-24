@@ -80,5 +80,16 @@
  "SGSN": "S G S N",
  "MGW": "M G W",
  "RANAP": "ran app",
- "RNSAP": "R N S A P"
+ "RNSAP": "R N S A P",
+ "MSC": "M S C",
+ "GMSC": "G M S C",
+ "GGSN": "G G S N",
+ "PDP": "P D P",
+ "HLR": "H L R",
+ "AuC": "ow see",
+ "EIR": "E I R",
+ "USIM": "you sim",
+ "GPRS": "G P R S",
+ "GSM": "G S M",
+ "IMEI": "I M E I"
 }

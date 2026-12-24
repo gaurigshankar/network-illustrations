@@ -328,29 +328,31 @@
           "title": "What is an MSC? CS call control and mobility",
           "idea": "Circuit-switched call control and mobility with its VLR; SMS involves an SMSC and signalling; from Release 4 the MSC can split into MSC Server and Media Gateway.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
-          "reviewed": "codex-2026-12-22"
+          "status": "gates_pending",
+          "topic_id": "T058",
+          "episode_folder": "T058-what-is-an-msc",
+          "reviewed": "codex-web-2026-12-24"
         },
         {
           "id": "3G-02-07",
           "title": "What are SGSN and GGSN? The data path in 3G",
           "idea": "SGSN serves the phone, GGSN is the exit to external IP networks.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
-          "links": "compare T026 PDN gateway"
+          "status": "gates_pending",
+          "topic_id": "T059",
+          "episode_folder": "T059-sgsn-and-ggsn",
+          "links": "compare T026 PDN gateway",
+          "reviewed": "codex-web-2026-12-24"
         },
         {
           "id": "3G-02-08",
           "title": "HLR, VLR and the USIM: how the network knows you",
           "idea": "Subscriber data, visiting records and the SIM-side identity.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T060",
+          "episode_folder": "T060-hlr-auc-eir",
+          "reviewed": "codex-web-2026-12-24"
         },
         {
           "id": "3G-02-09",

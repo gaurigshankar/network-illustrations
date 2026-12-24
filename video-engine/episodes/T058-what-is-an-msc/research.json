@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "topic_id": "T058",
+  "inputs_hash": "sha256:c9d2191061652fef52298e0c553c1a8baf30e64cb180ae47ca9058a7f31aef50",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In the classic 3G UMTS core network, the MSC managed the circuit switched calls under way.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Circuit switched elements",
+        "excerpt": "it managed the circuit switched calls under way",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "The Gateway MSC (GMSC) was effectively the interface to the external networks.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Circuit switched elements",
+        "excerpt": "This was effectively the interface to the external networks.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The MSC handles mobility and hand-over requirements during the call.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Mobile_switching_center",
+        "title": "Wikipedia: Mobile switching center",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "handles mobility and hand-over requirements during the call",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:1e2358f4dcb3d935a49119bdbce75b3c984288938777e821402e97bfabaa081d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "The MSC is a radio node."
+  ],
+  "surprising_facts": [
+    "The 3G circuit core has a dedicated call manager."
+  ],
+  "visual_opportunities": [
+    "net-map: CS core lit and labelled MSC"
+  ]
+}
