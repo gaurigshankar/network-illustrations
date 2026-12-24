@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "topic_id": "T056",
+  "inputs_hash": "sha256:ee8f15ed1b0f7a180dd07e7a2499ed9c6ade03db62d4b79d7e45221c19123ab0",
+  "learning_outcome": "Name Iu-CS and Iu-PS, say which core each reaches, and that both carry user traffic and control information.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "One RNC, two doors to the core: Iu-CS and Iu-PS.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "Iu-CS goes to the circuit-switched core.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Iu-PS goes to the packet-switched core, to the SGSN.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Both Iu interfaces carry user traffic, such as voice or data, as well as control information.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "The radio network signalling between the RNC and the core is RANAP, carried over Iu.",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

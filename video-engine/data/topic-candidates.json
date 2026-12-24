@@ -1590,6 +1590,90 @@
     "complexity": 2,
     "monetization": 3
    }
+  },
+  {
+   "id": "T055",
+   "bucket": "explore",
+   "title": "Why Iur matters: handover between two RNCs",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Two RNCs, one phone: what keeps the handover soft?",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Wikipedia RNC, UTRAN, Node B pages; Electronics Notes UTRAN",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T056",
+   "bucket": "explore",
+   "title": "Iu-CS vs Iu-PS: one RNC, two core exits",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "One RNC, two doors to the core: Iu-CS and Iu-PS.",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Wikipedia RNC, UTRAN, Node B pages; Electronics Notes UTRAN",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T057",
+   "bucket": "explore",
+   "title": "Node B vs RNC: who decides what?",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Node B or RNC: who decides what in a 3G radio network?",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Wikipedia RNC, UTRAN, Node B pages; Electronics Notes UTRAN",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
   }
  ]
 }

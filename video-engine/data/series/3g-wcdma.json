@@ -274,10 +274,10 @@
           "title": "Node B vs RNC: who decides what?",
           "idea": "Split of radio decisions between Node B (physical layer, HSPA scheduling and HARQ) and RNC (RRC, admission, mobility).",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
-          "reviewed": "codex-2026-12-22"
+          "status": "gates_pending",
+          "topic_id": "T057",
+          "episode_folder": "episodes/T057-node-b-vs-rnc",
+          "reviewed": "codex-web-2026-12-24"
         },
         {
           "id": "3G-02-04",
@@ -287,7 +287,8 @@
           "status": "not_started",
           "topic_id": null,
           "episode_folder": null,
-          "reviewed": "codex-2026-12-22"
+          "reviewed": "codex-2026-12-22",
+          "note": "Largely covered by T052 (Uu, Iub, Iu-CS, Iu-PS) and T055 (Iur); consider dropping or merging."
         },
         {
           "id": "3G-02-14",
@@ -297,17 +298,18 @@
           "status": "not_started",
           "topic_id": null,
           "episode_folder": null,
-          "reviewed": "codex-2026-12-22"
+          "reviewed": "codex-2026-12-22",
+          "note": "On hold: no checkable HTML source for SRNC/DRNC/CRNC definitions (3GPP PDFs only); needs PDF support in the citation checker or an expert-supplied HTML source."
         },
         {
           "id": "3G-02-19",
           "title": "Why Iur matters: soft handover across RNCs",
           "idea": "Different RNCs can hold links of the same connection.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
-          "reviewed": "codex-2026-12-22",
+          "status": "gates_pending",
+          "topic_id": "T055",
+          "episode_folder": "episodes/T055-why-iur-matters",
+          "reviewed": "codex-web-2026-12-24",
           "added_by_review": true
         },
         {
@@ -315,10 +317,10 @@
           "title": "Iu-CS vs Iu-PS: one RNC, two core-domain exits",
           "idea": "The same RNC connects to the CS core and to the SGSN over different interfaces.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
-          "reviewed": "codex-2026-12-22",
+          "status": "gates_pending",
+          "topic_id": "T056",
+          "episode_folder": "episodes/T056-iu-cs-vs-iu-ps",
+          "reviewed": "codex-web-2026-12-24",
           "added_by_review": true
         },
         {

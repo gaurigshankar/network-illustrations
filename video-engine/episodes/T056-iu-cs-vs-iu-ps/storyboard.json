@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "topic_id": "T056",
+  "inputs_hash": "sha256:fcf46e02a5d3840620c8c0b93b6d8c0c213b3a3b6bc91196ce541c5fe65f1db1",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Iu-CS vs Iu-PS",
+    "scene_module": "net-map",
+    "params": {
+      "title": "Iu-CS vs Iu-PS",
+      "reveal": {
+        "utran": 9
+      },
+      "focus": [
+        {
+          "t": 0,
+          "ids": [
+            "rnc",
+            "iucs",
+            "iups",
+            "cs",
+            "ps"
+          ]
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "Two doors to the core",
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc"
+            ]
+          },
+          {
+            "t": 2.6,
+            "ids": [
+              "rnc",
+              "iucs",
+              "iups",
+              "cs",
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Iu-CS and Iu-PS",
+      "visual": "RNC lit, then both exits",
+      "animation": "highlight spreads",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "Iu-CS: circuit core",
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iucs",
+              "cs"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Iu-CS to the CS core",
+      "visual": "RNC to the CS cloud",
+      "animation": "dots flow down Iu-CS",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "Iu-PS: packet core",
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iups",
+              "ps"
+            ]
+          }
+        ],
+        "labels": {
+          "ps": "PS (SGSN)"
+        }
+      },
+      "on_screen_text": "Iu-PS to the SGSN",
+      "visual": "RNC to the PS cloud",
+      "animation": "dots flow down Iu-PS",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "Both carry user + control",
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iucs",
+              "iups",
+              "cs",
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "User traffic and control",
+      "visual": "both exits lit",
+      "animation": "dots flow on both",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 7,
+        "title": "RANAP over Iu",
+        "actors": [
+          "RNC",
+          "Core"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "RANAP",
+            "sub": "RNC to core"
+          },
+          {
+            "t": 3.8,
+            "from": 1,
+            "to": 0,
+            "label": "RANAP",
+            "sub": "core to RNC"
+          }
+        ]
+      },
+      "on_screen_text": "RANAP over Iu",
+      "visual": "two arrows between RNC and core",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

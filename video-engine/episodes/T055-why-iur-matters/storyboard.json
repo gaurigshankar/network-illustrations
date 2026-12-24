@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "topic_id": "T055",
+  "inputs_hash": "sha256:85d0026e9d0a1dd05b5b45a6430ac01eb02bbd2d21e0c876c8643e898bc2968a",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Why Iur matters",
+    "scene_module": "net-map",
+    "params": {
+      "title": "Why Iur matters",
+      "twoRnc": true,
+      "reveal": {
+        "iucs": 9,
+        "iups": 9,
+        "cs": 9,
+        "ps": 9
+      },
+      "focus": [
+        {
+          "t": 0,
+          "ids": [
+            "rnc",
+            "rnc2",
+            "iur"
+          ]
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "Two RNCs, one phone",
+        "twoRnc": true,
+        "reveal": {
+          "iucs": 9,
+          "iups": 9,
+          "cs": 9,
+          "ps": 9
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers"
+            ]
+          },
+          {
+            "t": 3,
+            "ids": [
+              "rnc",
+              "rnc2",
+              "iur"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Two RNCs, one phone",
+      "visual": "phones, then both RNCs lit",
+      "animation": "highlight moves to the RNCs",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "Node Bs of two RNCs",
+        "twoRnc": true,
+        "reveal": {
+          "iucs": 9,
+          "iups": 9,
+          "cs": 9,
+          "ps": 9,
+          "iur": 9
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "towers",
+              "iub",
+              "rnc",
+              "rnc2"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Different RNCs",
+      "visual": "towers feed two different RNCs",
+      "animation": "dots flow down Iub",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "Iur joins the RNCs",
+        "twoRnc": true,
+        "reveal": {
+          "iucs": 9,
+          "iups": 9,
+          "cs": 9,
+          "ps": 9
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc",
+              "rnc2",
+              "iur"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Iur: RNC to RNC",
+      "visual": "the Iur link lit",
+      "animation": "dots flow along Iur",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "Soft handover enabled",
+        "twoRnc": true,
+        "reveal": {
+          "iucs": 9,
+          "iups": 9,
+          "cs": 9,
+          "ps": 9
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers",
+              "iur"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Soft handover enabled",
+      "visual": "radio links and Iur lit",
+      "animation": "dots flow",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Without Iur",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "With Iur",
+            "detail": "soft handover across RNCs"
+          },
+          {
+            "t": 3.4,
+            "label": "Without Iur",
+            "detail": "a handover between two RNCs is hard"
+          }
+        ]
+      },
+      "on_screen_text": "Without Iur: hard handover",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T057",
+  "inputs_hash": "sha256:b348d0f0255d40deff6e08c51031c5a43ac02757882b32c049c3209c67c9ac89",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Node B or RNC: who decides what in a 3G radio network?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The RNC controls the Node B, but the Node B takes part in the decisions.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "In 3G, the split between base station and controller was not fixed.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Who handles radio resources in 3G: the tower or the controller?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "The Node B is not just an antenna and the RNC is not the only decider.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G chapter 2 series (3G-02-03). Scoped to sources: Node B does the radio (transmit and receive), the RNC controls the Node Bs and does radio resource management plus some mobility functions, the Node B participates in resource management, NBAP carries the control, and HSDPA moved some logic such as retransmission into the Node B. No \"brain\" metaphor and no claim of a fixed split (web-enabled Codex review of T053/T054). Needs web-enabled review and a human telecom check."
+}

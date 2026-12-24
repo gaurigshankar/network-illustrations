@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "topic_id": "T056",
+  "inputs_hash": "sha256:6b644d13dc822328e549d4bc8dfebbfc649469440fa1f2eb7a660667a4afca5b",
+  "titles": [
+    "Iu-CS vs Iu-PS in 3G",
+    "Why a 3G RNC has two core interfaces",
+    "RNC to core: circuit vs packet"
+  ],
+  "descriptions": {
+    "youtube": "A 3G radio network controller (RNC) reaches the core network through two interfaces: Iu-CS to the circuit-switched core, and Iu-PS to the SGSN in the packet-switched core. Both Iu interfaces carry user traffic, such as voice or data, as well as control information, and the signalling protocol between the RNC and the core network is RANAP.\n\nSimplified: circuit-core internals (MSC Server, media gateway split) are not covered. Narration is synthetic (text-to-speech).\n\nSource: Wikipedia, Radio Network Controller.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Iu-CS vs Iu-PS in 3G. Narration is synthetic.",
+    "tiktok": "RNC to core: circuit vs packet. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#IuCS",
+    "#IuPS",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: Wikipedia (Radio Network Controller). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Core engineers: how did you split Iu-CS and Iu-PS transport in your network?",
+  "references": [
+    "Wikipedia, Radio Network Controller. https://en.wikipedia.org/wiki/Radio_Network_Controller"
+  ],
+  "related_topic_ids": [
+    "T052",
+    "T054"
+  ],
+  "cover_file": "renders/T056-iu-cs-vs-iu-ps/20261224T032459Z-091123/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}
