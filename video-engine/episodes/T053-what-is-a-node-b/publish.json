@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T053",
-  "inputs_hash": "sha256:355971bc0774f8f3b4ce5c38b8da1a9bf9f02aaf5351b64bad9556eda5287bf0",
+  "inputs_hash": "sha256:bc8ccb2bc944b2650e786b40714d33063a1a32ae5ff6765bf57080b4492f01b3",
   "titles": [
     "What is a Node B? The 3G base station",
     "Node B vs RNC: what changed with HSDPA",
@@ -28,7 +28,7 @@
     "T052",
     "T054"
   ],
-  "cover_file": "renders/T053-what-is-a-node-b/20261224T001721Z-f025c6/cover.png",
+  "cover_file": "renders/T053-what-is-a-node-b/20261224T025859Z-8148f5/cover.png",
   "disclosures": {
     "synthetic_voice": true,
     "altered_content_label": true

@@ -7,7 +7,7 @@
   "height": 1920,
   "cover": {
     "title_text": "UTRAN vs core",
-    "scene_module": "hop-path",
+    "scene_module": "net-map",
     "params": {
       "title": "UTRAN vs core",
       "nodes": [
@@ -42,39 +42,32 @@
     {
       "beat_id": "b01",
       "duration_hint_s": 6,
-      "scene_module": "hop-path",
+      "scene_module": "net-map",
       "params": {
         "duration": 6,
         "title": "Where UTRAN ends",
-        "nodes": [
+        "focus": [
           {
-            "id": "n0",
-            "label": "Phone"
+            "t": 0,
+            "ids": [
+              "utran",
+              "rnc"
+            ]
           },
           {
-            "id": "n1",
-            "label": "Node B"
-          },
-          {
-            "id": "n2",
-            "label": "RNC"
-          },
-          {
-            "id": "n3",
-            "label": "Core"
+            "t": 3,
+            "ids": [
+              "iucs",
+              "iups",
+              "cs",
+              "ps"
+            ]
           }
-        ],
-        "hopTimes": [
-          0.3,
-          1.4,
-          2.6,
-          3.8
-        ],
-        "showHop": false
+        ]
       },
       "on_screen_text": "Radio side ends at Iu",
-      "visual": "packet travels phone to core",
-      "animation": "dot travels",
+      "visual": "UTRAN box lit, then the Iu links",
+      "animation": "highlight moves to Iu",
       "caption_style": "default",
       "claim_ids": [
         "c05"
@@ -83,26 +76,33 @@
     {
       "beat_id": "b02",
       "duration_hint_s": 7,
-      "scene_module": "state-timeline",
+      "scene_module": "net-map",
       "params": {
         "duration": 7,
         "title": "Inside UTRAN",
-        "states": [
+        "reveal": {
+          "phones": 9,
+          "uu": 9,
+          "iucs": 9,
+          "iups": 9,
+          "cs": 9,
+          "ps": 9
+        },
+        "focus": [
           {
-            "t": 0.3,
-            "label": "Node B",
-            "detail": "the base stations"
-          },
-          {
-            "t": 3.6,
-            "label": "RNC",
-            "detail": "controls one or more Node Bs"
+            "t": 0,
+            "ids": [
+              "utran",
+              "towers",
+              "iub",
+              "rnc"
+            ]
           }
         ]
       },
       "on_screen_text": "UTRAN: Node B + RNC",
-      "visual": "two states highlight in turn",
-      "animation": "highlight moves",
+      "visual": "Node Bs, Iub and RNC lit inside the box",
+      "animation": "dots flow down Iub",
       "caption_style": "default",
       "claim_ids": [
         "c01",
@@ -112,34 +112,38 @@
     {
       "beat_id": "b03",
       "duration_hint_s": 7,
-      "scene_module": "hop-path",
+      "scene_module": "net-map",
       "params": {
         "duration": 7,
         "title": "Uu and Iub",
-        "nodes": [
+        "reveal": {
+          "iucs": 9,
+          "iups": 9,
+          "cs": 9,
+          "ps": 9
+        },
+        "focus": [
           {
-            "id": "n0",
-            "label": "Phone"
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers"
+            ]
           },
           {
-            "id": "n1",
-            "label": "Node B"
-          },
-          {
-            "id": "n2",
-            "label": "RNC"
+            "t": 3.6,
+            "ids": [
+              "towers",
+              "iub",
+              "rnc"
+            ]
           }
-        ],
-        "hopTimes": [
-          0.4,
-          2.8,
-          5.2
-        ],
-        "showHop": false
+        ]
       },
       "on_screen_text": "Uu, then Iub",
-      "visual": "dot crosses two links",
-      "animation": "dot travels",
+      "visual": "radio hop, then the Iub hop",
+      "animation": "highlight moves down",
       "caption_style": "default",
       "claim_ids": [
         "c03",
@@ -149,34 +153,32 @@
     {
       "beat_id": "b04",
       "duration_hint_s": 7,
-      "scene_module": "sequence-diagram",
+      "scene_module": "net-map",
       "params": {
         "duration": 7,
         "title": "Iu-CS and Iu-PS",
-        "actors": [
-          "RNC",
-          "Core"
-        ],
-        "messages": [
+        "focus": [
           {
-            "t": 0.3,
-            "from": 0,
-            "to": 1,
-            "label": "Iu-CS",
-            "sub": "circuit-switched core"
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iucs",
+              "cs"
+            ]
           },
           {
             "t": 3.8,
-            "from": 0,
-            "to": 1,
-            "label": "Iu-PS",
-            "sub": "packet-switched core"
+            "ids": [
+              "rnc",
+              "iups",
+              "ps"
+            ]
           }
         ]
       },
       "on_screen_text": "Iu: CS and PS",
-      "visual": "two arrows to the two core domains",
-      "animation": "arrows travel",
+      "visual": "RNC to CS core, then PS core",
+      "animation": "highlight moves between cores",
       "caption_style": "default",
       "claim_ids": [
         "c05",
@@ -186,39 +188,31 @@
     {
       "beat_id": "b05",
       "duration_hint_s": 6,
-      "scene_module": "hop-path",
+      "scene_module": "net-map",
       "params": {
         "duration": 6,
-        "title": "Radio side ends at Iu",
-        "nodes": [
+        "title": "Core begins beyond Iu",
+        "focus": [
           {
-            "id": "n0",
-            "label": "Phone"
+            "t": 0,
+            "ids": [
+              "utran"
+            ]
           },
           {
-            "id": "n1",
-            "label": "Node B"
-          },
-          {
-            "id": "n2",
-            "label": "RNC"
-          },
-          {
-            "id": "n3",
-            "label": "Core"
+            "t": 3,
+            "ids": [
+              "cs",
+              "ps",
+              "iucs",
+              "iups"
+            ]
           }
-        ],
-        "hopTimes": [
-          0.3,
-          1.5,
-          2.8,
-          4.2
-        ],
-        "showHop": false
+        ]
       },
       "on_screen_text": "Core begins beyond Iu",
-      "visual": "dot travels the full chain",
-      "animation": "dot travels",
+      "visual": "UTRAN lit, then the core side",
+      "animation": "highlight moves to the core",
       "caption_style": "default",
       "claim_ids": [
         "c05",

@@ -44,7 +44,7 @@ export function mount(root, params = {}) {
   // cores
   core(G.cs, 330, L.cs); core(G.ps, 750, L.ps);
   function core(g, cx, label) { el('path', { d: `M ${cx - 130} 1385 a 36 36 0 0 1 14 -66 a 56 56 0 0 1 104 -22 a 44 44 0 0 1 68 28 a 34 34 0 0 1 2 60 z`, fill: '#1e293b', stroke: '#a78bfa', 'stroke-width': 6, 'stroke-linejoin': 'round' }, g); el('text', { x: cx, y: 1364, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 34, 'font-weight': 700 }, g).textContent = label; }
-  function chip(g, cx, cy, text, w) { el('rect', { x: cx - w / 2, y: cy - 28, width: w, height: 52, rx: 26, fill: '#0f172a', stroke: '#fbbf24', 'stroke-width': 4 }, g); el('text', { x: cx, y: cy + 12, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 38, 'font-weight': 700 }, g).textContent = text; }
+  function chip(g, cx, cy, text, w0) { const w = Math.max(w0, text.length * 24 + 48); el('rect', { x: cx - w / 2, y: cy - 28, width: w, height: 52, rx: 26, fill: '#0f172a', stroke: '#fbbf24', 'stroke-width': 4 }, g); el('text', { x: cx, y: cy + 12, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 38, 'font-weight': 700 }, g).textContent = text; }
   function pt(l) { return { x1: l.x1, y1: l.y1, x2: l.x2, y2: l.y2 }; }
   // traffic dots
   const paths = { uu: TX.map((x) => ({ x1: x, y1: 535, x2: x, y2: 640 })), iub, iucs: [iucs], iups: [iups] };
