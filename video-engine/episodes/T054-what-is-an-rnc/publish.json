@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "topic_id": "T054",
+  "inputs_hash": "sha256:ae4b4f7a08c21c328c59e852acea6da9df4990cd623fa03e7276bc5df143d81c",
+  "titles": [
+    "What is an RNC? The 3G controller",
+    "What does the RNC control in 3G?",
+    "RNC, Iu-CS, Iu-PS and NBAP in 30 seconds"
+  ],
+  "descriptions": {
+    "youtube": "The radio network controller (RNC) governs the Node Bs connected to it in the UMTS radio access network. It carries out radio resource management and some of the mobility management functions. Towards the core it uses Iu-CS to the circuit-switched core, through a Media Gateway, and Iu-PS to the SGSN in the packet-switched core. It controls each Node B with the NBAP signalling protocol over Iub.\n\nSimplified: Iur and the HSPA split of functions between RNC and Node B are not covered. Narration is synthetic (text-to-speech).\n\nSource: Wikipedia, Radio Network Controller.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "What is an RNC? The 3G controller. Narration is synthetic.",
+    "tiktok": "RNC, Iu-CS, Iu-PS and NBAP in 30 seconds. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#RNC",
+    "#UMTS",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: Wikipedia (Radio Network Controller). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "RAN engineers: what did the RNC handle that you were glad to see move?",
+  "references": [
+    "Wikipedia, Radio Network Controller. https://en.wikipedia.org/wiki/Radio_Network_Controller"
+  ],
+  "related_topic_ids": [
+    "T052",
+    "T053"
+  ],
+  "cover_file": "renders/T054-what-is-an-rnc/20261224T001940Z-f10cb6/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

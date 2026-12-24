@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "topic_id": "T054",
+  "inputs_hash": "sha256:ae4b4f7a08c21c328c59e852acea6da9df4990cd623fa03e7276bc5df143d81c",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "Do not call the RNC the brain or say it makes all radio decisions; HSPA moved fast scheduling and HARQ to the Node B (earlier Codex finding, docs/30).",
+          "fix": "Web-enabled Codex review (TS 25.410, 23.002): Iu-CS must not be shown as only to an MGW; the scene now says circuit-switched core and packet core (SGSN). Narration names no brain metaphor.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Acronyms are expanded only in the description, not on screen.",
+          "fix": "Accept for a 30 s short; defined in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The payoff is a rule of thumb, not a measured result.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Illustrative scene only; no real measurements.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

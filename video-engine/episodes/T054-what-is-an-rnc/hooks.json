@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T054",
+  "inputs_hash": "sha256:b9d555624c4d084c14fc458bef89050f395b4e74ff19a9ffd2de18b1fed17921",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "One box controls many 3G base stations: the RNC.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "What does the RNC actually control in a 3G network?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Node B or RNC: who manages the radio resources?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The RNC speaks NBAP to the Node B and RANAP to the core.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "The RNC is not core; it is the controller of the radio side.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G (WCDMA) chapter 2 series (3G-02-02). Telecom-audience definition episode, scoped to what the Wikipedia article states: controls the Node Bs, does radio resource management and some mobility functions, connects to the CS core via a Media Gateway and the SGSN, controls the Node B over NBAP on Iub. It deliberately avoids the \"brain of the network\" metaphor and does not claim the RNC makes all radio decisions, because HSDPA moved some logic to the Node B (earlier Codex finding). Needs web-enabled Codex review and a human telecom check."
+}

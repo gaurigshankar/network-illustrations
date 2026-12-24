@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T052",
+  "inputs_hash": "sha256:d0c971aea8e732372a6fb28d2f5dd0ed6e62618be472fb5e81306396a5395224",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "UTRAN is the network and equipment that connects mobile handsets to the public telephone network or the Internet.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/UMTS_Terrestrial_Radio_Access_Network",
+        "title": "Wikipedia: UMTS Terrestrial Radio Access Network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "to the public telephone network or the Internet",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:b6fae1ea413e2648152dba141d3708743cd47e3e828c4c8e6400deb012ad2b2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "In UTRAN, an RNC provides control functionality for one or more Node Bs.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/UMTS_Terrestrial_Radio_Access_Network",
+        "title": "Wikipedia: UMTS Terrestrial Radio Access Network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "The RNC provides control functionalities for one or more Node Bs.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:b6fae1ea413e2648152dba141d3708743cd47e3e828c4c8e6400deb012ad2b2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The Uu interface connects the Node B with the user equipment.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/UMTS_Terrestrial_Radio_Access_Network",
+        "title": "Wikipedia: UMTS Terrestrial Radio Access Network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Interfaces",
+        "excerpt": "The Uu is also external, connecting Node B with the User Equipment",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:b6fae1ea413e2648152dba141d3708743cd47e3e828c4c8e6400deb012ad2b2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "The Iub interface connects the RNC with the Node B.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/UMTS_Terrestrial_Radio_Access_Network",
+        "title": "Wikipedia: UMTS Terrestrial Radio Access Network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Interfaces",
+        "excerpt": "The Iub is an internal interface connecting the RNC with Node B.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:b6fae1ea413e2648152dba141d3708743cd47e3e828c4c8e6400deb012ad2b2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "The Iu interface is an external interface that connects the RNC to the core network.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/UMTS_Terrestrial_Radio_Access_Network",
+        "title": "Wikipedia: UMTS Terrestrial Radio Access Network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Interfaces",
+        "excerpt": "The Iu interface is an external interface that connects the RNC to the Core Network",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:b6fae1ea413e2648152dba141d3708743cd47e3e828c4c8e6400deb012ad2b2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "The RNC reaches the circuit-switched core over Iu-CS and the packet-switched core over Iu-PS.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Radio_Network_Controller",
+        "title": "Wikipedia: Radio Network Controller",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Interfaces",
+        "excerpt": "is called Iu-CS and between the RNC and the Packet Switched Core Network is called Iu-PS.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:59d266328b32f60a3b0b92dd50006dc8f846099b8a7ebbe9fe3c31b2677d8fdb"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "A Node B and an RNC can be the same device, although typical implementations have a separate RNC.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/UMTS_Terrestrial_Radio_Access_Network",
+        "title": "Wikipedia: UMTS Terrestrial Radio Access Network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "A Node B and an RNC can be the same device, although typical implementations have a separate RNC",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:b6fae1ea413e2648152dba141d3708743cd47e3e828c4c8e6400deb012ad2b2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "3G has one link from the radio side to the core; or the RNC is part of the core network."
+  ],
+  "surprising_facts": [
+    "In 3G the radio access network includes a controller, the RNC, and the radio side ends at the Iu interface."
+  ],
+  "visual_opportunities": [
+    "hop-path: phone, Node B, RNC, core network"
+  ]
+}

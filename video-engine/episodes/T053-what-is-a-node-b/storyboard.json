@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "topic_id": "T053",
+  "inputs_hash": "sha256:7cb10393c0b3d396ef0f0be779d70c4289e07656ec1aa2b12de96f9c39b41707",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "What is a Node B?",
+    "scene_module": "state-timeline",
+    "params": {
+      "title": "What is a Node B?",
+      "states": [
+        {
+          "t": 0.2,
+          "label": "Node B",
+          "detail": "3G base station"
+        },
+        {
+          "t": 0.4,
+          "label": "RNC",
+          "detail": "controls it over Iub"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "More than an antenna",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Node B",
+            "detail": "radio transmit and receive"
+          },
+          {
+            "t": 3.2,
+            "label": "HSDPA",
+            "detail": "adds logic to the Node B"
+          }
+        ]
+      },
+      "on_screen_text": "More than an antenna",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "The 3G base station",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Node B",
+            "detail": "UMTS base station"
+          },
+          {
+            "t": 3.6,
+            "label": "Radio",
+            "detail": "transmitters and receivers to phones"
+          }
+        ]
+      },
+      "on_screen_text": "Node B = 3G base station",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "WCDMA and cells",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "WCDMA",
+            "detail": "the air interface"
+          },
+          {
+            "t": 3.4,
+            "label": "Cells",
+            "detail": "one Node B, often several sectors"
+          }
+        ]
+      },
+      "on_screen_text": "WCDMA, several cells",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Controlled by the RNC",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Node B",
+            "detail": "radio side of 3G"
+          },
+          {
+            "t": 3.4,
+            "label": "RNC",
+            "detail": "controls it over Iub"
+          }
+        ]
+      },
+      "on_screen_text": "RNC over Iub",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Then HSDPA arrived",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Before",
+            "detail": "radio transmit and receive"
+          },
+          {
+            "t": 3.4,
+            "label": "HSDPA",
+            "detail": "retransmission handled in the Node B"
+          }
+        ]
+      },
+      "on_screen_text": "HSDPA: logic moves in",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ const el = (n, a = {}, p) => { const e = document.createElementNS(NS, n); for (c
 export function mount(root, params = {}) {
   const states = params.states ?? [{ t: 0.5, label: 'State A' }, { t: 2.5, label: 'State B' }, { t: 4.5, label: 'State C' }], natural = params.duration ?? states.at(-1).t + 2.5, W = 1080, H = 1920;
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, style: 'display:block;background:#0f172a;font-family:"DejaVu Sans",Arial,sans-serif' }, root);
-  el('text', { x: W / 2, y: 250, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 60, 'font-weight': 700 }, svg).textContent = params.title ?? '';
+  el('text', { x: W / 2, y: 330, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 56, 'font-weight': 700 }, svg).textContent = params.title ?? '';
   const n = states.length, y0 = 420, gap = Math.min(190, 960 / n), x = 200;
   el('line', { x1: x, y1: y0, x2: x, y2: y0 + gap * (n - 1), stroke: '#334155', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg);
   const fill = el('line', { x1: x, y1: y0, x2: x, y2: y0, stroke: '#38bdf8', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg);

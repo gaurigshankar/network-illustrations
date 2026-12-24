@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T052",
+  "inputs_hash": "sha256:d48aa7eeca07ccd67ea20732c05a91daec9b4df41c06578fca9439547e9533d6",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Toward the core, the 3G radio network ends at the Iu boundary.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Where does the 3G radio network end and the core begin?",
+      "framework": "Open loop",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Is the RNC part of the 3G core network?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Between your 3G phone and the core sit three interfaces, not one.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c03",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "The RNC is not core: it belongs to the radio access network.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G (WCDMA) chapter 2 series (data/series/3g-wcdma.json, 3G-02-05). Telecom-audience boundary episode: the radio access network (UTRAN) contains Node Bs and RNCs; Uu, Iub and Iu are its interfaces; Iu comes in a circuit and a packet flavour. Never shown as one link. Single tertiary source family (Wikipedia, which cites 3GPP TS 25.401); needs web-enabled Codex review and a human telecom check."
+}

@@ -12,7 +12,7 @@ export function mount(root, params) {
   const title = params.title ?? '';
   const W = 1080, H = 1920;
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, style: 'display:block;background:#0f172a;font-family:"DejaVu Sans",Arial,sans-serif' }, root);
-  el('text', { x: W / 2, y: 260, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 64, 'font-weight': 700 }, svg).textContent = title;
+  el('text', { x: W / 2, y: 330, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 60, 'font-weight': 700 }, svg).textContent = title;
   const pos = nodes.map((_, i) => [W / 2 + (i % 2 ? 180 : -180), 470 + i * (800 / (nodes.length - 1))]);
   const segs = pos.slice(1).map((p, i) => el('line', { x1: pos[i][0], y1: pos[i][1], x2: p[0], y2: p[1], stroke: '#334155', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg));
   const lit = pos.slice(1).map((p, i) => el('line', { x1: pos[i][0], y1: pos[i][1], x2: pos[i][0], y2: pos[i][1], stroke: '#38bdf8', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg));

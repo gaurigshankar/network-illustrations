@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "topic_id": "T054",
+  "inputs_hash": "sha256:0e2d6b3b74458ad4503fb7bd7e280fa2a07e4983135e9cdde9945c9835f91009",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "What is an RNC?",
+    "scene_module": "sequence-diagram",
+    "params": {
+      "title": "What is an RNC?",
+      "actors": [
+        "Node B",
+        "RNC"
+      ],
+      "messages": [
+        {
+          "t": 0,
+          "from": 1,
+          "to": 0,
+          "label": "NBAP"
+        },
+        {
+          "t": 0.1,
+          "from": 0,
+          "to": 1,
+          "label": "Control"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 5,
+        "title": "One RNC, many Node Bs",
+        "actors": [
+          "Node B",
+          "RNC"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "Control",
+            "sub": "RNC to Node B"
+          }
+        ]
+      },
+      "on_screen_text": "RNC controls Node Bs",
+      "visual": "arrow from RNC to Node B",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "RNC governs Node Bs",
+        "actors": [
+          "Node B",
+          "RNC"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "Governs",
+            "sub": "the connected Node Bs"
+          }
+        ]
+      },
+      "on_screen_text": "Governs Node Bs",
+      "visual": "arrow from RNC to Node B",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 7,
+        "title": "Radio resources + mobility",
+        "actors": [
+          "Node B",
+          "RNC"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Reports"
+          },
+          {
+            "t": 3.4,
+            "from": 1,
+            "to": 0,
+            "label": "Resource decisions",
+            "sub": "radio resource mgmt"
+          }
+        ]
+      },
+      "on_screen_text": "Radio resources, mobility",
+      "visual": "report up, decision down",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 8,
+        "title": "Iu-CS and Iu-PS",
+        "actors": [
+          "RNC",
+          "Core"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Iu-CS",
+            "sub": "circuit-switched core"
+          },
+          {
+            "t": 4,
+            "from": 0,
+            "to": 1,
+            "label": "Iu-PS",
+            "sub": "packet core (SGSN)"
+          }
+        ]
+      },
+      "on_screen_text": "Iu-CS and Iu-PS",
+      "visual": "two arrows to two core nodes",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "NBAP over Iub",
+        "actors": [
+          "Node B",
+          "RNC"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "NBAP",
+            "sub": "carried over Iub"
+          }
+        ]
+      },
+      "on_screen_text": "NBAP over Iub",
+      "visual": "arrow from RNC to Node B",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

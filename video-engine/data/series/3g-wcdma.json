@@ -216,7 +216,7 @@
       "chapter": 2,
       "id": "3G-02",
       "title": "3G Architecture: Core & RAN",
-      "status": "not_started",
+      "status": "gates_pending",
       "topic_id": null,
       "episode_folder": null,
       "expert_brief": {
@@ -243,30 +243,31 @@
           "title": "UTRAN vs core network: where the radio ends",
           "idea": "Boundary at the Iu interface; what each side is responsible for.",
           "accuracy_risk": "low",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T052",
+          "episode_folder": "episodes/T052-utran-vs-core",
+          "reviewed": "codex-web-2026-12-23"
         },
         {
           "id": "3G-02-01",
           "title": "What is a Node B? The 3G base station",
           "idea": "The base station that handles the physical radio for one or more cells; one site can hold several sectors. Under HSPA it also gained fast scheduling and HARQ.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T053",
+          "episode_folder": "episodes/T053-what-is-a-node-b",
           "links": "compare T031 gNB vs eNB",
-          "reviewed": "codex-2026-12-22"
+          "reviewed": "codex-web-2026-12-23"
         },
         {
           "id": "3G-02-02",
           "title": "What is an RNC? The UTRAN controller",
           "idea": "Controls RRC, admission and load control, mobility and radio bearers for its Node Bs. Avoid the 'brain' metaphor: HSPA moved fast scheduling to the Node B.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
-          "reviewed": "codex-2026-12-22"
+          "status": "gates_pending",
+          "topic_id": "T054",
+          "episode_folder": "episodes/T054-what-is-an-rnc",
+          "reviewed": "codex-web-2026-12-23"
         },
         {
           "id": "3G-02-03",

@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T053",
+  "inputs_hash": "sha256:5c348f5a219d3d48993664c7a8b97ef6b85f9aa148cd8dd4ce7da018aba13ec5",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In UMTS, the Node B is the base station that provides the radio interface between mobile devices and the radio access network.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Node_B",
+        "title": "Wikipedia: Node B",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "that provides the radio interface between",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:406283950451db9c6e170389dbb9ade91eb51bd474eaa4eb5c5359ba4e5beb67"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "A Node B contains radio frequency transmitters and receivers used to communicate directly with mobile devices.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Node_B",
+        "title": "Wikipedia: Node B",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Functionality",
+        "excerpt": "transmitter(s) and receiver(s) used to communicate directly with mobile devices",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:406283950451db9c6e170389dbb9ade91eb51bd474eaa4eb5c5359ba4e5beb67"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "Node B uses WCDMA as the air interface technology.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Node_B",
+        "title": "Wikipedia: Node B",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Functionality",
+        "excerpt": "as the air interface technology",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:406283950451db9c6e170389dbb9ade91eb51bd474eaa4eb5c5359ba4e5beb67"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "Node Bs are controlled by a Radio Network Controller.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Node_B",
+        "title": "Wikipedia: Node B",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Functionality",
+        "excerpt": "Traditionally, the Node Bs have minimum functionality, and are controlled by an",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:406283950451db9c6e170389dbb9ade91eb51bd474eaa4eb5c5359ba4e5beb67"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "With HSDPA, some logic such as retransmission is handled in the Node B for lower response times.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Node_B",
+        "title": "Wikipedia: Node B",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Functionality",
+        "excerpt": "some logic (e.g., retransmission) is handled in the Node B for lower response times",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:406283950451db9c6e170389dbb9ade91eb51bd474eaa4eb5c5359ba4e5beb67"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "A Node B can serve several cells, often one per sector.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Node_B",
+        "title": "Wikipedia: Node B",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Node B setup",
+        "excerpt": "A Node B can serve several cells, also called sectors",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:406283950451db9c6e170389dbb9ade91eb51bd474eaa4eb5c5359ba4e5beb67"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "A Node B is connected to the RNC through the Iub interface.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Node_B",
+        "title": "Wikipedia: Node B",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Differences",
+        "excerpt": "It is connected to RNC of UMTS network through an IUB interface.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:406283950451db9c6e170389dbb9ade91eb51bd474eaa4eb5c5359ba4e5beb67"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A 3G base station only relays radio and does no real work, or it makes every radio decision."
+  ],
+  "surprising_facts": [
+    "The Node B started with minimal logic, but HSDPA moved retransmission handling into it."
+  ],
+  "visual_opportunities": [
+    "state-timeline cards: Node B, sectors, RNC, HSDPA"
+  ]
+}

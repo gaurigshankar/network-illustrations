@@ -1,0 +1,39 @@
+import { F, N, M, mk } from './_mk.mjs';
+const WPm = 'Wikipedia (tertiary source; its own citations not independently checked)';
+const src = { en: { url: 'https://www.electronics-notes.com/articles/connectivity/3g-umts/radio-access-network-utra-utran.php', title: 'Electronics Notes: UMTS UTRA / UTRAN radio network subsystem', type: 'other', publication: 'Electronics Notes (independent tutorial site)' }, ut: { url: 'https://en.wikipedia.org/wiki/UMTS_Terrestrial_Radio_Access_Network', title: 'Wikipedia: UMTS Terrestrial Radio Access Network', type: 'other', publication: WPm }, rnc: { url: 'https://en.wikipedia.org/wiki/Radio_Network_Controller', title: 'Wikipedia: Radio Network Controller', type: 'other', publication: WPm } };
+export default mk({
+ id: 'T052', slug: 'utran-vs-core', srcs: src, scene: 'hop-path',
+ claims: [
+  ['c01', 'UTRAN is the network and equipment that connects mobile handsets to the public telephone network or the Internet.', 'ut', 'Introduction', 'to the public telephone network or the Internet', 'medium'],
+  ['c02', 'In UTRAN, an RNC provides control functionality for one or more Node Bs.', 'ut', 'Introduction', 'The RNC provides control functionalities for one or more Node Bs.', 'medium'],
+  ['c03', 'The Uu interface connects the Node B with the user equipment.', 'ut', 'Interfaces', 'The Uu is also external, connecting Node B with the User Equipment', 'medium'],
+  ['c04', 'The Iub interface connects the RNC with the Node B.', 'ut', 'Interfaces', 'The Iub is an internal interface connecting the RNC with Node B.', 'medium'],
+  ['c05', 'The Iu interface is an external interface that connects the RNC to the core network.', 'ut', 'Interfaces', 'The Iu interface is an external interface that connects the RNC to the Core Network', 'medium'],
+  ['c06', 'The RNC reaches the circuit-switched core over Iu-CS and the packet-switched core over Iu-PS.', 'rnc', 'Interfaces', 'is called Iu-CS and between the RNC and the Packet Switched Core Network is called Iu-PS.', 'medium'],
+  ['c07', 'A Node B and an RNC can be the same device, although typical implementations have a separate RNC.', 'ut', 'Introduction', 'A Node B and an RNC can be the same device, although typical implementations have a separate RNC', 'medium']],
+ misconceptions: ['3G has one link from the radio side to the core; or the RNC is part of the core network.'], surprising: ['In 3G the radio access network includes a controller, the RNC, and the radio side ends at the Iu interface.'], visual: ['hop-path: phone, Node B, RNC, core network'],
+ hooks: [
+  ['h1', 'Toward the core, the 3G radio network ends at the Iu boundary.', 'Surprising fact', ['c05', 'c06'], 'b04', [4, 5, 5, 4, 4, 5]],
+  ['h2', 'Where does the 3G radio network end and the core begin?', 'Open loop', ['c01', 'c05'], 'b05', [4, 5, 5, 3, 4, 5]],
+  ['h3', 'Is the RNC part of the 3G core network?', 'Interview challenge', ['c01', 'c02'], 'b02', [4, 5, 5, 3, 4, 4]],
+  ['h4', 'Between your 3G phone and the core sit three interfaces, not one.', 'Surprising fact', ['c03', 'c04', 'c05'], 'b04', [4, 4, 4, 4, 4, 4]],
+  ['h5', 'The RNC is not core: it belongs to the radio access network.', 'Misconception buster', ['c01', 'c02'], 'b02', [3, 4, 4, 4, 3, 4]]],
+ rationale: 'New 3G (WCDMA) chapter 2 series (data/series/3g-wcdma.json, 3G-02-05). Telecom-audience boundary episode: the radio access network (UTRAN) contains Node Bs and RNCs; Uu, Iub and Iu are its interfaces; Iu comes in a circuit and a packet flavour. Never shown as one link. Single tertiary source family (Wikipedia, which cites 3GPP TS 25.401); needs web-enabled Codex review and a human telecom check.',
+ learning: 'Say what is inside UTRAN, name the three interfaces from phone to core, and state that Iu is the boundary with the core network.', dur: 31,
+ beats: [
+  ['b01', 'hook', 'Toward the core, the 3G radio network ends at the Iu boundary.', ['c05']],
+  ['b02', 'explanation', 'UTRAN is the radio access network. It is made of Node B base stations and the radio network controllers that control them.', ['c01', 'c02']],
+  ['b03', 'explanation', 'The phone talks to a Node B over Uu. The Node B talks to its controller, the RNC, over Iub.', ['c03', 'c04']],
+  ['b04', 'explanation', 'The RNC reaches the core over Iu. Circuit-switched traffic uses Iu-CS and packet-switched traffic uses Iu-PS.', ['c05', 'c06']],
+  ['b05', 'takeaway', 'So the RNC is part of the radio side, and the core network begins beyond Iu.', ['c05', 'c02']]],
+ coverTitle: 'UTRAN vs core', coverParams: { nodes: N(['Phone', 'Node B', 'RNC', 'Core']), hopTimes: [0.2, 0.4, 0.6, 0.8], showHop: false },
+ sb: [
+  ['b01', 6, { title: 'Where UTRAN ends', nodes: N(['Phone', 'Node B', 'RNC', 'Core']), hopTimes: [0.3, 1.4, 2.6, 3.8], showHop: false }, 'Radio side ends at Iu', 'packet travels phone to core', 'dot travels', ['c05']],
+  ['b02', 7, { _scene: 'state-timeline', title: 'Inside UTRAN', states: [{ t: 0.3, label: 'Node B', detail: 'the base stations' }, { t: 3.6, label: 'RNC', detail: 'controls one or more Node Bs' }] }, 'UTRAN: Node B + RNC', 'two states highlight in turn', 'highlight moves', ['c01', 'c02']],
+  ['b03', 7, { title: 'Uu and Iub', nodes: N(['Phone', 'Node B', 'RNC']), hopTimes: [0.4, 2.8, 5.2], showHop: false }, 'Uu, then Iub', 'dot crosses two links', 'dot travels', ['c03', 'c04']],
+  ['b04', 7, { _scene: 'sequence-diagram', title: 'Iu-CS and Iu-PS', actors: ['RNC', 'Core'], messages: [M(0.3, 0, 1, 'Iu-CS', 'circuit-switched core'), M(3.8, 0, 1, 'Iu-PS', 'packet-switched core')] }, 'Iu: CS and PS', 'two arrows to the two core domains', 'arrows travel', ['c05', 'c06']],
+  ['b05', 6, { title: 'Radio side ends at Iu', nodes: N(['Phone', 'Node B', 'RNC', 'Core']), hopTimes: [0.3, 1.5, 2.8, 4.2], showHop: false }, 'Core begins beyond Iu', 'dot travels the full chain', 'dot travels', ['c05', 'c02']]],
+ accFindings: [F('f0', 'major', 'b04', 'Iu must not be shown as one link; Iu-CS and Iu-PS are separate interfaces to different core domains (earlier Codex finding, docs/30).', 'Narration names both; scene shows Iu-CS and Iu-PS as separate arrows. Web-enabled Codex review (TS 25.410 cl 4.1.1) confirmed the split and asked to say the radio network ends at the Iu boundary toward the core: applied.', 'fixed')],
+ hookQa: 'hook b01 says the radio network ends at Iu; payoff b05 says the core begins beyond Iu (c05)',
+ publish: { titles: ['Where does the 3G radio network end?', 'UTRAN vs core: the Iu boundary', 'Is the RNC part of the 3G core?'], descriptions: { youtube: 'UTRAN is the 3G radio access network. It contains the Node B base stations and the radio network controllers (RNCs). The phone reaches a Node B over Uu, the Node B reaches its RNC over Iub, and the RNC reaches the core network over Iu: Iu-CS to the circuit-switched core and Iu-PS to the packet-switched core. The radio side ends at Iu.\n\nSimplified: Iur between RNCs is not covered, and a Node B and an RNC can be the same device in some implementations. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, UMTS Terrestrial Radio Access Network; Radio Network Controller.\n\nHop by Bit: networking and telecom, one hop at a time.', instagram: 'Where does the 3G radio network end? Narration is synthetic.', tiktok: 'UTRAN vs core: the Iu boundary. Narration is synthetic.' }, hashtags: ['#telecom', '#3G', '#UMTS', '#RAN', '#shorts'], pinned_comment: 'Source: Wikipedia (UTRAN, RNC). Simplified; telecom engineers, please correct me. Narration is synthetic.', engagement_question: 'RAN engineers: which 3G interface confused you most when you started?', references: ['Wikipedia, UMTS Terrestrial Radio Access Network. https://en.wikipedia.org/wiki/UMTS_Terrestrial_Radio_Access_Network', 'Wikipedia, Radio Network Controller. https://en.wikipedia.org/wiki/Radio_Network_Controller'], related_topic_ids: ['T053', 'T054'] },
+});

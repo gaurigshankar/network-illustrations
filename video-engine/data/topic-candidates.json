@@ -1506,6 +1506,90 @@
     "complexity": 2,
     "monetization": 3
    }
+  },
+  {
+   "id": "T052",
+   "bucket": "explore",
+   "title": "UTRAN vs core network: where the 3G radio ends",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "hop-path"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "In 3G, the radio network ends at one named interface: Iu.",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Wikipedia UTRAN, Node B, RNC pages",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T053",
+   "bucket": "explore",
+   "title": "What is a Node B? The 3G base station",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "state-timeline"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "The 3G base station was built to be simple, until HSDPA gave it more to do.",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Wikipedia UTRAN, Node B, RNC pages",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T054",
+   "bucket": "explore",
+   "title": "What is an RNC? The 3G controller",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "sequence-diagram"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "One box controls many 3G base stations: the RNC.",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Wikipedia UTRAN, Node B, RNC pages",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
   }
  ]
 }

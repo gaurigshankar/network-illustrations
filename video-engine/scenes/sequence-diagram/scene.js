@@ -7,7 +7,7 @@ export function mount(root, params = {}) {
   const actors = params.actors ?? ['Client', 'Server'], msgs = params.messages ?? [{ t: 0.5, from: 0, to: 1, label: 'Request' }, { t: 2.5, from: 1, to: 0, label: 'Reply' }], states = params.states ?? [], W = 1080, H = 1920;
   const natural = params.duration ?? ((msgs.at(-1)?.t ?? 1) + 3), TRAVEL = 1.0;
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, style: 'display:block;background:#0f172a;font-family:"DejaVu Sans",Arial,sans-serif' }, root);
-  el('text', { x: W / 2, y: 250, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 60, 'font-weight': 700 }, svg).textContent = params.title ?? '';
+  el('text', { x: W / 2, y: 330, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 56, 'font-weight': 700 }, svg).textContent = params.title ?? '';
   const X = [250, 830], Y0 = 440, Y1 = 1340, top = 470, step = Math.min(240, (Y1 - top - 80) / Math.max(1, msgs.length));
   actors.forEach((a, i) => { el('rect', { x: X[i] - 130, y: Y0 - 50, width: 260, height: 90, rx: 20, fill: '#1e293b', stroke: '#38bdf8', 'stroke-width': 6 }, svg); el('text', { x: X[i], y: Y0 + 10, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 46, 'font-weight': 700 }, svg).textContent = a; el('line', { x1: X[i], y1: Y0 + 40, x2: X[i], y2: Y1, stroke: '#334155', 'stroke-width': 8, 'stroke-dasharray': '4 18', 'stroke-linecap': 'round' }, svg); });
   const COL = { old: '#94a3b8', reset: '#f87171' };
