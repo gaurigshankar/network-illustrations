@@ -7,7 +7,7 @@
   "height": 1920,
   "cover": {
     "title_text": "What is an RNC?",
-    "scene_module": "sequence-diagram",
+    "scene_module": "net-map",
     "params": {
       "title": "What is an RNC?",
       "actors": [
@@ -35,27 +35,30 @@
     {
       "beat_id": "b01",
       "duration_hint_s": 5,
-      "scene_module": "sequence-diagram",
+      "scene_module": "net-map",
       "params": {
         "duration": 5,
         "title": "One RNC, many Node Bs",
-        "actors": [
-          "Node B",
-          "RNC"
-        ],
-        "messages": [
+        "reveal": {
+          "towers": 0.2,
+          "iub": 0.8,
+          "rnc": 1.2
+        },
+        "focus": [
           {
-            "t": 0.3,
-            "from": 1,
-            "to": 0,
-            "label": "Control",
-            "sub": "RNC to Node B"
+            "t": 1.6,
+            "ids": [
+              "towers",
+              "iub",
+              "rnc"
+            ]
           }
-        ]
+        ],
+        "labels": {}
       },
       "on_screen_text": "RNC controls Node Bs",
-      "visual": "arrow from RNC to Node B",
-      "animation": "arrow travels",
+      "visual": "three towers feed one RNC",
+      "animation": "links appear, dots flow",
       "caption_style": "default",
       "claim_ids": [
         "c01"
@@ -64,27 +67,29 @@
     {
       "beat_id": "b02",
       "duration_hint_s": 6,
-      "scene_module": "sequence-diagram",
+      "scene_module": "net-map",
       "params": {
         "duration": 6,
         "title": "RNC governs Node Bs",
-        "actors": [
-          "Node B",
-          "RNC"
-        ],
-        "messages": [
+        "reveal": {
+          "towers": 0,
+          "iub": 0,
+          "rnc": 0
+        },
+        "focus": [
           {
-            "t": 0.3,
-            "from": 1,
-            "to": 0,
-            "label": "Governs",
-            "sub": "the connected Node Bs"
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iub",
+              "towers"
+            ]
           }
         ]
       },
-      "on_screen_text": "Governs Node Bs",
-      "visual": "arrow from RNC to Node B",
-      "animation": "arrow travels",
+      "on_screen_text": "Governs its Node Bs",
+      "visual": "RNC lit, Node Bs and Iub lit",
+      "animation": "dots flow down Iub",
       "caption_style": "default",
       "claim_ids": [
         "c01"
@@ -93,33 +98,33 @@
     {
       "beat_id": "b03",
       "duration_hint_s": 7,
-      "scene_module": "sequence-diagram",
+      "scene_module": "net-map",
       "params": {
         "duration": 7,
         "title": "Radio resources + mobility",
-        "actors": [
-          "Node B",
-          "RNC"
-        ],
-        "messages": [
+        "reveal": {
+          "phones": 0,
+          "uu": 0,
+          "towers": 0,
+          "iub": 0,
+          "rnc": 0
+        },
+        "focus": [
           {
-            "t": 0.3,
-            "from": 0,
-            "to": 1,
-            "label": "Reports"
-          },
-          {
-            "t": 3.4,
-            "from": 1,
-            "to": 0,
-            "label": "Resource decisions",
-            "sub": "radio resource mgmt"
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers",
+              "iub",
+              "rnc"
+            ]
           }
         ]
       },
       "on_screen_text": "Radio resources, mobility",
-      "visual": "report up, decision down",
-      "animation": "arrows travel",
+      "visual": "phones to RNC chain lit",
+      "animation": "dots flow along Uu and Iub",
       "caption_style": "default",
       "claim_ids": [
         "c02"
@@ -128,34 +133,41 @@
     {
       "beat_id": "b04",
       "duration_hint_s": 8,
-      "scene_module": "sequence-diagram",
+      "scene_module": "net-map",
       "params": {
         "duration": 8,
         "title": "Iu-CS and Iu-PS",
-        "actors": [
-          "RNC",
-          "Core"
-        ],
-        "messages": [
+        "reveal": {
+          "towers": 0,
+          "iub": 0,
+          "rnc": 0,
+          "iucs": 0.3,
+          "cs": 0.3,
+          "iups": 3.6,
+          "ps": 3.6
+        },
+        "focus": [
           {
-            "t": 0.3,
-            "from": 0,
-            "to": 1,
-            "label": "Iu-CS",
-            "sub": "circuit-switched core"
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iucs",
+              "cs"
+            ]
           },
           {
-            "t": 4,
-            "from": 0,
-            "to": 1,
-            "label": "Iu-PS",
-            "sub": "packet core (SGSN)"
+            "t": 3.5,
+            "ids": [
+              "rnc",
+              "iups",
+              "ps"
+            ]
           }
         ]
       },
       "on_screen_text": "Iu-CS and Iu-PS",
-      "visual": "two arrows to two core nodes",
-      "animation": "arrows travel",
+      "visual": "RNC to CS core, then to PS core",
+      "animation": "highlight moves between cores",
       "caption_style": "default",
       "claim_ids": [
         "c03",
@@ -165,27 +177,29 @@
     {
       "beat_id": "b05",
       "duration_hint_s": 6,
-      "scene_module": "sequence-diagram",
+      "scene_module": "net-map",
       "params": {
         "duration": 6,
         "title": "NBAP over Iub",
-        "actors": [
-          "Node B",
-          "RNC"
-        ],
-        "messages": [
+        "reveal": {
+          "towers": 0,
+          "iub": 0,
+          "rnc": 0
+        },
+        "focus": [
           {
-            "t": 0.3,
-            "from": 1,
-            "to": 0,
-            "label": "NBAP",
-            "sub": "carried over Iub"
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iub",
+              "towers"
+            ]
           }
         ]
       },
       "on_screen_text": "NBAP over Iub",
-      "visual": "arrow from RNC to Node B",
-      "animation": "arrow travels",
+      "visual": "RNC, Iub and Node Bs lit",
+      "animation": "dots flow down Iub",
       "caption_style": "default",
       "claim_ids": [
         "c05"

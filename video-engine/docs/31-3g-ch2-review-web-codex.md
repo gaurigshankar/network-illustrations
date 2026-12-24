@@ -80,3 +80,6 @@ Verdict: **FIX FIRST**.```
 | "Iu-CS to the MGW" collapses MSC Server and MGW | T054 | Applied: scene says circuit-switched core / packet core (SGSN) |
 | "uses WCDMA" ignores TDD | T053 | Added to the description caveat |
 | Use primary 3GPP specs as evidence | all | Not yet possible: checker reads HTML only, 3GPP specs are PDFs. Open item: PDF support in tools/check-citations.mjs |
+
+## Visual pilot (2026-12-23)
+New scene `scenes/net-map/` (illustrated 2D: phones, towers with sector panels, RNC rack, CS and PS cores, UTRAN boundary, flowing dots, per-beat focus and dimming). T054 re-rendered with it (script unchanged, 31 checks pass, edge_margin pass). It fills y 430..1390 where the card and sequence scenes used only the top third. Cloud label font was reduced to 34 after the render; the render shows "CS core" touching the cloud edge, so the next render of net-map picks up the fix.

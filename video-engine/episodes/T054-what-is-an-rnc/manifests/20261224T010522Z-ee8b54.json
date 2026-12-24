@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "topic_id": "T054",
-  "run_id": "20261224T001940Z-f10cb6",
+  "run_id": "20261224T010522Z-ee8b54",
   "kind": "final",
-  "inputs_hash": "sha256:ae4b4f7a08c21c328c59e852acea6da9df4990cd623fa03e7276bc5df143d81c",
-  "storyboard_hash": "sha256:ae4b4f7a08c21c328c59e852acea6da9df4990cd623fa03e7276bc5df143d81c",
+  "inputs_hash": "sha256:e76f792adb24c83f580ddc75e453759cc1ed7a073cfcb565c2f78f6147065120",
+  "storyboard_hash": "sha256:e76f792adb24c83f580ddc75e453759cc1ed7a073cfcb565c2f78f6147065120",
   "words_hash": "sha256:75001b552e17cbf3cbb400bc1b0b39b07228cace53ff321c9bf0526675569519",
   "audio_hash": "sha256:1ff38113fd6c742bc28a92af062903186fa3b3f0c469d4821a51ca7f1bc6f85a",
   "tools": {
@@ -17,12 +17,12 @@
   "width": 1080,
   "height": 1920,
   "duration_s": 27.59,
-  "frame_digest": "sha256:7254ff78c26950e6f2e858d69ed5b921ee16575b8eaf633fbf14c0dea7658653",
+  "frame_digest": "sha256:cd004d26f930ceef09fb18f475d69955738e95bcb479eb3bbbe1f35085af585f",
   "output": {
     "file": "final.mp4",
-    "sha256": "sha256:42dd7cf948642c602b6a04f3adb937a3fbb1eb5a250e0c0c4a3400ca347dc69a",
-    "bytes": 767308
+    "sha256": "sha256:c9acc76bb39c83c855f6ca1bcebe17b1212821215ce419538f30dc2433b81632",
+    "bytes": 1477958
   },
-  "render_wall_s": 85.5,
-  "created_at": "2026-12-24T00:21:06Z"
+  "render_wall_s": 149.1,
+  "created_at": "2026-12-24T01:07:51Z"
 }
