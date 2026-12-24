@@ -4,16 +4,25 @@
   "slug": "iu-cs-vs-iu-ps",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:fcf46e02a5d3840620c8c0b93b6d8c0c213b3a3b6bc91196ce541c5fe65f1db1",
+      "approved_at": "2026-12-24T04:21:37Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6b644d13dc822328e549d4bc8dfebbfc649469440fa1f2eb7a660667a4afca5b",
+      "approved_at": "2026-12-24T04:21:37Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6b644d13dc822328e549d4bc8dfebbfc649469440fa1f2eb7a660667a4afca5b",
+      "approved_at": "2026-12-24T04:21:37Z",
+      "by": "author"
     }
   }
 }

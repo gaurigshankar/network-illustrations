@@ -4,16 +4,25 @@
   "slug": "utran-vs-core",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:79e3f0b24bf65d8d3a6e01c891d9fab1cb06a1a8cfa91164cedee3df8bef3389",
+      "approved_at": "2026-12-24T04:21:33Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:22477011fb46f6f19798e6b8bb0c8469a1e7bef7118117eac21193ec10598d2e",
+      "approved_at": "2026-12-24T04:21:33Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:22477011fb46f6f19798e6b8bb0c8469a1e7bef7118117eac21193ec10598d2e",
+      "approved_at": "2026-12-24T04:21:34Z",
+      "by": "author"
     }
   }
 }

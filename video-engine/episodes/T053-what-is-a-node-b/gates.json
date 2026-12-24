@@ -4,16 +4,25 @@
   "slug": "what-is-a-node-b",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7cb10393c0b3d396ef0f0be779d70c4289e07656ec1aa2b12de96f9c39b41707",
+      "approved_at": "2026-12-24T04:21:34Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:bc8ccb2bc944b2650e786b40714d33063a1a32ae5ff6765bf57080b4492f01b3",
+      "approved_at": "2026-12-24T04:21:34Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:bc8ccb2bc944b2650e786b40714d33063a1a32ae5ff6765bf57080b4492f01b3",
+      "approved_at": "2026-12-24T04:21:35Z",
+      "by": "author"
     }
   }
 }

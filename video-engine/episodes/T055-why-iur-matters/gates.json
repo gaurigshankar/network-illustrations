@@ -4,16 +4,25 @@
   "slug": "why-iur-matters",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:85d0026e9d0a1dd05b5b45a6430ac01eb02bbd2d21e0c876c8643e898bc2968a",
+      "approved_at": "2026-12-24T04:21:36Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:54f7cc6d0fc247a83aeec9f49d83dcdb190f60f4472426393ebb1ca512464585",
+      "approved_at": "2026-12-24T04:21:36Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:54f7cc6d0fc247a83aeec9f49d83dcdb190f60f4472426393ebb1ca512464585",
+      "approved_at": "2026-12-24T04:21:36Z",
+      "by": "author"
     }
   }
 }
