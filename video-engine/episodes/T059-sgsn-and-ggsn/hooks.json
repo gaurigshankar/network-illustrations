@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T059",
-  "inputs_hash": "sha256:57337c06b79cc6005a0a596d0b192193ddd5f11aefd6a929299d78eabf25c174",
+  "inputs_hash": "sha256:49652eaa631f9c89c92ab364c97c2780cf3759cd23e926a387a83d57ba6d1e8b",
   "candidates": [
     {
       "id": "h1",
@@ -58,7 +58,7 @@
     },
     {
       "id": "h4",
-      "text": "For an active session, the GGSN passes user data to the serving SGSN.",
+      "text": "With an activated PDP context, the GGSN passes user data to the serving SGSN.",
       "framework": "Consequence first",
       "payoff_beat": "b04",
       "supporting_claim_ids": [

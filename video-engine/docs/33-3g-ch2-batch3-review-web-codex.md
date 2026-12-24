@@ -19,3 +19,11 @@ First-pass verdicts: T058 FIX FIRST, T059 FIX FIRST, T060 FIX FIRST (one blocker
 | T060 | AuC key | none | Accurate |
 
 Re-run: all three rebuilt, 31 checks pass, edge margin clear. Not yet re-reviewed by Codex after the fixes, and not reviewed by a human telecom engineer.
+
+## Re-reviews (same day)
+
+Pass 2 (still FIX FIRST on all three): T058 Gateway MSC "way out" misstates its incoming-call role (GMSC removed from the video, replaced by an Iu-CS beat); T059 "active session" is not the 3GPP condition (now "activated PDP context", TS 23.060 clause 9.6); T060 "last known location" belongs to the VLR (HLR now described only as holding administrative subscriber information; IMEI beat added).
+
+Pass 3: T058 PUBLISH, T060 PUBLISH, T059 FIX FIRST: the normal path via the SGSN is not universal because of the optional Direct Tunnel (TS 23.060 clause 15.6). Applied: narration says "Normally", on-screen "normally: activated PDP context", description lists Direct Tunnel as not covered. T059 was not sent for a fourth pass.
+
+Final state: T058, T059, T060 rebuilt, 31 checks pass each. Codex's 3GPP quotes are not machine-verified. No human telecom review yet. No gates approved.

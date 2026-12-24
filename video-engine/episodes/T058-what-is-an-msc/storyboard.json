@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:fa170d357d3c9186d071c0d6b3b8dde7ef856c25d36690e4c1e2ddc029742a37",
+  "inputs_hash": "sha256:829c5422b56cf5da62c915deecfe04430d3cb3c23db2fef245e9018eed7f0bfc",
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -118,22 +118,24 @@
       "scene_module": "net-map",
       "params": {
         "duration": 7,
-        "title": "Gateway MSC",
+        "title": "Iu-CS to the MSC",
         "labels": {
-          "cs": "GMSC"
+          "cs": "MSC"
         },
         "focus": [
           {
             "t": 0,
             "ids": [
+              "rnc",
+              "iucs",
               "cs"
             ]
           }
         ]
       },
-      "on_screen_text": "Gateway MSC: external interface",
-      "visual": "CS cloud relabelled GMSC",
-      "animation": "cloud glows",
+      "on_screen_text": "RNC to the CS core over Iu-CS",
+      "visual": "RNC to the CS cloud",
+      "animation": "dots flow down Iu-CS",
       "caption_style": "default",
       "claim_ids": [
         "c02"
@@ -145,7 +147,7 @@
       "scene_module": "state-timeline",
       "params": {
         "duration": 6,
-        "title": "MSC and GMSC",
+        "title": "The MSC in short",
         "states": [
           {
             "t": 0.5,
@@ -154,18 +156,18 @@
           },
           {
             "t": 3,
-            "label": "GMSC",
-            "detail": "interface to external networks"
+            "label": "Mobility, hand-over",
+            "detail": "during the call"
           }
         ]
       },
-      "on_screen_text": "MSC and GMSC recap",
+      "on_screen_text": "MSC recap",
       "visual": "two items in turn",
       "animation": "progress bar fills",
       "caption_style": "default",
       "claim_ids": [
         "c01",
-        "c02"
+        "c03"
       ]
     }
   ]

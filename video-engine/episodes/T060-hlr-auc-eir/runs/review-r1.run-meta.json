@@ -11,7 +11,7 @@
     "hook_retention_payoff",
     "originality_accessibility"
   ],
-  "inputs_hash": "sha256:5ede56e76e6e3ed1a46fd91cf479cc17f97d39d7aef364cebdbb616ab4d153a6",
+  "inputs_hash": "sha256:847e4c72d166841819b8c157cd2e9aa3615117ef6ad6c7740f3263e9c78409f8",
   "started_at": "2026-12-07T04:00:00Z",
   "duration_s": 0,
   "session_usage_note": "all four lenses ran in the SAME context as the storyboard author, not as fresh independent passes"

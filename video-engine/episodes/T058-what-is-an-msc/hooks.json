@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:5592d7e7cb628d7ae2d279c3594ae1ca331a996d77dcecd2e1d4ad7666e4590f",
+  "inputs_hash": "sha256:2480050be53f3c2c96e2d1196ece2128aa1aa44ede7ebba43fc9c1d7fea07f0c",
   "candidates": [
     {
       "id": "h1",
@@ -57,7 +57,7 @@
     },
     {
       "id": "h4",
-      "text": "Calls leave the 3G core through the Gateway MSC.",
+      "text": "A 3G call reaches the MSC over Iu-CS.",
       "framework": "Consequence first",
       "payoff_beat": "b04",
       "supporting_claim_ids": [

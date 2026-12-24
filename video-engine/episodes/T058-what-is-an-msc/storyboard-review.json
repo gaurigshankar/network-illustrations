@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:b91ce32e81a5e7e7dd5ded802607ba8971969d563b3c04c157a50354e77a186f",
+  "inputs_hash": "sha256:cf86e1ed1c879dce2a9ccc2b710125d83c21fbeb6b433d58f5323822a4a94f58",
   "round": 1,
   "mechanical": [
     {
@@ -24,8 +24,8 @@
           "id": "f0",
           "severity": "minor",
           "beat_id": "b04",
-          "issue": "The cloud is relabelled GMSC for one beat; the gateway MSC is a separate node, not the same box as the MSC.",
-          "fix": "Narration says the Gateway MSC was the interface to external networks and does not claim it sits inside the MSC. Accepted as a simplification.",
+          "issue": "The Gateway MSC was removed after the re-review: calling it the way out misstates its incoming-call routing role.",
+          "fix": "Beats now cover the MSC, mobility and hand-over, and Iu-CS only; GMSC is not covered.",
           "status": "fixed"
         }
       ]

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T060",
-  "inputs_hash": "sha256:5ede56e76e6e3ed1a46fd91cf479cc17f97d39d7aef364cebdbb616ab4d153a6",
+  "inputs_hash": "sha256:847e4c72d166841819b8c157cd2e9aa3615117ef6ad6c7740f3263e9c78409f8",
   "checks": [
     {
       "name": "npm run check (27 checks)",
@@ -15,12 +15,12 @@
     {
       "name": "loudness",
       "result": "pass",
-      "detail": "-14.6 LUFS integrated (target -14)"
+      "detail": "-14.7 LUFS integrated (target -14)"
     },
     {
       "name": "format",
       "result": "pass",
-      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:34.83"
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:33.21"
     },
     {
       "name": "safe_zones",

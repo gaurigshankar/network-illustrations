@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:b91ce32e81a5e7e7dd5ded802607ba8971969d563b3c04c157a50354e77a186f",
+  "inputs_hash": "sha256:cf86e1ed1c879dce2a9ccc2b710125d83c21fbeb6b433d58f5323822a4a94f58",
   "titles": [
     "What is an MSC in 3G?",
     "The 3G voice call manager",
-    "MSC and GMSC in the 3G core"
+    "The MSC in the 3G core"
   ],
   "descriptions": {
-    "youtube": "In the classic 3G UMTS core network, the mobile switching centre (MSC) managed the circuit switched calls under way. It also handles mobility and hand-over during a call. The Gateway MSC (GMSC) was effectively the interface to the external networks.\n\nSimplified: describes the classic circuit-switched core; the Release 4 split into an MSC Server (call control) and a media gateway, and the charging role, are not covered. Narration is synthetic (text-to-speech).\n\nSources: Electronics Notes, 3G UMTS network architecture; Wikipedia, Mobile switching center.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "youtube": "In the classic 3G UMTS core network, the mobile switching centre (MSC) managed the circuit switched calls under way. It also handles mobility and hand-over during a call.\n\nSimplified: describes the classic circuit-switched core; the Release 4 split into an MSC Server (call control) and a media gateway, the charging role and the Gateway MSC are not covered. Narration is synthetic (text-to-speech).\n\nSources: Electronics Notes, 3G UMTS network architecture; Wikipedia, Mobile switching center.\n\nHop by Bit: networking and telecom, one hop at a time.",
     "instagram": "What is an MSC in 3G? Narration is synthetic.",
     "tiktok": "The 3G voice call manager. Narration is synthetic."
   },
@@ -29,7 +29,7 @@
     "T052",
     "T056"
   ],
-  "cover_file": "renders/T058-what-is-an-msc/20261224T061335Z-e13230/cover.png",
+  "cover_file": "renders/T058-what-is-an-msc/20261224T200628Z-8224e9/cover.png",
   "disclosures": {
     "synthetic_voice": true,
     "altered_content_label": true

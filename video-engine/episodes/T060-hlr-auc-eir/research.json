@@ -5,7 +5,7 @@
   "claims": [
     {
       "id": "c01",
-      "text": "The HLR database contained the administrative information about each subscriber along with their last known location (3GPP: the VLR holds the current location detail).",
+      "text": "The HLR database contained the administrative information about each subscriber.",
       "kind": "fact",
       "source": {
         "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
@@ -13,7 +13,7 @@
         "type": "other",
         "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
         "locator": "Shared elements",
-        "excerpt": "This database contained all the administrative information about each subscriber along with their last known location",
+        "excerpt": "This database contained all the administrative information about each subscriber",
         "retrieved": "2026-12-07",
         "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
       },

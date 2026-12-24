@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T059",
-  "inputs_hash": "sha256:51f84a5ed74dc4611d570b7fb16075102dc4995618befc5d2bb1cc0d437aadf9",
+  "inputs_hash": "sha256:5f47b5c8b5d236045465e26fbc50a25cae53060df4fd8ac80017c2e985d00f47",
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -132,7 +132,7 @@
             "from": 0,
             "to": 1,
             "label": "user data",
-            "sub": "active session: to the SGSN"
+            "sub": "normally: activated PDP context"
           }
         ]
       },

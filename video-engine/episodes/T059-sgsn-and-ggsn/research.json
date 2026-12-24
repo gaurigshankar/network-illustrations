@@ -56,7 +56,7 @@
     },
     {
       "id": "c04",
-      "text": "When the GGSN received data addressed to a specific user whose session was active, it forwarded the data to the SGSN serving that UE (the source says it checked the user was active; the 3GPP condition is an active PDP context).",
+      "text": "When the GGSN received data addressed to a specific user it checked if the user was active and then forwarded the data to the SGSN serving that UE (3GPP basis: an activated PDP context, TS 23.060 clause 9.6).",
       "kind": "fact",
       "source": {
         "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",

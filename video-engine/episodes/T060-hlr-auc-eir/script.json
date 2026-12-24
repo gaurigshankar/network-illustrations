@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "topic_id": "T060",
-  "inputs_hash": "sha256:e0b5e61f59a958fe452cdae564bdcd458753801a504214edd057564ad6023bd7",
-  "learning_outcome": "Say the HLR holds subscriber information and last known location, the AuC holds the secret key also in the USIM, and the EIR decides whether equipment is allowed on.",
+  "inputs_hash": "sha256:23592bf5a76e3ca2bda03509c2b6fee1ac219122874a4fe677b2893a8ff007ba",
+  "learning_outcome": "Say the HLR holds administrative subscriber information, the AuC holds the secret key also in the USIM, and the EIR decides whether equipment is allowed on.",
   "approx_duration_s": 30,
   "beats": [
     {
@@ -18,7 +18,7 @@
     {
       "id": "b02",
       "role": "explanation",
-      "narration": "The HLR held the administrative information about each subscriber, and a last known location.",
+      "narration": "The HLR held the administrative information about each subscriber.",
       "claim_ids": [
         "c01"
       ]
