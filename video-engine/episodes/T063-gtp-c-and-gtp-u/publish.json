@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T063",
+  "inputs_hash": "sha256:2e739ebeec10a60b0b61c6196baeb188f6aaf3450b92a3cb1fd7c0abfadf57a0",
+  "titles": [
+    "GTP-C vs GTP-U in 3G",
+    "What GTP does in the packet core",
+    "GTP-U: user data in tunnels"
+  ],
+  "descriptions": {
+    "youtube": "GPRS Tunnelling Protocol (GTP) in the packet core has a control part and a user-data part. GTP-C is used for control, including setup and deletion of PDP contexts. GTP-U transfers user data in separated tunnels for each PDP context. The SGSN and GGSN that use it were first developed for GPRS and carried over into the UMTS architecture.\n\nSimplified: the 3G packet core builds on the GPRS core network, and the source pages describe GPRS; 3GPP details (QoS, Direct Tunnel, network-requested activation) are not covered. Which interfaces carry GTP is not covered; in UMTS the GTP-U tunnel also has an RNC-to-SGSN leg over Iu-PS tied to the RAB, and GTP-prime for charging is separate.\n\nSources: Wikipedia, GPRS core network; Electronics Notes, 3G UMTS network architecture. Narration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "GTP-C vs GTP-U in 3G. Narration is synthetic.",
+    "tiktok": "What GTP does in the packet core. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#GTP",
+    "#GPRS",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (GPRS core network) and Electronics Notes. Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Core engineers: which GTP-C message do you see most when troubleshooting?",
+  "references": [
+    "Wikipedia, GPRS core network. https://en.wikipedia.org/wiki/GPRS_core_network",
+    "Wikipedia, Access Point Name. https://en.wikipedia.org/wiki/Access_Point_Name",
+    "Electronics Notes, 3G UMTS network architecture. https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php"
+  ],
+  "related_topic_ids": [
+    "T059",
+    "T061"
+  ],
+  "cover_file": "renders/T063-gtp-c-and-gtp-u/20261225T174129Z-23ec39/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "inputs_hash": "sha256:cd6ac2b95bf5188d836af2ee365013f6db73aef885af0156a9cee2e237afcc59",
+  "titles": [
+    "What is an APN in 3G?",
+    "APN: how a phone names its data network",
+    "APN resolution: finding the GGSN"
+  ],
+  "descriptions": {
+    "youtube": "The Access Point Name (APN) identifies the packet data network that a mobile data user wants to communicate with, and may also define the type of service, for example a WAP server or MMS. When a phone sets up a PDP context the access point is selected and the APN is determined; the APN is then used in a DNS query, called APN resolution, which finally gives the IP address of the GGSN that should serve the access point.\n\nSimplified: a secondary PDP context reuses the APN of the first; the phone may provide an APN, or the network may use a subscribed or SGSN-selected one; DNS is one allowed way to resolve the GGSN address. The 3G packet core builds on the GPRS core network, and the source pages describe GPRS; 3GPP details (QoS, Direct Tunnel, network-requested activation) are not covered.\n\nSources: Wikipedia, GPRS core network; Electronics Notes, 3G UMTS network architecture. Narration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "What is an APN in 3G?. Narration is synthetic.",
+    "tiktok": "APN: how a phone names its data network. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#APN",
+    "#GGSN",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (GPRS core network) and Electronics Notes. Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Which APN names did your operator use for internet and for MMS?",
+  "references": [
+    "Wikipedia, GPRS core network. https://en.wikipedia.org/wiki/GPRS_core_network",
+    "Wikipedia, Access Point Name. https://en.wikipedia.org/wiki/Access_Point_Name",
+    "Electronics Notes, 3G UMTS network architecture. https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php"
+  ],
+  "related_topic_ids": [
+    "T059",
+    "T061"
+  ],
+  "cover_file": "renders/T062-what-is-an-apn/20261225T174928Z-2e9642/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

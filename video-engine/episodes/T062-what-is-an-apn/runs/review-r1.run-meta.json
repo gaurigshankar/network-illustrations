@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "stage": "review",
+  "prompt_version": "review-kit@1",
+  "model": "claude-sonnet-5-5",
+  "framework": "Open loop",
+  "lenses_used": [
+    "accuracy",
+    "pedagogy_cold_viewer",
+    "hook_retention_payoff",
+    "originality_accessibility"
+  ],
+  "inputs_hash": "sha256:cd6ac2b95bf5188d836af2ee365013f6db73aef885af0156a9cee2e237afcc59",
+  "started_at": "2026-12-07T04:00:00Z",
+  "duration_s": 0,
+  "session_usage_note": "all four lenses ran in the SAME context as the storyboard author, not as fresh independent passes"
+}

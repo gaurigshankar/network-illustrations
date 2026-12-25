@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "inputs_hash": "sha256:78dc06a85ce818b629217fb67f50b9ead314878f7b4ef07b687903e3e36b99ce",
+  "learning_outcome": "Say the APN names the packet data network (and may define the service), is selected when the PDP context is set up, and is resolved by DNS to the GGSN address.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A phone can name the data network it wants: with an APN.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "The APN identifies the packet data network the mobile data user wants to communicate with.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "It can also point to a type of service, for example a WAP server or MMS.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "When the first PDP context of a data session is set up, an APN is determined.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "The APN can then be resolved with a DNS query, which gives the IP address of the GGSN that should serve the access point.",
+      "claim_ids": [
+        "c04"
+      ]
+    }
+  ]
+}

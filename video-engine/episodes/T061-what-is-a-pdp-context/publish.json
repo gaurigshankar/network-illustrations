@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "inputs_hash": "sha256:199fc1e164e7e3870422203c770be72de0fb1a536bbd83498923984c5cfe6549",
+  "titles": [
+    "What is a PDP context in 3G?",
+    "PDP context: session state in the 3G core",
+    "Attach, then activate a PDP context"
+  ],
+  "descriptions": {
+    "youtube": "In the GPRS-based packet core that 3G uses, a mobile must first attach and then activate a PDP context. Activation allocates a PDP context data structure in the SGSN the phone is visiting and the GGSN serving its access point. The PDP context holds the subscriber's session information while the session is active.\n\nSimplified: the phone also holds PDP context state (3GPP TS 23.060: activated in the MS, SGSN and GGSN), and the network can start activation itself; neither is covered. The 3G packet core builds on the GPRS core network, and the source pages describe GPRS; 3GPP details (QoS, Direct Tunnel, network-requested activation) are not covered.\n\nSources: Wikipedia, GPRS core network; Electronics Notes, 3G UMTS network architecture. Narration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "What is a PDP context in 3G?. Narration is synthetic.",
+    "tiktok": "PDP context: session state in the 3G core. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#PDPcontext",
+    "#GPRS",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (GPRS core network) and Electronics Notes. Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Packet core engineers: how many PDP contexts did a typical phone hold at once on your network?",
+  "references": [
+    "Wikipedia, GPRS core network. https://en.wikipedia.org/wiki/GPRS_core_network",
+    "Wikipedia, Access Point Name. https://en.wikipedia.org/wiki/Access_Point_Name",
+    "Electronics Notes, 3G UMTS network architecture. https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php"
+  ],
+  "related_topic_ids": [
+    "T059",
+    "T062"
+  ],
+  "cover_file": "renders/T061-what-is-a-pdp-context/20261225T174733Z-d88e9a/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

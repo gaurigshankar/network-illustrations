@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T063",
+  "inputs_hash": "sha256:02ee7f98a9e324b48a773d04c25f708fb8dad507e5fee567aa564d69befa618d",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "GTP is two protocols in one name: GTP-C and GTP-U.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b01",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In the core nodes, each PDP context gets its own user-data tunnel.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "GTP-C vs GTP-U: what is the difference?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Control and user data take different GTP paths in the packet core.",
+      "framework": "Consequence first",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "GTP splits control from user data.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b01",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G chapter 2 series (3G-02-18). Claims are two literal Wikipedia GPRS core network lines. The video does not say which interfaces carry GTP (Gn, Gp, Iu-PS) because the source excerpts do not; the topic-list title mentions Gn/Gp and that is left for a later, better-sourced Short. Needs web-enabled review and a human telecom check."
+}

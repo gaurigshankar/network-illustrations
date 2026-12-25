@@ -1758,6 +1758,90 @@
     "complexity": 2,
     "monetization": 3
    }
+  },
+  {
+   "id": "T061",
+   "bucket": "explore",
+   "title": "What is a PDP context?",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Before a 3G phone sends data, it needs a PDP context. What is that?",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Wikipedia GPRS core network, Access Point Name; Electronics Notes UMTS architecture",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T062",
+   "bucket": "explore",
+   "title": "What is an APN? How the phone names its data network",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "How does a 3G network find the right GGSN?",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Wikipedia GPRS core network, Access Point Name; Electronics Notes UMTS architecture",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T063",
+   "bucket": "explore",
+   "title": "GTP-C vs GTP-U: control and user data",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "S",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "GTP is two protocols in one name.",
+   "source_leads": "3G (WCDMA) series, data/series/3g-wcdma.json; Wikipedia GPRS core network, Access Point Name; Electronics Notes UMTS architecture",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
   }
  ]
 }

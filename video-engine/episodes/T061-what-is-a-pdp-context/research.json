@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "inputs_hash": "sha256:2399a5055ec1a0e970449e4356a453b1bcfeb26ac564faf4cdea17b56b9f9e22",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The PDP context is a data structure present on both the SGSN and the GGSN which contains the subscriber's session information when the subscriber has an active session.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/GPRS_core_network",
+        "title": "Wikipedia: GPRS core network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "PDP context",
+        "excerpt": "which contains the subscriber's session information when the subscriber has an active session",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:5f454052cd52e005fc05aa4ae19651e8fc3e8d2c3b98bfdbff73599b56b35106"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "When a mobile wants to use GPRS, it must first attach and then activate a PDP context (the usual phone-initiated path; the network can also request activation).",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/GPRS_core_network",
+        "title": "Wikipedia: GPRS core network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "PDP context",
+        "excerpt": "it must first attach and then",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:5f454052cd52e005fc05aa4ae19651e8fc3e8d2c3b98bfdbff73599b56b35106"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "Activating a PDP context allocates a PDP context data structure in the SGSN the subscriber is currently visiting and the GGSN serving the subscriber's access point.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/GPRS_core_network",
+        "title": "Wikipedia: GPRS core network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "PDP context",
+        "excerpt": "This allocates a PDP context data structure in the SGSN that the subscriber is currently visiting and the GGSN serving the subscriber's access point",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:5f454052cd52e005fc05aa4ae19651e8fc3e8d2c3b98bfdbff73599b56b35106"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "The SGSN and GGSN were first developed for GPRS and their use was carried over into the UMTS network architecture.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Packet switched elements",
+        "excerpt": "its use has been carried over into the UMTS network architecture",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A PDP context is a radio connection."
+  ],
+  "surprising_facts": [
+    "The PDP context lives in two nodes at once: the SGSN and the GGSN."
+  ],
+  "visual_opportunities": [
+    "net-map: PS core lit; state-timeline attach then activate"
+  ]
+}

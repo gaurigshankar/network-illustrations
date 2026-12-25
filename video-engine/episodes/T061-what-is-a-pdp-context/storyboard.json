@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "inputs_hash": "sha256:9b4b07f01fa9f0570c4aba241bf203214b91a23fd37c1ac96db5ee348ecaf816",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "What is a PDP context?",
+    "scene_module": "net-map",
+    "params": {
+      "title": "What is a PDP context?",
+      "reveal": {
+        "utran": 9
+      },
+      "labels": {
+        "ps": "PDP context"
+      },
+      "focus": [
+        {
+          "t": 0,
+          "ids": [
+            "ps"
+          ]
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "What is a PDP context?",
+        "labels": {
+          "ps": "SGSN+GGSN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iups",
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "The packet core",
+      "visual": "PS cloud lit",
+      "animation": "dots flow down Iu-PS",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Attach, then activate",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "Attach",
+            "detail": "the phone joins GPRS"
+          },
+          {
+            "t": 3,
+            "label": "Activate PDP context",
+            "detail": "then data can flow"
+          }
+        ]
+      },
+      "on_screen_text": "Attach, then activate",
+      "visual": "two steps in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 8,
+        "title": "In the SGSN and GGSN",
+        "labels": {
+          "ps": "SGSN+GGSN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "State in the SGSN and GGSN",
+      "visual": "PS cloud lit",
+      "animation": "cloud glows",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Session information",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "PDP context",
+            "detail": "a data structure"
+          },
+          {
+            "t": 3,
+            "label": "Session information",
+            "detail": "while the session is active"
+          }
+        ]
+      },
+      "on_screen_text": "Holds the session information",
+      "visual": "two items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "State in the core",
+        "labels": {
+          "ps": "SGSN+GGSN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iups",
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Held in the core nodes and more",
+      "visual": "PS cloud lit",
+      "animation": "dots flow down Iu-PS",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    }
+  ]
+}

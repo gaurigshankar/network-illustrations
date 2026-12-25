@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "inputs_hash": "sha256:56909229077da647d2544f8f19d908576ad20f5138c575d9cbc4aa3d4f9bf5d1",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "How does a 3G network find the right GGSN? Through the APN.",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The APN name is looked up in DNS to find your GGSN.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What is an APN, and what does it name?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Wrong APN, wrong network: it picks where your data goes.",
+      "framework": "Consequence first",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "An APN is not only a setting: the network uses it.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G chapter 2 series (3G-02-13). Claims are literal Wikipedia APN and GPRS core network sentences. The wording \"wrong APN, wrong network\" is an inference and is not used in narration; narration stays within the excerpts. Needs web-enabled review and a human telecom check."
+}

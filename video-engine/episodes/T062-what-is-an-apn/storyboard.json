@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "inputs_hash": "sha256:3c09d968bd8372c793feea6e8b24225f6777a2069325890427aa044599973732",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "What is an APN?",
+    "scene_module": "state-timeline",
+    "params": {
+      "title": "What is an APN?",
+      "states": [
+        {
+          "t": 0.3,
+          "label": "APN",
+          "detail": "names the data network"
+        },
+        {
+          "t": 1.3,
+          "label": "Service type",
+          "detail": "for example WAP or MMS"
+        },
+        {
+          "t": 2.3,
+          "label": "GGSN",
+          "detail": "found by DNS lookup"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "Which data network?",
+        "labels": {
+          "ps": "APN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "The APN",
+      "visual": "PS cloud labelled APN",
+      "animation": "cloud glows",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "The APN names a network",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "APN",
+            "detail": "identifies the packet data network"
+          },
+          {
+            "t": 3,
+            "label": "Packet data network",
+            "detail": "what the user wants to reach"
+          }
+        ]
+      },
+      "on_screen_text": "Names the data network",
+      "visual": "two items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "It may name a service",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "Service type",
+            "detail": "defined by the APN"
+          },
+          {
+            "t": 2.5,
+            "label": "WAP server",
+            "detail": "for example"
+          },
+          {
+            "t": 4.5,
+            "label": "MMS",
+            "detail": "for example"
+          }
+        ]
+      },
+      "on_screen_text": "WAP, MMS",
+      "visual": "three items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "Chosen at PDP setup",
+        "labels": {
+          "ps": "APN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iups",
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "APN set at first PDP context",
+      "visual": "RNC to the PS cloud",
+      "animation": "dots flow down Iu-PS",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 9,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 9,
+        "title": "APN resolution",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "APN",
+            "detail": "can be resolved by DNS"
+          },
+          {
+            "t": 3.5,
+            "label": "GGSN address",
+            "detail": "the GGSN that should serve"
+          }
+        ]
+      },
+      "on_screen_text": "DNS can give the GGSN address",
+      "visual": "two items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    }
+  ]
+}

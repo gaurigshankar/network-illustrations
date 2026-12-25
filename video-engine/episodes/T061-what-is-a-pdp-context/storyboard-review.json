@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "inputs_hash": "sha256:199fc1e164e7e3870422203c770be72de0fb1a536bbd83498923984c5cfe6549",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "4/4 excerpts verified"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The PS cloud is labelled SGSN+GGSN as one box; they are separate nodes.",
+          "fix": "Narration names them as separate nodes; the cloud label is a simplification.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Acronyms are expanded only in the description, not on screen.",
+          "fix": "Accept for a 30 s short; defined in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The payoff is a rule of thumb, not a measured result.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Illustrative scene only; no real measurements.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

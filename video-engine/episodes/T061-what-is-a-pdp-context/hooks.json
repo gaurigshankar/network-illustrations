@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "inputs_hash": "sha256:ba4cadd1b68966879520840d222023f6bea50a5fe11a3e7a32b8a8b55a7329d8",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Before a 3G phone sends data, it needs a PDP context.",
+      "framework": "Open loop",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "A PDP context is held in the SGSN and the GGSN.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What is a PDP context?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b01",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "No PDP context, no data session.",
+      "framework": "Consequence first",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A PDP context is not a radio link: it is session state in the packet core.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G chapter 2 series (3G-02-12). Claims are literal Wikipedia GPRS core network sentences plus the Electronics Notes statement that the SGSN and GGSN carried over into UMTS. Narration is hedged to the GPRS-based packet core and does not describe QoS, network-requested activation or Direct Tunnel. Needs web-enabled review and a human telecom check."
+}

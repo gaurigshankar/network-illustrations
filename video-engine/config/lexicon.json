@@ -91,5 +91,12 @@
  "USIM": "you sim",
  "GPRS": "G P R S",
  "GSM": "G S M",
- "IMEI": "I M E I"
+ "IMEI": "I M E I",
+ "APN": "A P N",
+ "GTP": "G T P",
+ "GTP-C": "G T P C",
+ "GTP-U": "G T P U",
+ "WAP": "wap",
+ "MMS": "M M S",
+ "IMSI": "I M S I"
 }

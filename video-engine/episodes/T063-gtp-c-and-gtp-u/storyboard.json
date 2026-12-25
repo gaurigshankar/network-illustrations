@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "topic_id": "T063",
+  "inputs_hash": "sha256:d3bb7aa2b74e765ed6162215ec9122015213dbd12f3c51b562789fe136e9e855",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "GTP-C vs GTP-U",
+    "scene_module": "state-timeline",
+    "params": {
+      "title": "GTP-C vs GTP-U",
+      "states": [
+        {
+          "t": 0.3,
+          "label": "GTP-C",
+          "detail": "control"
+        },
+        {
+          "t": 1.5,
+          "label": "GTP-U",
+          "detail": "user data"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "GTP-C and GTP-U",
+        "states": [
+          {
+            "t": 0.8,
+            "label": "GTP-C",
+            "detail": "control"
+          },
+          {
+            "t": 3,
+            "label": "GTP-U",
+            "detail": "user data"
+          }
+        ]
+      },
+      "on_screen_text": "Control and user data",
+      "visual": "two items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "GTP-C: control",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "GTP-C",
+            "detail": "for control"
+          },
+          {
+            "t": 2.8,
+            "label": "PDP contexts",
+            "detail": "setup and deletion"
+          }
+        ]
+      },
+      "on_screen_text": "Setup and deletion of contexts",
+      "visual": "two items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "GTP-U: user data",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "GTP-U",
+            "detail": "transfers user data"
+          },
+          {
+            "t": 2.8,
+            "label": "Separate tunnels",
+            "detail": "for each PDP context"
+          }
+        ]
+      },
+      "on_screen_text": "User data in separate tunnels",
+      "visual": "two items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "The packet core",
+        "labels": {
+          "ps": "SGSN, GGSN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "SGSN and GGSN: GPRS to UMTS",
+      "visual": "PS cloud lit",
+      "animation": "cloud glows",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Control vs data",
+        "states": [
+          {
+            "t": 0.5,
+            "label": "GTP-C",
+            "detail": "controls the contexts"
+          },
+          {
+            "t": 3,
+            "label": "GTP-U",
+            "detail": "carries the data"
+          }
+        ]
+      },
+      "on_screen_text": "GTP-C controls, GTP-U carries",
+      "visual": "two items in turn",
+      "animation": "progress bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}
