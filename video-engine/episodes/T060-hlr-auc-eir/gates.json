@@ -4,16 +4,25 @@
   "slug": "hlr-auc-eir",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b9ecf200c4045ca34ad6f32a71ffc159b669e3daf880e1420bc6d1f21eff2902",
+      "approved_at": "2026-12-25T17:13:25Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:847e4c72d166841819b8c157cd2e9aa3615117ef6ad6c7740f3263e9c78409f8",
+      "approved_at": "2026-12-25T17:13:25Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:847e4c72d166841819b8c157cd2e9aa3615117ef6ad6c7740f3263e9c78409f8",
+      "approved_at": "2026-12-25T17:13:25Z",
+      "by": "author"
     }
   }
 }
