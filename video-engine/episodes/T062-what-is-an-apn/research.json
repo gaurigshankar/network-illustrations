@@ -1,84 +1,207 @@
 {
   "schema_version": 1,
   "topic_id": "T062",
-  "inputs_hash": "sha256:d927d03f2d5597fd29784c5ff79ad51992df0ab62d9145b3871bd19c464c2fdf",
+  "inputs_hash": "sha256:0df5429ceb123ec0d70e56dd2a33c24a9299af7fa4b105b878fe1bf938bdcf83",
   "claims": [
     {
       "id": "c01",
-      "text": "The APN identifies the packet data network (PDN) that a mobile data user wants to communicate with.",
+      "text": "The phone (MS) sends an Activate PDP Context Request to the SGSN carrying an Access Point Name: a logical name for the packet data network and/or service the subscriber wants to connect to.",
       "kind": "fact",
       "source": {
-        "url": "https://en.wikipedia.org/wiki/Access_Point_Name",
-        "title": "Wikipedia: Access Point Name",
-        "type": "other",
-        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
-        "locator": "Introduction",
-        "excerpt": "a mobile data user wants to communicate with",
-        "retrieved": "2026-12-07",
-        "content_hash": "sha256:81d8cedff44f5782cc181cddab6bde0859367b390dd257f27ece24e70b5c2fb9"
+        "title": "3GPP TS 23.060, GPRS Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+        "locator": "Clause 9.2.2.1, step 1, PDF p.232",
+        "excerpt": "access point name is a logical name referring to the packet data network and/or to a service that the subscriber wishes to connect to.",
+        "version": "V18.0.0 (2024-04)",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:460ceb9a913b160795394a206c0673a2e9dfe1f2648920a210c9bee0862d8997"
       },
+      "cross_checks": [
+        {
+          "title": "IR.33 GPRS Roaming Guidelines",
+          "publication": "GSM Association PRD IR.33",
+          "type": "other",
+          "url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.33-v8.01.pdf",
+          "locator": "APN, General, PDF p.7",
+          "excerpt": "contains the user and network's desired ip access preference and is used to create the logical connection between ue and external pdn.",
+          "version": "v8.x (file IR.33-v8.01)",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        }
+      ],
       "verification": "excerpt_checked",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "c02",
-      "text": "An Access Point Name may also be used to define the type of service provided by the packet data network, for example a WAP server or MMS.",
+      "text": "An APN has two parts: a mandatory Network Identifier (which external network, and optionally a requested service) and an optional Operator Identifier (which PLMN backbone holds the gateway).",
       "kind": "fact",
       "source": {
-        "url": "https://en.wikipedia.org/wiki/Access_Point_Name",
-        "title": "Wikipedia: Access Point Name",
-        "type": "other",
-        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
-        "locator": "Introduction",
-        "excerpt": "may also be used to define the type of service",
-        "retrieved": "2026-12-07",
-        "content_hash": "sha256:81d8cedff44f5782cc181cddab6bde0859367b390dd257f27ece24e70b5c2fb9"
+        "title": "3GPP TS 23.003, Numbering, addressing and identification",
+        "publication": "ETSI TS 123 003",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123003/18.08.00_60/ts_123003v180800p.pdf",
+        "locator": "Clause 9.1, PDF p.46",
+        "excerpt": "the apn network identifier; this defines to which external network the ggsn/pgw is connected and optionally a requested service by the ms. this part of the apn is mandatory. - the apn operator identifier; this defines in which plmn gprs/eps backbone",
+        "version": "V18.8.0 (2026-08)",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:099e646156ca16be766c83bcfffb70e814c695bdf556997698efdf4cd435a022"
       },
       "verification": "excerpt_checked",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "c03",
-      "text": "When a GPRS mobile phone sets up a PDP context, the access point is selected and an APN is determined.",
+      "text": "The SGSN validates the request by checking what the phone sent (the APN is optional in this check) against the subscriber's PDP context subscription records.",
       "kind": "fact",
       "source": {
-        "url": "https://en.wikipedia.org/wiki/GPRS_core_network",
-        "title": "Wikipedia: GPRS core network",
-        "type": "other",
-        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
-        "locator": "Access point",
-        "excerpt": "the access point is selected",
-        "retrieved": "2026-12-07",
-        "content_hash": "sha256:5f454052cd52e005fc05aa4ae19651e8fc3e8d2c3b98bfdbff73599b56b35106"
+        "title": "3GPP TS 23.060, GPRS Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+        "locator": "Clause 9.2.2.1, step 4, PDF p.232",
+        "excerpt": "the sgsn validates the activate pdp context request using pdp type (optional), pdp address (optional), and access point name (optional) provided by the ms and the pdp context subscription records.",
+        "version": "V18.0.0 (2024-04)",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:460ceb9a913b160795394a206c0673a2e9dfe1f2648920a210c9bee0862d8997"
       },
       "verification": "excerpt_checked",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "c04",
-      "text": "The APN can be used in a DNS query; this process, called APN resolution, finally gives the IP address of the GGSN which should serve the access point.",
+      "text": "The subscription record in the HLR holds the APN. A wildcard may be stored instead, which lets the user select an APN that is not stored in the HLR.",
       "kind": "fact",
       "source": {
-        "url": "https://en.wikipedia.org/wiki/GPRS_core_network",
-        "title": "Wikipedia: GPRS core network",
-        "type": "other",
-        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
-        "locator": "Access point",
-        "excerpt": "finally gives the IP address of the GGSN which should serve the access point",
-        "retrieved": "2026-12-07",
-        "content_hash": "sha256:5f454052cd52e005fc05aa4ae19651e8fc3e8d2c3b98bfdbff73599b56b35106"
+        "title": "3GPP TS 23.060, GPRS Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+        "locator": "Clause 14 (Access Point Name), PDF p.326",
+        "excerpt": "a wild card may be stored in the hlr instead of the apn. this wild card indicates that the user may select an apn that is not stored in the hlr.",
+        "version": "V18.0.0 (2024-04)",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:460ceb9a913b160795394a206c0673a2e9dfe1f2648920a210c9bee0862d8997"
       },
       "verification": "excerpt_checked",
-      "confidence": "medium"
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The SGSN applies APN selection rules, builds the full APN (Network Identifier + Operator Identifier) and queries DNS with it to get the GGSN (or P-GW) address.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060, GPRS Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+        "locator": "Annex A.0, PDF p.353",
+        "excerpt": "apn selection refers to the process of selection and construction of the full apn (apn-ni + apn-oi). this full apn is then employed for interrogation of the dns server to obtain the ggsn or p-gw address.",
+        "version": "V18.0.0 (2024-04)",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:460ceb9a913b160795394a206c0673a2e9dfe1f2648920a210c9bee0862d8997"
+      },
+      "cross_checks": [
+        {
+          "title": "IR.33 GPRS Roaming Guidelines",
+          "publication": "GSM Association PRD IR.33",
+          "type": "other",
+          "url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.33-v8.01.pdf",
+          "locator": "DNS, PDF p.7",
+          "excerpt": "in gprs, the sgsn utilises a dns in order to resolve an access point name (apn)",
+          "version": "v8.x (file IR.33-v8.01)",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Having selected the GGSN, the SGSN sends it a Create PDP Context Request. The APN it carries is the Network Identifier of the APN the SGSN selected, which the GGSN may use to find the packet data network and optionally activate a service.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060, GPRS Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+        "locator": "Clause 9.2.2.1, step 4, PDF p.233",
+        "excerpt": "access point name shall be the apn network identifier of the apn selected according to the procedure described in annex a. pdp address shall be empty if a dynamic address is requested. the ggsn may use access point name to find a packet data network",
+        "version": "V18.0.0 (2024-04)",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:460ceb9a913b160795394a206c0673a2e9dfe1f2648920a210c9bee0862d8997"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "If a required APN is missing, or the APN cannot be resolved, activation can be rejected with SM cause #27, 'missing or unknown APN', so that data session is not set up.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 24.008, Mobile radio interface Layer 3 specification; Core network protocols; Stage 3",
+        "publication": "ETSI TS 124 008",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/18.08.00_60/ts_124008v180800p.pdf",
+        "locator": "Annex I (session management cause values), cause #27, PDF p.770",
+        "excerpt": "the requested service was rejected by the external packet data network because the access point name was not included although required, or if the access point name could not be resolved.",
+        "version": "V18.8.0",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:a4b8947676a7e58eb6f9b2b054771cc385ec1e0c4fa455a9298a4e04df2f08c8"
+      },
+      "cross_checks": [
+        {
+          "title": "GTP Cause Values in Logs",
+          "publication": "Palo Alto Networks documentation",
+          "type": "vendor",
+          "url": "https://docs.paloaltonetworks.com/service-providers/10-2/mobile-network-infrastructure-getting-started/gtp/gtp-monitor-traffic/gtp-logs-cause-values",
+          "locator": "GTPv1 cause values table (GTP codes, not the SM cause number)",
+          "excerpt": "219 missing or unknown apn 220 unknown pdp address or pdp types 222 apn access denied no subscription",
+          "version": "10.2",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
     }
   ],
   "misconceptions": [
-    "The APN is just a label in the phone settings."
+    "'The phone picks the GGSN.' The phone only sends a name; the SGSN applies the rules and finds the gateway address through DNS.",
+    "'The APN is the gateway's IP address or a server address.' It is a logical name that is turned into a GGSN address by DNS.",
+    "'The phone must always send an APN.' In the SGSN's validation step the APN is marked optional; the SGSN can use a subscribed or configured APN.",
+    "'Any wrong APN always breaks data.' This is too absolute. A wildcard subscription lets the user choose APNs not stored in the HLR, and SGSN selection rules can differ. Say a wrong APN can get the request rejected.",
+    "'A wrong APN kills the whole phone service.' The cause code rejects the PDP context activation (the data session), not voice. This is an inference from the procedure and was not separately quoted.",
+    "'This is how it works on 4G and 5G too, with an SGSN and GGSN.' The SGSN/GGSN picture is GPRS/UMTS. 4G uses MME and P-GW, and 5G calls the name a DNN."
   ],
   "surprising_facts": [
-    "The APN is how the network finds the GGSN."
+    "In the GPRS backbone, TS 23.003 clause 9 (PDF p.46) calls an APN 'a reference to a GGSN'. The name the user types is effectively how the network finds its exit gateway.",
+    "In 5G the Data Network Name (DNN) is equivalent to an APN in EPS (TS 23.003 clause 9A, PDF p.46).",
+    "The SGSN forwards only the Network Identifier part to the GGSN in the Create PDP Context Request.",
+    "The APN stored in the HLR must not contain the Operator Identifier (TS 23.060, PDF p.326)."
   ],
   "visual_opportunities": [
-    "state-timeline: choose APN, DNS query, GGSN address; net-map PS cloud"
+    "Phone sends an envelope labelled 'APN: internet' to the SGSN, which checks it against an HLR subscription card with a tick.",
+    "The APN splits into two coloured halves: Network ID (which network or service) and Operator ID (.mnc.mcc.gprs, which operator's backbone).",
+    "The SGSN asks DNS with the full APN, DNS answers with an IP address, and a line lights up to one GGSN among several.",
+    "A GGSN opens a door to the external network, labelled Internet or a corporate network.",
+    "A mistyped APN gets a red 'Reject: #27 missing or unknown APN' stamp and the data icon goes dark."
   ]
 }

@@ -1,58 +1,23 @@
 {
   "schema_version": 1,
   "topic_id": "T061",
-  "inputs_hash": "sha256:199fc1e164e7e3870422203c770be72de0fb1a536bbd83498923984c5cfe6549",
+  "inputs_hash": "sha256:1579b1a5125a5ba97c285ec297a16f59fd7ac15f297dc407607768ae64dc3ecd",
   "checks": [
     {
-      "name": "npm run check (27 checks)",
-      "result": "pass"
-    },
-    {
-      "name": "citations",
+      "name": "independent fact-check",
       "result": "pass",
-      "detail": "4/4 excerpts verified"
+      "detail": "1 correction round(s)"
     },
     {
-      "name": "loudness",
+      "name": "frame review",
       "result": "pass",
-      "detail": "-14.8 LUFS integrated (target -14)"
-    },
-    {
-      "name": "format",
-      "result": "pass",
-      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:34.53"
-    },
-    {
-      "name": "safe_zones",
-      "result": "pass",
-      "detail": "scene content within y 200-1440; captions about 1470-1590"
-    },
-    {
-      "name": "flashing",
-      "result": "pass",
-      "detail": "no flashing; slow movement and card highlights"
-    },
-    {
-      "name": "claim_traceability",
-      "result": "pass",
-      "detail": "every beat cites claims with quoted excerpts"
-    },
-    {
-      "name": "hook_payoff_alignment",
-      "result": "pass",
-      "detail": "hook b01 says data starts with a PDP context; payoff b03 shows it is created in the SGSN and the GGSN (c03)"
-    },
-    {
-      "name": "source_neutrality",
-      "result": "skipped",
-      "detail": "tertiary sources; AI telecom review applied (docs/19, docs/20)"
+      "detail": "3 minor note(s)"
     }
   ],
   "human_review": {
     "technical_accuracy": "pending",
     "final_approval": "pending",
     "phone_check": "pending",
-    "reviewer_notes": "Part of the 12-part interview-basics playlist (docs/19, docs/20). Human telecom check recommended before upload. Phone check and technical accuracy sign-off pending."
-  },
-  "escapes": []
+    "reviewer_notes": "Made by Hop by Bit studio. Not yet checked by a human telecom expert."
+  }
 }

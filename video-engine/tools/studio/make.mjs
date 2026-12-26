@@ -3,7 +3,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { spawn, spawnSync } from 'node:child_process';
 import { hashJson, sha256 } from '../lib/hash.mjs'; import { root, readJson, writeJson, latestFinal, episodeRenderDir, ffmpegPath } from '../lib/run.mjs'; import { validate } from '../lib/validate.mjs';
 import { runChecks, contentHash } from '../lib/checks.mjs'; import { checkCitations, loadSource, normalise } from '../lib/citations.mjs'; import { loadPolicy, tierOf, claimProblems, independentCheck } from '../lib/source-policy.mjs';
-import { claude, codex, NeedsAuthor, childEnv } from './ai.mjs'; import * as SHAPE from './shapes.mjs'; import { sourceHints } from './hints.mjs';
+import { claude, codex, NeedsAuthor, OutOfAllowance, childEnv } from './ai.mjs'; import * as SHAPE from './shapes.mjs'; import { sourceHints } from './hints.mjs';
 const cfg = readJson(path.join(root, 'config/studio.json')), MAKER = 'Hop by Bit studio';
 const promptText = (n) => fs.readFileSync(path.join(root, 'prompts/studio', `${n}.md`), 'utf8').replaceAll('{{ROOT}}', root).replaceAll('{{MAX_CARDS}}', cfg.max_text_card_beats);
 const J = (x) => JSON.stringify(x, null, 1), today = () => new Date().toISOString().slice(0, 10), serious = (f) => f.severity !== 'minor';
@@ -11,8 +11,8 @@ export const workDir = (id) => path.join(root, 'renders/studio', id);
 export const readNotes = (id) => { const p = path.join(workDir(id), 'notes.json'); return fs.existsSync(p) ? readJson(p) : []; };
 export function addNote(id, text) { const w = workDir(id), sp = path.join(w, 'status.json'); fs.mkdirSync(w, { recursive: true }); const n = readNotes(id); n.push({ text, after_round: fs.existsSync(sp) ? readJson(sp).judge_rounds ?? 0 : 0, at: new Date().toISOString() }); writeJson(path.join(w, 'notes.json'), n); }
 
-export function sceneGuide() {
-  const eg = {}; for (const d of fs.readdirSync(path.join(root, 'episodes'))) { const p = path.join(root, 'episodes', d, 'storyboard.json'); if (fs.existsSync(p)) for (const b of readJson(p).beats) if (b.scene_module && b.params) { const t = JSON.stringify(b.params); if (t.length < 700 && t.length > (eg[b.scene_module]?.length ?? 0)) eg[b.scene_module] = t; } }
+export function sceneGuide(skip = '') {
+  const eg = {}; for (const d of fs.readdirSync(path.join(root, 'episodes')).filter((x) => !skip || !x.startsWith(skip))) { const p = path.join(root, 'episodes', d, 'storyboard.json'); if (fs.existsSync(p)) for (const b of readJson(p).beats) if (b.scene_module && b.params) { const t = JSON.stringify(b.params); if (t.length < 700 && t.length > (eg[b.scene_module]?.length ?? 0)) eg[b.scene_module] = t; } }
   return fs.readdirSync(path.join(root, 'scenes')).map((s) => { const c = fs.readFileSync(path.join(root, 'scenes', s, 'scene.js'), 'utf8').split('\n'); const end = c.findIndex((l) => !l.startsWith('//')); return `${c.slice(0, end).join('\n')}\nexample params: ${eg[s] ?? 'none'}`; }).join('\n\n');
 }
 const recentOrders = (id) => fs.readdirSync(path.join(root, 'episodes')).filter((d) => !d.startsWith(id)).sort().slice(-12).flatMap((d) => { const p = path.join(root, 'episodes', d, 'storyboard.json'); return fs.existsSync(p) ? [readJson(p).beats.map((b) => b.scene_module).join(' > ')] : []; });
@@ -69,15 +69,17 @@ function contactSheets(dir, work, runId, sb, words) {
   return { sheets, list };
 }
 
-export async function make(topic, { slug, log = console.log } = {}) {
+export async function make(topic, { slug, log = console.log, remake = false } = {}) {
   const id = topic.id, old = fs.readdirSync(path.join(root, 'episodes')).find((d) => d.startsWith(id + '-')), dir = path.join(root, 'episodes', old ?? `${id}-${slug}`), work = workDir(id), policy = loadPolicy(), P = Object.fromEntries(['research', 'story', 'storyboard', 'factcheck', 'judge', 'frames'].map((n) => [n, promptText(n)]));
-  if (old && fs.existsSync(path.join(dir, 'gates.json')) && Object.values(readJson(path.join(dir, 'gates.json')).gates).some((g) => g.status === 'approved')) throw new NeedsAuthor('you already approved this episode; remaking it would discard that approval, so nothing was touched');
+  if (!remake && old && fs.existsSync(path.join(dir, 'gates.json')) && Object.values(readJson(path.join(dir, 'gates.json')).gates).some((g) => g.status === 'approved')) throw new NeedsAuthor('you already approved this episode; remaking it would discard that approval, so nothing was touched. If you want that, add --remake');
   if (topic.author_insight === 'required') throw new NeedsAuthor('this topic needs your own field insight, which cannot be generated');
   fs.mkdirSync(work, { recursive: true }); const say = (m) => log(`[${id}] ${m}`), st = { id, episode: path.basename(dir), state: 'working', judge_rounds: 0 }, save = (x) => writeJson(path.join(work, 'status.json'), Object.assign(st, x, { updated: new Date().toISOString() }));
   const lock = path.join(work, 'lock'); if (fs.existsSync(lock)) { let alive = true; try { process.kill(Number(fs.readFileSync(lock, 'utf8')), 0); } catch { alive = false; } if (alive) throw new Error(`${id} is already being made by process ${fs.readFileSync(lock, 'utf8')}`); } fs.writeFileSync(lock, String(process.pid));
   try {
     save({ step: 'research' }); say('research (Sonnet)');
-    const ask = `TOPIC: ${topic.title}\nIDEA: ${topic.idea ?? topic.hook_seed ?? ''}\nKNOWN ACCURACY RISK: ${topic.accuracy_risk ?? 'unknown'}\n\nWHERE TO START (trusted master list):\n${sourceHints(topic, policy.master)}`; let research, story, sb, why = [];
+    // the first research request is kept, so a growing source list does not silently restart a finished topic
+    const ap = path.join(work, 'ask.json'); if (!fs.existsSync(ap)) writeJson(ap, { system: P.research, text: `TOPIC: ${topic.title}\nIDEA: ${topic.idea ?? topic.hook_seed ?? ''}\nKNOWN ACCURACY RISK: ${topic.accuracy_risk ?? 'unknown'}\n\nWHERE TO START (trusted master list):\n${sourceHints(topic, policy.master)}` });
+    const ask = readJson(ap).text; P.research = readJson(ap).system; let research, story, sb, why = [];
     for (let k = 0; ; k++) {
       const r = await claude(work, 'research', { system: P.research, tools: 'research', schema: SHAPE.RESEARCH, prompt: ask + (why.length ? `\n\nYOUR LAST ANSWER FAILED THESE CHECKS. Return a full corrected list; replace or drop what cannot be proven:\n${why.join('\n')}\n\nLAST ANSWER:\n${J(research)}` : '') });
       const v = await verifyClaims(r.claims, policy); if (v.good.length >= 4 || (k >= cfg.max_fix_retries && v.good.length >= 3)) { research = { schema_version: 1, topic_id: id, inputs_hash: sha256('topic:' + topic.title), claims: v.good, misconceptions: r.misconceptions, surprising_facts: r.surprising_facts, visual_opportunities: r.visual_opportunities }; break; }
@@ -89,7 +91,9 @@ export async function make(topic, { slug, log = console.log } = {}) {
     const storyAsk = () => `TOPIC: ${topic.title}\nIDEA: ${topic.idea ?? topic.hook_seed ?? ''}\n\nCLAIMS:\n${claimsText()}\n\nTERMS WITH KNOWN PRONUNCIATION: ${lex}`;
     const testStory = (s) => { const a = assemble(topic, slug, research, s); return problems({ research, ...a }, dir); };
     save({ step: 'story' }); say('story (Opus)'); story = await fixLoop(null, (x) => claude(work, 'story', { system: P.story, schema: SHAPE.STORY, prompt: storyAsk() + x }), testStory, 'story');
-    const guide = sceneGuide(), orders = recentOrders(id).join('\n'), history = []; let judged = 0, visual = 0, sbFeedback = '', fc, frames, built, A;
+    // other episodes change over time; keep the examples this topic started with, so a resumed run asks the same questions. A scene whose documented parameters change refreshes them; a pure drawing fix only re-renders.
+    const cp = path.join(work, 'context.json'), code = sha256(fs.readdirSync(path.join(root, 'scenes')).map((s) => fs.readFileSync(path.join(root, 'scenes', s, 'scene.js'), 'utf8').split('\n').filter((l) => l.startsWith('//')).join('\n')).join('\n')); if (!fs.existsSync(cp) || readJson(cp).code !== code) writeJson(cp, { code, guide: sceneGuide(id), orders: recentOrders(id).join('\n') });
+    const { guide, orders } = readJson(cp), history = []; let judged = 0, visual = 0, sbFeedback = '', fc, frames, built, A;
     for (let turn = 0; turn < 12; turn++) {
       const scr = assemble(topic, slug, research, story).script; save({ step: 'storyboard', judge_rounds: judged }); say('storyboard (Sonnet)');
       const sbAsk = `SCRIPT:\n${J(scr.beats)}\n\nCLAIMS:\n${claimsText()}\n\nSCENES:\n${guide}\n\nRECENT SCENE ORDERS TO AVOID:\n${orders}${sb ? `\n\nCURRENT STORYBOARD (change only what the script or the feedback requires):\n${J(sb)}` : ''}${sbFeedback ? `\n\nFEEDBACK TO ACT ON:\n${sbFeedback}` : ''}`;
@@ -138,5 +142,5 @@ export async function make(topic, { slug, log = console.log } = {}) {
     const c = spawnSync('node', ['tools/check-episode.mjs', dir], { cwd: root, encoding: 'utf8', env: childEnv() }); if (c.status) throw new Error('final checks failed: ' + c.stdout.split('\n').filter((l) => l.startsWith('FAIL')).join('; '));
     const use = fs.readFileSync(path.join(work, 'usage.jsonl'), 'utf8').trim().split('\n').map(JSON.parse), usd = use.reduce((s, u) => s + (u.usd ?? 0), 0), tok = use.reduce((s, u) => s + (u.tokens ?? 0), 0);
     save({ state: 'ready for review', step: 'done', open: [], run_id: built.runId, risk: story.risk, claude_usd: +usd.toFixed(2), codex_tokens: tok }); say(`READY FOR YOUR REVIEW: ${c.stdout.trim().split('\n').at(-1)}; Claude $${usd.toFixed(2)} at list price, Codex ${tok} tokens`); return st;
-  } catch (e) { save(e instanceof NeedsAuthor ? { state: 'needs you', reason: e.message } : { state: 'stopped', reason: e.message }); throw e; } finally { fs.rmSync(lock, { force: true }); }
+  } catch (e) { save(e instanceof NeedsAuthor ? { state: 'needs you', reason: e.message } : { state: e instanceof OutOfAllowance ? 'paused' : 'stopped', reason: e.message }); throw e; } finally { fs.rmSync(lock, { force: true }); }
 }

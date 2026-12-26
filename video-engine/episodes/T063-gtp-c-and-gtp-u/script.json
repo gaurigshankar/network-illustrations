@@ -1,50 +1,114 @@
 {
   "schema_version": 1,
   "topic_id": "T063",
-  "inputs_hash": "sha256:7538425b512effecf23db6e17e811d0de789bd72ceedaf39c8a06e15fa8b64f6",
-  "learning_outcome": "Say GTP has a control part (GTP-C: setup and deletion of PDP contexts) and a user-data part (GTP-U: a separate tunnel for each PDP context).",
-  "approx_duration_s": 30,
+  "inputs_hash": "sha256:63acd5742c1823145500866e8d1a77b4e753da8580d9415e53ae1bf0e5b9cc0b",
+  "learning_outcome": "After watching, you can explain how GTP-U carries user packets between the SGSN and GGSN, how the TEID identifies the tunnel, and how Gn differs from Gp.",
+  "approx_duration_s": 34,
   "beats": [
     {
       "id": "b01",
       "role": "hook",
-      "narration": "GTP has a control part and a user-data part: GTP-C and GTP-U.",
+      "narration": "Packets from many phones reach the GGSN on one UDP port. How does it sort them?",
       "claim_ids": [
-        "c01",
-        "c02"
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "UDP",
+          "say": "U D P"
+        }
       ]
     },
     {
       "id": "b02",
-      "role": "explanation",
-      "narration": "GTP-C is for control, including setup and deletion of PDP contexts.",
+      "role": "context",
+      "narration": "In classic 3G, a valid Create PDP Context Request starts a tunnel between SGSN and GGSN.",
       "claim_ids": [
-        "c01"
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
       ]
     },
     {
       "id": "b03",
       "role": "explanation",
-      "narration": "GTP-U transfers user data in tunnels, separate for each PDP context in the core nodes.",
+      "narration": "Each phone's IP packet rides inside, normally sent over UDP to port 2152.",
       "claim_ids": [
-        "c02"
+        "c02",
+        "c03",
+        "c05",
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "UDP",
+          "say": "U D P"
+        },
+        {
+          "term": "2152",
+          "say": "twenty-one fifty-two"
+        }
       ]
     },
     {
       "id": "b04",
-      "role": "explanation",
-      "narration": "The packet core, with the SGSN and GGSN, carried over from GPRS into UMTS.",
+      "role": "proof",
+      "narration": "The GTP header carries a tunnel endpoint ID, or TEID, showing which tunnel each packet belongs to.",
       "claim_ids": [
-        "c03"
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "TEID",
+          "say": "T E I D"
+        }
       ]
     },
     {
       "id": "b05",
-      "role": "takeaway",
-      "narration": "GTP-C controls the contexts. GTP-U carries the data.",
+      "role": "explanation",
+      "narration": "Within one PLMN, that link is Gn. Between PLMNs, it's Gp.",
       "claim_ids": [
-        "c01",
-        "c02"
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "PLMN",
+          "say": "P L M N"
+        },
+        {
+          "term": "PLMNs",
+          "say": "P L M Nz"
+        },
+        {
+          "term": "Gn",
+          "say": "G N"
+        },
+        {
+          "term": "Gp",
+          "say": "G P"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Same address and port, different TEIDs: that's how the GGSN sorts them.",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "TEIDs",
+          "say": "T E I Dz"
+        }
       ]
     }
   ]

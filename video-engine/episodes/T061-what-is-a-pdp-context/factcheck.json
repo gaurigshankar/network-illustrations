@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "content_hash": "sha256:c77dd0050dd62a8e3ee584bc73128bd83cfda5941a7ac0fc4ff756acc01f920c",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "b04",
+      "severity": "minor",
+      "quote": "Once activation is accepted, the phone, SGSN and GGSN each hold an active PDP context for routing packets.",
+      "problem": "The preceding diagram shows only the GGSN's Create PDP Context Response. The readout 'After accept' could consequently be interpreted as referring to that response. The phone enters PDP-ACTIVE upon receiving a separate Activate PDP Context Accept message.",
+      "correction": "Once the phone receives the SGSN's Activate PDP Context Accept, all three hold an active PDP context. Change the readout to 'After SGSN's Accept'.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.20.00_60/ts_124008v032000p.pdf",
+      "locator": "Clause 6.1.3.1.1, printed page 191",
+      "source_quote": "message ACTIVATE PDP CONTEXT ACCEPT the MS shall stop timer T3380, shall enter the state PDP-ACTIVE.",
+      "quote_verified": true
+    },
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "The GGSN answers the SGSN, and once activation is accepted the phone, SGSN and GGSN each hold an active context.",
+      "problem": "The acceptance message and its recipient are ambiguous following the reference to the GGSN response.",
+      "correction": "The GGSN answers the SGSN. Once the phone receives Activate PDP Context Accept from the SGSN, all three hold an active context.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+      "locator": "Clause 9.2.2.1, step 9, printed page 123",
+      "source_quote": "returns an Activate PDP Context Accept (PDP Type, PDP Address, TI, QoS Negotiated, Radio Priority, Packet Flow Id, PDP Configuration Options) message to the MS.",
+      "quote_verified": true
+    },
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.06.00_60/ts_124008v030600p.pdf",
+      "problem": "The cited V3.6.0 edition has been superseded within Release 99 by V3.20.0. The relevant activation-state requirement remains valid in the later edition.",
+      "correction": "Cite 3GPP TS 24.008 V3.20.0, Release 1999, clause 6.1.3.1.1. Update claim c09's source and page locator accordingly.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.20.00_60/ts_124008v032000p.pdf",
+      "locator": "Cover and clause 6.1.3.1.1, printed page 191",
+      "source_quote": "3GPP TS 24.008 version 3.20.0 Release 1999",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "In classic 3G, the phone requests an APN, naming the network or service it wants.",
+          "problem": "The APN is an optional parameter in the Activate PDP Context Request. The SGSN can select an APN when the phone omits it. The visual label 'Request APN' also misidentifies the signalling message.",
+          "correction": "The phone can include an APN in its activation request, naming the network or service it wants. Label the message 'Activate PDP Context Request' with 'APN (optional)' underneath.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "Clause 9.2.2.1, steps 1 and 4, Annex A.2",
+          "source_quote": "Access Point Name (optional)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote 'Access Point Name (optional)' shows the phone may omit the APN, so 'the phone requests an APN' was too firm. Beat 2 now says the phone 'can send an APN'. Storyboard: label the message 'Activate PDP Context Request' with 'APN (optional)' underneath."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "IP included only if the GGSN allocated it",
+          "problem": "External PDN address allocation is a permitted alternative in which the response contains the placeholder 0.0.0.0 and address negotiation occurs subsequently. The absolute wording obscures this distinction.",
+          "correction": "GGSN-allocated IP address, if any.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "Clause 9.2.2.1, step 4, printed page 122",
+          "source_quote": "PDP Address shall be set to 0.0.0.0",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is an on-screen text problem for the storyboard: replace 'only if' with 'GGSN-allocated IP address, if any'. The verified quote shows the address field can be set to 0.0.0.0, and the c06 excerpt says 'if', not 'only if'. The narration was already conditional; it is shortened to 'plus any address it allocated' for word count, with the same meaning."
+        },
+        {
+          "finding": "F3",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Now the phone, SGSN and GGSN each hold an active PDP context for routing packets.",
+          "problem": "Immediately following the GGSN response, the phone's PDP context is still pending activation. The phone enters the active state upon receiving Activate PDP Context Accept from the SGSN.",
+          "correction": "Once the SGSN confirms activation to the phone, all three hold an active PDP context.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.06.00_60/ts_124008v030600p.pdf",
+          "locator": "Clause 6.1.3.1.1, printed page 180",
+          "source_quote": "message ACTIVATE PDP CONTEXT ACCEPT the MS shall stop timer T3380, shall enter the state PDP-ACTIVE.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 24.008 quote shows the phone enters PDP-ACTIVE on receiving Activate PDP Context Accept, not when the GGSN responds. Beat 4 now places the active state after activation is accepted, supported by new claim c09. Storyboard: show the accept reaching the phone before all three are marked active."
+        },
+        {
+          "finding": "F4",
+          "where": "b04",
+          "severity": "major",
+          "quote": "A packet moves from the phone through the SGSN to the GGSN, the three places holding the context.",
+          "problem": "The three-node packet animation implies a direct phone-to-SGSN hop. Release 99 UMTS user traffic traverses the UTRAN, which terminates the radio protocols and forwards traffic over Iu-PS to the SGSN.",
+          "correction": "Show Phone → UTRAN → SGSN → GGSN, highlighting the phone, SGSN and GGSN as PDP context holders. Alternatively, depict the three context holders without animating a packet path.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "Clause 5.6.2.1, Figure 6, printed pages 27–28",
+          "source_quote": "This protocol tunnels user data between UTRAN and the 3G-SGSN",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture problem for the storyboard; the narration describes no packet path. The verified quote shows user data is tunnelled between UTRAN and the 3G-SGSN, so a direct phone-to-SGSN hop misleads. Show the three context holders without a moving packet, or add UTRAN as a node that is not marked as a context holder. The cover uses the same three-node path and needs the same check."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'once activation is accepted' a fair short form for the phone receiving Activate PDP Context Accept, after which all three nodes hold an active context?",
+    "Is 'APN, QoS, routing' an acceptable summary of a PDP context when the stored fields differ between the phone, SGSN and GGSN?",
+    "Is 'for routing packets' a fair short form of the mapping and routeing information described in clause 9.1.2?"
+  ]
+}

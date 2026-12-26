@@ -30,7 +30,7 @@ Series trackers (expert-provided topic lists, not yet generated): `data/series/*
 **Agents must never run `npm run approve`** (author-only, needs `AUTHOR_APPROVAL=1`). Always start a session with `npm run episode -- status <ep>`.
 
 ## New episodes: use the studio (2026-12-25)
-`docs/38-studio-guide.md`. `npm run studio -- status | make <T### or 3G-02-09> | note | pack | sync-uploads`. Main claims need a Tier 1 source with a literal quote; PDFs work (`node tools/source-text.mjs <url> "<words>"`). **Agents must never approve through `npm run studio -- review`**: no simulated terminal, no reading the code, no submitting the form. `tools/spec-builder/` is for old episodes only.
+`docs/38-studio-guide.md`. `npm run studio -- status | make <T### or 3G-02-09> | note | pack | sync-uploads`. Main claims need a Tier 1 source with a literal quote; PDFs work (`node tools/source-text.mjs <url> "<words>"`). **Agents must never approve through `npm run studio -- review`**: no simulated terminal, no reading the code, no submitting the form. Use `--remake` only when the author asks for that episode. Trusted sources by topic: `docs/37-master-source-list.md`. `tools/spec-builder/` is for old episodes only.
 
 ## Phone-safe layout rules (permanent; learned 2026-12-22 from T012 being cropped on a real phone)
 Phones taller than 9:16 crop about 50 px off each side of a Short, and the app's top icons cover about the first 300 px. Every new scene and storyboard must obey:

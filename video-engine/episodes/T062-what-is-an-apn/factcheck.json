@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "content_hash": "sha256:0401b29447de19bf9049c91988b0b833efc210486131a26d5c0676398abd7481",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [
+    {
+      "where": "b02",
+      "severity": "minor",
+      "quote": "In classic 3G, the phone normally sends it to the SGSN, naming the network or service it wants.",
+      "problem": "The specification defines optional APN transmission but does not establish how frequently phones include it.",
+      "correction": "In classic 3G, the phone can send it to the SGSN, naming the network or service it wants.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+      "locator": "Clause 9.2.2.1, step 1, PDF p.232",
+      "source_quote": "The MS may use Access Point Name to select a reference point to a certain packet data network and/or to select a service.",
+      "quote_verified": true
+    },
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "The APN is optional in the SGSN's check of the request, so a phone may not send one.",
+      "problem": "Optionality applies to the presence of the APN information element in the activation request. The wording could imply that validating a supplied APN is discretionary.",
+      "correction": "The APN is an optional field in the phone's PDP context activation request.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/18.08.00_60/ts_124008v180800p.pdf",
+      "locator": "Table 9.5.1 and clause 9.5.1.1, PDF p.463",
+      "source_quote": "This IE is included in the message when the MS selects a specific external network to be connected to.",
+      "quote_verified": true
+    }
+  ],
+  "history": [],
+  "no_independent_cross_check": [
+    "c02",
+    "c03",
+    "c04",
+    "c06",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to say the phone 'normally' sends an APN in the Activate PDP Context Request, given that the APN is optional in the SGSN's check?",
+    "Does the order 'check subscription records, then build the full APN and query DNS' match Annex A closely enough for a simplified view?",
+    "Cause #27 is worded as a rejection by the external packet data network. Is 'the request can be rejected', without naming who rejects it, acceptable?",
+    "Is calling the GGSN 'the gateway' acceptable for classic 3G when the selection process can also return a P-GW address?"
+  ]
+}

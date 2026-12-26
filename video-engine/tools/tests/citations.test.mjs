@@ -18,3 +18,4 @@ test('network fetch path caches and verifies (injected fetch)', async () => {
   const claim = mk({ url, excerpt: 'beta gamma', title: 't' });
   assert.equal((await checkCitations(claim, { fetchImpl }))[0].result, 'verified'); assert.equal((await checkCitations(claim, { fetchImpl }))[0].origin ?? 'cache', 'cache'); assert.equal(calls, 1);
 });
+test('a lone < does not swallow the text after it; real tags are removed', () => { assert.equal(normalise('if x < 5 then drop. keep this -> yes'), 'if x < 5 then drop. keep this -> yes'); assert.equal(normalise('a<br/>b <a href="x">c</a>'), 'a b c'); });

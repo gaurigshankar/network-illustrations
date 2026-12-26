@@ -1,50 +1,93 @@
 {
   "schema_version": 1,
   "topic_id": "T061",
-  "inputs_hash": "sha256:ca4bc7858b7ffe5b4c6c2f7b5275e08e65a1934a7182698b1295e27635e396e5",
-  "learning_outcome": "Say a phone attaches and then activates a PDP context, and that this creates session state in both the SGSN and the GGSN.",
-  "approx_duration_s": 30,
+  "inputs_hash": "sha256:1598f4af630d4a7e910f14a93d78c35271a671f6c20772025c15327c6c96f364",
+  "learning_outcome": "Explain that a PDP context holds the address, APN, negotiated QoS and routing information, and that the phone, SGSN and GGSN each hold one.",
+  "approx_duration_s": 34,
   "beats": [
     {
       "id": "b01",
       "role": "hook",
-      "narration": "In the 3G packet core, data starts with a PDP context.",
+      "narration": "A 3G phone gets an IP address. What else must its data session remember?",
       "claim_ids": [
-        "c01",
-        "c04"
+        "c02",
+        "c03",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
       ]
     },
     {
       "id": "b02",
-      "role": "explanation",
-      "narration": "For phone-initiated data, the phone first attaches and then activates a PDP context.",
+      "role": "context",
+      "narration": "In classic 3G, the phone can send an APN, naming the network or service wanted.",
       "claim_ids": [
-        "c02"
+        "c01",
+        "c03",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
       ]
     },
     {
       "id": "b03",
       "role": "explanation",
-      "narration": "Activation allocates PDP context state in the SGSN the phone is visiting, and in the GGSN serving its access point, among other places.",
+      "narration": "The GGSN answers the SGSN with a tunnel ID and negotiated QoS, plus any address it allocated.",
       "claim_ids": [
-        "c03"
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        }
       ]
     },
     {
       "id": "b04",
       "role": "explanation",
-      "narration": "The PDP context holds the subscriber's session information while the session is active.",
+      "narration": "Once activation is accepted, the phone, SGSN and GGSN each hold an active PDP context for routing packets.",
       "claim_ids": [
-        "c01"
+        "c05",
+        "c09"
       ]
     },
     {
       "id": "b05",
-      "role": "takeaway",
-      "narration": "So a PDP context is session state held in the SGSN and GGSN, among other places.",
+      "role": "proof",
+      "narration": "A second context can reuse that address with different QoS.",
       "claim_ids": [
-        "c01",
-        "c03"
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So a context is more than an address: APN, QoS, routing.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        }
       ]
     }
   ]

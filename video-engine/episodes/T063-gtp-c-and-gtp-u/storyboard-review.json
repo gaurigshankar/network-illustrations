@@ -1,18 +1,17 @@
 {
   "schema_version": 1,
   "topic_id": "T063",
-  "inputs_hash": "sha256:2e739ebeec10a60b0b61c6196baeb188f6aaf3450b92a3cb1fd7c0abfadf57a0",
-  "round": 1,
+  "inputs_hash": "sha256:79b15c7d2c3c3ed3d2ee7afc100089421034941eb87d0da654a1abed553fa4b2",
+  "round": 2,
   "mechanical": [
     {
-      "name": "npm run check (all)",
-      "result": "pass",
-      "detail": "checks pass"
+      "name": "npm run check",
+      "result": "pass"
     },
     {
-      "name": "npm run citations",
+      "name": "quotes found in sources",
       "result": "pass",
-      "detail": "3/3 excerpts verified"
+      "detail": "10/10"
     }
   ],
   "lenses": [
@@ -21,25 +20,94 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f0",
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The interface classification depends on PLMN membership. A single operator can operate multiple PLMNs. The comparison cards repeat this incorrect distinction.",
+          "fix": "Within the same PLMN, it's Gn. Between different PLMNs, it's Gp. Update both comparison cards accordingly.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "An operator and a PLMN are distinct concepts. One operator may have multiple PLMN identities. The Instagram definitions inherit this ambiguity.",
+          "fix": "Gn connects GSNs within the same PLMN. Gp connects GSNs in different PLMNs. Use PLMN consistently across both descriptions.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
           "severity": "minor",
           "beat_id": "b03",
-          "issue": "GTP-U tunnels differ per leg (RAB at the RNC, PDP context in the GSNs), which a single tunnel picture would hide.",
-          "fix": "b03 no longer draws an RNC-to-core path; it shows text cards, and narration says in the core nodes.",
+          "issue": "Port 2152 and the illustrated TEID mechanism apply to GTPv1-U. Release 99 also supports interworking with GTPv0, which uses UDP destination port 3386.",
+          "fix": "With GTPv1-U, the phone's IP packet rides inside, sent over UDP to port 2152.",
           "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The packet structure omits the outer IP header used to transport the encapsulated packet between network nodes. The complete stack should distinguish the transport IP header from the original user IP packet.",
+          "fix": "Show outer IP header → UDP header (destination port 2152) → GTP-U header (TEID) → phone's IP packet.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "TEID uniqueness is scoped to the receiving UDP/IP endpoint. The same GGSN can have multiple IP addresses, so the destination port alone does not establish the scope in which TEIDs distinguish tunnels.",
+          "fix": "Same destination IP and port, different TEIDs: that's how the GGSN sorts them.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The scope should identify GTP version 1 explicitly because classic 3G networks could interwork with older GTPv0 nodes.",
+          "fix": "Shown for classic 3G using GTPv1-U. Apply the same scope to the YouTube description and scope note.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The parenthetical incorrectly equates GTP version 1 with GTPv1-U. GTP version 1 includes both control-plane and user-plane protocols. Create PDP Context Request is a GTP-C message.",
+          "fix": "In classic 3G using GTP version 1, a valid GTP-C Create PDP Context Request starts the creation of a GTP-U tunnel.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "For the GTPv1-U user packets shown, UDP destination port 2152 is mandatory. 'Normally' suggests that the port is optional within GTPv1-U.",
+          "fix": "Each phone's IP packet rides inside GTPv1-U, sent over UDP to destination port 2152.",
+          "status": "open"
         }
       ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": []
     },
     {
       "lens": "pedagogy_cold_viewer",
       "verdict": "pass",
       "findings": [
         {
-          "id": "f2",
+          "id": "f9",
           "severity": "minor",
           "beat_id": "b01",
-          "issue": "Acronyms are expanded only in the description, not on screen.",
-          "fix": "Accept for a 30 s short; defined in the description.",
+          "issue": "The words are about packets from many phones arriving on one UDP port, but the picture shows a single 'Phones' node and a single dot, with no port visible. The sorting problem is carried only by the title.",
+          "fix": "Send several distinct dots, labelled by phone (1, 2, 3), along the path so they bunch at the GGSN, and add a 'UDP 2152' or 'one UDP port' tag on the GGSN.",
+          "status": "open"
+        },
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "Two 'GTP-U setup' boxes appear under the lifelines. They look like two additional nodes and do not show the single tunnel between SGSN and GGSN that the narration describes.",
+          "fix": "Replace the two boxes with one tunnel or pipe shape spanning SGSN to GGSN, labelled 'GTP-U tunnel'.",
           "status": "open"
         }
       ]
@@ -49,11 +117,11 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f3",
+          "id": "f11",
           "severity": "minor",
-          "beat_id": "b05",
-          "issue": "The payoff is a rule of thumb, not a measured result.",
-          "fix": "Accept.",
+          "beat_id": "b06",
+          "issue": "The ending shows two arrows with TEID A and TEID B, but the GGSN never visibly sorts them, and the phones from the opening do not return.",
+          "fix": "At the GGSN, fan the two packets out into separate bins labelled 'Phone A' and 'Phone B'.",
           "status": "open"
         }
       ]
@@ -63,11 +131,19 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f4",
+          "id": "f12",
           "severity": "minor",
-          "beat_id": "b01",
-          "issue": "Illustrative scene only; no real measurements.",
-          "fix": "Accept.",
+          "beat_id": "b03",
+          "issue": "The picture stays the same across the beat, and 'rides inside' is conveyed only by a small text line under an arrow that looks like the previous beat's diagram.",
+          "fix": "Animate the phone's IP packet being wrapped in a UDP 2152 envelope, then moving from SGSN to GGSN.",
+          "status": "open"
+        },
+        {
+          "id": "f13",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "Gn versus Gp is shown as two text cards. 'That link', the two GSNs and the PLMN boundary are not drawn.",
+          "fix": "Draw SGSN and GGSN inside one PLMN outline with the link labelled Gn, then split them into two outlines and relabel the link Gp.",
           "status": "open"
         }
       ]

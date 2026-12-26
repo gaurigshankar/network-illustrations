@@ -4,7 +4,7 @@ import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node
 import { spawnSync } from 'node:child_process';
 import { sha256 } from './hash.mjs'; import { root } from './run.mjs';
 const unescapeJs = (s) => s.replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16)));
-export const normalise = (s) => unescapeJs(s).replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim().toLowerCase();
+export const normalise = (s) => unescapeJs(s).replace(/<\/?[a-z!][^<>]{0,3000}>/gi, ' ')   /* real tags only: a lone < in an RFC must not swallow text */.replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim().toLowerCase();
 export const rfcUrl = (title) => { const m = /RFC\s*(\d{1,5})/i.exec(title ?? ''); return m ? `https://www.rfc-editor.org/rfc/rfc${m[1]}.txt` : null; };
 const cachePath = (url) => path.join(root, 'data/source-cache', crypto.createHash('sha256').update(url).digest('hex').slice(0, 16) + '.txt');
 export async function loadSource(src, { offline = false, fetchImpl = fetch } = {}) {
@@ -13,7 +13,7 @@ export async function loadSource(src, { offline = false, fetchImpl = fetch } = {
   const cp = cachePath(url); fs.mkdirSync(path.dirname(cp), { recursive: true });
   if (fs.existsSync(cp)) return { text: fs.readFileSync(cp, 'utf8'), url, origin: 'cache' };
   if (offline) return { error: `not cached and offline: ${url}` };
-  const res = await fetchImpl(url, { headers: { 'user-agent': 'video-engine-citation-check' } });
+  const res = await fetchImpl(url, { headers: { 'user-agent': 'citation-check/1.0' } });
   if (!res.ok) return { error: `HTTP ${res.status} for ${url}` };
   const buf = Buffer.from(res.arrayBuffer ? await res.arrayBuffer() : await res.text()); const pdf = buf.subarray(0, 1024).includes('%PDF-');
   const text = pdf ? pdfText(buf) : new TextDecoder().decode(buf); if (pdf && text.trim().length < 200) return { error: `no readable text in PDF: ${url}` };

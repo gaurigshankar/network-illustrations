@@ -17,4 +17,6 @@ export function claimProblems(c, policy) {
   if (c.kind !== 'fact') return [];
   const t = tierOf(c.source.url ?? '', policy); return t === 1 ? [] : [`${c.id}: main source is Tier ${t} (${c.source.url}); an official Tier 1 source is required`];
 }
-export const independentCheck = (c, policy) => (c.cross_checks ?? []).some((x) => tierOf(x.url ?? '', policy) <= 2 && hostOf(x.url) !== hostOf(c.source.url));
+/** ETSI publishes the 3GPP specifications, so the two count as one voice. */
+const voice = (u) => { const h = hostOf(u).split('.').slice(-2).join('.'); return ['etsi.org', '3gpp.org'].includes(h) ? '3gpp' : ['rfc-editor.org', 'ietf.org'].includes(h) ? 'ietf' : hostOf(u).replace(/^www\./, ''); };
+export const independentCheck = (c, policy) => (c.cross_checks ?? []).some((x) => tierOf(x.url ?? '', policy) <= 2 && voice(x.url) !== voice(c.source.url));

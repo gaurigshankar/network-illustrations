@@ -1,5 +1,5 @@
 import { test } from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http';
-import { root, readJson } from '../lib/run.mjs'; import { verifyClaims, studioRules, assemble, sceneGuide } from '../studio/make.mjs'; import { childEnv } from '../studio/ai.mjs'; import { mergeRecords } from '../studio/sync-uploads.mjs'; import { createReview } from '../studio/review.mjs'; import { sourceHints } from '../studio/hints.mjs'; import { findTopic } from '../studio/topics.mjs'; import { validate } from '../lib/validate.mjs';
+import { root, readJson } from '../lib/run.mjs'; import { verifyClaims, studioRules, assemble, sceneGuide } from '../studio/make.mjs'; import { childEnv, limitMessage } from '../studio/ai.mjs'; import { mergeRecords } from '../studio/sync-uploads.mjs'; import { createReview } from '../studio/review.mjs'; import { sourceHints } from '../studio/hints.mjs'; import { findTopic } from '../studio/topics.mjs'; import { validate } from '../lib/validate.mjs';
 const policy = { domains: { 1: ['etsi.org'], 2: ['good.edu'], 3: [] }, master: { sources: [] } };
 const src = (url, excerpt) => ({ title: 'x', publication: 'p', version: '', release: '', type: '3gpp', url, locator: '1', excerpt });
 test('research claims survive only with a literal quote from a Tier 1 source; bad cross-checks are dropped', async () => {
@@ -35,3 +35,4 @@ test('review page: read-only without a terminal; wrong code, foreign origin, for
     const v = await call(p2, 'GET', `/video/${D}`, { headers: { range: 'bytes=0-99' } }); if (v.code !== 404) { assert.equal(v.code, 206); assert.equal(v.headers['content-length'], '100'); }
   } finally { ro.close(); rw.close(); } assert.equal(fs.readFileSync(gp, 'utf8'), before);
 });
+test('a used-up allowance is recognised with its reset time; other errors are not', () => { assert.equal(limitMessage("ERROR: You've hit your usage limit. Upgrade, or try again at 9:19 PM."), '9:19 PM'); assert.equal(limitMessage('scene error: undefined'), null); });

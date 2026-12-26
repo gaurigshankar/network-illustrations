@@ -1,47 +1,30 @@
 {
   "schema_version": 1,
   "topic_id": "T062",
-  "inputs_hash": "sha256:56909229077da647d2544f8f19d908576ad20f5138c575d9cbc4aa3d4f9bf5d1",
+  "inputs_hash": "sha256:7b49ff18b05fe4767e56df3fec4adb7a43e7b09ebe4e7450269faa1ea76c8cf3",
   "candidates": [
     {
       "id": "h1",
-      "text": "How does a 3G network find the right GGSN? Through the APN.",
-      "framework": "Open loop",
-      "payoff_beat": "b04",
+      "text": "One unknown name can stop a phone's data session from starting. What is that name?",
+      "framework": "Visible consequence plus question",
+      "payoff_beat": "The name is the APN; if it can't be resolved, the request can be rejected and the session doesn't start.",
       "supporting_claim_ids": [
-        "c04"
+        "c07"
       ],
       "scores": {
         "curiosity": 4,
         "clarity": 5,
         "relevance": 5,
         "novelty": 3,
-        "credibility": 4,
+        "credibility": 5,
         "payoff": 5
       }
     },
     {
       "id": "h2",
-      "text": "The APN name is looked up in DNS to find your GGSN.",
-      "framework": "Surprising fact",
-      "payoff_beat": "b04",
-      "supporting_claim_ids": [
-        "c04"
-      ],
-      "scores": {
-        "curiosity": 4,
-        "clarity": 5,
-        "relevance": 5,
-        "novelty": 4,
-        "credibility": 4,
-        "payoff": 5
-      }
-    },
-    {
-      "id": "h3",
-      "text": "What is an APN, and what does it name?",
-      "framework": "Interview challenge",
-      "payoff_beat": "b02",
+      "text": "How does a phone tell the network which data service it wants?",
+      "framework": "Real question",
+      "payoff_beat": "It sends an APN, a logical name for a data network or service.",
       "supporting_claim_ids": [
         "c01"
       ],
@@ -50,46 +33,64 @@
         "clarity": 5,
         "relevance": 5,
         "novelty": 3,
-        "credibility": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Missing or unknown APN. What did the network fail to find?",
+      "framework": "Error message decoded",
+      "payoff_beat": "The APN was required but missing, or could not be resolved.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
         "payoff": 4
       }
     },
     {
       "id": "h4",
-      "text": "Wrong APN, wrong network: it picks where your data goes.",
-      "framework": "Consequence first",
-      "payoff_beat": "b02",
+      "text": "A phone asks for data by name. Who turns that name into a gateway address?",
+      "framework": "Hidden step",
+      "payoff_beat": "The SGSN builds the full APN and queries DNS with it.",
       "supporting_claim_ids": [
-        "c01"
+        "c01",
+        "c05"
       ],
       "scores": {
         "curiosity": 4,
         "clarity": 4,
         "relevance": 4,
         "novelty": 4,
-        "credibility": 4,
+        "credibility": 5,
         "payoff": 4
       }
     },
     {
       "id": "h5",
-      "text": "An APN is not only a setting: the network uses it.",
-      "framework": "Misconception buster",
-      "payoff_beat": "b03",
+      "text": "Interview question: what does the SGSN do with the APN?",
+      "framework": "Interview prompt",
+      "payoff_beat": "It checks the request against subscription records, applies selection rules and queries DNS for the gateway.",
       "supporting_claim_ids": [
         "c03",
-        "c04"
+        "c05"
       ],
       "scores": {
         "curiosity": 3,
-        "clarity": 4,
-        "relevance": 4,
-        "novelty": 4,
-        "credibility": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
         "payoff": 4
       }
     }
   ],
   "selected_id": "h1",
-  "rationale": "New 3G chapter 2 series (3G-02-13). Claims are literal Wikipedia APN and GPRS core network sentences. The wording \"wrong APN, wrong network\" is an inference and is not used in narration; narration stays within the excerpts. Needs web-enabled review and a human telecom check."
+  "rationale": "The story follows one name from the phone to the SGSN, then DNS, then the possible failure. The hook poses a failed session and the last beat explains it. Wording stays conditional because rejection is a possible outcome, and the APN is optional in the SGSN's check. Wildcards, the two APN parts and the Create PDP Context step are left to the description to keep one idea on screen."
 }

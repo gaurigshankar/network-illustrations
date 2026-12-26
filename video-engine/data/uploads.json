@@ -362,7 +362,9 @@
       "youtube": [
         {
           "video_id": "n0vOtbt-zeU",
-          "via": "youtube-uploader"
+          "via": "youtube-uploader",
+          "replace": true,
+          "note": "misleading on handover: the RNC decides, the MSC is involved only in some hard handovers (TS 25.401 clause 6, TS 23.009 clause 6); author asked for a remake on 2026-12-25"
         }
       ],
       "instagram": [

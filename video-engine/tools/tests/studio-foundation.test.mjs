@@ -12,6 +12,7 @@ test('a fact without a Tier 1 source is a problem; cross-check must be another s
   assert.equal(claimProblems(c('https://en.wikipedia.org/wiki/MSC'), policy).length, 1); assert.equal(claimProblems(c('https://www.etsi.org/a.pdf'), policy).length, 0);
   assert.equal(independentCheck(c('https://www.etsi.org/a.pdf', [{ url: 'https://www.etsi.org/b.pdf' }]), policy), false); assert.equal(independentCheck(c('https://www.etsi.org/a.pdf', [{ url: 'https://sharetechnote.com/b' }]), policy), true);
 });
+test('ETSI and 3GPP copies are one voice, not two', () => { const p = { ...policy, domains: { ...policy.domains, 1: ['etsi.org', '3gpp.org', 'ietf.org'] } }, c = (x) => ({ source: { url: 'https://www.etsi.org/a.pdf' }, cross_checks: [{ url: x }] }); assert.equal(independentCheck(c('https://www.3gpp.org/b'), p), false); assert.equal(independentCheck(c('https://datatracker.ietf.org/c'), p), true); });
 test('fact-check is stale after any text edit', () => {
   const a = { research: fx('research'), script: fx('script'), storyboard: fx('storyboard') }; a.factcheck = { content_hash: contentHash(a), open: [] };
   const r = () => runChecks(a).find((c) => c.name === 'factcheck_current').result; assert.equal(r(), 'pass'); a.storyboard.beats[1].on_screen_text += '!'; assert.equal(r(), 'fail');

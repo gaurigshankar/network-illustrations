@@ -13,11 +13,13 @@ export function mount(root, params) {
   const W = 1080, H = 1920;
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, style: 'display:block;background:#0f172a;font-family:"DejaVu Sans",Arial,sans-serif' }, root);
   el('text', { x: W / 2, y: 330, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 60, 'font-weight': 700 }, svg).textContent = title;
-  const pos = nodes.map((_, i) => [W / 2 + (i % 2 ? 180 : -180), 470 + i * (800 / (nodes.length - 1))]);
+  // a vertical path with labels beside the stops, so a link can never cross a label
+  const span = nodes.length < 4 ? 560 : 800, top = 470 + (800 - span) / 2, px = 250, lx = 360, room = 620;
+  const pos = nodes.map((_, i) => [px, top + i * (span / (nodes.length - 1))]);
   const segs = pos.slice(1).map((p, i) => el('line', { x1: pos[i][0], y1: pos[i][1], x2: p[0], y2: p[1], stroke: '#334155', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg));
   const lit = pos.slice(1).map((p, i) => el('line', { x1: pos[i][0], y1: pos[i][1], x2: pos[i][0], y2: pos[i][1], stroke: '#38bdf8', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg));
   const circles = nodes.map((n, i) => { const g = el('g', {}, svg); const c = el('circle', { cx: pos[i][0], cy: pos[i][1], r: 54, fill: '#1e293b', stroke: '#475569', 'stroke-width': 6 }, g);
-    el('text', { x: pos[i][0], y: pos[i][1] + 100, 'text-anchor': 'middle', fill: '#cbd5e1', 'font-size': 40 }, g).textContent = n.label; return c; });
+    el('text', { x: lx, y: pos[i][1] + 20, fill: '#f1f5f9', 'font-size': Math.min(60, room / (0.68 * Math.max(1, String(n.label).length))), 'font-weight': 700 }, g).textContent = n.label; return c; });
   const pkt = el('circle', { r: 22, fill: '#fbbf24' }, svg);
   const hop = el('text', { x: W / 2, y: 1390, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 56, 'font-weight': 700 }, svg);
 

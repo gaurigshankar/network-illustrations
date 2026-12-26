@@ -1,98 +1,99 @@
 {
   "schema_version": 1,
   "topic_id": "T063",
-  "inputs_hash": "sha256:02ee7f98a9e324b48a773d04c25f708fb8dad507e5fee567aa564d69befa618d",
+  "inputs_hash": "sha256:ebba9d4bda2adf010b651d9c43acccc9465d125b4c865ef84b831a27a0475bd1",
   "candidates": [
     {
       "id": "h1",
-      "text": "GTP is two protocols in one name: GTP-C and GTP-U.",
-      "framework": "Surprising fact",
-      "payoff_beat": "b01",
+      "text": "Packets from many phones reach the GGSN on one UDP port. How does it sort them?",
+      "framework": "Real engineering question",
+      "payoff_beat": "The TEID in the GTP header indicates which tunnel each packet belongs to.",
       "supporting_claim_ids": [
-        "c01",
-        "c02"
+        "c04",
+        "c05"
       ],
       "scores": {
         "curiosity": 4,
         "clarity": 5,
         "relevance": 5,
         "novelty": 4,
-        "credibility": 4,
+        "credibility": 5,
         "payoff": 5
       }
     },
     {
       "id": "h2",
-      "text": "In the core nodes, each PDP context gets its own user-data tunnel.",
-      "framework": "Surprising fact",
-      "payoff_beat": "b03",
+      "text": "In a GTP trace, user packets share destination port 2152. So what tells the tunnels apart?",
+      "framework": "Trace observation",
+      "payoff_beat": "The TEID, not the destination port, identifies the tunnel.",
       "supporting_claim_ids": [
-        "c02"
+        "c04",
+        "c05"
       ],
       "scores": {
         "curiosity": 4,
-        "clarity": 5,
+        "clarity": 4,
         "relevance": 5,
         "novelty": 4,
-        "credibility": 4,
+        "credibility": 5,
         "payoff": 5
       }
     },
     {
       "id": "h3",
-      "text": "GTP-C vs GTP-U: what is the difference?",
-      "framework": "Interview challenge",
-      "payoff_beat": "b02",
+      "text": "Interview question: how does a user's IP packet get from the SGSN to the GGSN?",
+      "framework": "Interview question",
+      "payoff_beat": "It travels as the payload of a GTP-U tunnel, sent over UDP.",
       "supporting_claim_ids": [
-        "c01",
-        "c02"
+        "c02",
+        "c03",
+        "c05"
       ],
       "scores": {
         "curiosity": 3,
         "clarity": 5,
         "relevance": 5,
-        "novelty": 3,
-        "credibility": 4,
+        "novelty": 2,
+        "credibility": 5,
         "payoff": 4
       }
     },
     {
       "id": "h4",
-      "text": "Control and user data take different GTP paths in the packet core.",
-      "framework": "Consequence first",
-      "payoff_beat": "b04",
+      "text": "Gn or Gp: what changes when the SGSN and GGSN belong to different PLMNs?",
+      "framework": "Comparison",
+      "payoff_beat": "The interface is Gn within one PLMN and Gp between different PLMNs.",
       "supporting_claim_ids": [
-        "c01",
-        "c02"
-      ],
-      "scores": {
-        "curiosity": 4,
-        "clarity": 4,
-        "relevance": 4,
-        "novelty": 4,
-        "credibility": 4,
-        "payoff": 4
-      }
-    },
-    {
-      "id": "h5",
-      "text": "GTP splits control from user data.",
-      "framework": "Misconception buster",
-      "payoff_beat": "b01",
-      "supporting_claim_ids": [
-        "c01",
-        "c02"
+        "c01"
       ],
       "scores": {
         "curiosity": 3,
         "clarity": 4,
         "relevance": 4,
-        "novelty": 4,
-        "credibility": 3,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "There's an IP packet inside this UDP packet. What is it doing there?",
+      "framework": "Visible oddity",
+      "payoff_beat": "The inner packet is the user's original data, carried as tunnel payload.",
+      "supporting_claim_ids": [
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
         "payoff": 4
       }
     }
   ],
   "selected_id": "h1",
-  "rationale": "New 3G chapter 2 series (3G-02-18). Claims are two literal Wikipedia GPRS core network lines. The video does not say which interfaces carry GTP (Gn, Gp, Iu-PS) because the source excerpts do not; the topic-list title mentions Gn/Gp and that is left for a later, better-sourced Short. Needs web-enabled review and a human telecom check."
+  "rationale": "The story follows one question: if tunnelled packets share a destination port, what separates them? It moves from tunnel creation to payload, then to the TEID, and places the link on Gn or Gp before answering the hook. Direct Tunnel and the older GTP version 0 are left to the description; the narration is scoped to classic 3G and the usual GTP-U port."
 }

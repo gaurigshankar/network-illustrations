@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "topic_id": "T063",
+  "content_hash": "sha256:43b36ec360c66eb2f16cf71b1c615994aa7b280f3fbebfd494460afa980dd2ca",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [
+    {
+      "where": "b03",
+      "severity": "minor",
+      "quote": "Each phone's IP packet rides inside, normally sent over UDP to port 2152.",
+      "problem": "For the GTPv1-U user packets shown, UDP destination port 2152 is mandatory. 'Normally' suggests that the port is optional within GTPv1-U.",
+      "correction": "Each phone's IP packet rides inside GTPv1-U, sent over UDP to destination port 2152.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+      "locator": "TS 29.060 V3.19.0, clause 10.1.1.3, printed page 72",
+      "source_quote": "The UDP Destination Port number shall be 2152.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Within one operator, that link is Gn. Between operators, it's Gp.",
+          "problem": "The interface classification depends on PLMN membership. A single operator can operate multiple PLMNs. The comparison cards repeat this incorrect distinction.",
+          "correction": "Within the same PLMN, it's Gn. Between different PLMNs, it's Gp. Update both comparison cards accordingly.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 V3.17.0, clause 3, page 15",
+          "source_quote": "Gn Interface between two GSNs within the same PLMN. Gp Interface between two GSNs in different PLMNs.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Claim c01's excerpt and the verified quote define Gn and Gp by PLMN, not operator. Beat 5 now says PLMN, and so does the Gn/Gp hook. The storyboard step should change both comparison cards to 'GSNs in the same PLMN' and 'GSNs in different PLMNs'."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "We say \"operator\" where the specification says PLMN.",
+          "problem": "An operator and a PLMN are distinct concepts. One operator may have multiple PLMN identities. The Instagram definitions inherit this ambiguity.",
+          "correction": "Gn connects GSNs within the same PLMN. Gp connects GSNs in different PLMNs. Use PLMN consistently across both descriptions.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/132600_132699/132632/11.00.00_60/ts_132632v110000p.pdf",
+          "locator": "3GPP TS 32.632 V11.0.0, page 51, pLMNIdList attribute",
+          "source_quote": "One operator may have several PLMN Ids",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says one operator may have several PLMN Ids, so 'operator' is not a safe substitute. The YouTube description and Instagram caption now use PLMN, and the substitution note is removed."
+        },
+        {
+          "finding": "F3",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "Each phone's IP packet rides inside, sent over UDP to port 2152.",
+          "problem": "Port 2152 and the illustrated TEID mechanism apply to GTPv1-U. Release 99 also supports interworking with GTPv0, which uses UDP destination port 3386.",
+          "correction": "With GTPv1-U, the phone's IP packet rides inside, sent over UDP to port 2152.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/101300_101399/101347/07.06.00_60/ts_101347v070600p.pdf",
+          "locator": "3GPP TS 09.60 V7.6.0, clause 9.1.1.3, page 54",
+          "source_quote": "The UDP Destination Port shall be the server port number 3386.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote gives port 3386 in the older GTP specification, so 2152 is not universal. The smallest fix is 'normally' in beat 3. GTP version 1 is named in the description, caption and pinned comment, which keeps the narration short."
+        },
+        {
+          "finding": "F4",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "Stacked layers from outer to inner: UDP, then the GTP header with its TEID, then the phone's IP packet.",
+          "problem": "The packet structure omits the outer IP header used to transport the encapsulated packet between network nodes. The complete stack should distinguish the transport IP header from the original user IP packet.",
+          "correction": "Show outer IP header → UDP header (destination port 2152) → GTP-U header (TEID) → phone's IP packet.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+          "locator": "3GPP TS 29.060 V3.19.0, clause 13.2.1, page 76",
+          "source_quote": "with a GTP header, UDP and IP header.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote confirms a GTP header, UDP and IP header around the packet. This is a picture problem, so the narration is unchanged. The storyboard step should add an outer IP header above UDP in beat 4."
+        },
+        {
+          "finding": "F5",
+          "where": "b06",
+          "severity": "minor",
+          "quote": "Same port, different TEIDs: that's how the GGSN sorts them.",
+          "problem": "TEID uniqueness is scoped to the receiving UDP/IP endpoint. The same GGSN can have multiple IP addresses, so the destination port alone does not establish the scope in which TEIDs distinguish tunnels.",
+          "correction": "Same destination IP and port, different TEIDs: that's how the GGSN sorts them.",
+          "source_url": "https://www.etsi.org/deliver/etsi_TS/129200_129299/129281/15.03.00_60/ts_129281v150300p.pdf",
+          "locator": "3GPP TS 29.281 V15.3.0, clause 3.1, TEID definition, page 8",
+          "source_quote": "Unambiguously identifies a tunnel endpoint in the receiving GTP-U protocol entity for a given UDP/IP endpoint.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified definition scopes a TEID to a given UDP/IP endpoint, so the port alone is not the full scope. The takeaway now says 'Same address and port', supported by new claim c08. The storyboard step should keep beat 6 consistent with one GGSN address."
+        },
+        {
+          "finding": "F6",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "Shown for classic 3G.",
+          "problem": "The scope should identify GTP version 1 explicitly because classic 3G networks could interwork with older GTPv0 nodes.",
+          "correction": "Shown for classic 3G using GTPv1-U. Apply the same scope to the YouTube description and scope note.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 V3.17.0, clause 11.1.1, page 140",
+          "source_quote": "A GGSN shall be able to fall back to GTP v0 during an Update PDP Context procedure.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows a GGSN can fall back to GTP v0, so the version matters. The YouTube description, Instagram caption and pinned comment now state GTP version 1."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "major",
+          "quote": "In classic 3G with GTP version 1 (GTPv1-U), a valid Create PDP Context Request starts the creation of a tunnel.",
+          "problem": "The parenthetical incorrectly equates GTP version 1 with GTPv1-U. GTP version 1 includes both control-plane and user-plane protocols. Create PDP Context Request is a GTP-C message.",
+          "correction": "In classic 3G using GTP version 1, a valid GTP-C Create PDP Context Request starts the creation of a GTP-U tunnel.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+          "locator": "3GPP TS 29.060 V3.19.0, clause 8.1, printed page 65",
+          "source_quote": "GTP-C shall be the means by which tunnels are established, used, managed and released.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 29.060 quote says GTP-C is the means by which tunnels are established, so labelling the Create PDP Context Request sentence 'GTPv1-U' is wrong. Fixed by deleting the '(GTPv1-U)' parenthetical from the YouTube description; the next sentence already says the user's packet is carried as GTP-U payload. The suggested GTP-C wording was not added because the deletion is enough. The narration never made this error and is unchanged. For the storyboard step: beat b02 has the same mismatch, showing 'Shown for classic 3G using GTPv1-U' over the Create PDP Context Request; it should say 'GTP version 1' or 'GTPv1'. The GTPv1-U labels on the user-packet beat b03 are correct."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c05",
+    "c07",
+    "c08",
+    "c09",
+    "c10"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it fair to say the GGSN sorts incoming user packets by TEID, given that the cited text says the TEID indicates which tunnel a T-PDU belongs to?",
+    "Is 'same address and port' clear enough as the GGSN's destination IP address and GTP-U destination port?",
+    "Is 'normally' enough scoping for port 2152 in the narration, with GTP version 0 and port 3386 covered only in the description and pinned comment?",
+    "Is 'in classic 3G' enough scoping for the path through the SGSN, with Direct Tunnel covered only in the description and pinned comment?"
+  ]
+}

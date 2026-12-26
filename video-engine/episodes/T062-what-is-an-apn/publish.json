@@ -1,38 +1,40 @@
 {
   "schema_version": 1,
   "topic_id": "T062",
-  "inputs_hash": "sha256:cd6ac2b95bf5188d836af2ee365013f6db73aef885af0156a9cee2e237afcc59",
+  "inputs_hash": "sha256:0be169268fb1a48a5606106812fd59759a849862ebd8d61097143fc11eb4af58",
   "titles": [
-    "What is an APN in 3G?",
-    "APN: how a phone names its data network",
-    "APN resolution: finding the GGSN"
+    "What Is an APN? How a Phone Asks for Data",
+    "APN Explained: From Phone to SGSN to GGSN",
+    "Why an Unknown APN Can Stop Mobile Data"
   ],
   "descriptions": {
-    "youtube": "The Access Point Name (APN) identifies the packet data network that a mobile data user wants to communicate with, and may also define the type of service, for example a WAP server or MMS. When a phone sets up a PDP context the access point is selected and the APN is determined; the APN is then used in a DNS query, called APN resolution, which finally gives the IP address of the GGSN that should serve the access point.\n\nSimplified: a secondary PDP context reuses the APN of the first; the phone may provide an APN, or the network may use a subscribed or SGSN-selected one; DNS is one allowed way to resolve the GGSN address. The 3G packet core builds on the GPRS core network, and the source pages describe GPRS; 3GPP details (QoS, Direct Tunnel, network-requested activation) are not covered.\n\nSources: Wikipedia, GPRS core network; Electronics Notes, 3G UMTS network architecture. Narration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
-    "instagram": "What is an APN in 3G?. Narration is synthetic.",
-    "tiktok": "APN: how a phone names its data network. Narration is synthetic."
+    "youtube": "What is an APN, and what does the network do with it? This short follows an access point name from the phone to the SGSN, through DNS, to the address of the GGSN.\n\nSimplified or left out:\n- This is the classic 3G packet core view. The same selection process can also return a P-GW address.\n- The APN is optional in the SGSN's check of the request, so a phone may not send one.\n- The full APN is a mandatory Network Identifier plus an Operator Identifier. The narration does not split them.\n- The HLR may store a wildcard instead of an APN, which lets the user select an APN that is not stored there.\n- After selecting the GGSN, the SGSN sends it a Create PDP Context Request. That step is not narrated.\n- The failure shown corresponds to SM cause #27, \"missing or unknown APN\". Other causes of failed data sessions are not covered.\n\nSources:\n- 3GPP TS 23.060 (Rel-18), Clause 9.2.2.1, Clause 14 and Annex A\n- 3GPP TS 23.003 (Rel-18), Clause 9.1\n- 3GPP TS 24.008 (Rel-18), Annex I, cause #27\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "The APN is the name a phone uses to ask for a data network or service. In classic 3G, the SGSN checks the request against subscription records, builds the full APN and asks DNS for the GGSN's address. If the name can't be resolved, the request can be rejected and that data session doesn't start.\n\nSimplified view. Sources: 3GPP TS 23.060, TS 23.003, TS 24.008. Narration is synthetic (text-to-speech)."
   },
   "hashtags": [
-    "#telecom",
-    "#3G",
     "#APN",
+    "#Telecom",
+    "#3G",
+    "#SGSN",
     "#GGSN",
-    "#shorts"
+    "#PacketCore",
+    "#NetworkEngineer",
+    "#TelecomInterview"
   ],
-  "pinned_comment": "Sources: Wikipedia (GPRS core network) and Electronics Notes. Simplified; telecom engineers, please correct me. Narration is synthetic.",
-  "engagement_question": "Which APN names did your operator use for internet and for MMS?",
+  "pinned_comment": "One detail left out: the HLR can hold a wildcard instead of an APN. That lets the user select an APN that isn't stored in the HLR. Source: 3GPP TS 23.060, Clause 14.",
+  "engagement_question": "When you see \"missing or unknown APN\", what do you check first?",
   "references": [
-    "Wikipedia, GPRS core network. https://en.wikipedia.org/wiki/GPRS_core_network",
-    "Wikipedia, Access Point Name. https://en.wikipedia.org/wiki/Access_Point_Name",
-    "Electronics Notes, 3G UMTS network architecture. https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php"
+    "3GPP TS 23.060, GPRS Service description; Stage 2, Clause 9.2.2.1, step 1, PDF p.232: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+    "IR.33 GPRS Roaming Guidelines, APN, General, PDF p.7: https://www.gsma.com/newsroom/wp-content/uploads/IR.33-v8.01.pdf",
+    "3GPP TS 23.060, GPRS Service description; Stage 2, Clause 9.2.2.1, step 4, PDF p.232: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+    "3GPP TS 23.060, GPRS Service description; Stage 2, Annex A.0, PDF p.353: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+    "IR.33 GPRS Roaming Guidelines, DNS, PDF p.7: https://www.gsma.com/newsroom/wp-content/uploads/IR.33-v8.01.pdf",
+    "3GPP TS 24.008, Mobile radio interface Layer 3 specification; Core network protocols; Stage 3, Annex I (session management cause values), cause #27, PDF p.770: https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/18.08.00_60/ts_124008v180800p.pdf",
+    "GTP Cause Values in Logs, GTPv1 cause values table (GTP codes, not the SM cause number): https://docs.paloaltonetworks.com/service-providers/10-2/mobile-network-infrastructure-getting-started/gtp/gtp-monitor-traffic/gtp-logs-cause-values"
   ],
-  "related_topic_ids": [
-    "T059",
-    "T061"
-  ],
-  "cover_file": "renders/T062-what-is-an-apn/20261225T174928Z-2e9642/cover.png",
   "disclosures": {
     "synthetic_voice": true,
     "altered_content_label": true
-  }
+  },
+  "cover_file": "renders/T062-what-is-an-apn/20261226T055540Z-94ed64/cover.png"
 }

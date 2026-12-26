@@ -1,18 +1,17 @@
 {
   "schema_version": 1,
   "topic_id": "T062",
-  "inputs_hash": "sha256:cd6ac2b95bf5188d836af2ee365013f6db73aef885af0156a9cee2e237afcc59",
-  "round": 1,
+  "inputs_hash": "sha256:0be169268fb1a48a5606106812fd59759a849862ebd8d61097143fc11eb4af58",
+  "round": 2,
   "mechanical": [
     {
-      "name": "npm run check (all)",
-      "result": "pass",
-      "detail": "checks pass"
+      "name": "npm run check",
+      "result": "pass"
     },
     {
-      "name": "npm run citations",
+      "name": "quotes found in sources",
       "result": "pass",
-      "detail": "4/4 excerpts verified"
+      "detail": "7/7"
     }
   ],
   "lenses": [
@@ -21,12 +20,34 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f0",
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The specification defines optional APN transmission but does not establish how frequently phones include it.",
+          "fix": "In classic 3G, the phone can send it to the SGSN, naming the network or service it wants.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Optionality applies to the presence of the APN information element in the activation request. The wording could imply that validating a supplied APN is discretionary.",
+          "fix": "The APN is an optional field in the phone's PDP context activation request.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
           "severity": "minor",
           "beat_id": "b04",
-          "issue": "The source page describes GPRS; the 3G packet core reuses the same GGSN and APN concepts but this is not separately cited.",
-          "fix": "Narration says \"the phone\" and \"PDP context\"; description states that the page describes GPRS.",
-          "status": "fixed"
+          "issue": "The small line 'full APN: network+operator' spans the full width between the two lifelines, so the dotted lines run into its first and last letters. '#27: missing/unknown APN' in b05 has the same problem.",
+          "fix": "Shorten these labels or wrap them onto two lines so they sit inside the lifelines with some padding, or give them a background that masks the dotted lines.",
+          "status": "open"
         }
       ]
     },
@@ -35,11 +56,11 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f2",
+          "id": "f4",
           "severity": "minor",
-          "beat_id": "b01",
-          "issue": "Acronyms are expanded only in the description, not on screen.",
-          "fix": "Accept for a 30 s short; defined in the description.",
+          "beat_id": "b03",
+          "issue": "The check appears as three stacked, connected cards: Phone's request, then Subscription, then SGSN validates. This reads as a path from the phone through the subscription to the SGSN, while the narration describes a single comparison made by the SGSN.",
+          "fix": "Show the request and the subscription records as two inputs that both feed one SGSN check, instead of a three-step chain.",
           "status": "open"
         }
       ]
@@ -47,27 +68,18 @@
     {
       "lens": "hook_retention_payoff",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f3",
-          "severity": "minor",
-          "beat_id": "b05",
-          "issue": "The payoff is a rule of thumb, not a measured result.",
-          "fix": "Accept.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     },
     {
       "lens": "originality_accessibility",
       "verdict": "pass",
       "findings": [
         {
-          "id": "f4",
+          "id": "f5",
           "severity": "minor",
           "beat_id": "b01",
-          "issue": "Illustrative scene only; no real measurements.",
-          "fix": "Accept.",
+          "issue": "In the three-lamp panel, the difference between working (green) and failed (red) for Request, Name and Session is shown by colour alone. The title says there is no data session, but nothing on the lamps marks Name as the failing part.",
+          "fix": "Add a tick on Request and a cross or question mark on Name and Session, or put a short state word under each lamp.",
           "status": "open"
         }
       ]

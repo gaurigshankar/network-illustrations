@@ -1,9 +1,10 @@
-// usage: npm run studio -- make <T064 | 3G-02-09> ... | status | review | note <T064> "text" | pack | sync-uploads
-import { spawnSync } from 'node:child_process'; import path from 'node:path'; import fs from 'node:fs'; import { root } from './lib/run.mjs'; import { NeedsAuthor } from './studio/ai.mjs';
-const [cmd, ...args] = process.argv.slice(2);
+// usage: npm run studio -- make <T064 | 3G-02-09> ... [--remake] | status | review | note <T064> "text" | pack | sync-uploads
+import { spawnSync } from 'node:child_process'; import path from 'node:path'; import fs from 'node:fs'; import { root } from './lib/run.mjs'; import { NeedsAuthor, OutOfAllowance } from './studio/ai.mjs';
+// --remake replaces an episode the author already approved. Agents may use it only when the author has asked for that episode to be remade.
+const [cmd, ...all] = process.argv.slice(2), args = all.filter((a) => a !== '--remake'), remake = all.includes('--remake');
 if (cmd === 'make' && args.length) {
   const { make } = await import('./studio/make.mjs'), { findTopic, setSeriesStatus } = await import('./studio/topics.mjs'); let bad = 0;
-  for (const k of args) { try { const { topic, slug } = findTopic(k), r = await make(topic, { slug }); setSeriesStatus(topic.id, 'gates_pending', r.episode); } catch (e) { bad++; console.log(`[${k}] ${e instanceof NeedsAuthor ? 'NEEDS YOU' : 'STOPPED'}: ${e.message}`); } }
+  for (const k of args) { try { const { topic, slug } = findTopic(k), r = await make(topic, { slug, remake }); setSeriesStatus(topic.id, 'gates_pending', r.episode); } catch (e) { bad++; console.log(`[${k}] ${e instanceof NeedsAuthor ? 'NEEDS YOU' : e instanceof OutOfAllowance ? 'PAUSED' : 'STOPPED'}: ${e.message}`); if (e instanceof OutOfAllowance) { bad = args.length - args.indexOf(k) + bad - 1; break; } } }
   console.log(`\n${args.length - bad} ready for review, ${bad} need attention.${bad ? ' Run the same command again to continue; finished steps are not repeated.' : ' Next: npm run studio -- review'}`); process.exitCode = bad ? 1 : 0;
 } else if (cmd === 'status') (await import('./studio/status.mjs')).printStatus();
 else if (cmd === 'review') (await import('./studio/review.mjs')).startReview();
