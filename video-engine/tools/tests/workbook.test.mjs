@@ -29,12 +29,13 @@ const topics = (ws) => {
   return out;
 };
 
+const N = JSON.parse(fs.readFileSync(new URL('../../data/topic-candidates.json', import.meta.url), 'utf8')).topics.length;
 test('built workbook has candidates, plain-value IDs and no formulas', async () => {
   const wb = await load(make());
   const ws = wb.getWorksheet('Topics');
   const t = topics(ws);
-  assert.equal(t.length, 63);
-  assert.deepEqual(t.map((x) => x.id), Array.from({ length: 63 }, (_, i) => `T${String(i + 1).padStart(3, '0')}`));
+  assert.equal(t.length, N);
+  assert.deepEqual(t.map((x) => x.id), Array.from({ length: N }, (_, i) => `T${String(i + 1).padStart(3, '0')}`));
   ws.eachRow((row) => row.eachCell((c) => assert.ok(!(c.value && typeof c.value === 'object' && 'formula' in c.value), `formula at ${c.address}`)));
   const headers = ws.getRow(1).values.slice(1);
   for (const h of ['Storyboard approval status', 'Draft-render approval status', 'Author insight', 'Monetization potential (1-5)', 'Interview relevance (1-5)'])
@@ -52,7 +53,7 @@ test('IDs are stable when rows are reordered', async () => {
   const wb = await load(f);
   const ws = wb.getWorksheet('Topics');
   const before = Object.fromEntries(topics(ws).map((t) => [t.name, t.id]));
-  const data = []; for (let r = 2; r <= 63; r++) data.push(ws.getRow(r).values);
+  const data = []; for (let r = 2; r <= N; r++) data.push(ws.getRow(r).values);
   data.reverse().forEach((vals, i) => { ws.getRow(i + 2).values = vals; });
   await wb.xlsx.writeFile(f);
   await syncWorkbook(f);
@@ -64,13 +65,13 @@ test('deleted IDs are never reused', async () => {
   const f = make();
   const wb = await load(f);
   const ws = wb.getWorksheet('Topics');
-  ws.spliceRows(64, 1); // delete T063 (last row)
-  ws.getRow(64).getCell(colOf(ws, 'topic_name')).value = 'A brand new topic';
+  ws.spliceRows(N + 1, 1); // delete the last topic row
+  ws.getRow(N + 1).getCell(colOf(ws, 'topic_name')).value = 'A brand new topic';
   await wb.xlsx.writeFile(f);
   const c = await syncWorkbook(f);
   assert.equal(c.ids.length, 1);
   const t = topics((await load(f)).getWorksheet('Topics')).find((x) => x.name === 'A brand new topic');
-  assert.equal(t.id, 'T064');
+  assert.equal(t.id, `T${String(N + 1).padStart(3, '0')}`);
 });
 
 test('sync never overwrites an existing ID', async () => {

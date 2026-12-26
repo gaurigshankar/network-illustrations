@@ -1,6 +1,7 @@
 // Citation checker (P1-7): confirms each claim's excerpt really occurs in its source and the stored hash matches.
 // Sources: repo-relative file path, or http(s) URL fetched once and cached in data/source-cache/ (RFC text URLs preferred).
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
+import { spawnSync } from 'node:child_process';
 import { sha256 } from './hash.mjs'; import { root } from './run.mjs';
 const unescapeJs = (s) => s.replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16)));
 export const normalise = (s) => unescapeJs(s).replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -14,13 +15,24 @@ export async function loadSource(src, { offline = false, fetchImpl = fetch } = {
   if (offline) return { error: `not cached and offline: ${url}` };
   const res = await fetchImpl(url, { headers: { 'user-agent': 'video-engine-citation-check' } });
   if (!res.ok) return { error: `HTTP ${res.status} for ${url}` };
-  const text = await res.text(); fs.writeFileSync(cp, text); return { text, url, origin: 'network' };
+  const buf = Buffer.from(res.arrayBuffer ? await res.arrayBuffer() : await res.text()); const pdf = buf.subarray(0, 1024).includes('%PDF-');
+  const text = pdf ? pdfText(buf) : new TextDecoder().decode(buf); if (pdf && text.trim().length < 200) return { error: `no readable text in PDF: ${url}` };
+  fs.writeFileSync(cp, text); return { text, url, origin: 'network' };
+}
+/** PDF bytes -> plain text through poppler's pdftotext. Form feeds (page breaks) are kept so a page number can be found. */
+export function pdfText(buf) {
+  const r = spawnSync('pdftotext', ['-enc', 'UTF-8', '-', '-'], { input: buf, encoding: 'utf8', maxBuffer: 1 << 28, timeout: 60000 });
+  if (r.error || r.status !== 0) throw new Error('pdftotext failed: ' + (r.error?.message ?? r.stderr.slice(0, 200))); return r.stdout;
 }
 /** @returns [{id, result: 'verified'|'excerpt_missing'|'hash_mismatch'|'error', detail}] */
 export async function checkCitations(research, opts = {}) {
   const out = [];
   for (const c of research.claims) {
-    const r = await loadSource(c.source, opts);
+    for (const [i, x] of (c.cross_checks ?? []).entries()) {
+      const q = await loadSource(x, opts).catch((e) => ({ error: String(e.message) })), ok = !q.error && normalise(q.text).includes(normalise(x.excerpt));
+      out.push({ id: `${c.id}/x${i + 1}`, result: ok ? 'verified' : q.error ? 'error' : 'excerpt_missing', detail: ok ? `${q.origin}: ${q.url}` : q.error ?? `excerpt not found in ${q.url}` });
+    }
+    const r = await loadSource(c.source, opts).catch((e) => ({ error: String(e.message) }));
     if (r.error) { out.push({ id: c.id, result: 'error', detail: r.error }); continue; }
     const hit = normalise(r.text).includes(normalise(c.source.excerpt));
     if (!hit) { out.push({ id: c.id, result: 'excerpt_missing', detail: `excerpt not found in ${r.url}` }); continue; }

@@ -1,9 +1,10 @@
-// Builds renders/upload-pack/: per-episode video, cover and copy-paste text, plus index.html with copy buttons and tick boxes.
-// Never uploads. Only episodes with all three gates approved are included; --uploaded=T006,T008 skips ones already on the channel.
-import fs from 'node:fs'; import path from 'node:path';
+// Builds a new dated folder in renders/upload-packs/ (older packs are kept: the uploader refers to their files): per-episode video, cover and copy-paste text, plus index.html with copy buttons and tick boxes.
+// Never uploads. Only episodes with all three gates approved, whose approved video is unchanged, and which data/uploads.json does not list as uploaded (or marks for replacement). --uploaded=T006,T008 skips more.
+import fs from 'node:fs'; import path from 'node:path'; import { finalVideo } from './lib/gates.mjs';
 const skip = new Set((process.argv.find(a => a.startsWith('--uploaded='))?.slice(11) || '').split(',').filter(Boolean));
-const out = 'renders/upload-pack'; fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
+const out = `renders/upload-packs/${new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-')}`; fs.mkdirSync(out, { recursive: true });
 const rd = f => JSON.parse(fs.readFileSync(f, 'utf8'));
+const uploaded = fs.existsSync('data/uploads.json') ? rd('data/uploads.json').videos : {};
 const order = []; const seen = new Set();
 const add = id => { if (!seen.has(id)) { seen.add(id); order.push(id); } };
 for (const v of rd('data/playlists/telecom-interview-basics.json').videos) add(v.id);
@@ -15,9 +16,10 @@ for (const id of order) {
   const e = eps[id]; if (!e || skip.has(id)) continue;
   let g, p; try { g = rd(`episodes/${e}/gates.json`); p = rd(`episodes/${e}/publish.json`); } catch { continue; }
   if (Object.values(g.gates).filter(x => x.status === 'approved').length !== 3) continue;
-  const runs = fs.existsSync(`renders/${e}`) ? fs.readdirSync(`renders/${e}`).filter(r => fs.existsSync(`renders/${e}/${r}/final.mp4`)).sort() : [];
-  if (!runs.length) { console.log('no render', id); continue; }
-  const run = runs.at(-1), n = String(rows.length + 1).padStart(2, '0'), dir = `${out}/${n}-${id}`;
+  const up = uploaded[id]?.youtube ?? []; if (up.some((v) => v.current !== false && !v.replace)) continue;
+  let fv; try { fv = finalVideo(`episodes/${e}`); } catch (x) { console.log('SKIPPED', id, x.message); continue; }
+  if (g.gates.final_video.approved_video_sha256 && g.gates.final_video.approved_video_sha256 !== fv.sha) { console.log('SKIPPED', id, 'video changed after approval'); continue; }
+  const run = fv.runId, n = String(rows.length + 1).padStart(2, '0'), dir = `${out}/${n}-${id}`;
   fs.mkdirSync(dir);
   fs.copyFileSync(`renders/${e}/${run}/final.mp4`, `${dir}/${id}.mp4`);
   if (fs.existsSync(`renders/${e}/${run}/cover.png`)) fs.copyFileSync(`renders/${e}/${run}/cover.png`, `${dir}/${id}-cover.png`);

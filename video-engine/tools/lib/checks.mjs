@@ -7,6 +7,9 @@ const GAP = 0.35;           // seconds between beats
 const FILES = ['research', 'hooks', 'script', 'storyboard', 'words', 'storyboard-review', 'qa', 'publish', 'gates'];
 const CHAIN = [['hooks', 'research'], ['script', 'hooks'], ['storyboard', 'script'], ['words', 'script']];
 
+/** Everything a viewer reads or hears, plus the claims behind it. An independent fact-check is only valid for this exact content. */
+export const contentHash = ({ research, script, storyboard, publish }) => hashJson({ claims: research.claims, beats: script.beats.map((b) => [b.id, b.narration]), screen: [storyboard.cover, storyboard.beats.map((b) => [b.beat_id, b.scene_module, b.params, b.on_screen_text])], publish: publish ? [publish.titles, publish.descriptions, publish.pinned_comment] : null });
+
 export function runChecks(a, ctx = {}) {
   const out = []; const add = (name, errs, okDetail = '') => out.push({ name, result: errs.length ? 'fail' : 'pass', detail: errs.length ? errs.join('; ') : okDetail });
   for (const f of FILES) if (a[f]) { const r = validate(f, a[f]); add(`schema:${f}`, r.errors); }
@@ -63,8 +66,14 @@ export function runChecks(a, ctx = {}) {
     }
     if (gates.gates.storyboard.status === 'approved' && gates.gates.script.status !== 'approved') errs.push('storyboard approved before script');
     if (gates.gates.final_video.status === 'approved' && gates.gates.storyboard.status !== 'approved') errs.push('final approved before storyboard');
+    // approvals made since 2026-12-25 name the exact MP4; older ones have no approved_video_sha256 and are left as they were
+    const fv = gates.gates.final_video; if (fv.status === 'approved' && fv.approved_video_sha256 && a.finalManifest && a.finalManifest.output.sha256 !== fv.approved_video_sha256) errs.push('final_video approval is stale (video re-rendered after approval)');
+    if (fv.status === 'approved' && fv.approved_hash && storyboard && fv.approved_hash !== hashJson(storyboard)) errs.push('final_video approval is stale (storyboard changed after approval)');
     add('gates_consistent', errs);
   }
+  if (a.factcheck && research && script && storyboard) add('factcheck_current', [
+    ...(a.factcheck.content_hash !== contentHash({ research, script, storyboard, publish: a.publish }) ? ['text changed after the last independent fact-check'] : []),
+    ...(a.factcheck.open?.length ? [`${a.factcheck.open.length} open finding(s)`] : [])]);
   if (a.review && storyboard) {
     const open = a.review.lenses.flatMap((l) => l.findings.filter((f) => f.status === 'open' && f.severity !== 'minor').map((f) => `${f.id} (${f.severity}) open`));
     add('no_open_blocker_or_major', open);

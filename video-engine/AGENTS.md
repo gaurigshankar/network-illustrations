@@ -29,6 +29,9 @@ Series trackers (expert-provided topic lists, not yet generated): `data/series/*
 `npm test` · `npm run check -- <ep>` (mechanical checks) · `npm run citations -- <ep>` · `npm run episode -- status <ep>` (what is next, who owns it) · `npm run voice -- <ep>` · `npm run render -- <ep> <voice-run> [--draft]` · `npm run review:plan -- <review.json>`.
 **Agents must never run `npm run approve`** (author-only, needs `AUTHOR_APPROVAL=1`). Always start a session with `npm run episode -- status <ep>`.
 
+## New episodes: use the studio (2026-12-25)
+`docs/38-studio-guide.md`. `npm run studio -- status | make <T### or 3G-02-09> | note | pack | sync-uploads`. Main claims need a Tier 1 source with a literal quote; PDFs work (`node tools/source-text.mjs <url> "<words>"`). **Agents must never approve through `npm run studio -- review`**: no simulated terminal, no reading the code, no submitting the form. `tools/spec-builder/` is for old episodes only.
+
 ## Phone-safe layout rules (permanent; learned 2026-12-22 from T012 being cropped on a real phone)
 Phones taller than 9:16 crop about 50 px off each side of a Short, and the app's top icons cover about the first 300 px. Every new scene and storyboard must obey:
 - **Horizontal:** all scene content inside **x 90..990** of 1080. No box, label, ring, bar or title may touch the side edges. Decorative shapes that grow (rings, glows) must be clipped to x 90..990 and y 200..1440 (give each clipPath a unique id per mount, because several scene instances share one document).
