@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "topic_id": "T023",
+  "inputs_hash": "sha256:84751fdc2864ca421b0382471221d8d5dfcbd9dd101f10262bdf064e41bb5e90",
+  "learning_outcome": "Explain how many private devices share one public address through address rewriting and a connection table.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone and your laptop share one public address, yet every reply finds the right one.",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "On the way out, the router rewrites each packet's source from a private address to its own public address.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "It tracks each active connection, and makes further changes to each packet, so that replies are not ambiguous.",
+      "claim_ids": [
+        "c03",
+        "c05"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "When a reply returns, the router uses that tracking data to pick which private address gets it.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "This works only when the conversation starts inside the private network.",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

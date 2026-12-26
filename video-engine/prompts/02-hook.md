@@ -1,0 +1,3 @@
+# Stage 2: Hook generation  (prepend `00-common.md`)
+Input: `research.json`. Output: `hooks.json` (`inputs_hash` = hash of research).
+Write >=5 spoken hooks (<= ~8 s, <= 22 words) across different frameworks (new reveal, contrast, misconception buster, prediction and reveal, failure story, interview challenge, open loop). Score 1-5: curiosity, clarity, relevance, novelty, credibility, payoff. Each cites `supporting_claim_ids` and states `payoff_beat`: what the video will actually show. Select the best hook that is **fully paid off**; reject overstatement, fake urgency, and teases the video cannot resolve. Hooks from `topic-candidates.json` are hypotheses to test, not decisions.

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "topic_id": "T005",
+  "stage": "review",
+  "prompt_version": "review-kit@1",
+  "model": "claude-sonnet-5-5",
+  "framework": "Open loop",
+  "lenses_used": [
+    "accuracy",
+    "pedagogy_cold_viewer",
+    "hook_retention_payoff",
+    "originality_accessibility"
+  ],
+  "inputs_hash": "sha256:2f1c36baf013e6ccc09e3fc36bd228bd2f7f88ce94a5ee815908554321bd7d5e",
+  "started_at": "2026-12-06T16:39:09Z",
+  "duration_s": 0,
+  "session_usage_note": "round 1: all four lenses ran sequentially in the SAME context as the author of the storyboard; independence is weaker than the plan requires"
+}

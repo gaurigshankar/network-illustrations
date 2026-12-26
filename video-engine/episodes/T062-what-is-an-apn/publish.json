@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "inputs_hash": "sha256:7f14f4efcae9e028f2d9916e8eea7732411c29072e5d9c62fce98c61a47d2fb0",
+  "titles": [
+    "What Is an APN? How a Phone Asks for Data",
+    "APN Explained: From Phone to SGSN to GGSN",
+    "Why an Unknown APN Can Stop Mobile Data"
+  ],
+  "descriptions": {
+    "youtube": "What is an APN, and what does the network do with it? This short follows an access point name from the phone to the SGSN, through DNS, to the address of the GGSN.\n\nSimplified or left out:\n- This is the classic 3G packet core view. The same selection process can also return a P-GW address.\n- The APN is optional in the activation request. The phone includes it when it selects a specific external network to connect to.\n- A DNS query is the normal way to find the gateway. In some cases another method is used instead.\n- The full APN is a mandatory Network Identifier plus an Operator Identifier. The narration does not split them.\n- The HLR may store a wildcard instead of an APN, which lets the user select an APN that is not stored there.\n- After selecting the GGSN, the SGSN sends it a Create PDP Context Request. That step is not narrated.\n- The failure shown corresponds to SM cause #27, \"missing or unknown APN\". Other causes of failed data sessions are not covered.\n\nSources:\n- 3GPP TS 23.060 (Rel-18), Clause 9.2.2.1, Clause 14 and Annex A\n- 3GPP TS 23.003 (Rel-18), Clause 9.1\n- 3GPP TS 24.008 (Rel-18), Clause 9.5.1 and Annex I, cause #27\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "The APN is the name a phone can use to ask for a data network or service. In classic 3G, the SGSN checks the request against subscription records, then normally builds the full APN and asks DNS for the GGSN's address. If the name can't be resolved, the request can be rejected and that data session doesn't start.\n\nSimplified view. Sources: 3GPP TS 23.060, TS 23.003, TS 24.008. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#APN",
+    "#Telecom",
+    "#3G",
+    "#SGSN",
+    "#GGSN",
+    "#PacketCore",
+    "#NetworkEngineer",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "One detail left out: the HLR can hold a wildcard instead of an APN. That lets the user select an APN that isn't stored in the HLR. Source: 3GPP TS 23.060, Clause 14.",
+  "engagement_question": "When you see \"missing or unknown APN\", what do you check first?",
+  "references": [
+    "3GPP TS 23.060, GPRS Service description; Stage 2, Clause 9.2.2.1, step 1, PDF p.232: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+    "IR.33 GPRS Roaming Guidelines, APN, General, PDF p.7: https://www.gsma.com/newsroom/wp-content/uploads/IR.33-v8.01.pdf",
+    "3GPP TS 23.060, GPRS Service description; Stage 2, Clause 9.2.2.1, step 4, PDF p.232: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+    "3GPP TS 23.060, GPRS Service description; Stage 2, Annex A.0, PDF p.353: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+    "IR.33 GPRS Roaming Guidelines, DNS, PDF p.7: https://www.gsma.com/newsroom/wp-content/uploads/IR.33-v8.01.pdf",
+    "3GPP TS 24.008, Mobile radio interface Layer 3 specification; Core network protocols; Stage 3, Annex I (session management cause values), cause #27, PDF p.770: https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/18.08.00_60/ts_124008v180800p.pdf",
+    "GTP Cause Values in Logs, GTPv1 cause values table (GTP codes, not the SM cause number): https://docs.paloaltonetworks.com/service-providers/10-2/mobile-network-infrastructure-getting-started/gtp/gtp-monitor-traffic/gtp-logs-cause-values",
+    "Mobile radio interface Layer 3 specification; Core network protocols; Stage 3, Table 9.5.1 and clause 9.5.1.1, printed page 462: https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/18.08.00_60/ts_124008v180800p.pdf",
+    "GPRS Service description; Stage 2, Annex A.2, printed page 354: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T062-what-is-an-apn/20261226T070854Z-bf908e/cover.png"
+}

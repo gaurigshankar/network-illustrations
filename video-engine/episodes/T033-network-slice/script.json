@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "topic_id": "T033",
+  "inputs_hash": "sha256:a3d8c66338c8b7c5fd7542697877b81842fec19299a565136af459745b29297b",
+  "learning_outcome": "Define a network slice as logical networks over one physical network, running end to end, with signalling standardised and construction left to implementation.",
+  "approx_duration_s": 31,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "One physical 5G infrastructure can support several logical networks, called slices.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "A slice can be tailored to what a particular application needs.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The idea is to split the resources along the data path into sets, each optimized for specific phones or use cases.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "That means slicing the RAN, transport and core separately, then joining them.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "The standards define how a slice is selected; building it is left to implementation.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

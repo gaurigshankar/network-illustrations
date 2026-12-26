@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "topic_id": "T012",
+  "inputs_hash": "sha256:15b7b430f8ba7a9626bdf938c715f7513ce68e26aed205a33e26648bec82eae1",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Wider pipe, same trip",
+    "scene_module": "pipe-trip",
+    "params": {
+      "title": "Wider pipe, same trip",
+      "stages": [
+        {
+          "t": 0,
+          "view": "wide"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "pipe-trip",
+      "params": {
+        "duration": 6,
+        "title": "Wider pipe, same trip",
+        "stages": [
+          {
+            "t": 0,
+            "view": "pipe"
+          },
+          {
+            "t": 1.2,
+            "view": "wide"
+          }
+        ]
+      },
+      "on_screen_text": "Wider pipe, same trip",
+      "visual": "a one-lane pipe widens to four lanes while the gold packet still crosses in the same time",
+      "animation": "pipe widens",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "pipe-trip",
+      "params": {
+        "duration": 7,
+        "title": "Bandwidth: data per second",
+        "stages": [
+          {
+            "t": 0,
+            "view": "wide"
+          }
+        ],
+        "labelPipe": "pipe width = bandwidth"
+      },
+      "on_screen_text": "Bandwidth: data per second",
+      "visual": "wide pipe with many packets passing",
+      "animation": "packets flow",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5,
+      "scene_module": "pipe-trip",
+      "params": {
+        "duration": 5,
+        "title": "Latency: time to arrive",
+        "stages": [
+          {
+            "t": 0,
+            "view": "pipe"
+          }
+        ],
+        "labelTrip": "trip time = latency"
+      },
+      "on_screen_text": "Latency: time to arrive",
+      "visual": "one lane, gold packet and a bar showing its trip",
+      "animation": "gold packet crosses",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "pipe-trip",
+      "params": {
+        "duration": 7,
+        "title": "A page is many requests",
+        "stages": [
+          {
+            "t": 0,
+            "view": "requests"
+          }
+        ]
+      },
+      "on_screen_text": "A page is many requests",
+      "visual": "four rows (HTML, script, image, image) each making a trip",
+      "animation": "packets cross one after another",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "pipe-trip",
+      "params": {
+        "duration": 7,
+        "title": "First request sets up",
+        "stages": [
+          {
+            "t": 0,
+            "view": "setup"
+          }
+        ]
+      },
+      "on_screen_text": "First request sets up",
+      "visual": "first row does a setup round trip, later rows start at once",
+      "animation": "blue setup packet then requests",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 8,
+      "scene_module": "pipe-trip",
+      "params": {
+        "duration": 8,
+        "title": "Width vs trip",
+        "stages": [
+          {
+            "t": 0,
+            "view": "pipe"
+          },
+          {
+            "t": 1.5,
+            "view": "wide"
+          }
+        ],
+        "labelPipe": "width = bandwidth",
+        "labelTrip": "trip = latency"
+      },
+      "on_screen_text": "Width vs trip",
+      "visual": "pipe widens, trip time unchanged, both labelled",
+      "animation": "pipe widens",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c01",
+        "c03"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T025",
+  "inputs_hash": "sha256:a50e119068d3f9c88bc77dc55c6e8a1ba43dc14c87eb0cd1acc284cb24d34d4d",
+  "titles": [
+    "How a router picks the next hop (5/12)",
+    "Longest prefix match in 30 seconds",
+    "Telecom basics 5/12: next hop"
+  ],
+  "descriptions": {
+    "youtube": "Part 5 of 12 (companion): Telecom engineering basics for an interview. IP routing works hop by hop. A routing table contains network and next-hop associations. One destination address may match several entries; the longest prefix match is the entry sharing the most leading bits. In IPv4 the sender sets the time-to-live field and routers reduce it along the route (IPv6 uses a Hop Limit field instead).\n\nSimplified: IPv4 view only; policy routing, equal-cost paths and MPLS (Multiprotocol Label Switching) are not covered. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia (Routing table, Longest prefix match, Time to live).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "How a router picks the next hop. Narration is synthetic.",
+    "tiktok": "Next hop and longest prefix match in 30 s. Narration is synthetic."
+  },
+  "hashtags": [
+    "#networking",
+    "#routing",
+    "#interview",
+    "#telecom",
+    "#CCNA",
+    "#shorts"
+  ],
+  "pinned_comment": "Part 5 of 12 in the playlist. Simplified; please correct me. Narration is synthetic.",
+  "engagement_question": "What is the trickiest longest-prefix example you have met?",
+  "references": [
+    "Wikipedia, Routing table. https://en.wikipedia.org/wiki/Routing_table",
+    "Wikipedia, Longest prefix match. https://en.wikipedia.org/wiki/Longest_prefix_match",
+    "Wikipedia, Time to live. https://en.wikipedia.org/wiki/Time_to_live"
+  ],
+  "related_topic_ids": [
+    "T024",
+    "T026",
+    "T028"
+  ],
+  "cover_file": "renders/T025-next-hop-longest-prefix/20261208T054638Z-2e3065/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

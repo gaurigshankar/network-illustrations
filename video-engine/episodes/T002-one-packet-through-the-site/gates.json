@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "topic_id": "T002",
+  "slug": "one-packet-through-the-site",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:c2b36d0cecda31f979454ddd62eea2af3194ead8a00d4db0467e777507993eca",
+      "approved_at": "2026-12-07T03:08:50Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:fcf61ab71e3a895439fc6fe99b79478b79f50a215b432daa373936f9ecd63b0f",
+      "approved_at": "2026-12-07T03:08:51Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:fcf61ab71e3a895439fc6fe99b79478b79f50a215b432daa373936f9ecd63b0f",
+      "approved_at": "2026-12-07T03:08:51Z",
+      "by": "author"
+    }
+  }
+}

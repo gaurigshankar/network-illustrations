@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "topic_id": "T005",
+  "inputs_hash": "sha256:ad77134eb0ceaf83dfe2e5e6aaee5c38f2deebf55fe006926cacb0cf76a2bec3",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Why the radio sits on the tower",
+    "scene_module": "tower-feeder",
+    "params": {
+      "title": "Why the radio sits on the tower",
+      "note": "Illustrative, not to scale",
+      "stages": [
+        {
+          "t": 0,
+          "layout": "ground"
+        },
+        {
+          "t": 1.5,
+          "layout": "top"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4,
+      "scene_module": "tower-feeder",
+      "params": {
+        "duration": 4,
+        "title": "Why up the tower?",
+        "note": "Radio right next to the antenna",
+        "stages": [
+          {
+            "t": 0,
+            "layout": "top"
+          }
+        ],
+        "meter": false
+      },
+      "on_screen_text": "Why is the radio up here?",
+      "visual": "tower with the radio beside the antenna",
+      "animation": "pulses travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "tower-feeder",
+      "params": {
+        "duration": 7,
+        "title": "Older layout",
+        "note": "Radio in the cabinet, long coax up",
+        "stages": [
+          {
+            "t": 0,
+            "layout": "ground"
+          }
+        ],
+        "meter": false
+      },
+      "on_screen_text": "Old: radio on the ground",
+      "visual": "radio in the cabinet, long orange coax up to the antenna",
+      "animation": "pulses travel up",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "tower-feeder",
+      "params": {
+        "duration": 7,
+        "title": "The cable weakens it",
+        "note": "Illustrative, not to scale",
+        "stages": [
+          {
+            "t": 0,
+            "layout": "ground"
+          }
+        ],
+        "meter": true
+      },
+      "on_screen_text": "Coax loses signal on the way up",
+      "visual": "pulses dim along the coax; signal bar low and red",
+      "animation": "pulses fade as they climb",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "tower-feeder",
+      "params": {
+        "duration": 7,
+        "title": "Move the radio up",
+        "note": "Only a short jumper left",
+        "stages": [
+          {
+            "t": 0,
+            "layout": "ground"
+          },
+          {
+            "t": 1.2,
+            "layout": "top"
+          }
+        ],
+        "meter": true
+      },
+      "on_screen_text": "Radio moves beside the antenna",
+      "visual": "radio rises, coax shortens, bar turns green",
+      "animation": "radio slides up the tower",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "tower-feeder",
+      "params": {
+        "duration": 7,
+        "title": "Fibre runs down",
+        "note": "Thin and light, replaces many coax",
+        "stages": [
+          {
+            "t": 0,
+            "layout": "top"
+          }
+        ],
+        "meter": true,
+        "highlight": "fibre"
+      },
+      "on_screen_text": "Fibre down to the cabinet",
+      "visual": "teal fibre highlighted between cabinet and radio",
+      "animation": "pulses travel up the fibre",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 9,
+      "scene_module": "tower-feeder",
+      "params": {
+        "duration": 9,
+        "title": "Why the radio is up here",
+        "note": "Less cable loss, lighter mast",
+        "stages": [
+          {
+            "t": 0.3,
+            "layout": "ground"
+          },
+          {
+            "t": 2.6,
+            "layout": "top"
+          }
+        ],
+        "meter": true
+      },
+      "on_screen_text": "Less loss, lighter cable",
+      "visual": "quick replay: radio rises and the bar goes green",
+      "animation": "replay of the move",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    }
+  ]
+}

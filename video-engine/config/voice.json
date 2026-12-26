@@ -1,0 +1,16 @@
+{
+  "frozen": "2026-12-05",
+  "engine": "kokoro-onnx",
+  "model_files": ["kokoro-v1.0.onnx", "voices-v1.0.bin"],
+  "model_source": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lang": "en-us",
+  "gap_between_beats_s": 0.35,
+  "loudness_target_lufs": -14,
+  "true_peak_db": -1.5,
+  "alignment": "faster-whisper tiny.en + sequence match to script words",
+  "lexicon": "spikes/p0-5/lexicon.json",
+  "licence_notes": "Weights stated Apache-2.0 on model card; kokoro-onnx MIT. No per-voice terms stated for af_heart. Keep MIT/Apache notices in repo credits.",
+  "changes_require": "author approval; changing voice mid-channel breaks brand consistency"
+}

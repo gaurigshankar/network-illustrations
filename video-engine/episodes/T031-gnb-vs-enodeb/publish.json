@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T031",
+  "inputs_hash": "sha256:85c24352399433c8d461fbae1af4d2d261624dac5555eb4969d5b5aae7c48875",
+  "titles": [
+    "gNodeB vs eNodeB: what actually changes",
+    "What a 5G icon can really mean",
+    "eNB, gNB, NSA and SA in 30 seconds"
+  ],
+  "descriptions": {
+    "youtube": "An eNodeB is the LTE base station; it communicates directly wirelessly with phones and interfaces with the evolved packet core. A gNodeB is the 5G base station; it transmits radio data to and receives it from user equipment, and its coverage area is a cell. In non-standalone mode the LTE eNB still controls the phone while an en-gNB provides extra radio resources (E-UTRA-NR dual connectivity); in standalone mode 5G runs on a 5G Core instead of existing LTE infrastructure.\n\nSimplified: a gNodeB can serve several cells; NG and Xn interfaces and the CU/DU split are not covered. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, ENodeB; 5G NR; 5G.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "gNodeB vs eNodeB. Narration is synthetic.",
+    "tiktok": "What a 5G icon can really mean. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#5G",
+    "#LTE",
+    "#gNB",
+    "#RAN",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (ENodeB, 5G NR, 5G) and ShareTechnote (LTE X2AP). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "RAN engineers: should I cover the CU/DU split next?",
+  "references": [
+    "ShareTechnote, LTE X2AP. https://www.sharetechnote.com/html/Handbook_LTE_X2AP.html",
+    "Wikipedia, ENodeB. https://en.wikipedia.org/wiki/ENodeB",
+    "Wikipedia, 5G NR. https://en.wikipedia.org/wiki/5G_NR",
+    "Wikipedia, 5G. https://en.wikipedia.org/wiki/5G"
+  ],
+  "related_topic_ids": [
+    "T035",
+    "T026"
+  ],
+  "cover_file": "renders/T031-gnb-vs-enodeb/20261207T060046Z-b0002a/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

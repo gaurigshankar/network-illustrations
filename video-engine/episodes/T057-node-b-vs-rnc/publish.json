@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T057",
+  "inputs_hash": "sha256:9980d86f9dc29071ec1311cee8af00fb3ca113b86d47d6e04ad739c387c96b67",
+  "titles": [
+    "Node B vs RNC: who decides what?",
+    "Node B and RNC in 3G: the split of work",
+    "What the RNC does and the Node B does"
+  ],
+  "descriptions": {
+    "youtube": "In 3G, the Node B has the radio transmitters and receivers that talk directly to phones. The RNC controls the Node Bs connected to it and carries out radio resource management and some of the mobility management functions, although not all; the Node B also takes part in resource management. The RNC controls each Node B with NBAP signalling over Iub. With HSDPA, more logic, such as fast retransmission handling, moved into the Node B to cut response time.\n\nSimplified: HSDPA scheduling and HARQ detail are not covered. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, Node B and Radio Network Controller; Electronics Notes, UTRAN.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Node B vs RNC: who decides what? Narration is synthetic.",
+    "tiktok": "Node B and RNC in 3G: the split of work. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#NodeB",
+    "#RNC",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia, Electronics Notes. Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "RAN engineers: what decision did you wish the Node B could make locally?",
+  "references": [
+    "Wikipedia, Node B. https://en.wikipedia.org/wiki/Node_B",
+    "Wikipedia, Radio Network Controller. https://en.wikipedia.org/wiki/Radio_Network_Controller",
+    "Electronics Notes, UMTS UTRAN. https://www.electronics-notes.com/articles/connectivity/3g-umts/radio-access-network-utra-utran.php"
+  ],
+  "related_topic_ids": [
+    "T053",
+    "T054"
+  ],
+  "cover_file": "renders/T057-node-b-vs-rnc/20261224T032616Z-c80d5f/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

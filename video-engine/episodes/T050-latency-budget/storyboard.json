@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "topic_id": "T050",
+  "inputs_hash": "sha256:fd3b1f1cabd61abf304de7af0f34b8111bab7229c5f1c3f952565ff3c3fc1b32",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "The latency budget",
+    "scene_module": "waterfall",
+    "params": {
+      "title": "The latency budget",
+      "labels": [
+        "Travel",
+        "Serialize",
+        "Queuing",
+        "Process"
+      ],
+      "steps": [
+        {
+          "t0": 0.2,
+          "t1": 1.2
+        },
+        {
+          "t0": 1.2,
+          "t1": 1.8
+        },
+        {
+          "t0": 1.8,
+          "t1": 2.6
+        },
+        {
+          "t0": 2.6,
+          "t1": 3.2
+        }
+      ],
+      "doneAt": 3.5,
+      "doneText": "Total",
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "waterfall",
+      "params": {
+        "duration": 6,
+        "title": "11/12 Latency combines",
+        "labels": [
+          "Travel",
+          "Serialize",
+          "Queuing",
+          "Process"
+        ],
+        "steps": [
+          {
+            "t0": 0.3,
+            "t1": 1.8
+          },
+          {
+            "t0": 1.8,
+            "t1": 2.6
+          },
+          {
+            "t0": 2.6,
+            "t1": 3.6
+          },
+          {
+            "t0": 3.6,
+            "t1": 4.4
+          }
+        ],
+        "doneAt": 4.8,
+        "doneText": "Combined"
+      },
+      "on_screen_text": "Several delays, combined",
+      "visual": "four bars run one after another",
+      "animation": "bars fill",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 5,
+        "title": "Light in fibre",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Vacuum",
+            "detail": "full speed of light"
+          },
+          {
+            "t": 2.2,
+            "label": "In fibre",
+            "detail": "about two thirds of that"
+          }
+        ]
+      },
+      "on_screen_text": "Fibre: ~2/3 of vacuum speed",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "Fibre route",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Site"
+          },
+          {
+            "id": "n1",
+            "label": "Fibre route"
+          },
+          {
+            "id": "n2",
+            "label": "Core"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          2.4,
+          4.6
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Rarely a straight line",
+      "visual": "dot follows the route in hops",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 5,
+        "title": "Propagation delay",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Fibre part",
+            "detail": "travel time in the cable"
+          },
+          {
+            "t": 2.2,
+            "label": "Propagation",
+            "detail": "one piece of the sum"
+          }
+        ]
+      },
+      "on_screen_text": "The propagation piece",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "waterfall",
+      "params": {
+        "duration": 6,
+        "title": "Further delays",
+        "labels": [
+          "Travel",
+          "Serialize",
+          "Queuing",
+          "Process"
+        ],
+        "steps": [
+          {
+            "t0": 0.2,
+            "t1": 0.9
+          },
+          {
+            "t0": 0.9,
+            "t1": 2.2
+          },
+          {
+            "t0": 2.2,
+            "t1": 3.6
+          },
+          {
+            "t0": 3.6,
+            "t1": 4.5
+          }
+        ],
+        "segmented": 2,
+        "doneAt": 4.9,
+        "doneText": "Combined"
+      },
+      "on_screen_text": "Further delay",
+      "visual": "bars run; queuing row drawn in chunks",
+      "animation": "bars fill",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 5,
+        "title": "The latency profile",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Delays combine",
+            "detail": "propagation, serialization"
+          },
+          {
+            "t": 2,
+            "label": "Profile",
+            "detail": "complex and variable"
+          }
+        ]
+      },
+      "on_screen_text": "Complex, variable",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    }
+  ]
+}

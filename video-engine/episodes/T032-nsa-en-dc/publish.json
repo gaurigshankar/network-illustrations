@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T032",
+  "inputs_hash": "sha256:90406bf132fd60f46c557cb7b82ce5d5a480dbd406558f2df624628f08ec2831",
+  "titles": [
+    "Non-standalone 5G can keep the LTE core: how EN-DC works",
+    "How a 4G eNB adds a 5G radio leg",
+    "Non-standalone 5G in 30 seconds"
+  ],
+  "descriptions": {
+    "youtube": "In non-standalone 5G with EN-DC, an LTE eNB and an en-gNB use X2 to coordinate the NR secondary node while the EPC remains the core network. The eNB asks the en-gNB to prepare NR resources, the en-gNB returns the admitted bearers and NR configuration, and the eNB configures the phone over LTE RRC.\n\nSimplified: the UE reconfiguration complete, NR random access, bearer split options (3, 3a, 3x) and the 5GC-based NSA options 4 and 7 are not covered. Narration is synthetic (text-to-speech).\n\nSources: ShareTechnote, LTE X2AP (cites 3GPP TS 36.423); Wikipedia, 5G.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Non-standalone 5G can keep the LTE core. Narration is synthetic.",
+    "tiktok": "How a 4G eNB adds a 5G radio leg. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#5G",
+    "#ENDC",
+    "#NSA",
+    "#RAN",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: ShareTechnote (LTE X2AP) and Wikipedia (5G). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "RAN engineers: should I cover bearer split options next?",
+  "references": [
+    "ShareTechnote, LTE X2AP. https://www.sharetechnote.com/html/Handbook_LTE_X2AP.html",
+    "Wikipedia, 5G. https://en.wikipedia.org/wiki/5G"
+  ],
+  "related_topic_ids": [
+    "T031",
+    "T035"
+  ],
+  "cover_file": "renders/T032-nsa-en-dc/20261207T061852Z-385fcf/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

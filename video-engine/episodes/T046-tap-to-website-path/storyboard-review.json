@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T046",
+  "inputs_hash": "sha256:b183844b86a3b0bc95d3e1202450477dc86a412450c2da707c627a7f265295d2",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The article review (docs/20, Codex) required: do not say the baseband wraps the IP packet in GTP-U; do not say the core is the only authenticator or the single exit; the reply returns through the current serving cell, not \"the same way\".",
+          "fix": "Applied: no GTP-U, no single-exit claim; narration is limited to the digitise-then-fibre step and \"carried across the backhaul into the mobile core\". Control plane vs user plane and the P-GW/UPF gateway are left to Parts 7 and 8.",
+          "status": "fixed"
+        },
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Sources are Wikipedia, MDN and the author explainer; no 3GPP text. The radio, backhaul and core steps follow the author explainer.",
+          "fix": "External telecom check before upload.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Acronyms are expanded only in the description, not on screen.",
+          "fix": "Accept for a 30 s short; defined in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The payoff is a rule of thumb, not a measured result.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Illustrative scene only; no real measurements.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "topic_id": "T025",
+  "inputs_hash": "sha256:facaacc2c217e9c228eaa1dd445eb0b02c2e82aa6f68e2d63784528e132dc2d3",
+  "learning_outcome": "Explain how a router picks a next hop and what longest prefix match means.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "IP routing works hop by hop. What does that mean for one packet?",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "A routing table contains network and next-hop associations.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "One address may match several entries. The longest prefix match is the entry sharing the most leading bits.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In IPv4, the sender sets the time-to-live field and routers reduce it along the route.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Hop-by-hop forwarding is a fundamental characteristic of IP routing.",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

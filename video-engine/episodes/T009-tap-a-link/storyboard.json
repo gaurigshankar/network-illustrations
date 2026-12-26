@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "topic_id": "T009",
+  "inputs_hash": "sha256:54dad9fb008d4e6ede2c0982c1a3adad9ad449165902a7aa71e3539e1011301f",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Four steps from tap to page",
+    "scene_module": "waterfall",
+    "params": {
+      "title": "Four steps from tap to page",
+      "steps": [
+        {
+          "t0": 0,
+          "t1": 0.01
+        },
+        {
+          "t0": 0,
+          "t1": 0.01
+        },
+        {
+          "t0": 0,
+          "t1": 0.01
+        },
+        {
+          "t0": 0,
+          "t1": 0.01
+        }
+      ],
+      "doneAt": 999,
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "waterfall",
+      "params": {
+        "duration": 7,
+        "title": "Step 1: look up",
+        "steps": [
+          {
+            "t0": 0.2,
+            "t1": 3.5
+          },
+          {
+            "t0": 99,
+            "t1": 100
+          },
+          {
+            "t0": 99,
+            "t1": 100
+          },
+          {
+            "t0": 99,
+            "t1": 100
+          }
+        ],
+        "doneAt": 999
+      },
+      "on_screen_text": "Look up the address",
+      "visual": "first row fills while the others wait",
+      "animation": "bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "waterfall",
+      "params": {
+        "duration": 6,
+        "title": "DNS: the address book",
+        "steps": [
+          {
+            "t0": 0.2,
+            "t1": 2.5
+          },
+          {
+            "t0": 99,
+            "t1": 100
+          },
+          {
+            "t0": 99,
+            "t1": 100
+          },
+          {
+            "t0": 99,
+            "t1": 100
+          }
+        ],
+        "doneAt": 999
+      },
+      "on_screen_text": "DNS = address book",
+      "visual": "first row replays: name matched to a server",
+      "animation": "bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "waterfall",
+      "params": {
+        "duration": 6,
+        "title": "Step 2: ask",
+        "steps": [
+          {
+            "t0": 0,
+            "t1": 0.01
+          },
+          {
+            "t0": 0.3,
+            "t1": 3
+          },
+          {
+            "t0": 99,
+            "t1": 100
+          },
+          {
+            "t0": 99,
+            "t1": 100
+          }
+        ],
+        "doneAt": 999
+      },
+      "on_screen_text": "HTTP request",
+      "visual": "row 1 done, second row fills",
+      "animation": "bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "waterfall",
+      "params": {
+        "duration": 7,
+        "title": "Step 3: receive packets",
+        "steps": [
+          {
+            "t0": 0,
+            "t1": 0.01
+          },
+          {
+            "t0": 0,
+            "t1": 0.01
+          },
+          {
+            "t0": 0.3,
+            "t1": 4.5
+          },
+          {
+            "t0": 99,
+            "t1": 100
+          }
+        ],
+        "doneAt": 999
+      },
+      "on_screen_text": "Small chunks: packets",
+      "visual": "third row fills as eight chunks",
+      "animation": "chunks appear one by one",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "waterfall",
+      "params": {
+        "duration": 7,
+        "title": "Step 4: assemble",
+        "steps": [
+          {
+            "t0": 0,
+            "t1": 0.01
+          },
+          {
+            "t0": 0,
+            "t1": 0.01
+          },
+          {
+            "t0": 0,
+            "t1": 0.01
+          },
+          {
+            "t0": 0.3,
+            "t1": 2.5
+          }
+        ],
+        "doneAt": 3,
+        "doneText": "Page ready"
+      },
+      "on_screen_text": "Assemble the page",
+      "visual": "fourth row fills, then Page ready",
+      "animation": "bar fills",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

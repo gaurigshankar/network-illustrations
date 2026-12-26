@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "inputs_hash": "sha256:d022288ae2c5a681a0770f3f7fc352a3671bf42545917359d661f89500f3f65e",
+  "learning_outcome": "Explain what an APN names, how the SGSN normally uses it to find a GGSN in classic 3G, and why an unresolvable APN can stop a data session.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "One unknown name can stop a phone's data session from starting. What is that name?",
+      "claim_ids": [
+        "c07"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "It's the APN, or access point name. In classic 3G, the phone can send it to the SGSN, naming the network or service it wants.",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The SGSN checks the request against the subscription records.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Then it normally builds the full APN and asks DNS for the address of the gateway, the GGSN.",
+      "claim_ids": [
+        "c05",
+        "c09"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "If the name can't be resolved, the request can be rejected, and that data session doesn't start.",
+      "claim_ids": [
+        "c07"
+      ]
+    }
+  ]
+}

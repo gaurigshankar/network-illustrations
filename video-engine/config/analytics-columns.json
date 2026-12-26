@@ -1,0 +1,10 @@
+{
+  "_note": "UNVERIFIED mapping from YouTube Studio CSV headers to metric keys. Studio's export headers were not available to me; export one real CSV and correct these before trusting imports. Matching is case-insensitive and exact.",
+  "views": ["Views"],
+  "viewed_pct": ["Viewed vs swiped away (%)", "Viewed (%)"],
+  "avg_view_duration_s": ["Average view duration (seconds)"],
+  "avg_pct_viewed": ["Average percentage viewed (%)"],
+  "subscribers_gained": ["Subscribers gained", "Subscribers"],
+  "shares": ["Shares"], "likes": ["Likes"], "comments": ["Comments"],
+  "video_id": ["Video", "Content", "Video ID"]
+}

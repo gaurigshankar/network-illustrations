@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T001",
+  "inputs_hash": "sha256:1deaeadcf3ff92fb3c4b0224e0892799aa2831eba354c48a6f5e1497ffd6ba73",
+  "learning_outcome": "Describe what happens at a cell site when mains power fails, and what the technician should do.",
+  "approx_duration_s": 45,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "The power goes out at a cell site. What keeps your phone working?",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Normally, rectifiers turn mains AC into DC power. That feeds the radio equipment and tops up the batteries.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "When the mains fails, the rectifiers lose their input and drop out. The batteries take over the whole load.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "As they drain, the voltage sags, and the site raises a low voltage alarm to the NOC. For a remote site, that is the first sign anyone gets.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "If it keeps falling, a low voltage disconnect sheds the non priority loads, to protect the batteries from deep discharge.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So the real fix is restoring the mains, not resetting anything at the cabinet.",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

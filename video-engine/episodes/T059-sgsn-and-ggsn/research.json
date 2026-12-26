@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T059",
+  "inputs_hash": "sha256:b70f1ccd02d4c946443a381afd551d3c332de099536033adf4c52ed2fcdc1c63",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The SGSN managed the data sessions.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Packet switched elements",
+        "excerpt": "The SGSN managed the data sessions",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "The SGSN also managed what were termed the PDP (Packet data Protocol) contexts.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Packet switched elements",
+        "excerpt": "it also managed what were termed the PDP",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The GGSN handled inter-working between the UMTS packet switched network and external packet switched networks, and could be considered as a very sophisticated router.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Packet switched elements",
+        "excerpt": "inter-working between the UMTS packet switched network and external packet switched networks",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "When the GGSN received data addressed to a specific user it checked if the user was active and then forwarded the data to the SGSN serving that UE (3GPP basis: an activated PDP context, TS 23.060 clause 9.6).",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+        "title": "Electronics Notes: 3G UMTS network architecture",
+        "type": "other",
+        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
+        "locator": "Packet switched elements",
+        "excerpt": "it checked if the user was active and then forwarded the data to the SGSN serving the particular UE",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "The SGSN and GGSN do the same job."
+  ],
+  "surprising_facts": [
+    "The GGSN works like a gateway router."
+  ],
+  "visual_opportunities": [
+    "net-map: PS core lit, then a sequence of data for a user"
+  ]
+}

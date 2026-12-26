@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "topic_id": "T058",
+  "inputs_hash": "sha256:7f761cc3e09589c8193c9bb0b5fbff38960c4e7ee13f8b6d59a008de69159c35",
+  "learning_outcome": "The viewer can explain that the MSC does circuit-switched switching and signalling for its area and, with the VLR, keeps track of the phone's location area and gets the information it needs to handle calls.",
+  "approx_duration_s": 29,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone moves to a new area. How does the network handle your next call?",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In classic GSM and UMTS, the MSC does switching and signalling for circuit-switched calls in its area.",
+      "claim_ids": [
+        "c01",
+        "c07",
+        "c08"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In normal service, your idle phone starts a location update when it enters a new location area. The MSC then normally passes that area's identity to a database, the VLR.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c09",
+        "c11"
+      ],
+      "pronunciation": [
+        {
+          "term": "VLR",
+          "say": "V L R"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "takeaway",
+      "narration": "For your next call, the MSC retrieves information from the VLR.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "VLR",
+          "say": "V L R"
+        }
+      ]
+    }
+  ]
+}

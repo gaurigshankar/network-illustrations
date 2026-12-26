@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T051",
+  "inputs_hash": "sha256:1af8ec8af6c903a497f4b5842e37ed4d1ea77436f7eef55adb9a0095bd7d37b0",
+  "learning_outcome": "Describe a systematic method for a \"cannot reach the website\" report.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A user says the website will not load. Start by defining the symptom.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "Troubleshooting is a logical, systematic search for the source of a problem.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Name the symptom: any unexpected behaviour is a symptom.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Then logically and systematically isolate the specific cause or causes.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "Do not treat a strategy as an algorithm to follow inflexibly.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Finally, confirm the fix restores the working state.",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

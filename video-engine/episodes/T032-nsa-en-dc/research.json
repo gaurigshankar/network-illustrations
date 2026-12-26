@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T032",
+  "inputs_hash": "sha256:8a7d45781b934eec25118078b397a0dbadce022ad56da6cf6837ef20567cffcc",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "5G networks can operate in Non-Standalone mode using existing LTE infrastructure or in Standalone mode using a dedicated 5G Core.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/5G",
+        "title": "Wikipedia: 5G",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Network deployment modes",
+        "excerpt": "5G networks can operate in Non-Standalone (NSA) mode using existing LTE infrastructure or Standalone (SA) mode using a dedicated 5G Core (5GC) network.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:8420836ad53558f03ced2835d12a44cca5b72c567440ceec02c36f5799ddb682"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "In EN-DC an LTE eNB and an en-gNB use X2 to coordinate the NR secondary node while the EPC remains the core network.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_X2AP.html",
+        "title": "ShareTechnote: LTE X2AP",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423; not normative)",
+        "locator": "Who Uses X2",
+        "excerpt": "In EN-DC, an LTE eNB and an en-gNB also use X2, but their task is to coordinate the NR secondary node while EPC remains the core network.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f0a8933f2d325d0341b69976a80cf30612aa68166002243df6952866337fd971"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "In EN-DC SgNB addition, the MeNB asks the en-gNB to prepare NR resources.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_X2AP.html",
+        "title": "ShareTechnote: LTE X2AP",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423; not normative)",
+        "locator": "How EN-DC SgNB Addition Works",
+        "excerpt": "The MeNB asks the en-gNB to prepare NR resources",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f0a8933f2d325d0341b69976a80cf30612aa68166002243df6952866337fd971"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "The en-gNB returns admitted bearers and NR configuration.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_X2AP.html",
+        "title": "ShareTechnote: LTE X2AP",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423; not normative)",
+        "locator": "How EN-DC SgNB Addition Works",
+        "excerpt": "The en-gNB returns admitted bearers and NR configuration",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f0a8933f2d325d0341b69976a80cf30612aa68166002243df6952866337fd971"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "The MeNB configures the UE over LTE RRC.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_X2AP.html",
+        "title": "ShareTechnote: LTE X2AP",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423; not normative)",
+        "locator": "How EN-DC SgNB Addition Works",
+        "excerpt": "The MeNB configures the UE over LTE RRC",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f0a8933f2d325d0341b69976a80cf30612aa68166002243df6952866337fd971"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "Release 15 added EN-DC between an eNB and an en-gNB to X2.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_X2AP.html",
+        "title": "ShareTechnote: LTE X2AP",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423; not normative)",
+        "locator": "What are the most common information carried over X2",
+        "excerpt": "Release 15 added EN-DC between an eNB and an en-gNB.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f0a8933f2d325d0341b69976a80cf30612aa68166002243df6952866337fd971"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A phone that shows 5G is on an all-5G network."
+  ],
+  "surprising_facts": [
+    "In EN-DC the LTE eNB still configures the phone over LTE RRC while the EPC remains the core."
+  ],
+  "visual_opportunities": [
+    "state cards; sequence-diagram pairs eNB/en-gNB and eNB/UE"
+  ]
+}

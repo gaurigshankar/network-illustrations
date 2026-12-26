@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T058",
+  "inputs_hash": "sha256:2334da36567b63d7c392cd6eb6e2c31039946a54a167dcec4cad47214b19265d",
+  "titles": [
+    "What Is an MSC? Call Control and Mobility Explained",
+    "MSC and VLR Explained: How Calls Follow a Moving Phone",
+    "MSC and VLR: Telecom Interview Basics"
+  ],
+  "descriptions": {
+    "youtube": "What does an MSC do when an idle phone moves to a new location area, and what does it use to handle the next call? This short follows one phone through a location update, the VLR and the next call.\n\nSimplified or left out: this covers circuit-switched service in classic GSM and UMTS, and a normal location update through the MSC by an idle phone in normal service. Moving during an active call is not covered. In a combined routing area and location area update, the SGSN forwards the location update to the VLR when one is needed. The HLR, the radio access network, paging, authentication, handover and the detailed call setup messages are not shown. Also left out: from Release 4, the MSC can, when needed, be implemented as two entities, an MSC Server for signalling and a CS Media Gateway for user data. SMS is left out too: a Service Centre stores and forwards messages, which can travel through the MSC or the SGSN.\n\nSources:\n3GPP TS 23.002, Network architecture (Release 1999 and Release 4)\n3GPP TS 23.205, Bearer-independent circuit-switched core network, Stage 2 (Release 4)\n3GPP TS 23.060, General Packet Radio Service, Service description, Stage 2 (Release 1999)\n3GPP TS 24.008, Mobile radio interface layer 3 specification, Core Network Protocols, Stage 3 (Release 1999)\n3GPP TS 23.040, Technical realization of the Short Message Service (Release 1999)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In normal service, your idle phone starts a location update when it enters a new location area. During a normal circuit-switched location update, the MSC passes the new area's identity to the VLR. The MSC then uses VLR information to handle calls. Scope: circuit-switched service in classic GSM and UMTS. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#telecom",
+    "#MSC",
+    "#VLR",
+    "#GSM",
+    "#UMTS",
+    "#corenetwork",
+    "#telecominterview"
+  ],
+  "pinned_comment": "Where does SMS fit? The SMS Service Centre stores and forwards the message. It is not part of the mobile network itself, though it may be integrated with an MSC. On the circuit-switched side, the message can pass between the phone's serving MSC and another MSC that connects to the Service Centre; signalling over the standardized E-interface between MSCs uses MAP. A phone can also send SMS through the SGSN instead of the MSC. Sources: 3GPP TS 23.002 and TS 23.040.",
+  "engagement_question": "If an interviewer asked how the MSC and VLR work together, what would you say first?",
+  "references": [
+    "3GPP TS 23.002: Network architecture, clause 4.1.2.1, PDF page 16: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "3G UMTS Network Architecture, Circuit switched elements: https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+    "3GPP TS 23.002: Network architecture, clause 3.4, PDF page 11: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "TELCOM 2720 Slides 11: 3G and UMTS overview, PDF page 11: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TS 23.002: Network architecture, clause 4.1.1.2, PDF page 14: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "3GPP TS 23.205: Bearer-independent circuit-switched core network; Stage 2, clause 5.1.1.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/123200_123299/123205/04.11.00_60/ts_123205v041100p.pdf",
+    "3GPP TS 23.002: Network architecture, Clause 4.1.2.1, PDF page 15: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2, Clause 6.9.1.3.1, step 3, PDF page 64: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.08.00_60/ts_123060v030800p.pdf",
+    "3GPP TS 24.008: Mobile radio interface layer 3 specification; Core Network Protocols; Stage 3, Clause 4.2.2.1: https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.05.00_60/ts_124008v030500p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T058-what-is-an-msc/20261226T211354Z-38e456/cover.png"
+}

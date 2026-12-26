@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T024",
+  "inputs_hash": "sha256:0a8262e7a0a4443e764d377204c0e85ec8621784786a77cdbac23556f4a23880",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your computer knows the next device IP address, but not its MAC address. So it asks the whole network.",
+      "framework": "Consequence first",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "How does a packet find the next device on the network?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Before your computer sends a packet, it shouts a question.",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "An IP address is not enough to deliver a packet on your own network.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Why does a router also need a MAC address?",
+      "framework": "Open loop",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 3,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Consequence-first: the question ripples across the network in the first seconds. h3 uses \"shouts\", which is colourful but means broadcast; the narration says \"asks the whole network\"."
+}

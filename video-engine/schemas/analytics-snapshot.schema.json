@@ -1,0 +1,9 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"analytics-snapshot","title":"analytics-snapshot (one video, one snapshot window)","type":"object","additionalProperties":false,
+ "required":["schema_version","topic_id","video_id","window","captured_at","source","metrics"],
+ "properties":{"schema_version":{"const":1},"topic_id":{"$ref":"common#/$defs/topicId"},"video_id":{"type":"string","minLength":3},
+  "window":{"enum":["24h","7d","28d"]},"captured_at":{"$ref":"common#/$defs/datetime"},"source":{"enum":["studio_csv_export","manual","api"]},
+  "format":{"type":"string"},"hook_id":{"type":"string"},"framework":{"type":"string"},"duration_s":{"type":"number"},
+  "metrics":{"type":"object","additionalProperties":false,"properties":{
+    "views":{"type":"integer","minimum":0},"viewed_pct":{"type":"number","minimum":0,"maximum":100,"description":"viewed (not swiped away) share, percent"},
+    "avg_view_duration_s":{"type":"number","minimum":0},"avg_pct_viewed":{"type":"number","minimum":0},
+    "subscribers_gained":{"type":"integer"},"shares":{"type":"integer","minimum":0},"likes":{"type":"integer","minimum":0},"comments":{"type":"integer","minimum":0}}}}}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "topic_id": "T004",
+  "stage": "review",
+  "prompt_version": "review-kit@1",
+  "model": "claude-sonnet-5-5",
+  "framework": "Misconception buster",
+  "lenses_used": [
+    "accuracy",
+    "pedagogy_cold_viewer",
+    "hook_retention_payoff",
+    "originality_accessibility"
+  ],
+  "inputs_hash": "sha256:63e3024d3ab315b7af9adcf77e99812014118e6ff2ef7b3f608b4fc1ad97420b",
+  "started_at": "2026-12-06T18:44:49Z",
+  "duration_s": 0,
+  "session_usage_note": "round 1: all four lenses ran sequentially in the SAME context as the author of the storyboard; independence is weaker than the plan requires"
+}

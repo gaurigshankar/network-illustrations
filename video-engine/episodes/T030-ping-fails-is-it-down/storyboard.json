@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "topic_id": "T030",
+  "inputs_hash": "sha256:03ff1114f41a4c83aed0a7bd26562ba2026537cb180e11d9ea8cd28cf12c1559",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Ping failed. Is it down?",
+    "scene_module": "sequence-diagram",
+    "params": {
+      "title": "Ping failed. Is it down?",
+      "actors": [
+        "You",
+        "Server"
+      ],
+      "messages": [
+        {
+          "t": 0.4,
+          "from": 0,
+          "to": 1,
+          "label": "Echo request"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "12b Ping got no reply",
+        "actors": [
+          "You",
+          "Server"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Echo request",
+            "sub": "ICMP"
+          }
+        ]
+      },
+      "on_screen_text": "No reply. Down?",
+      "visual": "request travels, no reply returns",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "What ping does",
+        "actors": [
+          "You",
+          "Host"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Echo request"
+          },
+          {
+            "t": 2.6,
+            "from": 1,
+            "to": 0,
+            "label": "Echo reply"
+          }
+        ]
+      },
+      "on_screen_text": "Echo out, echo back",
+      "visual": "request then reply arrows",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "No reply: why?",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Server down",
+            "detail": "one possible cause"
+          },
+          {
+            "t": 2.6,
+            "label": "ICMP blocked",
+            "detail": "a firewall may block it"
+          }
+        ]
+      },
+      "on_screen_text": "Down, or blocked?",
+      "visual": "three states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "Traceroute stars",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "You"
+          },
+          {
+            "id": "n1",
+            "label": "Hop 1"
+          },
+          {
+            "id": "n2",
+            "label": "Hop 2 *"
+          },
+          {
+            "id": "n3",
+            "label": "Hop 3"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          1.6,
+          2.9,
+          4.2
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "An asterisk: no answer in time",
+      "visual": "dot passes a silent hop",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 5,
+        "title": "Not the whole picture",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "One probe",
+            "detail": "one path, one moment"
+          },
+          {
+            "t": 2,
+            "label": "More evidence",
+            "detail": "before a verdict"
+          }
+        ]
+      },
+      "on_screen_text": "Not the whole picture",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    }
+  ]
+}

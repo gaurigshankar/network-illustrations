@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T056",
+  "inputs_hash": "sha256:6b644d13dc822328e549d4bc8dfebbfc649469440fa1f2eb7a660667a4afca5b",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "4/4 excerpts verified"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.5 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:24.10"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow movement and card highlights"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 says two doors to the core; payoff b04 shows both carry user and control traffic (c04)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "tertiary sources; AI telecom review applied (docs/19, docs/20)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Part of the 12-part interview-basics playlist (docs/19, docs/20). Human telecom check recommended before upload. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

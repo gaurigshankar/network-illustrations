@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T035",
+  "inputs_hash": "sha256:c8c9e0e53efb4091d04a2eb5a07fbc576f429535cb765cb37679b447d2cb2f5e",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "9/9 excerpts verified (ShareTechnote)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "External telecom-architect review (Codex, docs/15) said v1 was FIX FIRST: \"your call survives\" overstated (not every cell change is X2; handover can fail), \"admits the bearers\" was too absolute, forwarding is optional, the source (not the target) passes the radio command to the UE, and the path switch came without the UE arrival.",
+          "fix": "Applied: hook, b03, b04 and b05 reworded to what the source says; forwarding marked optional; UE arrival precedes the path switch. Beats are still the ordinary successful X2 case only.",
+          "status": "fixed"
+        },
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "Single secondary tutorial source; 3GPP TS 36.423 / 36.300 not read directly. Scope is the ordinary successful X2 handover only.",
+          "fix": "External AI telecom review applied; human or 3GPP check before upload.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "eNB, MME, X2, RRC are not expanded for a newcomer.",
+          "fix": "Define in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The hook promises survival; the payoff is the release of the old context.",
+          "fix": "Accept; the beats show the full order.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Actor boxes are generic names; labels at 44 px.",
+          "fix": "None needed.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T046",
+  "inputs_hash": "sha256:8ed61dee048377d1f1c572a23758d83c1dea383b36b70a6bb1eeb6f8c035f40e",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The Domain Name System translates readily memorized domain names to numerical addresses.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+        "title": "Wikipedia: Domain Name System",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Introduction",
+        "excerpt": "it translates readily memorized domain names to the numerical",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:761457244777d0938d0acf1d20130732fd0c5fb6d660c868b95720906171add5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "The RRU downconverts the signal and its ADC digitises it back into I/Q samples.",
+      "kind": "fact",
+      "source": {
+        "url": "docs/lte-signal-chain.html",
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "locator": "uplink: LNA, downconversion and ADC",
+        "excerpt": "downconverts it from RF, and the ADC digitises it back into I/Q samples",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The packet is carried unchanged across the backhaul network and delivered into the mobile core for routing onward.",
+      "kind": "fact",
+      "source": {
+        "url": "docs/lte-signal-chain.html",
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "locator": "uplink: backhaul and core",
+        "excerpt": "delivered into the mobile core for routing onward",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "The message is carried through the network of ISP networks to the destination network.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+        "title": "MDN: How does the Internet work?",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "ISP section",
+        "excerpt": "So the message from our network is carried through the network of ISP networks to the destination network.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:56fbd491f8856bd52054a8fd809cefdb035e97e4134ea4fc395fb2faf4381e11"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "The Internet consists of this whole infrastructure of networks.",
+      "kind": "fact",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+        "title": "MDN: How does the Internet work?",
+        "type": "other",
+        "publication": "MDN Web Docs (Mozilla)",
+        "locator": "ISP section",
+        "excerpt": "The Internet consists of this whole infrastructure of networks.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:56fbd491f8856bd52054a8fd809cefdb035e97e4134ea4fc395fb2faf4381e11"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "The tower sends your request straight to the website."
+  ],
+  "surprising_facts": [
+    "A tap crosses the radio, the site, backhaul, the core and other networks before the server answers."
+  ],
+  "visual_opportunities": [
+    "hop-path across six stops; state cards for the stops"
+  ]
+}

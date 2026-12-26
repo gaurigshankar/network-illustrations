@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "inputs_hash": "sha256:c5361c826a47f688257527b8d335443a6dfd0a50a0ee92e7ac2e8e323b4fc3b0",
+  "learning_outcome": "Viewers can explain that a PDP context is activated before data flows in classic 3G, and that it holds the address, APN, negotiated QoS and tunnel state, not just an IP address.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "What must a 3G phone set up before it can send packet data?",
+      "claim_ids": [
+        "c01",
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In classic 3G, it needs an active PDP context first.",
+      "claim_ids": [
+        "c09",
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "It asks the SGSN, normally giving PDP type, requested QoS, and an APN naming the external network or service.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "If it requests a dynamic address, a GGSN can allocate one. The SGSN may cut back the requested QoS.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So the setup is more than an IP address. The GGSN's context also stores the APN, negotiated QoS and tunnel endpoint ID.",
+      "claim_ids": [
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        }
+      ]
+    }
+  ]
+}

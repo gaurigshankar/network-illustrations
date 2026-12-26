@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T057",
+  "inputs_hash": "sha256:153e7dfc2222a9a70c5c03a91f6e33305669537d545fef104b067138c3935f73",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The Node B is the base station that provides the radio interface to mobile devices and has the radio transmitters and receivers.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Node_B",
+        "title": "Wikipedia: Node B",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Functionality",
+        "excerpt": "transmitter(s) and receiver(s) used to communicate directly with mobile devices",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:406283950451db9c6e170389dbb9ade91eb51bd474eaa4eb5c5359ba4e5beb67"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "The RNC controls the Node Bs that are connected to it.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/radio-access-network-utra-utran.php",
+        "title": "Electronics Notes: UMTS UTRA / UTRAN radio network subsystem",
+        "type": "other",
+        "publication": "Electronics Notes (independent tutorial site)",
+        "locator": "UTRAN and RNS",
+        "excerpt": "controls the Node Bs that are connected to it",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:55565bf219c92d80db8d101988f535d769b20716adbe7138378165a30e9d28bf"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The RNC undertakes radio resource management and some of the mobility management functions, although not all.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/radio-access-network-utra-utran.php",
+        "title": "Electronics Notes: UMTS UTRA / UTRAN radio network subsystem",
+        "type": "other",
+        "publication": "Electronics Notes (independent tutorial site)",
+        "locator": "UTRAN and RNS",
+        "excerpt": "The RNC undertakes the radio resource management and some of the mobility management functions, although not all",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:55565bf219c92d80db8d101988f535d769b20716adbe7138378165a30e9d28bf"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "The Node B participates with the RNC in the resource management.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/radio-access-network-utra-utran.php",
+        "title": "Electronics Notes: UMTS UTRA / UTRAN radio network subsystem",
+        "type": "other",
+        "publication": "Electronics Notes (independent tutorial site)",
+        "locator": "UTRAN and RNS",
+        "excerpt": "It participates with the RNC in the resource management.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:55565bf219c92d80db8d101988f535d769b20716adbe7138378165a30e9d28bf"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "With HSDPA, some logic such as retransmission is handled in the Node B for lower response times.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Node_B",
+        "title": "Wikipedia: Node B",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Functionality",
+        "excerpt": "some logic (e.g., retransmission) is handled in the Node B for lower response times",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:406283950451db9c6e170389dbb9ade91eb51bd474eaa4eb5c5359ba4e5beb67"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "The signalling protocol for the RNC to control a Node B is NBAP, carried over Iub.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Radio_Network_Controller",
+        "title": "Wikipedia: Radio Network Controller",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Protocols",
+        "excerpt": "control of the Node B by the RNC is called",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:59d266328b32f60a3b0b92dd50006dc8f846099b8a7ebbe9fe3c31b2677d8fdb"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "As far as a Node B is concerned, the RNC plays the controlling RNC role.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Radio_Network_Controller",
+        "title": "Wikipedia: Radio Network Controller",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "RNC roles",
+        "excerpt": "as far as the NodeB is concerned, the RNC may play a third role",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:59d266328b32f60a3b0b92dd50006dc8f846099b8a7ebbe9fe3c31b2677d8fdb"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "The RNC makes every radio decision, or the Node B only forwards signals."
+  ],
+  "surprising_facts": [
+    "The Node B takes part in resource management with the RNC, and HSDPA moved more logic into it."
+  ],
+  "visual_opportunities": [
+    "net-map plus cards"
+  ]
+}

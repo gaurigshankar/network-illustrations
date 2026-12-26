@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T006",
+  "inputs_hash": "sha256:a5d227d5ee9459e14fca6e3e8948922d86653f3f5fcefac9020c39ae25281880",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "7/7 excerpts verified (3 Wikipedia pages, author LTE explainer)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "All external claims come from Wikipedia, a tertiary source; the hexagon-cell picture is the textbook idealisation, real cell shapes are irregular.",
+          "fix": "Find a primary or textbook source (3GPP or antenna vendor note) before upload; say \"typically\" if the author prefers.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "\"Half power points\" is correct (3 dB down) but not defined for a newcomer; 66 degrees applies to a typical antenna, not all.",
+          "fix": "Narration already says \"a typical one\"; define half power only if retention data says viewers drop here.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Per-sector tuning is shown as different lengths and tilts, which could read as coverage prediction.",
+          "fix": "Wedge sizes are pictures only; keep the description note that the shapes are illustrative (no on-screen disclaimer per the panel rules).",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "b01 and b02 show the same static clover for about 12 seconds.",
+          "fix": "Consider merging b01 and b02 in a later cut, or animate the 120 degree arcs.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Colour alone separates the sectors; each wedge also carries a number, so it holds for colour-blind viewers.",
+          "fix": "None needed.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

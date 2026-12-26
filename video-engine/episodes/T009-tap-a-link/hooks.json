@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T009",
+  "inputs_hash": "sha256:53bf897c85296d0cdccccd0a2d0b6b16adc64db93dee655fc5df7e19fd2a9374",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Tap a link, and nothing loads until your phone knows the server address.",
+      "framework": "Consequence first",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "What does your phone do in the moments after you tap a link?",
+      "framework": "Open loop",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A web page never arrives in one piece.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Why does your phone ask for an address before it asks for the page?",
+      "framework": "Open loop",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Four steps stand between a tap and a page.",
+      "framework": "Number promise",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01",
+        "c03",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Consequence-first: the first row (look up) is already filling when the hook is spoken. Steps follow MDN order: DNS, HTTP request, packets, assembly. The \"200 OK\" step and TLS are left out to stay short. h3 says \"never\", an overclaim, so it is a scored alternative only."
+}

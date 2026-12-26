@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T026",
+  "inputs_hash": "sha256:e6c4dcb2cce579355837bcfd5fc83ec577cdf2e030c709576b958ff77aee15f8",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone's data crosses the mobile network, then exits through the PDN gateway.",
+      "framework": "Consequence first",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Where does mobile data leave the mobile network?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What does SGi connect?",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A phone can use more than one PDN gateway at once.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Which node does your phone data pass between the eNodeB and the PDN gateway?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the external telecom-architect review (docs/14): the \"PDN gateway = phone default gateway\" comparison was removed as misleading for telecom engineers (the UE does not use an Ethernet-style default gateway over the radio bearer). The episode now shows the user-plane path and the P-GW as the exit and entry point."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T999",
+  "inputs_hash": "sha256:233076902e56860d735367bf374355620345b887b21b704d94e2d5d5133d6b88",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A packet crosses several routers on its way to a server.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 1812",
+        "type": "rfc",
+        "locator": "section 3",
+        "excerpt": "illustrative excerpt text",
+        "retrieved": "2026-12-05",
+        "content_hash": "sha256:6700aa9d69a9946238df1b7bf3d09d3cf86a8c9ed7af49f130ae667723555848"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Each router forwards on the destination address.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 1812",
+        "type": "rfc",
+        "locator": "section 3",
+        "excerpt": "illustrative excerpt text",
+        "retrieved": "2026-12-05",
+        "content_hash": "sha256:6700aa9d69a9946238df1b7bf3d09d3cf86a8c9ed7af49f130ae667723555848"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "The packet flies straight to the server."
+  ]
+}

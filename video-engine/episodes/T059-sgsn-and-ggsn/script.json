@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "topic_id": "T059",
+  "inputs_hash": "sha256:d6ac0cd1800003367af281b64c906b634f3d1dafddff7574c786b83f8f25f3b9",
+  "learning_outcome": "Say the SGSN manages data sessions and PDP contexts, and the GGSN connects to external packet networks and passes a user's data to the serving SGSN.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Two key nodes in the 3G packet core: the SGSN and the GGSN.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "The SGSN managed the data sessions and the PDP contexts.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The GGSN handled inter-working with external packet networks, like a gateway router.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Normally, with an activated PDP context, the GGSN forwarded the data to the SGSN serving that phone.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "SGSN: sessions for the phone. GGSN: the gateway to external packet networks.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    }
+  ]
+}

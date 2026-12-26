@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T050",
+  "inputs_hash": "sha256:96b4742601447fbc39eaa6256feec98bde350c041c97ff84c91adee9de638f9e",
+  "learning_outcome": "Name the pieces that make up network latency and what sets the fibre part.",
+  "approx_duration_s": 28,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Latency is not one delay. It can be several, combined.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "Light in fibre travels at about two thirds of its vacuum speed, so distance costs time.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "To estimate that, you need the length of the fibre, which is rarely a straight line.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "That fibre part is the propagation delay.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "Serialization, queuing and processing add further delay.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Together they often make a complex and variable latency profile.",
+      "claim_ids": [
+        "c01"
+      ]
+    }
+  ]
+}

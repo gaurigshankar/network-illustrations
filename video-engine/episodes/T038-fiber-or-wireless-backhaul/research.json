@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T038",
+  "inputs_hash": "sha256:055b52204515797f469e8865a76d91d9e37ebfa589d94f884c79c5131b61b738",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The two main methods of mobile backhaul implementation are fiber-based backhaul and wireless point-to-point backhaul.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Backhaul_(telecommunications)",
+        "title": "Wikipedia: Backhaul (telecommunications)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked; the page is flagged as needing more citations)",
+        "locator": "Introduction",
+        "excerpt": "The two main methods of mobile backhaul implementations are fiber-based backhaul and wireless point-to-point backhaul.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:45adf481e199148d5bea951b331d6652499dce442ff4a0f7bb8eb6f1516dd19c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "A mobile backhaul connects a cell site towards the core network.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Backhaul_(telecommunications)",
+        "title": "Wikipedia: Backhaul (telecommunications)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked; the page is flagged as needing more citations)",
+        "locator": "Introduction",
+        "excerpt": "also referred to as a mobile-backhaul connects a",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:45adf481e199148d5bea951b331d6652499dce442ff4a0f7bb8eb6f1516dd19c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "Wireless backhaul is easy to deploy, cost efficient and can provide high capacity connectivity, for example multiple gigabits per second.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Backhaul_(telecommunications)",
+        "title": "Wikipedia: Backhaul (telecommunications)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked; the page is flagged as needing more citations)",
+        "locator": "Wireless vs. wireline backhaul",
+        "excerpt": "Wireless backhaul is easy to deploy, cost efficient and can provide high capacity connectivity, e.g., multiple gigabits per second",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:45adf481e199148d5bea951b331d6652499dce442ff4a0f7bb8eb6f1516dd19c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "Wireline fiber backhaul can provide practically endless capacity, but requires investment in deploying fiber as well as in optical equipment.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Backhaul_(telecommunications)",
+        "title": "Wikipedia: Backhaul (telecommunications)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked; the page is flagged as needing more citations)",
+        "locator": "Wireless vs. wireline backhaul",
+        "excerpt": "Wireline fiber backhaul, on the other hand, can provide practically endless capacity, but requires investment in deploying fiber as well as in optical equipment.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:45adf481e199148d5bea951b331d6652499dce442ff4a0f7bb8eb6f1516dd19c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "Wired backhaul is usually a very expensive solution and often impossible to deploy in remote areas, which makes wireless a more suitable or viable option.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Backhaul_(telecommunications)",
+        "title": "Wikipedia: Backhaul (telecommunications)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked; the page is flagged as needing more citations)",
+        "locator": "Available backhaul technologies",
+        "excerpt": "Wired is usually a very expensive solution and often impossible to deploy in remote areas, hence making wireless a more suitable and/or a viable option.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:45adf481e199148d5bea951b331d6652499dce442ff4a0f7bb8eb6f1516dd19c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "The choice of backhaul technology must take account of parameters such as capacity, cost and reach.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Backhaul_(telecommunications)",
+        "title": "Wikipedia: Backhaul (telecommunications)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked; the page is flagged as needing more citations)",
+        "locator": "Available backhaul technologies",
+        "excerpt": "must take account of such parameters as capacity, cost, reach",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:45adf481e199148d5bea951b331d6652499dce442ff4a0f7bb8eb6f1516dd19c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "Every cell site is connected by fiber."
+  ],
+  "surprising_facts": [
+    "Wireless backhaul can reach multiple gigabits per second."
+  ],
+  "visual_opportunities": [
+    "hop-path cell site to core; state cards for fiber, wireless, planning factors"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T032",
+  "inputs_hash": "sha256:95850d683ebef39d8c5a445b9f346cf47433b701e5309da20613c8d6f90b2d82",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Non-standalone 5G can leave the LTE core in place.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your phone said 5G. Was the whole network 5G?",
+      "framework": "Open loop",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "In EN-DC, who configures the phone: the eNB or the en-gNB?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "In EN-DC the EPC remains the core network.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "EN-DC is X2 between an eNB and an en-gNB.",
+      "framework": "Contrast",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c02",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Telecom-audience episode on non-standalone 5G (EN-DC). Builds on T031 but shows the signalling order. Sources: ShareTechnote X2AP page (cites 3GPP TS 36.423) and Wikipedia 5G. Scoped to EN-DC SgNB addition over X2 (option 3 family); no bearer split options, 5G core options or NR RRC details. Needs the external telecom review."
+}

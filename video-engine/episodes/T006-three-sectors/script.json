@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "topic_id": "T006",
+  "inputs_hash": "sha256:fc9c0773b1862fdd610af2cc10b1073aaaf79156acb0654764088d3172bb0f8f",
+  "learning_outcome": "Explain why a cell tower is built as three sectors and what each sector antenna does.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "From above, one tower looks like a three-leaf clover. Each leaf is one antenna's sector.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "Each antenna aims across about 120 degrees, so three cover the full circle.",
+      "claim_ids": [
+        "c01",
+        "c07"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Each beam is a fan, wide sideways and narrow up and down. A typical one is about 66 degrees wide at its half power points.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Each sector has its own antenna, so strength and angle can be set for each one.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "Towers sit where three cells meet, so one tower serves three cells.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So a tower is not one big circle. It is three aimed beams, each set up for its own patch of ground.",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    }
+  ]
+}

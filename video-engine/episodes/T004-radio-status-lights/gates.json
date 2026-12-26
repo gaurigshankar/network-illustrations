@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "topic_id": "T004",
+  "slug": "radio-status-lights",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:b645311ea14aea93f2e2d17ce843a63361581de64a8ed9d76495e7aab3aa0756",
+      "approved_at": "2026-12-06T21:27:22Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:d12c7a3340430d6e0c30095bb4c95d7e77ae644064f2ef62852424e1b8c007b3",
+      "approved_at": "2026-12-06T21:27:22Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:d12c7a3340430d6e0c30095bb4c95d7e77ae644064f2ef62852424e1b8c007b3",
+      "approved_at": "2026-12-06T21:27:23Z",
+      "by": "author"
+    }
+  }
+}

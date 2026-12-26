@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "topic_id": "T023",
+  "inputs_hash": "sha256:5267eec3d37e0c7e38028e4f7182305b8951165bc6c59c9a19b621a4dcf62d4a",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "One public address, many devices",
+    "scene_module": "nat-table",
+    "params": {
+      "title": "One public address, many devices",
+      "stages": [
+        {
+          "t": 0,
+          "view": "out"
+        }
+      ],
+      "rows": 2,
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "nat-table",
+      "params": {
+        "duration": 7,
+        "title": "One address, many devices",
+        "stages": [
+          {
+            "t": 0,
+            "view": "out"
+          },
+          {
+            "t": 3.5,
+            "view": "back"
+          }
+        ],
+        "rows": 2
+      },
+      "on_screen_text": "Shared public address",
+      "visual": "packet leaves the phone, source rewritten at the router, then a reply is rewritten back",
+      "animation": "token moves out and back",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "nat-table",
+      "params": {
+        "duration": 6,
+        "title": "Out: source rewritten",
+        "stages": [
+          {
+            "t": 0,
+            "view": "out"
+          }
+        ],
+        "rows": 0
+      },
+      "on_screen_text": "Private to public",
+      "visual": "the label changes at the router from the private to the public address",
+      "animation": "token moves and its label changes",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "nat-table",
+      "params": {
+        "duration": 7,
+        "title": "The router keeps a table",
+        "stages": [
+          {
+            "t": 0,
+            "view": "idle"
+          }
+        ],
+        "rows": 2
+      },
+      "on_screen_text": "Tracks each connection",
+      "visual": "table with two connections appears inside the router area",
+      "animation": "static table",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "nat-table",
+      "params": {
+        "duration": 6,
+        "title": "Back: use the table",
+        "stages": [
+          {
+            "t": 0,
+            "view": "back"
+          }
+        ],
+        "rows": 2
+      },
+      "on_screen_text": "Reply finds its device",
+      "visual": "reply returns and the matching row lights up",
+      "animation": "token moves back",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "nat-table",
+      "params": {
+        "duration": 7,
+        "title": "Only if it starts inside",
+        "stages": [
+          {
+            "t": 0,
+            "view": "blocked"
+          }
+        ],
+        "rows": 2
+      },
+      "on_screen_text": "No entry: dropped",
+      "visual": "an unsolicited packet reaches the router and stops",
+      "animation": "token stops at the router",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "topic_id": "T008",
+  "stage": "review",
+  "prompt_version": "review-kit@1",
+  "model": "claude-sonnet-5-5",
+  "framework": "Prediction & reveal",
+  "lenses_used": [
+    "accuracy",
+    "pedagogy_cold_viewer",
+    "hook_retention_payoff",
+    "originality_accessibility"
+  ],
+  "inputs_hash": "sha256:de1cdee760f3a5a041736729d07ef7c3cf73795a68dbfe85ac4a77776c0ee003",
+  "started_at": "2026-12-06T16:04:16Z",
+  "duration_s": 0,
+  "session_usage_note": "script v2 cycle, round 1 (delta over the script v1 findings): all four lenses ran sequentially in the SAME context as the author, not as independent passes; independence is weaker than the plan requires"
+}

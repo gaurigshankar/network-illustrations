@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "topic_id": "T007",
+  "inputs_hash": "sha256:a2fdd2e69dce48054172db0e9d48c2b00a7f15be939a8a2c2837a35705e980e7",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "After the tower: many networks",
+    "scene_module": "hop-path",
+    "params": {
+      "title": "After the tower: many networks",
+      "nodes": [
+        {
+          "id": "n0",
+          "label": "Cell site"
+        },
+        {
+          "id": "n1",
+          "label": "Mobile core"
+        },
+        {
+          "id": "n2",
+          "label": "ISP"
+        },
+        {
+          "id": "n3",
+          "label": "ISP"
+        },
+        {
+          "id": "n4",
+          "label": "ISP"
+        },
+        {
+          "id": "n5",
+          "label": "Website"
+        }
+      ],
+      "hopTimes": [
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ],
+      "showHop": false,
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 7,
+        "title": "After the tower",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Cell site"
+          },
+          {
+            "id": "n1",
+            "label": "Mobile core"
+          },
+          {
+            "id": "n2",
+            "label": "ISP"
+          },
+          {
+            "id": "n3",
+            "label": "ISP"
+          },
+          {
+            "id": "n4",
+            "label": "ISP"
+          },
+          {
+            "id": "n5",
+            "label": "Website"
+          }
+        ],
+        "hopTimes": [
+          0.2,
+          1.5,
+          2.8,
+          4.1,
+          5.4,
+          6.4
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Many networks to cross",
+      "visual": "dot hops from the cell site through the core and three ISP stations to the website",
+      "animation": "dot hops down the chain",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "Backhaul to the core",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Cell site"
+          },
+          {
+            "id": "n1",
+            "label": "Mobile core"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          4
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Backhaul: unchanged",
+      "visual": "dot travels from the cell site to the mobile core",
+      "animation": "dot moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 7,
+        "title": "Through ISP networks",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Mobile core"
+          },
+          {
+            "id": "n1",
+            "label": "ISP"
+          },
+          {
+            "id": "n2",
+            "label": "ISP"
+          },
+          {
+            "id": "n3",
+            "label": "Website"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          2.3,
+          4.3,
+          6
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Network of ISP networks",
+      "visual": "dot hops through two ISPs to the destination",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 7,
+        "title": "Each router: whole groups",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Router 1"
+          },
+          {
+            "id": "n1",
+            "label": "Router 2"
+          },
+          {
+            "id": "n2",
+            "label": "Router 3"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          3,
+          5.7
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "One rule, many addresses",
+      "visual": "dot passes three routers",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 6,
+        "title": "A network of networks",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Cell site"
+          },
+          {
+            "id": "n1",
+            "label": "Mobile core"
+          },
+          {
+            "id": "n2",
+            "label": "ISP"
+          },
+          {
+            "id": "n3",
+            "label": "ISP"
+          },
+          {
+            "id": "n4",
+            "label": "ISP"
+          },
+          {
+            "id": "n5",
+            "label": "Website"
+          }
+        ],
+        "hopTimes": [
+          0.2,
+          1.2,
+          2.2,
+          3.2,
+          4.2,
+          5.2
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "That is the Internet",
+      "visual": "full path replayed quickly",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    }
+  ]
+}

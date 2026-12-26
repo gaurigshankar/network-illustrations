@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "topic_id": "T057",
+  "inputs_hash": "sha256:0d4c7f6de4d9612d4dc7c90e0b779e2e339d2c8feafec5fa9ee2e8c340388251",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Node B vs RNC",
+    "scene_module": "net-map",
+    "params": {
+      "title": "Node B vs RNC",
+      "reveal": {
+        "iucs": 9,
+        "iups": 9,
+        "cs": 9,
+        "ps": 9
+      },
+      "focus": [
+        {
+          "t": 0,
+          "ids": [
+            "towers",
+            "iub",
+            "rnc"
+          ]
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "Node B or RNC?",
+        "reveal": {
+          "iucs": 9,
+          "iups": 9,
+          "cs": 9,
+          "ps": 9
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "towers"
+            ]
+          },
+          {
+            "t": 3,
+            "ids": [
+              "rnc"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Who decides what?",
+      "visual": "towers lit, then the RNC",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "Node B: the radio",
+        "reveal": {
+          "iucs": 9,
+          "iups": 9,
+          "cs": 9,
+          "ps": 9
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Node B does the radio",
+      "visual": "phones talk to the towers",
+      "animation": "dots flow on Uu",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 8,
+        "title": "RNC: resources + mobility",
+        "reveal": {
+          "iucs": 9,
+          "iups": 9,
+          "cs": 9,
+          "ps": 9
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc"
+            ]
+          },
+          {
+            "t": 4,
+            "ids": [
+              "towers",
+              "iub",
+              "rnc"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "RNC manages, Node B takes part",
+      "visual": "RNC lit, then Node B joins",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 5,
+        "title": "NBAP over Iub",
+        "actors": [
+          "Node B",
+          "RNC"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "NBAP",
+            "sub": "RNC controls the Node B"
+          }
+        ]
+      },
+      "on_screen_text": "NBAP over Iub",
+      "visual": "arrow from RNC to Node B",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Then HSDPA arrived",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Before",
+            "detail": "RNC side controls the radio"
+          },
+          {
+            "t": 3.4,
+            "label": "HSDPA",
+            "detail": "retransmission handled in the Node B"
+          }
+        ]
+      },
+      "on_screen_text": "HSDPA: logic moves in",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

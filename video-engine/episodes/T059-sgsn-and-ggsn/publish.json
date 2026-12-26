@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "topic_id": "T059",
+  "inputs_hash": "sha256:9a8db79fda14260bc9afaa82e6d3017f5d7ea8635e5d3affd300201e062f1cf1",
+  "titles": [
+    "SGSN vs GGSN in 3G",
+    "What the 3G packet core does",
+    "GGSN: the packet gateway"
+  ],
+  "descriptions": {
+    "youtube": "In the 3G UMTS packet core, the SGSN managed the data sessions and the PDP contexts. The GGSN handled inter-working between the UMTS packet switched network and external packet switched networks, like a gateway router. Normally, with an activated PDP context, the GGSN forwarded the data to the SGSN serving that phone.\n\nSimplified: the optional Direct Tunnel (user plane straight from the GGSN to the RNC) is not covered; GTP tunnelling, network-requested PDP context activation and quality-of-service negotiation are not covered; SGSN and GGSN functions can also be combined in one physical node. Narration is synthetic (text-to-speech).\n\nSource: Electronics Notes, 3G UMTS network architecture.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "SGSN vs GGSN in 3G. Narration is synthetic.",
+    "tiktok": "GGSN: the sophisticated router. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#SGSN",
+    "#GGSN",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: Electronics Notes (3G UMTS network architecture). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Packet core engineers: what was the busiest GGSN function in your network?",
+  "references": [
+    "Electronics Notes, 3G UMTS network architecture. https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php"
+  ],
+  "related_topic_ids": [
+    "T056",
+    "T058"
+  ],
+  "cover_file": "renders/T059-sgsn-and-ggsn/20261224T201655Z-84bd93/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

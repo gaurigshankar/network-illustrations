@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "topic_id": "T008",
+  "inputs_hash": "sha256:dac52f46142ec4ca0a22875062e79cfbfc1267e08d0f9075efd77bc4f52af1c1",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "23-27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified in RFC 9293"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Hook beat cites c01 (what the handshake is) but the question it asks is answered by c02.",
+          "fix": "Add c02 to b01 claim_ids (needs a script edit, so batch with the next script revision).",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "State labels show the client ESTABLISHED about one second after it sent the ACK; RFC 9293 Figure 6 shows it ESTABLISHED when it sends the ACK.",
+          "fix": "Set client ESTABLISHED at the time the ACK leaves, server ESTABLISHED when it arrives.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "\"The ACK itself takes up no sequence number\" is true of a bare (empty) ACK; the narration does not say bare.",
+          "fix": "Say \"a bare ACK\" at the next script revision.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "changes_requested",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "Cold viewer reading: \"SYN\", \"ACK\" and \"sequence numbers\" are never defined; the video teaches a count (three) but not what the messages mean.",
+          "fix": "Define SYN on screen where it first appears; keep narration unchanged (approved).",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The answer to the hook (\"old duplicate requests cause confusion\") is stated but the mechanism is not shown, so a newcomer cannot see why a third message helps.",
+          "fix": "Author decision: waive for v1, or revise the script and add a claim from RFC 9293 section 3.5.1 (old duplicate SYN, reset) plus a short visual.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "Six seconds of two static boxes: no change on screen between the hook and the first arrow.",
+          "fix": "Make states change during the beat (server CLOSED to LISTEN).",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "Seven-second static hold on the finished diagram at the payoff.",
+          "fix": "Replay the three messages as a quick recap.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "Legibility: arrow sub-labels (seq/ack values) are 32 px, below the 44 px body guideline and about 11 pt on a phone.",
+          "fix": "Raise sub-label size to 40 px.",
+          "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The channel promise includes a \"where it can break\" beat; none here. Generic handshake explainers are common, so this is the cheapest originality gain.",
+          "fix": "Optional: add a failure case (no reply to the SYN) in a future revision.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

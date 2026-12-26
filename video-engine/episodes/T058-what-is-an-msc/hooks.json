@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T058",
+  "inputs_hash": "sha256:8235d1b95f4b2638ea7616755d588b7228b2c172ca6a9e29acb57fcd3a5e1bc2",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone moves to a new area. How does the network handle your next call?",
+      "framework": "real question",
+      "payoff_beat": "The idle phone starts a location update, the MSC normally passes the location area identity to the VLR, and the MSC retrieves information from the VLR for the call.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03",
+        "c11"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "What does an MSC do when your phone enters a new location area?",
+      "framework": "interview question",
+      "payoff_beat": "Normally, it notices the registration and passes the location area identity to the VLR.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Your phone has changed area. How does the VLR find out?",
+      "framework": "cause and effect",
+      "payoff_beat": "The phone starts a location update, and the MSC normally passes the new area's identity to the VLR.",
+      "supporting_claim_ids": [
+        "c03",
+        "c11"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A roaming phone gets a call. Where does the MSC look for information?",
+      "framework": "visible situation",
+      "payoff_beat": "It retrieves information from the VLR.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Asked in an interview what an MSC is? Start with the area it serves.",
+      "framework": "interview prompt",
+      "payoff_beat": "The MSC does the circuit-switched switching and signalling for phones in its MSC area.",
+      "supporting_claim_ids": [
+        "c01",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one idle phone: it moves, it starts a location update, the VLR gets the new area's identity, and the MSC uses the VLR for the next call. The narration says 'in normal service' and 'idle' because the cited procedure specifies both conditions, and 'normally' for the MSC-to-VLR step because a combined update can go through the SGSN instead. The Release 4 split is a second idea, so it appears only in the description as something left out. SMS is covered in the pinned comment."
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T026",
+  "inputs_hash": "sha256:72a7aeb3309a3ae8f17f36120e0ab9a6e62070936bee7a42f979b3e03e6a0e00",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The Serving Gateway routes and forwards user data packets.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "SGW",
+        "excerpt": "The Serving Gateway routes and forwards user data packets",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The S-GW supports the S1-U interface with the eNodeB and the S5/S8 data plane interface with the PGW.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Protocols",
+        "excerpt": "SGW supports the S1-U interface with eNodeB and S5/S8 data plane interface with PGW",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The PDN Gateway provides connectivity from the UE to external packet data networks by being its point of exit and entry of traffic.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "PGW",
+        "excerpt": "provides connectivity from the User Equipment (UE) to external packet data networks (PDNs) by being its point of exit and entry of traffic",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "SGi is the interface between the P-GW and external networks, for example Internet access or corporate access.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Interfaces",
+        "excerpt": "SGi: this interface is defined between the P-GW and external networks, for example, Internet access, corporate access, etc.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "A UE may have simultaneous connectivity with more than one PDN gateway for accessing multiple packet data networks.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Evolved_Packet_Core",
+        "title": "Wikipedia: Evolved Packet Core",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "PGW",
+        "excerpt": "A piece of User Equipment may have simultaneous connectivity with more than one Packet Data Network Gateway for accessing multiple packet data networks.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:eb7d82811dacfe2e5f3a529895ccae25ef91655d77d42757fb1bd940c647dfd4"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "A phone has a default gateway like a home PC does."
+  ],
+  "surprising_facts": [
+    "A phone can be connected to more than one PDN gateway at once."
+  ],
+  "visual_opportunities": [
+    "hop-path: UE, eNodeB, S-GW, P-GW, external network"
+  ]
+}

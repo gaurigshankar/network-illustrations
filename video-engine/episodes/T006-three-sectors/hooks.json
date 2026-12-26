@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T006",
+  "inputs_hash": "sha256:a50b7e7e0a69b484d295502cb4387b10eb01016d0caad4fb59d82c75bb46728e",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "From above, one tower looks like a three-leaf clover. Each leaf is one antenna's sector.",
+      "framework": "Consequence first",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "One tower, three antennas. Why not one antenna facing everywhere?",
+      "framework": "Open loop",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A cell tower is not one big circle.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b06",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Why is a cell tower aimed in three directions at once?",
+      "framework": "Open loop",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Your phone talks to one third of a tower.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Consequence-first per the panel rules: the clover is on screen in the first frame and the final beat pays it off (three aimed beams, not one circle). h5 is weak on credibility (a phone may be served by more than one sector), kept only as a scored alternative."
+}

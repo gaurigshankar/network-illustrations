@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T060",
+  "inputs_hash": "sha256:21caeb82a0e3686f80b429ace81d3fd977452ad62de0016d8abeb89958da73bb",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Where does a 3G network keep your secret key?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The same secret key lives in two places: the AuC and your USIM.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "HLR vs AuC vs EIR: which holds what?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b01",
+      "supporting_claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Which 3G database checks if your phone is allowed on?",
+      "framework": "Consequence first",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A 3G core keeps subscriber, key and equipment data in three places.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b01",
+      "supporting_claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G chapter 2 series (3G-02-08). Every claim is a literal Electronics Notes UMTS architecture statement. The USIM is mentioned only through the AuC secret-key sentence; the authentication procedure itself (3G-02-09) is not described. Needs web-enabled review and a human telecom check."
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "topic_id": "T055",
+  "inputs_hash": "sha256:e16fc0945b79d9410bd0ba756a08b1df82d0671fcd6f3ab6bba41d453b4b5ee4",
+  "learning_outcome": "Say what Iur connects and what changes for a handover between two RNCs with and without it.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Two RNCs, one phone: what keeps the handover soft?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "In UTRAN, a phone can be near Node Bs that belong to different radio network controllers.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The Iur interface lets those two RNCs communicate with each other.",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "That open interface enables capabilities like soft handover.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Iur is not required. Without it, a handover between two RNCs becomes a hard handover.",
+      "claim_ids": [
+        "c04"
+      ]
+    }
+  ]
+}

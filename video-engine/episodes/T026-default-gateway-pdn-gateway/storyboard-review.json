@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "topic_id": "T026",
+  "inputs_hash": "sha256:5733dadeb7cc7223f070feebe356f79ba614dda71f25c8f8ae089050e7dd602d",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "27 checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified (Wikipedia Evolved Packet Core)"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "External telecom-architect review (Codex, docs/14) said v1 was DO NOT PUBLISH: \"PDN gateway = the phone default gateway\" is misleading for telecom engineers (the UE does not run an Ethernet-style default gateway over the radio bearer), the path omitted the eNodeB and S-GW, and \"more than one PDN gateway\" needed the multiple-PDN-connection qualifier.",
+          "fix": "Applied: the comparison is removed from narration, titles, cover and takeaway; the path is now UE, eNodeB, S-GW, P-GW, external network; multi-P-GW is stated as connections to more than one packet data network. The topic is no longer \"default gateway explained as a door\".",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The reviewer is an AI with no web access; claims rest on Wikipedia EPC and are not checked against 3GPP TS 23.401 / 29.281. GTP-U tunnel labels and the user/control plane split (the MME is not in the user path) are not drawn.",
+          "fix": "Before upload: have a human telecom engineer or the 3GPP text confirm; consider a follow-up showing GTP-U tunnels and the control plane.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "LTE (EPC) only; 5G uses a UPF.",
+          "fix": "Description states LTE only; a 5G variant is a candidate follow-up.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "SGi, PDN, S-GW and P-GW are not expanded for a newcomer.",
+          "fix": "Define in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "All beats are the same hop-path style.",
+          "fix": "Vary in a later revision.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Station labels are 40 px, just under the 44 px guideline.",
+          "fix": "Raise in a scene revision.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

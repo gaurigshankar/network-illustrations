@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "topic_id": "T031",
+  "inputs_hash": "sha256:af2fb6687184a267b775d560e8272cfe18cec3fd7aec63565c2708023a93122a",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "gNodeB vs eNodeB",
+    "scene_module": "state-timeline",
+    "params": {
+      "title": "gNodeB vs eNodeB",
+      "states": [
+        {
+          "t": 0.2,
+          "label": "eNodeB",
+          "detail": "LTE base station"
+        },
+        {
+          "t": 0.4,
+          "label": "gNodeB",
+          "detail": "5G base station"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "5G icon: radio added",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "eNodeB",
+            "detail": "LTE, still controls the UE"
+          },
+          {
+            "t": 3.2,
+            "label": "en-gNB",
+            "detail": "5G radio added alongside"
+          }
+        ]
+      },
+      "on_screen_text": "5G added alongside LTE",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "LTE: eNodeB",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "eNodeB",
+            "detail": "LTE base station, talks to phones by radio"
+          },
+          {
+            "t": 3.6,
+            "label": "EPC",
+            "detail": "the core the eNB interfaces with"
+          }
+        ]
+      },
+      "on_screen_text": "LTE base station: eNodeB",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "5G: gNodeB",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "gNodeB",
+            "detail": "5G base station"
+          },
+          {
+            "t": 3,
+            "label": "Radio",
+            "detail": "to and from the UE"
+          }
+        ]
+      },
+      "on_screen_text": "5G base station: gNodeB",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Non-standalone (NSA)",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "eNodeB",
+            "detail": "still controls the UE"
+          },
+          {
+            "t": 3.4,
+            "label": "en-gNB",
+            "detail": "provides extra radio resources"
+          }
+        ]
+      },
+      "on_screen_text": "NSA: eNB plus en-gNB",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Standalone (SA)",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "NSA",
+            "detail": "uses existing LTE infrastructure"
+          },
+          {
+            "t": 3,
+            "label": "SA",
+            "detail": "uses a dedicated 5G Core"
+          }
+        ]
+      },
+      "on_screen_text": "SA: 5G Core",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "content_hash": "sha256:034673bb4e582749c4f800ad2e8f8bb239136dbf5ee35b4428b53680aafb2bf1",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "The SGSN has the GGSN allocate a dynamic address, then a tag shows the SGSN may trim QoS.",
+          "problem": "The sequence places the initial SGSN QoS restriction after the GGSN response. The SGSN performs this restriction before sending the Create PDP Context Request, which carries the negotiated QoS. Further downgrading can occur during radio access bearer setup.",
+          "correction": "Show the SGSN restricting QoS first, followed by the Create PDP Context Request and Response carrying the dynamically allocated address.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=123",
+          "locator": "Clause 9.2.2.1, step 4, printed page 122",
+          "source_quote": "Create PDP Context Request (PDP Type, PDP Address, Access Point Name, QoS Negotiated",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows the Create PDP Context Request already carries QoS Negotiated, so the SGSN's initial restriction comes before the GGSN exchange. This is a picture-order problem: the storyboard should show the SGSN's possible QoS restriction first, then the Create PDP Context Request and Response with the dynamic address. The narration states both facts without claiming an order, so it is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "cover",
+          "severity": "minor",
+          "quote": "Before any data",
+          "problem": "The absolute wording includes circuit-switched user data, which does not require PDP context activation.",
+          "correction": "Before 3G packet data",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/122000_122099/122002/03.02.00_60/ts_122002v030200p.pdf#page=9",
+          "locator": "3GPP TS 22.002 V3.2.0, clause 3, Circuit Bearer Services",
+          "source_quote": "All asynchronous NT Bearer Services may support data compression to enhance user data throughput.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Claim c01 covers data sent on a PDP context, that is, packet data, so 'Before any data' is too broad. This is a cover label for the storyboard to change to 'Before 3G packet data'; the cover title should likewise say packet data. The spoken hook already says 'packet data', so the story is unchanged."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "The GGSN's copy also records whether the address is static or dynamic, the traffic flow template and the serving SGSN's IP address.",
+          "problem": "A traffic flow template is optional for an individual PDP context. The current wording implies every context has one. The same qualification applies to research claim c07.",
+          "correction": "The GGSN's copy also records whether the address is static or dynamic, the serving SGSN's IP address and the traffic flow template, if present.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=118",
+          "locator": "Clause 9.1, printed page 117",
+          "source_quote": "Each PDP context may be associated with a TFT.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says each PDP context 'may be associated with a TFT', so a traffic flow template is optional. The pinned comment now says 'if present', supported by added claim c08, which also qualifies c07. The narration does not mention the template."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "dynamic address, if asked",
+          "problem": "Requesting a dynamic address does not guarantee that the GGSN returns an allocated address. With External PDN Address Allocation, the response can contain 0.0.0.0 and address negotiation occurs after context activation.",
+          "correction": "Dynamic address, if allocated by GGSN.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "Clause 9.2.2.1, step 4, printed page 122",
+          "source_quote": "PDP Address is included if the GGSN allocated a PDP address.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from clause 9.2.2.1 says the PDP address is included if the GGSN allocated one, so 'if asked' is the wrong condition. This is a picture label, so the storyboard step should change it to 'dynamic address, if allocated' and make the b04 visual description match. The narration already says a GGSN 'can allocate one', so it is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b02",
+          "severity": "minor",
+          "quote": "In classic 3G, it needs an active PDP context first.",
+          "problem": "The statement is correct, but the supporting excerpt in c01 comes from clause 6.1.1.2, which defines the GSM-only STANDBY state. Clause 9.1.1 directly supports the requirement for UMTS.",
+          "correction": "Retain the narration and replace the c01 citation with clause 9.1.1.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "Clause 9.1.1, INACTIVE State, printed page 117",
+          "source_quote": "No data can be transferred.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified clause 9.1.1 quote directly supports the point that no data can be transferred while the PDP context is inactive. It is added as c09 and cited in the hook and b02. The narration is unchanged. c01 stays as a second citation because its excerpt explicitly states the activation requirement, but it no longer stands alone."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "The full message sequence, the SGSN to GGSN signalling, radio access bearer setup, secondary PDP contexts and later-release changes are not shown.",
+          "problem": "Beat b04 explicitly depicts SGSN–GGSN signalling through the Create PDP Context Request and Response.",
+          "correction": "Only selected signalling messages are shown. Radio access bearer setup, secondary PDP contexts and later-release changes are omitted.",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "Beat b04 shows a create request and reply between the SGSN and GGSN, so the description was wrong to say that signalling is not shown. No source is needed because this is a consistency error within the draft. The sentence now says only selected signalling messages are shown."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'normally giving PDP type, requested QoS, and an APN' a fair summary of the Release 99 Activate PDP Context Request, given that the phone may omit the APN?",
+    "Is 'a GGSN can allocate one' accurate enough for dynamic addressing, or should the narration mention that the address may come from an external network?",
+    "Is it acceptable to say the SGSN 'may cut back' requested QoS, leaving the mandatory limit to the subscribed profile to the description?",
+    "Is 'stores the APN' a fair short form for the APN network identifier currently used, as listed in the GGSN PDP context table?"
+  ]
+}

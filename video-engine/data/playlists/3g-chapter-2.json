@@ -1,0 +1,86 @@
+{
+ "schema_version": 1,
+ "playlist_id": "3g-chapter-2-network-architecture",
+ "series": "3G (WCDMA) series, chapter 2",
+ "title": "3G network architecture explained: radio network and core (UMTS/WCDMA)",
+ "description": "How a 3G (UMTS/WCDMA) network is built, one short at a time: the radio access network (Node B, RNC, the Iub, Iur and Iu interfaces) and the core network (MSC, SGSN, GGSN, HLR, AuC, EIR). Each video is about 30 seconds. Watch in order.\n\nSimplified for learners; telecom engineers, please correct us. Narration is synthetic (text-to-speech). Sources are listed in each video's description (Wikipedia, Electronics Notes, 3GPP).\n\nHop by Bit: networking and telecom, one hop at a time.",
+ "title_alternatives": [
+  "3G network architecture in 30-second videos",
+  "UMTS/WCDMA network explained: Node B, RNC, MSC, SGSN"
+ ],
+ "note": "Draft written 2026-12-25 with 9 of the 12 now-built chapter 2 Shorts approved; add the remaining ones (PDP context, APN, authentication, GTP, bearer and packet paths) and update the description before creating the playlist. Titles carry no part numbers because the final count is not fixed. Author creates the playlist and uploads manually.",
+ "videos": [
+  {
+   "position": 1,
+   "id": "T052",
+   "folder": "T052-utran-vs-core",
+   "title": "Where does the 3G radio network end?",
+   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "uploaded": false
+  },
+  {
+   "position": 2,
+   "id": "T053",
+   "folder": "T053-what-is-a-node-b",
+   "title": "What is a Node B? The 3G base station",
+   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "uploaded": false
+  },
+  {
+   "position": 3,
+   "id": "T054",
+   "folder": "T054-what-is-an-rnc",
+   "title": "What is an RNC? The 3G controller",
+   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "uploaded": false
+  },
+  {
+   "position": 4,
+   "id": "T057",
+   "folder": "T057-node-b-vs-rnc",
+   "title": "Node B vs RNC: who decides what?",
+   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "uploaded": false
+  },
+  {
+   "position": 5,
+   "id": "T055",
+   "folder": "T055-why-iur-matters",
+   "title": "Why Iur matters in 3G handover",
+   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "uploaded": false
+  },
+  {
+   "position": 6,
+   "id": "T056",
+   "folder": "T056-iu-cs-vs-iu-ps",
+   "title": "Iu-CS vs Iu-PS in 3G",
+   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "uploaded": false
+  },
+  {
+   "position": 7,
+   "id": "T058",
+   "folder": "T058-what-is-an-msc",
+   "title": "What is an MSC in 3G?",
+   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "uploaded": false
+  },
+  {
+   "position": 8,
+   "id": "T059",
+   "folder": "T059-sgsn-and-ggsn",
+   "title": "SGSN vs GGSN in 3G",
+   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "uploaded": false
+  },
+  {
+   "position": 9,
+   "id": "T060",
+   "folder": "T060-hlr-auc-eir",
+   "title": "HLR, AuC and EIR in 3G",
+   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "uploaded": false
+  }
+ ]
+}

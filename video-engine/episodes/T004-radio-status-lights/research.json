@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "topic_id": "T004",
+  "inputs_hash": "sha256:bf0915038ef6e2d2b3f1861c00024c85ae01ffbc285e132f5a1918004859d9f1",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A radio unit usually has three or four status indicators behind a small window on the underside or side.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, status-leds part",
+        "url": "docs/rru-field-guide.html",
+        "locator": "status-leds typicalValues",
+        "excerpt": "Usually three or four indicators behind a small window on the underside or side",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "Steady green usually means powered and running normally.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, status-leds part",
+        "url": "docs/rru-field-guide.html",
+        "locator": "status-leds typicalValues",
+        "excerpt": "Steady green: powered and running normally",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "Blinking green usually means starting up or loading software.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, status-leds part",
+        "url": "docs/rru-field-guide.html",
+        "locator": "status-leds typicalValues",
+        "excerpt": "Blinking green: starting up or loading software",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "Steady red usually means the radio has raised an active alarm; amber or blinking red means a warning or degraded state.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, status-leds part",
+        "url": "docs/rru-field-guide.html",
+        "locator": "status-leds typicalValues",
+        "excerpt": "Steady red: an active alarm the radio has raised; amber or blinking red: a warning or degraded state",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "The LED only tells you an alarm exists; read the actual alarm at the baseband unit or management system before touching hardware.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, status-leds part",
+        "url": "docs/rru-field-guide.html",
+        "locator": "status-leds commonFaults",
+        "excerpt": "Read the actual alarm at the baseband unit or management system before touching hardware; the LED only tells you an alarm exists.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "With all indicators dark, treat it as a DC problem, not a radio problem, and start at the cabinet breaker.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, status-leds part",
+        "url": "docs/rru-field-guide.html",
+        "locator": "status-leds commonFaults",
+        "excerpt": "Treat it as a DC problem, not a radio problem, and start at the cabinet breaker.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "The LED window is recessed and hard to read in daylight.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, status-leds part",
+        "url": "docs/rru-field-guide.html",
+        "locator": "status-leds onSiteAppearance",
+        "excerpt": "A recessed window a few centimetres across, hard to read in daylight",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c09",
+      "text": "The status lights give a local indication of power, alarms and whether the radio is transmitting.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, status-leds part",
+        "url": "docs/rru-field-guide.html",
+        "locator": "status-leds function",
+        "excerpt": "indication of power, alarms and whether the radio is transmitting",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "LED labels vary by vendor, for example RUN/ALM/RF, PWR/STAT/ACT or OPR/FLT.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, status-leds part",
+        "url": "docs/rru-field-guide.html",
+        "locator": "status-leds vendorAliases",
+        "excerpt": "Status or indicator LEDs (labels vary: RUN/ALM/RF, PWR/STAT/ACT, OPR/FLT)",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "Green is good and red is bad, so the colour is the whole diagnosis.",
+    "A dark radio means the radio is faulty."
+  ],
+  "surprising_facts": [
+    "An all-dark radio is usually a power problem, not a radio problem."
+  ],
+  "visual_opportunities": [
+    "led-panel: a status window whose lights change; readout line explains each state"
+  ]
+}

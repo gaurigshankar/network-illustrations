@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T004",
+  "inputs_hash": "sha256:63e3024d3ab315b7af9adcf77e99812014118e6ff2ef7b3f608b4fc1ad97420b",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "28 checks"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "9/9 excerpts verified in the author RRU guide"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "All claims come from one author source and LED meanings vary by vendor; narration says usually and the on-screen note says labels vary.",
+          "fix": "Add a vendor hardware guide as a second source if one can be fetched; otherwise keep the hedges.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The RF light is shown but never explained, so a cold viewer sees three lights and learns two.",
+          "fix": "Added claim c09 (power, alarms, whether the radio is transmitting) and an on-screen line in b02.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "Baseband unit is not defined for a cold viewer.",
+          "fix": "Accepted for v1; a later episode (T013) covers it.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "Payoff arrives at about 26 s of 45 s; the first 25 s is explaining states before the twist.",
+          "fix": "Accepted: each beat changes the lights, and b01 repeats the question visually.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b07",
+          "issue": "Author insight is the guide own field tip (shade the window); the author should confirm it is theirs to claim and add a real site story if they have one.",
+          "fix": "Author confirmed at gate 1 that the shade-the-window tip is theirs to claim.",
+          "status": "fixed"
+        }
+      ]
+    }
+  ]
+}

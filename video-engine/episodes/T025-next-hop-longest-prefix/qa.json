@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T025",
+  "inputs_hash": "sha256:a50e119068d3f9c88bc77dc55c6e8a1ba43dc14c87eb0cd1acc284cb24d34d4d",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.7 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:26.02"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow movement and card highlights"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 asks what hop by hop means; payoff b02-b05 show the table, the longest match, TTL and hop-by-hop forwarding"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "tertiary sources; AI telecom review applied (docs/19, docs/20)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Part of the 12-part interview-basics playlist (docs/19, docs/20). Human telecom check recommended before upload. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

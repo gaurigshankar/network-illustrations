@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="720" viewBox="0 0 1920 720">
+  <rect width="1920" height="720" fill="#0f1b2d"/>
+  <g transform="translate(88 128) scale(.68) translate(-780 -550)">
+    <path d="M820 760 L1000 640 L1180 720 L1340 600" fill="none" stroke="#38bdf8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#0f1b2d" stroke="#f8fafc" stroke-width="12">
+      <circle cx="820" cy="760" r="30"/><circle cx="1000" cy="640" r="30"/><circle cx="1180" cy="720" r="30"/>
+    </g>
+    <circle cx="1340" cy="600" r="38" fill="#fbbf24"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">
+    <text x="292" y="394" font-size="76" font-weight="700" fill="#f8fafc">Hop by Bit</text>
+    <g fill="#94a3b8" font-size="43">
+      <text x="1585" y="252">One packet,</text>
+      <text x="1585" y="314">phone to website,</text>
+      <text x="1585" y="376">in 30-second steps.</text>
+    </g>
+    <text x="1585" y="452" fill="#38bdf8" font-size="38">Sources cited.</text>
+  </g>
+</svg>

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T056",
+  "inputs_hash": "sha256:a2abd39bffa5dd6bb88559eafe3bba1fe2d0340227b81ca4c703675e6235cfb5",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "One RNC, two doors to the core: Iu-CS and Iu-PS.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Why does a 3G RNC have two interfaces to the core?",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Iu-CS vs Iu-PS: what is the difference?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Calls and data leave the 3G radio network through different interfaces.",
+      "framework": "Consequence first",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Iu is not one link: it comes in a circuit and a packet flavour.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G chapter 2 series (3G-02-16). Scoped to Wikipedia RNC article statements; deliberately says \"circuit-switched core\" and \"SGSN\", not just \"MGW\", after the web-enabled Codex review of T054 (the CS side has MSC Server signalling and a media gateway in Release 4 split cores). Needs web-enabled review and a human telecom check."
+}

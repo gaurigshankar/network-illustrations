@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "topic_id": "T034",
+  "inputs_hash": "sha256:1c9e2f7bd15bf8556a55810fc33fa9b2d5e005d7337bea064d3a5b9216dd9660",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "How a phone picks a cell",
+    "scene_module": "cell-pick",
+    "params": {
+      "title": "How a phone picks a cell",
+      "stages": [
+        {
+          "t": 0,
+          "view": "pick"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "cell-pick",
+      "params": {
+        "duration": 7,
+        "title": "Three cells, one phone",
+        "stages": [
+          {
+            "t": 0,
+            "view": "scan"
+          }
+        ]
+      },
+      "on_screen_text": "Hearing three cells",
+      "visual": "three towers pulse toward the phone",
+      "animation": "links pulse",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "cell-pick",
+      "params": {
+        "duration": 5,
+        "title": "Cell search comes first",
+        "stages": [
+          {
+            "t": 0,
+            "view": "scan"
+          }
+        ]
+      },
+      "on_screen_text": "First step: cell search",
+      "visual": "same scan view",
+      "animation": "links pulse",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "cell-pick",
+      "params": {
+        "duration": 7,
+        "title": "Each cell has an ID",
+        "stages": [
+          {
+            "t": 0,
+            "view": "scan"
+          },
+          {
+            "t": 1.5,
+            "view": "ids"
+          }
+        ]
+      },
+      "on_screen_text": "One of 504 IDs",
+      "visual": "ID badges appear under each tower",
+      "animation": "IDs appear",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "cell-pick",
+      "params": {
+        "duration": 7,
+        "title": "Pick the strongest",
+        "stages": [
+          {
+            "t": 0,
+            "view": "ids"
+          },
+          {
+            "t": 2.2,
+            "view": "pick"
+          }
+        ]
+      },
+      "on_screen_text": "Strongest PSS wins",
+      "visual": "the strongest link turns amber and the others fade",
+      "animation": "links resolve",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "cell-pick",
+      "params": {
+        "duration": 6,
+        "title": "Then read its broadcast",
+        "stages": [
+          {
+            "t": 0,
+            "view": "pick"
+          },
+          {
+            "t": 1.5,
+            "view": "read"
+          }
+        ]
+      },
+      "on_screen_text": "Reads the MIB",
+      "visual": "a card shows that the phone reads the broadcast",
+      "animation": "card appears",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

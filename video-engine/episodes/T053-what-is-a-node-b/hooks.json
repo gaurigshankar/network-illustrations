@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T053",
+  "inputs_hash": "sha256:d689b286454f42fffcecf7ac8946dda71a96e15ffdad822977e9d0b4458e110b",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A Node B is more than an antenna, and HSDPA gave it more to do.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "What is a Node B, and what does it leave to the RNC?",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What do we call a 3G base station?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b02",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A Node B can serve several sectors from one site.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A Node B is not a mini RNC; it does the radio and takes orders.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 2,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G (WCDMA) chapter 2 series (3G-02-01). Telecom-audience definition episode. Scoped to what the Wikipedia article supports: base station, radio transmitters and receivers, WCDMA air interface, traditionally minimal functionality, controlled by the RNC over Iub, several sectors, and HSDPA moving retransmission handling into the Node B. Avoids absolutes about what the Node B never does. Needs web-enabled Codex review and a human telecom check."
+}

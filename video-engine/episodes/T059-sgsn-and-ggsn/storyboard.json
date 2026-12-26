@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "topic_id": "T059",
+  "inputs_hash": "sha256:5f47b5c8b5d236045465e26fbc50a25cae53060df4fd8ac80017c2e985d00f47",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "SGSN and GGSN",
+    "scene_module": "net-map",
+    "params": {
+      "title": "SGSN and GGSN",
+      "reveal": {
+        "utran": 9
+      },
+      "labels": {
+        "ps": "SGSN"
+      },
+      "focus": [
+        {
+          "t": 0,
+          "ids": [
+            "rnc",
+            "iups",
+            "ps"
+          ]
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "SGSN and GGSN",
+        "labels": {
+          "ps": "SGSN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Two packet-core nodes",
+      "visual": "PS cloud lit",
+      "animation": "cloud glows",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 8,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 8,
+        "title": "SGSN: the sessions",
+        "labels": {
+          "ps": "SGSN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc",
+              "iups",
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Data sessions, PDP contexts",
+      "visual": "RNC to the PS core",
+      "animation": "dots flow down Iu-PS",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "GGSN: the gateway",
+        "labels": {
+          "ps": "GGSN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "External packet networks",
+      "visual": "PS cloud relabelled GGSN",
+      "animation": "cloud glows",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 8,
+        "title": "Data for a user",
+        "actors": [
+          "GGSN",
+          "SGSN"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "user data",
+            "sub": "normally: activated PDP context"
+          }
+        ]
+      },
+      "on_screen_text": "GGSN forwards to the SGSN",
+      "visual": "one arrow GGSN to SGSN",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "Two different jobs",
+        "labels": {
+          "ps": "SGSN"
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "ps"
+            ]
+          },
+          {
+            "t": 3,
+            "ids": [
+              "rnc",
+              "iups",
+              "ps"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "SGSN sessions, GGSN gateway",
+      "visual": "PS cloud lit",
+      "animation": "cloud glows",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    }
+  ]
+}

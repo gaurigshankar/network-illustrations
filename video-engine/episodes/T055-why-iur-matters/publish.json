@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T055",
+  "inputs_hash": "sha256:54f7cc6d0fc247a83aeec9f49d83dcdb190f60f4472426393ebb1ca512464585",
+  "titles": [
+    "Why Iur matters in 3G handover",
+    "What is the Iur interface?",
+    "Soft vs hard handover between two RNCs"
+  ],
+  "descriptions": {
+    "youtube": "In 3G UTRAN, a phone can be served near Node Bs that belong to different radio network controllers (RNCs). The Iur interface lets two RNCs communicate with each other, and that open interface enables capabilities like soft handover. Iur is not required: without it, a handover between two RNCs becomes a hard handover.\n\nSimplified: serving and drift RNC roles are not covered. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, Radio Network Controller; UMTS Terrestrial Radio Access Network; Electronics Notes, UTRAN.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Why Iur matters in 3G handover. Narration is synthetic.",
+    "tiktok": "Soft vs hard handover between two RNCs. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#Iur",
+    "#handover",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (RNC, UTRAN), Electronics Notes. Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "RAN engineers: did you ever see a missing Iur cause hard handovers in the field?",
+  "references": [
+    "Wikipedia, Radio Network Controller. https://en.wikipedia.org/wiki/Radio_Network_Controller",
+    "Electronics Notes, UMTS UTRAN. https://www.electronics-notes.com/articles/connectivity/3g-umts/radio-access-network-utra-utran.php"
+  ],
+  "related_topic_ids": [
+    "T052",
+    "T054"
+  ],
+  "cover_file": "renders/T055-why-iur-matters/20261224T032827Z-3ee072/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

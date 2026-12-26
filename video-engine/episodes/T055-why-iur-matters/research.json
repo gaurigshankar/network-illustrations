@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T055",
+  "inputs_hash": "sha256:c73a0ffc861d7f5f5c20d7f88c515240fde922ff921ff4d0b7b36c44a483d2a9",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The Iur interface allows communication between different RNCs within the UTRAN.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/radio-access-network-utra-utran.php",
+        "title": "Electronics Notes: UMTS UTRA / UTRAN radio network subsystem",
+        "type": "other",
+        "publication": "Electronics Notes (independent tutorial site)",
+        "locator": "UTRAN and RNS",
+        "excerpt": "The Iur interface allows communication between different RNCs within the UTRAN.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:55565bf219c92d80db8d101988f535d769b20716adbe7138378165a30e9d28bf"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "The open Iur interface enables capabilities like soft handover to occur.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/radio-access-network-utra-utran.php",
+        "title": "Electronics Notes: UMTS UTRA / UTRAN radio network subsystem",
+        "type": "other",
+        "publication": "Electronics Notes (independent tutorial site)",
+        "locator": "UTRAN and RNS",
+        "excerpt": "The open Iur interface enables capabilities like soft handover to occur",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:55565bf219c92d80db8d101988f535d769b20716adbe7138378165a30e9d28bf"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "To facilitate effective handover between Node Bs under different RNCs, the RNC communicates with neighbouring RNCs as well as the core network.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/radio-access-network-utra-utran.php",
+        "title": "Electronics Notes: UMTS UTRA / UTRAN radio network subsystem",
+        "type": "other",
+        "publication": "Electronics Notes (independent tutorial site)",
+        "locator": "UTRAN and RNS",
+        "excerpt": "In order to facilitate effective handover between Node Bs under the control of different RNCs, the RNC not only communicates with the Core Network, but also with neighbouring RNCs.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:55565bf219c92d80db8d101988f535d769b20716adbe7138378165a30e9d28bf"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "Iur is not required, but without it handovers involving two RNCs become hard handovers.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Radio_Network_Controller",
+        "title": "Wikipedia: Radio Network Controller",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Interfaces",
+        "excerpt": "though not required as the absence of Iur will cause these handovers to become",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:59d266328b32f60a3b0b92dd50006dc8f846099b8a7ebbe9fe3c31b2677d8fdb"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "The Iur connects two RNCs with each other.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/UMTS_Terrestrial_Radio_Access_Network",
+        "title": "Wikipedia: UMTS Terrestrial Radio Access Network",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Interfaces",
+        "excerpt": "The Iur connects two RNCs with each other.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:b6fae1ea413e2648152dba141d3708743cd47e3e828c4c8e6400deb012ad2b2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "Every 3G handover is handled by one RNC, or Iur is mandatory."
+  ],
+  "surprising_facts": [
+    "Without Iur, handovers between cells of two RNCs can only be hard handovers."
+  ],
+  "visual_opportunities": [
+    "net-map twoRnc: two RNCs joined by Iur"
+  ]
+}

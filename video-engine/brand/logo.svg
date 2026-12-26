@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#0f1b2d"/>
+<g fill="none" stroke="#38bdf8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170 560 L330 360 L490 500 L640 250"/></g>
+<g fill="#0f1b2d" stroke="#f8fafc" stroke-width="18">
+<circle cx="170" cy="560" r="44"/><circle cx="330" cy="360" r="44"/><circle cx="490" cy="500" r="44"/></g>
+<circle cx="640" cy="250" r="56" fill="#fbbf24"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" fill="#f8fafc" text-anchor="middle">
+<text x="400" y="690" font-size="84">HOP BY BIT</text></g>
+</svg>

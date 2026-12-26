@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T051",
+  "inputs_hash": "sha256:afe10dc4d93d5f1b84612d4b1742ee0ef4140e84699e0ca9f30b1bc29c75d1d3",
+  "titles": [
+    "A user cannot reach a website: your method (12a/12)",
+    "Interview: how to troubleshoot, step by step",
+    "Telecom basics 12a/12: the method"
+  ],
+  "descriptions": {
+    "youtube": "Part 12a of 12 (method): Telecom engineering basics for an interview. Troubleshooting is a logical, systematic search for the source of a problem. Name the symptom, isolate the specific cause or causes, do not treat your strategy as an algorithm to follow inflexibly, and confirm that the fix restores the working state.\n\nSimplified: a general method (the path in the video is one example; a website failure can also involve naming, the client, access, TLS or the server); in practice you also read alarms, counters and traces and check what changed. Narration is synthetic (text-to-speech).\n\nSource: Wikipedia, Troubleshooting.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "A user cannot reach a website: the method. Narration is synthetic.",
+    "tiktok": "Troubleshooting method for interviews. Narration is synthetic."
+  },
+  "hashtags": [
+    "#networking",
+    "#troubleshooting",
+    "#interview",
+    "#telecom",
+    "#CCNA",
+    "#shorts"
+  ],
+  "pinned_comment": "Part 12a of 12 in the playlist. Simplified; please correct me. Narration is synthetic.",
+  "engagement_question": "What is the first thing you check when a user cannot reach a site?",
+  "references": [
+    "Wikipedia, Troubleshooting. https://en.wikipedia.org/wiki/Troubleshooting"
+  ],
+  "related_topic_ids": [
+    "T030",
+    "T011"
+  ],
+  "cover_file": "renders/T051-troubleshooting-method/20261208T054255Z-d69538/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

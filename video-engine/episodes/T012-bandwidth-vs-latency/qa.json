@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T012",
+  "inputs_hash": "sha256:cad663e8abb9b5648d64b84cf24a9bf6094c82b3cc500fe017e8875a4c28f7a2",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (MDN x3 pages, Wikipedia)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.5 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:35.90"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow wedge transitions"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims c01-c06 with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 shows the pipe widening with the same trip; payoff b06 names width vs trip (c06 hypothesis, hedged)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "neutral sources (MDN) for c01-c05; c06 hypothesis needs a direct source (f1)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Greenfield episode (no existing explainer) on a new scene (pipe-trip). Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T063",
+  "inputs_hash": "sha256:79b15c7d2c3c3ed3d2ee7afc100089421034941eb87d0da654a1abed553fa4b2",
+  "titles": [
+    "GTP Tunnel Explained: SGSN to GGSN",
+    "Gn vs Gp Interface and the GTP TEID",
+    "How GTP-U Carries User Data in 3G"
+  ],
+  "descriptions": {
+    "youtube": "How does user data get from the SGSN to the GGSN? In classic 3G with GTP version 1, a valid Create PDP Context Request starts the creation of a tunnel. The user's IP packet is then carried as GTP-U payload over UDP to port 2152, and the TEID in the GTP header indicates which tunnel it belongs to. A TEID identifies a tunnel endpoint for a given UDP/IP endpoint. The interface is Gn between support nodes in the same PLMN (public land mobile network) and Gp between support nodes in different PLMNs.\n\nSimplified or left out: the full PDP context activation procedure, the response message, the other GTP header fields, and security between networks. The older GTP version 0, which uses UDP destination port 3386, is not shown. The video shows user data passing through the SGSN. From Release 7, an optional Direct Tunnel function in Iu mode lets the SGSN establish the user-plane tunnel directly between the RAN and the GGSN, so user data does not always take the path shown.\n\nSources:\n3GPP TS 23.060, GPRS Service description, Stage 2 (Release 99: clauses 3, 4 and 11.1.1; Release 7: clause 15.6)\n3GPP TS 29.060, GPRS Tunnelling Protocol across the Gn and Gp interface (Release 99: clauses 3.1, 7.3.1, 10.1.1.3 and the GTP-U section)\n3GPP TS 29.281, GTPv1-U (Release 15: clause 3.1)\n3GPP TS 09.60, the older GTP specification (V7.6.0: clause 9.1.1.3)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Many phones, one GGSN, one UDP destination port. The TEID in the GTP header indicates which tunnel each packet belongs to.\n\nGn: SGSN and GGSN in the same PLMN.\nGp: SGSN and GGSN in different PLMNs.\n\nShown for classic 3G using GTPv1-U. From Release 7, the optional Direct Tunnel can run the user plane straight between the RAN and the GGSN.\n\nNarration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#telecom",
+    "#GTP",
+    "#3G",
+    "#GPRS",
+    "#SGSN",
+    "#GGSN",
+    "#corenetwork",
+    "#networkengineer"
+  ],
+  "pinned_comment": "Scope note: this shows the classic 3G path using GTPv1-U, with user data passing through the SGSN. The older GTP version 0 uses UDP destination port 3386 instead. From Release 7, the optional Direct Tunnel function (Iu mode) lets the SGSN set up the user-plane tunnel directly between the RAN and the GGSN. Sources: 3GPP TS 23.060, TS 29.060 and TS 09.60.",
+  "engagement_question": "When you read a GTP trace, what do you check first: the TEID, the inner IP address, or the Create PDP Context exchange?",
+  "references": [
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 3 (definitions/abbreviations), PDF page 16: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "GGSN Administration Guide, StarOS 21.28: GGSN overview, Supported Interfaces: https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/ggsn-admin/21-28-ggsn-admin/m_ggsnoview.html",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 4 (general overview, before 4.1), PDF page 17: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, section 1.5.1, PDF page 10: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 29.060: GPRS Tunnelling Protocol (GTP) across the Gn and Gp interface, clause 3.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+    "GGSN Administration Guide, StarOS 21.28: GGSN overview, Supported Interfaces, Gn: https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/ggsn-admin/21-28-ggsn-admin/m_ggsnoview.html",
+    "3GPP TS 29.060: GPRS Tunnelling Protocol (GTP) across the Gn and Gp interface, GTP-U clause (after Figure 61), PDF page 67: https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+    "3GPP TS 29.060: GPRS Tunnelling Protocol (GTP) across the Gn and Gp interface, clause 10.1.1.3, PDF page 73: https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+    "The Linux kernel GTP tunneling module, Local GTP-U entity and tunnel identification: https://docs.kernel.org/6.15/networking/gtp.html",
+    "3GPP TS 29.060: GPRS Tunnelling Protocol (GTP) across the Gn and Gp interface, clause 7.3.1, PDF page 17: https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+    "3GPP TS 29.281: GTPv1-U, clause 3.1, TEID definition, page 8: https://www.etsi.org/deliver/etsi_TS/129200_129299/129281/15.03.00_60/ts_129281v150300p.pdf",
+    "3GPP TS 09.60: GPRS Tunnelling Protocol (GTP) across the Gn and Gp interface, clause 9.1.1.3, page 54: https://www.etsi.org/deliver/etsi_ts/101300_101399/101347/07.06.00_60/ts_101347v070600p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T063-gtp-c-and-gtp-u/20261226T054617Z-cfdda0/cover.png"
+}

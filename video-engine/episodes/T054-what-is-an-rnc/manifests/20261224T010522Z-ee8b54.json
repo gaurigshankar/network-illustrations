@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "topic_id": "T054",
+  "run_id": "20261224T010522Z-ee8b54",
+  "kind": "final",
+  "inputs_hash": "sha256:e76f792adb24c83f580ddc75e453759cc1ed7a073cfcb565c2f78f6147065120",
+  "storyboard_hash": "sha256:e76f792adb24c83f580ddc75e453759cc1ed7a073cfcb565c2f78f6147065120",
+  "words_hash": "sha256:75001b552e17cbf3cbb400bc1b0b39b07228cace53ff321c9bf0526675569519",
+  "audio_hash": "sha256:1ff38113fd6c742bc28a92af062903186fa3b3f0c469d4821a51ca7f1bc6f85a",
+  "tools": {
+    "chromium": "159.0.8154.6",
+    "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+    "node": "v24.18.1",
+    "tts": "kokoro-v1.0 af_heart"
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration_s": 27.59,
+  "frame_digest": "sha256:cd004d26f930ceef09fb18f475d69955738e95bcb479eb3bbbe1f35085af585f",
+  "output": {
+    "file": "final.mp4",
+    "sha256": "sha256:c9acc76bb39c83c855f6ca1bcebe17b1212821215ce419538f30dc2433b81632",
+    "bytes": 1477958
+  },
+  "render_wall_s": 149.1,
+  "created_at": "2026-12-24T01:07:51Z"
+}

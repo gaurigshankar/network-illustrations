@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "topic_id": "T035",
+  "inputs_hash": "sha256:2ae8d0d26a66efdba3f0ec9b2c1d3707ff41a50e117de952a33a0ba54bf6422c",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "X2 handover",
+    "scene_module": "sequence-diagram",
+    "params": {
+      "title": "X2 handover",
+      "actors": [
+        "Source",
+        "Target"
+      ],
+      "messages": [
+        {
+          "t": 0,
+          "from": 0,
+          "to": 1,
+          "label": "Handover request"
+        },
+        {
+          "t": 0.1,
+          "from": 1,
+          "to": 0,
+          "label": "Acknowledge"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "X2 handover: eNB to eNB",
+        "actors": [
+          "Source",
+          "Target"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Handover request",
+            "sub": "over X2"
+          }
+        ]
+      },
+      "on_screen_text": "eNBs prepare first",
+      "visual": "request from source to target",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 7,
+        "title": "Prepared over X2",
+        "actors": [
+          "Source",
+          "Target"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Handover request",
+            "sub": "X2, no MME"
+          },
+          {
+            "t": 3.2,
+            "from": 1,
+            "to": 0,
+            "label": "Acknowledge",
+            "sub": "target admits"
+          }
+        ]
+      },
+      "on_screen_text": "MME does not prepare",
+      "visual": "request then acknowledge",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "Acknowledge + command",
+        "actors": [
+          "Source",
+          "Target"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "Acknowledge",
+            "sub": "RRC command inside"
+          }
+        ]
+      },
+      "on_screen_text": "Source passes command to UE",
+      "visual": "acknowledge arrow back to source",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "Source forwards data",
+        "actors": [
+          "Source",
+          "Target"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Forwarded packets",
+            "sub": "optional, X2-U"
+          }
+        ]
+      },
+      "on_screen_text": "Optional forwarding",
+      "visual": "forwarded packets arrow",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "Path switch via MME",
+        "actors": [
+          "Target",
+          "MME"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Path switch",
+            "sub": "UE has arrived"
+          },
+          {
+            "t": 3,
+            "from": 1,
+            "to": 0,
+            "label": "Acknowledge",
+            "sub": "S-GW path changed"
+          }
+        ]
+      },
+      "on_screen_text": "Then the MME",
+      "visual": "path switch request and acknowledge",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c08",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "Source releases context",
+        "actors": [
+          "Source",
+          "Target"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "Context release",
+            "sub": "after MME acknowledges"
+          }
+        ]
+      },
+      "on_screen_text": "Source releases",
+      "visual": "release arrow target to source",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

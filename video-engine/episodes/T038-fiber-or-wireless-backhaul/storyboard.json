@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "topic_id": "T038",
+  "inputs_hash": "sha256:1c2d9b269b84fedff4db81f9dc36d6139cc058e561f506d31fe671b551427f0d",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Fiber or wireless backhaul",
+    "scene_module": "hop-path",
+    "params": {
+      "title": "Fiber or wireless backhaul",
+      "nodes": [
+        {
+          "id": "n0",
+          "label": "Cell site"
+        },
+        {
+          "id": "n1",
+          "label": "Core network"
+        }
+      ],
+      "hopTimes": [
+        0,
+        0.4
+      ],
+      "showHop": false,
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "hop-path",
+      "params": {
+        "duration": 7,
+        "title": "Backhaul: site toward core",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Cell site"
+          },
+          {
+            "id": "n1",
+            "label": "Transport network"
+          },
+          {
+            "id": "n2",
+            "label": "Core network"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          2,
+          3.7
+        ],
+        "showHop": false
+      },
+      "on_screen_text": "Two common ways back",
+      "visual": "dot from the cell site through the transport network to the core",
+      "animation": "dot hops",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Fiber backhaul",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Fiber",
+            "detail": "very high capacity"
+          },
+          {
+            "t": 3.4,
+            "label": "But",
+            "detail": "needs fiber and optical equipment"
+          }
+        ]
+      },
+      "on_screen_text": "Fiber: very high capacity",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Point-to-point wireless",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Wireless",
+            "detail": "easy to deploy"
+          },
+          {
+            "t": 3,
+            "label": "Capacity",
+            "detail": "can reach multiple Gbit/s"
+          }
+        ]
+      },
+      "on_screen_text": "Wireless: easy, multi-Gbit/s",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Remote sites",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Wired",
+            "detail": "can be costly or impractical"
+          },
+          {
+            "t": 3.4,
+            "label": "Wireless",
+            "detail": "can be the better fit"
+          }
+        ]
+      },
+      "on_screen_text": "Remote: wireless can fit",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Per-site trade-off",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Capacity",
+            "detail": "how much traffic"
+          },
+          {
+            "t": 2,
+            "label": "Cost",
+            "detail": "what it takes to build"
+          },
+          {
+            "t": 3.6,
+            "label": "Reach",
+            "detail": "how far the site is"
+          }
+        ]
+      },
+      "on_screen_text": "Capacity, cost, reach",
+      "visual": "three states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:33cdd2e36463a2aea4a8d0ee28f9a4251a28c6af67a95c2656a6707c653c8bc5",
+  "titles": [
+    "DHCPv4 vs LTE attach: not the same thing",
+    "In LTE, the default bearer is part of attach",
+    "How LTE attach differs from a DHCP exchange"
+  ],
+  "descriptions": {
+    "youtube": "On an IPv4 LAN a DHCP server assigns an address through discover, offer, request and acknowledge, and the acknowledgement carries the lease time. In LTE the UE initial attach is combined with default PDN connectivity, called the default bearer, so it is set up as part of attach and not as a separate step.\n\nThis video deliberately does not explain how the UE address is allocated (P-GW allocation, NAS versus DHCPv4, IPv6). Diagram nodes are simplified. Narration is synthetic (text-to-speech).\n\nSources: Wikipedia, Dynamic Host Configuration Protocol; RCR Wireless, LTE attach procedure.\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "DHCPv4 vs LTE attach: not the same thing. Narration is synthetic.",
+    "tiktok": "In LTE the default bearer is part of attach. Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#LTE",
+    "#DHCP",
+    "#networking",
+    "#EPC",
+    "#shorts"
+  ],
+  "pinned_comment": "Sources: Wikipedia (DHCP) and RCR Wireless (LTE attach procedure). Simplified; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "Telecom engineers: which part of address allocation would you want a follow-up on?",
+  "references": [
+    "Wikipedia, Dynamic Host Configuration Protocol. https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+    "RCR Wireless, LTE attach procedure. https://rcrwireless.com/20140509/fundamentals/lte-attach-procedure"
+  ],
+  "related_topic_ids": [
+    "T034",
+    "T026"
+  ],
+  "cover_file": "renders/T022-dhcp-vs-lte-attach/20261222T210122Z-874853/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

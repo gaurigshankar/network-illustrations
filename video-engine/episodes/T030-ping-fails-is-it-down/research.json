@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T030",
+  "inputs_hash": "sha256:d77218dc7d3f4f150c3270f942da94d5120a4af6354a9b127320a3f2cd2fa85e",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Ping tests reachability using messages sent from the originating host to a destination computer that are echoed back to the source.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Ping_(networking_utility)",
+        "title": "Wikipedia: Ping (networking utility)",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Introduction",
+        "excerpt": "for messages sent from the originating host to a destination computer that are echoed back to the source",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:e63eaa2b4d44ace78cba9940c6b54592b014aba3a9019cb75f424872035ed68f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "Traceroute can help identify firewalls that may be blocking ICMP traffic.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Traceroute",
+        "title": "Wikipedia: Traceroute",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Usage",
+        "excerpt": "firewalls that may be blocking ICMP traffic",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:48a6c7846b3f022686be523c4c107db922844ca3ce1c03e5e490e255b120f37b"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "If a packet is not acknowledged within the expected interval, traceroute displays an asterisk.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Traceroute",
+        "title": "Wikipedia: Traceroute",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Implementations",
+        "excerpt": "If a packet is not acknowledged within the expected interval, an asterisk is displayed.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:48a6c7846b3f022686be523c4c107db922844ca3ce1c03e5e490e255b120f37b"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "The Internet Protocol does not require packets to take the same route towards a particular destination.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Traceroute",
+        "title": "Wikipedia: Traceroute",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source)",
+        "locator": "Implementations",
+        "excerpt": "The Internet Protocol does not require packets to take the same route towards a particular destination",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:48a6c7846b3f022686be523c4c107db922844ca3ce1c03e5e490e255b120f37b"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "If ping gets no reply, the server is down."
+  ],
+  "surprising_facts": [
+    "Firewalls may block ICMP traffic."
+  ],
+  "visual_opportunities": [
+    "sequence diagram of echo request and reply; hop-path with an asterisk hop"
+  ]
+}

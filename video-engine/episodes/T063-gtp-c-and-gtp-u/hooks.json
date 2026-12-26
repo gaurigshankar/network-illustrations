@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T063",
+  "inputs_hash": "sha256:ebba9d4bda2adf010b651d9c43acccc9465d125b4c865ef84b831a27a0475bd1",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Packets from many phones reach the GGSN on one UDP port. How does it sort them?",
+      "framework": "Real engineering question",
+      "payoff_beat": "The TEID in the GTP header indicates which tunnel each packet belongs to.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In a GTP trace, user packets share destination port 2152. So what tells the tunnels apart?",
+      "framework": "Trace observation",
+      "payoff_beat": "The TEID, not the destination port, identifies the tunnel.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Interview question: how does a user's IP packet get from the SGSN to the GGSN?",
+      "framework": "Interview question",
+      "payoff_beat": "It travels as the payload of a GTP-U tunnel, sent over UDP.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Gn or Gp: what changes when the SGSN and GGSN belong to different PLMNs?",
+      "framework": "Comparison",
+      "payoff_beat": "The interface is Gn within one PLMN and Gp between different PLMNs.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "There's an IP packet inside this UDP packet. What is it doing there?",
+      "framework": "Visible oddity",
+      "payoff_beat": "The inner packet is the user's original data, carried as tunnel payload.",
+      "supporting_claim_ids": [
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one question: if tunnelled packets share a destination port, what separates them? It moves from tunnel creation to payload, then to the TEID, and places the link on Gn or Gp before answering the hook. Direct Tunnel and the older GTP version 0 are left to the description; the narration is scoped to classic 3G and the usual GTP-U port."
+}

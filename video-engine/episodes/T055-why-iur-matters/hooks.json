@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T055",
+  "inputs_hash": "sha256:d23f45ebbfffea0cf4eb80f3ed21ba3b0f69f5e2c07a951f78f034e5d8510d4a",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Two RNCs, one phone: what keeps the call soft?",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Without Iur, handovers between two RNCs turn hard.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What is the Iur interface for?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Iur links two RNCs so a phone can move between them.",
+      "framework": "Consequence first",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Iur is optional, but a handover without it is a hard one.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "New 3G chapter 2 series (3G-02-19). Scoped to what the sources state: Iur connects RNCs, enables soft handover across RNCs, is not required, and without it such handovers become hard handovers. The SRNC and DRNC roles are left to a later episode (no citable HTML source yet). Needs the web-enabled Codex review and a human telecom check."
+}

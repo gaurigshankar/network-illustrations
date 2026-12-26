@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "topic_id": "T001",
+  "inputs_hash": "sha256:027dbc35485c4804b1f9f80d2dd7aecc3be3c3e10fa6e68bf34e32a45f213afd",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In normal operation the rectifiers carry the full load and trickle-charge the battery string.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's cabinet explainer (docs/cabinet-interior.html)",
+        "type": "author",
+        "publication": "repo explainer, SIM_STAGES / function text",
+        "url": "docs/cabinet-interior.html",
+        "locator": "SIM_STAGES[0] 'Mains healthy'",
+        "excerpt": "Rectifiers are carrying the full load and trickle-charging the battery string.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:c1a7e77b74d5608f4ee632b5e2a59aced705b849b55e12d2f1d8f8214d045ad8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "When AC mains fails the rectifiers lose their input and drop out.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's cabinet explainer (docs/cabinet-interior.html)",
+        "type": "author",
+        "publication": "repo explainer, SIM_STAGES / function text",
+        "url": "docs/cabinet-interior.html",
+        "locator": "SIM_STAGES[1-2]",
+        "excerpt": "All three rectifier modules report loss of input and their output relays open.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:c1a7e77b74d5608f4ee632b5e2a59aced705b849b55e12d2f1d8f8214d045ad8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The battery string then supplies the entire DC bus.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's cabinet explainer (docs/cabinet-interior.html)",
+        "type": "author",
+        "publication": "repo explainer, SIM_STAGES / function text",
+        "url": "docs/cabinet-interior.html",
+        "locator": "SIM_STAGES[3] 'Batteries assume the load'",
+        "excerpt": "The battery string now supplies the entire DC bus",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:c1a7e77b74d5608f4ee632b5e2a59aced705b849b55e12d2f1d8f8214d045ad8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "A low-voltage alarm is sent to the network operations centre; for a remote site this is the first indication.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's cabinet explainer (docs/cabinet-interior.html)",
+        "type": "author",
+        "publication": "repo explainer, SIM_STAGES / function text",
+        "url": "docs/cabinet-interior.html",
+        "locator": "SIM_STAGES[5]",
+        "excerpt": "for a remote site this is the technician",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:c1a7e77b74d5608f4ee632b5e2a59aced705b849b55e12d2f1d8f8214d045ad8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "A low-voltage disconnect sheds non-priority loads automatically to protect the battery from deep discharge.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's cabinet explainer (docs/cabinet-interior.html)",
+        "type": "author",
+        "publication": "repo explainer, SIM_STAGES / function text",
+        "url": "docs/cabinet-interior.html",
+        "locator": "SIM_STAGES[6]",
+        "excerpt": "Non-priority loads are shed automatically to protect the battery from deep discharge.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:c1a7e77b74d5608f4ee632b5e2a59aced705b849b55e12d2f1d8f8214d045ad8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "Restoring AC is the real fix, not resetting anything at the cabinet.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's cabinet explainer (docs/cabinet-interior.html)",
+        "type": "author",
+        "publication": "repo explainer, SIM_STAGES / function text",
+        "url": "docs/cabinet-interior.html",
+        "locator": "SIM_STAGES[6]",
+        "excerpt": "restoring AC is the real fix, not resetting anything here.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:c1a7e77b74d5608f4ee632b5e2a59aced705b849b55e12d2f1d8f8214d045ad8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A cell site goes dark the moment the mains fails.",
+    "The fix for a power alarm is resetting something at the cabinet."
+  ],
+  "surprising_facts": [
+    "The site shows alarms and sheds load on purpose, so the batteries are not drained flat."
+  ],
+  "visual_opportunities": [
+    "powerflow-dc: links go dark as rectifiers drop out and the battery takes over",
+    "state-timeline: the sequence of stages"
+  ]
+}

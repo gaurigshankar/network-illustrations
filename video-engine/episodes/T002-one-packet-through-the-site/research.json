@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T002",
+  "inputs_hash": "sha256:7bda6677c88e53610b4cbe4bcd26c3dd670109288a383a9e5d5ff39894c26059",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The handset modulates the packet onto I/Q samples and upconverts it to RF.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "url": "docs/lte-signal-chain.html",
+        "locator": "uplink: handset modulation and upconversion",
+        "excerpt": "The handset baseband modulates the packet onto I/Q samples and upconverts to RF",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "The sector antenna captures the very weak uplink wave.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "url": "docs/lte-signal-chain.html",
+        "locator": "uplink: antenna reception",
+        "excerpt": "The sector antenna array captures the very weak uplink wave",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The RF signal is carried over a short coax jumper from antenna to the RRU, with some insertion loss.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "url": "docs/lte-signal-chain.html",
+        "locator": "uplink: coax jumper",
+        "excerpt": "it is carried, with insertion loss, from antenna to RRU",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "The RRU downconverts the signal and its ADC digitises it back into I/Q samples.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "url": "docs/lte-signal-chain.html",
+        "locator": "uplink: LNA, downconversion and ADC",
+        "excerpt": "downconverts it from RF, and the ADC digitises it back into I/Q samples",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "The sample values are carried bit for bit over fibre back to the BBU/DU.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "url": "docs/lte-signal-chain.html",
+        "locator": "uplink: CPRI / eCPRI",
+        "excerpt": "carried, bit for bit, back to the BBU/DU",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "At the baseband unit the I/Q samples are demodulated, channel-decoded and deciphered back into the original packet bits.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "url": "docs/lte-signal-chain.html",
+        "locator": "uplink: demodulation and decoding",
+        "excerpt": "The I/Q samples are demodulated, channel-decoded and deciphered back into the original packet bits",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "The packet is carried unchanged across the backhaul network and delivered into the mobile core.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's LTE signal-chain explainer (docs/lte-signal-chain.html)",
+        "type": "author",
+        "publication": "repo explainer, uplink chain",
+        "url": "docs/lte-signal-chain.html",
+        "locator": "uplink: backhaul and core",
+        "excerpt": "carried unchanged back across the backhaul network",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:4b0351a98570b10922fabadc33496588bb7e4fb6a8315d5da1e00efbf6fe63db"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A packet is sent over the air as a packet."
+  ],
+  "surprising_facts": [
+    "Between the phone and the baseband unit the packet exists only as a radio wave and then as numbers."
+  ],
+  "visual_opportunities": [
+    "form-chain: one dot moves down five stations while a token changes between packet, radio wave and I/Q samples"
+  ]
+}

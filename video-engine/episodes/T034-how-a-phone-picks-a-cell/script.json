@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "topic_id": "T034",
+  "inputs_hash": "sha256:e3ab9e88fb6b1d1dc34d2011b899dd9edbe12c81f416b9ad599d772fd7a8e595",
+  "learning_outcome": "Describe how a phone detects cells, reads their IDs, picks the strongest and reads its broadcast in LTE initial search.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone hears several cells at once, and it must pick one.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "Cell search is the first step a phone takes to get onto an LTE network.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Each cell announces its ID through two synchronization signals, one of 504 possible IDs.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In this design, the phone picks the strongest cell by finding the strongest PSS match.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Then it can read the cell broadcast, called the MIB.",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

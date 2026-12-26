@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "example-001",
+      "file": "/home/yourname/Videos/example.mp4",
+      "title": "Example title",
+      "description": "",
+      "tags": [],
+      "categoryId": "28",
+      "madeForKids": false,
+      "containsSyntheticMedia": null,
+      "privacyStatus": "private",
+      "ready": false,
+      "playlist": {
+        "title": "Example playlist",
+        "order": 1
+      },
+      "thumbnailFile": "/home/yourname/Videos/example-cover.png",
+      "instagram": {
+        "caption": "",
+        "ready": false,
+        "shareToFeed": true,
+        "isAiGenerated": null
+      },
+      "pinnedComment": "Source and context for this video."
+    }
+  ]
+}

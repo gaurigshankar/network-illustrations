@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "topic_id": "T060",
+  "inputs_hash": "sha256:23592bf5a76e3ca2bda03509c2b6fee1ac219122874a4fe677b2893a8ff007ba",
+  "learning_outcome": "Say the HLR holds administrative subscriber information, the AuC holds the secret key also in the USIM, and the EIR decides whether equipment is allowed on.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Three 3G core functions hold subscriber, key and equipment data: the HLR, the AuC and the EIR.",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "The HLR held the administrative information about each subscriber.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The AuC was a protected database holding the secret key that is also in the user's USIM card.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Each phone has an equipment number, the IMEI. The EIR helped the network decide whether that equipment could be allowed on.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "HLR: subscriber data. AuC: the secret key. EIR: equipment status.",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

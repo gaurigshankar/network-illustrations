@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T001",
+  "inputs_hash": "sha256:fcb6db0c4c4cd2d3e76f8a9b1d158c5e05be5a1d6e697481efff37d79f4674cf",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "The power goes out at a cell site. What keeps your phone working?",
+      "framework": "Prediction & reveal",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h2",
+      "text": "A cell site loses power. What happens in the first seconds?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Most people think a cell site dies when the power does. It does not.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Your phone works in a blackout, but only because the site is rationing.",
+      "framework": "Contrast",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 3,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What would you check first when a tower reports low voltage?",
+      "framework": "Interview challenge",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 3,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Clear in 3 s, directly paid off by b03 (batteries take the load). h4 is punchier but \"rationing\" overstates the generic LVD behaviour."
+}

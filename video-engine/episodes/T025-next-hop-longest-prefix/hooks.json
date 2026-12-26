@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T025",
+  "inputs_hash": "sha256:bdc0f5c16f59c9c827b2d493d390b2104058d63fd8017f54fd0316deb1cd500c",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "IP routing works hop by hop. What does that mean for one packet?",
+      "framework": "Open loop",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "How does a router choose where to send one packet?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Two table entries match the same address. Which one wins?",
+      "framework": "Open loop",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Every router on the path asks the same question again.",
+      "framework": "Consequence first",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Part five of twelve: how a router decides.",
+      "framework": "Series",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the Codex draft review (docs/21): removed the absolute \"never needs\", \"the next device\" and \"wins\" wording, scoped TTL to IPv4. Part 5 companion of the 12-part playlist (docs/19-20). Misconception-first hook; sources: Wikipedia Routing table, Longest prefix match, Time to live. Article review (docs/20) required: the L2 header is not the only thing that changes (TTL too); IP addresses stay unchanged absent NAT or tunnelling; this is the IPv4 host-on-LAN model. Kept to what the sources say."
+}

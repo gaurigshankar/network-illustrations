@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T046",
+  "inputs_hash": "sha256:cf16c940b9d3bca0da70b5128f1b49643bbca3a78ea529c0b6ab0130597881da",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "One tap on a phone starts a trip with several stops.",
+      "framework": "Consequence first",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "When you open a website, where does the packet actually go?",
+      "framework": "Open loop",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "The tower does not send your request to the website.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A single tap crosses a radio link, a fibre run and several networks.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Part one of twelve: the whole trip in thirty seconds.",
+      "framework": "Series opener",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the Codex draft review (docs/21): dropped the slow-website claim, DNS as first, universal digitise/fibre path, and the return journey; the radio, backhaul and core steps are scoped to the author LTE example. Part 1 of the 12-part interview-basics playlist (docs/19-20): the roadmap. Consequence-first hook, then the stops in order; every narration line maps to a quoted excerpt. Sources: Wikipedia DNS, the author signal-chain explainer, MDN. Stops beyond these (control/user plane, GTP-U, core gateway) are deliberately left to later parts."
+}

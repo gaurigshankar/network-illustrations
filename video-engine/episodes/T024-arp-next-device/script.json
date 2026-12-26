@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "topic_id": "T024",
+  "inputs_hash": "sha256:5e364e853b097c59c38e98787f1a99493af2fc3641e39e905af6c5196f785467",
+  "learning_outcome": "Explain how ARP maps an IP address to a MAC address with a broadcast request, a reply and a cache.",
+  "approx_duration_s": 28,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your computer knows the next device IP address, but not its MAC address. So it asks the whole network.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "Even a router needs this, because it must identify which device on the shared network should receive each packet.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The host broadcasts a request that contains the target's IP address.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Every node receives it, but only the one with that IP address replies with its MAC address.",
+      "claim_ids": [
+        "c02",
+        "c01"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "The host keeps the answer in a cache, so it does not need to broadcast the request again.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

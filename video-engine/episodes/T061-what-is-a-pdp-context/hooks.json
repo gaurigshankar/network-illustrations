@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "inputs_hash": "sha256:82a48e1b7aa65eee672c885178742af94040032cd3f2f3ba88dee68c0d7d9827",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "What must a 3G phone set up before it can send packet data?",
+      "framework": "Real question",
+      "payoff_beat": "An active PDP context, which holds the APN, negotiated QoS and tunnel endpoint ID as well as an address.",
+      "supporting_claim_ids": [
+        "c01",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Is a PDP context just an IP address for a 3G phone?",
+      "framework": "Misconception check",
+      "payoff_beat": "No. The GGSN's context also stores the APN, negotiated QoS and tunnel endpoint ID.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A 3G phone asks for a certain QoS. Why might it get less?",
+      "framework": "Visible consequence",
+      "payoff_beat": "The SGSN may restrict it for capability or load, and limits it to the subscribed profile.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h4",
+      "text": "When a 3G phone asks for a dynamic address, who allocates it?",
+      "framework": "Interview question",
+      "payoff_beat": "The SGSN lets a GGSN allocate it.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: what does the GGSN store in a PDP context?",
+      "framework": "Interview question",
+      "payoff_beat": "Items include the APN in use, negotiated QoS, tunnel endpoint ID and the serving SGSN's address.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one activation: the question, the need for an active context, the phone's request, what the network decides, and what the GGSN ends up storing. The last beat answers the hook and corrects the idea that a PDP context is only an IP address."
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T007",
+  "inputs_hash": "sha256:d057e7c8a5dcfab42ceaeb20a545a21ef6ceca366da18ff08f0978c42765259c",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified (MDN How does the Internet work, author explainer)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.4 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:24.99"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow dot hops"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 shows the dot crossing many stations; payoff b05 names it the Internet (c04)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "pass",
+      "detail": "ISP and router claims from MDN; tower-to-core from the author explainer (open minor f1)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Uses the hop-path scene (first episode to use it). Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

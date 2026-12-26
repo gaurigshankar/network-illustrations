@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "content_hash": "sha256:d8bafeed5fb2e857b5079161ad3b269d3a1b489756b6fbbb5526970d2a1e33b2",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Beat 2 says the phone 'normally sends' the APN. The source only shows that the phone can send it (an optional field). Say 'can send'. Change nothing else unless needed for accuracy.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Author instruction, and the c03 excerpt marks the APN as optional. Beat 2 now says 'can send'. The same overstatement was softened in the hook 2 payoff, the Instagram caption and the first expert question."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "Then it builds the full APN and asks DNS for the address of the gateway, the GGSN.",
+          "problem": "DNS-based gateway selection is the conventional procedure, but certain configurations, such as Local IP Access (LIPA), bypass DNS interrogation. The Instagram description repeats this generalization.",
+          "correction": "It typically builds the full APN and asks DNS for the GGSN's address.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+          "locator": "Annex A.2, printed page 354",
+          "source_quote": "instead of DNS interrogation for GGSN/PGW selection.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified Annex A quote shows a case where something else is used instead of DNS interrogation. Beat 4, the Instagram caption and the related hook payoffs now say 'normally', and the description notes the exception. LIPA is not named because the quote itself does not name it."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "The APN is optional in the SGSN's check of the request, so a phone may not send one.",
+          "problem": "The optionality applies to the APN information element in the activation request. The current wording could imply that the SGSN may disregard a supplied APN during validation.",
+          "correction": "The APN is an optional information element in the Activate PDP Context Request. If omitted, the SGSN applies its APN selection rules.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/18.08.00_60/ts_124008v180800p.pdf",
+          "locator": "Table 9.5.1 and clause 9.5.1.1, printed page 462",
+          "source_quote": "This IE is included in the message when the MS selects a specific external network to be connected to.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 24.008 quote says when the phone includes the APN, so the description now places the option in the activation request. The suggested sentence about what the SGSN does when the APN is omitted was left out because the quote does not cover it."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Picture only, beat 4: the arrow from SGSN to DNS is labelled 'Full APN?', which reads as asking DNS for the APN. The SGSN already has the full APN and asks for the gateway. Label the arrow 'GGSN address?' with the sub line 'for the full APN'. Keep the narration unchanged.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Author finding, supported by c05: the SGSN constructs the full APN itself, then uses it to query DNS and obtain the GGSN or P-GW address. The beat 4 query arrow should therefore read 'GGSN address?' with the sub line 'for the full APN'. This is a picture-only fix for the storyboard step; the narration already says this correctly and is unchanged. The storyboard step should also check that the returning arrow, currently labelled 'GGSN address', still reads clearly as the answer."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c03",
+    "c04",
+    "c06",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'the phone can send it' the right strength for the APN in the Activate PDP Context Request, given that the field is optional?",
+    "Does the order 'check subscription records, then normally build the full APN and query DNS' match Annex A closely enough for a simplified view?",
+    "Cause #27 is worded as a rejection by the external packet data network. Is 'the request can be rejected', without naming who rejects it, acceptable?",
+    "Is calling the GGSN 'the gateway' acceptable for classic 3G when the selection process can also return a P-GW address?"
+  ]
+}

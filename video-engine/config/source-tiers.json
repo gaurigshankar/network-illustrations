@@ -1,0 +1,6 @@
+{
+ "note": "Fallback tiers by web domain. An entry in data/sources/master-sources.json wins over this list. Tier 1: official standards and regulators. Tier 2: vendor docs and engineering references. Tier 3: leads only.",
+ "1": ["3gpp.org", "etsi.org", "rfc-editor.org", "ietf.org", "itu.int", "ieee.org", "iana.org", "nist.gov", "fcc.gov", "ofcom.org.uk", "berec.europa.eu", "gsma.com", "o-ran.org", "cpri.info", "broadband-forum.org", "mef.net", "w3.org"],
+ "2": ["cisco.com", "juniper.net", "ericsson.com", "nokia.com", "huawei.com", "qualcomm.com", "keysight.com", "rohde-schwarz.com", "sharetechnote.com", "electronics-notes.com", "developer.mozilla.org", "cloudflare.com", "systemsapproach.org", "cs.columbia.edu", "mit.edu", "stanford.edu"],
+ "3": ["wikipedia.org"]
+}

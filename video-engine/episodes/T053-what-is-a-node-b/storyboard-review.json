@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "topic_id": "T053",
+  "inputs_hash": "sha256:bc8ccb2bc944b2650e786b40714d33063a1a32ae5ff6765bf57080b4492f01b3",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check (all)",
+      "result": "pass",
+      "detail": "checks pass"
+    },
+    {
+      "name": "npm run citations",
+      "result": "pass",
+      "detail": "7/7 excerpts verified"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f0",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "Web-enabled Codex review (3GPP TS 25.401, 25.308): a Node B was never a passive radio head; HSDPA moved fast scheduling and HARQ there; a sector is not a synonym for a cell; RLC stays on the RNC side.",
+          "fix": "Narration no longer says simple or minimal: it says more than an antenna, controlled by the RNC, cells often one per sector, and fast retransmission handling moved in. TS 25.308 is a PDF, so the checker cannot cite it.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Acronyms are expanded only in the description, not on screen.",
+          "fix": "Accept for a 30 s short; defined in the description.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The payoff is a rule of thumb, not a measured result.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Illustrative scene only; no real measurements.",
+          "fix": "Accept.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

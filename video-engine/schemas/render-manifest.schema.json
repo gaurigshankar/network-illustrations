@@ -1,0 +1,8 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"render-manifest","title":"render-manifest","type":"object","additionalProperties":false,
+ "required":["schema_version","topic_id","run_id","kind","inputs_hash","storyboard_hash","words_hash","audio_hash","tools","fps","width","height","duration_s","frame_digest","output","created_at"],
+ "properties":{"schema_version":{"const":1},"topic_id":{"$ref":"common#/$defs/topicId"},"run_id":{"type":"string","pattern":"^\\d{8}T\\d{6}Z-[0-9a-f]{6}$"},
+  "kind":{"enum":["draft","final"]},"inputs_hash":{"$ref":"common#/$defs/sha256"},"storyboard_hash":{"$ref":"common#/$defs/sha256"},"words_hash":{"$ref":"common#/$defs/sha256"},"audio_hash":{"$ref":"common#/$defs/sha256"},
+  "tools":{"type":"object","required":["chromium","ffmpeg","node"],"properties":{"chromium":{"type":"string"},"ffmpeg":{"type":"string"},"node":{"type":"string"},"tts":{"type":"string"}}},
+  "fps":{"const":30},"width":{"const":1080},"height":{"const":1920},"duration_s":{"type":"number","exclusiveMinimum":0,"maximum":60},
+  "frame_digest":{"$ref":"common#/$defs/sha256"},"output":{"type":"object","required":["file","sha256","bytes"],"properties":{"file":{"type":"string"},"sha256":{"$ref":"common#/$defs/sha256"},"bytes":{"type":"integer","minimum":1}}},
+  "loudness_lufs":{"type":"number"},"render_wall_s":{"type":"number"},"created_at":{"$ref":"common#/$defs/datetime"}}}

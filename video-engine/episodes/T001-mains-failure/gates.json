@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "topic_id": "T001",
+  "slug": "mains-failure",
+  "gates": {
+    "script": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

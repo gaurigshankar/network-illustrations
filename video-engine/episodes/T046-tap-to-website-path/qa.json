@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T046",
+  "inputs_hash": "sha256:b183844b86a3b0bc95d3e1202450477dc86a412450c2da707c627a7f265295d2",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "5/5 excerpts verified"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.4 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:27.58"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow movement and card highlights"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 promises several stops; payoff b02-b05 lists them in order"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "tertiary sources; AI telecom review applied (docs/19, docs/20)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Part of the 12-part interview-basics playlist (docs/19, docs/20). Human telecom check recommended before upload. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

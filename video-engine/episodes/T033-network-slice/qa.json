@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T033",
+  "inputs_hash": "sha256:65f53b074497763c5435c00a8c432c433efd512eeb32db1d58a5741cf0394082",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia, ShareTechnote)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.7 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:27.90"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; slow lane growth and dots"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 says one infrastructure supports several logical networks; payoff b05 says selection is standardised and building is left to implementation"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "Wikipedia plus one tutorial; AI telecom review applied (docs/18)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Human telecom check recommended before upload. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

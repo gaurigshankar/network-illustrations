@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "inputs_hash": "sha256:627b63a5083705c10f83210a5c54558b004561ba158c3be85d720ee7ccb5f172",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A PDP context must be activated before any data can be sent or received on it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 6.1 (MM states, STANDBY), PDF page 34",
+        "excerpt": "a pdp context shall be activated before data can be transmitted or received for this pdp context.",
+        "version": "3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF RFC 3314",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.5.2, PDF page 10",
+          "excerpt": "a pdp context is a connection between the ue and the ggsn, over which the packets are transferred.",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Each PDP address is described by one or more PDP contexts, held in the phone (MS), the SGSN and the GGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.1, PDF page 118",
+        "excerpt": "each pdp address is described by one or more pdp contexts in the ms, the sgsn, and the ggsn.",
+        "version": "3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF RFC 3314",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.5.2, PDF page 10",
+          "excerpt": "in addition, one or more secondary pdp contexts can be added to a primary pdp context, sharing the same ip address. these secondary pdp contexts can have different quality of service characteristics than the primary pdp context.",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The APN is a logical name for the external packet network and/or service the subscriber wants to connect to; the phone may use it to select that network or service.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.2.2.1, PDF page 122",
+        "excerpt": "access point name is a logical name referring to the external packet data network and/or to a service that the subscriber wishes to connect to.",
+        "version": "3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Cisco GGSN Release 9.0 Configuration Guide: Configuring Network Access to the GGSN",
+          "publication": "Cisco",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/ios/12_4/12_4y/12_4_22ye/ggsn9_0/cfg/12422ye_cfgbk/ggsnaccs.html",
+          "locator": "section on access points / APN",
+          "excerpt": "an apn also can be associated with certain types of services such as internet access or a wireless application protocol (wap) service.",
+          "version": "IOS 12.4(22)YE1",
+          "tier": 2,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "To activate, the phone sends the SGSN a request carrying, among other items, the PDP type, PDP address, APN and requested QoS.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.2.2.1, step 1 (UMTS), PDF page 122",
+        "excerpt": "the ms sends an activate pdp context request (nsapi, ti, pdp type, pdp address, access point name, qos requested, pdp configuration options) message to the sgsn.",
+        "version": "3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Cisco GGSN Release 9.0 Configuration Guide: Configuring Network Access to the GGSN",
+          "publication": "Cisco",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/ios/12_4/12_4y/12_4_22ye/ggsn9_0/cfg/12422ye_cfgbk/ggsnaccs.html",
+          "locator": "section on access points / APN",
+          "excerpt": "the apn is provided by either the mobile station (ms) or by the sgsn to the ggsn in a create pdp context request message when a user requests a session to be established.",
+          "version": "IOS 12.4(22)YE1",
+          "tier": 2,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "If the phone asks for a dynamic address (by leaving PDP address empty), the SGSN lets a GGSN allocate it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.2.2.1, PDF page 123 (empty-address rule: page 122)",
+        "excerpt": "if the ms requests a dynamic address, the sgsn lets a ggsn allocate the dynamic address.",
+        "version": "3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "GGSN Administration Guide, StarOS Release 21.19: GGSN Service Configuration Procedures",
+          "publication": "Cisco",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-19_6-13/GGSN-Admin/21-19-ggsn-admin/21-17-GGSN-Admin_chapter_011.html",
+          "locator": "IP address pool configuration",
+          "excerpt": "the ggsn supports static or dynamic addressing (through locally configured address pools on the system, dhcp client-mode, or dhcp relay-mode).",
+          "version": "StarOS 21.19",
+          "tier": 2,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "QoS is negotiated: the SGSN may cut back the requested QoS for capability or load reasons, and must limit it to the subscribed QoS profile.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.2.2.1, PDF page 123",
+        "excerpt": "the sgsn may restrict the requested qos attributes given its capabilities and the current load, and it shall restrict the requested qos attributes according to the subscribed qos profile.",
+        "version": "3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "SGSN Administration Guide, StarOS 21.28: SGSN overview",
+          "publication": "Cisco",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+          "locator": "Session Management, PDP Context Activation",
+          "excerpt": "the pdp context activation procedure establishes a pdp context with the required qos from the mn to the ggsn.",
+          "version": "StarOS 21.28",
+          "tier": 2,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The GGSN's PDP context also stores core-network state: static/dynamic flag, APN in use, tunnel endpoint ID, traffic flow template, negotiated QoS and the serving SGSN's IP address.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 13.3, Table 7: GGSN PDP context, PDF page 161",
+        "excerpt": "indicates whether pdp address is static or dynamic. the apn network identifier currently used. tunnel endpoint identifier. traffic flow template. the quality of service profile negotiated. the ip address of the sgsn currently serving this ms.",
+        "version": "3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "A PDP context may be associated with a traffic flow template (TFT); the template is optional for an individual context.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 9.1, PDF page 118 (printed page 117)",
+        "excerpt": "Each PDP context may be associated with a TFT.",
+        "version": "3.17.0",
+        "release": "Release 99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "While a PDP context is in the INACTIVE state, no data can be transferred.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 9.1.1, INACTIVE State, printed page 117",
+        "excerpt": "No data can be transferred.",
+        "version": "3.17.0",
+        "release": "Release 99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"A PDP context is just the IP address.\" It is a record of PDP type, address, APN, QoS and tunnel/node state, held in the phone, SGSN and GGSN (the field lists differ between the three).",
+    "\"One IP address means one PDP context.\" Secondary PDP contexts can share the same address with different QoS.",
+    "\"PDP always means IP.\" In Rel-99 the PDP type can be PPP or IP (table text: 'pdp type, e.g., ppp or ip').",
+    "\"The phone gets the QoS it asks for.\" The SGSN can restrict it, the GGSN can too, and the phone accepts the negotiated profile or deactivates the context (PDF page 124).",
+    "\"GPRS attach gives you an IP address.\" Attach and PDP context activation are separate; contexts are activated after attach (PDF page 47).",
+    "\"LTE has PDP contexts.\" The EPC equivalent is the PDN connection (RFC 6459 section 4.2)."
+  ],
+  "surprising_facts": [
+    "The phone requests a dynamic address simply by leaving the PDP address field empty (TS 23.060 Rel-99, PDF page 122).",
+    "A context can exist in an INACTIVE state, with no routing or mapping information, so no data can flow (PDF page 118).",
+    "At most one PDP context for a given PDP address may have no traffic flow template (PDF page 118).",
+    "The GGSN generates a Charging Id when it creates the context entry (PDF page 123).",
+    "RFC 6459: on the phone, a PDP context is equivalent to a network interface."
+  ],
+  "visual_opportunities": [
+    "A 'record card' that opens to show PDP type, PDP address, APN, QoS negotiated and tunnel ID, rather than a plain 'IP session' pipe.",
+    "Three copies of the card appearing at phone, SGSN and GGSN, with slightly different fields (the GGSN card shows the SGSN address).",
+    "Request flow: phone to SGSN to GGSN and back, with the empty address field filled in by the GGSN. Note that Rel-99 also sets up a radio access bearer in between, and user data goes RNC, SGSN, GGSN (no Direct Tunnel).",
+    "QoS dial: 'requested' trimmed to 'negotiated' at the SGSN against the subscribed profile.",
+    "APN as a signpost that selects which external network or service the context leads to.",
+    "Optional: a second context sharing the same IP address with a different QoS."
+  ]
+}

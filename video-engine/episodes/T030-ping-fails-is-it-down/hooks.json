@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T030",
+  "inputs_hash": "sha256:8ce58479f7c2d99104fbe7ccd2480e675f5564de95450e99dab7051cd07935ac",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Ping got no reply, so the server is down? Not necessarily.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "No ping reply is a clue, not a verdict.",
+      "framework": "Consequence first",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A firewall can make a healthy server look dead.",
+      "framework": "Surprising fact",
+      "payoff_beat": "b03",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Traceroute stars do not mean the path is broken.",
+      "framework": "Misconception buster",
+      "payoff_beat": "b04",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Part twelve, extra: ping is a probe, not proof.",
+      "framework": "Series",
+      "payoff_beat": "b05",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Revised after the Codex draft review (docs/21): dropped the \"must answer\" and \"among other causes\" wording, replaced \"acknowledged\" with \"answer\", and softened the closing from a rule to \"may not show the whole picture\". Part 12 (wrap-up) of the playlist (docs/19-20). Wikipedia Ping and Traceroute. The article review (docs/20, Codex) required: ping and traceroute are controlled probes, not proof of user-plane health; ICMP can be filtered or rate-limited; one probe on one path proves little. The video claims exactly the sourced facts: hosts must answer echo requests, firewalls may block ICMP, an asterisk shows an unanswered probe, packets need not share a route."
+}

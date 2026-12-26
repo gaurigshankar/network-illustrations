@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "topic_id": "T059",
+  "slug": "sgsn-and-ggsn",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:5f47b5c8b5d236045465e26fbc50a25cae53060df4fd8ac80017c2e985d00f47",
+      "approved_at": "2026-12-25T17:13:23Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:9a8db79fda14260bc9afaa82e6d3017f5d7ea8635e5d3affd300201e062f1cf1",
+      "approved_at": "2026-12-25T17:13:24Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:9a8db79fda14260bc9afaa82e6d3017f5d7ea8635e5d3affd300201e062f1cf1",
+      "approved_at": "2026-12-25T17:13:24Z",
+      "by": "author"
+    }
+  }
+}

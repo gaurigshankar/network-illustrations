@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T005",
+  "inputs_hash": "sha256:ed10ea091efd6c1859e89b00054cde6279da6c4f6ddd8ecbce4a53cb276ab644",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Remote radio heads are part of an architecture in which the base station equipment sits in an enclosure at the top of the tower near the antennas, not in a shelter on the ground.",
+      "kind": "fact",
+      "source": {
+        "title": "CommScope Definitions: What is a Remote Radio Head?",
+        "type": "vendor",
+        "publication": "CommScope Blog",
+        "url": "https://www.commscope.com/Blog/CommScope-Definitions-What-is-a-Remote-Radio-Head/",
+        "locator": "opening paragraph",
+        "excerpt": "they are part of an alternative network architecture for wireless towers in which the majority of the base station equipment is no longer located in a shelter on the ground, but in an enclosure at the top of the tower near the antennas.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:9c95750068614e7705df9e1578b174702de7ff6fc4b549321c43aa3577ffcc13"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "Putting the equipment at the tower top helps reduce coaxial feed line losses.",
+      "kind": "fact",
+      "source": {
+        "title": "CommScope Definitions: What is a Remote Radio Head?",
+        "type": "vendor",
+        "publication": "CommScope Blog",
+        "url": "https://www.commscope.com/Blog/CommScope-Definitions-What-is-a-Remote-Radio-Head/",
+        "locator": "opening paragraph",
+        "excerpt": "This helps reduce the coaxial feed line losses, increase system efficiency and provide a high level of flexibility in cell site construction.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:9c95750068614e7705df9e1578b174702de7ff6fc4b549321c43aa3577ffcc13"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "RF signals need a lot of power to be sent up the tower because coax attenuates high frequencies.",
+      "kind": "fact",
+      "source": {
+        "title": "The FOA Reference For Fiber Optics: Fiber To The Antenna for Wireless",
+        "type": "other",
+        "publication": "The Fiber Optic Association (FOA)",
+        "url": "https://FoA.org/tech/ref/appln/FTTA.html",
+        "locator": "Why fiber to the antenna?",
+        "excerpt": "RF (radio frequency) signals require lots of power to transmit up the tower since the coax cable attenuates the signals at high frequencies.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:92d3141a737c22a945bf26dfc3b09de9a80e1d82ed3ca270a7079a008fdf2bf7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "One fibre cable, which often includes power conductors, can replace many coax cables; it is small and light.",
+      "kind": "fact",
+      "source": {
+        "title": "The FOA Reference For Fiber Optics: Fiber To The Antenna for Wireless",
+        "type": "other",
+        "publication": "The Fiber Optic Association (FOA)",
+        "url": "https://FoA.org/tech/ref/appln/FTTA.html",
+        "locator": "Why fiber to the antenna?",
+        "excerpt": "the small size and light weight allows one fiber cable (which often includes power conductors also) to replace many coax cables.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:92d3141a737c22a945bf26dfc3b09de9a80e1d82ed3ca270a7079a008fdf2bf7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "The radio hands amplified RF to the antenna over a short coax jumper.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, page lede and coax-jumper typicalValues",
+        "url": "docs/rru-field-guide.html",
+        "locator": "lede and coax-jumper typicalValues",
+        "excerpt": "hands amplified RF to the antenna over a short coax jumper.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "The coax jumper between radio and antenna has insertion loss well under 0.5 dB at its 0.5 to 3 m lengths.",
+      "kind": "fact",
+      "source": {
+        "title": "Author's RRU field guide (docs/rru-field-guide.html)",
+        "type": "author",
+        "publication": "repo explainer, page lede and coax-jumper typicalValues",
+        "url": "docs/rru-field-guide.html",
+        "locator": "coax-jumper typicalValues",
+        "excerpt": "Insertion loss well under 0.5 dB at these lengths",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:8be57e246d315ccfef3e756ae548cc465e2e8910b92313d87533e86f4173aaef"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "Cell towers are being modified to replace older copper coax cables with fibre optic cables to reduce weight and cost.",
+      "kind": "fact",
+      "source": {
+        "title": "The FOA Reference For Fiber Optics: Fiber To The Antenna for Wireless",
+        "type": "other",
+        "publication": "The Fiber Optic Association (FOA)",
+        "url": "https://FoA.org/tech/ref/appln/FTTA.html",
+        "locator": "Why fiber to the antenna?",
+        "excerpt": "cell towers are being modified to replace older copper coax cables with fiber optic cables to reduce weight and cost.",
+        "retrieved": "2026-12-06",
+        "content_hash": "sha256:92d3141a737c22a945bf26dfc3b09de9a80e1d82ed3ca270a7079a008fdf2bf7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "The radio sits on the tower only to be closer to the antenna for coverage."
+  ],
+  "surprising_facts": [
+    "One thin fibre cable can replace many heavy coax runs up the mast."
+  ],
+  "visual_opportunities": [
+    "tower-feeder: radio moves from the cabinet to the tower top; signal bar rises; coax shortens and fibre appears"
+  ]
+}

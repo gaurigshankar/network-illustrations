@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T033",
+  "inputs_hash": "sha256:4ae7b313bba4854b413ac8472b697d5a4677d16fd37d08befce7ccbe5bf327e0",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "5G network slicing multiplexes virtualized and independent logical networks on the same physical network infrastructure.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Network_slicing",
+        "title": "Wikipedia: 5G network slicing",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "and independent logical networks on the same physical network infrastructure.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:0f25ffd183b7ec211a87894083e56019469adae7cea33c2d8e4dd4cf83081c6a"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "A network slice is tailored to fulfill diverse requirements requested by a particular application.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Network_slicing",
+        "title": "Wikipedia: 5G network slicing",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "network tailored to fulfill diverse requirements requested by a particular application.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:0f25ffd183b7ec211a87894083e56019469adae7cea33c2d8e4dd4cf83081c6a"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "A network slice is a logical concept of splitting the resources along the data path into multiple sets, each optimized for specific UEs or use cases.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/5G/5G_NetworkSlicing.html",
+        "title": "ShareTechnote: 5G Network Slicing",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial referencing 3GPP TS 23.501, 24.501, 28.530; not normative)",
+        "locator": "Network Slicing",
+        "excerpt": "Network Slice is a logical concept of splitting all the resources along the data path into multiple sets, each of which is optimized for specific UEs or use cases.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:4f11901a13ad9071e3b46eea9d5adc0d187b6bb45d2fca318d16552c7786b740"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "Three domains have to be sliced separately and then joined: the RAN, the transport network and the core.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/5G/5G_NetworkSlicing.html",
+        "title": "ShareTechnote: 5G Network Slicing",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial referencing 3GPP TS 23.501, 24.501, 28.530; not normative)",
+        "locator": "Implementation Requirement",
+        "excerpt": "Three domains have to be sliced separately and then joined",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:4f11901a13ad9071e3b46eea9d5adc0d187b6bb45d2fca318d16552c7786b740"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "TS 23.501 and 24.501 define how a slice is identified and selected.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/5G/5G_NetworkSlicing.html",
+        "title": "ShareTechnote: 5G Network Slicing",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial referencing 3GPP TS 23.501, 24.501, 28.530; not normative)",
+        "locator": "Implementation Requirement",
+        "excerpt": "23.501 and 24.501 define how a slice is identified and selected",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:4f11901a13ad9071e3b46eea9d5adc0d187b6bb45d2fca318d16552c7786b740"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "How a slice is built is an implementation matter, and 3GPP describes it only at the level of management and orchestration.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/5G/5G_NetworkSlicing.html",
+        "title": "ShareTechnote: 5G Network Slicing",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial referencing 3GPP TS 23.501, 24.501, 28.530; not normative)",
+        "locator": "Implementation Requirement",
+        "excerpt": "is an implementation matter, and 3GPP describes it only at the level of management and orchestration.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:4f11901a13ad9071e3b46eea9d5adc0d187b6bb45d2fca318d16552c7786b740"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A network slice is a separate physical network."
+  ],
+  "surprising_facts": [
+    "3GPP defines how a slice is requested and selected, but not how it is built."
+  ],
+  "visual_opportunities": [
+    "slice-lanes: one physical path of three illustrative domains with three slice lanes"
+  ]
+}

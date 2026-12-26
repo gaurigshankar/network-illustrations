@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "topic_id": "T054",
+  "inputs_hash": "sha256:96fbb27f760a3b2d59575e2eaed115048a49d3a722f467e844f99a753c9fa9a2",
+  "learning_outcome": "Say what an RNC controls, which two core interfaces it uses, and what protocol it uses toward the Node B.",
+  "approx_duration_s": 31,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "One box controls many 3G base stations: the RNC.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "The radio network controller governs the Node Bs connected to it.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "It carries out radio resource management and some of the mobility management functions.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Towards the core, it uses Iu-CS for circuit-switched traffic and Iu-PS to reach the SGSN for packets.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "And it controls each Node B with the NBAP signalling protocol over Iub.",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

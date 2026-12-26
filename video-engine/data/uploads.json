@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "videos": {
+    "T002": {
+      "youtube": [
+        {
+          "video_id": "TcWvpt8-ahs",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18660750373005319",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T004": {
+      "youtube": [
+        {
+          "video_id": "0FNgW0gCGI8",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18084579647772735",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T005": {
+      "youtube": [
+        {
+          "video_id": "5-Rgm3wV7CI",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "17900303652621339",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T006": {
+      "youtube": [
+        {
+          "video_id": "gPszSPBSaTw",
+          "published": "2026-12-20",
+          "via": "author"
+        }
+      ]
+    },
+    "T007": {
+      "youtube": [
+        {
+          "video_id": "haG5a3BXVdw",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18123501616960068",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T008": {
+      "youtube": [
+        {
+          "video_id": "C_O6ga5Gu_4",
+          "published": "2026-12-20",
+          "via": "author"
+        }
+      ]
+    },
+    "T009": {
+      "youtube": [
+        {
+          "video_id": "C152l0HZEtc",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18114673477899426",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T012": {
+      "youtube": [
+        {
+          "video_id": "ey4ym3veZVs",
+          "published": "2026-12-20",
+          "via": "author",
+          "replace": true,
+          "note": "cropped on tall phones; fixed render exists; author decided to upload it and set this one private"
+        }
+      ]
+    },
+    "T022": {
+      "youtube": [
+        {
+          "video_id": "ni9Sy3zHQzY",
+          "published": "2026-12-20",
+          "via": "author",
+          "replace": true,
+          "note": "cropped on tall phones; fixed render exists; author decided to upload it and set this one private"
+        }
+      ]
+    },
+    "T023": {
+      "youtube": [
+        {
+          "video_id": "ipoDlFzo53g",
+          "published": "2026-12-20",
+          "via": "author"
+        }
+      ]
+    },
+    "T024": {
+      "youtube": [
+        {
+          "video_id": "C0Dla1EGiUY",
+          "published": "2026-12-20",
+          "via": "author",
+          "replace": true,
+          "note": "cropped on tall phones; fixed render exists; author decided to upload it and set this one private"
+        }
+      ]
+    },
+    "T025": {
+      "youtube": [
+        {
+          "video_id": "pm5K1oRpZgo",
+          "published": "2026-12-20",
+          "via": "author"
+        }
+      ]
+    },
+    "T026": {
+      "youtube": [
+        {
+          "video_id": "VPEtmOYdkPs",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18130966834932640",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T030": {
+      "youtube": [
+        {
+          "video_id": "qDA6IufuTDw",
+          "published": "2026-12-20",
+          "via": "author"
+        }
+      ]
+    },
+    "T031": {
+      "youtube": [
+        {
+          "video_id": "_5TTHKjOXe0",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18161581831524150",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T032": {
+      "youtube": [
+        {
+          "video_id": "5SXbzb2Hxjs",
+          "published": "2026-12-20",
+          "via": "author"
+        }
+      ]
+    },
+    "T033": {
+      "youtube": [
+        {
+          "video_id": "YtU6eTxpPHo",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18083578676551086",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T034": {
+      "youtube": [
+        {
+          "video_id": "aVw4xGlYvWg",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18059432663613948",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T035": {
+      "youtube": [
+        {
+          "video_id": "ZcmKvPsxNAI",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18134974319477049",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T038": {
+      "youtube": [
+        {
+          "video_id": "TdZQSH8tmKk",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18104164094466657",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T046": {
+      "youtube": [
+        {
+          "video_id": "iGW-nlK6XS8",
+          "published": "2026-12-20",
+          "via": "author"
+        }
+      ]
+    },
+    "T050": {
+      "youtube": [
+        {
+          "video_id": "fLnD0O6dPto",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18075949172504452",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T051": {
+      "youtube": [
+        {
+          "video_id": "XfrIQM9KD3Q",
+          "published": "2026-12-20",
+          "via": "author"
+        }
+      ]
+    },
+    "T052": {
+      "youtube": [
+        {
+          "video_id": "iavCWxlWpdI",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18142729486736976",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T053": {
+      "youtube": [
+        {
+          "video_id": "nUANibLcjfo",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "17982253800154629",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T054": {
+      "youtube": [
+        {
+          "video_id": "G40OnlOnpqk",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "17896144902687473",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T055": {
+      "youtube": [
+        {
+          "video_id": "KQZ57vNeb4A",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18132528385896067",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T056": {
+      "youtube": [
+        {
+          "video_id": "6ePDgQzy3xQ",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18116865662634399",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T057": {
+      "youtube": [
+        {
+          "video_id": "NmTkSX6Dnm8",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18671550670048224",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T058": {
+      "youtube": [
+        {
+          "video_id": "n0vOtbt-zeU",
+          "via": "youtube-uploader",
+          "replace": true,
+          "note": "misleading on handover: the RNC decides, the MSC is involved only in some hard handovers (TS 25.401 clause 6, TS 23.009 clause 6); author asked for a remake on 2026-12-25"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18113011364191414",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T059": {
+      "youtube": [
+        {
+          "video_id": "x2HI7iqJa9A",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "17869194633695123",
+          "via": "youtube-uploader"
+        }
+      ]
+    },
+    "T060": {
+      "youtube": [
+        {
+          "video_id": "-rKEDU9t3X8",
+          "via": "youtube-uploader"
+        }
+      ],
+      "instagram": [
+        {
+          "media_id": "18050619515828394",
+          "via": "youtube-uploader"
+        }
+      ]
+    }
+  },
+  "synced_at": "2026-12-26T04:50:09.113Z"
+}

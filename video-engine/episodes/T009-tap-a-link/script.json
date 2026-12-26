@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "topic_id": "T009",
+  "inputs_hash": "sha256:cb09f62f29b77398d1d6c071c9b98bfc12701d2f1e66bf2b1b24e8bb59e43b2f",
+  "learning_outcome": "Name the four steps between tapping a link and seeing the page: DNS lookup, HTTP request, packets, assembly.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Tap a link, and nothing loads until your phone knows the server address.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "DNS works like an address book. It matches the name you typed to the right server.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Then the browser sends an HTTP request, asking the server for a copy of the page.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "The server sends the page back as a series of small chunks called packets.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "The browser assembles the packets into a complete page. Look up, ask, receive, assemble.",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T035",
+  "inputs_hash": "sha256:c8c9e0e53efb4091d04a2eb5a07fbc576f429535cb765cb37679b447d2cb2f5e",
+  "titles": [
+    "LTE X2 handover: who talks to whom",
+    "When does the MME join an X2 handover?",
+    "Handover order in LTE, in 30 seconds"
+  ],
+  "descriptions": {
+    "youtube": "In an LTE X2 handover, the source eNB asks the target eNB over X2; the MME does not prepare the target. The target admits the E-RAB resources and acknowledges with a radio command that the source passes to the phone, the source can optionally forward downlink packets over X2-U, and once the phone has arrived the target asks the MME to change the S-GW downlink path; after the MME acknowledges, the target tells the source to release the old context.\n\nOrdinary successful X2 handover only. S1 handover, failures and 5G Xn handover are not covered. Narration is synthetic (text-to-speech).\n\nSource: ShareTechnote, LTE to LTE handover (cites 3GPP TS 36.423 and TS 36.413).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "LTE X2 handover: who talks to whom. Narration is synthetic.",
+    "tiktok": "When does the MME join an X2 handover? Narration is synthetic."
+  },
+  "hashtags": [
+    "#telecom",
+    "#LTE",
+    "#handover",
+    "#X2",
+    "#RAN",
+    "#shorts"
+  ],
+  "pinned_comment": "Source: ShareTechnote (cites 3GPP TS 36.423 / 36.413). Simplified successful X2 case; telecom engineers, please correct me. Narration is synthetic.",
+  "engagement_question": "RAN engineers: which handover failure should I cover next?",
+  "references": [
+    "ShareTechnote, LTE to LTE handover. https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html"
+  ],
+  "related_topic_ids": [
+    "T034",
+    "T031"
+  ],
+  "cover_file": "renders/T035-x2-handover/20261207T055848Z-4f6cdc/cover.png",
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  }
+}

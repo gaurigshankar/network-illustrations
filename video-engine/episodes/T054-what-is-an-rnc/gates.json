@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "topic_id": "T054",
+  "slug": "what-is-an-rnc",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:0e2d6b3b74458ad4503fb7bd7e280fa2a07e4983135e9cdde9945c9835f91009",
+      "approved_at": "2026-12-24T04:21:35Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:e76f792adb24c83f580ddc75e453759cc1ed7a073cfcb565c2f78f6147065120",
+      "approved_at": "2026-12-24T04:21:35Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:e76f792adb24c83f580ddc75e453759cc1ed7a073cfcb565c2f78f6147065120",
+      "approved_at": "2026-12-24T04:21:35Z",
+      "by": "author"
+    }
+  }
+}

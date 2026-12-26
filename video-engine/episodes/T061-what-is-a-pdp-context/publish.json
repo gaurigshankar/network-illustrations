@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T061",
+  "inputs_hash": "sha256:66d67b5990279457c225a7903e4b17015807f8015f599179f083442ad691cbf2",
+  "titles": [
+    "PDP Context Explained: How a 3G Phone Gets Data",
+    "What Is a PDP Context in 3G?",
+    "PDP Context Activation: APN, QoS and IP Address"
+  ],
+  "descriptions": {
+    "youtube": "Before a 3G phone can send packet data, a PDP context must be activated. This short follows the phone's request to the SGSN, the address a GGSN can allocate, and what the GGSN's context stores.\n\nSimplified or left out: this describes the Release 99 packet domain. Only selected signalling messages are shown. Radio access bearer setup, secondary PDP contexts and later-release changes are omitted. The phone's request carries more items than the ones named. The SGSN may restrict requested QoS because of its capabilities or current load, and must restrict it according to the subscribed QoS profile. PDP contexts are held in the phone, the SGSN and the GGSN; the last beat lists only part of the GGSN's copy.\n\nSource: 3GPP TS 23.060, GPRS Service description, Stage 2, Release 99, clauses 6.1, 9.1, 9.1.1, 9.2.2.1 and 13.3 (Table 7).\nhttps://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "A PDP context is more than an IP address. In classic 3G, the phone asks the SGSN to activate one before packet data flows. The GGSN's copy also stores the APN in use, the negotiated QoS and the tunnel endpoint ID.\n\nBased on 3GPP TS 23.060, Release 99. Simplified: the full signalling sequence is not shown. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#UMTS",
+    "#GPRS",
+    "#PDPContext",
+    "#APN",
+    "#CoreNetwork",
+    "#NetworkEngineer",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "The context is not held in just one place. In Release 99, each PDP address is described by one or more PDP contexts in the phone, the SGSN and the GGSN. The GGSN's copy also records whether the address is static or dynamic, the serving SGSN's IP address and the traffic flow template, if present. Source: 3GPP TS 23.060, clauses 9.1 and 13.3.",
+  "engagement_question": "When a PDP context activation fails, which do you check first: APN, subscription or QoS?",
+  "references": [
+    "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2, clause 6.1 (MM states, STANDBY), PDF page 34: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, section 1.5.2, PDF page 10: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 9.2.2.1, PDF page 122: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "Cisco GGSN Release 9.0 Configuration Guide: Configuring Network Access to the GGSN, section on access points / APN: https://www.cisco.com/c/en/us/td/docs/ios/12_4/12_4y/12_4_22ye/ggsn9_0/cfg/12422ye_cfgbk/ggsnaccs.html",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 9.2.2.1, step 1 (UMTS), PDF page 122: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 9.2.2.1, PDF page 123 (empty-address rule: page 122): https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "GGSN Administration Guide, StarOS Release 21.19: GGSN Service Configuration Procedures, IP address pool configuration: https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-19_6-13/GGSN-Admin/21-19-ggsn-admin/21-17-GGSN-Admin_chapter_011.html",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 9.2.2.1, PDF page 123: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "SGSN Administration Guide, StarOS 21.28: SGSN overview, Session Management, PDP Context Activation: https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 13.3, Table 7: GGSN PDP context, PDF page 161: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2, Clause 9.1.1, INACTIVE State, printed page 117: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T061-what-is-a-pdp-context/20261226T064432Z-7bc297/cover.png"
+}

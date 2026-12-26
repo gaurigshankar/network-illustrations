@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T031",
+  "inputs_hash": "sha256:ff78595dd0a0166a753f4d2b2026eca17144308d20b4c97a58c5ee0b1879695b",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The eNodeB is the hardware connected to the mobile network that communicates directly wirelessly with mobile handsets.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/ENodeB",
+        "title": "Wikipedia: ENodeB",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Introduction",
+        "excerpt": "communicates directly wirelessly with mobile handsets",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:b72ac898e3346b292b7cd744d8da23283e1304fba03bbfea11283c97c6529d17"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "The eNB interfaces with the System Architecture Evolution core, also known as the Evolved Packet Core.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/ENodeB",
+        "title": "Wikipedia: ENodeB",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Network interfaces",
+        "excerpt": "eNB interfaces with the",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:b72ac898e3346b292b7cd744d8da23283e1304fba03bbfea11283c97c6529d17"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "A gNodeB is a 5G base station that transmits radio data to and receives radio data from user equipment.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/5G_NR",
+        "title": "Wikipedia: 5G NR",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "gNodeB",
+        "excerpt": "It transmits radio data to and receives radio data from user equipment.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:a48ab94af9674a539fda56de2fdc16238a97ece4a5fe452abb7688d373d62bf5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "In X2 dual connectivity, one eNB provides extra radio resources to a UE that another eNB still controls.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_X2AP.html",
+        "title": "ShareTechnote: LTE X2AP",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423; not normative)",
+        "locator": "X2AP functions",
+        "excerpt": "Dual Connectivity, where one eNB provides extra radio resources to a UE that another eNB still controls",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f0a8933f2d325d0341b69976a80cf30612aa68166002243df6952866337fd971"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "E-UTRA-NR dual connectivity is the same idea between an eNB and an en-gNB.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_X2AP.html",
+        "title": "ShareTechnote: LTE X2AP",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423; not normative)",
+        "locator": "X2AP functions",
+        "excerpt": "E-UTRA-NR Dual Connectivity, the same idea between an eNB and an en-gNB",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:f0a8933f2d325d0341b69976a80cf30612aa68166002243df6952866337fd971"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "5G networks can operate in Non-Standalone mode using existing LTE infrastructure or in Standalone mode using a dedicated 5G Core.",
+      "kind": "fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/5G",
+        "title": "Wikipedia: 5G",
+        "type": "other",
+        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
+        "locator": "Network deployment modes",
+        "excerpt": "5G networks can operate in Non-Standalone (NSA) mode using existing LTE infrastructure or Standalone (SA) mode using a dedicated 5G Core (5GC) network.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:8420836ad53558f03ced2835d12a44cca5b72c567440ceec02c36f5799ddb682"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "A gNB is an eNB with a new name, or a 5G icon means the LTE base station became a 5G one."
+  ],
+  "surprising_facts": [
+    "A 5G icon can mean 5G radio is added alongside LTE, not that one base station became the other."
+  ],
+  "visual_opportunities": [
+    "state-timeline cards: eNodeB, gNodeB, NSA, SA"
+  ]
+}

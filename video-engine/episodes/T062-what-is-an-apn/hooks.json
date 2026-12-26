@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T062",
+  "inputs_hash": "sha256:5c7be69eb713756e3c42148d10369739a40121811438b9b7b8ed5fd308e1c8b3",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "One unknown name can stop a phone's data session from starting. What is that name?",
+      "framework": "Visible consequence plus question",
+      "payoff_beat": "The name is the APN; if it can't be resolved, the request can be rejected and the session doesn't start.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "How does a phone tell the network which data service it wants?",
+      "framework": "Real question",
+      "payoff_beat": "It can send an APN, a logical name for a data network or service.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Missing or unknown APN. What did the network fail to find?",
+      "framework": "Error message decoded",
+      "payoff_beat": "The APN was required but missing, or could not be resolved.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A phone asks for data by name. Who turns that name into a gateway address?",
+      "framework": "Hidden step",
+      "payoff_beat": "The SGSN normally builds the full APN and queries DNS with it.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: what does the SGSN do with the APN?",
+      "framework": "Interview prompt",
+      "payoff_beat": "It checks the request against subscription records, applies selection rules and normally queries DNS for the gateway.",
+      "supporting_claim_ids": [
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one name from the phone to the SGSN, then DNS, then the possible failure. The hook poses a failed session and the last beat explains it. Wording stays conditional because the APN is optional in the request, DNS is the normal but not the sole way to select the gateway, and rejection is a possible outcome. Wildcards, the two APN parts and the Create PDP Context step are left to the description to keep one idea on screen."
+}

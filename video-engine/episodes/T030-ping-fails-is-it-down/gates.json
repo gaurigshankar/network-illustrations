@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "topic_id": "T030",
+  "slug": "ping-fails-is-it-down",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:03ff1114f41a4c83aed0a7bd26562ba2026537cb180e11d9ea8cd28cf12c1559",
+      "approved_at": "2026-12-19T23:38:28Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:38dcc7828066485f5fcdcbacd1882dcdf5d4c59463c4424a46c805b99fdfaf03",
+      "approved_at": "2026-12-19T23:38:29Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:38dcc7828066485f5fcdcbacd1882dcdf5d4c59463c4424a46c805b99fdfaf03",
+      "approved_at": "2026-12-19T23:38:29Z",
+      "by": "author"
+    }
+  }
+}

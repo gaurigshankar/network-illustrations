@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:d6320ef3e13e8d50861a34a0a9f6bc0adbdf38b224cecbe351a8dd8a2dbcbdf6",
+  "learning_outcome": "Contrast DHCPv4 on an IPv4 LAN with LTE attach, which is combined with default PDN connectivity.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "On an IPv4 LAN, DHCP assigns an address. In LTE, attach is combined with default PDN connectivity.",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "With DHCPv4, the client broadcasts a discover message, and DHCP servers answer.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The client can get offers from several servers but accepts only one, and the acknowledgement carries the lease time.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In LTE, the attach is combined with default PDN connectivity, which is called the default bearer.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So the default bearer is set up as part of attach, not as a separate step.",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

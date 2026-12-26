@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:3877d244ea52a146c15a1a7b54e0a4dab38d800702cc5538fe5d001e2ccedd89",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "DHCPv4 vs LTE attach",
+    "scene_module": "sequence-diagram",
+    "params": {
+      "title": "DHCPv4 vs LTE attach",
+      "actors": [
+        "Client",
+        "Server"
+      ],
+      "messages": [
+        {
+          "t": 0,
+          "from": 0,
+          "to": 1,
+          "label": "DHCPDISCOVER"
+        },
+        {
+          "t": 0.1,
+          "from": 1,
+          "to": 0,
+          "label": "DHCPOFFER"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 7,
+        "title": "DHCPv4 vs LTE attach",
+        "actors": [
+          "Client",
+          "Server"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "DHCPDISCOVER",
+            "sub": "IPv4 LAN, broadcast"
+          },
+          {
+            "t": 2.2,
+            "from": 1,
+            "to": 0,
+            "label": "DHCPOFFER",
+            "sub": "proposed address"
+          }
+        ]
+      },
+      "on_screen_text": "IPv4 LAN: DHCPv4",
+      "visual": "a DHCPv4 discover and offer are shown first",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "DHCPv4: discover",
+        "actors": [
+          "Client",
+          "Server"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "DHCPDISCOVER",
+            "sub": "broadcast"
+          },
+          {
+            "t": 2.8,
+            "from": 1,
+            "to": 0,
+            "label": "DHCPOFFER",
+            "sub": "proposed address"
+          }
+        ]
+      },
+      "on_screen_text": "Broadcast discover",
+      "visual": "discover broadcast, offer returns",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 7,
+        "title": "Offer, request, acknowledge",
+        "actors": [
+          "Client",
+          "Server"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "DHCPOFFER",
+            "sub": "one of several"
+          },
+          {
+            "t": 2.1,
+            "from": 0,
+            "to": 1,
+            "label": "DHCPREQUEST",
+            "sub": "selects one offer"
+          },
+          {
+            "t": 4,
+            "from": 1,
+            "to": 0,
+            "label": "DHCPACK",
+            "sub": "includes the lease time"
+          }
+        ]
+      },
+      "on_screen_text": "Lease time comes with ACK",
+      "visual": "offer, request, ack",
+      "animation": "arrows travel",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "LTE: attach and default bearer",
+        "actors": [
+          "UE",
+          "MME"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Attach",
+            "sub": "combined with default PDN connectivity"
+          }
+        ]
+      },
+      "on_screen_text": "Attach + default PDN connectivity",
+      "visual": "one arrow from the UE toward the MME",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 7,
+        "title": "Default bearer is part of attach",
+        "actors": [
+          "UE",
+          "MME"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Attach",
+            "sub": "default bearer set up as part of it"
+          }
+        ]
+      },
+      "on_screen_text": "Not a separate step",
+      "visual": "same arrow, repeated for the takeaway",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

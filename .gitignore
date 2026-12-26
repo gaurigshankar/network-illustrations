@@ -1,0 +1,4 @@
+# Local environment credentials (all subdirectories)
+.env
+.env.*
+!.env.example

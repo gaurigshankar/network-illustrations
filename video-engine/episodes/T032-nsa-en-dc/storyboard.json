@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "topic_id": "T032",
+  "inputs_hash": "sha256:40f4d620e896fee5d21127fd7277ea988194a78d136edd1502b3dbcab6d94c3e",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "5G on an LTE core",
+    "scene_module": "sequence-diagram",
+    "params": {
+      "title": "5G on an LTE core",
+      "states": [
+        {
+          "t": 0.2,
+          "label": "5G icon",
+          "detail": "non-standalone"
+        },
+        {
+          "t": 0.4,
+          "label": "Core",
+          "detail": "EPC remains"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Non-standalone 5G",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "NSA",
+            "detail": "uses existing LTE infrastructure"
+          },
+          {
+            "t": 3,
+            "label": "EN-DC",
+            "detail": "EPC remains the core network"
+          }
+        ]
+      },
+      "on_screen_text": "NSA keeps the LTE core",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "EN-DC over X2",
+        "actors": [
+          "eNB",
+          "en-gNB"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "X2",
+            "sub": "coordinates the NR node"
+          }
+        ]
+      },
+      "on_screen_text": "eNB and en-gNB over X2",
+      "visual": "arrow from eNB to en-gNB",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 5,
+        "title": "1. Prepare NR resources",
+        "actors": [
+          "eNB",
+          "en-gNB"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Addition request",
+            "sub": "SgNB, prepare NR resources"
+          }
+        ]
+      },
+      "on_screen_text": "eNB asks en-gNB",
+      "visual": "request arrow eNB to en-gNB",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 6,
+        "title": "2. If admitted: bearers",
+        "actors": [
+          "eNB",
+          "en-gNB"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "Acknowledge",
+            "sub": "if admitted"
+          }
+        ]
+      },
+      "on_screen_text": "En-gNB answers",
+      "visual": "acknowledge arrow back",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "duration": 5,
+        "title": "3. Phone configured",
+        "actors": [
+          "eNB",
+          "UE"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "RRC config",
+            "sub": "over LTE"
+          }
+        ]
+      },
+      "on_screen_text": "eNB configures the UE",
+      "visual": "arrow eNB to UE",
+      "animation": "arrow travels",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 6,
+        "title": "Core stays EPC",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "EN-DC",
+            "detail": "NR leg added via the eNB"
+          },
+          {
+            "t": 3,
+            "label": "Core",
+            "detail": "EPC remains the core network"
+          }
+        ]
+      },
+      "on_screen_text": "EPC stays the core",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    }
+  ]
+}

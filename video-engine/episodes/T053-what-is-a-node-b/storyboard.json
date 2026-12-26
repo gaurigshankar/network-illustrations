@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "topic_id": "T053",
+  "inputs_hash": "sha256:7cb10393c0b3d396ef0f0be779d70c4289e07656ec1aa2b12de96f9c39b41707",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "What is a Node B?",
+    "scene_module": "state-timeline",
+    "params": {
+      "title": "What is a Node B?",
+      "states": [
+        {
+          "t": 0.2,
+          "label": "Node B",
+          "detail": "3G base station"
+        },
+        {
+          "t": 0.4,
+          "label": "RNC",
+          "detail": "controls it over Iub"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 6,
+        "title": "More than an antenna",
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "towers"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "More than an antenna",
+      "visual": "tower lit, sector panels visible",
+      "animation": "dots flow on the radio link",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "The 3G base station",
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "Node B = 3G base station",
+      "visual": "phones talk to the towers",
+      "animation": "dots flow phone to tower",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "WCDMA and cells",
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "uu",
+              "towers"
+            ]
+          }
+        ],
+        "labels": {
+          "uu": "WCDMA"
+        }
+      },
+      "on_screen_text": "WCDMA, several cells",
+      "visual": "sector panels on each mast",
+      "animation": "dots flow on the air link",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "duration": 7,
+        "title": "Controlled by the RNC",
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "towers",
+              "iub",
+              "rnc"
+            ]
+          }
+        ]
+      },
+      "on_screen_text": "RNC over Iub",
+      "visual": "towers, Iub and RNC lit",
+      "animation": "dots flow down Iub",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "duration": 7,
+        "title": "Then HSDPA arrived",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Before",
+            "detail": "radio transmit and receive"
+          },
+          {
+            "t": 3.4,
+            "label": "HSDPA",
+            "detail": "retransmission handled in the Node B"
+          }
+        ]
+      },
+      "on_screen_text": "HSDPA: logic moves in",
+      "visual": "two states highlight in turn",
+      "animation": "highlight moves",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

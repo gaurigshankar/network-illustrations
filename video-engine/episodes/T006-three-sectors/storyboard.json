@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "topic_id": "T006",
+  "inputs_hash": "sha256:17c1357089af778097d1287c79bf49a54243df8c64798cb2a8dd7dcf09911630",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Why three sectors?",
+    "scene_module": "sector-map",
+    "params": {
+      "title": "Why three sectors?",
+      "stages": [
+        {
+          "t": 0,
+          "view": "sectors"
+        }
+      ],
+      "duration": 4
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "sector-map",
+      "params": {
+        "duration": 6,
+        "title": "A three-leaf clover",
+        "stages": [
+          {
+            "t": 0,
+            "view": "sectors"
+          }
+        ]
+      },
+      "on_screen_text": "Three-leaf clover",
+      "visual": "top-down tower with three coloured wedges already in place",
+      "animation": "static clover from the first frame",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "sector-map",
+      "params": {
+        "duration": 6,
+        "title": "3 antennas, 120° each",
+        "stages": [
+          {
+            "t": 0,
+            "view": "sectors"
+          }
+        ]
+      },
+      "on_screen_text": "3 x 120° = 360°",
+      "visual": "three numbered wedges filling the circle",
+      "animation": "static clover, numbers visible",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7,
+      "scene_module": "sector-map",
+      "params": {
+        "duration": 7,
+        "title": "A fan-shaped beam",
+        "stages": [
+          {
+            "t": 0,
+            "view": "sectors"
+          },
+          {
+            "t": 1.2,
+            "view": "beam"
+          }
+        ]
+      },
+      "on_screen_text": "Beam: wide sideways",
+      "visual": "sector 1 narrows to its half power width and extends; the others dim",
+      "animation": "wedge narrows",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "sector-map",
+      "params": {
+        "duration": 7,
+        "title": "Each sector tuned alone",
+        "stages": [
+          {
+            "t": 0,
+            "view": "sectors"
+          },
+          {
+            "t": 1,
+            "view": "tune"
+          }
+        ]
+      },
+      "on_screen_text": "Strength and angle per sector",
+      "visual": "three wedges take different lengths and angles",
+      "animation": "wedges resize and tilt",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "sector-map",
+      "params": {
+        "duration": 6,
+        "title": "Where three cells meet",
+        "stages": [
+          {
+            "t": 0,
+            "view": "sectors"
+          },
+          {
+            "t": 1.2,
+            "view": "cells"
+          }
+        ]
+      },
+      "on_screen_text": "One tower, three cells",
+      "visual": "hexagons appear; the tower sits at their shared corner",
+      "animation": "hexagons fade in",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 7,
+      "scene_module": "sector-map",
+      "params": {
+        "duration": 7,
+        "title": "Not one circle: three beams",
+        "stages": [
+          {
+            "t": 0,
+            "view": "omni"
+          },
+          {
+            "t": 2.2,
+            "view": "sectors"
+          }
+        ]
+      },
+      "on_screen_text": "Three aimed beams",
+      "visual": "a single circle splits into the three wedges",
+      "animation": "circle becomes wedges",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    }
+  ]
+}

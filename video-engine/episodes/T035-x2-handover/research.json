@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "topic_id": "T035",
+  "inputs_hash": "sha256:a46080f73b7afdc337091f847695775f91e06b79a896523b289cb9cf1b72b630",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In an X2 handover the source eNB asks the target eNB over X2-C, because it cannot prepare the target locally.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html",
+        "title": "ShareTechnote: LTE to LTE handover",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423 and 36.413; not normative)",
+        "locator": "X2-based inter-eNB handover",
+        "excerpt": "so it asks the target over X2-C",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:6b3b9363bee57503bfa72e65b48676589a6c661f258b6b48c1664364db38e1f7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "The MME does not prepare the target in this path.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html",
+        "title": "ShareTechnote: LTE to LTE handover",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423 and 36.413; not normative)",
+        "locator": "X2-based inter-eNB handover",
+        "excerpt": "The MME does not prepare the target in this path.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:6b3b9363bee57503bfa72e65b48676589a6c661f258b6b48c1664364db38e1f7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The target admits the E-RAB resources and returns HANDOVER REQUEST ACKNOWLEDGE with a target-generated RRC container.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html",
+        "title": "ShareTechnote: LTE to LTE handover",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423 and 36.413; not normative)",
+        "locator": "X2-based inter-eNB handover",
+        "excerpt": "The target admits E-RAB resources and returns HANDOVER REQUEST ACKNOWLEDGE with a target-generated RRC container.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:6b3b9363bee57503bfa72e65b48676589a6c661f258b6b48c1664364db38e1f7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "While the UE changes cell, the source can forward downlink packets over X2-U.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html",
+        "title": "ShareTechnote: LTE to LTE handover",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423 and 36.413; not normative)",
+        "locator": "UE execution and status transfer",
+        "excerpt": "the source can forward downlink packets over X2-U",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:6b3b9363bee57503bfa72e65b48676589a6c661f258b6b48c1664364db38e1f7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c05",
+      "text": "The target requests an S1 path switch; after the MME acknowledges, it tells the source to release the old UE context.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html",
+        "title": "ShareTechnote: LTE to LTE handover",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423 and 36.413; not normative)",
+        "locator": "X2-based inter-eNB handover",
+        "excerpt": "The target requests S1 path switch. After MME acknowledgement, it tells the source to release the old UE context.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:6b3b9363bee57503bfa72e65b48676589a6c661f258b6b48c1664364db38e1f7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "The source passes the target-generated command to the UE as RRCConnectionReconfiguration.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html",
+        "title": "ShareTechnote: LTE to LTE handover",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423 and 36.413; not normative)",
+        "locator": "UE execution and status transfer",
+        "excerpt": "The source passes the target-generated command to the UE as RRCConnectionReconfiguration.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:6b3b9363bee57503bfa72e65b48676589a6c661f258b6b48c1664364db38e1f7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "Packet forwarding over X2-U is optional.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html",
+        "title": "ShareTechnote: LTE to LTE handover",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423 and 36.413; not normative)",
+        "locator": "X2-based inter-eNB handover",
+        "excerpt": "Optional packet forwarding uses X2-U.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:6b3b9363bee57503bfa72e65b48676589a6c661f258b6b48c1664364db38e1f7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "The UE accesses the target and sends RRCConnectionReconfigurationComplete there.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html",
+        "title": "ShareTechnote: LTE to LTE handover",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423 and 36.413; not normative)",
+        "locator": "X2-based inter-eNB handover",
+        "excerpt": "The UE accesses the target and sends RRCConnectionReconfigurationComplete there.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:6b3b9363bee57503bfa72e65b48676589a6c661f258b6b48c1664364db38e1f7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c09",
+      "text": "The MME becomes involved when the UE has arrived and the target needs the S-GW downlink path changed.",
+      "kind": "fact",
+      "source": {
+        "url": "https://www.sharetechnote.com/html/Handbook_LTE_MultiCell_LL_HO.html",
+        "title": "ShareTechnote: LTE to LTE handover",
+        "type": "other",
+        "publication": "ShareTechnote (independent engineer tutorial, cites 3GPP TS 36.423 and 36.413; not normative)",
+        "locator": "X2-based inter-eNB handover",
+        "excerpt": "It becomes involved when the UE has arrived and the target needs the S-GW downlink path changed.",
+        "retrieved": "2026-12-07",
+        "content_hash": "sha256:6b3b9363bee57503bfa72e65b48676589a6c661f258b6b48c1664364db38e1f7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "The core network orchestrates every handover."
+  ],
+  "surprising_facts": [
+    "In an X2 handover the MME is not involved until the phone has arrived at the target."
+  ],
+  "visual_opportunities": [
+    "sequence-diagram pairs: source/target, target/MME"
+  ]
+}

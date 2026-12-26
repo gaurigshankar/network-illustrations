@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T022",
+  "inputs_hash": "sha256:33cdd2e36463a2aea4a8d0ee28f9a4251a28c6af67a95c2656a6707c653c8bc5",
+  "checks": [
+    {
+      "name": "npm run check (27 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "6/6 excerpts verified (Wikipedia DHCP, RCR Wireless)"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.6 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:35.11"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; arrows travel slowly"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims with quoted excerpts"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 contrasts DHCPv4 with LTE attach; payoff b05 says the default bearer is part of attach (c05)"
+    },
+    {
+      "name": "source_neutrality",
+      "result": "skipped",
+      "detail": "Wikipedia and one secondary trade explainer; 3GPP not yet cited (open minor f2); AI telecom review applied (docs/14)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Revised after the external AI telecom review; a human telecom check is still recommended before upload. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

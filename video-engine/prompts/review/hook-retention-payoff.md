@@ -1,0 +1,2 @@
+# Lens: hook, retention and payoff
+Sees script and storyboard. Check: hook is clear within ~3 s and <= 22 words; the hook's `payoff_beat` actually delivers what was promised (undelivered promise = blocker); no fake urgency or clickbait; a new visual or idea roughly every 3-5 s; no dead stretch; ending lands (loop or takeaway) without a generic CTA; first frame is meaningful with sound off. Flag drops in momentum by beat id.

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "topic_id": "T052",
+  "inputs_hash": "sha256:ae3b6020bf2757d541bb8b9bbe5265e10d4343449142bc4605d9587d8240aff3",
+  "learning_outcome": "Say what is inside UTRAN, name the three interfaces from phone to core, and state that Iu is the boundary with the core network.",
+  "approx_duration_s": 31,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Toward the core, the 3G radio network ends at the Iu boundary.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "explanation",
+      "narration": "UTRAN is the radio access network. It is made of Node B base stations and the radio network controllers that control them.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The phone talks to a Node B over Uu. The Node B talks to its controller, the RNC, over Iub.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "The RNC reaches the core over Iu. Circuit-switched traffic uses Iu-CS and packet-switched traffic uses Iu-PS.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So the RNC is part of the radio side, and the core network begins beyond Iu.",
+      "claim_ids": [
+        "c05",
+        "c02"
+      ]
+    }
+  ]
+}

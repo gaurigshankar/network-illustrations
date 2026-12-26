@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "topic_id": "T999",
+  "slug": "fixture",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:3d7a734ce76aae948fa53d7c53c41b5a387f12eeaefb5e4fca6e03a0d29b3b3d",
+      "approved_at": "2026-12-05T10:00:00Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "topic_id": "T057",
+  "slug": "node-b-vs-rnc",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:0d4c7f6de4d9612d4dc7c90e0b779e2e339d2c8feafec5fa9ee2e8c340388251",
+      "approved_at": "2026-12-24T04:21:38Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:9980d86f9dc29071ec1311cee8af00fb3ca113b86d47d6e04ad739c387c96b67",
+      "approved_at": "2026-12-24T04:21:38Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:9980d86f9dc29071ec1311cee8af00fb3ca113b86d47d6e04ad739c387c96b67",
+      "approved_at": "2026-12-24T04:21:38Z",
+      "by": "author"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "topic_id": "T008",
+  "inputs_hash": "sha256:0eb55d580c771a5958540050f8a01ff2f72c653d384d28da76b4505e904ce099",
+  "checks": [
+    {
+      "name": "npm run check (28 checks)",
+      "result": "pass"
+    },
+    {
+      "name": "citations",
+      "result": "pass",
+      "detail": "8/8 excerpts verified against RFC 9293"
+    },
+    {
+      "name": "loudness",
+      "result": "pass",
+      "detail": "-14.4 LUFS integrated (target -14)"
+    },
+    {
+      "name": "format",
+      "result": "pass",
+      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:30.81"
+    },
+    {
+      "name": "caption_coverage",
+      "result": "pass",
+      "detail": "31 caption cues; word timings 8/126 interpolated"
+    },
+    {
+      "name": "safe_zones",
+      "result": "pass",
+      "detail": "scene content within y 200-1440; captions about 1470-1590 (scene contract, frames sampled)"
+    },
+    {
+      "name": "flashing",
+      "result": "pass",
+      "detail": "no flashing; arrows move, no strobing or full-frame cuts"
+    },
+    {
+      "name": "claim_traceability",
+      "result": "pass",
+      "detail": "every beat cites claims c01-c08, each quoting RFC 9293"
+    },
+    {
+      "name": "hook_payoff_alignment",
+      "result": "pass",
+      "detail": "hook b01 asks why three; payoff b07 answers via c08 and c02"
+    },
+    {
+      "name": "duration_manifest_vs_file",
+      "result": "pass",
+      "detail": "manifest 46.42 s includes 0.5 s tail pad; file is 45.92 s"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Re-rendered after the external panel review fixes (docs/13-panel-review-triage.md); all author approvals reset. Phone check and technical accuracy sign-off pending."
+  },
+  "escapes": []
+}

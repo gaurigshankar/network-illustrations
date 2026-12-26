@@ -1,0 +1,24 @@
+// Probe: does the unmodified cabinet explainer actually run past its load error?
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const d3src = fs.readFileSync(path.join(root, 'node_modules/d3/dist/d3.min.js'), 'utf8');
+const url = 'file://' + path.resolve(root, '../docs/cabinet-interior.html');
+const b = await chromium.launch();
+const page = await (await b.newContext({ viewport: { width: 1280, height: 900 } })).newPage();
+const errs = [];
+page.on('pageerror', (e) => errs.push(String(e)));
+await page.route(/d3(\.min)?\.js|d3@7/, (r) => r.fulfill({ contentType: 'application/javascript', body: d3src }));
+await page.goto(url);
+await page.waitForTimeout(800);
+const before = await page.evaluate(() => ({ simPressed: document.getElementById('sim-toggle').getAttribute('aria-pressed'), railChildren: document.querySelector('#rail, .rail, aside')?.children.length ?? null }));
+await page.click('#sim-toggle');
+await page.waitForTimeout(1500);
+const after = await page.evaluate(() => ({ simPressed: document.getElementById('sim-toggle').getAttribute('aria-pressed'), activeView: [...document.querySelectorAll('.view-group .btn')].map((x) => x.getAttribute('aria-pressed')).join(',') }));
+await page.click('[data-view="power"]').catch(() => {});
+await page.waitForTimeout(500);
+const afterView = await page.evaluate(() => [...document.querySelectorAll('.view-group .btn')].map((x) => x.getAttribute('aria-pressed')).join(','));
+console.log(JSON.stringify({ errs, before, after, afterView }, null, 1));
+await b.close();
