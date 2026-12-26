@@ -1,0 +1,112 @@
+Telecom acronyms, in plain words 📡
+
+SGSN, GGSN, RANAP, TEID... Our videos use a lot of short forms. Here is what they stand for and what each one does. Save this for your next interview.
+
+📱 THE PHONE
+UE = User Equipment. The phone, or any device that connects to the mobile network.
+USIM = Universal Subscriber Identity Module. The application on the SIM card that identifies the subscriber and holds the secret key.
+IMEI = International Mobile Equipment Identity. The number that identifies the phone itself, not the subscriber.
+
+🗼 3G RADIO NETWORK
+GSM = Global System for Mobile communications. The 2G system.
+UMTS = Universal Mobile Telecommunications System. The 3G system.
+WCDMA = Wideband Code Division Multiple Access. The radio technology UMTS uses on the air.
+RAN = Radio Access Network. The part of the network that connects phones by radio.
+UTRAN = Universal Terrestrial Radio Access Network. The 3G RAN: Node Bs plus RNCs.
+Node B = the 3G base station.
+RNC = Radio Network Controller. Controls a group of Node Bs.
+HSDPA = High Speed Downlink Packet Access. Faster 3G data towards the phone.
+HARQ = Hybrid Automatic Repeat Request. Fast resending of data that arrived damaged.
+NBAP = Node B Application Part. The signalling an RNC uses to control a Node B.
+RANAP = Radio Access Network Application Part. The signalling between the RNC and the core.
+
+☎️ 3G CORE NETWORK
+CS = Circuit Switched. The side that carries traditional voice calls.
+PS = Packet Switched. The side that carries data.
+MSC = Mobile Switching Centre. Switches circuit-switched calls in its area.
+VLR = Visitor Location Register. Database of the subscribers currently in an area.
+HLR = Home Location Register. The main database of an operator's subscribers.
+AuC = Authentication Centre. Protected store of each subscriber's secret key.
+EIR = Equipment Identity Register. Helps the network decide whether a phone may be used.
+GPRS = General Packet Radio Service. The packet data service of 2G and 3G.
+SGSN = Serving GPRS Support Node. Manages the phone's data sessions.
+GGSN = Gateway GPRS Support Node. The gateway to outside networks.
+PLMN = Public Land Mobile Network. One operator's mobile network.
+
+📦 3G DATA SESSIONS
+PDP context = Packet Data Protocol context. The record of a phone's data session: its address, quality and tunnel details.
+APN = Access Point Name. Names the outside network or service the phone wants.
+QoS = Quality of Service. How traffic should be treated, for example its speed and delay.
+GTP = GPRS Tunnelling Protocol. Carries phone traffic through the core inside tunnels.
+GTP-C = the control part of GTP. Sets up, changes and removes tunnels.
+GTP-U = the user part of GTP. Carries the phone's actual packets.
+TEID = Tunnel Endpoint Identifier. The number that shows which tunnel a packet belongs to.
+
+📶 4G
+LTE = Long Term Evolution. The 4G radio system.
+eNB or eNodeB = E-UTRAN Node B, often called evolved Node B. The LTE base station.
+EPC = Evolved Packet Core. The core network used with LTE.
+MME = Mobility Management Entity. Handles signalling and keeps track of the phone. It does not carry the phone's data traffic.
+S-GW = Serving Gateway. Forwards user data between the base station and the P-GW.
+P-GW = PDN Gateway. Where user data leaves and enters the mobile network.
+PDN = Packet Data Network. An outside network, such as the Internet.
+E-RAB = E-UTRAN Radio Access Bearer. The path for user data between the phone and the S-GW.
+RRC = Radio Resource Control. The signalling between the phone and the radio network.
+NAS = Non-Access Stratum. The signalling between the phone and the core.
+PSS = Primary Synchronization Signal. One of two signals a phone uses to find a cell.
+MIB = Master Information Block. The first basic information a phone reads from a cell.
+
+🚀 5G
+NR = New Radio. The 5G radio system.
+gNB or gNodeB = usually read as next generation Node B. The 5G base station.
+en-gNB = a 5G base station that works alongside LTE and connects to the 4G core.
+NSA = Non-Standalone. 5G radio added to an LTE network.
+SA = Standalone. 5G radio with a 5G core.
+EN-DC = E-UTRA-NR Dual Connectivity. The phone uses LTE and 5G radio together.
+5GC = 5G Core.
+AMF = Access and Mobility Management Function. Handles registration and mobility in the 5G core.
+UPF = User Plane Function. Forwards user data in the 5G core.
+S-NSSAI = Single Network Slice Selection Assistance Information. Identifies a network slice.
+
+🌐 INTERNET AND IP
+IP = Internet Protocol. Addresses packets and moves them between networks.
+LAN = Local Area Network. The network in a home or office.
+ISP = Internet Service Provider.
+TCP = Transmission Control Protocol. Reliable delivery, after a three-message opening.
+SYN, ACK, RST = synchronize, acknowledge, reset. The TCP signals that open, confirm and abort a connection.
+UDP = User Datagram Protocol. Sends without setting up a connection first.
+DNS = Domain Name System. Turns a name into an IP address.
+DHCP = Dynamic Host Configuration Protocol. Gives a device its IP address automatically.
+ARP = Address Resolution Protocol. Finds the MAC address that belongs to an IPv4 address.
+MAC address = Medium Access Control address. Identifies a network interface on the local network.
+NAT = Network Address Translation. Lets many devices share one public address.
+ICMP = Internet Control Message Protocol. Carries ping messages and network error reports.
+TTL = Time To Live. A counter that each router reduces, so a packet cannot travel forever.
+HTTP = Hypertext Transfer Protocol. How a browser asks for a web page.
+
+🔗 NAMES THAT ARE NOT ACRONYMS
+These are labels for the link between two points.
+Uu = phone to Node B
+Iub = Node B to RNC
+Iur = RNC to RNC
+Iu-CS = RNC to the circuit-switched core
+Iu-PS = RNC to the packet-switched core
+Gn = SGSN to GGSN in the same operator's network
+Gp = SGSN to GGSN in different operators' networks
+X2 = base station to base station in LTE
+SGi = P-GW to outside networks
+
+⚠️ EASY TO MIX UP
+1. SGSN and GGSN. S is Serving: it looks after the phone. G is Gateway: it faces outside networks.
+2. PDP and PDN. A PDP context is a 3G data session. A PDN is the outside network you connect to.
+3. Node B, eNodeB, gNodeB. The base station in 3G, 4G and 5G.
+4. MIB. In LTE it is the Master Information Block. In network management it is the Management Information Base.
+5. HLR and VLR. The HLR is the home database. The VLR covers the area the phone is in now.
+
+Which one confused you the longest? Tell us in the comments. If you work in telecom and see something to correct, please say so.
+
+We explain these one at a time in short videos: youtube.com/@hopbybit
+
+Full forms checked against 3GPP specifications TR 21.905, TS 23.401, TS 36.300, TS 29.060, TS 37.340 and TS 23.501. Internet terms follow common usage. Descriptions are simplified.
+
+#telecom #3G #LTE #5G #networking #telecomengineer #interviewprep
