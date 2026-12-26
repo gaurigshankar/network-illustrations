@@ -1,18 +1,17 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:cf86e1ed1c879dce2a9ccc2b710125d83c21fbeb6b433d58f5323822a4a94f58",
-  "round": 1,
+  "inputs_hash": "sha256:30ca13852667ef2aa1d32c125f84b63b0a9b50a22d4b41271db3888c173306ff",
+  "round": 2,
   "mechanical": [
     {
-      "name": "npm run check (all)",
-      "result": "pass",
-      "detail": "checks pass"
+      "name": "npm run check",
+      "result": "pass"
     },
     {
-      "name": "npm run citations",
+      "name": "quotes found in sources",
       "result": "pass",
-      "detail": "3/3 excerpts verified"
+      "detail": "12/12"
     }
   ],
   "lenses": [
@@ -21,12 +20,122 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f0",
-          "severity": "minor",
-          "beat_id": "b04",
-          "issue": "The Gateway MSC was removed after the re-review: calling it the way out misstates its incoming-call routing role.",
-          "fix": "Beats now cover the MSC, mobility and hand-over, and Iu-CS only; GMSC is not covered.",
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The narration omits the circuit-switched qualification. GSM and UMTS also have packet-switched core network functions handled by other entities, including the SGSN.",
+          "fix": "In GSM and UMTS, the MSC handles circuit-switched call control, switching and signalling.",
           "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This presents the MSC-mediated location update as universal. When combined routing area and location area updating is supported, the SGSN sends the location update directly to the VLR over Gs.",
+          "fix": "During a normal circuit-switched location update, the MSC passes the new location area's identity to the Visitor Location Register (VLR).",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The continuous packet animation implies that the phone's location updating request carries the new location area identity unchanged to the VLR. The request contains the previously stored LAI. The MSC obtains current location information through the radio access network and supplies it to the VLR.",
+          "fix": "Show two distinct signalling events: phone to MSC via the radio access network, labelled 'Location update request', followed by MSC to VLR, labelled 'Current area identity'.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The Instagram description repeats the unqualified MSC-mediated registration path. Combined routing and location area updates can use the SGSN to update the VLR.",
+          "fix": "During a normal circuit-switched location update, the MSC supplies the new area's identity to the VLR. The MSC uses VLR information to handle calls.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The standalone SMS explanation presents the MSC path as universal. Release 1999 already supports SMS via the SGSN. The Service Centre-facing gateway functions also differ by message direction, using SMS-IWMSC for submission and SMS-GMSC for delivery.",
+          "fix": "For SMS via the circuit-switched domain, the serving MSC exchanges messages using MAP with the SMS-IWMSC for outgoing SMS or SMS-GMSC for incoming SMS. SMS can also be transported via the SGSN.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The sequence diagram depicts switching as an outbound message and signalling as exclusively inbound. Call switching establishes a bearer path, while call-control signalling travels in both directions through the radio access network.",
+          "fix": "Show two functions within the MSC: \"CS bearer switching\" and \"Bidirectional call signalling via radio access.\"",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The location-change procedure described assumes a phone idle with respect to CS connections. During an active CS call, crossing a location area boundary does not immediately trigger normal location updating. The Instagram caption needs the same qualification.",
+          "fix": "When your idle phone enters a new location area, it starts a location update.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The combined procedure does not invariably require a Location Update Request to the VLR. The cited procedure makes this conditional on an area change, association establishment or IMSI attach.",
+          "fix": "During a combined routing area and location area update, the SGSN forwards the location update to the VLR when required.",
+          "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This generalizes the E-interface description beyond its applicability. The SMS-specific specification permits operator-defined transport within the same PLMN. The serving MSC and SMS gateway or interworking MSC may also be the same entity. Claim c04 requires the same qualification.",
+          "fix": "CS SMS uses the serving MSC and the SMS-GMSC for incoming messages or SMS-IWMSC for outgoing messages. MAP is used on the standardized inter-MSC interface, and these functions may be integrated.",
+          "status": "fixed"
+        },
+        {
+          "id": "f10",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Remove the Release 4 split beat (b04) and its picture; it is a second idea. Mention the split only in the description as something left out. Keep one idea: the MSC runs circuit-switched calls and, with the VLR, keeps track of the phone's area.",
+          "fix": "Author instruction. The Release 4 split beat (b04) is deleted and its picture should be dropped. The split is now mentioned only in the YouTube description as something left out. The hook, title, learning outcome, Instagram text, engagement question and expert question that relied on it were replaced or trimmed. Four beats remain, on one idea: the MSC runs circuit-switched calls and works with the VLR to track the phone's area.",
+          "status": "fixed"
+        },
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Idle state alone is insufficient to require normal location updating. The cited procedure specifies the NORMAL SERVICE substate. The same qualification applies to the Instagram text.",
+          "fix": "In normal service, your idle phone starts a location update when it enters a new location area.",
+          "status": "fixed"
+        },
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "MAP is specified for the standardized E-interface, but TS 23.040 explicitly permits operator-defined connections between SMS-related MSCs within the same PLMN.",
+          "fix": "Signalling over the standardized E-interface uses MAP.",
+          "status": "fixed"
+        },
+        {
+          "id": "f13",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The visual presents this path under the general condition of idle, normal service. In network operation mode I, a combined routing area and location area update can instead reach the VLR through the SGSN. The published description correctly acknowledges this alternative, but the visual itself lacks the procedural qualification.",
+          "fix": "Label the card 'Standalone CS location update' and retain 'phone to MSC, via radio'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f14",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The small 'CS switching' chip hangs off the bottom end of the MSC lifeline, far from the MSC box. It reads like a third node or a stray label, and its text is much smaller than the other labels. Early in the beat it is the only content below the headers.",
+          "fix": "Attach the chip directly under the MSC box, or inside an enlarged MSC box, with larger text.",
+          "status": "open"
         }
       ]
     },
@@ -35,11 +144,11 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f2",
+          "id": "f15",
           "severity": "minor",
           "beat_id": "b01",
-          "issue": "Acronyms are expanded only in the description, not on screen.",
-          "fix": "Accept for a 30 s short; defined in the description.",
+          "issue": "The move to a new area is drawn as a 'New area' message arrow from Phone to Network. No areas or movement are shown, so a cold viewer may think the phone sends something called 'New area'. At the first frame the arrow is only a short stub.",
+          "fix": "Open on two adjacent area shapes with the phone crossing from one into the other, already visible in the first frame. Then pose the 'next call' question.",
           "status": "open"
         }
       ]
@@ -49,11 +158,11 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f3",
+          "id": "f16",
           "severity": "minor",
-          "beat_id": "b05",
-          "issue": "The payoff is a rule of thumb, not a measured result.",
-          "fix": "Accept.",
+          "beat_id": "b04",
+          "issue": "The opening asks how the network handles your next call, but the last picture shows only MSC and VLR. The phone and the new area have gone, so the answer does not visibly connect back to the opening.",
+          "fix": "Keep a small phone in its new area beside the MSC and, after the information returns from the VLR, show the MSC proceeding with the call toward the phone.",
           "status": "open"
         }
       ]
@@ -61,16 +170,7 @@
     {
       "lens": "originality_accessibility",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f4",
-          "severity": "minor",
-          "beat_id": "b01",
-          "issue": "Illustrative scene only; no real measurements.",
-          "fix": "Accept.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     }
   ]
 }

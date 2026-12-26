@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "topic_id": "T062",
-  "inputs_hash": "sha256:0be169268fb1a48a5606106812fd59759a849862ebd8d61097143fc11eb4af58",
+  "inputs_hash": "sha256:7f14f4efcae9e028f2d9916e8eea7732411c29072e5d9c62fce98c61a47d2fb0",
   "checks": [
     {
       "name": "independent fact-check",
       "result": "pass",
-      "detail": "0 correction round(s)"
+      "detail": "2 correction round(s)"
     },
     {
       "name": "frame review",

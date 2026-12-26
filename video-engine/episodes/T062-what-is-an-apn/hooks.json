@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T062",
-  "inputs_hash": "sha256:7b49ff18b05fe4767e56df3fec4adb7a43e7b09ebe4e7450269faa1ea76c8cf3",
+  "inputs_hash": "sha256:5c7be69eb713756e3c42148d10369739a40121811438b9b7b8ed5fd308e1c8b3",
   "candidates": [
     {
       "id": "h1",
@@ -24,7 +24,7 @@
       "id": "h2",
       "text": "How does a phone tell the network which data service it wants?",
       "framework": "Real question",
-      "payoff_beat": "It sends an APN, a logical name for a data network or service.",
+      "payoff_beat": "It can send an APN, a logical name for a data network or service.",
       "supporting_claim_ids": [
         "c01"
       ],
@@ -58,7 +58,7 @@
       "id": "h4",
       "text": "A phone asks for data by name. Who turns that name into a gateway address?",
       "framework": "Hidden step",
-      "payoff_beat": "The SGSN builds the full APN and queries DNS with it.",
+      "payoff_beat": "The SGSN normally builds the full APN and queries DNS with it.",
       "supporting_claim_ids": [
         "c01",
         "c05"
@@ -76,7 +76,7 @@
       "id": "h5",
       "text": "Interview question: what does the SGSN do with the APN?",
       "framework": "Interview prompt",
-      "payoff_beat": "It checks the request against subscription records, applies selection rules and queries DNS for the gateway.",
+      "payoff_beat": "It checks the request against subscription records, applies selection rules and normally queries DNS for the gateway.",
       "supporting_claim_ids": [
         "c03",
         "c05"
@@ -92,5 +92,5 @@
     }
   ],
   "selected_id": "h1",
-  "rationale": "The story follows one name from the phone to the SGSN, then DNS, then the possible failure. The hook poses a failed session and the last beat explains it. Wording stays conditional because rejection is a possible outcome, and the APN is optional in the SGSN's check. Wildcards, the two APN parts and the Create PDP Context step are left to the description to keep one idea on screen."
+  "rationale": "The story follows one name from the phone to the SGSN, then DNS, then the possible failure. The hook poses a failed session and the last beat explains it. Wording stays conditional because the APN is optional in the request, DNS is the normal but not the sole way to select the gateway, and rejection is a possible outcome. Wildcards, the two APN parts and the Create PDP Context step are left to the description to keep one idea on screen."
 }

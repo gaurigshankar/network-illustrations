@@ -328,7 +328,7 @@
           "title": "What is an MSC? CS call control and mobility",
           "idea": "Circuit-switched call control and mobility with its VLR; SMS involves an SMSC and signalling; from Release 4 the MSC can split into MSC Server and Media Gateway.",
           "accuracy_risk": "high",
-          "status": "approved",
+          "status": "gates_pending",
           "topic_id": "T058",
           "episode_folder": "T058-what-is-an-msc",
           "reviewed": "codex-web-2026-12-24"

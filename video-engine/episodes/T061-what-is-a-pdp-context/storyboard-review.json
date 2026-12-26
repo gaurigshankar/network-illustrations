@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T061",
-  "inputs_hash": "sha256:1579b1a5125a5ba97c285ec297a16f59fd7ac15f297dc407607768ae64dc3ecd",
+  "inputs_hash": "sha256:66d67b5990279457c225a7903e4b17015807f8015f599179f083442ad691cbf2",
   "round": 2,
   "mechanical": [
     {
@@ -22,85 +22,84 @@
         {
           "id": "f1",
           "severity": "major",
-          "beat_id": "b02",
-          "issue": "The APN is an optional parameter in the Activate PDP Context Request. The SGSN can select an APN when the phone omits it. The visual label 'Request APN' also misidentifies the signalling message.",
-          "fix": "The phone can include an APN in its activation request, naming the network or service it wants. Label the message 'Activate PDP Context Request' with 'APN (optional)' underneath.",
+          "beat_id": "b04",
+          "issue": "The sequence places the initial SGSN QoS restriction after the GGSN response. The SGSN performs this restriction before sending the Create PDP Context Request, which carries the negotiated QoS. Further downgrading can occur during radio access bearer setup.",
+          "fix": "Show the SGSN restricting QoS first, followed by the Create PDP Context Request and Response carrying the dynamically allocated address.",
           "status": "fixed"
         },
         {
           "id": "f2",
           "severity": "minor",
-          "beat_id": "b03",
-          "issue": "External PDN address allocation is a permitted alternative in which the response contains the placeholder 0.0.0.0 and address negotiation occurs subsequently. The absolute wording obscures this distinction.",
-          "fix": "GGSN-allocated IP address, if any.",
+          "beat_id": "b01",
+          "issue": "The absolute wording includes circuit-switched user data, which does not require PDP context activation.",
+          "fix": "Before 3G packet data",
           "status": "fixed"
         },
         {
           "id": "f3",
-          "severity": "major",
-          "beat_id": "b04",
-          "issue": "Immediately following the GGSN response, the phone's PDP context is still pending activation. The phone enters the active state upon receiving Activate PDP Context Accept from the SGSN.",
-          "fix": "Once the SGSN confirms activation to the phone, all three hold an active PDP context.",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "A traffic flow template is optional for an individual PDP context. The current wording implies every context has one. The same qualification applies to research claim c07.",
+          "fix": "The GGSN's copy also records whether the address is static or dynamic, the serving SGSN's IP address and the traffic flow template, if present.",
           "status": "fixed"
         },
         {
           "id": "f4",
           "severity": "major",
           "beat_id": "b04",
-          "issue": "The three-node packet animation implies a direct phone-to-SGSN hop. Release 99 UMTS user traffic traverses the UTRAN, which terminates the radio protocols and forwards traffic over Iu-PS to the SGSN.",
-          "fix": "Show Phone → UTRAN → SGSN → GGSN, highlighting the phone, SGSN and GGSN as PDP context holders. Alternatively, depict the three context holders without animating a packet path.",
+          "issue": "Requesting a dynamic address does not guarantee that the GGSN returns an allocated address. With External PDN Address Allocation, the response can contain 0.0.0.0 and address negotiation occurs after context activation.",
+          "fix": "Dynamic address, if allocated by GGSN.",
           "status": "fixed"
         },
         {
           "id": "f5",
           "severity": "minor",
-          "beat_id": "b04",
-          "issue": "The preceding diagram shows only the GGSN's Create PDP Context Response. The readout 'After accept' could consequently be interpreted as referring to that response. The phone enters PDP-ACTIVE upon receiving a separate Activate PDP Context Accept message.",
-          "fix": "Once the phone receives the SGSN's Activate PDP Context Accept, all three hold an active PDP context. Change the readout to 'After SGSN's Accept'.",
-          "status": "open"
+          "beat_id": "b02",
+          "issue": "The statement is correct, but the supporting excerpt in c01 comes from clause 6.1.1.2, which defines the GSM-only STANDBY state. Clause 9.1.1 directly supports the requirement for UMTS.",
+          "fix": "Retain the narration and replace the c01 citation with clause 9.1.1.",
+          "status": "fixed"
         },
         {
           "id": "f6",
           "severity": "minor",
           "beat_id": "b01",
-          "issue": "The acceptance message and its recipient are ambiguous following the reference to the GGSN response.",
-          "fix": "The GGSN answers the SGSN. Once the phone receives Activate PDP Context Accept from the SGSN, all three hold an active context.",
-          "status": "open"
-        },
-        {
-          "id": "f7",
-          "severity": "minor",
-          "beat_id": "b01",
-          "issue": "The cited V3.6.0 edition has been superseded within Release 99 by V3.20.0. The relevant activation-state requirement remains valid in the later edition.",
-          "fix": "Cite 3GPP TS 24.008 V3.20.0, Release 1999, clause 6.1.3.1.1. Update claim c09's source and page locator accordingly.",
-          "status": "open"
+          "issue": "Beat b04 explicitly depicts SGSN–GGSN signalling through the Create PDP Context Request and Response.",
+          "fix": "Only selected signalling messages are shown. Radio access bearer setup, secondary PDP contexts and later-release changes are omitted.",
+          "status": "fixed"
         }
       ]
     },
     {
       "lens": "visual_clarity",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f8",
-          "severity": "minor",
-          "beat_id": "b05",
-          "issue": "The detail lines 'IP address + QoS profile A' and 'same IP + QoS profile B' are much smaller than the card titles and hard to read on a phone, though they carry the point of the beat.",
-          "fix": "Enlarge the detail lines, at least to the size of the message sublabels in b02 and b03, wrapping onto two lines if needed.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     },
     {
       "lens": "pedagogy_cold_viewer",
       "verdict": "pass",
       "findings": [
         {
-          "id": "f9",
+          "id": "f7",
           "severity": "minor",
           "beat_id": "b03",
-          "issue": "The narration says 'tunnel ID', but the Response arrow is labelled 'TEID', an abbreviation the viewer never hears expanded.",
-          "fix": "Label it 'Tunnel ID (TEID), QoS, any IP it gave', on two lines if needed.",
+          "issue": "The title 'APN: which network/service' is up while the voice is still listing PDP type and QoS. The picture also looks unchanged between 12.1s and 17.1s.",
+          "fix": "Start with a title about the activation request and switch to the APN title when APN is spoken. Highlight PDP type, QoS and APN one at a time as each is named.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "'may trim QoS' is already on screen while the voice is talking about the GGSN allocating a dynamic address. The narration only mentions the SGSN cutting back QoS afterwards.",
+          "fix": "Reveal 'may trim QoS' when the voice says the SGSN may cut back the requested QoS.",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The APN card's subtitle 'now in use' adds a distinction the narration never makes, and a viewer can't tell what it contrasts with.",
+          "fix": "Replace it with a plain description such as 'network or service name'.",
           "status": "open"
         }
       ]
@@ -108,21 +107,21 @@
     {
       "lens": "hook_retention_payoff",
       "verdict": "pass",
-      "findings": []
-    },
-    {
-      "lens": "originality_accessibility",
-      "verdict": "pass",
       "findings": [
         {
           "id": "f10",
           "severity": "minor",
-          "beat_id": "b06",
-          "issue": "The closing picture (three round lamps in a panel) is almost the same as b04's. Only the labels change, from Phone/SGSN/GGSN to APN/QoS/Routing, so the payoff looks like a repeat and APN, QoS and routing look like more network nodes.",
-          "fix": "Show the payoff as one PDP context card that fills with IP address, APN, QoS and routing rows as each is spoken. This also ties back to the opening IP address / What else? cards.",
+          "beat_id": "b01",
+          "issue": "At 0.34s the opening is mostly an empty dashed box: only the title and three phones are clear, and the network is still faded in. Even when fully drawn, the Node B, RNC and interface labels are so dim they are hard to read on a phone.",
+          "fix": "Show the diagram fully drawn from the first frame. Raise the contrast of the labels you want read, or remove the ones you don't, so the phone and PS core path stands out.",
           "status": "open"
         }
       ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
     }
   ]
 }

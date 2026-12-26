@@ -181,6 +181,46 @@
       ],
       "verification": "excerpt_checked",
       "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The phone includes the APN in the Activate PDP Context Request when it selects a specific external network to connect to.",
+      "kind": "fact",
+      "source": {
+        "title": "Mobile radio interface Layer 3 specification; Core network protocols; Stage 3",
+        "publication": "3GPP TS 24.008",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/18.08.00_60/ts_124008v180800p.pdf",
+        "locator": "Table 9.5.1 and clause 9.5.1.1, printed page 462",
+        "excerpt": "This IE is included in the message when the MS selects a specific external network to be connected to.",
+        "version": "18.8.0",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:a4b8947676a7e58eb6f9b2b054771cc385ec1e0c4fa455a9298a4e04df2f08c8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "In some cases another method is used instead of DNS interrogation to select the GGSN or P-GW.",
+      "kind": "fact",
+      "source": {
+        "title": "GPRS Service description; Stage 2",
+        "publication": "3GPP TS 23.060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+        "locator": "Annex A.2, printed page 354",
+        "excerpt": "instead of DNS interrogation for GGSN/PGW selection.",
+        "version": "18.0.0",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:460ceb9a913b160795394a206c0673a2e9dfe1f2648920a210c9bee0862d8997"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
     }
   ],
   "misconceptions": [

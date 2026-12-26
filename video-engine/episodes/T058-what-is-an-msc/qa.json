@@ -1,58 +1,23 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:cf86e1ed1c879dce2a9ccc2b710125d83c21fbeb6b433d58f5323822a4a94f58",
+  "inputs_hash": "sha256:30ca13852667ef2aa1d32c125f84b63b0a9b50a22d4b41271db3888c173306ff",
   "checks": [
     {
-      "name": "npm run check (27 checks)",
-      "result": "pass"
-    },
-    {
-      "name": "citations",
+      "name": "independent fact-check",
       "result": "pass",
-      "detail": "3/3 excerpts verified"
+      "detail": "3 correction round(s)"
     },
     {
-      "name": "loudness",
+      "name": "frame review",
       "result": "pass",
-      "detail": "-14.7 LUFS integrated (target -14)"
-    },
-    {
-      "name": "format",
-      "result": "pass",
-      "detail": "1080x1920, 30 fps, h264 yuv420p, AAC 48 kHz mono, 00:00:22.80"
-    },
-    {
-      "name": "safe_zones",
-      "result": "pass",
-      "detail": "scene content within y 200-1440; captions about 1470-1590"
-    },
-    {
-      "name": "flashing",
-      "result": "pass",
-      "detail": "no flashing; slow movement and card highlights"
-    },
-    {
-      "name": "claim_traceability",
-      "result": "pass",
-      "detail": "every beat cites claims with quoted excerpts"
-    },
-    {
-      "name": "hook_payoff_alignment",
-      "result": "pass",
-      "detail": "hook b01 asks who manages a 3G voice call; payoff b02 says the MSC managed the circuit switched calls (c01)"
-    },
-    {
-      "name": "source_neutrality",
-      "result": "skipped",
-      "detail": "tertiary sources; AI telecom review applied (docs/19, docs/20)"
+      "detail": "3 minor note(s)"
     }
   ],
   "human_review": {
     "technical_accuracy": "pending",
     "final_approval": "pending",
     "phone_check": "pending",
-    "reviewer_notes": "Part of the 12-part interview-basics playlist (docs/19, docs/20). Human telecom check recommended before upload. Phone check and technical accuracy sign-off pending."
-  },
-  "escapes": []
+    "reviewer_notes": "Made by Hop by Bit studio. Not yet checked by a human telecom expert."
+  }
 }

@@ -1,37 +1,41 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:cf86e1ed1c879dce2a9ccc2b710125d83c21fbeb6b433d58f5323822a4a94f58",
+  "inputs_hash": "sha256:30ca13852667ef2aa1d32c125f84b63b0a9b50a22d4b41271db3888c173306ff",
   "titles": [
-    "What is an MSC in 3G?",
-    "The 3G voice call manager",
-    "The MSC in the 3G core"
+    "What Is an MSC? Call Control and Mobility Explained",
+    "MSC and VLR Explained: How Calls Follow a Moving Phone",
+    "MSC and VLR: Telecom Interview Basics"
   ],
   "descriptions": {
-    "youtube": "In the classic 3G UMTS core network, the mobile switching centre (MSC) managed the circuit switched calls under way. It also handles mobility and hand-over during a call.\n\nSimplified: describes the classic circuit-switched core; the Release 4 split into an MSC Server (call control) and a media gateway, the charging role and the Gateway MSC are not covered. Narration is synthetic (text-to-speech).\n\nSources: Electronics Notes, 3G UMTS network architecture; Wikipedia, Mobile switching center.\n\nHop by Bit: networking and telecom, one hop at a time.",
-    "instagram": "What is an MSC in 3G? Narration is synthetic.",
-    "tiktok": "The 3G voice call manager. Narration is synthetic."
+    "youtube": "What does an MSC do when an idle phone moves to a new location area, and what does it use to handle the next call? This short follows one phone through a location update, the VLR and the next call.\n\nSimplified or left out: this covers circuit-switched service in classic GSM and UMTS, and a normal location update through the MSC by an idle phone in normal service. Moving during an active call is not covered. In a combined routing area and location area update, the SGSN forwards the location update to the VLR when one is needed. The HLR, the radio access network, paging, authentication, handover and the detailed call setup messages are not shown. Also left out: from Release 4, the MSC can, when needed, be implemented as two entities, an MSC Server for signalling and a CS Media Gateway for user data. SMS is left out too: a Service Centre stores and forwards messages, which can travel through the MSC or the SGSN.\n\nSources:\n3GPP TS 23.002, Network architecture (Release 1999 and Release 4)\n3GPP TS 23.205, Bearer-independent circuit-switched core network, Stage 2 (Release 4)\n3GPP TS 23.060, General Packet Radio Service, Service description, Stage 2 (Release 1999)\n3GPP TS 24.008, Mobile radio interface layer 3 specification, Core Network Protocols, Stage 3 (Release 1999)\n3GPP TS 23.040, Technical realization of the Short Message Service (Release 1999)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In normal service, your idle phone starts a location update when it enters a new location area. During a normal circuit-switched location update, the MSC passes the new area's identity to the VLR. The MSC then uses VLR information to handle calls. Scope: circuit-switched service in classic GSM and UMTS. Narration is synthetic (text-to-speech)."
   },
   "hashtags": [
     "#telecom",
-    "#3G",
     "#MSC",
+    "#VLR",
+    "#GSM",
     "#UMTS",
-    "#shorts"
+    "#corenetwork",
+    "#telecominterview"
   ],
-  "pinned_comment": "Sources: Electronics Notes (3G UMTS network architecture) and Wikipedia (Mobile switching center). Simplified; telecom engineers, please correct me. Narration is synthetic.",
-  "engagement_question": "Core engineers: did your 3G network use a combined MSC or an MSC Server with media gateways?",
+  "pinned_comment": "Where does SMS fit? The SMS Service Centre stores and forwards the message. It is not part of the mobile network itself, though it may be integrated with an MSC. On the circuit-switched side, the message can pass between the phone's serving MSC and another MSC that connects to the Service Centre; signalling over the standardized E-interface between MSCs uses MAP. A phone can also send SMS through the SGSN instead of the MSC. Sources: 3GPP TS 23.002 and TS 23.040.",
+  "engagement_question": "If an interviewer asked how the MSC and VLR work together, what would you say first?",
   "references": [
-    "Electronics Notes, 3G UMTS network architecture. https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
-    "Wikipedia, Mobile switching center. https://en.wikipedia.org/wiki/Mobile_switching_center"
+    "3GPP TS 23.002: Network architecture, clause 4.1.2.1, PDF page 16: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "3G UMTS Network Architecture, Circuit switched elements: https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+    "3GPP TS 23.002: Network architecture, clause 3.4, PDF page 11: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "TELCOM 2720 Slides 11: 3G and UMTS overview, PDF page 11: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TS 23.002: Network architecture, clause 4.1.1.2, PDF page 14: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "3GPP TS 23.205: Bearer-independent circuit-switched core network; Stage 2, clause 5.1.1.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/123200_123299/123205/04.11.00_60/ts_123205v041100p.pdf",
+    "3GPP TS 23.002: Network architecture, Clause 4.1.2.1, PDF page 15: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2, Clause 6.9.1.3.1, step 3, PDF page 64: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.08.00_60/ts_123060v030800p.pdf",
+    "3GPP TS 24.008: Mobile radio interface layer 3 specification; Core Network Protocols; Stage 3, Clause 4.2.2.1: https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.05.00_60/ts_124008v030500p.pdf"
   ],
-  "related_topic_ids": [
-    "T052",
-    "T056"
-  ],
-  "cover_file": "renders/T058-what-is-an-msc/20261224T200628Z-8224e9/cover.png",
   "disclosures": {
     "synthetic_voice": true,
     "altered_content_label": true
-  }
+  },
+  "cover_file": "renders/T058-what-is-an-msc/20261226T071331Z-4428bf/cover.png"
 }

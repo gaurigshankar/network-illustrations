@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T062",
-  "inputs_hash": "sha256:0be169268fb1a48a5606106812fd59759a849862ebd8d61097143fc11eb4af58",
+  "inputs_hash": "sha256:7f14f4efcae9e028f2d9916e8eea7732411c29072e5d9c62fce98c61a47d2fb0",
   "round": 2,
   "mechanical": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "quotes found in sources",
       "result": "pass",
-      "detail": "7/7"
+      "detail": "9/9"
     }
   ],
   "lenses": [
@@ -21,19 +21,35 @@
       "findings": [
         {
           "id": "f1",
-          "severity": "minor",
-          "beat_id": "b02",
-          "issue": "The specification defines optional APN transmission but does not establish how frequently phones include it.",
-          "fix": "In classic 3G, the phone can send it to the SGSN, naming the network or service it wants.",
-          "status": "open"
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Beat 2 says the phone 'normally sends' the APN. The source only shows that the phone can send it (an optional field). Say 'can send'. Change nothing else unless needed for accuracy.",
+          "fix": "Author instruction, and the c03 excerpt marks the APN as optional. Beat 2 now says 'can send'. The same overstatement was softened in the hook 2 payoff, the Instagram caption and the first expert question.",
+          "status": "fixed"
         },
         {
           "id": "f2",
           "severity": "minor",
+          "beat_id": "b04",
+          "issue": "DNS-based gateway selection is the conventional procedure, but certain configurations, such as Local IP Access (LIPA), bypass DNS interrogation. The Instagram description repeats this generalization.",
+          "fix": "It typically builds the full APN and asks DNS for the GGSN's address.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
           "beat_id": "b01",
-          "issue": "Optionality applies to the presence of the APN information element in the activation request. The wording could imply that validating a supplied APN is discretionary.",
-          "fix": "The APN is an optional field in the phone's PDP context activation request.",
-          "status": "open"
+          "issue": "The optionality applies to the APN information element in the activation request. The current wording could imply that the SGSN may disregard a supplied APN during validation.",
+          "fix": "The APN is an optional information element in the Activate PDP Context Request. If omitted, the SGSN applies its APN selection rules.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Picture only, beat 4: the arrow from SGSN to DNS is labelled 'Full APN?', which reads as asking DNS for the APN. The SGSN already has the full APN and asks for the gateway. Label the arrow 'GGSN address?' with the sub line 'for the full APN'. Keep the narration unchanged.",
+          "fix": "Author finding, supported by c05: the SGSN constructs the full APN itself, then uses it to query DNS and obtain the GGSN or P-GW address. The beat 4 query arrow should therefore read 'GGSN address?' with the sub line 'for the full APN'. This is a picture-only fix for the storyboard step; the narration already says this correctly and is unchanged. The storyboard step should also check that the returning arrow, currently labelled 'GGSN address', still reads clearly as the answer.",
+          "status": "fixed"
         }
       ]
     },
@@ -42,11 +58,11 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f3",
+          "id": "f5",
           "severity": "minor",
-          "beat_id": "b04",
-          "issue": "The small line 'full APN: network+operator' spans the full width between the two lifelines, so the dotted lines run into its first and last letters. '#27: missing/unknown APN' in b05 has the same problem.",
-          "fix": "Shorten these labels or wrap them onto two lines so they sit inside the lifelines with some padding, or give them a background that masks the dotted lines.",
+          "beat_id": "b05",
+          "issue": "The label '#27: missing/unknown APN' spans the full gap between the two dotted lifelines, so the lines run into its first and last characters.",
+          "fix": "Shorten the label or wrap it onto two lines, or put a background-coloured backing behind it so the lifelines do not cross the text.",
           "status": "open"
         }
       ]
@@ -56,11 +72,11 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f4",
+          "id": "f6",
           "severity": "minor",
           "beat_id": "b03",
-          "issue": "The check appears as three stacked, connected cards: Phone's request, then Subscription, then SGSN validates. This reads as a path from the phone through the subscription to the SGSN, while the narration describes a single comparison made by the SGSN.",
-          "fix": "Show the request and the subscription records as two inputs that both feed one SGSN check, instead of a three-step chain.",
+          "issue": "The three stacked, connected cards read as a chain of steps (request, then subscription, then validation), but the words describe one comparison of the request against the records. At 16.2s 'Subscription' is already highlighted while the voice says 'checks the request'. The beat is also mostly text cards.",
+          "fix": "Show the request and the subscription record side by side feeding into an SGSN check mark, and highlight the record only when 'subscription records' is spoken.",
           "status": "open"
         }
       ]
@@ -75,11 +91,11 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f5",
+          "id": "f7",
           "severity": "minor",
           "beat_id": "b01",
-          "issue": "In the three-lamp panel, the difference between working (green) and failed (red) for Request, Name and Session is shown by colour alone. The title says there is no data session, but nothing on the lamps marks Name as the failing part.",
-          "fix": "Add a tick on Request and a cross or question mark on Name and Session, or put a short state word under each lamp.",
+          "issue": "In the three-light panel, the difference between pass and fail is carried only by colour (green Request, red Name and Session). The lit circles are otherwise identical.",
+          "fix": "Add a shape or text cue to each light, such as a tick on Request and a cross or '?' on Name and Session.",
           "status": "open"
         }
       ]

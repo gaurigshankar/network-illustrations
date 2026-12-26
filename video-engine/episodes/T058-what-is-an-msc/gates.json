@@ -4,25 +4,16 @@
   "slug": "what-is-an-msc",
   "gates": {
     "script": {
-      "status": "approved",
-      "approved_hash": "sha256:829c5422b56cf5da62c915deecfe04430d3cb3c23db2fef245e9018eed7f0bfc",
-      "approved_at": "2026-12-25T17:13:22Z",
-      "by": "author"
+      "status": "pending"
     },
     "storyboard": {
-      "status": "approved",
-      "approved_hash": "sha256:cf86e1ed1c879dce2a9ccc2b710125d83c21fbeb6b433d58f5323822a4a94f58",
-      "approved_at": "2026-12-25T17:13:23Z",
-      "by": "author"
+      "status": "pending"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "approved",
-      "approved_hash": "sha256:cf86e1ed1c879dce2a9ccc2b710125d83c21fbeb6b433d58f5323822a4a94f58",
-      "approved_at": "2026-12-25T17:13:23Z",
-      "by": "author"
+      "status": "pending"
     }
   }
 }

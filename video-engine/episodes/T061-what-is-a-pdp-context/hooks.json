@@ -1,17 +1,16 @@
 {
   "schema_version": 1,
   "topic_id": "T061",
-  "inputs_hash": "sha256:8b30449875c178126354d6a076627decba5f8a8ce381fd7ff35c62d870276183",
+  "inputs_hash": "sha256:82a48e1b7aa65eee672c885178742af94040032cd3f2f3ba88dee68c0d7d9827",
   "candidates": [
     {
       "id": "h1",
-      "text": "A 3G phone gets an IP address. What else must its data session remember?",
-      "framework": "open question",
-      "payoff_beat": "The last beat answers it: APN, QoS and routing, as well as the address.",
+      "text": "What must a 3G phone set up before it can send packet data?",
+      "framework": "Real question",
+      "payoff_beat": "An active PDP context, which holds the APN, negotiated QoS and tunnel endpoint ID as well as an address.",
       "supporting_claim_ids": [
-        "c02",
-        "c03",
-        "c05"
+        "c01",
+        "c09"
       ],
       "scores": {
         "curiosity": 4,
@@ -24,9 +23,9 @@
     },
     {
       "id": "h2",
-      "text": "Can one 3G IP address have two PDP contexts?",
-      "framework": "interview question",
-      "payoff_beat": "Yes: a secondary context reuses the address with a different QoS profile.",
+      "text": "Is a PDP context just an IP address for a 3G phone?",
+      "framework": "Misconception check",
+      "payoff_beat": "No. The GGSN's context also stores the APN, negotiated QoS and tunnel endpoint ID.",
       "supporting_claim_ids": [
         "c07"
       ],
@@ -34,20 +33,52 @@
         "curiosity": 4,
         "clarity": 4,
         "relevance": 5,
-        "novelty": 4,
+        "novelty": 3,
         "credibility": 5,
-        "payoff": 4
+        "payoff": 5
       }
     },
     {
       "id": "h3",
-      "text": "What does a PDP context hold besides an IP address?",
-      "framework": "direct question",
-      "payoff_beat": "It also holds the APN, QoS and routing information.",
+      "text": "A 3G phone asks for a certain QoS. Why might it get less?",
+      "framework": "Visible consequence",
+      "payoff_beat": "The SGSN may restrict it for capability or load, and limits it to the subscribed profile.",
       "supporting_claim_ids": [
-        "c02",
-        "c03",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h4",
+      "text": "When a 3G phone asks for a dynamic address, who allocates it?",
+      "framework": "Interview question",
+      "payoff_beat": "The SGSN lets a GGSN allocate it.",
+      "supporting_claim_ids": [
         "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: what does the GGSN store in a PDP context?",
+      "framework": "Interview question",
+      "payoff_beat": "Items include the APN in use, negotiated QoS, tunnel endpoint ID and the serving SGSN's address.",
+      "supporting_claim_ids": [
+        "c07"
       ],
       "scores": {
         "curiosity": 3,
@@ -55,45 +86,10 @@
         "relevance": 5,
         "novelty": 2,
         "credibility": 5,
-        "payoff": 5
-      }
-    },
-    {
-      "id": "h4",
-      "text": "One 3G data session, recorded in three places. Which three?",
-      "framework": "specific number",
-      "payoff_beat": "The phone, the SGSN and the GGSN.",
-      "supporting_claim_ids": [
-        "c05"
-      ],
-      "scores": {
-        "curiosity": 4,
-        "clarity": 4,
-        "relevance": 4,
-        "novelty": 3,
-        "credibility": 5,
         "payoff": 4
-      }
-    },
-    {
-      "id": "h5",
-      "text": "Your 3G phone asked for one QoS. What did the network agree to?",
-      "framework": "requested versus granted",
-      "payoff_beat": "The context records both the requested and the negotiated QoS profiles.",
-      "supporting_claim_ids": [
-        "c03",
-        "c06"
-      ],
-      "scores": {
-        "curiosity": 3,
-        "clarity": 4,
-        "relevance": 4,
-        "novelty": 4,
-        "credibility": 4,
-        "payoff": 3
       }
     }
   ],
   "selected_id": "h1",
-  "rationale": "The story follows one activation: the phone can name an APN, the GGSN responds, and once activation is accepted three nodes hold the active context. The secondary context then shows that a context and an address are different things. The last beat answers the hook. Identifiers such as NSAPI and TI are left out to keep to one idea."
+  "rationale": "The story follows one activation: the question, the need for an active context, the phone's request, what the network decides, and what the GGSN ends up storing. The last beat answers the hook and corrects the idea that a PDP context is only an IP address."
 }

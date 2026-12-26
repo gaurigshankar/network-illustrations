@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "topic_id": "T058",
+  "content_hash": "sha256:bdb0bc3da5e79a1d92b07e5ba621a749a14afec8aa50f7902bcf25b78ebaa9e3",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [
+    {
+      "where": "b03",
+      "severity": "minor",
+      "quote": "phone to MSC, via radio",
+      "problem": "The visual presents this path under the general condition of idle, normal service. In network operation mode I, a combined routing area and location area update can instead reach the VLR through the SGSN. The published description correctly acknowledges this alternative, but the visual itself lacks the procedural qualification.",
+      "correction": "Label the card 'Standalone CS location update' and retain 'phone to MSC, via radio'.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.08.00_60/ts_123060v030800p.pdf",
+      "locator": "3GPP TS 23.060 V3.8.0, clause 6.9.1.3, printed page 62",
+      "source_quote": "the SGSN forwards the LA update to the VLR.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "In classic GSM and UMTS, the MSC exchange does switching and signalling for phones in its area.",
+          "problem": "The narration omits the circuit-switched qualification. GSM and UMTS also have packet-switched core network functions handled by other entities, including the SGSN.",
+          "correction": "In GSM and UMTS, the MSC handles circuit-switched call control, switching and signalling.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+          "locator": "Clause 4.1.2.1, PDF page 15",
+          "source_quote": "The MSC performs all necessary functions in order to handle the circuit switched services",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote ties the MSC to circuit-switched services, and the narration did not say so. Beat 2 now says 'circuit-switched calls'. The source is added as c08."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "major",
+          "quote": "Entering a new location area, your phone registers. The MSC passes that area's identity to a database, the VLR.",
+          "problem": "This presents the MSC-mediated location update as universal. When combined routing area and location area updating is supported, the SGSN sends the location update directly to the VLR over Gs.",
+          "correction": "During a normal circuit-switched location update, the MSC passes the new location area's identity to the Visitor Location Register (VLR).",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.08.00_60/ts_123060v030800p.pdf",
+          "locator": "Clause 6.9.1.3.1, step 3, PDF page 64",
+          "source_quote": "the SGSN sends a Location Update Request (new LAI, IMSI, SGSN Number, Location Update Type) to the VLR.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 quote shows the SGSN can send the location update to the VLR directly. Beat 3 now says 'Normally', and the description names the exception. The SGSN stays out of the narration to keep one idea. The source is added as c09."
+        },
+        {
+          "finding": "F3",
+          "where": "b03",
+          "severity": "major",
+          "quote": "A packet leaves your phone, reaches the MSC in charge of the new area, and carries on to the VLR database.",
+          "problem": "The continuous packet animation implies that the phone's location updating request carries the new location area identity unchanged to the VLR. The request contains the previously stored LAI. The MSC obtains current location information through the radio access network and supplies it to the VLR.",
+          "correction": "Show two distinct signalling events: phone to MSC via the radio access network, labelled 'Location update request', followed by MSC to VLR, labelled 'Current area identity'.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.15.00_60/ts_124008v031500p.pdf",
+          "locator": "Clause 9.2.15.1, PDF page 218",
+          "source_quote": "The location area identification stored in the SIM is used.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says the phone's request uses the location area identification stored in the SIM, so one continuous packet from phone to VLR is misleading. This is a picture problem for the storyboard step: show two separate signalling events, phone to MSC labelled 'Location update request', then MSC to VLR labelled 'Current area identity'. The narration already describes two separate steps, so it needs no change for this finding."
+        },
+        {
+          "finding": "F4",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Your phone moves to a new location area and registers. The MSC passes that area's identity to the VLR, then retrieves information from the VLR to handle calls.",
+          "problem": "The Instagram description repeats the unqualified MSC-mediated registration path. Combined routing and location area updates can use the SGSN to update the VLR.",
+          "correction": "During a normal circuit-switched location update, the MSC supplies the new area's identity to the VLR. The MSC uses VLR information to handle calls.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.08.00_60/ts_123060v030800p.pdf",
+          "locator": "Clause 6.9.1.3.1, step 3, PDF page 64",
+          "source_quote": "the SGSN sends a Location Update Request",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is the same overstatement as F2. The Instagram caption now limits the step to a normal circuit-switched location update."
+        },
+        {
+          "finding": "F5",
+          "where": "publish",
+          "severity": "major",
+          "quote": "The message passes between the phone's serving MSC and the MSC that connects to the Service Centre, using MAP signalling.",
+          "problem": "The standalone SMS explanation presents the MSC path as universal. Release 1999 already supports SMS via the SGSN. The Service Centre-facing gateway functions also differ by message direction, using SMS-IWMSC for submission and SMS-GMSC for delivery.",
+          "correction": "For SMS via the circuit-switched domain, the serving MSC exchanges messages using MAP with the SMS-IWMSC for outgoing SMS or SMS-GMSC for incoming SMS. SMS can also be transported via the SGSN.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/03.09.00_60/ts_123040v030900p.pdf#page=28",
+          "locator": "Clauses 5.2.1 and 5.2.2, PDF page 28",
+          "source_quote": "The MS sends the short message to the MSC or the SGSN.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says the phone sends the short message to the MSC or the SGSN. The pinned comment now limits the MSC path to circuit-switched SMS and mentions the SGSN option. The SMS-IWMSC and SMS-GMSC names are left out because the supplied quote does not cover them; 'the MSC that connects to the Service Centre' is supported by c04."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "\"Call switching\" (MSC → phone), \"Call signals\" (phone → MSC)",
+          "problem": "The sequence diagram depicts switching as an outbound message and signalling as exclusively inbound. Call switching establishes a bearer path, while call-control signalling travels in both directions through the radio access network.",
+          "correction": "Show two functions within the MSC: \"CS bearer switching\" and \"Bidirectional call signalling via radio access.\"",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123018/03.06.00_60/ts_123018v030600p.pdf",
+          "locator": "TS 23.018 V3.6.0, clause 5.1, Figure 3 and accompanying text",
+          "source_quote": "VMSCA sends a Connect message via BSSA to MSA, to instruct MSA to connect the speech path.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows an MSC sending call-control signalling towards the phone, so drawing signalling as phone-to-MSC only, and switching as a message, is misleading. This is a picture problem for the storyboard step. The b02 narration, 'does switching and signalling', is supported by c01 and stays unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "Entering a new location area, your phone registers.",
+          "problem": "The location-change procedure described assumes a phone idle with respect to CS connections. During an active CS call, crossing a location area boundary does not immediately trigger normal location updating. The Instagram caption needs the same qualification.",
+          "correction": "When your idle phone enters a new location area, it starts a location update.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.05.00_60/ts_124008v030500p.pdf",
+          "locator": "TS 24.008 V3.5.0, clause 4.2.2.1",
+          "source_quote": "When in state MM IDLE and service state NORMAL SERVICE, the mobile station shall:\n- perform normal location updating when a new location area is entered;",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 24.008 quote ties normal location updating on entering a new location area to the MM IDLE state. Added 'idle' to beat 3, the first hook's payoff, the caption and the description, with new claim c11. Dropped 'So' from the last beat to stay within 85 words."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "In a combined routing area and location area update, the SGSN sends the location update to the VLR instead.",
+          "problem": "The combined procedure does not invariably require a Location Update Request to the VLR. The cited procedure makes this conditional on an area change, association establishment or IMSI attach.",
+          "correction": "During a combined routing area and location area update, the SGSN forwards the location update to the VLR when required.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.08.00_60/ts_123060v030800p.pdf",
+          "locator": "TS 23.060 V3.8.0, clauses 6.9.1.3 and 6.9.1.3.1, step 3",
+          "source_quote": "indicating that an LA update may also need to be performed, in which case the SGSN forwards the LA update to the VLR.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 quote makes the SGSN's forwarding conditional. The description now says the SGSN forwards the location update to the VLR when one is needed, supported by new claim c12."
+        },
+        {
+          "finding": "F4",
+          "where": "publish",
+          "severity": "major",
+          "quote": "When SMS uses the circuit-switched side, the message passes between the phone's serving MSC and the MSC that connects to the Service Centre, using MAP signalling.",
+          "problem": "This generalizes the E-interface description beyond its applicability. The SMS-specific specification permits operator-defined transport within the same PLMN. The serving MSC and SMS gateway or interworking MSC may also be the same entity. Claim c04 requires the same qualification.",
+          "correction": "CS SMS uses the serving MSC and the SMS-GMSC for incoming messages or SMS-IWMSC for outgoing messages. MAP is used on the standardized inter-MSC interface, and these functions may be integrated.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/03.09.00_60/ts_123040v030900p.pdf",
+          "locator": "TS 23.040 V3.9.0, clauses 4.2, 8.1.1 and 8.2.1",
+          "source_quote": "In the first case, the link definition is left to the operators. […] The SMS-IWMSC may be identical to the MSC.",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "Accepted in part. The checker's quote was not verified, so its SMS-GMSC, SMS-IWMSC and operator-defined link details are not added. However, c04's excerpt describes one interface between two MSCs, not every circuit-switched SMS path. The pinned comment now says the message 'can' pass between two MSCs and limits MAP to that interface."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Remove the Release 4 split beat (b04) and its picture; it is a second idea. Mention the split only in the description as something left out. Keep one idea: the MSC runs circuit-switched calls and, with the VLR, keeps track of the phone's area.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Author instruction. The Release 4 split beat (b04) is deleted and its picture should be dropped. The split is now mentioned only in the YouTube description as something left out. The hook, title, learning outcome, Instagram text, engagement question and expert question that relied on it were replaced or trimmed. Four beats remain, on one idea: the MSC runs circuit-switched calls and works with the VLR to track the phone's area."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "Entering a new location area, your idle phone registers.",
+          "problem": "Idle state alone is insufficient to require normal location updating. The cited procedure specifies the NORMAL SERVICE substate. The same qualification applies to the Instagram text.",
+          "correction": "In normal service, your idle phone starts a location update when it enters a new location area.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.05.00_60/ts_124008v030500p.pdf",
+          "locator": "TS 24.008 V3.5.0, clause 4.2.2.1, printed page 49",
+          "source_quote": "When in state MM IDLE and service state NORMAL SERVICE, the mobile station shall:\n- perform normal location updating when a new location area is entered;",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 24.008 quote and claim c11 require both MM IDLE and service state NORMAL SERVICE. The narration, description and Instagram text now say 'in normal service' and 'starts a location update'. The b03 picture should stay consistent with this."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "signalling on that interface uses MAP.",
+          "problem": "MAP is specified for the standardized E-interface, but TS 23.040 explicitly permits operator-defined connections between SMS-related MSCs within the same PLMN.",
+          "correction": "Signalling over the standardized E-interface uses MAP.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/03.09.00_60/ts_123040v030900p.pdf",
+          "locator": "TS 23.040 V3.9.0, clause 4.2, printed page 26",
+          "source_quote": "In the first case, the link definition is left to the operators.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.040 quote says one of the link cases is left to operators, and claim c04 supports MAP only for the standardized MSC-MSC E-interface. The pinned comment now limits the MAP statement to that interface."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11",
+    "c12"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'The MSC then normally passes that area's identity to a database, the VLR' an acceptable simplification, given that a combined update can go through the SGSN and that the VLR is often integrated with the MSC?",
+    "Is 'In normal service, your idle phone starts a location update' a fair plain-language version of normal location updating in the MM IDLE state and NORMAL SERVICE service state?",
+    "The VLR definition refers to a roaming mobile station. Is it fair to apply it to 'your next call' for any phone currently registered in the MSC's area?",
+    "Is it acceptable to leave the HLR out of the narration and mention that only in the description?"
+  ]
+}

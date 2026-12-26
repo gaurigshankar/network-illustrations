@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T062",
-  "inputs_hash": "sha256:78a54236ee5635cd756021c4ce42c36d7213dbe6cf189ebdfc90614853bc42bf",
+  "inputs_hash": "sha256:37b4a82d39a8ccedc1d8fd59f11c73d75b4e685bf4f34c738ea5f795f97efb73",
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -138,7 +138,8 @@
       "animation": "The message appears early, travels from Phone to SGSN and stays on screen.",
       "caption_style": "default",
       "claim_ids": [
-        "c01"
+        "c01",
+        "c08"
       ]
     },
     {
@@ -179,7 +180,7 @@
       "duration_hint_s": 7,
       "scene_module": "sequence-diagram",
       "params": {
-        "title": "Finding the gateway",
+        "title": "Usually: ask DNS",
         "actors": [
           "SGSN",
           "DNS"
@@ -190,7 +191,7 @@
             "from": 0,
             "to": 1,
             "label": "GGSN address?",
-            "sub": "full APN: network+operator"
+            "sub": "for the full APN"
           },
           {
             "t": 4.2,
@@ -209,12 +210,13 @@
         ],
         "duration": 7
       },
-      "on_screen_text": "SGSN asks DNS for the gateway's address",
-      "visual": "The SGSN builds the full APN, asks DNS for the GGSN address for that name, and gets the address back.",
+      "on_screen_text": "Normally: full APN to DNS, gateway address back",
+      "visual": "In the usual case, the SGSN builds the full APN, asks DNS for the GGSN address for it and gets that address back.",
       "animation": "State tag appears, then the query travels right and the answer travels left.",
       "caption_style": "default",
       "claim_ids": [
-        "c05"
+        "c05",
+        "c09"
       ]
     },
     {

@@ -1,124 +1,118 @@
 {
   "schema_version": 1,
   "topic_id": "T061",
-  "content_hash": "sha256:c77dd0050dd62a8e3ee584bc73128bd83cfda5941a7ac0fc4ff756acc01f920c",
+  "content_hash": "sha256:034673bb4e582749c4f800ad2e8f8bb239136dbf5ee35b4428b53680aafb2bf1",
   "checker": "codex, live web search",
   "checked_on": "2026-12-26",
-  "correction_rounds": 1,
+  "correction_rounds": 2,
   "open": [],
-  "minor": [
-    {
-      "where": "b04",
-      "severity": "minor",
-      "quote": "Once activation is accepted, the phone, SGSN and GGSN each hold an active PDP context for routing packets.",
-      "problem": "The preceding diagram shows only the GGSN's Create PDP Context Response. The readout 'After accept' could consequently be interpreted as referring to that response. The phone enters PDP-ACTIVE upon receiving a separate Activate PDP Context Accept message.",
-      "correction": "Once the phone receives the SGSN's Activate PDP Context Accept, all three hold an active PDP context. Change the readout to 'After SGSN's Accept'.",
-      "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.20.00_60/ts_124008v032000p.pdf",
-      "locator": "Clause 6.1.3.1.1, printed page 191",
-      "source_quote": "message ACTIVATE PDP CONTEXT ACCEPT the MS shall stop timer T3380, shall enter the state PDP-ACTIVE.",
-      "quote_verified": true
-    },
-    {
-      "where": "publish",
-      "severity": "minor",
-      "quote": "The GGSN answers the SGSN, and once activation is accepted the phone, SGSN and GGSN each hold an active context.",
-      "problem": "The acceptance message and its recipient are ambiguous following the reference to the GGSN response.",
-      "correction": "The GGSN answers the SGSN. Once the phone receives Activate PDP Context Accept from the SGSN, all three hold an active context.",
-      "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
-      "locator": "Clause 9.2.2.1, step 9, printed page 123",
-      "source_quote": "returns an Activate PDP Context Accept (PDP Type, PDP Address, TI, QoS Negotiated, Radio Priority, Packet Flow Id, PDP Configuration Options) message to the MS.",
-      "quote_verified": true
-    },
-    {
-      "where": "publish",
-      "severity": "minor",
-      "quote": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.06.00_60/ts_124008v030600p.pdf",
-      "problem": "The cited V3.6.0 edition has been superseded within Release 99 by V3.20.0. The relevant activation-state requirement remains valid in the later edition.",
-      "correction": "Cite 3GPP TS 24.008 V3.20.0, Release 1999, clause 6.1.3.1.1. Update claim c09's source and page locator accordingly.",
-      "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.20.00_60/ts_124008v032000p.pdf",
-      "locator": "Cover and clause 6.1.3.1.1, printed page 191",
-      "source_quote": "3GPP TS 24.008 version 3.20.0 Release 1999",
-      "quote_verified": true
-    }
-  ],
+  "minor": [],
   "history": [
     {
       "round": 1,
       "decisions": [
         {
           "finding": "F1",
-          "where": "b02",
+          "where": "b04",
           "severity": "major",
-          "quote": "In classic 3G, the phone requests an APN, naming the network or service it wants.",
-          "problem": "The APN is an optional parameter in the Activate PDP Context Request. The SGSN can select an APN when the phone omits it. The visual label 'Request APN' also misidentifies the signalling message.",
-          "correction": "The phone can include an APN in its activation request, naming the network or service it wants. Label the message 'Activate PDP Context Request' with 'APN (optional)' underneath.",
-          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
-          "locator": "Clause 9.2.2.1, steps 1 and 4, Annex A.2",
-          "source_quote": "Access Point Name (optional)",
+          "quote": "The SGSN has the GGSN allocate a dynamic address, then a tag shows the SGSN may trim QoS.",
+          "problem": "The sequence places the initial SGSN QoS restriction after the GGSN response. The SGSN performs this restriction before sending the Create PDP Context Request, which carries the negotiated QoS. Further downgrading can occur during radio access bearer setup.",
+          "correction": "Show the SGSN restricting QoS first, followed by the Create PDP Context Request and Response carrying the dynamically allocated address.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=123",
+          "locator": "Clause 9.2.2.1, step 4, printed page 122",
+          "source_quote": "Create PDP Context Request (PDP Type, PDP Address, Access Point Name, QoS Negotiated",
           "quote_verified": true,
           "action": "accepted",
-          "reason": "The verified quote 'Access Point Name (optional)' shows the phone may omit the APN, so 'the phone requests an APN' was too firm. Beat 2 now says the phone 'can send an APN'. Storyboard: label the message 'Activate PDP Context Request' with 'APN (optional)' underneath."
+          "reason": "The verified quote shows the Create PDP Context Request already carries QoS Negotiated, so the SGSN's initial restriction comes before the GGSN exchange. This is a picture-order problem: the storyboard should show the SGSN's possible QoS restriction first, then the Create PDP Context Request and Response with the dynamic address. The narration states both facts without claiming an order, so it is unchanged."
         },
         {
           "finding": "F2",
-          "where": "b03",
+          "where": "cover",
           "severity": "minor",
-          "quote": "IP included only if the GGSN allocated it",
-          "problem": "External PDN address allocation is a permitted alternative in which the response contains the placeholder 0.0.0.0 and address negotiation occurs subsequently. The absolute wording obscures this distinction.",
-          "correction": "GGSN-allocated IP address, if any.",
-          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
-          "locator": "Clause 9.2.2.1, step 4, printed page 122",
-          "source_quote": "PDP Address shall be set to 0.0.0.0",
+          "quote": "Before any data",
+          "problem": "The absolute wording includes circuit-switched user data, which does not require PDP context activation.",
+          "correction": "Before 3G packet data",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/122000_122099/122002/03.02.00_60/ts_122002v030200p.pdf#page=9",
+          "locator": "3GPP TS 22.002 V3.2.0, clause 3, Circuit Bearer Services",
+          "source_quote": "All asynchronous NT Bearer Services may support data compression to enhance user data throughput.",
           "quote_verified": true,
           "action": "accepted",
-          "reason": "This is an on-screen text problem for the storyboard: replace 'only if' with 'GGSN-allocated IP address, if any'. The verified quote shows the address field can be set to 0.0.0.0, and the c06 excerpt says 'if', not 'only if'. The narration was already conditional; it is shortened to 'plus any address it allocated' for word count, with the same meaning."
+          "reason": "Claim c01 covers data sent on a PDP context, that is, packet data, so 'Before any data' is too broad. This is a cover label for the storyboard to change to 'Before 3G packet data'; the cover title should likewise say packet data. The spoken hook already says 'packet data', so the story is unchanged."
         },
         {
           "finding": "F3",
-          "where": "b04",
-          "severity": "major",
-          "quote": "Now the phone, SGSN and GGSN each hold an active PDP context for routing packets.",
-          "problem": "Immediately following the GGSN response, the phone's PDP context is still pending activation. The phone enters the active state upon receiving Activate PDP Context Accept from the SGSN.",
-          "correction": "Once the SGSN confirms activation to the phone, all three hold an active PDP context.",
-          "source_url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.06.00_60/ts_124008v030600p.pdf",
-          "locator": "Clause 6.1.3.1.1, printed page 180",
-          "source_quote": "message ACTIVATE PDP CONTEXT ACCEPT the MS shall stop timer T3380, shall enter the state PDP-ACTIVE.",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "The GGSN's copy also records whether the address is static or dynamic, the traffic flow template and the serving SGSN's IP address.",
+          "problem": "A traffic flow template is optional for an individual PDP context. The current wording implies every context has one. The same qualification applies to research claim c07.",
+          "correction": "The GGSN's copy also records whether the address is static or dynamic, the serving SGSN's IP address and the traffic flow template, if present.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=118",
+          "locator": "Clause 9.1, printed page 117",
+          "source_quote": "Each PDP context may be associated with a TFT.",
           "quote_verified": true,
           "action": "accepted",
-          "reason": "The verified TS 24.008 quote shows the phone enters PDP-ACTIVE on receiving Activate PDP Context Accept, not when the GGSN responds. Beat 4 now places the active state after activation is accepted, supported by new claim c09. Storyboard: show the accept reaching the phone before all three are marked active."
+          "reason": "The verified quote says each PDP context 'may be associated with a TFT', so a traffic flow template is optional. The pinned comment now says 'if present', supported by added claim c08, which also qualifies c07. The narration does not mention the template."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "dynamic address, if asked",
+          "problem": "Requesting a dynamic address does not guarantee that the GGSN returns an allocated address. With External PDN Address Allocation, the response can contain 0.0.0.0 and address negotiation occurs after context activation.",
+          "correction": "Dynamic address, if allocated by GGSN.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "Clause 9.2.2.1, step 4, printed page 122",
+          "source_quote": "PDP Address is included if the GGSN allocated a PDP address.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from clause 9.2.2.1 says the PDP address is included if the GGSN allocated one, so 'if asked' is the wrong condition. This is a picture label, so the storyboard step should change it to 'dynamic address, if allocated' and make the b04 visual description match. The narration already says a GGSN 'can allocate one', so it is unchanged."
         },
         {
-          "finding": "F4",
-          "where": "b04",
-          "severity": "major",
-          "quote": "A packet moves from the phone through the SGSN to the GGSN, the three places holding the context.",
-          "problem": "The three-node packet animation implies a direct phone-to-SGSN hop. Release 99 UMTS user traffic traverses the UTRAN, which terminates the radio protocols and forwards traffic over Iu-PS to the SGSN.",
-          "correction": "Show Phone → UTRAN → SGSN → GGSN, highlighting the phone, SGSN and GGSN as PDP context holders. Alternatively, depict the three context holders without animating a packet path.",
+          "finding": "F2",
+          "where": "b02",
+          "severity": "minor",
+          "quote": "In classic 3G, it needs an active PDP context first.",
+          "problem": "The statement is correct, but the supporting excerpt in c01 comes from clause 6.1.1.2, which defines the GSM-only STANDBY state. Clause 9.1.1 directly supports the requirement for UMTS.",
+          "correction": "Retain the narration and replace the c01 citation with clause 9.1.1.",
           "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
-          "locator": "Clause 5.6.2.1, Figure 6, printed pages 27–28",
-          "source_quote": "This protocol tunnels user data between UTRAN and the 3G-SGSN",
+          "locator": "Clause 9.1.1, INACTIVE State, printed page 117",
+          "source_quote": "No data can be transferred.",
           "quote_verified": true,
           "action": "accepted",
-          "reason": "This is a picture problem for the storyboard; the narration describes no packet path. The verified quote shows user data is tunnelled between UTRAN and the 3G-SGSN, so a direct phone-to-SGSN hop misleads. Show the three context holders without a moving packet, or add UTRAN as a node that is not marked as a context holder. The cover uses the same three-node path and needs the same check."
+          "reason": "The verified clause 9.1.1 quote directly supports the point that no data can be transferred while the PDP context is inactive. It is added as c09 and cited in the hook and b02. The narration is unchanged. c01 stays as a second citation because its excerpt explicitly states the activation requirement, but it no longer stands alone."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "The full message sequence, the SGSN to GGSN signalling, radio access bearer setup, secondary PDP contexts and later-release changes are not shown.",
+          "problem": "Beat b04 explicitly depicts SGSN–GGSN signalling through the Create PDP Context Request and Response.",
+          "correction": "Only selected signalling messages are shown. Radio access bearer setup, secondary PDP contexts and later-release changes are omitted.",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "Beat b04 shows a create request and reply between the SGSN and GGSN, so the description was wrong to say that signalling is not shown. No source is needed because this is a consistency error within the draft. The sentence now says only selected signalling messages are shown."
         }
       ]
     }
   ],
   "no_independent_cross_check": [
-    "c01",
-    "c02",
-    "c03",
-    "c04",
-    "c05",
-    "c06",
     "c07",
     "c08",
     "c09"
   ],
-  "risk": "low",
+  "risk": "medium",
   "expert_questions": [
-    "Is 'once activation is accepted' a fair short form for the phone receiving Activate PDP Context Accept, after which all three nodes hold an active context?",
-    "Is 'APN, QoS, routing' an acceptable summary of a PDP context when the stored fields differ between the phone, SGSN and GGSN?",
-    "Is 'for routing packets' a fair short form of the mapping and routeing information described in clause 9.1.2?"
+    "Is 'normally giving PDP type, requested QoS, and an APN' a fair summary of the Release 99 Activate PDP Context Request, given that the phone may omit the APN?",
+    "Is 'a GGSN can allocate one' accurate enough for dynamic addressing, or should the narration mention that the address may come from an external network?",
+    "Is it acceptable to say the SGSN 'may cut back' requested QoS, leaving the mandatory limit to the subscribed profile to the description?",
+    "Is 'stores the APN' a fair short form for the APN network identifier currently used, as listed in the GGSN PDP context table?"
   ]
 }

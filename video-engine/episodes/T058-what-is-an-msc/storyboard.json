@@ -1,173 +1,191 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:829c5422b56cf5da62c915deecfe04430d3cb3c23db2fef245e9018eed7f0bfc",
+  "inputs_hash": "sha256:a7fa942fb9b802f18b961d70711be94e024bb6d01ca2e85338403d35e0e5ec7f",
   "fps": 30,
   "width": 1080,
   "height": 1920,
   "cover": {
-    "title_text": "What is an MSC?",
-    "scene_module": "net-map",
+    "title_text": "New area: how do calls find a way?",
+    "scene_module": "sequence-diagram",
     "params": {
-      "title": "What is an MSC?",
-      "reveal": {
-        "utran": 9
-      },
-      "labels": {
-        "cs": "MSC"
-      },
-      "focus": [
+      "duration": 3,
+      "title": "You moved. Now what?",
+      "actors": [
+        "Phone",
+        "Network"
+      ],
+      "messages": [
         {
           "t": 0,
-          "ids": [
-            "cs"
-          ]
+          "from": 0,
+          "to": 1,
+          "label": "New area",
+          "sub": "the phone has moved"
+        },
+        {
+          "t": 0.6,
+          "from": 1,
+          "to": 0,
+          "label": "Next call",
+          "sub": "how is it handled?"
         }
-      ],
-      "duration": 4
+      ]
     }
   },
   "beats": [
     {
       "beat_id": "b01",
-      "duration_hint_s": 6,
-      "scene_module": "net-map",
+      "duration_hint_s": 5.8,
+      "scene_module": "sequence-diagram",
       "params": {
-        "duration": 6,
-        "title": "Who manages the call?",
-        "labels": {
-          "cs": "MSC"
-        },
-        "focus": [
+        "duration": 5.8,
+        "title": "You've moved",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
           {
-            "t": 0,
-            "ids": [
-              "cs"
-            ]
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "New area",
+            "sub": "the phone has moved"
+          },
+          {
+            "t": 2.8,
+            "from": 1,
+            "to": 0,
+            "label": "Next call",
+            "sub": "how is it handled?"
           }
         ]
       },
-      "on_screen_text": "The MSC",
-      "visual": "CS core cloud lit",
-      "animation": "cloud glows",
+      "on_screen_text": "New area. What about your next call?",
+      "visual": "Two lifelines, the phone and the network. The move goes up to the network, then a call comes back with an open question.",
+      "animation": "The 'New area' message travels at 0.3 s. The 'Next call' message returns at 2.8 s and holds.",
       "caption_style": "default",
       "claim_ids": [
-        "c01"
+        "c02",
+        "c03"
       ]
     },
     {
       "beat_id": "b02",
-      "duration_hint_s": 7,
-      "scene_module": "net-map",
+      "duration_hint_s": 6.5,
+      "scene_module": "sequence-diagram",
       "params": {
-        "duration": 7,
-        "title": "MSC: call manager",
-        "labels": {
-          "cs": "MSC"
-        },
-        "focus": [
+        "duration": 6.5,
+        "title": "GSM / UMTS: CS calls",
+        "actors": [
+          "Phone",
+          "MSC"
+        ],
+        "states": [
           {
-            "t": 0,
-            "ids": [
-              "rnc",
-              "iucs",
-              "cs"
-            ]
+            "t": 0.3,
+            "actor": 1,
+            "label": "CS switching"
+          }
+        ],
+        "messages": [
+          {
+            "t": 2.8,
+            "from": 0,
+            "to": 1,
+            "label": "Call signals",
+            "sub": "through radio access"
+          },
+          {
+            "t": 4.2,
+            "from": 1,
+            "to": 0,
+            "label": "Call signals",
+            "sub": "through radio access"
           }
         ]
       },
-      "on_screen_text": "Manages CS calls",
-      "visual": "RNC to the CS core",
-      "animation": "dots flow down Iu-CS",
+      "on_screen_text": "MSC: CS switching and two-way call signalling",
+      "visual": "The phone and the MSC. A tag marks CS switching as a function inside the MSC. Call signalling is shown separately, travelling both ways through the radio access.",
+      "animation": "The 'CS switching' tag appears under the MSC at 0.3 s. Call signalling travels to the MSC at 2.8 s and back to the phone at 4.2 s, then holds.",
       "caption_style": "default",
       "claim_ids": [
-        "c01"
+        "c01",
+        "c07",
+        "c08"
       ]
     },
     {
       "beat_id": "b03",
-      "duration_hint_s": 7,
+      "duration_hint_s": 11.9,
       "scene_module": "state-timeline",
       "params": {
-        "duration": 7,
-        "title": "MSC: mobility",
+        "duration": 11.9,
+        "title": "Idle, normal service",
         "states": [
           {
-            "t": 0.5,
-            "label": "Mobility",
-            "detail": "during the call"
+            "t": 0.3,
+            "label": "Idle phone",
+            "detail": "enters new location area"
           },
           {
-            "t": 2.8,
-            "label": "Hand-over",
-            "detail": "during the call"
+            "t": 3.6,
+            "label": "Update request",
+            "detail": "phone to MSC, via radio"
+          },
+          {
+            "t": 7.4,
+            "label": "Area identity",
+            "detail": "normally: MSC to VLR"
           }
         ]
       },
-      "on_screen_text": "Mobility and hand-over",
-      "visual": "two items in turn",
-      "animation": "progress bar fills",
+      "on_screen_text": "In normal service: MSC normally sends area ID to VLR",
+      "visual": "Under an 'Idle, normal service' heading, stacked cards show the idle phone entering a new location area, then its location update request to the MSC, then the MSC normally passing the area identity to the VLR.",
+      "animation": "'Idle phone' lights at 0.3 s, 'Update request' at 3.6 s as the phone starts the update, and 'Area identity' at 7.4 s as the MSC informs the VLR. Earlier cards keep their detail.",
       "caption_style": "default",
       "claim_ids": [
-        "c03"
+        "c02",
+        "c03",
+        "c09",
+        "c11"
       ]
     },
     {
       "beat_id": "b04",
-      "duration_hint_s": 7,
-      "scene_module": "net-map",
+      "duration_hint_s": 4.2,
+      "scene_module": "sequence-diagram",
       "params": {
-        "duration": 7,
-        "title": "Iu-CS to the MSC",
-        "labels": {
-          "cs": "MSC"
-        },
-        "focus": [
+        "duration": 4.2,
+        "title": "Your next call",
+        "actors": [
+          "MSC",
+          "VLR"
+        ],
+        "messages": [
           {
-            "t": 0,
-            "ids": [
-              "rnc",
-              "iucs",
-              "cs"
-            ]
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Need details",
+            "sub": "to handle your call"
+          },
+          {
+            "t": 2,
+            "from": 1,
+            "to": 0,
+            "label": "Information",
+            "sub": "retrieved by the MSC"
           }
         ]
       },
-      "on_screen_text": "RNC to the CS core over Iu-CS",
-      "visual": "RNC to the CS cloud",
-      "animation": "dots flow down Iu-CS",
+      "on_screen_text": "The MSC gets what it needs from the VLR",
+      "visual": "The MSC asks the VLR for information and the answer comes back, closing the question raised in the hook.",
+      "animation": "The request travels at 0.3 s and the information returns at 2.0 s, then holds.",
       "caption_style": "default",
       "claim_ids": [
         "c02"
-      ]
-    },
-    {
-      "beat_id": "b05",
-      "duration_hint_s": 6,
-      "scene_module": "state-timeline",
-      "params": {
-        "duration": 6,
-        "title": "The MSC in short",
-        "states": [
-          {
-            "t": 0.5,
-            "label": "MSC",
-            "detail": "manages circuit switched calls"
-          },
-          {
-            "t": 3,
-            "label": "Mobility, hand-over",
-            "detail": "during the call"
-          }
-        ]
-      },
-      "on_screen_text": "MSC recap",
-      "visual": "two items in turn",
-      "animation": "progress bar fills",
-      "caption_style": "default",
-      "claim_ids": [
-        "c01",
-        "c03"
       ]
     }
   ]

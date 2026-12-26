@@ -1,67 +1,326 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:c9d2191061652fef52298e0c553c1a8baf30e64cb180ae47ca9058a7f31aef50",
+  "inputs_hash": "sha256:90537372bc194ac5742f84549d13b36671668910c5900317c50a73e0cc7e47c6",
   "claims": [
     {
       "id": "c01",
-      "text": "In the classic 3G UMTS core network, the MSC managed the circuit switched calls under way.",
+      "text": "The MSC is the circuit-switched exchange that does the switching and signalling for mobile phones in its geographical area, called the MSC area.",
       "kind": "fact",
       "source": {
-        "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
-        "title": "Electronics Notes: 3G UMTS network architecture",
-        "type": "other",
-        "publication": "Electronics Notes (tertiary source; written by Ian Poole)",
-        "locator": "Circuit switched elements",
-        "excerpt": "it managed the circuit switched calls under way",
-        "retrieved": "2026-12-07",
-        "content_hash": "sha256:f28d7c7b8cec891e10e2926206cf5ca5c0fee9413038b32ba4bb5fa385398764"
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 4.1.2.1, PDF page 16",
+        "excerpt": "the mobile-services switching centre is an exchange which performs all the switching and signalling functions for mobile stations located in a geographical area designated as the msc area.",
+        "version": "V3.6.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
       },
+      "cross_checks": [
+        {
+          "title": "3G UMTS Network Architecture",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/network-architecture.php",
+          "locator": "Circuit switched elements",
+          "excerpt": "mobile switching centre (msc): this was essentially the same as that within gsm, and it managed the circuit switched calls under way.",
+          "tier": 2,
+          "retrieved": "2026-12-26"
+        }
+      ],
       "verification": "excerpt_checked",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "c02",
-      "text": "The interface between the RNC and the circuit-switched core is Iu-CS.",
+      "text": "The MSC uses a Visitor Location Register (VLR), a circuit-switched location database, to get the information it needs to handle calls to or from a roaming phone in its area.",
       "kind": "fact",
       "source": {
-        "url": "https://en.wikipedia.org/wiki/Radio_Network_Controller",
-        "title": "Wikipedia: Radio Network Controller",
-        "type": "other",
-        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
-        "locator": "Interfaces",
-        "excerpt": "is called Iu-CS and between the RNC and the Packet Switched Core Network is called Iu-PS.",
-        "retrieved": "2026-12-07",
-        "content_hash": "sha256:59d266328b32f60a3b0b92dd50006dc8f846099b8a7ebbe9fe3c31b2677d8fdb"
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 3.4, PDF page 11",
+        "excerpt": "location register for circuit switched (cs) services, other than the hlr, used by an msc to retrieve information for, e.g. handling of calls to or from a roaming mobile station currently located in its area.",
+        "version": "V3.6.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
       },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 11: 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "PDF page 11",
+          "excerpt": "the msc function is used to switch the cs transactions, and vlr function holds a copy of the visiting user's service profile, as well as more precise information on the ue's location within the serving system.",
+          "tier": 2,
+          "retrieved": "2026-12-26"
+        }
+      ],
       "verification": "excerpt_checked",
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "c03",
-      "text": "The MSC handles mobility and hand-over requirements during the call.",
+      "text": "Mobility: when a phone enters a new location area it starts a registration, and the MSC in charge of that area passes the location area identity to the VLR.",
       "kind": "fact",
       "source": {
-        "url": "https://en.wikipedia.org/wiki/Mobile_switching_center",
-        "title": "Wikipedia: Mobile switching center",
-        "type": "other",
-        "publication": "Wikipedia (tertiary source; its own citations not independently checked)",
-        "locator": "Introduction",
-        "excerpt": "handles mobility and hand-over requirements during the call",
-        "retrieved": "2026-12-07",
-        "content_hash": "sha256:1e2358f4dcb3d935a49119bdbce75b3c984288938777e821402e97bfabaa081d"
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 4.1.1.2, PDF page 14",
+        "excerpt": "(ms) enters a new location area it starts a registration procedure. the msc in charge of that area notices this registration and transfers to the visitor location register the identity of the location area",
+        "version": "V3.6.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
       },
       "verification": "excerpt_checked",
-      "confidence": "medium"
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A text message travels between the phone's serving MSC and the MSC that connects to the SMS Service Centre, using MAP signalling.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 6.4.1.4 (MSC-MSC E-interface, short message paragraph), PDF page 29",
+        "excerpt": "this interface is used to transfer the message between the msc serving the mobile station and the msc which acts as the interface to the sc. signalling on this interface uses the mobile application part (map),",
+        "version": "V3.6.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "Wireless Short Message Service (SMS) tutorial",
+          "publication": "International Engineering Consortium Web ProForum (copy hosted by KFUPM)",
+          "type": "other",
+          "url": "https://faculty.kfupm.edu.sa/COE/adiche/articles/Awire_sms.pdf",
+          "locator": "PDF page 5",
+          "excerpt": "provides a means for the smsc to transfer a short message to the msc that serves the addressed mobile station",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The SMS Service Centre relays and stores-and-forwards short messages. It is not part of the mobile network (PLMN) itself, although an MSC and a Service Centre may be integrated.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.040: Technical realization of the Short Message Service (SMS)",
+        "publication": "ETSI TS 123 040",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/03.09.00_60/ts_123040v030900p.pdf",
+        "locator": "Definitions (Service Centre), PDF page 11",
+        "excerpt": "function responsible for the relaying and store-and-forwarding of a short message between an sme and an ms note 10: the sc is not a part of the gsm/umts plmn, however msc and sc may be integrated.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:165a836f614659ba581ee5c5befc916509a4b683a3d57d324922debb817aeffd"
+      },
+      "cross_checks": [
+        {
+          "title": "Wireless Short Message Service (SMS) tutorial",
+          "publication": "International Engineering Consortium Web ProForum (copy hosted by KFUPM)",
+          "type": "other",
+          "url": "https://faculty.kfupm.edu.sa/COE/adiche/articles/Awire_sms.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "temporary failures are identified, and the short message is stored in the network until the destination becomes available.",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "From Release 4, when needed, the MSC can be implemented as two entities: an MSC Server that handles only signalling and a CS Media Gateway (CS-MGW) that handles user data. Together they make up a full MSC.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/04.08.00_60/ts_123002v040800p.pdf",
+        "locator": "clause 4.1.2.1, PDF page 16",
+        "excerpt": "when needed, the msc can be implemented in two different entities: the msc server, handling only signalling, and the cs-mgw, handling user's data. a msc server and a cs-mgw make up the full functionality of a msc.",
+        "version": "V4.8.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:ff186b60d9b7529640031f80d39e90af3e0b732778b2dc0e209f7ad2906ee4b4"
+      },
+      "cross_checks": [
+        {
+          "title": "Softswitch in mobile networks",
+          "publication": "Ericsson white paper (copy hosted by National Taiwan University)",
+          "type": "vendor",
+          "url": "https://www.csie.ntu.edu.tw/~acpang/course/voip_2005/report/524_2_ericsson_softswitch_mobile_A.pdf",
+          "locator": "Executive summary, PDF page 3",
+          "excerpt": "the msc-server handles call control while the mobile media gateway handles switching.",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In the split design, the MSC Server keeps mainly the call control and mobility control parts of the MSC, and has an integrated VLR.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.205: Bearer-independent circuit-switched core network; Stage 2",
+        "publication": "ETSI TS 123 205",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123205/04.11.00_60/ts_123205v041100p.pdf",
+        "locator": "clause 5.1.1.1, PDF page 13",
+        "excerpt": "the msc server mainly comprises the call control and mobility control parts of a gsm/umts msc as described in 3gpp ts 23.002 [2]. it is also integrated with a vlr to hold the mobile subscriber's service data",
+        "version": "V4.11.0 (2006-09)",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:5ec830296cd3d9dac9021f59d3125ae60c98bf932173dfa810daa6bf4f2cd227"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The MSC performs the functions needed to handle circuit-switched services.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "Clause 4.1.2.1, PDF page 15",
+        "excerpt": "The MSC performs all necessary functions in order to handle the circuit switched services",
+        "version": "3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "The MSC is not the only node that can update the VLR: in a combined routing area and location area update, the SGSN sends a Location Update Request with the new location area identity to the VLR.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.08.00_60/ts_123060v030800p.pdf",
+        "locator": "Clause 6.9.1.3.1, step 3, PDF page 64",
+        "excerpt": "the SGSN sends a Location Update Request (new LAI, IMSI, SGSN Number, Location Update Type) to the VLR.",
+        "version": "3.8.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:16ab900f1b6d67d5b4e3ede12e315d20cc117ca90bdd4ba873628e82d15e31aa"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "A phone can send a short message through either the MSC or the SGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.040: Technical realization of the Short Message Service (SMS)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/03.09.00_60/ts_123040v030900p.pdf",
+        "locator": "Clauses 5.2.1 and 5.2.2, PDF page 28",
+        "excerpt": "The MS sends the short message to the MSC or the SGSN.",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:165a836f614659ba581ee5c5befc916509a4b683a3d57d324922debb817aeffd"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c11",
+      "text": "A phone in the MM IDLE state with normal service performs normal location updating when it enters a new location area.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 24.008: Mobile radio interface layer 3 specification; Core Network Protocols; Stage 3",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.05.00_60/ts_124008v030500p.pdf",
+        "locator": "Clause 4.2.2.1",
+        "excerpt": "When in state MM IDLE and service state NORMAL SERVICE, the mobile station shall:\n- perform normal location updating when a new location area is entered;",
+        "version": "3.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:6f54ce2caaacb47f4ab7866ecd4d3dd88170d609c7cfc021ed6c4a1a83984c83"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c12",
+      "text": "In a combined routing area and location area update, the SGSN forwards the location area update to the VLR when one needs to be performed.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.08.00_60/ts_123060v030800p.pdf",
+        "locator": "Clauses 6.9.1.3 and 6.9.1.3.1, step 3",
+        "excerpt": "indicating that an LA update may also need to be performed, in which case the SGSN forwards the LA update to the VLR.",
+        "version": "3.8.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:16ab900f1b6d67d5b4e3ede12e315d20cc117ca90bdd4ba873628e82d15e31aa"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
     }
   ],
   "misconceptions": [
-    "The MSC is a radio node."
+    "'The MSC runs 3G radio handover.' Wrong. TS 25.401 V3.10.0 (Rel-99), PDF page 12: 'the rnc is responsible for the handover decisions that require signalling to the ue.' The core network may take part in some handovers, but do not draw the MSC making the radio decision.",
+    "'Release 4 replaced the MSC with two boxes.' The split is optional ('when needed'), and it does not exist in Rel-99.",
+    "'The media gateway makes the call decisions.' Signalling sits in the MSC Server. The CS-MGW handles the user data.",
+    "'The SMSC is part of the MSC.' The Service Centre is outside the PLMN, though the two may be integrated.",
+    "'The MSC serves packet data too.' The VLR is for circuit-switched services. Packet-switched location is held in the SGSN (TS 23.002 clause 3.4)."
   ],
   "surprising_facts": [
-    "The 3G circuit core has a dedicated call manager."
+    "A phone can receive or send a text during a speech call. TS 23.040 V3.9.0, PDF page 13: 'an active ms shall be able to receive a short message tpdu (sms-deliver) at any time, independently of whether or not there is a speech or data call in progress.'",
+    "The SMS Service Centre is formally not part of the GSM/UMTS mobile network (TS 23.040).",
+    "One VLR may be in charge of one or several MSC areas (TS 23.002 clause 4.1.1.2, PDF page 14), so do not say it is strictly one VLR per MSC."
   ],
   "visual_opportunities": [
-    "net-map: CS core lit and labelled MSC"
+    "Show one MSC area with a VLR beside it. A phone crosses into a new location area, and the MSC writes the location area ID into the VLR.",
+    "Show a call path from phone through RNC to MSC to the fixed network, labelled 'circuit switched'.",
+    "Show a text moving SMSC to interface MSC to serving MSC to phone on a thin signalling line, while a voice call continues on another line. SMS-GMSC is the mobile-terminated interface MSC, and the SMS interworking MSC is the mobile-originated one (TS 23.002 clauses 4.1.1.5 and 4.1.1.6).",
+    "Split one MSC box into an 'MSC Server' (signalling: call control and mobility, with VLR) and a 'CS-MGW' (user data), tagged 'Rel-4+, optional'.",
+    "Keep the handover decision icon on the RNC, not on the MSC."
   ]
 }
