@@ -1,0 +1,28 @@
+name: Publishing uploader
+on:
+  pull_request:
+    paths:
+      - 'youtube-uploader/**'
+      - '.github/workflows/uploader.yml'
+  push:
+    paths:
+      - 'youtube-uploader/**'
+      - '.github/workflows/uploader.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: youtube-uploader
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --global pnpm@10
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test

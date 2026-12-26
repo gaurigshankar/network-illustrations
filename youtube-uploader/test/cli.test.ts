@@ -1,0 +1,50 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { cp, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join, resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { spawnSync } from 'node:child_process';
+
+test('CLI dry-runs, unknown commands, locks and archived media remain offline', async () => {
+  const root = await mkdtemp(join(tmpdir(),'uploader-cli-'));
+  const project = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+  try {
+    await cp(join(project,'dist','src'),join(root,'dist','src'),{recursive:true});
+    await symlink(join(project,'node_modules'),join(root,'node_modules'),'dir');
+    await writeFile(join(root,'package.json'),'{"type":"module"}');
+    const local=join(root,'.local');
+    await mkdir(local);
+    const manifest=join(root,'manifest.json');
+    const file=join(root,'archived.mp4');
+    const entry={id:'entry',file,title:'Lesson',description:'',madeForKids:false,privacyStatus:'private',ready:true,pinnedComment:'Source',instagram:{ready:true,caption:'Caption',shareToFeed:true}};
+    await writeFile(manifest,JSON.stringify({version:1,entries:[entry]}));
+    const state=JSON.stringify({entry:{file,status:'completed',videoId:'abcdefghijk'}});
+    await writeFile(join(local,'state.json'),state);
+    const run=(...args:string[])=>spawnSync(process.execPath,[join(root,'dist/src/cli.js'),...args],{cwd:root,encoding:'utf8',timeout:10000});
+    assert.equal(run('report',manifest).status,0);
+    assert.equal(run('instagram-report',manifest).status,0);
+    assert.equal(run('comments',manifest,'--dry-run').status,0);
+    assert.equal(run('reset','entry','--dry-run').status,1);
+    assert.equal(run('auth','--dry-run').status,1);
+    assert.equal(run('facebook-auth','--dry-run').status,1);
+    await writeFile(join(root,'.env'),'YOUTUBE_CHANNEL_ID=UCabcdefghijklmnopqrstuv\n');
+    const nonInteractive=run('auth-manage');
+    assert.equal(nonInteractive.status,1);
+    assert.match(nonInteractive.stderr,/interactive terminal/);
+    assert.equal(run('generate',root,'--dry-run').status,1);
+    assert.equal(run('typo').status,1);
+    assert.equal(run('instagram-typo',manifest).status,1);
+    assert.equal(await readFile(join(local,'state.json'),'utf8'),state);
+    await mkdir(join(local,'lock'));
+    const locked=run('comments',manifest);
+    assert.equal(locked.status,1);
+    assert.match(locked.stderr,/lock/);
+    await rm(join(local,'lock'),{recursive:true});
+    const fb=join(root,'fb.json');
+    await writeFile(fb,JSON.stringify({version:1,posts:[{id:'post',message:'Lesson',images:['archived.png'],ready:true}]}));
+    assert.equal(run('facebook-report',fb).status,0);
+    assert.equal(run('facebook-check',fb,'--dry-run').status,0);
+    assert.equal(run('facebook-publish',fb,'--dry-run').status,1);
+  } finally { await rm(root,{recursive:true,force:true}); }
+});
