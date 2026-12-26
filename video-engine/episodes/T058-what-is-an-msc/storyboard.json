@@ -6,65 +6,91 @@
   "width": 1080,
   "height": 1920,
   "cover": {
-    "title_text": "New area: how do calls find a way?",
-    "scene_module": "sequence-diagram",
+    "title_text": "What does an MSC do?",
+    "scene_module": "core-map",
     "params": {
-      "duration": 3,
-      "title": "You moved. Now what?",
-      "actors": [
-        "Phone",
-        "Network"
-      ],
-      "messages": [
+      "title": "What does an MSC do?",
+      "nodes": [
         {
-          "t": 0,
-          "from": 0,
-          "to": 1,
-          "label": "New area",
-          "sub": "the phone has moved"
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            0,
+            0
+          ]
         },
         {
-          "t": 0.6,
-          "from": 1,
-          "to": 0,
-          "label": "Next call",
-          "sub": "how is it handled?"
+          "id": "m",
+          "kind": "msc",
+          "at": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "q",
+          "kind": "phone",
+          "label": "Other phone",
+          "at": [
+            2,
+            0
+          ]
         }
-      ]
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "m",
+          "dashed": true
+        },
+        {
+          "from": "m",
+          "to": "q",
+          "dashed": true
+        }
+      ],
+      "steps": [
+        {
+          "t": 1.6,
+          "route": [
+            "p",
+            "m"
+          ],
+          "text": "Signalling for the call",
+          "kind": "ask"
+        },
+        {
+          "t": 3.8,
+          "route": [
+            "p",
+            "m",
+            "q"
+          ],
+          "text": "Switching the call"
+        }
+      ],
+      "duration": 8
     }
   },
   "beats": [
     {
       "beat_id": "b01",
       "duration_hint_s": 5.8,
-      "scene_module": "sequence-diagram",
+      "scene_module": "area-move",
       "params": {
-        "duration": 5.8,
         "title": "You've moved",
-        "actors": [
-          "Phone",
-          "Network"
-        ],
-        "messages": [
+        "stages": [
           {
-            "t": 0.3,
-            "from": 0,
-            "to": 1,
-            "label": "New area",
-            "sub": "the phone has moved"
-          },
-          {
-            "t": 2.8,
-            "from": 1,
-            "to": 0,
-            "label": "Next call",
-            "sub": "how is it handled?"
+            "t": 0,
+            "view": "move",
+            "text": "Now, your next call?"
           }
-        ]
+        ],
+        "duration": 5.8
       },
-      "on_screen_text": "New area. What about your next call?",
-      "visual": "Two lifelines, the phone and the network. The move goes up to the network, then a call comes back with an open question.",
-      "animation": "The 'New area' message travels at 0.3 s. The 'Next call' message returns at 2.8 s and holds.",
+      "on_screen_text": "Now, your next call?",
+      "visual": "The phone crosses from Area A to Area B; the VLR record still says Area A",
+      "animation": "Phone moves across",
       "caption_style": "default",
       "claim_ids": [
         "c02",
@@ -73,42 +99,74 @@
     },
     {
       "beat_id": "b02",
-      "duration_hint_s": 6.5,
-      "scene_module": "sequence-diagram",
+      "duration_hint_s": 8,
+      "scene_module": "core-map",
       "params": {
-        "duration": 6.5,
-        "title": "GSM / UMTS: CS calls",
-        "actors": [
-          "Phone",
-          "MSC"
-        ],
-        "states": [
+        "title": "MSC: circuit-switched calls",
+        "nodes": [
           {
-            "t": 0.3,
-            "actor": 1,
-            "label": "CS switching"
-          }
-        ],
-        "messages": [
-          {
-            "t": 2.8,
-            "from": 0,
-            "to": 1,
-            "label": "Call signals",
-            "sub": "through radio access"
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              0
+            ]
           },
           {
-            "t": 4.2,
-            "from": 1,
-            "to": 0,
-            "label": "Call signals",
-            "sub": "through radio access"
+            "id": "m",
+            "kind": "msc",
+            "at": [
+              1,
+              1
+            ]
+          },
+          {
+            "id": "q",
+            "kind": "phone",
+            "label": "Other phone",
+            "at": [
+              2,
+              0
+            ]
           }
-        ]
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "m",
+            "dashed": true
+          },
+          {
+            "from": "m",
+            "to": "q",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.6,
+            "route": [
+              "p",
+              "m"
+            ],
+            "text": "Signalling for the call",
+            "kind": "ask"
+          },
+          {
+            "t": 3.8,
+            "route": [
+              "p",
+              "m",
+              "q"
+            ],
+            "text": "Switching the call"
+          }
+        ],
+        "duration": 8
       },
-      "on_screen_text": "MSC: CS switching and two-way call signalling",
-      "visual": "The phone and the MSC. A tag marks CS switching as a function inside the MSC. Call signalling is shown separately, travelling both ways through the radio access.",
-      "animation": "The 'CS switching' tag appears under the MSC at 0.3 s. Call signalling travels to the MSC at 2.8 s and back to the phone at 4.2 s, then holds.",
+      "on_screen_text": "MSC: circuit-switched calls",
+      "visual": "Phone, MSC and another phone; the links are dashed because the radio network between is left out",
+      "animation": "Signalling reaches the MSC, then the call is switched through it",
       "caption_style": "default",
       "claim_ids": [
         "c01",
@@ -118,32 +176,32 @@
     },
     {
       "beat_id": "b03",
-      "duration_hint_s": 11.9,
-      "scene_module": "state-timeline",
+      "duration_hint_s": 12.3,
+      "scene_module": "area-move",
       "params": {
-        "duration": 11.9,
         "title": "Idle, normal service",
-        "states": [
+        "stages": [
           {
-            "t": 0.3,
-            "label": "Idle phone",
-            "detail": "enters new location area"
+            "t": 0,
+            "view": "move",
+            "text": "Enters a new location area"
           },
           {
-            "t": 3.6,
-            "label": "Update request",
-            "detail": "phone to MSC, via radio"
+            "t": 3.2,
+            "view": "update",
+            "text": "Location update to the MSC"
           },
           {
-            "t": 7.4,
-            "label": "Area identity",
-            "detail": "normally: MSC to VLR"
+            "t": 7.2,
+            "view": "record",
+            "text": "Normally: MSC tells the VLR"
           }
-        ]
+        ],
+        "duration": 12.3
       },
-      "on_screen_text": "In normal service: MSC normally sends area ID to VLR",
-      "visual": "Under an 'Idle, normal service' heading, stacked cards show the idle phone entering a new location area, then its location update request to the MSC, then the MSC normally passing the area identity to the VLR.",
-      "animation": "'Idle phone' lights at 0.3 s, 'Update request' at 3.6 s as the phone starts the update, and 'Area identity' at 7.4 s as the MSC informs the VLR. Earlier cards keep their detail.",
+      "on_screen_text": "Normally: MSC tells the VLR",
+      "visual": "The phone enters Area B and reports it; the MSC passes the new area to the VLR; the record changes to Area B",
+      "animation": "Move, update, record",
       "caption_style": "default",
       "claim_ids": [
         "c02",
@@ -154,35 +212,22 @@
     },
     {
       "beat_id": "b04",
-      "duration_hint_s": 4.2,
-      "scene_module": "sequence-diagram",
+      "duration_hint_s": 5,
+      "scene_module": "area-move",
       "params": {
-        "duration": 4.2,
         "title": "Your next call",
-        "actors": [
-          "MSC",
-          "VLR"
-        ],
-        "messages": [
+        "stages": [
           {
-            "t": 0.3,
-            "from": 0,
-            "to": 1,
-            "label": "Need details",
-            "sub": "to handle your call"
-          },
-          {
-            "t": 2,
-            "from": 1,
-            "to": 0,
-            "label": "Information",
-            "sub": "retrieved by the MSC"
+            "t": 0,
+            "view": "lookup",
+            "text": "The MSC checks the VLR"
           }
-        ]
+        ],
+        "duration": 5
       },
-      "on_screen_text": "The MSC gets what it needs from the VLR",
-      "visual": "The MSC asks the VLR for information and the answer comes back, closing the question raised in the hook.",
-      "animation": "The request travels at 0.3 s and the information returns at 2.0 s, then holds.",
+      "on_screen_text": "The MSC checks the VLR",
+      "visual": "The MSC reads the VLR record for the next call",
+      "animation": "Question to the VLR, information back",
       "caption_style": "default",
       "claim_ids": [
         "c02"

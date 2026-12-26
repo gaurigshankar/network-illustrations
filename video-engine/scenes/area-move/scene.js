@@ -1,12 +1,12 @@
 // area-move: a phone moves between two areas, the network is told, and a record changes. Use it for location areas, routing areas, VLR or SGSN registration.
-// Views, in order as needed: 'move' (phone crosses into the new area), 'update' (phone reports to the node), 'record' (the node writes the new area in the database), 'lookup' (the node reads the record for the next call).
+// Views, in order as needed: 'move' (phone crosses into the new area), 'update' (phone sends an update request; do not write that it sends the new area: the request carries the old one and the radio network adds the current one), 'record' (the node writes the new area in the database), 'lookup' (the node reads the record for the next call).
 // Each area shows several towers, because an area can hold many cells. The path from towers to the node is drawn as "radio network", not as a direct link.
 // Do not use it if the claims do not support a record of the area being kept. text is one short line per stage (up to 28 characters).
 // params: { title?, areas?:[a,b], node?:{kind,label?}, db?:{kind,label?}, recordTitle?, field?, stages:[{t, view, text}], duration? }
 import { el, words, stage, icon, parcel, strip, fontFor, clamp, ease, lerp, NAME, BODY, BG, GOLD, GREY, COLOR } from '../../scene-lib/net-art.js';
 const VIEWS = ['move', 'update', 'record', 'lookup'];
 export function mount(root, params = {}) {
-  const P = { title: 'The network keeps track', areas: ['Area A', 'Area B'], node: { kind: 'msc' }, db: { kind: 'vlr' }, recordTitle: 'Your phone', field: 'Area', ...params }, stages = P.stages ?? [{ t: 0, view: 'move', text: 'Your phone moves' }, { t: 2.5, view: 'update', text: 'It reports the new area' }, { t: 5, view: 'record', text: 'The record is updated' }, { t: 7.5, view: 'lookup', text: 'Next call: check the record' }];
+  const P = { title: 'The network keeps track', areas: ['Area A', 'Area B'], node: { kind: 'msc' }, db: { kind: 'vlr' }, recordTitle: 'Your phone', field: 'Area', ...params }, stages = P.stages ?? [{ t: 0, view: 'move', text: 'Your phone moves' }, { t: 2.5, view: 'update', text: 'It asks for an update' }, { t: 5, view: 'record', text: 'The record is updated' }, { t: 7.5, view: 'lookup', text: 'Next call: check the record' }];
   stages.forEach((s) => { if (!VIEWS.includes(s.view)) throw new Error(`unknown view "${s.view}"; use ${VIEWS.join(', ')}`); });
   const svg = stage(root, P.title), duration = P.duration ?? stages.at(-1).t + 3, first = (v) => stages.find((s) => s.view === v)?.t ?? Infinity;
   const tMove = first('move'), tUp = first('update'), tRec = first('record'), tLook = first('lookup'), done0 = tMove === Infinity, wrote0 = tRec === Infinity && done0;

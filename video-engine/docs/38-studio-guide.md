@@ -37,3 +37,6 @@ The storyboard is made before the fact-check, unlike the order in docs/35, becau
 - It has no idea-ranking step yet, and does not learn from results yet.
 - AI fact-checking lowers the error rate; it does not replace a human telecom expert, above all for videos marked high risk.
 - `tools/spec-builder/` remains for old episodes. Its storyboard review was a fixed template that always recorded "pass"; do not treat those old review files as evidence of a real review.
+
+## Redraw only the pictures
+`npm run studio -- make T058 --pictures` keeps the checked facts and words of a finished studio episode and redraws the pictures. The fact-check, render and frame review run again, and all gates go back to pending. Add `--remake` if the episode is already approved. Agents: only when the author asks.

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:30ca13852667ef2aa1d32c125f84b63b0a9b50a22d4b41271db3888c173306ff",
-  "round": 2,
+  "inputs_hash": "sha256:2334da36567b63d7c392cd6eb6e2c31039946a54a167dcec4cad47214b19265d",
+  "round": 1,
   "mechanical": [
     {
       "name": "npm run check",
@@ -119,8 +119,16 @@
           "id": "f13",
           "severity": "minor",
           "beat_id": "b03",
-          "issue": "The visual presents this path under the general condition of idle, normal service. In network operation mode I, a combined routing area and location area update can instead reach the VLR through the SGSN. The published description correctly acknowledges this alternative, but the visual itself lacks the procedural qualification.",
-          "fix": "Label the card 'Standalone CS location update' and retain 'phone to MSC, via radio'.",
+          "issue": "This picture description could imply that the phone transmits its new location area identity. The Location Updating Request actually carries the previously registered LAI. The radio access network supplies the current location information.",
+          "fix": "The phone enters Area B and initiates a location update.",
+          "status": "open"
+        },
+        {
+          "id": "f14",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Supporting claim c09 omits the condition that a VLR update is required. Claim c12 and the YouTube description already correctly include this qualification.",
+          "fix": "During a combined routing area and location area update, when a VLR update is required, the SGSN sends a Location Update Request containing the LAI to the VLR.",
           "status": "open"
         }
       ]
@@ -130,11 +138,19 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f14",
+          "id": "f15",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The travelling envelope passes directly over the 'radio network' label (tile at 16.81s), so the label briefly reads 'r…o network'.",
+          "fix": "Draw the label above the moving message, or move the label off the message path.",
+          "status": "open"
+        },
+        {
+          "id": "f16",
           "severity": "minor",
           "beat_id": "b02",
-          "issue": "The small 'CS switching' chip hangs off the bottom end of the MSC lifeline, far from the MSC box. It reads like a third node or a stray label, and its text is much smaller than the other labels. Early in the beat it is the only content below the headers.",
-          "fix": "Attach the chip directly under the MSC box, or inside an enlarged MSC box, with larger text.",
+          "issue": "The 'Other phone' label is very small, and in the first b02 tile it is also dimmed so far that it is barely readable on a phone screen.",
+          "fix": "Enlarge the 'Other phone' and 'Phone' labels and raise the contrast of the dimmed state.",
           "status": "open"
         }
       ]
@@ -142,30 +158,12 @@
     {
       "lens": "pedagogy_cold_viewer",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f15",
-          "severity": "minor",
-          "beat_id": "b01",
-          "issue": "The move to a new area is drawn as a 'New area' message arrow from Phone to Network. No areas or movement are shown, so a cold viewer may think the phone sends something called 'New area'. At the first frame the arrow is only a short stub.",
-          "fix": "Open on two adjacent area shapes with the phone crossing from one into the other, already visible in the first frame. Then pose the 'next call' question.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     },
     {
       "lens": "hook_retention_payoff",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f16",
-          "severity": "minor",
-          "beat_id": "b04",
-          "issue": "The opening asks how the network handles your next call, but the last picture shows only MSC and VLR. The phone and the new area have gone, so the answer does not visibly connect back to the opening.",
-          "fix": "Keep a small phone in its new area beside the MSC and, after the information returns from the VLR, show the MSC proceeding with the call toward the phone.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     },
     {
       "lens": "originality_accessibility",

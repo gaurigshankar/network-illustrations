@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "topic_id": "T058",
-  "inputs_hash": "sha256:30ca13852667ef2aa1d32c125f84b63b0a9b50a22d4b41271db3888c173306ff",
+  "inputs_hash": "sha256:2334da36567b63d7c392cd6eb6e2c31039946a54a167dcec4cad47214b19265d",
   "checks": [
     {
       "name": "independent fact-check",
       "result": "pass",
-      "detail": "3 correction round(s)"
+      "detail": "0 correction round(s)"
     },
     {
       "name": "frame review",
       "result": "pass",
-      "detail": "3 minor note(s)"
+      "detail": "2 minor note(s)"
     }
   ],
   "human_review": {
