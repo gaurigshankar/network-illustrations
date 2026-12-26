@@ -32,6 +32,8 @@ Series trackers (expert-provided topic lists, not yet generated): `data/series/*
 ## New episodes: use the studio (2026-12-25)
 `docs/38-studio-guide.md`. `npm run studio -- status | make <T### or 3G-02-09> | note | pack | sync-uploads`. Main claims need a Tier 1 source with a literal quote; PDFs work (`node tools/source-text.mjs <url> "<words>"`). **Agents must never approve through `npm run studio -- review`**: no simulated terminal, no reading the code, no submitting the form. Use `--remake` only when the author asks for that episode. Trusted sources by topic: `docs/37-master-source-list.md`. `tools/spec-builder/` is for old episodes only.
 
+**Illustrated scenes (2026-12-26):** `core-map`, `area-move`, `tunnel-view`, `path-spans` share the drawings in `scene-lib/net-art.js`, which `tools/lib/scene-source.mjs` inlines (always load scenes through it). They throw a plain error for a wrong layout; `tools/lib/scene-check.mjs` draws every picture and reports errors before the fact-check. Changing `scene-lib/` changes every scene that uses it. Guide: `docs/39-illustrated-scenes.md`.
+
 ## Phone-safe layout rules (permanent; learned 2026-12-22 from T012 being cropped on a real phone)
 Phones taller than 9:16 crop about 50 px off each side of a Short, and the app's top icons cover about the first 300 px. Every new scene and storyboard must obey:
 - **Horizontal:** all scene content inside **x 90..990** of 1080. No box, label, ring, bar or title may touch the side edges. Decorative shapes that grow (rings, glows) must be clipped to x 90..990 and y 200..1440 (give each clipPath a unique id per mount, because several scene instances share one document).

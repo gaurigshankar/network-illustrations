@@ -1,0 +1,43 @@
+// core-map: illustrated network map you lay out yourself, with messages travelling along the links. Use it for anything inside the core: MSC, SGSN, GGSN, VLR, HLR, DNS, internet.
+// Each kind has its own drawing. Links are drawn only where you list them; a step may travel only along listed links. While a step runs, its route is lit and the rest dims.
+// at = [column 0..2, row 0..3]; halves such as 0.5 are allowed. Keep a full column or row between nodes. A link must not pass through another node.
+// Kinds: phone tower rnc msc mgw sgsn ggsn vlr hlr auc dns server internet phonenet. label defaults to the usual name (up to 12 characters).
+// step: route is a list of node ids; text is one short line (up to 28 characters); kind packet|ask|ok|reject. mark puts ok, bad or ask on a node from time t.
+// params: { title?, nodes:[{id, kind, at:[col,row], label?, t?}], links:[{from, to, label?, dashed?}], steps?:[{t, route:[ids], text, kind?}], marks?:[{t, node, kind:'ok'|'bad'|'ask'}], zone?:{label, ids:[ids]}, duration? }
+import { el, words, stage, icon, parcel, strip, fontFor, clamp, ease, COLOR, NAME, GOLD, GREEN, RED, BG, GREY } from '../../scene-lib/net-art.js';
+const DEMO = { title: 'Finding the gateway', nodes: [{ id: 's', kind: 'sgsn', at: [0, 1] }, { id: 'd', kind: 'dns', at: [1, 0] }, { id: 'g', kind: 'ggsn', at: [2, 1] }], links: [{ from: 's', to: 'd' }, { from: 's', to: 'g', label: 'Gn' }], steps: [{ t: 0.6, route: ['s', 'd'], text: 'Which gateway?', kind: 'ask' }, { t: 2.8, route: ['d', 's'], text: 'Here is its address' }], duration: 5 };
+const HW = 96, UP = 80, DOWN = 118; // space a node needs around its centre, label included
+export function mount(root, params = {}) {
+  const P = params.nodes ? params : { ...DEMO, ...params }, steps = P.steps ?? [], marks = P.marks ?? [], svg = stage(root, P.title);
+  const rows = P.nodes.map((n) => n.at[1]), r0 = Math.min(...rows), r1 = Math.max(...rows), gap = r1 > r0 ? Math.min(330, (P.zone ? 680 : 720) / (r1 - r0)) : 0, y0 = (P.zone ? 850 : 825) - ((r1 - r0) * gap) / 2;
+  const N = {}; for (const n of P.nodes) { if (N[n.id]) throw new Error(`node id "${n.id}" is used twice`); if (n.at[0] < 0 || n.at[0] > 2) throw new Error(`node "${n.id}": column must be 0 to 2`); N[n.id] = { ...n, x: 200 + n.at[0] * 340, y: y0 + (n.at[1] - r0) * gap }; }
+  const list = Object.values(N), get = (id) => { if (!N[id]) throw new Error(`no node called "${id}"`); return N[id]; };
+  list.forEach((a, i) => list.slice(i + 1).forEach((b) => { if (Math.abs(a.x - b.x) < 2 * HW && Math.abs(a.y - b.y) < UP + DOWN) throw new Error(`nodes "${a.id}" and "${b.id}" overlap; move one`); }));
+  // where the line from a towards b leaves a's box
+  const SLIM = { phone: 74, server: 78, tower: 74, vlr: 76, hlr: 76, auc: 76, dns: 76 };
+  const exit = (a, b) => { const dx = b.x - a.x, dy = b.y - a.y, w = Math.abs(dy) < 40 ? SLIM[a.kind] ?? HW : HW, f = Math.min(dx ? w / Math.abs(dx) : 9, dy ? (dy > 0 ? DOWN : UP) / Math.abs(dy) : 9); return [a.x + dx * f, a.y + dy * f]; };
+  const crosses = (p, q, n) => { for (let i = 1; i < 40; i++) { const x = p[0] + ((q[0] - p[0]) * i) / 40, y = p[1] + ((q[1] - p[1]) * i) / 40; if (Math.abs(x - n.x) < HW - 6 && y > n.y - UP + 6 && y < n.y + DOWN - 6) return true; } return false; };
+  const zoneG = el('g', {}, svg), linkG = el('g', {}, svg), nodeG = el('g', {}, svg), top = el('g', {}, svg);
+  if (P.zone) { const z = P.zone.ids.map(get), x1 = Math.max(92, Math.min(...z.map((n) => n.x)) - HW - 12), x2 = Math.min(988, Math.max(...z.map((n) => n.x)) + HW + 12), y1 = Math.min(...z.map((n) => n.y)) - UP - 30, y2 = Math.max(...z.map((n) => n.y)) + DOWN + 6;
+    const inside = list.find((n) => !P.zone.ids.includes(n.id) && n.x + HW > x1 && n.x - HW < x2 && n.y + DOWN > y1 && n.y - UP < y2); if (inside) throw new Error(`"${inside.id}" would sit inside the zone "${P.zone.label}" but is not listed in it`);
+    el('rect', { x: x1, y: y1, width: x2 - x1, height: y2 - y1, rx: 34, fill: 'rgba(56,189,248,0.06)', stroke: '#38bdf8', 'stroke-width': 4, 'stroke-dasharray': '18 14' }, zoneG); const w = P.zone.label.length * 21 + 40; el('rect', { x: x1 + 28, y: y1 - 24, width: w, height: 48, fill: BG }, zoneG); words(zoneG, x1 + 28 + w / 2, y1 + 11, P.zone.label, 32, { fill: '#38bdf8' }); }
+  const L = (P.links ?? []).map((l) => { const a = get(l.from), b = get(l.to), p = exit(a, b), q = exit(b, a), hit = list.find((n) => n !== a && n !== b && crosses(p, q, n)); if (hit) throw new Error(`the link ${l.from}-${l.to} passes through "${hit.id}"; move a node`);
+    const g = el('g', {}, linkG), line = el('line', { x1: p[0], y1: p[1], x2: q[0], y2: q[1], stroke: GREY, 'stroke-width': 9, 'stroke-linecap': 'round', ...(l.dashed ? { 'stroke-dasharray': '4 18' } : {}) }, g);
+    if (l.label) { const cx = (p[0] + q[0]) / 2, cy = (p[1] + q[1]) / 2, flat = Math.abs(q[1] - p[1]) < 40, w = Math.min(l.label.length * 22 + 36, flat ? Math.abs(q[0] - p[0]) - 16 : 240); el('rect', { x: cx - w / 2, y: cy - 26, width: w, height: 52, rx: 26, fill: BG, stroke: GOLD, 'stroke-width': 4 }, g); words(g, cx, cy + 12, l.label, fontFor(l.label, 32, w - 16, 22), { fill: GOLD }); }
+    return { l, g, line, p, q, t: Math.max(a.t ?? 0, b.t ?? 0) }; });
+  list.forEach((n) => { n.g = el('g', {}, nodeG); n.halo = el('rect', { x: n.x - HW, y: n.y - UP, width: 2 * HW, height: UP + 72, rx: 24, fill: COLOR[n.kind], opacity: 0 }, n.g); icon(n.g, n.kind).setAttribute('transform', `translate(${n.x} ${n.y - 4})`); const t = n.label ?? NAME[n.kind]; words(n.g, n.x, n.y + 106, t, fontFor(t, 38, 220)); });
+  const S = steps.map((s, i) => { if (s.route.length < 2) throw new Error(`step ${i + 1}: a route needs at least two nodes`); const legs = s.route.slice(1).map((id, k) => { const from = s.route[k], m = L.find((x) => (x.l.from === from && x.l.to === id) || (x.l.to === from && x.l.from === id)); if (!m) throw new Error(`step ${i + 1}: there is no link between "${from}" and "${id}"`); const back = m.l.from !== from; const a = back ? m.q : m.p, b = back ? m.p : m.q, f = Math.min(0.28, 44 / Math.hypot(b[0] - a[0], b[1] - a[1])), cut = (p, q) => [p[0] + (q[0] - p[0]) * f, p[1] + (q[1] - p[1]) * f]; return { m, a: cut(a, b), b: cut(b, a) }; }); // stop short, so a message never covers a label
+    const next = steps[i + 1]?.t ?? P.duration ?? s.t + 3, leg = Math.min(1.1, Math.max(0.35, (next - s.t - 0.4) / legs.length)); return { ...s, legs, leg, ids: new Set(s.route), e: parcel(top, s.kind) }; });
+  const M = marks.map((m) => { const n = get(m.node), c = { ok: GREEN, bad: RED, ask: GOLD }[m.kind]; if (!c) throw new Error('mark kind must be ok, bad or ask'); const g = el('g', {}, top); el('circle', { cx: 0, cy: 0, r: 29, fill: c, stroke: BG, 'stroke-width': 7 }, g); if (m.kind === 'ask') words(g, -12, 14, '?', 40, { fill: BG, 'text-anchor': 'start' }); else el('path', { d: m.kind === 'ok' ? 'M -12 1 L -3 10 L 13 -9' : 'M -9 -9 L 9 9 M 9 -9 L -9 9', fill: 'none', stroke: BG, 'stroke-width': 7, 'stroke-linecap': 'round' }, g); return { ...m, n, g }; });
+  const say = strip(svg, steps), duration = P.duration ?? (steps.at(-1)?.t ?? 2) + 3;
+  function seek(t) {
+    let i = -1; S.forEach((s, k) => { if (t >= s.t) i = k; }); const cur = S[i], prev = S[i - 1], f = cur ? ease((t - cur.t) / 0.35) : 0;
+    const light = (has) => { const now = !cur || has(cur) ? 1 : 0, was = !prev || has(prev) ? 1 : 0; return was + (now - was) * f; };
+    list.forEach((n) => { const v = light((s) => s.ids.has(n.id)); n.g.setAttribute('opacity', (clamp((t - (n.t ?? 0)) / 0.4 + (n.t ? 0 : 1)) * (0.4 + 0.6 * v)).toFixed(3)); n.halo.setAttribute('opacity', cur && cur.route.at(-1) === n.id ? (0.24 * clamp((t - cur.t - cur.leg * cur.legs.length) / 0.3)).toFixed(3) : 0); });
+    L.forEach((m) => { const v = light((s) => s.legs.some((x) => x.m === m)), on = !!cur && cur.legs.some((x) => x.m === m); m.g.setAttribute('opacity', (clamp((t - m.t) / 0.4 + (m.t ? 0 : 1)) * (0.4 + 0.6 * v)).toFixed(3)); m.line.setAttribute('stroke', on ? { ok: GREEN, reject: RED }[cur.kind] ?? '#38bdf8' : GREY); });
+    S.forEach((s, k) => { const u = (t - s.t) / s.leg, n = Math.min(s.legs.length - 1, Math.max(0, Math.floor(u))), { a, b } = s.legs[n], p = ease(u - n); s.e.setAttribute('transform', `translate(${(a[0] + (b[0] - a[0]) * p).toFixed(1)} ${(a[1] + (b[1] - a[1]) * p).toFixed(1)})`); s.e.setAttribute('opacity', k === i ? 1 : 0); });
+    M.forEach((m) => { const p = ease((t - m.t) / 0.3); m.g.setAttribute('transform', `translate(${m.n.x + 78} ${m.n.y - 62}) scale(${Math.max(0.001, p).toFixed(3)})`); m.g.setAttribute('opacity', p > 0 ? 1 : 0); });
+    say(t);
+  }
+  seek(0); return { seek, duration };
+}

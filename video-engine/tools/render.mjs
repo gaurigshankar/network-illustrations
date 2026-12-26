@@ -2,7 +2,7 @@
 // storyboard.json + words.json + voice run (voice.wav, captions.ass) -> renders/<ep>/<run>/{final|draft}.mp4 + manifest
 import { chromium } from 'playwright'; import { spawn, execFileSync } from 'node:child_process'; import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 import { hashJson, sha256 } from './lib/hash.mjs'; import { validate } from './lib/validate.mjs';
-import { root, newRunId, readJson, writeJson, episodeRenderDir, ffmpegPath } from './lib/run.mjs';
+import { sceneSource } from './lib/scene-source.mjs'; import { root, newRunId, readJson, writeJson, episodeRenderDir, ffmpegPath } from './lib/run.mjs';
 
 export async function render(episodeDir, voiceRunId, { draft = false } = {}) {
   const sb = readJson(path.join(episodeDir, 'storyboard.json')), words = readJson(path.join(episodeDir, 'words.json'));
@@ -16,7 +16,7 @@ export async function render(episodeDir, voiceRunId, { draft = false } = {}) {
   const total = words.beats.at(-1).end + 0.5;
   const win = order.map((id, i) => ({ id, start: i === 0 ? 0 : wb[id].start, end: i === order.length - 1 ? total : wb[order[i + 1]].start }));
   const scenes = [...new Set(sb.beats.map((b) => b.scene_module).concat(sb.cover.scene_module))];
-  const src = Object.fromEntries(scenes.map((s) => [s, fs.readFileSync(path.join(root, 'scenes', s, 'scene.js'), 'utf8')]));
+  const src = Object.fromEntries(scenes.map((s) => [s, sceneSource(s)]));
   const host = `<!doctype html><meta charset=utf-8><style>html,body{margin:0;background:#000;overflow:hidden}.l{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:scale(${SCALE})}</style><div id=r></div>`;
   const hostFile = path.join(out, 'host.html'); fs.writeFileSync(hostFile, host);
   const browser = await chromium.launch(); const t0 = Date.now();

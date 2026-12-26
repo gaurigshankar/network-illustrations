@@ -1,6 +1,6 @@
 // The production line for one topic: research -> story -> storyboard -> independent fact-check -> judge -> voice/render -> frame review -> ready for the author.
 // Deterministic apart from saved AI answers (see ai.mjs), so running it again continues where it stopped. It cannot approve or upload anything.
-import fs from 'node:fs'; import path from 'node:path'; import { spawn, spawnSync } from 'node:child_process';
+import { sceneSource } from '../lib/scene-source.mjs'; import { sceneProblems, storyboardPictures } from '../lib/scene-check.mjs'; import fs from 'node:fs'; import path from 'node:path'; import { spawn, spawnSync } from 'node:child_process';
 import { hashJson, sha256 } from '../lib/hash.mjs'; import { root, readJson, writeJson, latestFinal, episodeRenderDir, ffmpegPath } from '../lib/run.mjs'; import { validate } from '../lib/validate.mjs';
 import { runChecks, contentHash } from '../lib/checks.mjs'; import { checkCitations, loadSource, normalise } from '../lib/citations.mjs'; import { loadPolicy, tierOf, claimProblems, independentCheck } from '../lib/source-policy.mjs';
 import { claude, codex, NeedsAuthor, OutOfAllowance, childEnv } from './ai.mjs'; import * as SHAPE from './shapes.mjs'; import { sourceHints } from './hints.mjs';
@@ -42,7 +42,7 @@ export function assemble(topic, slug, research, story, sb) {
 /** Rules on top of the mechanical checks. */
 export function studioRules(a) {
   const e = []; if (a.script) { const w = a.script.beats.reduce((n, b) => n + b.narration.split(/\s+/).length, 0); if (w > 95 || w < 40) e.push(`narration is ${w} words; aim for 60 to 85`); if (normalise(a.hooks.candidates[0].text) !== normalise(a.script.beats[0].narration)) e.push('first hook must equal beat 1 word for word'); for (const b of a.script.beats) if (['hook', 'takeaway'].includes(b.role) && !b.claim_ids.length) e.push(`${b.id}: ${b.role} must cite its claims`); }
-  if (a.storyboard) { const cards = a.storyboard.beats.filter((b) => b.scene_module === 'state-timeline').length; if (cards > cfg.max_text_card_beats) e.push(`${cards} beats are plain text cards; at most ${cfg.max_text_card_beats}`); if (new Set(a.storyboard.beats.map((b) => b.scene_module)).size < 2) e.push('use at least two different scenes'); for (const b of a.storyboard.beats) { if ((b.params?.title ?? '').length > 30) e.push(`${b.beat_id}: title over 30 characters`); if (b.scene_module === 'sequence-diagram' && b.params?.actors?.length !== 2) e.push(`${b.beat_id}: sequence-diagram needs exactly 2 actors`); } }
+  if (a.storyboard) { const cards = a.storyboard.beats.filter((b) => b.scene_module === 'state-timeline').length; if (cards > cfg.max_text_card_beats) e.push(`${cards} beats are plain text cards; at most ${cfg.max_text_card_beats}`); const plain = a.storyboard.beats.filter((b) => cfg.plain_scenes.includes(b.scene_module)).length, room = Math.floor(a.storyboard.beats.length / 2); if (plain > room) e.push(`${plain} beats use plain diagrams (${cfg.plain_scenes.join(', ')}); at most ${room} here, draw the rest with illustrated scenes`); if (new Set(a.storyboard.beats.map((b) => b.scene_module)).size < 2) e.push('use at least two different scenes'); for (const b of a.storyboard.beats) { if ((b.params?.title ?? '').length > 30) e.push(`${b.beat_id}: title over 30 characters`); if (b.scene_module === 'sequence-diagram' && b.params?.actors?.length !== 2) e.push(`${b.beat_id}: sequence-diagram needs exactly 2 actors`); } }
   if (a.publish) for (const t of a.publish.titles) if (t.length > 70) e.push(`title over 70 characters: ${t}`);
   return e;
 }
@@ -52,7 +52,7 @@ const node = (args) => new Promise((res) => { const p = spawn('node', args, { cw
 
 /** Voice and render, saved by content. Returns {runId} or {error}. */
 async function build(dir, work, log) {
-  const rd = (n) => readJson(path.join(dir, `${n}.json`)), sb = rd('storyboard'), scenes = [...new Set([sb.cover, ...sb.beats].map((b) => b.scene_module))].map((s) => sha256(fs.readFileSync(path.join(root, 'scenes', s, 'scene.js'))));
+  const rd = (n) => readJson(path.join(dir, `${n}.json`)), sb = rd('storyboard'), scenes = [...new Set([sb.cover, ...sb.beats].map((b) => b.scene_module))].map((s) => sha256(sceneSource(s)));
   const key = sha256(JSON.stringify([rd('script'), sb, scenes, readJson(path.join(root, 'config/lexicon.json')), readJson(path.join(root, 'config/voice.json')), sha256(fs.readFileSync(path.join(root, 'tools/render.mjs')))])).slice(7, 23), saved = path.join(work, 'builds', key + '.json'); fs.mkdirSync(path.dirname(saved), { recursive: true });
   if (fs.existsSync(saved)) { const s = readJson(saved); if (fs.existsSync(path.join(episodeRenderDir(dir, s.runId), 'final.mp4'))) { writeJson(path.join(dir, 'words.json'), s.words); fs.mkdirSync(path.join(dir, 'manifests'), { recursive: true }); writeJson(path.join(dir, 'manifests', `${s.runId}.json`), s.manifest); return s; } }
   log('voice and render'); const v = await node(['tools/voice.mjs', dir]); if (v.code) throw new Error('voice failed: ' + v.err.slice(-400));
@@ -87,7 +87,7 @@ export async function make(topic, { slug, log = console.log, remake = false } = 
     }
     say(`${research.claims.length} claims proven word for word; ${research.claims.filter((c) => independentCheck(c, policy)).length} also cross-checked on an independent site`);
     const lex = Object.keys(readJson(path.join(root, 'config/lexicon.json'))).join(', '), claimsText = () => J(research.claims.map((c) => ({ id: c.id, text: c.text, excerpt: c.source.excerpt, source: `${c.source.title} ${c.source.release ?? ''} ${c.source.locator}`, url: c.source.url })));
-    const fixLoop = async (first, call, test, name) => { let x = first ?? await call(''); for (let k = 0; ; k++) { let bad; try { bad = test(x); } catch (e) { bad = ['not usable: ' + e.message]; } if (!bad.length) return x; if (k >= cfg.max_fix_retries) throw new NeedsAuthor(`${name} still fails checks: ${bad.join('; ').slice(0, 600)}`); say(`${name}: fixing ${bad.length} check(s)`); x = await call(`\n\nYOUR LAST ANSWER:\n${J(x)}\n\nIT FAILED THESE CHECKS. Return the full corrected answer:\n${bad.join('\n')}`); } };
+    const fixLoop = async (first, call, test, name) => { let x = first ?? await call(''); for (let k = 0; ; k++) { let bad; try { bad = await test(x); } catch (e) { bad = ['not usable: ' + e.message]; } if (!bad.length) return x; if (k >= cfg.max_fix_retries) throw new NeedsAuthor(`${name} still fails checks: ${bad.join('; ').slice(0, 600)}`); say(`${name}: fixing ${bad.length} check(s)`); x = await call(`\n\nYOUR LAST ANSWER:\n${J(x)}\n\nIT FAILED THESE CHECKS. Return the full corrected answer:\n${bad.join('\n')}`); } };
     const storyAsk = () => `TOPIC: ${topic.title}\nIDEA: ${topic.idea ?? topic.hook_seed ?? ''}\n\nCLAIMS:\n${claimsText()}\n\nTERMS WITH KNOWN PRONUNCIATION: ${lex}`;
     const testStory = (s) => { const a = assemble(topic, slug, research, s); return problems({ research, ...a }, dir); };
     save({ step: 'story' }); say('story (Opus)'); story = await fixLoop(null, (x) => claude(work, 'story', { system: P.story, schema: SHAPE.STORY, prompt: storyAsk() + x }), testStory, 'story');
@@ -97,7 +97,7 @@ export async function make(topic, { slug, log = console.log, remake = false } = 
     for (let turn = 0; turn < 12; turn++) {
       const scr = assemble(topic, slug, research, story).script; save({ step: 'storyboard', judge_rounds: judged }); say('storyboard (Sonnet)');
       const sbAsk = `SCRIPT:\n${J(scr.beats)}\n\nCLAIMS:\n${claimsText()}\n\nSCENES:\n${guide}\n\nRECENT SCENE ORDERS TO AVOID:\n${orders}${sb ? `\n\nCURRENT STORYBOARD (change only what the script or the feedback requires):\n${J(sb)}` : ''}${sbFeedback ? `\n\nFEEDBACK TO ACT ON:\n${sbFeedback}` : ''}`;
-      sb = await fixLoop(null, (x) => claude(work, 'storyboard', { system: P.storyboard, schema: SHAPE.STORYBOARD, prompt: sbAsk + x }), (b) => problems({ research, ...assemble(topic, slug, research, story, b) }, dir), 'storyboard');
+      sb = await fixLoop(null, (x) => claude(work, 'storyboard', { system: P.storyboard, schema: SHAPE.STORYBOARD, prompt: sbAsk + x }), async (b) => { const x = assemble(topic, slug, research, story, b), bad = problems({ research, ...x }, dir); return bad.length ? bad : sceneProblems(storyboardPictures(x.storyboard)); }, 'storyboard');
       A = { research, ...assemble(topic, slug, research, story, sb) };
       save({ step: 'fact-check' }); say('independent fact-check (Codex, live web)');
       const rebuttals = history.flatMap((h) => h.decisions.filter((d) => d.action === 'rejected').map((d) => `- "${d.quote}": ${d.reason}`));

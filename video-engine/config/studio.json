@@ -11,5 +11,6 @@
  "max_correction_rounds": 2,
  "max_visual_rounds": 2,
  "max_fix_retries": 2,
+ "plain_scenes": ["state-timeline", "sequence-diagram", "hop-path", "led-panel"],
  "max_text_card_beats": 2
 }
