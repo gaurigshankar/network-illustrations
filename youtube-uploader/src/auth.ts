@@ -6,16 +6,33 @@ import { readFile, chmod } from 'node:fs/promises';
 import { save } from './state.js';
 
 export const uploadScope = 'https://www.googleapis.com/auth/youtube.upload';
+export const readonlyScope = 'https://www.googleapis.com/auth/youtube.readonly';
+export const verifiedUploadScope = uploadScope + ' ' + readonlyScope;
 export const manageScope = 'https://www.googleapis.com/auth/youtube.force-ssl';
-export async function authorize(credentialsFile: string, tokenFile: string, interactive: boolean, scope = uploadScope) {
+export function sameScopes(actual: string | undefined, expected: string) {
+  return (actual ?? '').split(/\s+/).sort().join(' ') === expected.split(/\s+/).sort().join(' ');
+}
+type Request = <T>(options: Parameters<OAuth2Client['request']>[0]) => Promise<{ data: T }>;
+export async function verifyChannel(request: Request, expected: string) {
+  const response = await request<{items?: {id:string;snippet:{title:string}}[]}>({
+    url: 'https://www.googleapis.com/youtube/v3/channels',
+    params: {part:'id,snippet',mine:true}, retry:false
+  });
+  const channels = response.data.items ?? [];
+  if (channels.length !== 1 || channels[0].id !== expected) throw new Error('YouTube authorization does not match the configured channel.');
+  console.log('Verified YouTube channel: ' + channels[0].snippet.title + ' (' + expected + ')');
+  return channels[0];
+}
+export async function authorize(credentialsFile: string, tokenFile: string, interactive: boolean, scope: string, expectedChannel: string) {
   const { installed } = JSON.parse(await readFile(credentialsFile, 'utf8'));
   if (!installed?.client_id || !installed?.client_secret) throw new Error('Use downloaded Desktop app OAuth credentials JSON.');
   await chmod(credentialsFile, 0o600);
   const client = new OAuth2Client(installed.client_id, installed.client_secret);
   if (!interactive) {
     const tokens = JSON.parse(await readFile(tokenFile, 'utf8')) as Credentials;
-    if (!tokens.refresh_token || tokens.scope !== scope) throw new Error(scope === manageScope ? 'Run auth-manage for playlist and processing access.' : 'Run auth to obtain upload-only permission.');
+    if (!tokens.refresh_token || !sameScopes(tokens.scope, scope)) throw new Error(scope === manageScope ? 'Run auth-manage for playlist and processing access.' : 'Run auth to obtain upload and channel-read permissions.');
     client.setCredentials(tokens);
+    await verifyChannel(options => client.request(options), expectedChannel);
     return client;
   }
   const state = randomBytes(32).toString('hex');
@@ -47,9 +64,10 @@ export async function authorize(credentialsFile: string, tokenFile: string, inte
   const timer = setTimeout(() => rejectCode(new Error('Authorization timed out')), 300000);
   try {
     const result = await client.getToken({ code: await code, codeVerifier: pkce.codeVerifier, redirect_uri });
-    if (!result.tokens.refresh_token || result.tokens.scope !== scope) throw new Error('Expected the requested permission and offline refresh token.');
-    await save(tokenFile, result.tokens);
+    if (!result.tokens.refresh_token || !sameScopes(result.tokens.scope, scope)) throw new Error('Expected the requested permission and offline refresh token.');
     client.setCredentials(result.tokens);
+    await verifyChannel(options => client.request(options), expectedChannel);
+    await save(tokenFile, result.tokens);
     return client;
   } finally { clearTimeout(timer); server.close(); }
 }

@@ -30,7 +30,7 @@ export function resolvePlaylist(entry: Entry, lists: Playlist[]): Playlist | und
   return matches[0];
 }
 export async function applySetup(request: Request, uploadRequest: Request, entry: Entry, record: RecordState,
-  playlist: Playlist | undefined, persist: () => Promise<void>) {
+  playlist: Playlist | undefined, persist: () => Promise<void>, expectedChannel?: string) {
   if (record.status !== 'completed' || !record.videoId) throw new Error('A completed upload is required.');
   const videoId = record.videoId;
   const result = await request<{ items?: { snippet: { channelId: string }; status: { privacyStatus: string }; processingDetails?: { processingStatus: string } }[] }>({
@@ -38,6 +38,7 @@ export async function applySetup(request: Request, uploadRequest: Request, entry
   });
   const video = result.data.items?.[0];
   if (!video || video.status.privacyStatus !== 'private') throw new Error('Video must exist and be private on the authorized channel.');
+  if (expectedChannel && video.snippet.channelId !== expectedChannel) throw new Error('Video is on a different channel.');
   if (playlist && video.snippet.channelId !== playlist.snippet.channelId) throw new Error('Playlist and video belong to different channels.');
   if (playlist) {
     const existing = await request<Page<{ id: string }>>({

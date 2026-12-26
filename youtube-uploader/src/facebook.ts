@@ -2,6 +2,7 @@ import { readFile, stat, mkdir, rmdir } from 'node:fs/promises';
 import { basename, dirname, extname, resolve, isAbsolute } from 'node:path';
 import { createHash } from 'node:crypto';
 import { createInterface } from 'node:readline/promises';
+import { readEnv, requiredEnv } from './env.js';
 import { save } from './state.js';
 
 const graph = 'https://graph.facebook.com/v27.0/';
@@ -29,7 +30,7 @@ export type FacebookState = Record<string, FacebookRecord>;
 type Api = <T>(path: string, options?: RequestInit) => Promise<T>;
 type Page = { id: string; name: string };
 
-export async function validateFacebook(input: unknown, folder: string): Promise<FacebookManifest> {
+export async function validateFacebook(input: unknown, folder: string, media = true): Promise<FacebookManifest> {
   const m = input as FacebookManifest;
   if (!m || m.version !== 1 || !Array.isArray(m.posts)) throw new Error('Expected Facebook manifest version 1 with a posts array.');
   const ids = new Set<string>();
@@ -42,13 +43,18 @@ export async function validateFacebook(input: unknown, folder: string): Promise<
     if (post.scheduledAt !== undefined && (typeof post.scheduledAt !== 'string' || !/(Z|[+-]\d{2}:\d{2})$/.test(post.scheduledAt) || !Number.isFinite(Date.parse(post.scheduledAt))))
       throw new Error(`Use an ISO-8601 time with a timezone for ${post.id}.`);
     const unique = new Set<string>();
+    let totalBytes = 0;
     for (const image of post.images) {
       if (typeof image !== 'string' || !mimeTypes[extname(image).toLowerCase()]) throw new Error(`Unsupported image type for ${post.id}.`);
       const absolute = isAbsolute(image) ? image : resolve(folder,image);
       if (unique.has(absolute)) throw new Error(`Duplicate photo for ${post.id}.`);
       unique.add(absolute);
-      const s = await stat(absolute);
-      if (!s.isFile() || !s.size || s.size > 10_000_000) throw new Error(`Image must be a local file up to 10 MB: ${image}`);
+      if (media) {
+        const s = await stat(absolute);
+        if (!s.isFile() || !s.size || s.size > 10_000_000) throw new Error(`Image must be a local file up to 10 MB: ${image}`);
+        totalBytes += s.size;
+        if (totalBytes > 50_000_000) throw new Error('Combined photos must be at most 50 MB per post.');
+      }
     }
     post.images = [...unique];
   }
@@ -68,35 +74,49 @@ function apiClient(token: string): Api {
   };
 }
 async function connect(root:string) {
-  const env = await readFile(resolve(root,'.env'),'utf8');
-  const value = (key:string) => env.match(new RegExp('^\\s*(?:export\\s+)?'+key+'\\s*=\\s*(.+)$','m'))?.[1].trim().replace(/^["']|["']$/g,'');
-  const token = value('FACEBOOK_PAGE_ACCESS_TOKEN'), pageId = value('FACEBOOK_PAGE_ID');
-  if (!token || !pageId || !/^\d+$/.test(pageId)) throw new Error('Configure FACEBOOK_PAGE_ID and FACEBOOK_PAGE_ACCESS_TOKEN in .env.');
+  const env = await readEnv(root);
+  const token = requiredEnv(env, 'FACEBOOK_PAGE_ACCESS_TOKEN'), pageId = requiredEnv(env, 'FACEBOOK_PAGE_ID');
+  if (!/^\d+$/.test(pageId)) throw new Error('Configure a numeric FACEBOOK_PAGE_ID in .env.');
   const api = apiClient(token);
   const page = await api<Page>('me?fields=id,name');
   if (page.id !== pageId || !page.name) throw new Error('Token does not identify the configured Facebook Page.');
   return {api,page};
 }
-function validateSchedule(post:FacebookPost) {
+function validateSchedule(post:FacebookPost, remainingPhotos = post.images.length) {
   const delay = Date.parse(post.scheduledAt ?? '')-Date.now();
-  if (!Number.isFinite(delay) || delay < 10*60_000 || delay > 75*86400_000)
-    throw new Error(`Scheduled time for ${post.id} must be 10 minutes to 75 days in the future.`);
+  if (!Number.isFinite(delay) || delay < 10*60_000 + (remainingPhotos + 1)*120_000 || delay > 75*86400_000)
+    throw new Error(`Scheduled time for ${post.id} must allow the 10-minute Meta minimum plus two minutes per remaining request, up to 75 days.`);
 }
 
 export async function submitFacebook(api:Api,page:Page,post:FacebookPost,state:FacebookState,persist:()=>Promise<void>,schedule:boolean) {
   if (state[post.id]) throw new Error('Post already has a local record; review before retrying.');
   if (schedule) validateSchedule(post);
   else if (post.scheduledAt) throw new Error('Use facebook-schedule for a post with scheduledAt.');
-  const photos = await Promise.all(post.images.map(file=>readFile(file)));
-  const hash = createHash('sha256').update(JSON.stringify({message:post.message,scheduledAt:post.scheduledAt??null}));
-  for (const data of photos) hash.update(createHash('sha256').update(data).digest());
-  const fingerprint=hash.digest('hex');
-  if (Object.values(state).some(r=>r.pageId===page.id && r.fingerprint===fingerprint))
+  const photos: Buffer[] = [];
+  let total = 0;
+  for (const file of post.images) {
+    const data = await readFile(file);
+    total += data.length;
+    if (!data.length || data.length > 10_000_000 || total > 50_000_000) throw new Error('Photo payload exceeds local limits.');
+    photos.push(data);
+  }
+  const instant = post.scheduledAt ? Math.floor(Date.parse(post.scheduledAt)/1000) : null;
+  const fingerprintFor = (scheduledAt: string | number | null) => {
+    const hash = createHash('sha256').update(JSON.stringify({message:post.message,scheduledAt}));
+    for (const data of photos) hash.update(createHash('sha256').update(data).digest());
+    return hash.digest('hex');
+  };
+  const fingerprint = fingerprintFor(instant);
+  // Match records written by the previous release, including equivalent timestamps.
+  if (Object.values(state).some(r=>r.pageId===page.id && (r.fingerprint===fingerprint ||
+    (r.scheduledAt ? Math.floor(Date.parse(r.scheduledAt)/1000) : null) === instant &&
+    r.fingerprint===fingerprintFor(r.scheduledAt??null))))
     throw new Error('An identical post is already recorded for this Page.');
   const record:FacebookRecord = state[post.id] = {pageId:page.id,fingerprint,status:'preparing',photoIds:[],...(schedule?{scheduledAt:post.scheduledAt}:{})};
   await persist();
   try {
     for (let i=0;i<photos.length;i++) {
+      if (schedule) validateSchedule(post, photos.length-i);
       const form=new FormData();
       form.set('source',new Blob([new Uint8Array(photos[i])],{type:mimeTypes[extname(post.images[i]).toLowerCase()]}),basename(post.images[i]));
       form.set('published','false');
@@ -106,7 +126,7 @@ export async function submitFacebook(api:Api,page:Page,post:FacebookPost,state:F
       record.photoIds.push(photo.id);
       await persist();
     }
-    if(schedule) validateSchedule(post);
+    if(schedule) validateSchedule(post, 0);
     const form=new URLSearchParams({message:post.message,published:schedule?'false':'true'});
     for(let i=0;i<record.photoIds.length;i++)form.set(`attached_media[${i}]`,JSON.stringify({media_fbid:record.photoIds[i]}));
     if(schedule){
@@ -121,7 +141,7 @@ export async function submitFacebook(api:Api,page:Page,post:FacebookPost,state:F
     record.status=schedule?'scheduled':'published';
     await persist();
   } catch(error) {
-    record.status=record.status==='publishing'?'uncertain':'failed';
+    if (!record.postId) record.status=record.status==='publishing'?'uncertain':'failed';
     record.error=error instanceof Error?error.message:'Facebook submission failed.';
     await persist();
     throw error;
@@ -157,7 +177,7 @@ export async function facebookCLI(command:string,path:string|undefined,dryRun:bo
   }
   if(!['facebook-validate','facebook-report','facebook-publish','facebook-schedule','facebook-check'].includes(command))throw new Error('Unknown Facebook command.');
   if(!path)throw new Error('Specify a Facebook manifest.');
-  const m=await validateFacebook(JSON.parse(await readFile(path,'utf8')),dirname(resolve(path)));
+  const m=await validateFacebook(JSON.parse(await readFile(path,'utf8')),dirname(resolve(path)), !['facebook-report','facebook-check'].includes(command));
   const statePath=resolve(root,'.local/facebook-state.json'),lock=resolve(root,'.local/facebook-lock');
   const snapshot=await loadState(statePath);
   for(const post of m.posts){
@@ -186,7 +206,7 @@ export async function facebookCLI(command:string,path:string|undefined,dryRun:bo
     const schedule=command==='facebook-schedule';
     const selected=m.posts.filter(p=>p.ready&&!state[p.id]&&Boolean(p.scheduledAt)===schedule);
     if(schedule)for(const p of selected)validateSchedule(p);
-    for(const p of selected)console.log(`${p.id} | ${p.scheduledAt??'publish now'}\\n${p.message}\\n${p.images.join('\\n')}`);
+    for(const p of selected)console.log(`${p.id} | ${p.scheduledAt??'publish now'}\n${p.message}\n${p.images.join('\n')}`);
     console.log(`${selected.length} eligible posts. Existing records and other publication mode are held.`);
     if(!selected.length||!await confirm(`${schedule?'SCHEDULE':'PUBLISH PUBLICLY'} ${selected.length} posts as ${page.name} (${page.id})?`))return;
     let stopped=false;

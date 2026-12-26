@@ -173,7 +173,7 @@ test('comments only on public owned videos and existing channel comments are ski
     const {inspectComments,postComment} = await import('../src/comments.js');
     entry.pinnedComment='Source and context.';
     const state: State = {[entry.id]:{file:entry.file,status:'completed',videoId:'abcdefghijk'}};
-    let publicVideo=true, existing=false, writes=0;
+    let publicVideo=true, existing=false, commentText=entry.pinnedComment, writes=0;
     const request: Parameters<typeof inspectComments>[0] = async <T>(options: Parameters<import('google-auth-library').OAuth2Client['request']>[0]) => {
       if(String(options.url).endsWith('/channels')) return {data:{items:[{id:'owned'}]} as T};
       if(String(options.url).endsWith('/videos')) return {data:{items:[{id:'abcdefghijk',snippet:{channelId:'owned'},status:{privacyStatus:publicVideo?'public':'private'}}]} as T};
@@ -181,13 +181,21 @@ test('comments only on public owned videos and existing channel comments are ski
         writes++;
         return {data:{id:'thread',snippet:{topLevelComment:{id:'comment',snippet:{}}}} as T};
       }
-      return {data:{items:existing?[{id:'thread',snippet:{topLevelComment:{id:'comment',snippet:{authorChannelId:{value:'owned'}}}}}]:[]} as T};
+      return {data:{items:existing?[{id:'thread',snippet:{topLevelComment:{id:'comment',snippet:{authorChannelId:{value:'owned'},textOriginal:commentText}}}}]:[]} as T};
     };
     assert.equal((await inspectComments(request,[entry],state))[0].reason,undefined);
     publicVideo=false;
     assert.match((await inspectComments(request,[entry],state))[0].reason!,/nonpublic/);
     publicVideo=true;existing=true;
     assert.equal((await inspectComments(request,[entry],state))[0].existing,'comment');
+    commentText='Another discussion';
+    const conflict=(await inspectComments(request,[entry],state))[0];
+    assert.match(conflict.reason!,/Different channel comment/);
+    assert.equal(conflict.existing,undefined);
+    entry.ready=false;
+    assert.deepEqual(await inspectComments(request,[entry],state),[]);
+    await assert.rejects(postComment(request,entry,state[entry.id],'owned',async()=>{}),/not eligible/);
+    entry.ready=true;
     existing=false;
     await postComment(request,entry,state[entry.id],'owned',async()=>{});
     assert.equal(writes,1);
@@ -245,4 +253,88 @@ test('Facebook scheduling explicitly sets Meta schedule parameters and preserves
   await assert.rejects(submitFacebook(async()=>{throw new Error('connection lost');},{id:'10',name:'Test Page'},
     {id:'uncertain',message:'Another lesson',images:[],ready:true},state,async()=>{},false),/connection lost/);
   assert.equal(state.uncertain.status,'uncertain');
+});
+
+test('dotenv parser isolates empty and quoted credentials', async () => {
+  const {dir} = await fixture();
+  try {
+    const {readEnv,requiredEnv} = await import('../src/env.js');
+    await writeFile(join(dir,'.env'),'INSTAGRAM_ACCESS_TOKEN=\r\n# comment\r\nFACEBOOK_PAGE_ACCESS_TOKEN="fake#value"\r\nFACEBOOK_PAGE_ID=123 # comment\r\n');
+    const env=await readEnv(dir);
+    assert.throws(()=>requiredEnv(env,'INSTAGRAM_ACCESS_TOKEN'),/Configure INSTAGRAM/);
+    assert.equal(requiredEnv(env,'FACEBOOK_PAGE_ACCESS_TOKEN'),'fake#value');
+    assert.equal(requiredEnv(env,'FACEBOOK_PAGE_ID'),'123');
+  } finally { await rm(dir,{recursive:true,force:true}); }
+});
+
+test('YouTube grants require exact scopes and a single matching destination', async () => {
+  const {verifyChannel,sameScopes,uploadScope,readonlyScope,verifiedUploadScope}=await import('../src/auth.js');
+  assert.equal(sameScopes(readonlyScope+' '+uploadScope,verifiedUploadScope),true);
+  assert.equal(sameScopes(uploadScope,verifiedUploadScope),false);
+  const request:Parameters<typeof verifyChannel>[0]=async <T>()=>({data:{items:[{id:'owned',snippet:{title:'Example'}}]} as T});
+  await verifyChannel(request,'owned');
+  await assert.rejects(verifyChannel(request,'different'),/configured channel/);
+});
+
+test('Instagram rejects duplicates and recovers an interrupted unpublished transfer', async () => {
+  const {dir,entry}=await fixture();
+  try {
+    const {prepare,preflightInstagram,recoverInstagram,publish,checkContainer}=await import('../src/instagram.js');
+    entry.instagram={caption:'Caption',ready:true,shareToFeed:true};
+    const a={id:'123',username:'example'},state:Parameters<typeof prepare>[3]={};
+    const duplicate={...entry,id:'other'};
+    await assert.rejects(preflightInstagram([entry,duplicate],state,a),/Duplicate Reels/);
+    let creates=0, transfers=0, publications=0, status='IN_PROGRESS';
+    const api:Parameters<typeof prepare>[0]=async <T>(path:string)=>{
+      if (path.endsWith('/media')) return {id:String(++creates)} as T;
+      if (path.startsWith('https://rupload')) {
+        if (++transfers===1) throw new Error('lost transfer');
+        status='FINISHED';
+        return {success:true} as T;
+      }
+      if (path.includes('status_code')) return {status_code:status} as T;
+      if (path.includes('content_publishing_limit')) return {data:[{quota_usage:0,config:{quota_total:100}}]} as T;
+      if (path.endsWith('/media_publish')) { publications++; throw new Error('lost publication'); }
+      throw new Error('Unexpected request');
+    };
+    await assert.rejects(prepare(api,a,entry,state,async()=>{}),/lost transfer/);
+    await assert.rejects(prepare(api,a,duplicate,state,async()=>{}),/Identical Reel/);
+    await assert.rejects(prepare(api,a,entry,state,async()=>{}),/instagram-recover/);
+    await recoverInstagram(api,a,entry,state,async()=>{});
+    assert.equal(creates,2);
+    assert.deepEqual(state[entry.id].abandonedContainerIds,['1']);
+    assert.equal(state[entry.id].status,'prepared');
+    await assert.rejects(publish(api,a,entry,state[entry.id],async()=>{}),/lost publication/);
+    await checkContainer(api,state[entry.id],async()=>{});
+    assert.equal(state[entry.id].status,'uncertain');
+    await assert.rejects(recoverInstagram(api,a,entry,state,async()=>{}),/ambiguous/);
+    assert.equal(publications,1);
+  } finally { await rm(dir,{recursive:true,force:true}); }
+});
+
+test('Facebook detects equivalent scheduled times and holds incomplete staging', async () => {
+  const {dir}=await fixture();
+  try {
+    const {submitFacebook,validateFacebook}=await import('../src/facebook.js');
+    const page={id:'10',name:'Page'};
+    const state:import('../src/facebook.js').FacebookState={};
+    const instant=new Date(Date.now()+3600000).toISOString();
+    const post={id:'first',message:'Same post',images:[],ready:true,scheduledAt:instant};
+    const api:Parameters<typeof submitFacebook>[0]=async <T>()=>({id:'10_20'} as T);
+    await submitFacebook(api,page,post,state,async()=>{},true);
+    await assert.rejects(submitFacebook(api,page,{...post,id:'second',scheduledAt:instant.replace('Z','+00:00')},state,async()=>{},true),/identical/);
+    const legacyHash=(await import('node:crypto')).createHash('sha256').update(JSON.stringify({message:post.message,scheduledAt:instant})).digest('hex');
+    state.first.fingerprint=legacyHash;
+    await assert.rejects(submitFacebook(api,page,{...post,id:'third',scheduledAt:instant.replace('Z','+00:00')},state,async()=>{},true),/identical/);
+    const image=join(dir,'cover.png');
+    await writeFile(image,'image');
+    const failed={id:'failed',message:'Other post',images:[image],ready:true};
+    await assert.rejects(submitFacebook(async()=>{throw new Error('lost photo');},page,failed,state,async()=>{},false),/lost photo/);
+    assert.equal(state.failed.status,'failed');
+    await assert.rejects(submitFacebook(api,page,failed,state,async()=>{},false),/already/);
+    await assert.rejects(submitFacebook(api,page,{...post,id:'tooSoon',scheduledAt:new Date(Date.now()+11*60000).toISOString()},state,async()=>{},true),/remaining request/);
+    await rm(image);
+    await validateFacebook({version:1,posts:[failed]},dir,false);
+    await assert.rejects(validateFacebook({version:1,posts:[failed]},dir),/ENOENT/);
+  } finally { await rm(dir,{recursive:true,force:true}); }
 });
