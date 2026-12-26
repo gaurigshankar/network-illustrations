@@ -19,14 +19,14 @@ corepack pnpm test
 
 If `pnpm` is installed directly, use `pnpm` in place of `corepack pnpm`. If neither is installed, install pnpm with `npm install -g pnpm` and use Node 22 or newer.
 
-Optional on Debian/Ubuntu: `sudo apt install ffmpeg` (provides ffprobe).
+Install ffmpeg (provides ffprobe) for Instagram media validation. On Debian/Ubuntu use `sudo apt install ffmpeg`. YouTube probing is optional.
 
 ## Google Cloud and OAuth setup
 
 1. Open [Google Cloud Console](https://console.cloud.google.com/) and use the project selector to create or select a project you control.
 2. Under APIs & Services > Library, find [YouTube Data API v3](https://console.cloud.google.com/apis/library/youtube.googleapis.com) and enable it for that project.
 3. Open [Google Auth Platform](https://console.cloud.google.com/auth/overview). Configure Branding with an app name, support email and developer contact. Under Audience choose External for a personal Google account, or Internal if your organization allows it.
-4. For an External app in Testing, add your Google sign-in email as a test user under Audience. Under Data Access configure the scope `https://www.googleapis.com/auth/youtube.upload`. It is the only scope this CLI requests. Testing-mode refresh tokens for this scope normally expire after seven days; repeat authorization when necessary. Follow Google's consent and verification requirements if prompted.
+4. For an External app in Testing, add your Google sign-in email as a test user under Audience. Under Data Access configure `https://www.googleapis.com/auth/youtube.upload` and `https://www.googleapis.com/auth/youtube.readonly`. The read scope verifies the destination before using upload permission. Testing-mode refresh tokens for this scope normally expire after seven days; repeat authorization when necessary. Follow Google's consent and verification requirements if prompted.
 5. Under Clients, create an OAuth client with application type **Desktop app**. Download its JSON.
 6. From this directory, create the private local folder and copy the downloaded file there (substitute the actual download path):
 
@@ -37,7 +37,7 @@ Optional on Debian/Ubuntu: `sudo apt install ffmpeg` (provides ffprobe).
    ```
 
 7. Before consenting, sign in at [YouTube Studio](https://studio.youtube.com/), open the account menu, and check the channel name, icon and handle. If you manage a Brand Account, use Switch account to select the intended channel (Hop by Bit for the supplied pack). In the Google authorization window select the corresponding Google account and YouTube channel/Brand Account if offered. Verify the selection and requested access, then consent. If the channel is ambiguous, cancel and resolve it before uploading. The tool uses a localhost callback and PKCE. If xdg-open fails, paste the printed authorization URL into your browser on the same desktop. Keep the terminal open. No password or secret is entered into the CLI.
-8. Token JSON is saved in .local with mode 0600. Keep that directory private. To renew authorization or switch the OAuth grant, run auth again. The local state is shared across manifests and grants, so use this workspace for a single channel. Upload-only access does not support independently looking up the authenticated channel via channels.list. A future channel lookup feature would need separately approved read access. Start with one video and verify it in Studio before setting the remaining entries ready.
+8. Set `YOUTUBE_CHANNEL_ID` in .env to the channel ID from YouTube Studio or your channel URL (UC followed by 22 characters). Run auth again if you have a legacy upload-only token, to authorize channel verification. Token JSON is saved in .local with mode 0600. Keep that directory private. To renew authorization or switch the OAuth grant, run auth again. The local state is shared across manifests and grants, so use this workspace for a single channel. The CLI verifies both OAuth grants using channels.list and binds the local state directory to the configured channel in .local/youtube-channel.json. Existing completed records remain intact and their video ownership is checked before setup or commenting. Use a different workspace for a different channel. Start with one video and verify it in Studio before setting the remaining entries ready.
 
 Official references: [desktop OAuth](https://developers.google.com/identity/protocols/oauth2/native-app), [OAuth token expiration](https://developers.google.com/identity/protocols/oauth2), [switch channels](https://support.google.com/youtube/answer/3046356), [API setup](https://developers.google.com/youtube/data/getting-started).
 
@@ -74,7 +74,7 @@ The dry run and report use local files only. Real upload displays the selection 
 
 ## Recovery
 
-State is saved atomically in .local/state.json before every upload and immediately after the response. Completed, failed and uncertain entries are excluded from new uploads, and pending ready entries can resume using the same upload command.
+State is saved with file and directory synchronization and atomic replacement in .local/state.json before every upload and immediately after the response. Completed, failed and uncertain entries are excluded from new uploads, and pending ready entries can resume using the same upload command.
 
 During a single operation, the resumable upload protocol probes the same session after network errors and resumes at the confirmed server offset. Temporary transfer errors get limited exponential retries. Session URLs are kept in memory. After a process crash or lost final response there may already be a private video on YouTube even though the local state lacks its ID. Duplicate prevention cannot be guaranteed in that case. Interrupted entries show as uncertain, and will never be automatically retried.
 
@@ -108,7 +108,7 @@ Technical references: [resumable upload protocol](https://developers.google.com/
 
 The Hop by Bit import reads the playlist definitions under video-engine/data/playlists and uses each episode's accompanying cover PNG. Review the editable `playlist.title`, optional `playlist.id`, `playlist.order`, and `thumbnailFile` fields. The order is the source series order; new playlist members are appended in that order. Existing items are left in place. For a general directory, these fields can be added manually.
 
-Create playlists in Studio yourself (the uploader never creates them). For assignment and processing checks, YouTube requires broader OAuth access than youtube.upload. The separate management authorization requests youtube.force-ssl and preserves the upload-only token. It can manage YouTube resources broadly, so authorize it only if you accept that scope; this tool uses it for playlist and processing operations.
+Create playlists in Studio yourself (the uploader never creates them). For assignment and processing checks, YouTube requires broader OAuth access than youtube.upload. The separate management authorization requests youtube.force-ssl and preserves the separate upload and channel-read token. It can manage YouTube resources broadly, so authorize it only if you accept that scope; this tool uses it for playlist and processing operations.
 
 ```bash
 corepack pnpm cli auth-manage
@@ -140,7 +140,7 @@ corepack pnpm cli instagram-validate .local/manifest.json
 corepack pnpm cli instagram-prepare .local/manifest.json --dry-run
 ```
 
-Review the Instagram-specific fields and set instagram.ready true for the intended Reel. The initial manifest holds all entries. Prepare creates an unpublished media container and streams local video bytes to Meta's resumable upload endpoint; the separate publish action explicitly posts the Reel. Each requires an interactive YES. The tool checks container state once per command; wait about a minute between checks during processing.
+Review the Instagram-specific fields and set instagram.ready true for the intended Reel. The initial manifest holds all entries. Prepare creates an unpublished media container and buffers one local video (up to 300 MB) and sends it to Meta's resumable upload endpoint; the separate publish action explicitly posts the Reel. Each requires an interactive YES. The tool checks container state once per command; wait about a minute between checks during processing.
 
 ```bash
 corepack pnpm cli instagram-prepare .local/manifest.json
@@ -149,7 +149,7 @@ corepack pnpm cli instagram-publish .local/manifest.json
 corepack pnpm cli instagram-report .local/manifest.json
 ```
 
-Containers expire in 24 hours. They are not durable private drafts. Review locally before approving. A publish response with a media ID is recorded in .local/instagram-state.json. Uncertain states can be checked by container ID if known; avoid retrying an uncertain publish until reconciled with Instagram. Expired/failed containers require manual state review before re-creating; do not delete successful publication records. The system checks current account publishing quota before each publication. The API accepts immediate publication; a future local scheduler must be running and online at the intended time.
+Containers expire in 24 hours. They are not durable private drafts. Review locally before approving. A publish response with a media ID is recorded in .local/instagram-state.json. Uncertain states can be checked by container ID if known; avoid retrying an uncertain publish until reconciled with Instagram. For an interrupted transfer, run `instagram-check MANIFEST` first, then `instagram-recover MANIFEST` for ready entries with incomplete or failed/expired containers. Recovery requires matching media and account, checks the remote status again, and creates a replacement only when the old container is verified unpublished and there is no ambiguous publish attempt. The old container ID is retained. A FINISHED container can be published normally. Unknown creation or publication results must be reconciled manually in Instagram before proceeding. Do not delete successful publication records. Identical media and metadata under different manifest IDs are rejected within an account. The system checks current account publishing quota before each publication. The API accepts immediate publication; a future local scheduler must be running and online at the intended time.
 
 Official references: [Unified Login setup](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-unified-login/get-started), [authentication](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-unified-login/authentication), [publishing](https://developers.facebook.com/documentation/instagram-platform/content-publishing), [media specifications](https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media).
 
@@ -164,11 +164,11 @@ corepack pnpm cli comments .local/manifest.json --dry-run
 corepack pnpm cli comments .local/manifest.json
 ```
 
-The command uses management authorization, checks the authenticated channel, public visibility and audience setting, and checks published/held comments for an existing channel-authored comment. It asks for explicit confirmation before posting. Comment IDs are saved independently of upload state, and ambiguous responses are marked uncertain. Check Studio before retrying an uncertain result. The official API provides no pinning endpoint; use the comment's returned link or Studio's individual video comments view to manually choose More > Pin. See [commentThreads.insert](https://developers.google.com/youtube/data/reference/rest/v3/commentThreads/insert) and [YouTube pinning instructions](https://support.google.com/youtube/answer/6000964).
+The command uses management authorization, checks the authenticated channel, public visibility and audience setting, and checks published/held comments for the exact intended channel-authored text. Held entries are skipped. An unrelated channel comment or unresolved prior comment record blocks automatic submission. Review the comment in Studio, then update the manifest text to match the intended existing comment or, after confirming no intended comment exists, back up the local state and remove only the conflicting comment field from the affected entry. It asks for explicit confirmation before posting. Comment IDs are saved independently of upload state, and ambiguous responses are marked uncertain. Check Studio before retrying an uncertain result. The official API provides no pinning endpoint; use the comment's returned link or Studio's individual video comments view to manually choose More > Pin. See [commentThreads.insert](https://developers.google.com/youtube/data/reference/rest/v3/commentThreads/insert) and [YouTube pinning instructions](https://support.google.com/youtube/answer/6000964).
 
 ## Facebook Page text and photo publishing
 
-Facebook has a separate editable queue because its posts need not correspond to video episodes. The live queue is .local/facebook-posts.json and the tracked example is facebook.example.json. A post requires a unique stable ID, reviewed text message, optional images array (paths relative to the manifest or absolute), and ready=true. Each image must be JPEG, PNG, BMP, GIF, or TIFF and at most 10 MB; Meta recommends smaller PNG files. Keep photos and text together locally.
+Facebook has a separate editable queue because its posts need not correspond to video episodes. The live queue is .local/facebook-posts.json and the tracked example is facebook.example.json. A post requires a unique stable ID, reviewed text message, optional images array (paths relative to the manifest or absolute), and ready=true. Each image must be JPEG, PNG, BMP, GIF, or TIFF and at most 10 MB, with a combined limit of 50 MB per post (photos are buffered); Meta recommends smaller PNG files. Keep photos and text together locally.
 
 ### Connect the Page
 
@@ -193,7 +193,7 @@ corepack pnpm cli facebook-check .local/facebook-posts.json
 
 The publisher sends each optional local photo as multipart/form-data with published=false, then publishes the text and all photo IDs in a single Page feed post. Text-only posts go directly to the feed endpoint. Dry run and report are offline. Actual publishing requires typing YES after reviewing the Page identity and selected posts.
 
-The independent Facebook state file .local/facebook-state.json records Page ID, content fingerprint, photo IDs, post ID, and status. It skips existing records and stops on errors. A lost response during final publication is uncertain; check the Page and Business Suite before any retry. The state intentionally holds failed/uncertain records for manual reconciliation. Do not remove an uncertain record unless you have established the post was never published or scheduled. Partial unpublished photo uploads may remain temporarily (Meta documents roughly 24 hours). Use the Page's permalink returned by facebook-check to review accepted posts. No Facebook posts have been published during implementation.
+The independent Facebook state file .local/facebook-state.json records Page ID, content fingerprint, photo IDs, post ID, and status. It skips existing records and stops on errors. A lost response during final publication is uncertain; check the Page and Business Suite before any retry. The state intentionally holds failed/uncertain records for manual reconciliation. Do not remove an uncertain record unless you have established the post was never published or scheduled. Partial unpublished photo uploads may remain temporarily (Meta documents roughly 24 hours). To recover a failed staging operation, stop all uploader processes, back up .local/facebook-state.json, check the configured Page and Business Suite for both published and scheduled posts, and inspect the saved photoIds (and any unattached photos from the failed request). Delete unwanted unpublished photos through Meta if available, or allow temporary photos to expire. Once you have verified that the corresponding feed post was never created, remove only that failed entry from the state file, keep its manifest ID, and rerun the reviewed command. For an ambiguous final feed request, first verify the post in Business Suite. If found, retain the record and fill in its verified postId and published or scheduled status; if you cannot determine the outcome, leave it uncertain. Never remove a known accepted post. Equivalent scheduled timestamps are deduplicated. Use the Page's permalink returned by facebook-check to review accepted posts. No Facebook posts have been published during implementation.
 
 ### Schedule on Meta (optional)
 
@@ -204,4 +204,8 @@ corepack pnpm cli facebook-schedule .local/facebook-posts.json --dry-run
 corepack pnpm cli facebook-schedule .local/facebook-posts.json
 ```
 
-The official Page feed supports native scheduling from 10 minutes to 75 days ahead. The tool uploads photos and submits the scheduled Page post to Meta after confirmation. Once accepted, Meta handles publication even with your desktop off. Immediate publish will not select scheduled entries and scheduling will not select immediate entries. A scheduled response is acceptance, so confirm eventual publication with facebook-check or Meta Business Suite. [Page feed scheduling parameters](https://developers.facebook.com/docs/graph-api/reference/page/feed/).
+The official Page feed supports native scheduling from 10 minutes to 75 days ahead. The CLI reserves two additional minutes per remaining photo and feed request, and rechecks the window before each request. The tool uploads photos and submits the scheduled Page post to Meta after confirmation. Once accepted, Meta handles publication even with your desktop off. Immediate publish will not select scheduled entries and scheduling will not select immediate entries. A scheduled response is acceptance, so confirm eventual publication with facebook-check or Meta Business Suite. [Page feed scheduling parameters](https://developers.facebook.com/docs/graph-api/reference/page/feed/).
+
+## Offline checks and recovery
+
+Report and check commands can inspect recorded state even when original media has been archived. Comments and playlist-only setup do not require source video bytes. Unsupported dry-run flag combinations and unknown commands exit with an error. A dry run never posts or changes state. CI runs a frozen dependency install, build and tests on Node 22.

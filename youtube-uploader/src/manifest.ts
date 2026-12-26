@@ -72,7 +72,7 @@ export async function scan(directory: string, pack = false): Promise<Manifest> {
   return { version: 1, entries };
 }
 
-export async function validate(input: unknown, probe = false) {
+export async function validate(input: unknown, probe = false, media: 'all' | 'thumbnail' | 'none' = 'all') {
   const errors: string[] = [], warnings: string[] = [], info: string[] = [];
   const manifest = input as Manifest;
   if (!manifest || manifest.version !== 1 || !Array.isArray(manifest.entries) || !manifest.entries.length)
@@ -104,13 +104,16 @@ export async function validate(input: unknown, probe = false) {
     if (e.thumbnailFile !== undefined) {
       try {
         if (typeof e.thumbnailFile !== 'string' || !['.png','.jpg','.jpeg'].includes(extname(e.thumbnailFile).toLowerCase())) throw new Error();
-        const image = await stat(e.thumbnailFile);
-        if (!image.isFile() || image.size < 4 || image.size > 50 * 1024 ** 2) throw new Error();
+        if (media !== 'none') {
+          const image = await stat(e.thumbnailFile);
+          if (!image.isFile() || image.size < 4 || image.size > 50 * 1024 ** 2) throw new Error();
+        }
       } catch { fail('Thumbnail must be a local PNG/JPEG between 4 bytes and 50 MiB'); }
     }
     if (e.privacyStatus !== 'private') fail('Privacy must be private');
     try {
       if (typeof e.file !== 'string' || !extensions.has(extname(e.file).toLowerCase())) throw new Error();
+      if (media !== 'all') continue;
       const canonical = await realpath(e.file);
       if (paths.has(canonical)) fail('Duplicate local video path');
       paths.add(canonical);
