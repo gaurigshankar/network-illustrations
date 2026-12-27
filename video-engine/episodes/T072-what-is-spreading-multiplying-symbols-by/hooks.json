@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T072",
+  "inputs_hash": "sha256:69dbf271cead99846dd3588a72a18af8da9b227ced01f68cd804b5d573f36f94",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In WCDMA, one data symbol leaves the spreader as several chips. Is that channel coding?",
+      "framework": "Common confusion as a question",
+      "payoff_beat": "The last beat answers no: coding makes more bits, spreading turns symbols into chips.",
+      "supporting_claim_ids": [
+        "c01",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "One symbol goes in. Four chips come out. What happened in between?",
+      "framework": "Visible consequence",
+      "payoff_beat": "The symbol was multiplied by a faster code at spreading factor four.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Interview question: does WCDMA spreading work on bits or on modulation symbols?",
+      "framework": "Interview question",
+      "payoff_beat": "On downlink data channels, the modulation mapper comes before channelisation, so it works on symbols.",
+      "supporting_claim_ids": [
+        "c04",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Why does a WCDMA signal get wider after channelisation?",
+      "framework": "Why question",
+      "payoff_beat": "Each data symbol becomes a number of chips, which increases the bandwidth.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Channel coding and spreading both output more than they take in. So what separates them?",
+      "framework": "Compare and contrast",
+      "payoff_beat": "Coding turns bits into more bits; spreading turns symbols into chips.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The chosen hook shows the visible effect, one symbol becoming several chips, and asks the question learners often get wrong. The story contrasts coding on bits with spreading on symbols, shows the multiplication, gives one small number example, and then answers the hook. Scrambling is left to the description to keep to one idea."
+}

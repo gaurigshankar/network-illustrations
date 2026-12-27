@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "topic_id": "T071",
+  "inputs_hash": "sha256:286b9f3502c04fea527847a8dfd81294969b9990b28c919aa4921eb194c16d8e",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "10/10"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The 5 MHz bandwidth is specific to particular radio interfaces. CDMA2000 and other UTRA operating modes use different bandwidths. The narration never explicitly identifies WCDMA.",
+          "fix": "In WCDMA, codes play that role. Each data symbol becomes several chips, spreading the signal over about five megahertz.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "Orthogonality applies to appropriately allocated channelisation codes under a common scrambling code. Channels using different scrambling codes can interfere even without multipath. The unrestricted wording also appears in the Instagram caption.",
+          "fix": "Downlink channels using orthogonal channelisation codes and a common scrambling code separate ideally. Radio echoes can spoil that separation. Apply the same qualification to the published text.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The cited soft-capacity description supports the general interference principle. However, the narration combined with the bad-status markers implies that an admitted call necessarily degrades existing calls. Power control can compensate for increased interference and maintain the required signal-to-interference ratio.",
+          "fix": "Each additional call can increase interference, making it harder to maintain call quality. Show increased interference at the existing phones rather than marking their calls as failed. Apply the conditional wording to the Instagram caption.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Both the YouTube description and pinned comment omit the uplink qualification. In this downlink-focused explainer, readers could infer that each phone receives a distinct UE-specific scrambling code on the downlink. Downlink scrambling codes primarily distinguish cells, while channelisation codes separate channels transmitted by the cell.",
+          "fix": "On the FDD uplink, UE-specific scrambling codes distinguish phones. On the downlink, scrambling codes distinguish cells and channelisation codes separate their channels.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Supporting claim c01 generalises across UTRA. Later releases include TDD options with different bandwidths. The narration itself correctly describes classic WCDMA.",
+          "fix": "UMTS FDD uses direct-sequence CDMA, spreading information over approximately 5 MHz.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Sharing a scrambling code alone is insufficient. OVSF codes must also be allocated according to the code-tree restrictions to preserve orthogonality.",
+          "fix": "Properly allocated downlink channelisation codes sharing a scrambling code are orthogonal at transmission.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The cited soft-capacity principle is valid in practical CDMA networks. However, perfectly orthogonal same-cell downlink channels contribute zero mutual interference. The unconditional wording obscures this limiting case. The Instagram caption repeats the assertion.",
+          "fix": "Each new call adds radio load and can increase interference for other ongoing calls, affecting quality.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The 'Your partner' label is much smaller than the other labels and hard to read on a phone. It also sits tight against the right edge of the room box.",
+          "fix": "Shorten it to 'Partner' and use the same size as 'You'.",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The icon labelled 'Building' looks like a server or network box, with status lights and slots. The echo appears to be relayed by equipment rather than reflected off a wall.",
+          "fix": "Use a building silhouette with windows.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The narration says codes play the role of languages, but no code appears in the picture. There are only a 'Symbol' bar and a row of 'Chips' blocks, so a cold viewer cannot see what the code does or how it links to the room. The spread over about 5 MHz appears only as a line of text.",
+          "fix": "Show a labelled code pattern combining with the symbol to produce the chips. Then show a narrow band widening to a band marked about 5 MHz.",
+          "status": "open"
+        },
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The narration asks the viewer to picture a crowded room of people talking, but the pairs are drawn as phones with signal bars. This blurs the analogy with the real network.",
+          "fix": "Draw the pairs as people with speech bubbles, keeping the language tags.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The three coloured lamps in a box look like a traffic light or indicator panel and drop the tower-and-phones picture from the opening. On the lamps themselves, the change to Call A and Call B is shown by colour alone; only the text below explains it.",
+          "fix": "Reuse the b01 scene with Node B and three phones. When the new call joins, add noise marks or reduced signal bars on Call A and Call B, so the ending answers the opening question visually.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "topic_id": "T066",
+  "inputs_hash": "sha256:80526ff9b8df91f6f33c5c2421de3411d28e73aaffb859d1a4f49162b338d368",
+  "learning_outcome": "Tell a radio bearer, a RAB and a PDP context apart by how far each one reaches in classic 3G, and explain why a PDP context can stay active after its RAB is released.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone's RAB is released. How can its PDP context stay active?",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In classic 3G, the service radio layer 2 provides is called a radio bearer.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The RAB runs from the phone to the core network's edge. It combines a radio bearer service and an Iu bearer service.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "The PDP context reaches further, connecting the phone to the GGSN. Packets are transferred over it.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So the core can preserve the PDP context when the RAB is released. The RAB can be re-established later.",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

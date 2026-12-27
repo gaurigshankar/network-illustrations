@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T073",
+  "inputs_hash": "sha256:cfdd3df3cf50d1d84667d354f250db29154ae0884528de5b271364564b4fac20",
+  "titles": [
+    "3G Chip Rate Explained: What 3.84 Mcps Means",
+    "Chip Rate vs Symbol Rate in WCDMA",
+    "WCDMA Spreading Factor and the 3.84 Mcps Chip Rate"
+  ],
+  "descriptions": {
+    "youtube": "What does 3.84 Mcps mean in 3G WCDMA? It is a chip rate, not a data rate. Spreading turns each data symbol into several chips, and the chip rate divided by the spreading factor gives the symbol rate.\n\nWorked examples:\n3.84 Mcps / 256 = 15,000 symbols per second\n3.84 Mcps / 4 = 960,000 symbols per second\n\nSimplified or left out: this covers WCDMA FDD as described in Release 99. The examples are symbol rates for one spreading code, not user throughput. Channel coding, bits per symbol, scrambling and multiple codes are not covered. In FDD the spreading factor runs from 4 to 256 on the uplink and 4 to 512 on the downlink. The 5 MHz figure is approximate; nominal carrier spacing is 5 MHz and can be adjusted for a deployment.\n\nSources (3GPP Release 99):\nTS 25.213, Spreading and modulation (FDD), clauses 4.1 and 4.4.1\nTS 25.201, Physical layer general description, clauses 4.2 and 4.2.1\nTS 25.104, BS radio transmission and reception (FDD), clause 5.4.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "3.84 Mcps is a chip rate, not a data rate. In classic 3G WCDMA, each data symbol is spread into several chips. Divide the chip rate by the spreading factor to get the symbol rate: 15,000 symbols per second at 256, or 960,000 at 4. Based on 3GPP Release 99, FDD. Narration is synthetic."
+  },
+  "hashtags": [
+    "#WCDMA",
+    "#3G",
+    "#UMTS",
+    "#Telecom",
+    "#RAN",
+    "#SpreadingFactor",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Quick formula: symbol rate = 3.84 Mcps / spreading factor. SF 256 gives 15,000 symbols per second and SF 4 gives 960,000. These are symbol rates for one code, not user throughput. Scope: WCDMA FDD, 3GPP Release 99.",
+  "engagement_question": "What symbol rate do you get at a spreading factor of 128?",
+  "references": [
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 4.4.1, PDF page 19: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "Rohde & Schwarz application note 1GP39 (WCDMA signal generator solutions), PDF page 11: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1gp39/1GP39_1E.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 4.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "Rohde & Schwarz application note 1GP39, PDF page 4: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1gp39/1GP39_1E.pdf",
+    "3GPP TS 25.201: Physical layer, general description, clause 4.2, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "Rohde & Schwarz application note 1GP39, PDF page 11: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1gp39/1GP39_1E.pdf",
+    "3GPP TS 25.201: Physical layer, general description, clause 4.2.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "TELCOM 2720 slides 12: UMTS, PDF page 7: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T073-chip-rate-3-84-mcps-what/20261227T041600Z-b8b564/cover.png"
+}

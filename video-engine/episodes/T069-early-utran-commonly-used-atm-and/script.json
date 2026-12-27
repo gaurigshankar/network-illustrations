@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "topic_id": "T069",
+  "inputs_hash": "sha256:b83ec8ca4df4035a20e2d3eb120a92c4aabed7950c4574dd6ac3359c5f115df8",
+  "learning_outcome": "The viewer can explain that Release 99 UTRAN specified ATM transport, with AAL2 for dedicated-channel data on Iub and Iur, and that Release 5 introduced IP transport as an option rather than a mandatory switch.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Early 3G radio specs called for ATM transport. How did IP become an alternative?",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "ATM",
+          "say": "A T M"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, dedicated-channel data between base station and RNC rode on ATM, using the AAL2 layer.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "ATM",
+          "say": "A T M"
+        },
+        {
+          "term": "AAL2",
+          "say": "A A L two"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "AAL2 carries short, delay-sensitive packets efficiently. Several user streams can share one ATM connection.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "AAL2",
+          "say": "A A L two"
+        },
+        {
+          "term": "ATM",
+          "say": "A T M"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "curiosity",
+      "narration": "But some operators required an IP alternative. Internet and LAN popularity also put price pressure on IP equipment.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Release 5 added IP transport as an option. The study expected some operators to use ATM, some IP, and some both.",
+      "claim_ids": [
+        "c04",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "ATM",
+          "say": "A T M"
+        }
+      ]
+    }
+  ]
+}

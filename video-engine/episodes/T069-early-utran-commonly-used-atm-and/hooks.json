@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T069",
+  "inputs_hash": "sha256:5df284683954a9b0eb65113c55304f20f6a693c28baf7674a7ca62ba70b8e132",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Early 3G radio specs called for ATM transport. How did IP become an alternative?",
+      "framework": "Situation then question",
+      "payoff_beat": "The last beats answer it: some operators required an alternative, and Release 5 added IP transport as an option.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Some 3G operators required an alternative to ATM. What did Release 5 give them?",
+      "framework": "Need then answer",
+      "payoff_beat": "Release 5 introduced IP transport as an option in UTRAN.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What carried your data between a Release 99 base station and its RNC?",
+      "framework": "Direct question",
+      "payoff_beat": "Dedicated-channel data used ATM with AAL2; IP transport came later as an option.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: did Release 5 replace ATM with IP in UTRAN?",
+      "framework": "Interview challenge",
+      "payoff_beat": "IP transport was introduced as an option, and the study expected some operators to use ATM, some IP, and some both.",
+      "supporting_claim_ids": [
+        "c04",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "ATM or IP in the 3G radio network? The study expected operators to differ.",
+      "framework": "Either-or",
+      "payoff_beat": "The study expected ATM, IP, or both, depending on the operator.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook sets out the specified starting point and asks how IP became an alternative to ATM transport, which the final beats answer. It avoids suggesting IP was absent before Release 5, because Release 99 already specified IP over ATM on Iu-PS. The story moves from Release 99 ATM, to what AAL2 does well, to the pressure for IP, to the Release 5 option. It does not claim that AAL2 efficiency was the reason 3GPP chose ATM, because no supplied source says so. It gives no deployment dates, and the operator mix is worded as an expectation."
+}

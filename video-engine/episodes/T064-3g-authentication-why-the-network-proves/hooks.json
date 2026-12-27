@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T064",
+  "inputs_hash": "sha256:f2044069a5cd808005b354a01f71851276b563b59c797516c1ce76d790ba8145",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone proves itself to the network. Does the network prove itself back?",
+      "framework": "real question",
+      "payoff_beat": "With a USIM in 3G, both sides show they know the secret key.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In 3G, your USIM can reject the network. How does it decide?",
+      "framework": "visible consequence",
+      "payoff_beat": "It computes its own code and compares it with the one in AUTN.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What weakness in GSM authentication did 3G set out to correct?",
+      "framework": "problem and fix",
+      "payoff_beat": "GSM authentication was not mutual; UMTS AKA is.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: in 3G, who checks whom during authentication?",
+      "framework": "interview question",
+      "payoff_beat": "Both sides show knowledge of the same secret key.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A false base station calls. How can a 3G USIM tell something is wrong?",
+      "framework": "threat scenario",
+      "payoff_beat": "If its own code differs from the one in AUTN, it rejects the authentication.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook asks one plain question that the last beat answers directly. The story moves from the GSM gap, to the shared key and token, to the USIM's check, then to the result. The closing line limits the claim to USIM users, because GSM subscribers still use GSM AKA. The false base station hook scores lower on credibility because it could suggest that 3G stops every such attack."
+}

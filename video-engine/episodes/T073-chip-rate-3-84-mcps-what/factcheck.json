@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "topic_id": "T073",
+  "content_hash": "sha256:8be7349537db3881f32bbe9244184116ba40688664db94f27270885bad55d900",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [
+    {
+      "where": "b01",
+      "severity": "minor",
+      "quote": "Classic 3G sends 3.84 million chips per second.",
+      "problem": "3G encompasses multiple radio access technologies. CDMA2000 uses a different chip rate. The on-screen WCDMA label provides context, but the narration is overly broad.",
+      "correction": "WCDMA sends 3.84 million chips per second.",
+      "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/r-rec-m.1457-1-200108-s%21%21pdf-e.pdf",
+      "locator": "ITU-R M.1457-1, §5.2.1.6, chip rate parameter for CDMA Multi-Carrier",
+      "source_quote": "N × 1.2288 Mchip/s",
+      "quote_verified": true
+    },
+    {
+      "where": "b03",
+      "severity": "minor",
+      "quote": "Chip rate divided by that gives the symbol rate.",
+      "problem": "The formula applies to an individual spreading code. Multiple physical channels can be transmitted simultaneously. The YouTube description correctly includes this qualification, but the video itself omits it.",
+      "correction": "Chip rate divided by SF gives the symbol rate per spreading code.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+      "locator": "TS 25.213 V3.9.0, §5.1, Figure 9, printed page 19",
+      "source_quote": "All downlink physical channels are then combined using complex addition.",
+      "quote_verified": true
+    }
+  ],
+  "history": [],
+  "no_independent_cross_check": [
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'Chips aren't data' acceptable shorthand for saying that the chip rate is not the user data rate?",
+    "Are 15,000 and 960,000 symbols per second correct for one code at SF 256 and SF 4? They are calculated from the cited chip rate and spreading factors, not quoted from the specifications.",
+    "Is it clear enough that the examples are symbol rates and not user throughput, given that bits per symbol and channel coding are not narrated?",
+    "Is 'widens the signal to about 5 megahertz' a fair spoken form of 'information spread over approximately 5 MHz bandwidth'?"
+  ]
+}

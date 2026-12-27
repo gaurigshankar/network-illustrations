@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "topic_id": "T067",
+  "content_hash": "sha256:114e208c410a02188c3a4ff4cc905e4ed4302d70dab5ef6db1f1016798b9287a",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [
+    {
+      "where": "b04",
+      "severity": "minor",
+      "quote": "Transcodes",
+      "problem": "The diagram implies that the transcoder always performs speech conversion. Tandem Free Operation can bypass transcoding, and later releases support Transcoder Free Operation. The cited AMR excerpt explicitly describes normal operation.",
+      "correction": "Qualify the narration as an example of conventional Release 99 operation. Label the receiving actor 'Core transcoder' and its state 'Transcodes when required'.",
+      "source_url": "https://www.etsi.org/deliver/etsi_tr/123900_123999/123977/12.00.00_60/tr_123977v120000p.pdf#page=10",
+      "locator": "3GPP TR 23.977 V12.0.0, clause 4.2, page 9",
+      "source_quote": "TFO provides the possibility to bypass and omit the encoding functions",
+      "quote_verified": true
+    }
+  ],
+  "history": [],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it accurate to say that AMR speech stays coded across Iu to a transcoder, and that the RNC does not transcode on this path, for normal Release 99 operation?",
+    "Is 'to the core's edge' a fair spoken form of the core network Iu edge node where the radio access bearer ends?",
+    "Is it clear enough that AAL2 over ATM describes the Release 99 Iu-CS user plane, not every later deployment?"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T071",
+  "inputs_hash": "sha256:39a1ece7c0da1f0e44e1b97c9e6425362f6410e969558ede437dc511ce4939e9",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "How can many calls share one 3G radio channel, and what does each new call cost?",
+      "framework": "Two-part question",
+      "payoff_beat": "Codes allow the sharing; the cost is added interference for other ongoing calls.",
+      "supporting_claim_ids": [
+        "c01",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In a CDMA network, one new call can affect the quality of the other ongoing calls. Why?",
+      "framework": "Visible consequence",
+      "payoff_beat": "Each new call raises the interference level the others see.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "CDMA is often compared to a room full of languages. Where does that comparison break?",
+      "framework": "Test the analogy",
+      "payoff_beat": "One cell's downlink codes are normally orthogonal, and radio echoes make that imperfect.",
+      "supporting_claim_ids": [
+        "c03",
+        "c05",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Why would a radio system deliberately make its signal wider?",
+      "framework": "Counterintuitive question",
+      "payoff_beat": "Spreading turns each data symbol into a number of chips, which is how codes are applied.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: what does soft capacity mean in a CDMA network?",
+      "framework": "Interview prompt",
+      "payoff_beat": "Each new call raises interference for other ongoing calls and can affect their quality.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The hook asks how sharing works and what it costs; the last beat answers with interference. The room analogy carries one idea, codes as languages, and beat four says plainly where it fails. Beat two is pure analogy and states no telecom fact, so it cites no claims. Scrambling codes and power control are left out of the narration to keep one idea, and are covered in the description."
+}

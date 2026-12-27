@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "topic_id": "T073",
+  "inputs_hash": "sha256:cfdd3df3cf50d1d84667d354f250db29154ae0884528de5b271364564b4fac20",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "3G encompasses multiple radio access technologies. CDMA2000 uses a different chip rate. The on-screen WCDMA label provides context, but the narration is overly broad.",
+          "fix": "WCDMA sends 3.84 million chips per second.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The formula applies to an individual spreading code. Multiple physical channels can be transmitted simultaneously. The YouTube description correctly includes this qualification, but the video itself omits it.",
+          "fix": "Chip rate divided by SF gives the symbol rate per spreading code.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "\"Data rate?\" is drawn as a second arrow from Node B to Phone, styled like the chip stream. It reads as another transmission or message being sent, when it is only the viewer's question.",
+          "fix": "Show \"Data rate?\" as a question callout below the chip arrow, with no arrow, keeping \"not the same number\" under it.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "b03 and b04 use the same three stacked text cards, so the two beats look nearly identical. The large gap between 15,000 and 960,000 symbols per second is carried by small card text only.",
+          "fix": "In b04, draw a picture of the two cases, such as two equal-length chip strips split into long (SF 256) and short (SF 4) symbols, or two proportional bars, with the symbol rates in large type.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

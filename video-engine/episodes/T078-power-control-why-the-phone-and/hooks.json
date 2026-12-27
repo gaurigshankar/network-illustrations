@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T078",
+  "inputs_hash": "sha256:d6c1e413d7ef0d5c563850a14914845d4b4d19b580e363fda72d7ccec8b175e1",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In classic 3G FDD, why can a phone's power change 1500 times a second?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers it: 1500 chances a second to limit interference and keep quality.",
+      "supporting_claim_ids": [
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In classic 3G, a zero or a one can move your phone's power. Who sends it?",
+      "framework": "Hidden mechanism",
+      "payoff_beat": "The Node B sends it after comparing the estimated ratio with the target.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "How does a 3G Node B tell a phone it is transmitting too strongly?",
+      "framework": "Practical question",
+      "payoff_beat": "Above target, it sends a zero, which means step down with algorithm 1 outside soft handover.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "One 3G FDD radio frame lasts ten milliseconds. Why does it hold fifteen power-control periods?",
+      "framework": "Surprising number",
+      "payoff_beat": "Fifteen slots per frame gives 1500 chances a second to correct power.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: in 3G uplink power control, what does the Node B do, and what does the RNC do?",
+      "framework": "Interview prompt",
+      "payoff_beat": "The serving RNC sets the target and the Node B runs the fast inner loop.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one uplink loop: the goal, the comparison, the command, the rate, then the reason. The hook limits it to FDD, because the TDD mode of UMTS controls uplink power differently. The downlink direction and step sizes are left to the description so the narration keeps to one idea. The command meaning is limited to algorithm 1 outside soft handover, as sourced."
+}

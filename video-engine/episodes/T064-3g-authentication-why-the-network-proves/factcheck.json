@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "topic_id": "T064",
+  "content_hash": "sha256:93b31e3ea2b2c97d3dca4da0f1ba2d040c0c1e370cfe5067af51bc31e8925f19",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "b05",
+      "severity": "minor",
+      "quote": "USIM answers with RES",
+      "problem": "The subsequent success mark could imply that transmitting RES completes subscriber authentication. Successful authentication requires the serving network to verify RES against XRES. The YouTube description already explains this correctly.",
+      "correction": "Show the serving network checking RES = XRES before displaying the success mark.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+      "locator": "Clause 6.3.3, PDF page 24",
+      "source_quote": "If XRES equals RES then the authentication of the user has passed.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Network shows it knows K",
+          "problem": "The diagram attributes knowledge of K to the MSC-shaped serving network node. The serving network receives authentication vectors from the home network's AuC. Only the USIM and AuC possess K.",
+          "correction": "Network presents AuC-generated AUTN. Label the middle node 'Serving network'.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+          "locator": "Clause 6.3.1, printed page 17, and Figure 5",
+          "source_quote": "secret key K which is shared between and available only to the USIM and the AuC in the user's HE.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 33.102 quote says K is available only to the USIM and the AuC, so the serving network node must not be labelled as knowing K. This is a picture label for the storyboard step to fix: label the middle node 'Serving network' and have it present the AUTN token rather than 'know K'. The narration stays as is, because c01 supports the user and the network showing knowledge of the key, and beat 3 places the key with the USIM and home network."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "In 3G, authentication runs both ways.",
+          "problem": "This opening generalises mutual authentication to all 3G authentication. The description correctly explains the GSM subscriber exception later.",
+          "correction": "UMTS AKA provides mutual authentication in 3G.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/18.00.00_60/ts_123060v180000p.pdf",
+          "locator": "Clause 6.8.1, printed page 105",
+          "source_quote": "\"UMTS authentication\" implies mutual authentication",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "c07 shows that GSM subscribers on a 3G network use GSM AKA, so 'In 3G, authentication runs both ways' is too broad. The description now opens by limiting mutual authentication to UMTS AKA with a USIM, which c01 supports. No new claim is needed."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'home network' an acceptable spoken stand-in for the AuC in the home environment, given that the VLR/SGSN is what sends AUTN to the user?",
+    "The narration skips the SQN range check and covers it only in the description. Is 'If AUTN is accepted, it responds' accurate enough without it?",
+    "Does placing the lack of mutual authentication next to false base station attacks imply a cause that needs its own source?",
+    "Is 'A GSM SIM still uses GSM authentication' clear and correct for a GSM subscriber on UTRAN, per TS 33.102 clause 6.8.2.1?",
+    "Does the takeaway need to say that a USIM user on a GSM radio network may be handled differently, since the video covers only 3G access?"
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "topic_id": "T064",
+  "inputs_hash": "sha256:ed9dfded3e7a08ee03f39c07204db621af8cbcab36e5e1fac636269b7aaf2958",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "UMTS AKA achieves mutual authentication: the user and the network each show knowledge of a secret key K, shared only between the USIM and the AuC in the home environment.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 33.102: 3G security; Security architecture",
+        "publication": "ETSI TS 133 102",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+        "locator": "clause 6.3.1, PDF page 18",
+        "excerpt": "the mechanism described here achieves mutual authentication by the user and the network showing knowledge of a secret key k which is shared between and available only to the usim and the auc in the user's he.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:fe044bd6cda9545878ddaf892b98436bb65ea24aa7048da50c8c123319808a10"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 4186: EAP-SIM",
+          "publication": "IETF RFC 4186",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc4186.txt",
+          "locator": "Section 1, PDF page 5",
+          "excerpt": "the 3rd generation aka mechanism includes mutual authentication, replay protection, and derivation of longer session keys.",
+          "version": "RFC 4186",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "UMTS Security slide, PDF page 28",
+          "excerpt": "umts enhancements/new features • mutual authentication to protect against false base stations",
+          "tier": 2,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "GSM authentication lacks mutual authentication.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 4186: Extensible Authentication Protocol Method for GSM Subscriber Identity Modules (EAP-SIM)",
+        "publication": "IETF RFC 4186 (Informational)",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc4186.txt",
+        "locator": "Section 1, PDF page 4",
+        "excerpt": "the lack of mutual authentication is a weakness in gsm authentication.",
+        "version": "RFC 4186",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:f6eb86de6d7f85a992e3f13f89df5a270c52442b6a980407e0dcd044ff543be1"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 43.020: Security related network functions",
+          "publication": "ETSI TS 143 020",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/143000_143099/143020/04.00.00_60/ts_143020v040000p.pdf",
+          "locator": "clause 3.2, PDF page 19",
+          "excerpt": "the ms transmits the signature sres to the fixed subsystem. - the fixed subsystem tests sres for validity.",
+          "version": "V4.0.0",
+          "release": "Rel-4",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Retrofitting mutual authentication to GSM using RAND hijacking (Khan and Mitchell)",
+          "publication": "arXiv 1607.00729",
+          "type": "paper",
+          "url": "https://ar5iv.arxiv.org/html/1607.00729",
+          "locator": "section 2.3",
+          "excerpt": "the gsm aka protocol clearly only provides one-way authentication.",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "3GPP lists active attacks using a 'false BTS' as a weakness of GSM and other 2G systems that 3G security is to correct.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 33.120: 3G security; Security principles and objectives",
+        "publication": "ETSI TS 133 120",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133120/03.00.00_60/ts_133120v030000p.pdf",
+        "locator": "clause 4.2, PDF page 7",
+        "excerpt": "the following weaknesses in the security of gsm (and other second generation systems) will be corrected in 3g security: 1) active attacks using a \"false bts\" are possible;",
+        "version": "V3.0.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:201aaf56282df687bd976b33bfbb3c9b72412c2e0faebaf1f811633b0e3fb8e7"
+      },
+      "cross_checks": [
+        {
+          "title": "Retrofitting mutual authentication to GSM using RAND hijacking (Khan and Mitchell)",
+          "publication": "arXiv 1607.00729",
+          "type": "paper",
+          "url": "https://ar5iv.arxiv.org/html/1607.00729",
+          "locator": "section 2.3",
+          "excerpt": "this permits a 'false' base station to impersonate a genuine network and interact with a ue.",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In UMTS AKA the USIM computes its own code, XMAC, and compares it with the MAC inside the network's AUTN token; if they differ, it rejects the authentication.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 33.102: 3G security; Security architecture",
+        "publication": "ETSI TS 133 102",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+        "locator": "clause 6.3.3, PDF page 23",
+        "excerpt": "next the usim computes xmac = f1k (sqn || rand || amf) and compares this with mac which is included in autn. if they are different, the user sends user authentication reject back to the vlr/sgsn",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:fe044bd6cda9545878ddaf892b98436bb65ea24aa7048da50c8c123319808a10"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 4187: EAP-AKA",
+          "publication": "IETF RFC 4187",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc4187.txt",
+          "locator": "Section 1, PDF page 5",
+          "excerpt": "the identity module verifies the autn, again based on the secret key and the sequence number.",
+          "version": "RFC 4187",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The USIM also checks that the network's sequence number (SQN) is in the correct range; if not, it reports a synchronisation failure and abandons the procedure.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 33.102: 3G security; Security architecture",
+        "publication": "ETSI TS 133 102",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+        "locator": "clause 6.3.3, PDF page 23",
+        "excerpt": "if the usim considers the sequence number to be not in the correct range, it sends synchronisation failure back to the vlr/sgsn including an appropriate parameter, and abandons the procedure.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:fe044bd6cda9545878ddaf892b98436bb65ea24aa7048da50c8c123319808a10"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 4187: EAP-AKA",
+          "publication": "IETF RFC 4187",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc4187.txt",
+          "locator": "Section 1, PDF page 5",
+          "excerpt": "when verifying autn, the identity module may detect that the sequence number the network uses is not within the correct range.",
+          "version": "RFC 4187",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Only if AUTN is accepted does the USIM send back a response, RES; the VLR/SGSN then compares RES with the expected value XRES.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 33.102: 3G security; Security architecture",
+        "publication": "ETSI TS 133 102",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+        "locator": "clause 6.3.1, PDF page 19",
+        "excerpt": "the usim checks whether autn can be accepted and, if so, produces a response res which is sent back to the vlr/sgsn. the usim also computes ck and ik. the vlr/sgsn compares the received res with xres.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:fe044bd6cda9545878ddaf892b98436bb65ea24aa7048da50c8c123319808a10"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 4187: EAP-AKA",
+          "publication": "IETF RFC 4187",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc4187.txt",
+          "locator": "Section 1, PDF page 5",
+          "excerpt": "if this process is successful (the autn is valid and the sequence number used to generate autn is within the correct range), the identity module produces an authentication result res",
+          "version": "RFC 4187",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "A 3G network does not by itself give mutual authentication: for GSM subscribers (a SIM rather than a USIM), GSM AKA is always used.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 33.102: 3G security; Security architecture",
+        "publication": "ETSI TS 133 102",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+        "locator": "clause 6.8.2.1, PDF page 44",
+        "excerpt": "for gsm subscribers, gsm aka shall always be used. the execution of the gsm aka results in the establishment of a gsm security context between the user and the serving network domain",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:fe044bd6cda9545878ddaf892b98436bb65ea24aa7048da50c8c123319808a10"
+      },
+      "cross_checks": [
+        {
+          "title": "3G TR 33.900: A Guide to 3rd Generation Security (same organisation, not independent)",
+          "publication": "3GPP TR 33.900",
+          "type": "3gpp",
+          "url": "https://3gpp.org/FTP/tsg_sa/WG3_Security/_Specs/33900-120.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "therefore a gsm smart card will not be protected against the false base station attack when in a 3gpp network.",
+          "version": "V1.2.0 (2000-01)",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'On a 3G network the phone always authenticates the network.' False: a SIM user gets GSM AKA even on UTRAN (TS 33.102 clause 6.8.2). Say 'with a USIM and 3G AKA'.",
+    "'3G ended all fake base station attacks.' Overclaim. TR 33.900 V1.2.0 clause 8.1.3 says the 3G security architecture does not counteract the denial of service from camping on a false base station. Clause 8.1.4 says it does not prevent a false BS/MS relaying messages.",
+    "'The network proves itself with a certificate.' UMTS AKA uses a shared secret key K held by the USIM and AuC, plus a sequence number.",
+    "'The VLR/SGSN holds the secret key K.' TS 33.102 says K is available only to the USIM and the AuC. The VLR/SGSN receives authentication vectors.",
+    "'The base station does the authentication.' The exchange in TS 33.102 is between the VLR/SGSN and the USIM. The Node B does not check RES.",
+    "'GSM has no authentication at all.' GSM does authenticate the subscriber (RAND to SRES); what it lacks is authentication of the network."
+  ],
+  "surprising_facts": [
+    "The USIM checks the network before it answers the challenge (TS 33.102 clause 6.3).",
+    "TS 33.102 says the 3G method keeps a challenge/response identical to GSM's and adds a sequence-number-based one-pass step for network authentication (clause 6.3.1, PDF page 18).",
+    "A genuine-looking token can still be refused if its sequence number is out of range, which triggers resynchronisation.",
+    "The protection depends on the card: a GSM SIM in a 3G network does not get the false base station protection."
+  ],
+  "visual_opportunities": [
+    "Split screen: 2G shows one arrow of proof (phone to network: SRES). 3G shows two (network to phone: AUTN; phone to network: RES).",
+    "Three-step sequence: VLR/SGSN sends RAND + AUTN; USIM checks MAC and SQN (tick); USIM returns RES and the network compares it with XRES (tick).",
+    "A fake base station sends a challenge: in 2G the phone simply answers; in 3G the MAC check fails and the USIM rejects.",
+    "Key K drawn in exactly two places, the USIM and the AuC, never travelling over the air.",
+    "A sequence-number counter in the USIM refusing an out-of-range (old) token.",
+    "End card caveat: 'Needs a USIM and 3G AKA'."
+  ]
+}

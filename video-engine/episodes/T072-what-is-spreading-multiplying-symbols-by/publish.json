@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T072",
+  "inputs_hash": "sha256:46605a4fbf1a3f48777f515f195fa702090342db950fb9fb3d35ee1f41324188",
+  "titles": [
+    "What Is Spreading in WCDMA? Symbols to Chips",
+    "WCDMA Spreading vs Channel Coding Explained",
+    "Spreading Factor and OVSF Codes in WCDMA"
+  ],
+  "descriptions": {
+    "youtube": "In WCDMA (UTRA FDD), channelisation multiplies data symbols by an OVSF code. Each symbol becomes a number of chips, and the signal bandwidth increases. Channel coding is a separate process that turns information bits into more coded bits.\n\nSimplified or left out:\n- Spreading has a second step, scrambling, applied to the already spread signal. It is not covered in the narration.\n- The symbols on the I and Q branches are independently multiplied with an OVSF code. The video shows this as one multiplication.\n- The mapper-then-channelisation order is described for the downlink. That description excludes the Synchronisation Channel (SCH).\n- The coding example uses the rate 1/3 turbo coding formula, 3K + 12, with K = 100.\n- Spreading factor 4 is one example. In Rel-99, the range is 4 to 256 on the uplink and 4 to 512 on the downlink, with a chip rate of 3.84 Mcps.\n\nSources:\n- 3GPP TS 25.213, Spreading and modulation (FDD), Rel-99 clause 4.1 and Rel-17 clause 5.1\n- 3GPP TS 25.212, Multiplexing and channel coding (FDD), Rel-99 clause 4.2.3\n- 3GPP TS 25.201, Physical layer - General description, Rel-99 clause 4.2.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Spreading or channel coding? In WCDMA, coding turns bits into more bits. Spreading multiplies symbols by a faster code and turns them into chips. At spreading factor 4, one symbol becomes four chips. Scrambling is a second step, left out here. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#Telecom",
+    "#Spreading",
+    "#OVSF",
+    "#RANEngineer",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Left out of the video: after channelisation there is a second operation, scrambling, where a scrambling code is applied to the already spread signal. Source: 3GPP TS 25.213, clause 4.1.",
+  "engagement_question": "At 3.84 Mcps and a spreading factor of 128, what is the symbol rate?",
+  "references": [
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 4.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "Microwave and RF Design I: Radio Systems (Steer), 5.16 3G CDMA, section 5.16, spread-spectrum introduction (web page): https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.16%3A_3G_Third_Generation-_Code_Division_Multiple_Access_(CDMA)",
+    "Fundamentals of Wireless Communication (Tse and Viswanath), chapter 4: Cellular systems, section 4.3, PDF page 16: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "comm.OVSFCode: Generate OVSF code, Description: https://www.mathworks.com/help/comm/ref/comm.ovsfcode-system-object.html",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 5.1, PDF page 38: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/17.00.00_60/ts_125213v170000p.pdf",
+    "3GPP TS 25.212: Multiplexing and channel coding (FDD), clause 4.2.3, PDF page 15: https://www.etsi.org/deliver/etsi_ts/125200_125299/125212/03.11.00_60/ts_125212v031100p.pdf",
+    "Microwave and RF Design I: Radio Systems (Steer), 5.16 3G CDMA (cdmaOne/IS-95 example, not WCDMA), section 5.16, cdmaOne description (web page): https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.16%3A_3G_Third_Generation-_Code_Division_Multiple_Access_(CDMA)",
+    "3GPP TS 25.201: Physical layer - General description, clause 4.2.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), Clause 5.1, Figure 8, PDF page 38: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/17.00.00_60/ts_125213v170000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T072-what-is-spreading-multiplying-symbols-by/20261227T041219Z-fd2dca/cover.png"
+}

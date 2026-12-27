@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T074",
+  "inputs_hash": "sha256:475a27b38a95049d88f8cbe4d65108443a78813ab04c61719d82fd7e9220a29f",
+  "titles": [
+    "Spreading Factor and Processing Gain in WCDMA",
+    "What Does Spreading Factor Do in 3G UMTS?",
+    "Spreading Factor vs Channel Coding in UMTS"
+  ],
+  "descriptions": {
+    "youtube": "What spreading factor changes in classic 3G (UMTS FDD), what processing gain does, and why error correction is a separate job.\n\nSimplified or left out: the symbol rates are the Release 99 uplink DPDCH values immediately before spreading, not user data rates. The relation Eb/N0 = C/I x processing gain follows the wording of the system simulation description in 3GPP TR 25.942. It multiplies linear ratios, not dB values. In that report's uplink equation, the interference side also includes thermal noise, so for the uplink read C/I as signal to interference plus noise. The narration does not mention this. The video does not derive processing gain from the spreading factor, and it leaves out scrambling, power control, soft handover and HSPA. The strong-interferer point comes from an ITU-R recommendation on direct-sequence systems in general, not from a UMTS-specific test.\n\nSources:\n- 3GPP TS 25.213, Spreading and modulation (FDD), Rel-99, clause 4.1\n- 3GPP TS 25.201, Physical layer general description, Rel-99, clause 4\n- 3GPP TS 25.211, Physical channels (FDD), Rel-99, clause 5.2.1, Table 1\n- 3GPP TR 25.942, RF system scenarios, Rel-6, system simulation description and clause 5.1.6.2.2\n- 3GPP TS 25.212, Multiplexing and channel coding (FDD), Rel-99, clause 4.2.3\n- Recommendation ITU-R SM.1055, Annex 1, clause 4\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Spreading factor 256 is not a shield. In classic 3G FDD, it means 256 chips per data symbol, and 15 ksps on the uplink data channel. In 3GPP's simulation model, processing gain multiplies C/I to give Eb/N0 (linear ratios, not dB). In the uplink equation, the interference side of that ratio includes thermal noise too. A much stronger interferer can still overcome that gain. Error correction is a separate job, done by channel coding. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#Telecom",
+    "#RFEngineering",
+    "#SpreadSpectrum",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Rel-99 uplink DPDCH symbol rates, immediately before spreading: SF 4 = 960 ksps, SF 8 = 480, SF 16 = 240, SF 32 = 120, SF 64 = 60, SF 128 = 30, SF 256 = 15. These are channel symbol rates, not user data rates. Source: 3GPP TS 25.211, Table 1.",
+  "engagement_question": "How would you explain the difference between processing gain and coding gain in an interview?",
+  "references": [
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 4.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "TELCOM 2720 slides 12: UMTS (says chips per bit, which is looser than the spec's chips per symbol), PDF page 8: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.201: Physical layer - general description, clause 4 (multiple access), PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "TELCOM 2720 slides 12: UMTS, PDF page 8: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), clause 5.2.1, Table 1 (DPDCH fields), PDF page 12: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+    "3GPP TR 25.942: RF system scenarios, system simulation description, PDF page 22: https://www.etsi.org/deliver/etsi_TR/125900_125999/125942/06.01.00_60/tr_125942v060100p.pdf",
+    "Microwave and RF Design I: Radio Systems, section 5.6: Processing Gain, section 5.6.1: https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.06%3A_Processing_Gain",
+    "Recommendation ITU-R SM.1055: The use of spread spectrum techniques, Annex 1, PDF page 2: https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1055-0-199407-I!!PDF-E.pdf",
+    "3GPP TS 25.212: Multiplexing and channel coding (FDD), clause 4.2.3, PDF page 15: https://www.etsi.org/deliver/etsi_ts/125200_125299/125212/03.11.00_60/ts_125212v031100p.pdf",
+    "Microwave and RF Design I: Radio Systems, section 5.6: Processing Gain (here 'processing gain' means spreading gain times coding gain), section 5.6, introduction: https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.06%3A_Processing_Gain",
+    "Recommendation ITU-R SM.1055: The use of spread spectrum techniques (general direct-sequence systems, not UMTS-specific), Annex 1, clause 4, PDF page 4: https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1055-0-199407-I!!PDF-E.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T074-spreading-factor-and-processing-gain/20261227T024321Z-4443b6/cover.png"
+}

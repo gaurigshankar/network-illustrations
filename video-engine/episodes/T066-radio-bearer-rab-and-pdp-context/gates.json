@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T066",
+  "slug": "radio-bearer-rab-and-pdp-context",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:9bbe2aec2edec5094acb95278298ea00a26bee3e199bbbd4639fff5a439c462c",
+      "approved_at": "2026-12-27T07:10:30Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:45183144831d0b6ddb3915615ab3c67bb5783ce31ba931e8b1d95653f6ebf973",
+      "approved_at": "2026-12-27T07:10:34Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:45183144831d0b6ddb3915615ab3c67bb5783ce31ba931e8b1d95653f6ebf973",
+      "approved_at": "2026-12-27T07:10:38Z",
+      "by": "author",
+      "approved_run": "20261226T234118Z-81cd09",
+      "approved_video_sha256": "sha256:498972cb3de181618c995228e7269a527391ca4f320cac6b06f1c75c41b8518a"
+    }
+  }
+}

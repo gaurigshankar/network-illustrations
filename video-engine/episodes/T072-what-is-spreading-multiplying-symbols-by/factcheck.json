@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "topic_id": "T072",
+  "content_hash": "sha256:8d2a5fc9263d229db6b928903148beb26b1791baa1a6b4356ebb5000b41cc7a4",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "major",
+          "quote": "The symbols on the I and Q branches are each multiplied by the code.",
+          "problem": "This implies that both branches always use the same channelisation code. That applies to the channelised downlink. Uplink data and control channels can use different OVSF codes.",
+          "correction": "On the downlink, the I and Q branches of a channelised physical channel use the same OVSF code. Uplink data and control channels can use different codes.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+          "locator": "Clauses 4.2.1, 4.3.1.2 and 5.1",
+          "source_quote": "data symbols on so-called I- and Q-branches are independently multiplied with an OVSF code.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says the I and Q symbols are independently multiplied with an OVSF code, not that both use the same one. The description now follows that wording. The suggested uplink/downlink code detail is not added, because the quote does not prove it."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "On the downlink, the modulation mapper comes first, then channelisation.",
+          "problem": "The specified processing sequence explicitly excludes the Synchronisation Channel (SCH).",
+          "correction": "On downlink data channels, modulation mapping comes first, then channelisation.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/17.00.00_60/ts_125213v170000p.pdf",
+          "locator": "Clause 5.1, Figure 8, PDF page 38",
+          "source_quote": "Spreading for all downlink physical channels except SCH",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified Rel-17 quote excludes SCH from the described downlink spreading sequence. Beat 3 and the third hook's payoff now say 'downlink data channels', and the description names the SCH exception, supported by new claim c08."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "minor",
+          "quote": "One bar stands for a single data symbol, cut into four equal, separate pieces labelled Chip 1 to Chip 4",
+          "problem": "The equal-share representation risks implying that each chip contains one quarter of the symbol value. The quarter fractions apply to duration. Each chip value is the product of the symbol and the corresponding code element.",
+          "correction": "Label the bar 'One symbol duration' and divide it into four equal chip intervals. Each interval carries the corresponding symbol × code value.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/19.00.00_60/ts_125213v190000p.pdf",
+          "locator": "Clause 5.1.2, PDF page 40",
+          "source_quote": "chips corresponding to the channelisation code chip sequence multiplied by the real-valued symbol.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows each chip is the code chip multiplied by the symbol, so the four equal parts are time intervals, not quarters of the symbol's value. This is a picture and label fix for the storyboard step: label the bar as one symbol duration with four chip intervals. The narration is already correct and stays unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03",
+    "c04",
+    "c06",
+    "c07",
+    "c08"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it acceptable to say 'spreading works on symbols' in general, when the mapper-first order is cited for downlink channels other than SCH?",
+    "Is 'faster code' a fair plain-language description of an OVSF code running at the 3.84 Mcps chip rate?",
+    "Is 312 a fair output figure for 100 input bits with rate 1/3 turbo coding, treating the 12 extra bits as part of the coded output and ignoring later rate matching?"
+  ]
+}

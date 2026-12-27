@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T074",
+  "slug": "spreading-factor-and-processing-gain",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:bdc05eecba465f35651e09fb0419a80485fdda286e0654701c324134205511cd",
+      "approved_at": "2026-12-27T07:12:30Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:475a27b38a95049d88f8cbe4d65108443a78813ab04c61719d82fd7e9220a29f",
+      "approved_at": "2026-12-27T07:12:33Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:475a27b38a95049d88f8cbe4d65108443a78813ab04c61719d82fd7e9220a29f",
+      "approved_at": "2026-12-27T07:12:38Z",
+      "by": "author",
+      "approved_run": "20261227T024321Z-4443b6",
+      "approved_video_sha256": "sha256:30d6419e0217bba5366d8a20133fe091a545f5ee325e803af1a497c2c35ad9ed"
+    }
+  }
+}

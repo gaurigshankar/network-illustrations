@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T067",
+  "slug": "after-setup-where-a-3g-voice",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:b20c93fc9af4039a9ff11c44242406817f41edf9c54fd2294ad1b065cc634417",
+      "approved_at": "2026-12-27T07:10:44Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:5e099d30b44b8e6a7c12735c15dec3cb9c51eef4c5ef75159e8b3037df1cfe76",
+      "approved_at": "2026-12-27T07:10:47Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:5e099d30b44b8e6a7c12735c15dec3cb9c51eef4c5ef75159e8b3037df1cfe76",
+      "approved_at": "2026-12-27T07:10:51Z",
+      "by": "author",
+      "approved_run": "20261226T234734Z-87e441",
+      "approved_video_sha256": "sha256:6930efb79482b0787c9d22124208957f625a1da8d05fb9592c29c068c5529267"
+    }
+  }
+}

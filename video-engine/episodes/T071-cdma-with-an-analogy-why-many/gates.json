@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T071",
+  "slug": "cdma-with-an-analogy-why-many",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:87e7c2ad7f39ca86775887d8cd2ae65f0dd54a057744196afff590d0cd2a15eb",
+      "approved_at": "2026-12-27T07:11:52Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:286b9f3502c04fea527847a8dfd81294969b9990b28c919aa4921eb194c16d8e",
+      "approved_at": "2026-12-27T07:11:56Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:286b9f3502c04fea527847a8dfd81294969b9990b28c919aa4921eb194c16d8e",
+      "approved_at": "2026-12-27T07:11:59Z",
+      "by": "author",
+      "approved_run": "20261227T015936Z-80024a",
+      "approved_video_sha256": "sha256:f075342fe64821476df8b6282a7f6a26970ae95749e497240d97af758d307869"
+    }
+  }
+}

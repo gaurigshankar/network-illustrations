@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "topic_id": "T064",
+  "inputs_hash": "sha256:2a7aa4b2577bea4610acabf7aedfbd0a71963c6795097bb42af1ae1f2a4b41cf",
+  "learning_outcome": "Explain how the USIM checks the network's AUTN token before it responds, and why that makes 3G authentication with a USIM mutual when GSM authentication is not.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone proves itself to the network. Does the network prove itself back?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In 2G GSM, authentication wasn't mutual. Attacks using a false base station were possible.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "2G",
+          "say": "two G"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In 3G, the USIM and home network share a secret key. The network's token, AUTN, carries a check code.",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "AUTN",
+          "say": "A U T N"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "The USIM computes its own code. If the codes differ, it rejects the authentication. If AUTN is accepted, it responds.",
+      "claim_ids": [
+        "c04",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "AUTN",
+          "say": "A U T N"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So with a USIM, both sides show they know the key. A GSM SIM still uses GSM authentication.",
+      "claim_ids": [
+        "c01",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "SIM",
+          "say": "sim"
+        }
+      ]
+    }
+  ]
+}

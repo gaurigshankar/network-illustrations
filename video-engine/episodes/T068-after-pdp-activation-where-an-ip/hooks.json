@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "topic_id": "T068",
+  "inputs_hash": "sha256:9bd4cad7dec17b28a9d43831494f7f2dbbf763893da0ed85362f31dc46717d9a",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your PDP context is active. Which boxes does your IP packet cross to reach the internet?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat names the path in order: Node B, RNC, SGSN, GGSN, then the internet.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The internet sees a normal IP router. What sits between that router and your 3G phone?",
+      "framework": "Hidden system",
+      "payoff_beat": "The router is the GGSN; behind it in Release 99 are the SGSN, RNC and Node B.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "In Release 99 UMTS, where does your IP packet enter its first GTP-U tunnel?",
+      "framework": "Interview question",
+      "payoff_beat": "At the RNC, on the way to the SGSN.",
+      "supporting_claim_ids": [
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Can you trace an IP packet from a 3G phone to the internet, box by box?",
+      "framework": "Challenge",
+      "payoff_beat": "The full Release 99 path is recapped in the last beat.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "On a Release 99 dedicated channel, where do PDCP, RLC and MAC end on the network side?",
+      "framework": "Knowledge gap",
+      "payoff_beat": "They run between the phone and the serving RNC, not the Node B.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One idea: follow one packet along its path. The hook asks for the boxes, the middle beats move from radio to tunnels, and the last beat answers in order. Narration is limited to Release 99 UMTS and a dedicated channel without macrodiversity; the Rel-7 Direct Tunnel option is left to the description and pinned comment."
+}

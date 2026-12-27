@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T067",
+  "inputs_hash": "sha256:5febb6a1774d5257f34a50924babd4dccca8691450b11e7c47d4efed4449c4f8",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A 3G voice call is connected. Where does your speech go between phone and core network?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat names the full path and the bearer that spans it.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In a 3G voice call, does the RNC transcode your speech?",
+      "framework": "Interview question",
+      "payoff_beat": "AMR-coded speech crosses Iu to a transcoder, so the RNC does not transcode on this path.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Can you trace a 3G voice call from the phone to the core?",
+      "framework": "Challenge",
+      "payoff_beat": "The viewer can name each node and interface in order.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Your 3G call is up. Which interface carries the voice out of the RNC?",
+      "framework": "Specific question",
+      "payoff_beat": "Iu-CS carries circuit-switched traffic towards the core.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Where does a 3G voice bearer end: at the RNC, or further on?",
+      "framework": "Either-or question",
+      "payoff_beat": "The radio access bearer reaches the core network's Iu edge node.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows the speech hop by hop on an already connected call. The first hook asks where the speech goes, and the last beat answers with the full path and the bearer that spans it. Setup signalling is left out, and the transport detail is tied to Release 99."
+}

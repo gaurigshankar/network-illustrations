@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "topic_id": "T066",
+  "inputs_hash": "sha256:93945852ab1bb29f3a2a3529d50ea44dd5239a548f3b62f39bb9d48d8f8633ef",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A radio bearer is the service that layer 2 of the radio interface provides to the layers above it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.301: Radio Interface Protocol Architecture",
+        "publication": "ETSI TS 125 301",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+        "locator": "clause 5.1, PDF page 10",
+        "excerpt": "the service provided by layer 2 is referred to as the radio bearer.",
+        "version": "V3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:3247df1e1c1b4f38753f7e58e77c5b27c985c40c6a51a90d6a778fce4ff7978f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "A radio access bearer (RAB) is built from two pieces: a radio bearer service and an Iu bearer service.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.1.3, PDF page 12",
+        "excerpt": "the radio access bearer service is realised by a radio bearer service and an iu-bearer service.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "Wireless and Mobile All-IP Networks (Lin and Pang), chapter 2 slides",
+          "publication": "John Wiley & Sons, hosted by NYCU",
+          "type": "book",
+          "url": "https://people.cs.nycu.edu.tw/~jcc/book/ch2-6in1.pdf",
+          "locator": "Fig. 2.6, PDF page 5",
+          "excerpt": "the (traffic) radio bearers, iu (traffic) bearers, radio access bearers, and cn bearers are managed by different protocols and procedures.",
+          "version": "2004",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The RAB runs from the mobile terminal (MT) to the core network's Iu edge node. It does not start at the RNC.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.1.2, PDF page 12",
+        "excerpt": "the radio access bearer service provides confidential transport of signalling and user data between mt and cn iu edge node",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A PDP context is a connection between the UE and the GGSN over which packets are transferred. It reaches further into the packet core than the RAB does.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+        "publication": "IETF RFC 3314 (Informational)",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+        "locator": "section 1.5.2, PDF page 10 as reported by the text tool",
+        "excerpt": "a pdp context is a connection between the ue and the ggsn, over which the packets are transferred.",
+        "version": "September 2002",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:36121a73f27c7c9963fdf567f12df29923be85ca593b84fac853c57f1ee3eb8b"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+          "publication": "ETSI TS 123 060",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "clause 6.1.1.2, PDF page 34",
+          "excerpt": "a pdp context shall be activated before data can be transmitted or received for this pdp context.",
+          "version": "V3.17.0",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "RABs can be released while their PDP contexts stay active in the core network, and the RABs can be re-established later.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.2.5 Preservation procedures, PDF page 136",
+        "excerpt": "the preservation procedure allows the active pdp contexts associated with the released rabs to be preserved without modification in the cn, and the rabs can then be re-established at a later stage.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Caveat: for streaming or conversational PDP contexts, the context is kept when the RAB is released, but its maximum bit rate is lowered to 0 kbit/s. So 'kept unchanged' applies to background and interactive contexts.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "RAB release handling, PDF page 133",
+        "excerpt": "in the sgsn, for a pdp context using streaming or conversational traffic class, the pdp context is preserved, but the maximum bit rate is downgraded to 0 kbit/s",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The RAB ID carries the NSAPI value, the identifier that ties a packet-switched RAB to its PDP context.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "SRNS relocation procedure text, PDF page 78",
+        "excerpt": "the rab id information element contains the nsapi value, and the rab parameters information element gives the qos profile.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "The preservation of a PDP context on RAB release, including the 0 kbit/s handling in c06, applies when the RAB release was not initiated by a PDP Context Deactivation Procedure.",
+      "kind": "fact",
+      "source": {
+        "title": "GPRS; Service description; Stage 2",
+        "publication": "3GPP TS 23.060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clauses 9.2.3.4-9.2.3.5 and 9.2.4.1",
+        "excerpt": "the RAB release was not initiated due to a PDP Context Deactivation Procedure",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "At GPRS detach, all PDP contexts for the mobile station are implicitly deactivated, so a PDP context is not preserved in that case.",
+      "kind": "fact",
+      "source": {
+        "title": "GPRS; Service description; Stage 2",
+        "publication": "3GPP TS 23.060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "GPRS detach text; the checker cites clauses 9.2.3.5, 9.2.4.1 and 12.7.3 for the finding as a whole",
+        "excerpt": "At GPRS detach, all PDP contexts for the MS are implicitly deactivated.",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'The RAB goes from the RNC to the core' is wrong, and the topic brief says this. TS 23.107 puts the RAB between the mobile terminal and the core network Iu edge node. The RNC-to-core leg is only the Iu bearer.",
+    "'Radio bearer and RAB are the same thing' is wrong. The radio bearer is only the radio-interface part; the RAB is the radio bearer plus the Iu bearer.",
+    "'RAB released means the data session is gone' is wrong. The PDP context can be preserved and the RAB re-established later.",
+    "'Every radio bearer belongs to a RAB' is wrong. TS 25.301 also has signalling radio bearers for RRC and NAS messages (PDF page 10). These should not be drawn as parts of a user-data RAB.",
+    "'The three are nested boxes of the same length' is misleading. They end at different places: the radio bearer is on the radio side, the RAB ends at the core's Iu edge (the SGSN for packet data), and the PDP context reaches the GGSN.",
+    "Do not show the PDP context as a physical pipe separate from the bearers. RFC 3314 calls it a connection, but it is a logical one that stays when the radio resources underneath are released."
+  ],
+  "surprising_facts": [
+    "The PDP context can outlive the RAB: the radio and Iu resources are released while the session stays active in the core (Rel-99 TS 23.060 clause 9.2.5).",
+    "For streaming or conversational contexts, releasing the RAB keeps the context but sets its maximum bit rate to 0 kbit/s.",
+    "The RAB ID is not an unrelated number: it carries the NSAPI value of the PDP context."
+  ],
+  "visual_opportunities": [
+    "Three horizontal bars of different lengths over a UE, Node B, RNC, SGSN, GGSN chain: radio bearer from UE to RNC, RAB from UE to SGSN, PDP context from UE to GGSN.",
+    "Show the RAB as two joined segments: radio bearer (UE to RNC) and Iu bearer (RNC to SGSN).",
+    "Idle moment: the radio bearer and Iu bearer fade out (RAB released) while the PDP context bar stays lit; then the RAB snaps back.",
+    "A matching tag '5' on the RAB (RAB ID) and on the PDP context (NSAPI) to show how they are linked. The number is illustrative.",
+    "Scope label on screen: '3G UMTS, Release 99, packet data'. Rel-7 Direct Tunnel changes the user-plane path, and LTE uses different bearer names."
+  ]
+}

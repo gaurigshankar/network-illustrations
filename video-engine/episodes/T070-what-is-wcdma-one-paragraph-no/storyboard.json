@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "topic_id": "T070",
+  "inputs_hash": "sha256:3bd6e623111b92dbeb2f753df0d79f4a6ab40f3927ed99d6c403dc62061fcf95",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "One frequency, many phones. How?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Same frequency",
+      "nodes": [
+        {
+          "id": "nb",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            1,
+            1
+          ],
+          "t": 0
+        },
+        {
+          "id": "p1",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            0,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "p2",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            1,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "p3",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            2,
+            3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p1",
+          "to": "nb",
+          "dashed": true
+        },
+        {
+          "from": "p2",
+          "to": "nb",
+          "dashed": true
+        },
+        {
+          "from": "p3",
+          "to": "nb",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "nb",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Who is who?",
+        "nodes": [
+          {
+            "id": "nb",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              1
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "p1",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "p2",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 1
+          },
+          {
+            "id": "p3",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              2,
+              3
+            ],
+            "t": 1.6
+          }
+        ],
+        "links": [
+          {
+            "from": "p1",
+            "to": "nb",
+            "dashed": true
+          },
+          {
+            "from": "p2",
+            "to": "nb",
+            "dashed": true
+          },
+          {
+            "from": "p3",
+            "to": "nb",
+            "dashed": true
+          }
+        ],
+        "zone": {
+          "label": "Same time",
+          "ids": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "marks": [
+          {
+            "t": 4.4,
+            "node": "nb",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Same frequency, same time. Who is who?",
+      "visual": "Three identical phones, all with radio links to one Node B at once. A question mark lands on the Node B.",
+      "animation": "The tower appears, then the phones one by one, and all links stay lit together. The question mark pops at 4.4 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 4.6,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "W is for wideband",
+        "view": "spread",
+        "before": {
+          "t": 0.3,
+          "label": "Information"
+        },
+        "after": {
+          "t": 1.9,
+          "label": "Spread signal"
+        },
+        "width": "about 5 MHz",
+        "duration": 4.6
+      },
+      "on_screen_text": "Spread over about 5 MHz",
+      "visual": "A narrow, tall block of information widens into a low, wide band on a frequency axis, marked about 5 MHz. Marked not to scale.",
+      "animation": "The narrow block appears at 0.3 s, then stretches sideways and flattens from 1.9 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 4.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Dedicated uplink codes",
+        "nodes": [
+          {
+            "id": "nb",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "p1",
+            "kind": "phone",
+            "label": "Code A",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "p2",
+            "kind": "phone",
+            "label": "Code B",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0.7
+          },
+          {
+            "id": "p3",
+            "kind": "phone",
+            "label": "Code C",
+            "at": [
+              2,
+              3
+            ],
+            "t": 1.1
+          }
+        ],
+        "links": [
+          {
+            "from": "p1",
+            "to": "nb",
+            "dashed": true
+          },
+          {
+            "from": "p2",
+            "to": "nb",
+            "dashed": true
+          },
+          {
+            "from": "p3",
+            "to": "nb",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.6,
+            "route": [
+              "p1",
+              "nb"
+            ],
+            "text": "Dedicated uplink: code A",
+            "kind": "packet"
+          },
+          {
+            "t": 2.5,
+            "route": [
+              "p2",
+              "nb"
+            ],
+            "text": "Dedicated uplink: code B",
+            "kind": "packet"
+          },
+          {
+            "t": 3.4,
+            "route": [
+              "p3",
+              "nb"
+            ],
+            "text": "Dedicated uplink: code C",
+            "kind": "packet"
+          }
+        ],
+        "zone": {
+          "label": "Same frequency",
+          "ids": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "duration": 4.4
+      },
+      "on_screen_text": "Dedicated FDD uplink: scrambling codes separate phones",
+      "visual": "The same three phones and Node B, each phone tagged with a different code. Packets on dedicated uplink channels travel from the phones to the Node B, so the direction is clear.",
+      "animation": "Phones appear in turn with Code A, B and C. From 1.6 s a packet travels up each link to the Node B, one after another.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.4,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "One source, many channels",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Source"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "b",
+            "label": "Channel 1",
+            "text": "Channelisation code 1"
+          },
+          {
+            "t": 2.6,
+            "from": "p",
+            "to": "b",
+            "label": "Channel 2",
+            "text": "Channelisation code 2"
+          }
+        ],
+        "traffic": true,
+        "duration": 5.4
+      },
+      "on_screen_text": "Second job: separate one source's channels",
+      "visual": "One phone, labelled as the source, and a Node B. Two parallel channel bars from the same phone, each with its own channelisation code.",
+      "animation": "The first channel bar draws at 0.4 s and the second at 2.6 s beneath it, with both carrying traffic.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "Downlink: what users share",
+        "view": "share",
+        "total": "Available user power",
+        "names": [
+          "User A",
+          "User B",
+          "User C"
+        ],
+        "stages": [
+          {
+            "t": 0.3,
+            "shares": [
+              0.34,
+              0.33,
+              0.33
+            ],
+            "text": "Example: fully allocated"
+          },
+          {
+            "t": 3,
+            "shares": [
+              0.56,
+              0.22,
+              0.22
+            ],
+            "text": "All allocated: A takes more"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Downlink example: all available user power allocated",
+      "visual": "One fixed bar, the available downlink user power, shown as a fully allocated example split between three users. User A's slice grows and the others shrink.",
+      "animation": "The bar appears fully allocated and split evenly at 0.3 s. At 3.0 s User A's slice widens and the other two narrow, since none of the available user power is spare.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c07",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 6,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "WCDMA in one view",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "One frequency",
+            "detail": "used by many phones"
+          },
+          {
+            "t": 2.2,
+            "label": "At once",
+            "detail": "many can transmit together"
+          },
+          {
+            "t": 4,
+            "label": "Codes",
+            "detail": "tell them apart"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "Many phones at once; codes tell them apart",
+      "visual": "Three stacked cards answering the hook: one frequency, many phones can transmit at once, codes tell them apart.",
+      "animation": "The cards light one after another in step with the narration, and earlier cards stay readable.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

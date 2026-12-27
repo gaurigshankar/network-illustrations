@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "topic_id": "T066",
+  "inputs_hash": "sha256:45183144831d0b6ddb3915615ab3c67bb5783ce31ba931e8b1d95653f6ebf973",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This omits the condition that RAB release occurs independently of PDP context deactivation. A PDP context deactivation procedure can itself trigger RAB release, in which case the context is deleted. The pinned comment and claim c06 contain the same overgeneralization.",
+          "fix": "When the UTRAN requests RAB or Iu release without PDP context deactivation, streaming or conversational PDP contexts are preserved, but the SGSN sets their maximum bit rate to 0 kbit/s in both directions.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This condition is presented too broadly in the pinned comment and YouTube description. GPRS detach can also trigger bearer release while implicitly deactivating all PDP contexts. The cited preservation rule applies within the specified preservation and modification procedures.",
+          "fix": "During RNC-triggered RAB release with PDP context preservation, streaming or conversational contexts are retained with their maximum bit rates reduced to 0 kbit/s in both directions.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The narration defines 'radio bearer', but the term never appears on screen in the sampled frames. The picture is a full 3G network with three phones, three Node Bs and labels for Radio, Iub, Iu-CS, Iu-PS, CS core and PS core, so the viewer cannot tell which part is the radio bearer.",
+          "fix": "Show one highlighted bar or path labelled 'Radio bearer' from a phone to the RNC as the words are spoken, and dim or remove the unrelated labels.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "At 27.77s, while the words describe the RAB being released, the frame shows only the PDP context bar. No RAB is visible there, so the release that drives the opening question is not seen at this moment.",
+          "fix": "Show the RAB bar under the PDP context bar, then break or fade it with a 'RAB released' label while the PDP context bar stays lit.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

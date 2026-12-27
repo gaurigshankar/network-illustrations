@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "topic_id": "T067",
+  "inputs_hash": "sha256:7ecf90bcb02f08a4b50d88bdd759c51b82a7bbaf9f2d56cc2ad8b942c82f6322",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The Node B handles the radio transmission and reception to and from the phone, and connects to the RNC over the Iub interface.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "Definitions (clause 3), PDF page 8",
+        "excerpt": "node b: logical node in the rns responsible for radio transmission / reception in one or more cells to/from the ue the logical node terminates the iub interface towards the rnc.",
+        "version": "V3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "Warming Up (UTRAN training slides, M. Wimmer)",
+          "publication": "Nokia, via SlideShare",
+          "type": "vendor",
+          "url": "https://www.slideshare.net/slideshow/chap-1-22257577/22257577",
+          "locator": "Slide 9",
+          "excerpt": "iub this interface is used between the node b and its controlling rnc.",
+          "version": "July 2003",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "For circuit-switched service such as a voice call, the RNC connects to the core network over the Iu-CS interface (the packet side uses a separate Iu-PS).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.410: UTRAN Iu Interface: General Aspects and Principles",
+        "publication": "ETSI TS 125 410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+        "locator": "Clause 4.1.1, PDF page 9",
+        "excerpt": "the iu interface towards the ps-domain of the core network is called iu-ps, and the iu interface towards the cs-domain is called iu-cs.",
+        "version": "V3.8.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:233bf59b2bdae820f8be851bc79620c7e855c39be2fc8ee052a889e849737819"
+      },
+      "cross_checks": [
+        {
+          "title": "Warming Up (UTRAN training slides, M. Wimmer)",
+          "publication": "Nokia, via SlideShare",
+          "type": "vendor",
+          "url": "https://www.slideshare.net/slideshow/chap-1-22257577/22257577",
+          "locator": "Slide 9",
+          "excerpt": "a distinguishing is drawn between the iu connection to the ps domain, which is labelled iu-ps, and to the cs domain, which is called iu-cs.",
+          "version": "July 2003",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "AMR-coded speech crosses the Iu interface between the RNC and a transcoder (TC), so the RNC does not do the transcoding on this path.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 26.102: AMR speech codec; Interface to Iu and Uu",
+        "publication": "ETSI TS 126 102",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/126100_126199/126102/03.04.00_60/ts_126102v030400p.pdf",
+        "locator": "General clause, PDF page 7",
+        "excerpt": "the mapping of the amr speech codec parameters to the iu interface specifies the frame structure of the speech data exchanged between the rnc and the tc in case of normal operation.",
+        "version": "V3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:950e2bea720a2a46adc6e92b961f3fe6807c0b6fa756b7813472cecdfb568561"
+      },
+      "cross_checks": [
+        {
+          "title": "US patent 6990340: Communication system, communication method and switching node",
+          "publication": "Google Patents",
+          "type": "other",
+          "url": "https://patents.google.com/patent/US6990340B2/en",
+          "locator": "Description",
+          "excerpt": "a transcoder tc 101 is included in the switching node msc 100 . the transcoder tc 101 functions to convert an audio signal from the radio access network",
+          "version": "US6990340B2",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "In Release 99, the user plane on Iu-CS is carried on AAL2 over ATM.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.414: UTRAN Iu interface data transport and transport signalling",
+        "publication": "ETSI TS 125 414",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125414/03.11.00_60/ts_125414v031100p.pdf",
+        "locator": "Clause 5.1.1, PDF page 8",
+        "excerpt": "figure 1 shows the protocol stack for the transport network user plane on the iu interface towards the circuit switched domain. aal-2 sar sscs (i.366.1) aal2 (i.363.2) atm",
+        "version": "V3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:b2bf606953bedcddadb7050065edf73dc1987c097a67c6bf6a8d3b85d2b43913"
+      },
+      "cross_checks": [
+        {
+          "title": "Warming Up (UTRAN training slides, M. Wimmer)",
+          "publication": "Nokia, via SlideShare",
+          "type": "vendor",
+          "url": "https://www.slideshare.net/slideshow/chap-1-22257577/22257577",
+          "locator": "Slide 9 (supports ATM only, not AAL2)",
+          "excerpt": "in both cases, atm is used as transmission network solution.",
+          "version": "July 2003",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The Radio Access Bearer carries user data between the phone's mobile termination and the core network's Iu edge node, so it spans both the radio leg and Iu.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "Clause 6, PDF page 12",
+        "excerpt": "the radio access bearer service provides confidential transport of signalling and user data between mt and cn iu edge node",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The MSC is the core network switch that joins the radio system to the fixed networks and handles circuit-switched service for mobiles.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network Architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "Clause 4.1.2.1, PDF page 15",
+        "excerpt": "the mobile-services switching centre (msc) constitutes the interface between the radio system and the fixed networks. the msc performs all necessary functions in order to handle the circuit switched services to and from the mobile stations.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G and UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "PDF page 11",
+          "excerpt": "switch and database that serves the ue in its current location for circuit switched (cs) services.",
+          "tier": 2,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "The voice path does not go through the SGSN or GGSN. CS voice leaves the RNC on Iu-CS; Iu-PS is the separate packet side (c02).",
+    "Do not draw a Media Gateway and MSC Server for Release 99. That split starts in Release 4 (TS 23.002 R4, per the master list; not re-quoted here).",
+    "Do not put the speech transcoder in the Node B or RNC. TS 26.102 shows AMR frames crossing Iu between the RNC and the TC (c03).",
+    "The GMSC is not necessarily on every voice path. TS 23.002 Rel-99 clause 4.1.2.2 (PDF page 16) defines it by HLR interrogation and routing of calls toward the mobile. The Pitt slide says all incoming and outgoing CS connections go through it, so do not copy that wording.",
+    "The RAB is not just the air-interface radio bearer. It reaches to the core network's Iu edge node (c05).",
+    "'AAL2/ATM' describes Release 99 transport. Do not present it as true of all 3G deployments or later releases."
+  ],
+  "surprising_facts": [
+    "Unlike what a 'base station does the voice' picture suggests, the speech is still AMR-coded after it leaves the radio network: the RNC exchanges AMR frames with a transcoder across Iu (c03).",
+    "The Radio Access Bearer is one service that stretches from the phone's mobile termination right to the core network edge, across the Node B and RNC (c05)."
+  ],
+  "visual_opportunities": [
+    "One horizontal path that lights up hop by hop: UE -(Uu)- Node B -(Iub)- RNC -(Iu-CS)- MSC - fixed network, labelled 'Release 99'.",
+    "A bracket labelled 'Radio Access Bearer' stretching from the UE to the core network's Iu edge, over the Node B and RNC.",
+    "A small speech packet labelled 'AMR' that stays in the same form through Node B and RNC, then changes at a 'TC' block on the core side. Do not label the 64 kbit/s output as a standards fact.",
+    "A greyed-out SGSN/Iu-PS branch off the RNC that the voice packet skips.",
+    "A tag on the Iu-CS link: 'AAL2 / ATM (Rel-99)'."
+  ]
+}

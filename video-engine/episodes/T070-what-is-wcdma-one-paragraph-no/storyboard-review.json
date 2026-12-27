@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "topic_id": "T070",
+  "inputs_hash": "sha256:aa4fadf769e3124548700d40df0c90c8755d09ffd80aa3ae4a3ac22ba5d6601b",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This omits the transmission direction. UE-specific scrambling codes distinguish dedicated uplink transmissions. On the downlink, scrambling codes primarily distinguish cells, while channelisation codes distinguish simultaneous physical channels within a cell. The on-screen label 'Each phone: its own scrambling code' reinforces the overgeneralisation.",
+          "fix": "In the FDD uplink, scrambling codes distinguish signals from different phones. Label the illustration 'Uplink scrambling codes'.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The narration and fixed power bar imply that phones share one fixed transmit-power budget. That model applies to downlink transmission from a base station. On the uplink, phones have individual transmit-power limits and contribute to the interference experienced at the receiver. The preceding uplink illustrations make this distinction particularly important.",
+          "fix": "Downlink users share the base station's transmit-power budget. Uplink capacity is limited by interference. Relabel the bar 'Downlink power budget' and illustrate allocation of that budget.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "blocker",
+          "beat_id": "b06",
+          "issue": "WCDMA permits simultaneous transmissions, but does not prohibit time sharing. HSDPA schedules shared downlink channels among users over successive transmission intervals. Even the cited 1997 concept report allows packet users to be temporarily placed on hold.",
+          "fix": "Multiple users can transmit simultaneously.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Both the Instagram caption and short version repeat the unqualified scrambling-code claim. FDD downlink physical channels can share a cell's scrambling code.",
+          "fix": "In the FDD uplink, scrambling codes distinguish different phones. Channelisation codes distinguish physical channels from the same transmitter.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The Instagram caption repeats the power-budget generalisation without distinguishing uplink interference from downlink transmit power.",
+          "fix": "Downlink users share base-station transmit power, while uplink capacity is limited by interference.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "This describes dedicated uplink transmissions. Random-access transmissions can use shared, cell-associated scrambling codes, so the statement is too broad.",
+          "fix": "On the dedicated FDD uplink, scrambling codes separate one phone from another. Apply the same qualification to the on-screen and published text.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The illustration allocates the entire base-station power budget to individual users, overlooking common-channel transmissions. Increasing one user's power requires reducing other allocations only when the available budget is exhausted.",
+          "fix": "Label the bar 'Available user power' and identify it as a fully allocated example.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This generalisation overlooks secondary scrambling codes. Within one FDD cell, physical channels can use different scrambling codes. Channelisation codes alone therefore do not universally distinguish users throughout that cell. The same problem occurs in the short version.",
+          "fix": "On the FDD downlink, channelisation codes distinguish simultaneously transmitted dedicated physical channels using the same scrambling code.",
+          "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Beat b02 must show widening: use the new radio-band scene, view spread, width \"about 5 MHz\". Beat b05 must show one fixed total split between users: use radio-band, view share, where user A takes more and the others get less while the total stays the same. No squares or symbols in text. Keep the narration unless a claim requires a change.",
+          "fix": "This is a picture instruction, and its text says it was written by the assistant, not the author. The current storyboard already follows it: b02 uses radio-band spread with width 'about 5 MHz', and b05 uses radio-band share with one fixed total where User A takes more and the others get less. No claim requires a narration change, so the story stays as it is.",
+          "status": "fixed"
+        },
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Clause 4.3.3.2 covers random-access preamble scrambling. The relevant clause for dedicated uplink scrambling codes is 4.3.2.4. Clause 5.2.1 supports downlink channelisation.",
+          "fix": "3GPP TS 25.213, Spreading and modulation (FDD), clauses 4.3.1.1, 4.3.2.4, 5.2.1 and 5.2.2.",
+          "status": "fixed"
+        },
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "This generalisation has exceptions. E-RGCH and E-HICH assigned to the same UE share both the channelisation code and scrambling code, and use signature sequences for separation. This wording occurs in both the YouTube description and the short version.",
+          "fix": "On the FDD downlink, distinct channelisation codes can separate simultaneous dedicated physical channels under the same scrambling code, such as DPCHs for different UEs.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The subline \"many can transmit together\" in the \"At once\" card is noticeably smaller than the sublines in the other two cards and would be hard to read on a phone.",
+          "fix": "Use the same subline size as the other cards, shortening it (for example \"transmitting together\") or wrapping it if needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f13",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The narration's key premise is one shared frequency, but the box around the phones is labelled only \"Same time\". \"Same frequency\" does not appear on this scene until b03.",
+          "fix": "Label the box \"Same frequency, same time\".",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f14",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The ending is three text cards. The opening picture of Node B with three phones and its \"Who is who?\" question does not come back, so the payoff is read rather than seen.",
+          "fix": "Reuse the opening scene with the three phones labelled Code A, B and C on one frequency, with the question mark resolved. Keep the three short phrases as labels if wanted.",
+          "status": "open"
+        },
+        {
+          "id": "f15",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "At 0.54s the only phone is very faint and the link to it is nearly invisible, so the first frame shows a mostly empty box and does not yet convey many phones.",
+          "fix": "Show all three phones at full opacity from the first frame, then animate the links and the question mark.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

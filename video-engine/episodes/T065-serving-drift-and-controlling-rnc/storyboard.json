@@ -1,0 +1,575 @@
+{
+  "schema_version": 1,
+  "topic_id": "T065",
+  "inputs_hash": "sha256:5235bc6cde90f3d538e7e8c8af04ab14c6427daebe57fce154cec38226d0fa98",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "One phone, two RNCs: who is in charge?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Who is in charge?",
+      "nodes": [
+        {
+          "id": "ra",
+          "kind": "rnc",
+          "label": "RNC A",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rb",
+          "kind": "rnc",
+          "label": "RNC B",
+          "at": [
+            2,
+            0
+          ]
+        },
+        {
+          "id": "na",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            0,
+            1.5
+          ]
+        },
+        {
+          "id": "nb",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            2,
+            1.5
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1,
+            3
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "na",
+          "dashed": true
+        },
+        {
+          "from": "p",
+          "to": "nb",
+          "dashed": true
+        },
+        {
+          "from": "na",
+          "to": "ra"
+        },
+        {
+          "from": "nb",
+          "to": "rb"
+        },
+        {
+          "from": "ra",
+          "to": "rb",
+          "label": "Iur"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "ra",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "rb",
+          "kind": "ask"
+        }
+      ]
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "One phone, two RNCs",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "na",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "nb",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "ra",
+            "kind": "rnc",
+            "label": "RNC A",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0.6
+          },
+          {
+            "id": "rb",
+            "kind": "rnc",
+            "label": "RNC B",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.8
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "na",
+            "dashed": true
+          },
+          {
+            "from": "p",
+            "to": "nb",
+            "dashed": true
+          },
+          {
+            "from": "na",
+            "to": "ra"
+          },
+          {
+            "from": "nb",
+            "to": "rb"
+          },
+          {
+            "from": "ra",
+            "to": "rb",
+            "label": "Iur"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.4,
+            "node": "ra",
+            "kind": "ask"
+          },
+          {
+            "t": 2.9,
+            "node": "rb",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Which RNC is in charge?",
+      "visual": "A phone reaches two Node Bs, each under its own RNC. The two RNCs are joined by Iur.",
+      "animation": "Phone, Node Bs and RNCs appear in turn, then a question mark lands on each RNC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7.3,
+      "scene_module": "net-map",
+      "params": {
+        "title": "The serving RNC",
+        "labels": {
+          "rnc": "Serving",
+          "iucs": "Iu-CS",
+          "iups": "Iu-PS"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0.3,
+          "towers": 0.3,
+          "iub": 0.6,
+          "rnc": 0.9,
+          "iucs": 4.9,
+          "cs": 4.9,
+          "iups": 5.3,
+          "ps": 5.3
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "rnc"
+            ]
+          },
+          {
+            "t": 2.8,
+            "ids": [
+              "phones",
+              "uu",
+              "towers",
+              "iub",
+              "rnc"
+            ]
+          },
+          {
+            "t": 4.9,
+            "ids": [
+              "rnc",
+              "iucs",
+              "cs",
+              "iups",
+              "ps"
+            ]
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "Radio connection in, Iu out to the core",
+      "visual": "3G map under the title 'The serving RNC', with the RNC box labelled 'Serving' so the text fits inside it: first the radio side lights, then the Iu links to the core networks.",
+      "animation": "Radio path lights from phone to RNC, then focus shifts to Iu-CS and Iu-PS, which end at the RNC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "A second RNC helps",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "na",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "ra",
+            "kind": "rnc",
+            "label": "Serving RNC",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "nb",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.8
+          },
+          {
+            "id": "rb",
+            "kind": "rnc",
+            "label": "Drift RNC",
+            "at": [
+              2,
+              0
+            ],
+            "t": 2.8
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "na",
+            "dashed": true
+          },
+          {
+            "from": "na",
+            "to": "ra"
+          },
+          {
+            "from": "p",
+            "to": "nb",
+            "dashed": true
+          },
+          {
+            "from": "nb",
+            "to": "rb"
+          },
+          {
+            "from": "rb",
+            "to": "ra",
+            "label": "Iur"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.1,
+            "route": [
+              "p",
+              "nb"
+            ],
+            "text": "Needs another RNC's cell",
+            "kind": "ask"
+          },
+          {
+            "t": 3.7,
+            "route": [
+              "rb",
+              "ra"
+            ],
+            "text": "Lends radio resources",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Drift: support for the serving RNC",
+      "visual": "The phone starts on the serving RNC's side, then needs a cell belonging to a second RNC, which appears as the drift RNC.",
+      "animation": "The other Node B appears and the phone reaches for it; the drift RNC appears and support flows over Iur to the serving RNC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.3,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Frames cross Iur",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "rnc",
+            "label": "Serving"
+          },
+          {
+            "id": "d",
+            "kind": "rnc",
+            "label": "Drift"
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Node B"
+          }
+        ],
+        "links": true,
+        "spans": [
+          {
+            "t": 0.5,
+            "from": "s",
+            "to": "d",
+            "label": "Iur",
+            "text": "Between the two RNCs"
+          },
+          {
+            "t": 2.4,
+            "from": "s",
+            "to": "n",
+            "label": "DCH frames",
+            "text": "Uplink and downlink"
+          }
+        ],
+        "traffic": true,
+        "duration": 7.3
+      },
+      "on_screen_text": "Dedicated channel frames pass through drift",
+      "visual": "Serving RNC, drift RNC and the far Node B in a row. The Iur bar covers only the RNC pair; the DCH bar runs the whole way.",
+      "animation": "Iur bar draws first, then the DCH bar stretches past the drift RNC to the Node B while traffic moves along the path.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 3.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Controlling RNC",
+        "nodes": [
+          {
+            "id": "ra",
+            "kind": "rnc",
+            "label": "RNC A",
+            "at": [
+              0.5,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "rb",
+            "kind": "rnc",
+            "label": "RNC B",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "n1",
+            "kind": "tower",
+            "label": "Node B 1",
+            "at": [
+              0,
+              2
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "n2",
+            "kind": "tower",
+            "label": "Node B 2",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0.6
+          },
+          {
+            "id": "n3",
+            "kind": "tower",
+            "label": "Node B 3",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0.8
+          }
+        ],
+        "links": [
+          {
+            "from": "ra",
+            "to": "n1"
+          },
+          {
+            "from": "ra",
+            "to": "n2"
+          },
+          {
+            "from": "rb",
+            "to": "n3"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "n1",
+            "kind": "ok"
+          },
+          {
+            "t": 2.2,
+            "node": "n2",
+            "kind": "ok"
+          },
+          {
+            "t": 2.6,
+            "node": "n3",
+            "kind": "ok"
+          }
+        ],
+        "duration": 3.8
+      },
+      "on_screen_text": "One Node B, one controlling RNC",
+      "visual": "Two RNCs, each with its own set of Node Bs. No Node B hangs from both.",
+      "animation": "Node Bs appear under their RNC, then each gets a tick showing its single controller.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Example: two phones",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "rnc",
+            "label": "RNC A"
+          },
+          {
+            "id": "b",
+            "kind": "rnc",
+            "label": "RNC B"
+          }
+        ],
+        "links": true,
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "a",
+            "to": "b",
+            "label": "Phone 1",
+            "text": "A serves, B drifts"
+          },
+          {
+            "t": 2.6,
+            "from": "a",
+            "to": "b",
+            "label": "Phone 2",
+            "text": "B serves, A drifts"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Serving is a role, set per connection",
+      "visual": "The same two RNCs swap serving and drift roles for two different phone connections.",
+      "animation": "Phone 1's bar appears with its roles, then Phone 2's bar appears with the roles reversed.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    }
+  ]
+}

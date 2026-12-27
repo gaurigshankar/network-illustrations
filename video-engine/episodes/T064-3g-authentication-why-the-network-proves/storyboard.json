@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "topic_id": "T064",
+  "inputs_hash": "sha256:649acf48775c765556c5f053af57bffdbf3154ee24f7f2475ade0342bd122d74",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Is the network real?",
+    "scene_module": "core-map",
+    "params": {
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "n",
+          "kind": "tower",
+          "label": "Network?",
+          "at": [
+            2,
+            1
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "n",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "n",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Who proves what?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "msc",
+            "label": "Network",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "n",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "p",
+              "n"
+            ],
+            "text": "Phone proves itself",
+            "kind": "ok"
+          },
+          {
+            "t": 2.9,
+            "route": [
+              "n",
+              "p"
+            ],
+            "text": "And the network?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.1,
+            "node": "p",
+            "kind": "ok"
+          },
+          {
+            "t": 3.8,
+            "node": "n",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Proof in both directions?",
+      "visual": "A phone and the network joined by a dashed link. A proof travels from phone to network, then a question comes back.",
+      "animation": "Phone's message gets a tick; the return message ends with a question mark on the network.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "2G GSM: not mutual",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "f",
+            "kind": "tower",
+            "label": "False BTS",
+            "at": [
+              2,
+              1
+            ],
+            "t": 2.8
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "f",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 3.5,
+            "route": [
+              "f",
+              "p"
+            ],
+            "text": "Active attack possible",
+            "kind": "reject"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.2,
+            "node": "p",
+            "kind": "ask"
+          },
+          {
+            "t": 3.2,
+            "node": "f",
+            "kind": "bad"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "GSM leaves room for a false base station",
+      "visual": "The phone stands alone with a question mark, then a tower labelled False BTS appears and reaches toward it.",
+      "animation": "False tower pops in at 2.8 s, is marked bad, and a red message travels to the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7.7,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "UMTS AKA: shared key",
+        "nodes": [
+          {
+            "id": "u",
+            "kind": "phone",
+            "label": "USIM"
+          },
+          {
+            "id": "n",
+            "kind": "vlr",
+            "label": "Serving"
+          },
+          {
+            "id": "a",
+            "kind": "auc",
+            "label": "AuC"
+          }
+        ],
+        "links": false,
+        "spans": [
+          {
+            "t": 0.5,
+            "from": "u",
+            "to": "a",
+            "label": "Secret key K",
+            "text": "Only USIM and AuC hold it"
+          },
+          {
+            "t": 4.4,
+            "from": "u",
+            "to": "n",
+            "label": "AUTN token",
+            "text": "Has a check code: MAC"
+          }
+        ],
+        "duration": 7.7
+      },
+      "on_screen_text": "UMTS AKA provides mutual authentication in 3G",
+      "visual": "USIM, serving network node and AuC in a row. One bar marks the key held by USIM and AuC only; a shorter bar shows the AUTN token between the serving network and the USIM.",
+      "animation": "The key bar grows first, skipping past the serving node; the AUTN bar appears as the narration names the token.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.7,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "The USIM checks first",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "Compute XMAC",
+            "detail": "compare with MAC in AUTN"
+          },
+          {
+            "t": 2.6,
+            "label": "If codes differ",
+            "detail": "reject authentication"
+          },
+          {
+            "t": 5,
+            "label": "If AUTN is accepted",
+            "detail": "send response RES"
+          }
+        ],
+        "duration": 7.7
+      },
+      "on_screen_text": "Check the network, then answer",
+      "visual": "Three cards: the comparison, then the two alternative outcomes, each starting with If.",
+      "animation": "Cards light one after another in time with the narration.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "The SIM type matters",
+        "nodes": [
+          {
+            "id": "u",
+            "kind": "phone",
+            "label": "USIM",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "vlr",
+            "label": "Serving net",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "auc",
+            "label": "AuC",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "phone",
+            "label": "GSM SIM",
+            "at": [
+              2,
+              0
+            ],
+            "t": 3.9
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "n",
+            "dashed": true
+          },
+          {
+            "from": "u",
+            "to": "n",
+            "dashed": true
+          },
+          {
+            "from": "s",
+            "to": "n",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "a",
+              "n",
+              "u"
+            ],
+            "text": "AuC-made AUTN is presented",
+            "kind": "ok"
+          },
+          {
+            "t": 2.3,
+            "route": [
+              "u",
+              "n"
+            ],
+            "text": "USIM answers with RES",
+            "kind": "ok"
+          },
+          {
+            "t": 4.5,
+            "route": [
+              "s",
+              "n"
+            ],
+            "text": "GSM authentication only",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.5,
+            "node": "u",
+            "kind": "ok"
+          },
+          {
+            "t": 5.6,
+            "node": "s",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "A 3G network alone is not enough",
+      "visual": "The serving network sits between the phones and the AuC. AUTN made by the AuC is presented to the USIM, which answers. A GSM SIM phone then uses GSM authentication only.",
+      "animation": "AUTN travels from AuC through the serving network to the USIM, RES returns, then the GSM SIM phone appears and runs GSM authentication.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c07"
+      ]
+    }
+  ]
+}

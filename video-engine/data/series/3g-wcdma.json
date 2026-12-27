@@ -295,9 +295,9 @@
           "title": "Serving, drift and controlling RNC",
           "idea": "SRNC and DRNC are roles of a connection; CRNC is the controlling role for a cell. Not all three are always distinct. Explains Iur.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "approved",
+          "topic_id": "T065",
+          "episode_folder": "T065-serving-drift-and-controlling-rnc",
           "reviewed": "codex-2026-12-22",
           "note": "On hold: no checkable HTML source for SRNC/DRNC/CRNC definitions (3GPP PDFs only); needs PDF support in the citation checker or an expert-supplied HTML source."
         },
@@ -328,7 +328,7 @@
           "title": "What is an MSC? CS call control and mobility",
           "idea": "Circuit-switched call control and mobility with its VLR; SMS involves an SMSC and signalling; from Release 4 the MSC can split into MSC Server and Media Gateway.",
           "accuracy_risk": "high",
-          "status": "gates_pending",
+          "status": "approved",
           "topic_id": "T058",
           "episode_folder": "T058-what-is-an-msc",
           "reviewed": "codex-web-2026-12-24"
@@ -359,16 +359,16 @@
           "title": "3G authentication: why the network proves itself too",
           "idea": "UMTS AKA gives mutual authentication; contrast with 2G, only if sourced.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "approved",
+          "topic_id": "T064",
+          "episode_folder": "T064-3g-authentication-why-the-network-proves"
         },
         {
           "id": "3G-02-12",
           "title": "PDP context: how a 3G phone gets an IP session",
           "idea": "A PDP context holds PDP type and address, APN, negotiated QoS and core-network context, not just 'an IP session'.",
           "accuracy_risk": "high",
-          "status": "gates_pending",
+          "status": "approved",
           "topic_id": "T061",
           "episode_folder": "T061-what-is-a-pdp-context",
           "links": "compare T022 DHCP vs attach",
@@ -379,7 +379,7 @@
           "title": "What is an APN? How the phone asks for a service",
           "idea": "The phone requests an APN naming an external network or service; the SGSN applies subscription and selection rules and selects the GGSN. A wrong APN breaks data.",
           "accuracy_risk": "high",
-          "status": "gates_pending",
+          "status": "approved",
           "topic_id": "T062",
           "episode_folder": "T062-what-is-an-apn",
           "reviewed": "codex-web-2026-12-25"
@@ -389,9 +389,9 @@
           "title": "Radio bearer, RAB and PDP context: three layers people confuse",
           "idea": "Radio bearer (radio), RAB (RNC to core) and PDP context (packet core session).",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "approved",
+          "topic_id": "T066",
+          "episode_folder": "T066-radio-bearer-rab-and-pdp-context",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -400,7 +400,7 @@
           "title": "Gn/Gp and GTP: how the SGSN reaches the GGSN",
           "idea": "Tunnelled user data between SGSN and GGSN; link to T026.",
           "accuracy_risk": "high",
-          "status": "gates_pending",
+          "status": "approved",
           "topic_id": "T063",
           "episode_folder": "T063-gtp-c-and-gtp-u",
           "reviewed": "codex-web-2026-12-25",
@@ -412,9 +412,9 @@
           "title": "After setup: where a 3G voice bearer runs",
           "idea": "Assumes registration, RRC and RAB setup and CS call control are done; shows the user-plane path only.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "approved",
+          "topic_id": "T067",
+          "episode_folder": "T067-after-setup-where-a-3g-voice",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -422,9 +422,9 @@
           "title": "After PDP activation: where an IP packet runs",
           "idea": "Assumes attach and PDP context activation are done; shows phone, Node B, RNC, SGSN, GGSN, internet.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "approved",
+          "topic_id": "T068",
+          "episode_folder": "T068-after-pdp-activation-where-an-ip",
           "links": "compare T046 and T022",
           "reviewed": "codex-2026-12-22"
         },
@@ -433,9 +433,9 @@
           "title": "Why early UTRAN commonly used ATM, and how IP transport entered later",
           "idea": "Migration timing was operator and vendor specific; state only sourced facts.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "approved",
+          "topic_id": "T069",
+          "episode_folder": "T069-early-utran-commonly-used-atm-and",
           "links": "compare T038 backhaul",
           "reviewed": "codex-2026-12-22"
         }
@@ -473,27 +473,27 @@
           "title": "What is WCDMA? One paragraph, no maths",
           "idea": "Wideband CDMA: users share the same frequency and are told apart by codes.",
           "accuracy_risk": "low",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "approved",
+          "topic_id": "T070",
+          "episode_folder": "T070-what-is-wcdma-one-paragraph-no"
         },
         {
           "id": "3G-03-02",
           "title": "CDMA with an analogy: why many users can share one channel",
           "idea": "Careful analogy; state where it breaks down.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "approved",
+          "topic_id": "T071",
+          "episode_folder": "T071-cdma-with-an-analogy-why-many"
         },
         {
           "id": "3G-03-03",
           "title": "What is spreading? Multiplying symbols by a faster code",
           "idea": "Spreading is applied to modulated symbols; channel coding is separate.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "approved",
+          "topic_id": "T072",
+          "episode_folder": "T072-what-is-spreading-multiplying-symbols-by",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -501,18 +501,18 @@
           "title": "Chip rate 3.84 Mcps: what the number means",
           "idea": "Chips per second versus bits per second; the 5 MHz carrier.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "approved",
+          "topic_id": "T073",
+          "episode_folder": "T073-chip-rate-3-84-mcps-what"
         },
         {
           "id": "3G-03-05",
           "title": "Spreading factor and processing gain",
           "idea": "Higher spreading factor means lower symbol rate and more processing gain, not automatic error protection.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "approved",
+          "topic_id": "T074",
+          "episode_folder": "T074-spreading-factor-and-processing-gain",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -520,8 +520,8 @@
           "title": "Channelisation codes: separate physical channels",
           "idea": "Downlink channels of a cell are orthogonal; uplink users are not orthogonal in the same way.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
+          "status": "topic_added",
+          "topic_id": "T075",
           "episode_folder": null,
           "reviewed": "codex-2026-12-22"
         },
@@ -530,9 +530,9 @@
           "title": "Scrambling codes: cells in the downlink, UEs in the uplink",
           "idea": "Downlink scrambling is cell-specific; uplink scrambling is normally UE-specific. Different job from channelisation.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "approved",
+          "topic_id": "T076",
+          "episode_folder": "T076-scrambling-codes-cells-in-the-downlink",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -550,8 +550,8 @@
           "title": "The near-far problem in CDMA",
           "idea": "The symptom: a close phone can drown a far one. Teach this before 03-09.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
+          "status": "topic_added",
+          "topic_id": "T077",
           "episode_folder": null,
           "reviewed": "codex-2026-12-22"
         },
@@ -560,9 +560,9 @@
           "title": "Power control: why the phone and Node B keep adjusting power",
           "idea": "The remedy: closed-loop fast power control (about 1500 times a second, only if sourced).",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "approved",
+          "topic_id": "T078",
+          "episode_folder": "T078-power-control-why-the-phone-and",
           "reviewed": "codex-2026-12-22"
         },
         {

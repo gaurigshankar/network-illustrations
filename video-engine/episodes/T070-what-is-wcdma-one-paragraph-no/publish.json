@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T070",
+  "inputs_hash": "sha256:aa4fadf769e3124548700d40df0c90c8755d09ffd80aa3ae4a3ac22ba5d6601b",
+  "titles": [
+    "What Is WCDMA? A Simple Explanation Without Maths",
+    "WCDMA Explained: One Frequency, Many Phones",
+    "How WCDMA Tells Phones Apart Using Codes"
+  ],
+  "descriptions": {
+    "youtube": "What is WCDMA? Many users can share the same frequency at the same time, and codes tell them apart. This short covers the wide band, the two code jobs and the power that users share on the downlink.\n\nSimplified or left out: the spreading maths, the 3.84 Mchip/s chip rate, code families and code trees, soft handover, and frequency reuse between cells. The scrambling code line describes dedicated FDD uplink channels; random access is left out. On the FDD downlink, each cell has one primary scrambling code, and channelisation codes separate dedicated channels sent at the same time under the same scrambling code. Secondary scrambling codes are left out. The power line describes the downlink; uplink interference is not covered. TDD mode and the time sharing used by HSDPA are also left out.\n\nSources:\n- 3GPP TS 25.201, Physical layer - general description (Release 99), clauses 4.2.1 and 4.2.3\n- 3GPP TS 25.211, Physical channels and mapping of transport channels onto physical channels (FDD), clause 5\n- 3GPP TS 25.213, Spreading and modulation (FDD), clause 5.2.2\n- 3GPP TS 25.430, UTRAN Iub interface: general aspects and principles, clause 5.2.6.6\n- UMTS Terrestrial Radio Access (UTRA); Concept evaluation (UMTS 30.06), ETSI TR 101 146, WCDMA concept description\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Many phones, one frequency, same time. In WCDMA, codes tell them apart. On dedicated FDD uplink channels, scrambling codes separate the phones, and channelisation codes separate channels from the same source. On the downlink, users share transmit power. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#Telecom",
+    "#RAN",
+    "#TelecomEngineer",
+    "#InterviewPrep"
+  ],
+  "pinned_comment": "Short version: many WCDMA users can share the same frequency at the same time. On dedicated FDD uplink channels, scrambling codes separate the phones; channelisation codes separate channels sent by the same source. On the FDD downlink, channelisation codes separate dedicated channels sent at the same time under the same scrambling code. Simplified here: the spreading maths, random access, secondary scrambling codes and uplink interference.",
+  "engagement_question": "How would you explain WCDMA in one sentence in an interview?",
+  "references": [
+    "3GPP TS 25.201: Physical layer - general description, clause 4.2.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "TELCOM 2720 slides 12: UMTS, PDF page 6: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "UMTS Terrestrial Radio Access (UTRA); Concept evaluation (UMTS 30.06), WCDMA concept description, PDF page 16: https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+    "TELCOM 2720 slides 12: UMTS, PDF page 7: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.201: Physical layer - general description, clause 4.2.3, PDF page 10: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "3GPP TS 25.201: Physical layer - general description, clause 4.2.3, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "TELCOM 2720 slides 12: UMTS, PDF page 9: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 5.2.2: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/18.00.00_60/ts_125213v180000p.pdf",
+    "3GPP TS 25.430: UTRAN Iub interface: general aspects and principles, clause 5.2.6.6: https://www.etsi.org/deliver/etsi_ts/125400_125499/125430/15.00.00_60/ts_125430v150000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T070-what-is-wcdma-one-paragraph-no/20261227T035943Z-c99188/cover.png"
+}

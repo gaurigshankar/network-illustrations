@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "topic_id": "T076",
+  "inputs_hash": "sha256:5aa013cd8a4a43629819e5ac7dbc9c875b24c20c56a780e79a086cfd94be87d8",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The narration never explicitly establishes the FDD scope. UMTS TDD uses cell-specific scrambling codes and user-specific channelisation codes, including in the uplink. The concluding rule in b06 therefore cannot be generalised to all 3G systems.",
+          "fix": "In 3G WCDMA FDD, a scrambling code can relate to a cell or a phone. What decides which?",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The primary scrambling code and UTRAN Cell Identifier are distinct parameters. Using an ID label for a scrambling code risks conflating them.",
+          "fix": "Each cell displays its illustrative primary scrambling code number, labelled PSC.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "An individual PRACH preamble uses one scrambling code from the associated group.",
+          "fix": "The UE transmits a preamble using one scrambling code from the group associated with the cell's primary scrambling code.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Downlink OVSF orthogonality applies to appropriately allocated, time-aligned channels sharing a scrambling code. Channels using different primary or secondary scrambling codes lack guaranteed mutual orthogonality, even within one cell. This condition also matters for claim c06.",
+          "fix": "On the downlink, OVSF codes preserve orthogonality between appropriately allocated, time-aligned channels sharing the same scrambling code.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "3G FDD also encompasses other radio technologies, including cdma2000. The specific scrambling-code rules discussed here belong to UMTS FDD.",
+          "fix": "In WCDMA, a scrambling code can point to a cell or to a phone. Use WCDMA or UMTS FDD consistently in the cover and published text.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "In the last tile the vertical dotted guide lines run down through the dimmed 'Downlink: cell' label and its pill. The dimmed label is also hard to read, just when the closing comparison needs both directions.",
+          "fix": "Stop or break the guide lines around the labels, and keep 'Downlink: cell' at near-full brightness in the final frame so both answers read together.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "While the narration says channelisation codes keep one UE's own channels orthogonal, UE A has only a single dotted path with one tick. The several channels of one UE are never shown, and only the banner text carries the idea.",
+          "fix": "Draw two or three parallel, labelled channel lines from UE A to the cell, each with its own channelisation code tag, sharing one UE scrambling code.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "As the narration starts 'Random access preamble codes', the only arrow on screen is 'Downlink: cell's primary code'. The PRACH preamble arrow appears later, so the viewer may at first take the downlink arrow to be the preamble.",
+          "fix": "Show the PRACH preamble arrow from the start of the beat, or dim the downlink arrow as background context and highlight the preamble as soon as it is named.",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The closing banner 'Normally; preambles differ' is cryptic. It does not say what the preambles differ from or how.",
+          "fix": "Use an explicit banner such as 'Exception: RACH preambles are tied to the cell'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T068",
+  "inputs_hash": "sha256:5b4c5bf0e4446006dea7425180fc20aad49b76ddebd7a46a04f068956aa2dc0f",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Beat b03 must show the flow. Use core-map with a phone, Node B and an RNC labelled \"Serving RNC\" (the rnc drawing, the same one as in b04 and b05), and send a packet from the phone through Node B to the Serving RNC while the narration says higher radio protocols reach it. Keep the narration unless a claim requires a change.",
+          "fix": "This is a picture change for the storyboard step: b03 should use core-map with phone, Node B and an RNC labelled \"Serving RNC\", and send a packet from the phone through Node B to the Serving RNC. c02 supports that flow. The second b03 sentence is unchanged; the first changes only because of F4.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The cover and standalone narration present the SGSN as an unavoidable user-plane hop. Release 7 introduced optional Direct Tunnel functionality that bypasses it. The published description supplies this qualification, but the video itself lacks an explicit release boundary.",
+          "fix": "Use «Where your Rel-99 UMTS packet goes» and establish the Release 99 scope in the narration.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "With IPv6 stateless address autoconfiguration, the SGSN and GGSN need only the prefix. The phone can generate different IPv6 addresses without updating either node's PDP context.",
+          "fix": "On-screen: «Three PDP context holders». Narration: «The phone, SGSN and GGSN each hold PDP context information.»",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The picture implies that the entire physical layer always terminates at Node B. With FDD macrodiversity, a physical-layer combining and splitting function terminates in the serving RNC.",
+          "fix": "Scope the diagram and narration to a Release 99 dedicated channel without macrodiversity. Label the scene «DCH without macrodiversity».",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "At 27.46s the packet envelope sits on top of the 'GTP-U' pill on the RNC–SGSN link, so only 'G' and a sliver of 'U' show, just as the tunnel is introduced.",
+          "fix": "Move the GTP-U pill above the link, or run the envelope along a path that does not cover the label.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The 'Serving RNC' label is noticeably smaller than the other node labels and hard to read on a phone.",
+          "fix": "Set it to the same size as the 'Node B' and 'Phone' labels.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "At 40.12s the Node B, RNC and SGSN are dimmed to focus on Gi, so the four-box answer to the opening question is faded near the end.",
+          "fix": "After the Gi highlight, relight all four boxes (Node B, RNC, SGSN, GGSN) together for the closing hold.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

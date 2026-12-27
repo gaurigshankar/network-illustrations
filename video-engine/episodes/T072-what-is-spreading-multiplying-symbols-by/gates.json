@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T072",
+  "slug": "what-is-spreading-multiplying-symbols-by",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:436ceffc500f7fc9174a4da9b309d6111295b121a133ace0ce4e63210abe771b",
+      "approved_at": "2026-12-27T07:12:05Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:46605a4fbf1a3f48777f515f195fa702090342db950fb9fb3d35ee1f41324188",
+      "approved_at": "2026-12-27T07:12:09Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:46605a4fbf1a3f48777f515f195fa702090342db950fb9fb3d35ee1f41324188",
+      "approved_at": "2026-12-27T07:12:12Z",
+      "by": "author",
+      "approved_run": "20261227T041219Z-fd2dca",
+      "approved_video_sha256": "sha256:a2fdb05ed5791fa7dd88d892a703551c0f3dec71f28a43b259343cca186c3ed9"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T076",
+  "slug": "scrambling-codes-cells-in-the-downlink",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:2b5a4883ef212dceeb0b465f279f5c11cfa7edd2af03da332c4574190a781ce9",
+      "approved_at": "2026-12-27T07:12:43Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:5aa013cd8a4a43629819e5ac7dbc9c875b24c20c56a780e79a086cfd94be87d8",
+      "approved_at": "2026-12-27T07:12:47Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:5aa013cd8a4a43629819e5ac7dbc9c875b24c20c56a780e79a086cfd94be87d8",
+      "approved_at": "2026-12-27T07:12:50Z",
+      "by": "author",
+      "approved_run": "20261227T031441Z-a8d1ad",
+      "approved_video_sha256": "sha256:a8b04ea35f3109054e80b686c3a29ef75616c4f106f7bdb2999ce46ac8ecdad1"
+    }
+  }
+}

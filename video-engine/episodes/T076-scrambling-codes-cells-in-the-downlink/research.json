@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "topic_id": "T076",
+  "inputs_hash": "sha256:862df1356a5c3921c30b26735fcf98398b18054f191e3eefed95ed42f08b6e02",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Spreading is two operations. The first, channelisation, turns every data symbol into several chips and so increases the signal bandwidth. Scrambling is the second.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.1, PDF page 8",
+        "excerpt": "it consists of two operations. the first is the channelization operation, which transforms every data symbol into a number of chips, thus increasing the bandwidth of the signal.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "applied on top of channelization spreading – separates transmissions from different sources",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Downlink: each cell is allocated exactly one primary scrambling code.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 5.2.2, PDF page 21",
+        "excerpt": "each cell is allocated one and only one primary scrambling code.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "uplink effect: separate mobiles from each other – downlink effect: separate base stations from each other",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "A cell is not limited to that one code. Some downlink channels always use the primary code, while the others may use it or a secondary code from the set tied to it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 5.2.2, PDF page 21",
+        "excerpt": "the other downlink physical channels can be transmitted with either the primary scrambling code or a secondary scrambling code from the set associated with the primary scrambling code of the cell.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Uplink (FDD, dedicated channels): the transmissions of different UEs are separated by their scrambling codes.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/07.01.00_60/tr_125922v070100p.pdf",
+        "locator": "clause 8.1.2, PDF page 51",
+        "excerpt": "in the uplink the transmissions of ues are separated by their scrambling codes",
+        "version": "V7.1.0",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:d6f0a67a47c129bf91f21b00ecbeda52ecb5370ccbe45e15fb62329a5d29b154"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "uplink effect: separate mobiles from each other – downlink effect: separate base stations from each other",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "ShareTechNote: UMTS Scrambling Code",
+          "publication": "sharetechnote.com",
+          "type": "blog",
+          "url": "https://www.sharetechnote.com/html/Handbook_UMTS_ScramblingCode.html",
+          "locator": "uplink DPCH section (web page)",
+          "excerpt": "the sum is multiplied by s dpch,n , the uplink scrambling code number n of this ue.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "3GPP RAN plenary document RP-040379 (meeting input, not a specification)",
+          "publication": "3GPP TSG-RAN #25",
+          "type": "3gpp",
+          "url": "https://www.3gpp.org/ftp/tsg_ran/tsg_ran/TSGR_25/Docs/PDF/RP-040379.pdf",
+          "locator": "PDF page 11",
+          "excerpt": "the i and q branches are then spread to the chip rate with two different channelization codes and subsequently complex scrambled by a ue specific complex scrambling code cscramb.",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Uplink channelisation has a different job: its OVSF codes keep one user's own physical channels orthogonal to each other.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.3.1.1, PDF page 11",
+        "excerpt": "ovsf) codes that preserve the orthogonality between a user's different physical channels.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "separates transmissions from the same source – uplink: used to separate different physical channels from the same ue",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Downlink uses the same kind of OVSF channelisation codes to keep downlink channels orthogonal, including channels with different rates and spreading factors.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 5.2.1, PDF page 20",
+        "excerpt": "namely orthogonal variable spreading factor (ovsf) codes that preserve the orthogonality between downlink channels of different rates and spreading factors.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "downlink: used to separate transmissions to different physical channels and different ues",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Why 'normally': random access (PRACH) preamble scrambling codes are tied to the cell. Each cell's group of them maps one-to-one to its downlink primary scrambling code.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.3.3.2, PDF page 17",
+        "excerpt": "there is a oneto-one correspondence between the group of prach preamble scrambling codes in a cell and the primary scrambling code used in the downlink of the cell.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "ShareTechNote: UMTS Scrambling Code",
+          "publication": "sharetechnote.com",
+          "type": "blog",
+          "url": "https://www.sharetechnote.com/html/Handbook_UMTS_ScramblingCode.html",
+          "locator": "PRACH scrambling code section (web page)",
+          "excerpt": "there are 8192 prach preamble scrambling codes, in 512 groups of 16. the group belongs to the downlink primary scrambling code m of the cell.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Scrambling spreads the signal.' In TS 25.213, channelisation is the step that turns symbols into chips and widens the bandwidth; scrambling is then applied to the already spread signal (clause 4.1).",
+    "'One cell = one scrambling code.' A cell has exactly one primary code, but some downlink channels may use a secondary code from the associated set.",
+    "'Uplink scrambling is always per UE.' PRACH scrambling codes are tied to the cell. This is also an FDD statement: a TDD study (3GPP TR 25.804, RP-040516, PDF page 21) speaks of UEs sharing the same cell-specific scrambling sequence.",
+    "'Channelisation codes identify users.' In the uplink they separate one UE's own channels. In the downlink they separate channels sent under a cell's scrambling code, which can belong to different UEs (the Pittsburgh slides say this)."
+  ],
+  "surprising_facts": [
+    "The same OVSF code family is used in both directions, but it keeps one UE's channels apart in the uplink and the cell's downlink channels apart in the downlink.",
+    "The downlink primary scrambling codes are numbered n = 16*i with i = 0 to 511, so there are only 512 of them and they must be reused across a network (the reuse point is an inference, not quoted). Each comes with a set of 15 secondary codes (TS 25.213 clause 5.2.2).",
+    "A UE's PRACH scrambling code is tied to the cell's downlink code, not to the UE.",
+    "In TDD, the study report TR 25.804 describes UEs sharing a cell-specific scrambling sequence, the opposite of the FDD uplink picture."
+  ],
+  "visual_opportunities": [
+    "Downlink: two towers, each painted with its own colour (primary scrambling code). Inside one cell, several streams sit on separate lanes (OVSF codes).",
+    "Uplink: several phones send to one tower, each with its own colour (UE scrambling code). Inside each phone's beam, the lanes are its own data and control channels (OVSF).",
+    "Two-step pipeline: symbol, then channelisation (one symbol splits into SF chips and the bandwidth widens), then scrambling (chips change colour but their count stays the same). The unchanged chip count follows from the spec's description of scrambling a spread signal; check it before showing a number.",
+    "The same OVSF lane labels appear inside two different phones with no clash, because the phones' scrambling colours differ. This is an inference from c04 and c05.",
+    "Small footnote badge for the exception: a random access knock uses a code tied to the cell's colour."
+  ]
+}

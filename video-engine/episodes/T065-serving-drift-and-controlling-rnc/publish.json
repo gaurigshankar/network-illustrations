@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T065",
+  "inputs_hash": "sha256:52b20df38a8a5a2b283d1c6166ea543d51aea433d669fa152fdedb196932cfad",
+  "titles": [
+    "Serving, Drift and Controlling RNC Explained",
+    "SRNC vs DRNC vs CRNC in 3G UMTS",
+    "What Is a Drift RNC? 3G Iur Explained"
+  ],
+  "descriptions": {
+    "youtube": "A 3G phone can use a cell that belongs to a different RNC from the one serving it. This short separates the three RNC roles: serving and drift (SRNC and DRNC) belong to a phone's connection, while controlling (CRNC) relates to a Node B. It also shows what Iur carries between them.\n\nSimplified or left out: the Release 99 overall description defines the serving and drift roles for the RNS, the radio network subsystem. We say RNC, its controller, to keep the story short. The story shows one phone and one drift RNC. Drift RNSs join only when required, so a connection may have none. The controlling and serving RNC for a user can be separate, but do not have to be. Iur signalling, common channels and serving RNC relocation are not covered.\n\nSources (3GPP Release 99):\n- TS 25.401, UTRAN Overall Description, clauses 3.1 and 6\n- TS 25.301, Radio Interface Protocol Architecture, clause 5.6\n- TS 25.420, UTRAN Iur Interface General Aspects and Principles, clause 4.4.2\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "One phone, two RNCs: which one is in charge? In classic 3G, the serving RNC runs the phone's radio connection. A drift RNC lends radio resources when the phone needs its cells. Controlling is a separate idea: each Node B has one controlling RNC. Simplified from 3GPP Release 99. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#UTRAN",
+    "#RNC",
+    "#Iur",
+    "#Telecom",
+    "#TelecomInterview",
+    "#RAN"
+  ],
+  "pinned_comment": "Quick recap: serving and drift are roles in one phone's connection. Controlling is a role toward a Node B. Drift joins only when required, so a connection may have no drift RNC. Strictly, Release 99 defines serving and drift for the RNS; we say RNC here for simplicity.",
+  "engagement_question": "How would you explain serving versus controlling RNC in an interview?",
+  "references": [
+    "3GPP TS 25.401 UTRAN Overall Description, clause 3.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "3G & 4G Mobile Communication Systems, Chapter III, slide 12, PDF page 12: https://www.ant.uni-bremen.de/sixcms/media.php/102/10571/3G%20&%204G%20Mobile%20Communication%20Systems%20-%20Chapter%20III.pdf",
+    "3GPP TS 25.401 UTRAN Overall Description, clause 6 (UTRAN architecture), PDF page 13: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "3GPP TS 25.420 UTRAN Iur Interface General Aspects and Principles, clause 4.4.2, PDF page 10: https://www.etsi.org/deliver/etsi_ts/125400_125499/125420/03.05.00_60/ts_125420v030500p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T065-serving-drift-and-controlling-rnc/20261226T233220Z-f90881/cover.png"
+}

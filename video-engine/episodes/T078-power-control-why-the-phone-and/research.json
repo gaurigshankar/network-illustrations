@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "topic_id": "T078",
+  "inputs_hash": "sha256:1ae64098fe18799804fa8fd3f8914915c44d026c1cd671845879009d7cae7efb",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "UMTS controls transmit power to keep interference to a minimum while keeping connection quality.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN overall description",
+        "publication": "ETSI TS 125 401 V3.10.0",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 7.2.4.8, PDF page 24",
+        "excerpt": "this group of functions controls the level of the transmitted power in order to minimise interference and keep the quality of the connections.",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse and Viswanath)",
+          "publication": "Stanford author PDF",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "chapter 4 summary, PDF page 29 (teaches IS-95 CDMA)",
+          "excerpt": "intra-cell interference is managed via power control. accurate closedloop power control is particularly important for combating the near–far problem in the uplink.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In FDD, the fast inner loop for the uplink is in the Node B, and its quality target is set by a separate outer loop in the serving RNC.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN overall description",
+        "publication": "ETSI TS 125 401 V3.10.0",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 7.2.4.8.1, PDF page 24",
+        "excerpt": "the function ul outer loop power control (located in the srnc) sets the target quality for the ul inner loop power control function (located in node b).",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS (D. Tipper)",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 23",
+          "excerpt": "rnc sets sir target for service bts sends power control bits to ms (ue) (1500 times/sec)",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The Node B (the serving cell) compares the estimated uplink SIR with the target: above target it sends TPC command 0, below target it sends TPC command 1.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214 V3.12.0",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.2.1, PDF page 13",
+        "excerpt": "if sirest > sirtarget then the tpc command to transmit is \"0\", while if sirest < sirtarget then the tpc command to transmit is \"1\".",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS (D. Tipper)",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 24",
+          "excerpt": "if measured sir is higher than the target sir, – the base station will command the ms to lower the power: – if it is too low, it will command the mobile station to increase its power:",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "For a phone not in soft handover using algorithm 1, a received 0 means step power down and a received 1 means step power up.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214 V3.12.0",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.2.2 (algorithm 1), PDF page 14",
+        "excerpt": "if the received tpc command is equal to 0 then tpc_cmd for that slot is –1. - if the received tpc command is equal to 1, then tpc_cmd for that slot is 1.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse and Viswanath)",
+          "publication": "Stanford author PDF",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "PDF page 19 (IS-95, not UMTS: same principle, different rate)",
+          "excerpt": "the command is to increase (decrease) power by 1 db if the measured sinr is below (above) a threshold.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "With algorithm 1, the network configures the phone's power step as 1 dB or 2 dB.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214 V3.12.0",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.2.1, PDF page 13",
+        "excerpt": "if \"tpc-stepsize\" has the value \"db1\", then the layer 1 parameter ∆tpc shall take the value 1 db and if \"tpc-stepsize\" has the value \"db2\", then ∆tpc shall take the value 2 db.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "A 10 ms radio frame has 15 slots, each one power-control period, which works out to 1500 periods per second.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211 V3.12.0",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.2.1 (uplink DPCH frame structure), PDF page 11",
+        "excerpt": "each radio frame of length 10 ms is split into 15 slots, each of length tslot = 2560 chips, corresponding to one power-control period.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS (D. Tipper)",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 24",
+          "excerpt": "the measured-command-react cycle is executed a rate of 1500 times per second (1.5 khz) for each mobile station (inner loop).",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The control also runs the other way: the phone generates TPC commands that control the network's downlink transmit power.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214 V3.12.0",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.2.1.2.1, PDF page 22",
+        "excerpt": "the ue shall generate tpc commands to control the network transmit power and send them in the tpc field of the uplink dpcch.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS (D. Tipper)",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 24",
+          "excerpt": "downlink, same closed-loop power control technique is used but the motivation is different:",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"The RNC does the 1500-per-second adjustment.\" In FDD the uplink inner loop is in the Node B. The serving RNC runs the outer loop that sets the target.",
+    "\"The Node B tells the phone an exact power level.\" The command is a single up or down value (0 or 1). The phone applies a configured step.",
+    "\"The loop aims for equal or maximum signal strength.\" The inner loop aims at a signal-to-interference ratio (SIR) target, not a raw power level.",
+    "\"The phone's power changes 1500 times a second in every configuration.\" Commands go once per slot, but with algorithm 2 (no soft handover) the phone holds power for 4 slots and can change only in the 5th (TS 25.214 clause 5.1.2.2.3, PDF page 15).",
+    "\"Fast power control cancels all fading at any speed.\" Tse and Viswanath say this of IS-95's 800 Hz loop: it does not track fast multipath fading at vehicular speeds. Do not show the UMTS loop perfectly flattening every fade.",
+    "\"1500 Hz applies to all of 3G.\" This evidence is for UMTS FDD (WCDMA). IS-95 uses 800 Hz, and TDD differs."
+  ],
+  "surprising_facts": [
+    "Each command is a single value: 0 or 1. There is no 'stay the same' command in algorithm 1.",
+    "There are 15 power-control periods in every 10 ms frame, one every two-thirds of a millisecond (arithmetic from c06).",
+    "Algorithm 2 (Rel-99) processes commands in groups of 5 slots, so the phone's power stays put for the first 4 slots of each group (TS 25.214 clause 5.1.2.2.3, PDF page 15).",
+    "Two loops are nested: a fast one that chases an SIR target, and a slower one in the RNC that moves the target itself."
+  ],
+  "visual_opportunities": [
+    "Loop diagram: phone transmits, Node B measures SIR against a target line, sends a 0 or 1 arrow down, phone steps down or up.",
+    "A SIR trace zig-zagging in small 1 dB steps around a target line. It never sits exactly on the line.",
+    "A 10 ms frame cut into 15 slots that tick past, each firing one command, with a counter reaching 1500 per second.",
+    "Near-far scene: a close phone and a far phone, with their received levels at the Node B being pulled toward what each needs. Label it as the reason, without claiming a figure.",
+    "Two nested rings: a fast inner ring at the Node B and a slow outer ring from the RNC nudging the target line up or down.",
+    "A mirrored arrow showing the downlink: the phone now sends the commands to the network."
+  ]
+}

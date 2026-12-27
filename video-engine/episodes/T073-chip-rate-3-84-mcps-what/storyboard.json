@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "topic_id": "T073",
+  "inputs_hash": "sha256:9298098438730afa75bcb9770bf9577de8ec893b873828e9047cc74a06d1632b",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Why 3.84 Mcps isn't the data rate",
+    "scene_module": "radio-band",
+    "params": {
+      "title": "Chips are not data",
+      "view": "spread",
+      "before": {
+        "t": 0,
+        "label": "Data symbols"
+      },
+      "after": {
+        "t": 0.4,
+        "label": "3.84 Mcps of chips"
+      },
+      "width": "about 5 MHz",
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "3G WCDMA on air",
+        "actors": [
+          "Node B",
+          "Phone"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "3,840,000 chips",
+            "sub": "every second"
+          },
+          {
+            "t": 3.2,
+            "from": 0,
+            "to": 1,
+            "label": "Data rate?",
+            "sub": "not the same number"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "3.84 million chips per second. Data rate?",
+      "visual": "Base station and phone lifelines. A chip stream figure travels down to the phone, then the data-rate question follows.",
+      "animation": "The chip message travels at 0.3 s; the question message arrives at 3.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 4.2,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "One symbol, many chips",
+        "view": "share",
+        "total": "1 data symbol",
+        "names": [
+          "Chip 1",
+          "Chip 2",
+          "Chip 3",
+          "Chip 4"
+        ],
+        "stages": [
+          {
+            "t": 0.3,
+            "shares": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "text": "Spreading makes chips"
+          },
+          {
+            "t": 2.3,
+            "shares": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "text": "Example: 4 chips per symbol"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Chips aren't data",
+      "visual": "A single bar standing for one data symbol, divided into four equal chip blocks as an example.",
+      "animation": "The symbol bar appears split into chips at 0.3 s; the example caption changes at 2.3 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.2,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Finding the symbol rate",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Spreading factor",
+            "detail": "SF = chips per data symbol"
+          },
+          {
+            "t": 2.6,
+            "label": "3.84 Mcps ÷ SF",
+            "detail": "chip rate stays the same"
+          },
+          {
+            "t": 4.4,
+            "label": "= Symbol rate",
+            "detail": "data symbols per second"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Symbol rate = chip rate ÷ SF",
+      "visual": "Three stacked cards build the division: spreading factor, chip rate divided by it, then symbol rate.",
+      "animation": "Cards light one after another at 0.3, 2.6 and 4.4 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Same chips, two SFs",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "3.84 Mcps",
+            "detail": "3,840,000 chips per second"
+          },
+          {
+            "t": 1.4,
+            "label": "SF 256",
+            "detail": "15,000 symbols per second"
+          },
+          {
+            "t": 4.4,
+            "label": "SF 4",
+            "detail": "960,000 symbols per second"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "SF 256: 15,000/s. SF 4: 960,000/s.",
+      "visual": "The fixed chip rate on top, with the two spreading factors and their symbol rates stacked below for comparison.",
+      "animation": "The SF 256 card lights at 1.4 s and the SF 4 card at 4.4 s; earlier cards keep their numbers.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "Why it's called wideband",
+        "view": "spread",
+        "before": {
+          "t": 0.3,
+          "label": "Before spreading",
+          "text": "Narrow signal"
+        },
+        "after": {
+          "t": 1.6,
+          "label": "After spreading",
+          "text": "Wideband CDMA (WCDMA)"
+        },
+        "width": "about 5 MHz",
+        "duration": 5
+      },
+      "on_screen_text": "About 5 MHz: wideband CDMA",
+      "visual": "A narrow, tall block of signal on a frequency axis widens into a low, wide band of about 5 MHz.",
+      "animation": "The narrow block appears at 0.3 s and stretches out from 1.6 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.4,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "Count chips or symbols?",
+        "view": "share",
+        "total": "1 data symbol (SF 4)",
+        "names": [
+          "Chip",
+          "Chip",
+          "Chip",
+          "Chip"
+        ],
+        "stages": [
+          {
+            "t": 0.3,
+            "shares": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "text": "3.84M/s counts these chips"
+          },
+          {
+            "t": 3,
+            "shares": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "text": "SF sets the symbol rate"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "3.84 million counts chips, not data",
+      "visual": "The one-symbol bar returns with its four chips, tying the chip count and the spreading factor together.",
+      "animation": "The chip blocks appear at 0.3 s; the caption switches to the spreading factor at 3.0 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    }
+  ]
+}

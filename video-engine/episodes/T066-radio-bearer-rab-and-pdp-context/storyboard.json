@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "topic_id": "T066",
+  "inputs_hash": "sha256:9bbe2aec2edec5094acb95278298ea00a26bee3e199bbbd4639fff5a439c462c",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "RAB released. PDP context still active?",
+    "scene_module": "path-spans",
+    "params": {
+      "title": "RAB vs PDP context",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone"
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "RNC"
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "label": "CN edge"
+        },
+        {
+          "id": "g",
+          "kind": "ggsn",
+          "label": "GGSN"
+        }
+      ],
+      "spans": [
+        {
+          "t": 0,
+          "from": "p",
+          "to": "s",
+          "label": "RAB",
+          "text": "Can be released"
+        },
+        {
+          "t": 0,
+          "from": "p",
+          "to": "g",
+          "label": "PDP context",
+          "text": "Can stay active"
+        }
+      ],
+      "traffic": false,
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.6,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "One gone, one stays?",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "RAB",
+            "detail": "Released"
+          },
+          {
+            "t": 2.2,
+            "label": "PDP context",
+            "detail": "Still active. How?"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "RAB released. PDP context active?",
+      "visual": "Two large cards: the RAB marked released, then the PDP context marked still active with a question.",
+      "animation": "The RAB card lights at 0.3 s. The PDP context card lights at 2.2 s as the question is asked.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.8,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Classic 3G radio",
+        "labels": {
+          "uu": "Radio",
+          "rnc": "RNC"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0.3,
+          "towers": 0.5,
+          "iub": 0.9,
+          "rnc": 1.2
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers",
+              "iub",
+              "rnc"
+            ]
+          },
+          {
+            "t": 2.4,
+            "ids": [
+              "phones",
+              "uu"
+            ]
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Radio layer 2's service: a radio bearer",
+      "visual": "The 3G access network with phones, the radio link, towers and the RNC, then attention narrows to the phone and radio side.",
+      "animation": "The access network builds in the first 1.2 s. At 2.4 s everything dims except the phones and the radio link.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8.8,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "What makes a RAB",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC"
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "CN edge"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "s",
+            "label": "RAB",
+            "text": "Phone to core network edge"
+          },
+          {
+            "t": 4.6,
+            "from": "p",
+            "to": "r",
+            "label": "Radio bearer",
+            "text": "Radio part"
+          },
+          {
+            "t": 6.6,
+            "from": "r",
+            "to": "s",
+            "label": "Iu bearer",
+            "text": "Iu part"
+          }
+        ],
+        "duration": 8.8
+      },
+      "on_screen_text": "RAB = radio bearer + Iu bearer",
+      "visual": "Phone, RNC and core network edge in a row. A long RAB bar spans phone to edge, then two shorter bars show its pieces.",
+      "animation": "The RAB bar draws at 0.4 s. The radio bearer bar appears at 4.6 s and the Iu bearer bar at 6.6 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "PDP context: further",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0.6
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 1
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "r",
+            "dashed": true
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.5,
+            "route": [
+              "p",
+              "r",
+              "s",
+              "g"
+            ],
+            "text": "PDP context: phone to GGSN",
+            "kind": "packet"
+          },
+          {
+            "t": 4.3,
+            "route": [
+              "p",
+              "r",
+              "s",
+              "g"
+            ],
+            "text": "Packets travel over it",
+            "kind": "packet"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "PDP context: phone to GGSN",
+      "visual": "Map from phone through RNC and SGSN to the GGSN, with packets running the whole way, past the core network edge.",
+      "animation": "Nodes appear in the first second. A packet travels phone to GGSN at 1.5 s and again at 4.3 s, with the route lit.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7.7,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Release with preservation",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC"
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN"
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "g",
+            "label": "PDP context",
+            "text": "Kept: preservation procedure"
+          },
+          {
+            "t": 5.2,
+            "from": "p",
+            "to": "s",
+            "label": "RAB again",
+            "text": "Re-established later"
+          }
+        ],
+        "traffic": false,
+        "duration": 7.7
+      },
+      "on_screen_text": "Not detach or PDP deactivation. Streaming/conversational: max 0 kbit/s",
+      "visual": "The same path with only the PDP context bar, marked as kept by the preservation procedure. A note rules out GPRS detach and PDP deactivation, and gives the 0 kbit/s maximum bit rate for streaming and conversational contexts. Later the RAB bar returns underneath.",
+      "animation": "The PDP context bar and its condition draw at 0.4 s and hold alone. The RAB bar reappears at 5.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

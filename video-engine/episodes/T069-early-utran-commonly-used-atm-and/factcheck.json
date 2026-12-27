@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "topic_id": "T069",
+  "content_hash": "sha256:1f40aeb2325f9eba3d8e2593350a1beecd55b091a75c8ce201c2d19be32059f2",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "cover",
+      "severity": "minor",
+      "quote": "IP over ATM",
+      "problem": "The Iu-PS label, repeated in b01, generalizes the user-plane stack to the entire interface. Release 99 also permitted a signalling stack without IP.",
+      "correction": "Label this link 'IP over ATM (user plane)' in both pictures.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125412/03.05.00_60/ts_125412v030500p.pdf",
+      "locator": "Clause 5.3, Figure 2",
+      "source_quote": "The standard allows operators to chose one out of two standardised protocol to suites for transport of SCCP messages.",
+      "quote_verified": true
+    },
+    {
+      "where": "b02",
+      "severity": "minor",
+      "quote": "One packet is then opened to show its layers: ATM outermost, AAL2 inside it, and dedicated-channel data in the middle.",
+      "problem": "The protocol order is correct, but the nested packet illustration can suggest that each ATM cell encapsulates one complete AAL2 packet. AAL2 packets can span ATM cell boundaries.",
+      "correction": "Present these as protocol layers rather than the contents of an individual ATM cell.",
+      "source_url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-I.363.2-200011-I!!PDF-E&lang=e&type=items",
+      "locator": "Clause 9.2.2, CPS-PDU payload",
+      "source_quote": "A CPS-Packet may overlap one or two ATM cell boundaries.",
+      "quote_verified": true
+    },
+    {
+      "where": "b05",
+      "severity": "minor",
+      "quote": "ATM + IP",
+      "problem": "Showing one packet travelling along a combined ATM + IP link risks implying a third transport option. The study describes operators deploying both transport options across their networks.",
+      "correction": "Show the mixed deployment with separate ATM-based and IP-based transport paths.",
+      "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf",
+      "locator": "Clause 5.5, Coexistence of the two transport options",
+      "source_quote": "parts of UTRAN using ATM and parts of UTRAN using IP transport.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "cover",
+          "severity": "major",
+          "quote": "3G ran on ATM. How did IP get in?",
+          "problem": "This implies IP was absent from early UMTS networks. Release 99 already specified IP over ATM on Iu-PS.",
+          "correction": "Early UTRAN used ATM. How did IP-based transport become an alternative?",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125414/03.13.00_60/ts_125414v031300p.pdf",
+          "locator": "TS 25.414 V3.13.0, clause 6.1.1, Figure 3",
+          "source_quote": "UDP over IP over AAL5 over ATM",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.414 quote shows UDP over IP over AAL5 over ATM in Release 99, so the cover should not suggest IP was absent. Cover text is for the storyboard step: ask how IP became an alternative to ATM transport, for example 'Early UTRAN used ATM. How did IP become an alternative?'."
+        },
+        {
+          "finding": "F2",
+          "where": "b01",
+          "severity": "major",
+          "quote": "Early 3G: ATM. So where did IP come from?",
+          "problem": "The accompanying Iu-PS diagram reinforces the impression that Release 99 contained no IP. IP was already part of the specified Iu-PS protocol stack.",
+          "correction": "Release 99: ATM-based transport. How did IP-based transport become an option? Label Iu-PS as IP over ATM.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125414/03.13.00_60/ts_125414v031300p.pdf",
+          "locator": "Clause 6.1.1, Figure 3",
+          "source_quote": "UDP over IP over AAL5 over ATM",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same verified evidence. The storyboard step should change the on-screen text to ask how IP became a transport option, and label Iu-PS as IP over ATM. The narrated hook has the same weakness, so it is reworded in the story."
+        },
+        {
+          "finding": "F3",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "1 ATM link",
+          "problem": "A physical link and an ATM virtual channel connection are distinct. Sharing one ATM virtual connection is the specific AAL2 multiplexing capability being explained.",
+          "correction": "1 shared ATM VC",
+          "source_url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-I.363.2-200011-I%21%21PDF-E&lang=e&type=items",
+          "locator": "ITU-T I.363.2 (11/2000), Annex C, clause C.2.5",
+          "source_quote": "An ATM VCC between two AAL type 2 entities.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "c03 says streams share a single ATM connection, and the verified I.363.2 quote refers to an ATM VCC, not a physical link. This is a label fix for the storyboard step, for example '1 shared ATM VC'. The narration already says 'one ATM connection' and stays unchanged."
+        },
+        {
+          "finding": "F4",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "Some required IP, not ATM",
+          "problem": "The study describes demand for an IP alternative. This label suggests operators required ATM to be excluded, which the cited passage does not establish.",
+          "correction": "Some required an IP alternative",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf",
+          "locator": "TR 25.933 V5.4.0, clause 4.2",
+          "source_quote": "Some mobile operators require a UTRAN transport solution for IP as an alternative to ATM.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c05 excerpt says 'as an alternative to ATM', which does not mean ATM was excluded. This is a label fix for the storyboard step: 'Some required an IP alternative'. The narration already says this correctly."
+        },
+        {
+          "finding": "F5",
+          "where": "b05",
+          "severity": "minor",
+          "quote": "IP got in as a Release 5 option.",
+          "problem": "The wording should identify the newly standardized transport option for the dedicated-channel traffic illustrated. The normative Release 5 specification explicitly defines UDP/IP for this purpose.",
+          "correction": "Release 5 added UDP/IP transport as an option for these channels.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125426/05.04.00_60/ts_125426v050400p.pdf",
+          "locator": "TS 25.426 V5.4.0, clause 5.3",
+          "source_quote": "UDP [17] over IP shall be supported as the transport for DCH data streams on Iub and Iur interfaces.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted with a smaller fix. 'IP got in' wrongly suggests IP first arrived in Release 5, so the line now says Release 5 added IP transport as an option, as c04 supports. The UDP/IP detail for dedicated-channel data is verified and goes in the description as c09. It is left out of the narration to stay within the word limit."
+        },
+        {
+          "finding": "F6",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Early 3G specs called for ATM transport. So how did IP get in?",
+          "problem": "The Instagram introduction repeats the misleading implication that IP itself arrived in Release 5.",
+          "correction": "Release 99 specified ATM-based UTRAN transport, with IP already carried over ATM on Iu-PS. Release 5 introduced an alternative IP-based transport option.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125414/03.13.00_60/ts_125414v031300p.pdf",
+          "locator": "Clause 6.1.1",
+          "source_quote": "UDP over IP over AAL5 over ATM",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.414 quote supports it. The hook and Instagram opening now ask how IP became an alternative. The caption, description and pinned comment state that Release 99 already specified IP over ATM on Iu-PS. The first title is also reworded because 'How IP Came In' had the same problem."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'Early 3G radio specs called for ATM transport' a fair summary of Release 99 UTRAN, given that the supplied sources cover the Iu transport network and DCH data on Iub and Iur?",
+    "Is it acceptable to call AAL2 a 'layer' in narration when it is formally the ATM Adaptation Layer type 2?",
+    "Does the narration avoid implying that AAL2 efficiency was 3GPP's stated reason for choosing ATM, which the supplied sources do not say?",
+    "Is it enough to explain in the description, caption and pinned comment that Release 99 already carried IP over ATM on Iu-PS, or should the narration say it too?"
+  ]
+}

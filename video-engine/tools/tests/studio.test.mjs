@@ -29,7 +29,7 @@ test('review page: read-only without a terminal; wrong code, foreign origin, for
   const [ro, p1] = await open({ code: null }), [rw, p2] = await open({ code: '123456' });
   try {
     const post = (p, f, h = {}) => call(p, 'POST', '/decide', { headers: { origin: `http://127.0.0.1:${p}`, 'content-type': 'application/x-www-form-urlencoded', ...h }, body: new URLSearchParams({ dir: D, do: 'script', ...f }).toString() });
-    const page = await call(p1, 'GET', '/'); assert.equal(page.code, 200); assert.match(page.body, /Read-only/); assert.match(page.body, /Approve script of T061/);
+    const page = await call(p1, 'GET', '/'); assert.equal(page.code, 200); assert.match(page.body, /Read-only/); assert.match(page.body, /Approve script of T061|Script approved/); // the author may approve it at any time
     assert.equal((await post(p1, { code: '123456' })).code, 403); assert.equal((await post(p2, { code: '000000' })).code, 403); assert.equal((await post(p2, { code: '123456' }, { origin: 'http://evil.example' })).code, 403);
     assert.equal((await post(p2, { code: '123456', seen: 'old' })).code, 409); assert.equal((await call(p2, 'GET', '/', { headers: { host: 'evil.example' } })).code, 403); assert.equal((await call(p2, 'GET', '/video/..%2F..%2F.env')).code, 404);
     const v = await call(p2, 'GET', `/video/${D}`, { headers: { range: 'bytes=0-99' } }); if (v.code !== 404) { assert.equal(v.code, 206); assert.equal(v.headers['content-length'], '100'); }

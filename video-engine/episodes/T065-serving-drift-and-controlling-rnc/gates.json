@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T065",
+  "slug": "serving-drift-and-controlling-rnc",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:5235bc6cde90f3d538e7e8c8af04ab14c6427daebe57fce154cec38226d0fa98",
+      "approved_at": "2026-12-27T06:57:10Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:52b20df38a8a5a2b283d1c6166ea543d51aea433d669fa152fdedb196932cfad",
+      "approved_at": "2026-12-27T06:57:15Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:52b20df38a8a5a2b283d1c6166ea543d51aea433d669fa152fdedb196932cfad",
+      "approved_at": "2026-12-27T06:57:20Z",
+      "by": "author",
+      "approved_run": "20261226T233220Z-f90881",
+      "approved_video_sha256": "sha256:3bbc09a3ea07f8315e101ed78cacc9d441d2bced37ae40fd02f7fe66a04599d7"
+    }
+  }
+}

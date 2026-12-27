@@ -1842,6 +1842,426 @@
     "complexity": 2,
     "monetization": 3
    }
+  },
+  {
+   "id": "T064",
+   "bucket": "explore",
+   "title": "3G authentication: why the network proves itself too",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "UMTS AKA gives mutual authentication; contrast with 2G, only if sourced.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T065",
+   "bucket": "explore",
+   "title": "Serving, drift and controlling RNC",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "SRNC and DRNC are roles of a connection; CRNC is the controlling role for a cell. Not all three are always distinct. Explains Iur.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T066",
+   "bucket": "explore",
+   "title": "Radio bearer, RAB and PDP context: three layers people confuse",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Radio bearer (radio), RAB (RNC to core) and PDP context (packet core session).",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T067",
+   "bucket": "explore",
+   "title": "After setup: where a 3G voice bearer runs",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Assumes registration, RRC and RAB setup and CS call control are done; shows the user-plane path only.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T068",
+   "bucket": "explore",
+   "title": "After PDP activation: where an IP packet runs",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Assumes attach and PDP context activation are done; shows phone, Node B, RNC, SGSN, GGSN, internet.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T069",
+   "bucket": "explore",
+   "title": "Why early UTRAN commonly used ATM, and how IP transport entered later",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Migration timing was operator and vendor specific; state only sourced facts.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T070",
+   "bucket": "explore",
+   "title": "What is WCDMA? One paragraph, no maths",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Wideband CDMA: users share the same frequency and are told apart by codes.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T071",
+   "bucket": "explore",
+   "title": "CDMA with an analogy: why many users can share one channel",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Careful analogy; state where it breaks down.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T072",
+   "bucket": "explore",
+   "title": "What is spreading? Multiplying symbols by a faster code",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Spreading is applied to modulated symbols; channel coding is separate.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T073",
+   "bucket": "explore",
+   "title": "Chip rate 3.84 Mcps: what the number means",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Chips per second versus bits per second; the 5 MHz carrier.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T074",
+   "bucket": "explore",
+   "title": "Spreading factor and processing gain",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Higher spreading factor means lower symbol rate and more processing gain, not automatic error protection.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T075",
+   "bucket": "explore",
+   "title": "Channelisation codes: separate physical channels",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Downlink channels of a cell are orthogonal; uplink users are not orthogonal in the same way.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T076",
+   "bucket": "explore",
+   "title": "Scrambling codes: cells in the downlink, UEs in the uplink",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Downlink scrambling is cell-specific; uplink scrambling is normally UE-specific. Different job from channelisation.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T077",
+   "bucket": "explore",
+   "title": "The near-far problem in CDMA",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "The symptom: a close phone can drown a far one. Teach this before 03-09.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T078",
+   "bucket": "explore",
+   "title": "Power control: why the phone and Node B keep adjusting power",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "The remedy: closed-loop fast power control (about 1500 times a second, only if sourced).",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
   }
  ]
 }

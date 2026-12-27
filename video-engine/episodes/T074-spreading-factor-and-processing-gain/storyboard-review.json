@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "topic_id": "T074",
+  "inputs_hash": "sha256:475a27b38a95049d88f8cbe4d65108443a78813ab04c61719d82fd7e9220a29f",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The cited equation comes from a simplified coexistence simulation. Its full uplink calculation includes thermal noise in the denominator. An unqualified C/I equation omits that contribution. Multiplication also assumes linear ratios. The receiver's success checkmark further implies that applying processing gain guarantees successful reception.",
+          "fix": "In a simplified model, processing gain multiplies the received signal-to-noise-plus-interference ratio to estimate effective Eb/N0. Display: Effective Eb/N0 ≈ SINR × processing gain (linear ratios). Show the calculation at the receiver and remove the success checkmark.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The Instagram caption repeats the unconditional equation and omits thermal noise and the linear-ratio convention.",
+          "fix": "In a simplified receiver model, processing gain multiplies the received SINR to estimate effective Eb/N0 using linear ratios. A sufficiently strong interferer can still prevent reception.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "All three calculation steps are depicted as packets travelling from the UE to the receiver. This implies that the UE transmits the uplink SINR and calculated Eb/N0 values. These quantities describe reception at the base station in the simulation model.",
+          "fix": "Show the wanted radio signal travelling to the receiver. Display the SINR and processing-gain calculation beside the receiver as local calculations.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The descriptions acknowledge thermal noise separately, but the displayed equation still leaves its inclusion in the denominator ambiguous.",
+          "fix": "In the simulated uplink, effective Eb/N0 ≈ wideband SINR × processing gain, using linear ratios and including thermal noise in the SINR denominator.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The separate server icon suggests that channel coding is an independent network element. Encoding and decoding are physical-layer functions at the transmitting and receiving ends respectively.",
+          "fix": "Replace the server icon with a functional annotation reading 'Channel coding / decoding'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "In the last tile (40.07s), the 'Error coding' icon and label are very dim and small, and hard to read on a phone, although the narration is turning to this separate job. The icon looks like a server or document, not a coding step. It may brighten after this frame, which the sheet does not show.",
+          "fix": "When the narration reaches error correction, light the element fully with a larger label. Name it 'Channel coding' to match the spoken words, and show it as a separate step from the gain.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The sublines 'goes into channelization' and 'the effect of using chips' are much smaller than the other card text and are hard to read on a phone.",
+          "fix": "Set these sublines at the same size as 'for that one symbol', or cut them.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "A fourth card, 'Wider bandwidth', is highlighted while the narration only defines spreading factor as chips per data symbol. Bandwidth is never spoken, so it pulls attention to a new idea.",
+          "fix": "Remove the bandwidth card, or keep it unhighlighted and keep the emphasis on the chips-per-symbol cards.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

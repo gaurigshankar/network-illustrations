@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T074",
+  "inputs_hash": "sha256:728b9dc9d0070c4eabaa897faa13521e5f47deb30a1a4ec378c54fc3779603bd",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Spreading factor 256 sounds like strong protection. So why can a nearby transmitter still break reception?",
+      "framework": "Challenged assumption",
+      "payoff_beat": "A much stronger interferer can overcome processing gain, and error correction is a separate job.",
+      "supporting_claim_ids": [
+        "c03",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Why does spreading factor 256 give 15 kilosymbols per second, when factor 4 gives 960?",
+      "framework": "Numeric contrast",
+      "payoff_beat": "Symbol rate is derived from the chip rate and the spreading factor.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Is a spread signal also an error-corrected signal?",
+      "framework": "Direct question",
+      "payoff_beat": "Not by spreading itself. Error correction comes from channel coding, a separate function.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: what does processing gain do, and what can still defeat it?",
+      "framework": "Interview prompt",
+      "payoff_beat": "In 3GPP's simulation model it multiplies C/I to give Eb/N0, but a much stronger interferer can overcome it.",
+      "supporting_claim_ids": [
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "One strong transmitter nearby can stop a spread-spectrum receiver working properly. What happened to the processing gain?",
+      "framework": "Visible failure",
+      "payoff_beat": "The gain is finite, and the interferer overcame it.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The hook questions the idea that a big spreading factor is protection in itself, and the last beat answers it. The middle defines the factor, shows its effect on symbol rate with table values, then says what processing gain does in 3GPP's simulation model. No supplied excerpt directly states that a higher spreading factor gives more processing gain, so the narration does not state that link. It is raised as an expert question instead."
+}

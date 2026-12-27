@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "topic_id": "T068",
+  "inputs_hash": "sha256:01bccc9239eb8dc1869450e1448642fea78d6b4bd02d79da49669d78bef9fed8",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Once a PDP context is active, the phone (MS), the SGSN and the GGSN hold PDP context information for the phone's PDP address, such as an IP address.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.1, PDF page 118",
+        "excerpt": "each pdp address is described by one or more pdp contexts in the ms, the sgsn, and the ggsn.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF RFC 3314",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.3.1, PDF page 5",
+          "excerpt": "pdp context a pdp connection between the ue and the ggsn.",
+          "version": "September 2002",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "On a Rel-99 dedicated channel (DCH), the radio protocols PDCP, RLC and MAC for user data run between the phone and the serving RNC. The Node B handles only the physical layer.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.301: Radio Interface Protocol Architecture",
+        "publication": "ETSI TS 125 301",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+        "locator": "clause 5.6.1, Figure 12, PDF page 30",
+        "excerpt": "pdcp pdcp rlc rlc mac mac phy phy ue phy nodeb srnc figure 12: protocol termination for dch, user plane",
+        "version": "V3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:3247df1e1c1b4f38753f7e58e77c5b27c985c40c6a51a90d6a778fce4ff7978f"
+      },
+      "cross_checks": [
+        {
+          "title": "High-speed downlink packet access (book chapter, WCDMA textbook excerpt)",
+          "publication": "Hosted at University of Pittsburgh (D. Tipper course site)",
+          "type": "book",
+          "url": "https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+          "locator": "section 11.3, PDF page 4",
+          "excerpt": "all release'99 transport channels presented earlier in this book are terminated at the rnc.",
+          "release": "Rel-99 compared with Rel-5",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The packet crosses the core in GTP-U tunnelling, first between UTRAN (the RNC) and the SGSN, then between the SGSN and the GGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 5.6.2.1, PDF page 29",
+        "excerpt": "this protocol tunnels user data between utran and the 3g-sgsn, and between the gsns in the backbone network.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF RFC 3314",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.5.1, PDF page 10",
+          "excerpt": "a simple tunnelling protocol running over udp/ip and used to route packets between rnc, sgsn and ggsn",
+          "version": "September 2002",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A GTP-U tunnel is defined for each PDP context in the GSNs (SGSN, GGSN) and for each radio access bearer (RAB) in the RNC.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 29.060: GPRS Tunnelling Protocol (GTP) across the Gn and Gp interface",
+        "publication": "ETSI TS 129 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+        "locator": "clause 3.1, PDF page 9",
+        "excerpt": "a gtp tunnel in the gtp-u plane is defined for each pdp context in the gsns and/or each rab in the rnc",
+        "version": "V3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:2cd22372d3e7f932be575e5e1a24aff880646fbfec94bca195f4596fe51fed82"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The user's original packet, for example an IP datagram, is carried as the payload inside the GTP-U tunnel.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 29.060: GPRS Tunnelling Protocol (GTP) across the Gn and Gp interface",
+        "publication": "ETSI TS 129 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+        "locator": "clause 3.1, PDF page 9",
+        "excerpt": "t-pdu: original packet, for example an ip datagram, from an ms or a network node in an external packet data network. a t-pdu is the payload that is tunnelled in the gtp-u tunnel",
+        "version": "V3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:2cd22372d3e7f932be575e5e1a24aff880646fbfec94bca195f4596fe51fed82"
+      },
+      "cross_checks": [
+        {
+          "title": "GGSN Administration Guide, StarOS 21.28: GGSN overview",
+          "publication": "Cisco",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/ggsn-admin/21-28-ggsn-admin/m_ggsnoview.html",
+          "locator": "Supported Interfaces, Gn",
+          "excerpt": "the signaling or control aspect of this protocol is referred to as the gtp control plane (gtpc) while the encapsulated user data traffic is referred to as the gtp user plane (gtpu).",
+          "version": "StarOS 21.28",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Beyond the GGSN is the Gi reference point to the external IP network, such as the internet. That network sees the GGSN as a normal IP router.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 29.061: Interworking between the PLMN supporting packet based services and Packet Data Networks",
+        "publication": "ETSI TS 129 061",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129061/03.14.01_60/ts_129061v031401p.pdf",
+        "locator": "clause 11 (IP / Gi reference point), PDF page 14",
+        "excerpt": "the gi reference point is between the ggsn and the external ip network. from the external ip network's point of view, the ggsn is seen as a normal ip router.",
+        "version": "V3.14.1",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:dea1e643d6086f8fb697e8a168a511511bac66d081bbc395b5b166113dd3dd89"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF RFC 3314",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.3.1, PDF page 5",
+          "excerpt": "ggsn gateway gprs support node. a router between the gprs network and an external network (i.e., the internet).",
+          "version": "September 2002",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "From Rel-7, an optional Direct Tunnel lets the SGSN set up the user-plane tunnel straight between the RAN (RNC) and the GGSN, so user data no longer has to pass through the SGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/07.11.00_60/ts_123060v071100p.pdf",
+        "locator": "clause 15.6, PDF page 198",
+        "excerpt": "direct tunnel is an optional function in iu mode that allows the sgsn to establish a direct user plane tunnel between ran and ggsn within the ps domain.",
+        "version": "V7.11.0",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:432600b9258a31056e86b120613eab6475215497c8aa95e483a8a36445aa5054"
+      },
+      "cross_checks": [
+        {
+          "title": "Cisco ASR 5000 SGSN data sheet",
+          "publication": "Cisco",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/asr-5000-series/data_sheet_c78-607121.html",
+          "locator": "Direct Tunnel and FastPath Support",
+          "excerpt": "the sgsn makes use of the direct tunnel architecture, which enables the sgsn to establish a direct subscriber plane tunnel between the radio access network (ran) and the ggsn.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "On a Rel-99 dedicated channel, the physical layer is terminated in Node B if no macrodiversity applies.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.301: Radio Interface Protocol Architecture",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+        "locator": "Clause 5.6.1, PDF pages 29–30",
+        "excerpt": "If no macrodiversity applies, the physical layer is terminated in Node B.",
+        "version": "3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:3247df1e1c1b4f38753f7e58e77c5b27c985c40c6a51a90d6a778fce4ff7978f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"One GTP tunnel runs from the phone to the internet.\" GTP-U does not reach the phone: the radio side uses PDCP, RLC and MAC, and GTP-U starts at the RNC (c02, c03).",
+    "\"One tunnel runs from RNC to GGSN.\" In Rel-99 there are two tunnel hops, RNC to SGSN and SGSN to GGSN. A single hop is the optional Rel-7 Direct Tunnel (c03, c07).",
+    "\"Node B routes or reads the IP packet.\" On a Rel-99 dedicated channel it handles only the physical layer (c02). Do not draw an IP router at the Node B.",
+    "\"Node B never does anything above the physical layer.\" HSDPA (Rel-5) adds MAC-hs in the Node B, while RLC stays in the RNC. Label the animation Rel-99, or 'without HSPA'.",
+    "\"The SGSN is the gateway to the internet.\" The external IP network connects to the GGSN (c06).",
+    "\"Direct Tunnel removes the SGSN.\" The SGSN still establishes the tunnel; only the user-plane path skips it."
+  ],
+  "surprising_facts": [
+    "The base station is almost transparent to the data in Rel-99: the radio link protocols that handle the packet end at the RNC, one box further in (c02).",
+    "From the internet's side, the whole mobile network behind the GGSN looks like it sits behind an ordinary IP router (c06).",
+    "The user's IP packet travels as cargo inside another packet: GTP-U runs over UDP/IP across the core (c03, c05).",
+    "From Rel-7 the SGSN can set up the data path and then stay out of it (c07)."
+  ],
+  "visual_opportunities": [
+    "A packet travels phone → Node B → RNC → SGSN → GGSN → internet, changing its wrapper at each segment: radio (PDCP/RLC/MAC) up to the RNC, then a GTP-U envelope, then bare IP after the GGSN.",
+    "Draw the Node B as a pass-through radio head, with the PDCP/RLC/MAC badges lighting up only at the phone and the RNC.",
+    "Show two separate tube segments (RNC–SGSN and SGSN–GGSN) with a visible join at the SGSN.",
+    "An IP packet stays unchanged in the centre while envelopes are added and removed around it.",
+    "End beat labelled 'Rel-7 option': the two tubes merge into one that curves past the SGSN, with a thin control line still going to the SGSN.",
+    "At the GGSN, the internet sees a router icon; everything behind it fades."
+  ]
+}

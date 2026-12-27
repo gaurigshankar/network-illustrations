@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "topic_id": "T068",
+  "inputs_hash": "sha256:cd62348e2a7a3bd38ae011be760481599a3b1eea1ac44047313c233d1ee91fac",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Where your Rel-99 UMTS packet goes",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Rel-99: phone to internet",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            0,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            0,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "RNC",
+          "at": [
+            0,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "at": [
+            2,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "g",
+          "kind": "ggsn",
+          "at": [
+            2,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "i",
+          "kind": "internet",
+          "at": [
+            2,
+            3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "b",
+          "dashed": true
+        },
+        {
+          "from": "b",
+          "to": "r"
+        },
+        {
+          "from": "r",
+          "to": "s"
+        },
+        {
+          "from": "s",
+          "to": "g"
+        },
+        {
+          "from": "g",
+          "to": "i"
+        }
+      ]
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "hop-path",
+      "params": {
+        "title": "Which boxes in between?",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Phone"
+          },
+          {
+            "id": "n1",
+            "label": "?"
+          },
+          {
+            "id": "n2",
+            "label": "?"
+          },
+          {
+            "id": "n3",
+            "label": "?"
+          },
+          {
+            "id": "n4",
+            "label": "?"
+          },
+          {
+            "id": "n5",
+            "label": "Internet"
+          }
+        ],
+        "hopTimes": [
+          0.2,
+          1.6,
+          2.6,
+          3.6,
+          4.6,
+          5.8
+        ],
+        "showHop": false,
+        "duration": 6.5
+      },
+      "on_screen_text": "PDP context active. Now what?",
+      "visual": "A packet leaves the phone and passes four unnamed boxes before reaching the internet.",
+      "animation": "The packet hops box by box, arriving at the internet near the end of the question.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Who holds PDP context",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.8
+          }
+        ],
+        "links": [],
+        "marks": [
+          {
+            "t": 2,
+            "node": "p",
+            "kind": "ok"
+          },
+          {
+            "t": 2.7,
+            "node": "s",
+            "kind": "ok"
+          },
+          {
+            "t": 3.4,
+            "node": "g",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.9
+      },
+      "on_screen_text": "Three PDP context holders",
+      "visual": "Phone, SGSN and GGSN as three separate nodes, with no lines between them, so no path is implied.",
+      "animation": "A tick lands on the phone, then the SGSN, then the GGSN as each is named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7.7,
+      "scene_module": "core-map",
+      "params": {
+        "title": "DCH without macrodiversity",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "Serving RNC",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0.6
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "r"
+          }
+        ],
+        "steps": [
+          {
+            "t": 2.6,
+            "route": [
+              "p",
+              "b"
+            ],
+            "text": "Physical layer: to Node B",
+            "kind": "packet"
+          },
+          {
+            "t": 5,
+            "route": [
+              "p",
+              "b",
+              "r"
+            ],
+            "text": "PDCP, RLC, MAC: to SRNC",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7.7
+      },
+      "on_screen_text": "Higher radio protocols reach the serving RNC",
+      "visual": "Phone, Node B and Serving RNC stacked bottom to top, using the same drawings as the later path.",
+      "animation": "A packet first travels from the phone to Node B for the physical layer. Then, as the higher protocols are named, a packet travels from the phone through Node B to the Serving RNC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.3,
+      "scene_module": "core-map",
+      "params": {
+        "title": "IP packet inside GTP-U",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.8
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "s",
+            "label": "GTP-U"
+          },
+          {
+            "from": "s",
+            "to": "g",
+            "label": "GTP-U"
+          }
+        ],
+        "steps": [
+          {
+            "t": 2,
+            "route": [
+              "r",
+              "s"
+            ],
+            "text": "Tunnel 1: RNC to SGSN",
+            "kind": "packet"
+          },
+          {
+            "t": 4.8,
+            "route": [
+              "s",
+              "g"
+            ],
+            "text": "Tunnel 2: SGSN to GGSN",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "Two tunnels, one after the other",
+      "visual": "RNC, SGSN and GGSN joined by two separate GTP-U links.",
+      "animation": "The packet crosses the first tunnel to the SGSN, then the second to the GGSN, each lit in turn.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Rel-99 data path",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0.6
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.9
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 1.2
+          },
+          {
+            "id": "i",
+            "kind": "internet",
+            "at": [
+              2,
+              3
+            ],
+            "t": 1.5
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          },
+          {
+            "from": "g",
+            "to": "i",
+            "label": "Gi"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.7,
+            "route": [
+              "p",
+              "b",
+              "r",
+              "s",
+              "g"
+            ],
+            "text": "Phone to GGSN",
+            "kind": "packet"
+          },
+          {
+            "t": 4.2,
+            "route": [
+              "g",
+              "i"
+            ],
+            "text": "Gi: GGSN looks like a router",
+            "kind": "packet"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "To the internet, GGSN is an IP router",
+      "visual": "The full path as a U shape: phone, Node B, RNC, SGSN, GGSN, internet.",
+      "animation": "Nodes appear in order, the packet runs up to the GGSN, then crosses Gi to the internet.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c06"
+      ]
+    }
+  ]
+}

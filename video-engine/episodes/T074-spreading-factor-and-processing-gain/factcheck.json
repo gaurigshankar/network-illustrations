@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "topic_id": "T074",
+  "content_hash": "sha256:09af4a398e85e964308254024c4c7f88f3b56d5b136ca4b5b2dfb55c4244126b",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [
+    {
+      "where": "b05",
+      "severity": "minor",
+      "quote": "Error coding appears later as its own unlinked block beside the receiver.",
+      "problem": "The separate server icon suggests that channel coding is an independent network element. Encoding and decoding are physical-layer functions at the transmitting and receiving ends respectively.",
+      "correction": "Replace the server icon with a functional annotation reading 'Channel coding / decoding'.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.01.00_60/ts_125201v030100p.pdf",
+      "locator": "Clause 4.1.2, PDF page 8",
+      "source_quote": "FEC encoding/decoding of transport channels.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Processing gain multiplies the measured carrier-to-interference ratio to give Eb/N0. / Eb/N0 = C/I × gain",
+          "problem": "The cited equation comes from a simplified coexistence simulation. Its full uplink calculation includes thermal noise in the denominator. An unqualified C/I equation omits that contribution. Multiplication also assumes linear ratios. The receiver's success checkmark further implies that applying processing gain guarantees successful reception.",
+          "correction": "In a simplified model, processing gain multiplies the received signal-to-noise-plus-interference ratio to estimate effective Eb/N0. Display: Effective Eb/N0 ≈ SINR × processing gain (linear ratios). Show the calculation at the receiver and remove the success checkmark.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.01.00_60/tr_125942v060100p.pdf#page=29",
+          "locator": "3GPP TR 25.942 V6.1.0, clause 5.1.6.2.2, uplink SIR equation",
+          "source_quote": "Iother is interference from other cells, No is thermal noise",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted with narrower wording. The c04 excerpt does say measured Eb/N0 is measured C/I multiplied by processing gain, so the relation and the term C/I stay. But it comes from a system simulation description, and the verified quote shows thermal noise appears in that report's uplink equation, so the narration now limits the statement to 3GPP's simulation model. The noise point is added as c07 and stated in the description. 'SINR' and 'effective Eb/N0' are not adopted because neither excerpt uses those terms. For the storyboard: label the equation as the simulation model with linear ratios, show the calculation at the receiver, and remove the success tick, since applying the gain does not guarantee reception."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Processing gain multiplies C/I to give Eb/N0, but a much stronger interferer can overcome it.",
+          "problem": "The Instagram caption repeats the unconditional equation and omits thermal noise and the linear-ratio convention.",
+          "correction": "In a simplified receiver model, processing gain multiplies the received SINR to estimate effective Eb/N0 using linear ratios. A sufficiently strong interferer can still prevent reception.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.01.00_60/tr_125942v060100p.pdf#page=29",
+          "locator": "3GPP TR 25.942 V6.1.0, clause 5.1.6.2.2",
+          "source_quote": "Iother is interference from other cells, No is thermal noise",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The caption stated the equation without conditions. It now attributes it to 3GPP's simulation model, says the uplink calculation also counts thermal noise (c07), and notes that the multiplication uses linear ratios. C/I is kept because it is the term in the c04 excerpt. The interferer sentence stays because c06 supports it as worded."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "In 3GPP's simulation model, processing gain multiplies the carrier-to-interference ratio to give Eb/N0.",
+          "problem": "The narration specifies C/I while the picture specifies SINR. The simulated uplink denominator includes thermal noise. The input ratio must also be measured before despreading to avoid counting the spreading gain twice.",
+          "correction": "In 3GPP's uplink simulation, processing gain multiplies the wideband signal-to-interference-plus-noise ratio to estimate effective Eb/N0.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.01.00_60/tr_125942v060100p.pdf#page=29",
+          "locator": "Clause 5.1.6.2.2, uplink SIR equation",
+          "source_quote": "No is thermal noise",
+          "quote_verified": true,
+          "action": "rejected",
+          "reason": "The narration already matches its source. The c04 excerpt says measured Eb/N0 is obtained by measured C/I multiplied by the processing gain. The quote offered, 'No is thermal noise', does not support the words 'wideband', 'effective' or 'estimate'. The mismatch between narration and picture is real, but it should be fixed in the picture: label the ratio C/I in b04 so it matches the narration, with at most a small note that the uplink equation also counts thermal noise. The noise point is made clearer in the description and caption under F3."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "major",
+          "quote": "SINR: noise counted too",
+          "problem": "All three calculation steps are depicted as packets travelling from the UE to the receiver. This implies that the UE transmits the uplink SINR and calculated Eb/N0 values. These quantities describe reception at the base station in the simulation model.",
+          "correction": "Show the wanted radio signal travelling to the receiver. Display the SINR and processing-gain calculation beside the receiver as local calculations.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.05.00_60/ts_125215v030500p.pdf",
+          "locator": "Clause 5.2.2, UTRAN measurement abilities",
+          "source_quote": "The reference point for the SIR measurements shall be the Rx antenna connector.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.215 quote places the SIR measurement reference point at the receive antenna connector, so the ratio describes reception and is not something the phone sends. This is a picture problem, so the story is unchanged. For the storyboard: in b04, show the wanted radio signal alone travelling to the receiver, then show C/I, processing gain and Eb/N0 as a local calculation beside the receiver, not as packets on the link."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "Eb/N0 = C/I x processing gain",
+          "problem": "The descriptions acknowledge thermal noise separately, but the displayed equation still leaves its inclusion in the denominator ambiguous.",
+          "correction": "In the simulated uplink, effective Eb/N0 ≈ wideband SINR × processing gain, using linear ratios and including thermal noise in the SINR denominator.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.01.00_60/tr_125942v060100p.pdf#page=29",
+          "locator": "Clause 5.1.6.2.2, uplink SIR equation",
+          "source_quote": "No is thermal noise",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "c07 and the verified quote show that the uplink equation counts thermal noise along with interference. The description and caption now say that the interference side includes thermal noise in the uplink. The report's own C/I wording is kept for the general relation, and 'wideband' and 'effective' are not added because no excerpt supports them."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03",
+    "c06",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "The supplied excerpts do not directly state that a higher spreading factor gives more processing gain. Is it right to leave this out of the narration, or should a source be added so it can be stated?",
+    "Processing gain is often defined as chip rate over user bit rate, which includes coding gain, and sometimes as the spreading factor alone. Which definition does TR 25.942 use for Eb/N0 = C/I x processing gain, and does the closing line on channel coding still hold under it?",
+    "The narration says 'carrier-to-interference ratio' as TR 25.942 does, and leaves the thermal noise term to the description. Is that acceptable, or should the narration mention noise?",
+    "Is it fair to apply the general direct-sequence near-far statement in ITU-R SM.1055 to classic 3G FDD here, given that uplink power control is not mentioned?",
+    "Is 'uplink data channel' clear enough for the DPDCH, with 960 and 15 ksps given as symbol rates before spreading?"
+  ]
+}

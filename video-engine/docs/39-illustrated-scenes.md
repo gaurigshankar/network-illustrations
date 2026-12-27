@@ -9,6 +9,7 @@ Why: `net-map` ends at two clouds (CS core, PS core), so videos about the core f
 | `area-move` | A phone changes area, reports it, its record changes, the record is read | MSC and VLR, HLR and VLR |
 | `tunnel-view` | Tunnels between two nodes; a packet inside a packet | GTP, Gn and Gp |
 | `path-spans` | Which stretch of the path each layer covers | radio bearer, RAB and PDP context; serving and drift RNC |
+| `radio-band` | The signal itself: spreading over frequency; one total power split between users | chapter 3: spreading, chip rate, WCDMA, power |
 
 - Parameters are documented at the top of each `scenes/<name>/scene.js`. The studio gives that text to the storyboard step.
 - Drawings live once, in `scene-lib/net-art.js`: phone, tower, rnc, msc, mgw, sgsn, ggsn, vlr, hlr, auc, dns, server, internet, phonenet.
