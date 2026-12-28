@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T117",
+  "inputs_hash": "sha256:7ef11840c9b02b5e8af0c41ceea71917a922b42ba10003618f914a9b95434a1a",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "How do you upgrade a 3G network towards LTE without pushing older phones off the carrier?",
+      "framework": "Real design question",
+      "payoff_beat": "The last beat answers with the study's goal: old and new phones sharing one carrier.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In Release 7, a category 18 phone supports 64QAM and MIMO. Can it use both at once?",
+      "framework": "Interview question",
+      "payoff_beat": "No: it supports either feature, but not both simultaneously.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Two phones, one Release 7 carrier. Why might only one of them use 64QAM?",
+      "framework": "Visible consequence",
+      "payoff_beat": "64QAM support depends on the phone's capability.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "What was HSPA evolution meant to be: a destination, or a path towards LTE?",
+      "framework": "Either-or question",
+      "payoff_beat": "The study describes a smooth migration path towards LTE.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Can an old 3G phone and a newer HSPA phone share the same carrier?",
+      "framework": "Practical question",
+      "payoff_beat": "Sharing one carrier is a stated goal of HSPA evolution beyond Release 7.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one idea: upgrading 3G towards LTE while older phones stay on the carrier. The first hook opens that question and the last beat answers it. The category 18 limit is the concrete proof that features depend on the phone. DTX/DRX (c06) and uplink 16QAM (c07) are left out so the Short does not become a feature list. Backward compatibility is worded as a goal beyond Release 7, not as a measured result."
+}

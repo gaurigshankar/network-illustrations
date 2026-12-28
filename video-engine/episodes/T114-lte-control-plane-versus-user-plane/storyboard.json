@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "topic_id": "T114",
+  "inputs_hash": "sha256:440e0344dc0596346faa18798495042d686faf8c52f9d2f1fcba653a0d89bf66",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The video is about which logical core nodes signalling and user packets pass through, not about physical places or radio paths."
+  },
+  "cover": {
+    "title_text": "Which node do your LTE packets skip?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Which node is skipped?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            0,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "e",
+          "kind": "tower",
+          "label": "eNodeB",
+          "at": [
+            0,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "m",
+          "kind": "server",
+          "label": "MME",
+          "at": [
+            1,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "label": "S-GW",
+          "at": [
+            1,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "g",
+          "kind": "ggsn",
+          "label": "P-GW",
+          "at": [
+            2,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "w",
+          "kind": "internet",
+          "at": [
+            2,
+            3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "e"
+        },
+        {
+          "from": "e",
+          "to": "m"
+        },
+        {
+          "from": "e",
+          "to": "s"
+        },
+        {
+          "from": "m",
+          "to": "s"
+        },
+        {
+          "from": "s",
+          "to": "g",
+          "dashed": true
+        },
+        {
+          "from": "g",
+          "to": "w"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "m",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "s",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "g",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "A web page over LTE",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "e",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "m",
+            "kind": "server",
+            "label": "MME",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0.5
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "S-GW",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0.7
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "P-GW",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.9
+          },
+          {
+            "id": "w",
+            "kind": "internet",
+            "at": [
+              2,
+              3
+            ],
+            "t": 1.1
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "e"
+          },
+          {
+            "from": "e",
+            "to": "m"
+          },
+          {
+            "from": "e",
+            "to": "s"
+          },
+          {
+            "from": "m",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g",
+            "dashed": true
+          },
+          {
+            "from": "g",
+            "to": "w"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "p",
+              "e"
+            ],
+            "text": "The phone asks for a page",
+            "kind": "packet"
+          },
+          {
+            "t": 3,
+            "route": [
+              "p",
+              "e"
+            ],
+            "text": "Which node is skipped?",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.3,
+            "node": "m",
+            "kind": "ask"
+          },
+          {
+            "t": 3.6,
+            "node": "s",
+            "kind": "ask"
+          },
+          {
+            "t": 3.9,
+            "node": "g",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Which core node do packets skip?",
+      "visual": "The LTE map: phone, eNodeB, MME, Serving Gateway, P-GW and internet. Question marks sit on the three core nodes.",
+      "animation": "Nodes appear one by one, a packet goes from phone to eNodeB, then question marks pop onto the core nodes without giving the answer.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 8: the eNodeB",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "e",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "e"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "e"
+            ],
+            "text": "Signalling: RRC to eNodeB",
+            "kind": "ok"
+          },
+          {
+            "t": 1.8,
+            "route": [
+              "e",
+              "p"
+            ],
+            "text": "Signalling: RRC to phone",
+            "kind": "ok"
+          },
+          {
+            "t": 3.2,
+            "route": [
+              "p",
+              "e"
+            ],
+            "text": "User data: to eNodeB too",
+            "kind": "packet"
+          },
+          {
+            "t": 4.5,
+            "route": [
+              "e",
+              "p"
+            ],
+            "text": "User data: to the phone",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "One base station, both planes",
+      "visual": "Phone and eNodeB in the same places as in the rest of the video, joined by one link. Signalling travels as the green tick message and user data as the yellow packet.",
+      "animation": "Green tick messages go up to the eNodeB and back down, then yellow user packets go up and back down over the same link.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Behind it: a split",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "e",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "server",
+            "label": "MME",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "S-GW",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "e"
+          },
+          {
+            "from": "e",
+            "to": "m"
+          },
+          {
+            "from": "e",
+            "to": "s"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "e"
+            ],
+            "text": "Both arrive at the eNodeB",
+            "kind": "packet"
+          },
+          {
+            "t": 2.2,
+            "route": [
+              "e",
+              "m"
+            ],
+            "text": "S1-MME: signalling to MME",
+            "kind": "ok"
+          },
+          {
+            "t": 4.4,
+            "route": [
+              "e",
+              "s"
+            ],
+            "text": "S1-U: user packets to S-GW",
+            "kind": "packet"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "Signalling: MME. User packets: Serving Gateway.",
+      "visual": "Same positions as before. From the eNodeB one link rises to the MME and another runs across to the Serving Gateway. No pills sit on the links; the banner names S1-MME and S1-U, so each message stays fully visible.",
+      "animation": "Traffic reaches the eNodeB, then a signalling message with a tick icon travels to the MME, then a user-packet envelope travels to the S-GW.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 3.8,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "P-GW: the exit",
+        "nodes": [
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "P-GW"
+          },
+          {
+            "id": "w",
+            "kind": "internet",
+            "label": "Networks"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "g",
+            "to": "w",
+            "label": "SGi interface",
+            "text": "To outside packet networks"
+          }
+        ],
+        "traffic": true,
+        "duration": 3.8
+      },
+      "on_screen_text": "P-GW: the way out",
+      "visual": "The P-GW linked to outside packet networks, with a bar marked SGi covering that stretch.",
+      "animation": "The two nodes appear, the SGi bar draws from P-GW to the outside networks, and packets move along the link.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Not a total split",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "e",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "server",
+            "label": "MME",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "S-GW",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "e"
+          },
+          {
+            "from": "e",
+            "to": "m"
+          },
+          {
+            "from": "e",
+            "to": "s"
+          },
+          {
+            "from": "m",
+            "to": "s"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "m",
+              "s"
+            ],
+            "text": "S11: MME and S-GW talk",
+            "kind": "ok"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "s",
+              "m"
+            ],
+            "text": "S11: signalling both ways",
+            "kind": "ok"
+          },
+          {
+            "t": 3.9,
+            "route": [
+              "m",
+              "s"
+            ],
+            "text": "S11 uses GTP-C",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "S11: MME and S-GW signalling",
+      "visual": "The same map with a new link between the MME and the Serving Gateway. No pill sits on it; the banner names it S11, leaving the signalling messages fully visible.",
+      "animation": "Signalling messages with a tick icon travel from MME to S-GW, back again, then once more as the banner shows GTP-C.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 6.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Basic LTE: MME skipped",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "e",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "server",
+            "label": "MME",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "S-GW",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "P-GW",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "w",
+            "kind": "internet",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "e"
+          },
+          {
+            "from": "e",
+            "to": "m"
+          },
+          {
+            "from": "e",
+            "to": "s"
+          },
+          {
+            "from": "m",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g",
+            "dashed": true
+          },
+          {
+            "from": "g",
+            "to": "w"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "e",
+              "s",
+              "g",
+              "w"
+            ],
+            "text": "Skipped node: the MME",
+            "kind": "packet"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "p",
+              "e",
+              "m"
+            ],
+            "text": "MME: signalling",
+            "kind": "ok"
+          },
+          {
+            "t": 4.4,
+            "route": [
+              "w",
+              "g",
+              "s",
+              "e",
+              "p"
+            ],
+            "text": "Page data avoids the MME",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.6,
+            "node": "m",
+            "kind": "bad"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "MME: signalling, not user traffic",
+      "visual": "The full map. The MME is marked as skipped while user packets run eNodeB, S-GW, P-GW; only signalling goes up to the MME.",
+      "animation": "A user packet runs to the internet past the MME, which gets a mark; then a signalling message with a tick icon goes to the MME; then the page returns as user packets through P-GW and S-GW, not the MME.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

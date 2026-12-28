@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T107",
+  "inputs_hash": "sha256:ee56e9eb97bdd0c76741393792407414e6a8d30b1dedb071e7857e4805f33095",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A phone moves from 3G to 2G. Who decided: the phone, or the network?",
+      "framework": "real question",
+      "payoff_beat": "The last beat answers: an idle phone reselects, while a CELL_DCH handover is ordered by the network.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Same move, 3G to 2G. Why can it be two different procedures?",
+      "framework": "same result, different cause",
+      "payoff_beat": "An idle phone reselects; a CELL_DCH handover is ordered by the network.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Your phone drops from 3G to 2G. Was that a handover?",
+      "framework": "visible consequence",
+      "payoff_beat": "Check the state first: an idle phone reselects.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: how does idle reselection differ from 3G to 2G handover?",
+      "framework": "interview question",
+      "payoff_beat": "One is performed by the phone, the other is ordered by the network.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Chasing a 3G to 2G move? Which state was the phone in?",
+      "framework": "troubleshooting question",
+      "payoff_beat": "The state is the first thing to check, though it does not by itself prove the procedure.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One question, who decides, carries the story. Each side gets its own trigger, and the ending returns to the question. The ranking condition is stated for reselection, not for every idle-mode move, because other idle-mode cell selection exists. The connected side is limited to handover in CELL_DCH: c07 says CELL_PCH uses reselection, and c08 shows that another network order can be received in CELL_DCH, so the narration does not equate connected mode, or CELL_DCH, with handover. Event 3A is called a reporting trigger, not the cause of the handover order."
+}

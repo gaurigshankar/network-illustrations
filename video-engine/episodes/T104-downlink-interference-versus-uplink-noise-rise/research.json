@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "topic_id": "T104",
+  "inputs_hash": "sha256:882f2df52a2dc3b0bcbc81ce4a8649e2b92b4713eefc5d74f992e5416898ad0e",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The uplink measurement is Received Total Wideband Power (RTWP), taken on the network (UTRAN) side. It is the whole wideband power in the receive filter bandwidth, including the receiver's own noise, not interference alone.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.2.1, PDF page 12 (UTRAN measurement abilities)",
+        "excerpt": "the received wide band power, including noise generated in the receiver, within the bandwidth defined by the pulse shaping filter.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA Network Planning and Optimization (Qualcomm ESG)",
+          "publication": "Qualcomm Engineering Services Group, 80-W0853-1",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/WCDMA_NetworkPlanningOptimization.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "on the uplink, as more users are added to the network, higher noise would be detected at the node bs.",
+          "version": "Rev B",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The downlink quality measurement is made by the phone (UE): CPICH Ec/No equals the pilot's code power (CPICH RSCP) divided by the total carrier power the phone receives (UTRA Carrier RSSI).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.5, PDF page 9 (UE measurement abilities)",
+        "excerpt": "the received energy per chip divided by the power density in the band. the cpich ec/no is identical to cpich rscp/utra carrier rssi.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA Network Planning and Optimization (Qualcomm ESG)",
+          "publication": "Qualcomm Engineering Services Group, 80-W0853-1",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/WCDMA_NetworkPlanningOptimization.pdf",
+          "locator": "PDF page 9",
+          "excerpt": "when the loading of the system increases the ec/no degrades but the rscp stays constant. degrading ec/no is an indication of increased other cell interference",
+          "version": "Rev B",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "CPICH RSCP is the received power on one code only, the primary pilot, measured at the phone's antenna connector. It is therefore a signal-strength reading, separate from the total-power reading (RSSI).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.1, PDF page 8",
+        "excerpt": "received signal code power, the received power on one code measured on the primary cpich. the reference point for the rscp shall be the antenna connector of the ue.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA Network Planning and Optimization (Qualcomm ESG)",
+          "publication": "Qualcomm Engineering Services Group, 80-W0853-1",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/WCDMA_NetworkPlanningOptimization.pdf",
+          "locator": "PDF page 8",
+          "excerpt": "for the downlink, cpich coverage should be verified by considering not only if the received signal code power (rscp) of the p",
+          "version": "Rev B",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Uplink power control adjusts each phone's transmit power to hold the received uplink signal-to-interference ratio at a target. The link to noise rise (more noise, so phones must transmit harder) comes from the Tier 2 cross-check.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.2.1, PDF page 13",
+        "excerpt": "the uplink inner-loop power control adjusts the ue transmit power in order to keep the received uplink signal-to-interference ratio (sir) at a given sir target, sirtarget.",
+        "version": "V3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA Network Planning and Optimization (Qualcomm ESG)",
+          "publication": "Qualcomm Engineering Services Group, 80-W0853-1",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/WCDMA_NetworkPlanningOptimization.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "this increase in noise, called rise over thermal, requires each of the phones or data cards (ue) to increase its transmit power to overcome this noise increase",
+          "version": "Rev B",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Uplink noise rise is measured relative to thermal noise. A 6 dB noise rise is equivalent to 75% of a CDMA system's pole capacity.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.04.00_60/tr_125942v060400p.pdf",
+        "locator": "clause 5.1.7.1.1, PDF page 32",
+        "excerpt": "6 db noise rise over the thermal noise in the ul (6 db noise rise is equivalent to 75 % of the pole capacity of a cdma system)",
+        "version": "V6.4.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3eeaba01f0b3ad86ebea1fe47bd006139f7866f376e5bc0fe1cfc19ea5b08c66"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA network planning, lecture 8",
+          "publication": "Helsinki University of Technology, Communications Laboratory",
+          "type": "other",
+          "url": "http://www.comlab.hut.fi/opetus/238/lecture8_Planning.pdf",
+          "locator": "PDF page 15",
+          "excerpt": "can be calculated as the noise rise: the ratio of the total received power to the noise power",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "In the downlink, even the serving cell's own transmissions can interfere, because multipath means the downlink is not perfectly orthogonal.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.04.00_60/tr_125942v060400p.pdf",
+        "locator": "downlink simulation description, clause 5.1, PDF page 31",
+        "excerpt": "the orthogonality factor takes into account the fact that the downlink is not perfectly orthogonal due to multipath propagation",
+        "version": "V6.4.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3eeaba01f0b3ad86ebea1fe47bd006139f7866f376e5bc0fe1cfc19ea5b08c66"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Downlink interference at a phone includes power from its own base station's other users as well as interference from other cells, so it depends on where the phone is. The location dependence comes from the cross-check.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.04.00_60/tr_125942v060400p.pdf",
+        "locator": "downlink simulation description, clause 5.1, PDF page 31",
+        "excerpt": "iown is interference generated by those users that are connected to the same base station that the observed user, iother is interference from other cells",
+        "version": "V6.4.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3eeaba01f0b3ad86ebea1fe47bd006139f7866f376e5bc0fe1cfc19ea5b08c66"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA network planning, lecture 8",
+          "publication": "Helsinki University of Technology, Communications Laboratory",
+          "type": "other",
+          "url": "http://www.comlab.hut.fi/opetus/238/lecture8_Planning.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "depending where users are located in the cell they get different interference from other cells and capacity varies",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "\"RTWP is the interference.\" RTWP is all received wideband power, including the wanted signals and receiver noise. A high value can come from heavy legitimate load as well as from an interferer.",
+    "\"Strong signal means no interference problem.\" RSCP can stay the same while Ec/No gets worse (Qualcomm deck).",
+    "\"A high RSSI means good coverage.\" The Qualcomm deck says many weak cells can give a strong RSSI with no dominant server.",
+    "\"Uplink and downlink interference show up in the same reading.\" RTWP is a UTRAN-side measurement; CPICH Ec/No is a UE measurement.",
+    "\"Low Ec/No always means external interference.\" It can come from the network's own loading and other-cell interference.",
+    "\"Noise rise is a fault.\" Some rise is the normal result of users sharing the uplink."
+  ],
+  "surprising_facts": [
+    "A 6 dB noise rise, four times the thermal noise in linear power, already corresponds to 75% of pole capacity (TR 25.942). The 'four times' is arithmetic from 6 dB, not quoted text.",
+    "In the downlink a cell can interfere with its own users, because multipath breaks the orthogonality between codes.",
+    "Under load, the pilot's RSCP can stay constant while its Ec/No falls."
+  ],
+  "visual_opportunities": [
+    "Split screen: uplink as many phones feeding one shared receiver at the Node B; downlink as one phone hearing its serving cell plus neighbouring cells.",
+    "Uplink: a floor labelled thermal noise rising as phones are added, with every phone turning up its power (cite c04 and its Qualcomm cross-check). One RTWP gauge at the base station.",
+    "Downlink: the RSCP bar stays still while the total RSSI bar grows, so the Ec/No ratio bar shrinks.",
+    "Noise-rise curve against load, marking 6 dB at 75% of pole capacity. A 3 dB at 50% point follows from 1/(1-load) but is not quoted here.",
+    "Two troubleshooting cards: uplink, check RTWP at the cell (affects the cell's users together); downlink, check Ec/No and RSCP at the phone's location. The 'affects all users together' wording is an inference from c01 and c04."
+  ]
+}

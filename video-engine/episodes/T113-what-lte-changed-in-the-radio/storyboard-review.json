@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T113",
+  "inputs_hash": "sha256:11da8788de72705a5a134d945bef3dc0f5fa6ee719c4e254a0f038779892b8ca",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The picture sends this as a second packet from the phone to the source eNodeB. The cited procedure distinguishes the UE's measurement report from the RRM information used in the decision; it does not say that the phone sends that RRM information as a separate message.",
+          "fix": "Keep the measurement report travelling from the phone to the source eNodeB. Show “RRM information” at the source eNodeB as an additional decision input, without depicting a separate phone-to-eNodeB packet.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "This presents UE measurement reports as an input to every LTE handover decision. The cited procedure is a specific measurement-based example; Release 8 also permits blind inter-RAT handover without UE measurement reports.",
+          "fix": "For a connected phone, the source eNodeB can decide using a measurement report and radio resource information. Label the pictured procedure as a measurement-based LTE-to-LTE example.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The card detail lines ('NAS signalling and security', 'Release 99: security there') are much smaller than other text and hard to read on a phone. 'security there' is also awkward wording.",
+          "fix": "Enlarge the detail text to about the size of the label boxes, and change the SGSN line to 'Release 99: already did security'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "A connector line joins the 'LTE: MME' card to the '3G packet: SGSN' card. A cold viewer may read it as an interface or a signalling path between them, but the narration only compares their roles.",
+          "fix": "Remove the connector and show the two as a side-by-side comparison labelled LTE and 3G.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "A green tick message sits on the phone-to-source link while the narration says the decision sits in the eNodeB. It can read as the decision being sent over the air, or coming from the phone.",
+          "fix": "Remove the message icon from the link in b06 and keep only the tick on the source eNodeB.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The beat is two stacked text cards with decorative dots. It drops the network-node picture used in the other beats, so the MME and SGSN don't read as core nodes or relate to the eNodeB.",
+          "fix": "Draw the MME and SGSN as labelled core-node icons, for example above the eNodeB or Node B, with a security lock that lights on each as it is named.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

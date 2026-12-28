@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T114",
+  "inputs_hash": "sha256:09ebd22a8e739aaaf1bc3ef67e134a5be33c78036bbbab17f18fc898961ebf7d",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A phone loads a web page over LTE. Which core node do its packets skip?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat names the MME: in basic LTE it handles signalling, not user traffic.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In basic LTE, one core node handles your signalling but not your data. Which one?",
+      "framework": "Riddle",
+      "payoff_beat": "The last beat names the MME.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Interview question: does user traffic pass through the MME in basic LTE?",
+      "framework": "Interview question",
+      "payoff_beat": "The last beat answers no: the MME handles signalling.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Signalling and user data reach the same eNodeB. Where do they part ways?",
+      "framework": "Follow the path",
+      "payoff_beat": "Behind the eNodeB, signalling goes to the MME and user packets go to the Serving Gateway.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Tracing user packets in basic LTE? The MME is not on their path.",
+      "framework": "Practical consequence",
+      "payoff_beat": "The story shows the path towards the Serving Gateway and the role of the MME.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One question, which node the packets skip, carries the whole story. The paths start together at the eNodeB, split behind it, and the last beat gives the answer. The S11 beat prevents the common oversimplification that gateways have no signalling. Release 8 and basic LTE are stated aloud because Release 13 added an IoT small-data exception."
+}

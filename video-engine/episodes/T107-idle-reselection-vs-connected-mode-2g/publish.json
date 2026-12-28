@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T107",
+  "inputs_hash": "sha256:1616276b2adfbba845753265080e62c6b2b006bda024afcca53d0ed0596b7dce",
+  "titles": [
+    "Idle Reselection vs 3G to 2G Handover",
+    "3G to 2G: Does the Phone or the Network Decide?",
+    "Cell Reselection vs Handover in Release 99 3G"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 3G, an idle phone searches for a better cell itself, and reselects to 2G only if that cell ranks better for a set time. In the connected state CELL_DCH, the network orders the handover with a command message, and event 3A is one reporting trigger. This is simplified: it compares idle reselection with handover in one connected state, not every way a phone can move.\n\nSources: 3GPP TS 25.304 and 3GPP TS 25.331, Release 99.\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 3G, an idle phone reselects a better cell itself. In the connected state CELL_DCH, the network orders the handover to 2G. Check the state first."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#UMTS",
+    "#GSM",
+    "#handover",
+    "#cellreselection",
+    "#RRC",
+    "#networkengineer"
+  ],
+  "pinned_comment": "Scope: this is Release 99, and the connected side covers handover in CELL_DCH. Connected mode does not by itself mean handover: in CELL_PCH, the phone moves by cell reselection, and in CELL_DCH it can also receive a separate message, CELL CHANGE ORDER FROM UTRAN. Sources: 3GPP TS 25.304 and TS 25.331.",
+  "engagement_question": "When you see a 3G to 2G move in a trace, what do you check first to tell reselection from handover?",
+  "references": [
+    "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode, clause 5.2.1, PDF page 14: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "WCDMA-GSM handover (Ericsson Review article, hosted on SlideShare), article page on mobility modes (mobile terminal-controlled mode): https://www.slideshare.net/slideshow/handover-wcdma-gsm/4069151",
+    "US6978138B2: Inter-RAT cell reselection in a wireless communication network, description, GSM idle mode to UTRAN reselection: https://patents.google.com/patent/US6978138",
+    "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode, clause 5.2.6.1.4, PDF page 24: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 8.3.7.2, PDF page 184: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "UC Berkeley CS 168 textbook: Cellular, Step 4: Handover (simplified model, not 3G-specific): https://textbook.cs168.io/wireless/cellular.html",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 10.3.7.30, PDF page 515 (procedure in clause 14.3.1.1, PDF page 810): https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "US6615044: WCDMA coverage based handover triggering (network-initiated inter-system measurement), description, WCDMA to GSM handover sequence (supports network-run measurement, not event 3A itself): https://patents.google.com/patent/US6615044"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T107-idle-reselection-vs-connected-mode-2g/20261228T093532Z-253469/cover.png"
+}

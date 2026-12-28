@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "topic_id": "T108",
+  "content_hash": "sha256:14dbb5975da326e756a4e8fa756e7707b56828efca03b833813565e9cf2d00a0",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06",
+          "severity": "major",
+          "quote": "1. Camped on 3G — Not yet a data session",
+          "problem": "This labels camping as a stage before a data session. A phone can be camped in idle mode while a previously activated PDP context remains established. Camping alone does not prove whether a context is active.",
+          "correction": "1. Camped on 3G — Does not prove a data session is active",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=37",
+          "locator": "3GPP TS 23.060 Release 99, §6.1.2.4, Figure 17 note, printed page 36",
+          "source_quote": "In PMM-IDLE state, a PDP context may be established",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 23.060 says a PDP context may be established in PMM-IDLE state, so 'Not yet a data session' wrongly makes camping a stage before any session. The storyboard step should change the b06 card detail to 'Does not prove a data session' or similar. The narration stays as it is: 'That alone is not a data session' does not say that an idle phone has no context."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03; publish",
+          "severity": "major",
+          "quote": "For data, it must first attach, then activate a PDP context.",
+          "problem": "This states the GPRS procedure as a requirement for all data. Release 99 UMTS also supports circuit-switched data, which does not use a GPRS attach and PDP context. The same unqualified claim appears in the YouTube and Instagram text.",
+          "correction": "For packet-switched data, the phone must first perform a GPRS attach, then activate a PDP context. Apply the same qualification to the published descriptions.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122100/03.07.00_60/ts_122100v030700p.pdf",
+          "locator": "3GPP TS 22.100 Release 1999, clause 8, Core Network capabilities",
+          "source_quote": "The phase 1 UMTS core network shall support circuit switched data service capability",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Claim c02's excerpt limits the attach requirement to PS services, and the verified TS 22.100 quote shows Release 99 also supports circuit-switched data. Beat 3, the YouTube description, the Instagram caption and the payoff of hook 5 now say packet-switched data. 'GPRS attach' is not spelled out in the narration, to stay within the word limit; the picture already labels it."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c04",
+    "c05",
+    "c06"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to treat the 3G icon as showing little more than being camped on a cell, given that icon behaviour is set by the phone and is not covered by the cited sources?",
+    "Is the check order (attach, PDP context, cause code, then user-plane path) reasonable for a Release 99 network?",
+    "Is Node B, RNC, SGSN, GGSN an acceptable short form of the Release 99 user data path for this audience?"
+  ]
+}

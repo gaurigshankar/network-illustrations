@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T107",
+  "inputs_hash": "sha256:dd12d9be59bb093e8ff4c6de866d88450cb8d405513aad7652f59b9ade3dea25",
+  "learning_outcome": "Tell apart idle-mode cell reselection, which the phone performs, and 3G-to-2G handover in CELL_DCH, which the network orders, in Release 99.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A phone moves from 3G to 2G. Who decided: the phone, or the network?",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "2G",
+          "say": "two G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, an idle phone regularly searches for a better cell itself.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "It reselects to 2G only if that cell ranks better for a set time.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "2G",
+          "say": "two G"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In the connected state CELL_DCH, the network orders the handover with a command message.",
+      "claim_ids": [
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "CELL_DCH",
+          "say": "cell D C H"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "One reporting trigger, event 3A: estimated 3G quality below a threshold, and 2G above another.",
+      "claim_ids": [
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "3A",
+          "say": "three A"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "2G",
+          "say": "two G"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Check the state first. Idle: the phone reselects. CELL_DCH handover: the network orders it.",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "CELL_DCH",
+          "say": "cell D C H"
+        }
+      ]
+    }
+  ]
+}

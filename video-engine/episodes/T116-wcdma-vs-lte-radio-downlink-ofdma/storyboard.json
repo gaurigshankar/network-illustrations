@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "topic_id": "T116",
+  "inputs_hash": "sha256:ce3e60e434a0527e7764b2503887ae23546842465bb888cdbda4409d72fa16b0",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script compares how two directions build their signals, which is a matter of definitions and frequency and time layout, not of physical places."
+  },
+  "cover": {
+    "title_text": "LTE: why is the uplink different?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Down and up",
+      "nodes": [
+        {
+          "id": "c",
+          "kind": "tower",
+          "label": "LTE cell",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Your phone",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "c",
+          "to": "p"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "LTE: two directions",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "LTE cell",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Your phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.2
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "c",
+              "p"
+            ],
+            "text": "Downlink: one way",
+            "kind": "packet"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "p",
+              "c"
+            ],
+            "text": "Uplink: another way",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.4,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Down one way, up another. Why?",
+      "visual": "An LTE cell and your phone joined by a radio link, with a question mark on the phone at the end.",
+      "animation": "A packet travels down from the cell, then one travels up from the phone, then the question mark appears.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 8,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "3G first: WCDMA",
+        "view": "spread",
+        "before": {
+          "t": 0.3,
+          "label": "Information",
+          "text": "Release 99"
+        },
+        "after": {
+          "t": 3.6,
+          "label": "WCDMA signal (FDD)",
+          "text": "Codes help define channels"
+        },
+        "width": "about 5 MHz",
+        "duration": 8
+      },
+      "on_screen_text": "FDD mode: codes help define physical channels",
+      "visual": "A narrow, tall block of signal widens into a low, wide band marked about 5 MHz, not to scale, with the plain line that codes help define channels.",
+      "animation": "The information block appears, then spreads across the frequency axis as the five megahertz width is spoken, and the line about codes comes with the wide band.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.8,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "LTE: shared per TTI",
+        "rows": [
+          {
+            "label": "RB 1",
+            "group": "Downlink"
+          },
+          {
+            "label": "RB 2"
+          },
+          {
+            "label": "RB 1",
+            "group": "Uplink"
+          },
+          {
+            "label": "RB 2"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.333,
+            "kind": "down",
+            "label": "UE A",
+            "t": 0.4
+          },
+          {
+            "row": 1,
+            "from": 0,
+            "to": 0.333,
+            "kind": "down",
+            "label": "UE B",
+            "t": 0.4
+          },
+          {
+            "row": 0,
+            "from": 0.333,
+            "to": 0.666,
+            "kind": "down",
+            "label": "UE B",
+            "t": 2
+          },
+          {
+            "row": 1,
+            "from": 0.333,
+            "to": 0.666,
+            "kind": "down",
+            "label": "UE B",
+            "t": 2
+          },
+          {
+            "row": 0,
+            "from": 0.666,
+            "to": 1,
+            "kind": "down",
+            "label": "UE C",
+            "t": 3.1
+          },
+          {
+            "row": 1,
+            "from": 0.666,
+            "to": 1,
+            "kind": "down",
+            "label": "UE A",
+            "t": 3.1
+          },
+          {
+            "row": 2,
+            "from": 0,
+            "to": 0.333,
+            "kind": "up",
+            "label": "UE C",
+            "t": 4.4
+          },
+          {
+            "row": 3,
+            "from": 0,
+            "to": 0.333,
+            "kind": "up",
+            "label": "UE C",
+            "t": 4.4
+          },
+          {
+            "row": 2,
+            "from": 0.333,
+            "to": 0.666,
+            "kind": "up",
+            "label": "UE A",
+            "t": 4.9
+          },
+          {
+            "row": 3,
+            "from": 0.333,
+            "to": 0.666,
+            "kind": "up",
+            "label": "UE B",
+            "t": 4.9
+          },
+          {
+            "row": 2,
+            "from": 0.666,
+            "to": 1,
+            "kind": "up",
+            "label": "UE B",
+            "t": 5.4
+          },
+          {
+            "row": 3,
+            "from": 0.666,
+            "to": 1,
+            "kind": "up",
+            "label": "UE B",
+            "t": 5.4
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Release 8: resource blocks"
+          },
+          {
+            "t": 2,
+            "text": "Can change every TTI"
+          },
+          {
+            "t": 4.4,
+            "text": "Both ways (example grants)"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "Release 8: resource blocks each TTI, both ways",
+      "visual": "A grid of resource blocks over three time intervals, downlink rows above uplink rows, each block tagged with the phone it is given to.",
+      "animation": "Downlink blocks fill one interval at a time with changing phones, then the uplink rows fill the same way.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.2,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Downlink: OFDM",
+        "rows": [
+          {
+            "label": "+45 kHz",
+            "group": "Sub-carriers"
+          },
+          {
+            "label": "+30 kHz"
+          },
+          {
+            "label": "+15 kHz"
+          },
+          {
+            "label": "0 kHz"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 1,
+            "kind": "down",
+            "label": "Data A",
+            "t": 0.4
+          },
+          {
+            "row": 1,
+            "from": 0,
+            "to": 1,
+            "kind": "down",
+            "label": "Data B",
+            "t": 0.8
+          },
+          {
+            "row": 2,
+            "from": 0,
+            "to": 1,
+            "kind": "down",
+            "label": "Data C",
+            "t": 1.2
+          },
+          {
+            "row": 3,
+            "from": 0,
+            "to": 1,
+            "kind": "down",
+            "label": "Data D",
+            "t": 1.6
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "One OFDM symbol (example)"
+          },
+          {
+            "t": 1.8,
+            "text": "One data value on each"
+          },
+          {
+            "t": 3.2,
+            "text": "Normally 15 kHz apart"
+          }
+        ],
+        "duration": 5.2
+      },
+      "on_screen_text": "OFDM: sub-carriers normally 15 kHz apart",
+      "visual": "One example OFDM symbol: four sub-carriers 15 kHz apart, each carrying its own data value, A to D, at the same time.",
+      "animation": "Data A to D land one by one on their own sub-carriers within the same symbol, then the banner gives the normal 15 kHz spacing.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "SC-FDMA = DFT-spread OFDM",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Inputs: A B C D",
+            "detail": "Four data values"
+          },
+          {
+            "t": 1,
+            "label": "▼ One DFT box ▼",
+            "detail": "4-point idea; PUSCH uses 12+"
+          },
+          {
+            "t": 2,
+            "label": "To +45 kHz",
+            "detail": "Mix of A, B, C, D"
+          },
+          {
+            "t": 2.5,
+            "label": "To +30 kHz",
+            "detail": "Mix of A, B, C, D"
+          },
+          {
+            "t": 3,
+            "label": "To +15 kHz",
+            "detail": "Mix of A, B, C, D"
+          },
+          {
+            "t": 3.5,
+            "label": "To 0 kHz",
+            "detail": "Mix of A, B, C, D"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Uplink first mixes A to D in one DFT",
+      "visual": "A top-to-bottom flow: inputs A to D, then one DFT box, then four outputs, each a mix of A to D, going to the same four sub-carriers as in the downlink picture. The four-point size is conceptual.",
+      "animation": "The inputs light, then the DFT box, then the four outputs light one by one, each on its own sub-carrier.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.8,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "Peaks (illustrative)",
+        "parts": [
+          "Average",
+          "Peak extra"
+        ],
+        "total": "Peak",
+        "bars": [
+          {
+            "label": "DL OFDM"
+          },
+          {
+            "label": "UL SC-FDMA"
+          }
+        ],
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.3,
+                0.6
+              ],
+              [
+                0.3,
+                0.2
+              ]
+            ],
+            "text": "Uplink: single-carrier"
+          },
+          {
+            "t": 2.2,
+            "values": [
+              [
+                0.3,
+                0.6
+              ],
+              [
+                0.3,
+                0.2
+              ]
+            ],
+            "text": "Low peak-to-average power"
+          }
+        ],
+        "duration": 4.8
+      },
+      "on_screen_text": "Uplink: single-carrier, low PAPR",
+      "visual": "Two power bars side by side with the same average: downlink OFDM rises to a tall peak, uplink SC-FDMA to a much smaller one. Heights are illustrative.",
+      "animation": "Both bars appear with equal averages and unequal peaks, then the banner changes to low peak-to-average power for the uplink.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,724 @@
+{
+  "schema_version": 1,
+  "topic_id": "T118",
+  "inputs_hash": "sha256:7d56edf9ab02242444695b940f06712217cc07218489ce50a6aa05c0136ce1d8",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The main idea is which access and domain carry a voice call, a comparison of signalling and voice paths that the 3D scenes cannot show because they have no IMS, MSC Server or media gateway."
+  },
+  "cover": {
+    "title_text": "LTE voice call: stay, or move to 3G?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Stay or move?",
+      "nodes": [
+        {
+          "id": "l",
+          "kind": "tower",
+          "label": "LTE cell",
+          "at": [
+            0,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "g",
+          "kind": "tower",
+          "label": "2G/3G cell",
+          "at": [
+            2,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1,
+            3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "l"
+        },
+        {
+          "from": "p",
+          "to": "g",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "g",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.6,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "A voice call on LTE",
+        "nodes": [
+          {
+            "id": "l",
+            "kind": "tower",
+            "label": "LTE cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "g",
+            "kind": "tower",
+            "label": "2G/3G"
+          }
+        ],
+        "links": false,
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "l",
+            "to": "p",
+            "label": "On LTE: stay?",
+            "text": "Your phone is on LTE now"
+          },
+          {
+            "t": 3.6,
+            "from": "p",
+            "to": "g",
+            "label": "Or move to 3G?",
+            "text": "Which carries the call?"
+          }
+        ],
+        "traffic": false,
+        "duration": 5.6
+      },
+      "on_screen_text": "Will the call stay on LTE, or move?",
+      "visual": "A phone between an LTE cell and a 2G/3G cell, with one bar for each of the two choices.",
+      "animation": "The LTE bar grows first as the question of staying, then the bar towards 2G/3G as the question of moving.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 8.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 8: CS fallback",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "CS domain",
+            "at": [
+              1.5,
+              0
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "l",
+            "kind": "tower",
+            "label": "LTE cell",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "tower",
+            "label": "2G/3G cell",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "l"
+          },
+          {
+            "from": "p",
+            "to": "g",
+            "dashed": true
+          },
+          {
+            "from": "g",
+            "to": "c",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "l"
+            ],
+            "text": "Can't start IMS voice?",
+            "kind": "ask"
+          },
+          {
+            "t": 3,
+            "route": [
+              "p",
+              "l"
+            ],
+            "text": "CS-attached: may ask for CSFB",
+            "kind": "ask"
+          },
+          {
+            "t": 5.6,
+            "route": [
+              "p",
+              "g",
+              "c"
+            ],
+            "text": "Uses overlapping 2G or 3G",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.4,
+            "node": "p",
+            "kind": "ask"
+          },
+          {
+            "t": 7.2,
+            "node": "g",
+            "kind": "ok"
+          }
+        ],
+        "duration": 8.6
+      },
+      "on_screen_text": "CSFB: use 2G or 3G to reach circuit switching",
+      "visual": "The same two cells, with the circuit-switched domain behind the 2G/3G cell.",
+      "animation": "Requests go up the LTE link, then traffic goes from the phone through the 2G/3G cell to the circuit-switched domain.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "VoLTE runs on IMS",
+        "nodes": [
+          {
+            "id": "o",
+            "kind": "phone",
+            "label": "IMS endpoint",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "server",
+            "label": "IMS control",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "CS domain",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 3.3
+          },
+          {
+            "id": "l",
+            "kind": "tower",
+            "label": "LTE cell",
+            "at": [
+              0,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "l"
+          },
+          {
+            "from": "l",
+            "to": "i",
+            "dashed": true
+          },
+          {
+            "from": "l",
+            "to": "o",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "l",
+              "i"
+            ],
+            "text": "IMS signalling over LTE",
+            "kind": "packet"
+          },
+          {
+            "t": 1.8,
+            "route": [
+              "p",
+              "l",
+              "o"
+            ],
+            "text": "Voice: LTE packet access",
+            "kind": "packet"
+          },
+          {
+            "t": 3.5,
+            "route": [
+              "p",
+              "l",
+              "o"
+            ],
+            "text": "Here: IMS to IMS",
+            "kind": "ok"
+          },
+          {
+            "t": 4.7,
+            "route": [
+              "p",
+              "l",
+              "i"
+            ],
+            "text": "IMS itself needs no CS",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.8,
+            "node": "c",
+            "kind": "bad"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "IMS itself does not require a CS domain",
+      "visual": "IMS signalling and voice to an IMS endpoint run over the LTE cell. The circuit-switched domain stands apart, dimmed, with no link and a cross on it.",
+      "animation": "Signalling travels to IMS control, then voice travels to the IMS endpoint; the unconnected CS domain appears and is crossed out.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.7,
+      "scene_module": "core-map",
+      "params": {
+        "title": "SRVCC: if supported",
+        "nodes": [
+          {
+            "id": "o",
+            "kind": "phone",
+            "label": "IMS endpoint",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "server",
+            "label": "IMS control",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "MSC Server",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "mgw",
+            "label": "CS media GW",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "l",
+            "kind": "tower",
+            "label": "LTE cell",
+            "at": [
+              0,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "tower",
+            "label": "2G/3G cell",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "l"
+          },
+          {
+            "from": "p",
+            "to": "g",
+            "dashed": true
+          },
+          {
+            "from": "l",
+            "to": "o",
+            "dashed": true
+          },
+          {
+            "from": "l",
+            "to": "i",
+            "dashed": true
+          },
+          {
+            "from": "g",
+            "to": "m",
+            "dashed": true
+          },
+          {
+            "from": "m",
+            "to": "o",
+            "dashed": true
+          },
+          {
+            "from": "c",
+            "to": "i",
+            "dashed": true
+          },
+          {
+            "from": "c",
+            "to": "g",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "l",
+              "o"
+            ],
+            "text": "IMS-anchored, supported call",
+            "kind": "packet"
+          },
+          {
+            "t": 2,
+            "route": [
+              "c",
+              "i"
+            ],
+            "text": "MSC Server: session transfer",
+            "kind": "ask"
+          },
+          {
+            "t": 3.6,
+            "route": [
+              "c",
+              "g"
+            ],
+            "text": "Coordinated with handover",
+            "kind": "ask"
+          },
+          {
+            "t": 5.2,
+            "route": [
+              "p",
+              "g",
+              "m",
+              "o"
+            ],
+            "text": "Voice continues on 2G or 3G",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 6.6,
+            "node": "i",
+            "kind": "ok"
+          }
+        ],
+        "duration": 7.7
+      },
+      "on_screen_text": "IMS-anchored call; phone and network support SRVCC",
+      "visual": "An IMS-anchored, supported call: voice media runs from the phone over LTE to the IMS endpoint, apart from IMS control; the MSC Server signals the session transfer, and the voice then runs through the 2G/3G cell and CS media gateway.",
+      "animation": "Voice runs over LTE, the MSC Server signals IMS and then the target cell, then voice runs via the 2G/3G cell and media gateway to the IMS endpoint.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Three ways for voice",
+        "nodes": [
+          {
+            "id": "o",
+            "kind": "phone",
+            "label": "IMS endpoint",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "server",
+            "label": "IMS control",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "MSC Server",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "mgw",
+            "label": "CS media GW",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "l",
+            "kind": "tower",
+            "label": "LTE cell",
+            "at": [
+              0,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "tower",
+            "label": "2G/3G cell",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "l"
+          },
+          {
+            "from": "p",
+            "to": "g",
+            "dashed": true
+          },
+          {
+            "from": "l",
+            "to": "o",
+            "dashed": true
+          },
+          {
+            "from": "l",
+            "to": "i",
+            "dashed": true
+          },
+          {
+            "from": "g",
+            "to": "m",
+            "dashed": true
+          },
+          {
+            "from": "m",
+            "to": "o",
+            "dashed": true
+          },
+          {
+            "from": "c",
+            "to": "i",
+            "dashed": true
+          },
+          {
+            "from": "c",
+            "to": "g",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "route": [
+              "p",
+              "l",
+              "o"
+            ],
+            "text": "1. Stay on VoLTE",
+            "kind": "ok"
+          },
+          {
+            "t": 2.3,
+            "route": [
+              "p",
+              "g",
+              "m"
+            ],
+            "text": "2. Fall back: CS voice path",
+            "kind": "packet"
+          },
+          {
+            "t": 3.6,
+            "route": [
+              "c",
+              "i"
+            ],
+            "text": "3. SRVCC signalling",
+            "kind": "ask"
+          },
+          {
+            "t": 4.4,
+            "route": [
+              "p",
+              "g",
+              "m",
+              "o"
+            ],
+            "text": "IMS-anchored: handed over",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Stay, fall back, or hand over if supported",
+      "visual": "The full map, with each outcome traced in spoken order: first the LTE voice path, then the fallback voice path through the 2G/3G cell to the CS media gateway, then the SRVCC signalling from the MSC Server and the handed-over voice path for a supported, IMS-anchored call.",
+      "animation": "Only the phone to LTE cell to IMS endpoint path is lit while staying on VoLTE is said; at 'fall back' voice goes through the 2G/3G cell to the CS media gateway, not the MSC Server; then the labelled SRVCC signalling travels from the MSC Server to IMS control, followed by the handed-over voice path.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c06"
+      ]
+    }
+  ]
+}

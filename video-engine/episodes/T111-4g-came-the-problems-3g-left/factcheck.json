@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "topic_id": "T111",
+  "content_hash": "sha256:d93f31ea6fbaaf53a001fef689768c52dc1a28db783de7d3c6c4d8a923a7e7fe",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 4,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "User data had a radio network latency target: below ten milliseconds. / Target: below 10 ms",
+          "problem": "The cited clause 5 objective describes UE–RNC-or-corresponding-node–UE, a round trip. The picture instead shows a one-way span from the phone to the eNodeB. The same report's more specific user-plane requirement is under 5 ms one way for a small IP packet under unloaded conditions. The draft therefore assigns the 10 ms figure to the wrong path and omits the conditions of the specific requirement.",
+          "correction": "Change the narration to: “The requirement was under five milliseconds one way for a small IP packet in an unloaded network.” Label the span “One way: under 5 ms” and identify it as an unloaded-network requirement, not a measured result.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+          "locator": "3GPP TR 25.913 V8.0.0, clauses 5 and 6.2.2, PDF pages 7 and 9",
+          "source_quote": "user-plane UE – RNC (or corresponding node above Node B) - UE; less than 5 ms in unload condition",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "Accepted for the path, not for the replacement figure. The c07 excerpt gives the path as UE to RNC (or corresponding node above Node B) to UE, so below 10 ms is a round trip and the draft did not say so. The narration now says 'round trip' and keeps the sourced figure. The under 5 ms, one-way, small-IP-packet wording is not used: the finding's full quote was not verified, and the verified fragment in F2 does not show 'one way' or 'small IP packet'. Storyboard: b05 must show the path from phone to radio network and back to phone, labelled as a round trip target below 10 ms, not a one-way span and not 5 ms."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "with a radio network latency target for user data below ten milliseconds. / The below ten milliseconds figure is a design target from 3GPP TR 25.913",
+          "problem": "These descriptions omit that the cited below-10-ms objective is a UE-to-network-to-UE round trip. Read with the video's phone-to-eNodeB graphic, they imply a one-way figure. Clause 6.2.2 separately specifies a conditional under-5-ms one-way requirement.",
+          "correction": "Replace both references with: “TR 25.913 specified under 5 ms one way for a small IP packet in an unloaded network; this was a requirement, not a measured result.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+          "locator": "3GPP TR 25.913 V8.0.0, clause 6.2.2, PDF page 9",
+          "source_quote": "less than 5 ms in unload condition",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted for the missing round trip, which the c07 excerpt supports. The YouTube description and pinned comment now say the below ten milliseconds target is a round trip. The proposed swap to 5 ms one way is not used, because the verified quote 'less than 5 ms in unload condition' does not support the 'one way' or 'small IP packet' parts, and the 10 ms figure is correct once its path is stated."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "User data's radio network round trip had a target: below ten milliseconds.",
+          "problem": "TR 25.913 lists the possibility of a sub-10 ms UE–RNC-or-corresponding-node–UE round trip as an early objective. Its detailed latency requirement instead specifies less than 5 ms one way between the UE and RAN edge at the IP layer, under unloaded conditions for a small IP packet. The narration and diagram omit those conditions and make the round-trip figure sound like the detailed requirement for any user-data exchange.",
+          "correction": "The detailed target was under five milliseconds one way between the phone and the radio network edge, for a small IP packet under unloaded conditions. Show one arrow, not a round trip.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+          "locator": "Clauses 5 and 6.2.2, PDF pages 7 and 9",
+          "source_quote": "U-plane delay is defined in terms of the one-way transit time",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted in part. The c07 excerpt comes from the clause 5 objectives and says 'possibility for', so calling it a target overstated it. The narration now calls it an objective. The below 10 ms figure and the round trip stay, because the excerpt gives the path as UE to RNC (or corresponding node) to UE. The 5 ms one-way figure is not swapped in: it is a separate requirement, and the verified quotes do not cover its small-packet condition. Storyboard: keep both arrows in b05, but replace 'target' with 'objective' in the title, labels and on-screen text."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "with a target below ten milliseconds for user data's radio network round trip",
+          "problem": "The YouTube description and the separate published explanation present the early round-trip objective without distinguishing it from the detailed, conditional one-way requirement in the same report.",
+          "correction": "Replace both explanations with: “TR 25.913 specified a user-plane target of under 5 ms one way between the UE and RAN edge at the IP layer, for a small IP packet under unloaded conditions. It was a design requirement, not a measured result.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+          "locator": "Clause 6.2.2, PDF page 9",
+          "source_quote": "less than 5 ms in unload condition",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted in part, with the same remedy as F1. The YouTube description and pinned comment now call the figure a listed objective, not a target or a measured result. The proposed 5 ms text is not used, because the description may repeat only what the narration says and the small-packet condition is not in a verified quote."
+        },
+        {
+          "finding": "F3",
+          "where": "b03",
+          "severity": "major",
+          "quote": "In 3G, each Node B normally connects to a radio network controller, the RNC.",
+          "problem": "Node B, RNC and Iub describe the 3GPP UMTS/UTRAN architecture, not every 3G system. The narration, scene labels and published descriptions repeatedly present this as the architecture of 3G in general; 3G also includes other radio-access families such as CDMA2000.",
+          "correction": "Say “In 3G UMTS, each Node B connects to an RNC over Iub,” and identify the 3G side of the comparison as UMTS or UTRAN in the cover, scenes and published descriptions.",
+          "source_url": "https://www.itu.int/ITU-D/tech/NGN/Manual/ManualAddReferences/A_3_2_5.pdf",
+          "locator": "PDF page 14, IMT-2000 framework",
+          "source_quote": "UTRA-FDD represents one component of the IMT-2000 framework, which also includes cdma2000",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "c03 describes UTRAN only, and the verified ITU quote says the IMT-2000 framework also includes cdma2000. The hook, b03, one title, both descriptions and the pinned comment now say UMTS. 'Normally' stays as a hedge, and the Iub name is left to the picture. Storyboard: label the 3G side as UMTS in the cover, b01 and b03."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: in b05 and in both descriptions drop the ten-millisecond round trip. Either use the checker's requirement (under five milliseconds one way between phone and radio-network edge, for a small IP packet in an unloaded network, a requirement and not a measurement) with a verified quote from clause 6.2.2, or, if the quote cannot be verified, state only that lower latency was an objective, with no number.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The ten-millisecond round trip is removed from the narration, the YouTube description, the pinned comment, the spare hook and the expert questions; the Instagram caption never had it. The finding carries no quote from TR 25.913 clause 6.2.2, and none of the supplied claims covers the under-five-millisecond requirement, so that number cannot be used. The note's fallback applies: lower latency is stated as a design aim, with no number, supported by c01 ('important parts of such a long-term evolution include reduced latency'). For the storyboard step: beat b05 must drop 'Round trip below 10 ms' from its message label, on-screen text, visual and animation notes, and must not show any other latency figure."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: change only the picture title of b04: 'Goal: fewer interfaces' says more than the source, which asks to simplify and minimise the interfaces introduced. Use 'Goal: keep it simple'. Keep everything else.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c05 excerpt says the architecture shall 'simplify and minimize the introduced number of interfaces where possible'. 'Goal: fewer interfaces' reads as a promised reduction compared with 3G, which the excerpt does not say. The storyboard step should change only the b04 picture title to 'Goal: keep it simple'. The narration already matches the source, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c03"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to present the simplification requirement in TR 25.913 as part of the answer to why the Release 8 E-UTRAN has no separate RNC, given that the sources state the requirement and the architecture but not a direct causal link?",
+    "Does 'normally' cover UMTS deployments where RNC functions are placed in the Node B, such as flat HSPA+ options?",
+    "Is 'eNodeBs handle the phone's radio protocols' clear enough as shorthand for terminating PDCP, RLC, MAC, PHY and RRC towards the UE, without implying NAS ends there?",
+    "Is it acceptable to state lower latency as a design aim with no figure, leaving the numeric targets and their conditions in TR 25.913 out of the video?"
+  ]
+}

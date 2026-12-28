@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "topic_id": "T115",
+  "content_hash": "sha256:b6f740ebad5332b39e6418dc3fb309b2ea19bc8ef5be9a3dd91735ca90f30277",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 5,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03, b05, publish",
+          "severity": "major",
+          "quote": "A separate S-GW anchors handovers between eNodeBs locally. ... The roles span three nodes",
+          "problem": "The narration and diagrams can be read as requiring three separate physical nodes. MME, S-GW and P-GW are distinct logical functions, but Release 8 permits the MME and S-GW to share a physical node, and also permits the S-GW and P-GW to share one.",
+          "correction": "Say: “The S-GW is a separate logical function that locally anchors inter-eNodeB handovers.” In b05, use “three logical functions” instead of “three nodes,” and make the same distinction in the published text.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf#page=30",
+          "locator": "3GPP TS 23.401 Release 8, clauses 4.4.2 and 4.4.3.1, PDF page 30",
+          "source_quote": "The Serving GW and the MME may be implemented in one physical node",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 23.401 clause 4.4.2 says the Serving GW and MME may share one physical node, so 'three nodes' can mislead. The narration now says 'a separate function' and 'three logical functions', and the published text matches. Storyboard: change the b03 label 'S-GW: a separate node' and the b05 'Three nodes' zone label and on-screen text to 'logical functions'. The finding's S-GW and P-GW co-location point has no verified quote here, so it is not stated."
+        },
+        {
+          "finding": "F2",
+          "where": "b04, publish",
+          "severity": "major",
+          "quote": "An older SGSN sees the MME as another SGSN, and the P-GW as its GGSN.",
+          "problem": "This presents a broad equivalence. The cited annex specifies particular Gn/Gp interworking functions for a legacy Gn/Gp-only SGSN, not that the MME or P-GW behaves in every respect as the corresponding legacy node. The b04 labels “MME acts as SGSN” and “P-GW acts as GGSN” make the same overstatement.",
+          "correction": "Say: “For legacy Gn/Gp interworking, the MME provides SGSN-to-SGSN Gn functions, and the P-GW provides the SGSN-facing GGSN functions.” Change the picture labels and published text to match.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf#page=183",
+          "locator": "3GPP TS 23.401 Release 8, Annex D.2.1; see also D.2.2 for non-roaming Gn interworking",
+          "source_quote": "Gn functionality as specified between two Gn/Gp SGSNs, which is provided by the MME",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c03 excerpt and the verified quote cover specific Gn/Gp functions towards an older SGSN, not general equivalence. The beat now says which functions the MME and P-GW provide, in shorter wording than the finding proposed to stay within the word limit. The published text matches. Storyboard: replace the b04 labels 'MME acts as SGSN' and 'P-GW acts as GGSN' with wording about the functions provided, and retitle the scene to match."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Seen from an old Gn/Gp SGSN, the MME behaves like another SGSN and the P-GW behaves like its GGSN.",
+          "problem": "Claim c03 implies node-wide equivalence. The cited specification establishes particular Gn/Gp interworking functions, not that the MME performs all SGSN functions or that the P-GW is an unrestricted replacement for a GGSN. The b04 visual is more precise because it labels the specific interfaces.",
+          "correction": "For interworking with a legacy Gn/Gp SGSN, the MME provides specified SGSN-to-SGSN Gn functions, while the P-GW provides specified GGSN-side Gn or Gp functions.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+          "locator": "3GPP TS 23.401 Release 8, Annex D.2.1–D.2.2, PDF pages 183–184",
+          "source_quote": "Gn functionality as specified between two Gn/Gp SGSNs, which is provided by the MME",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and the c03 excerpt support only specific Gn/Gp functions towards a Gn/Gp SGSN, so the c03 wording 'behaves like' is too broad. The narration was already scoped with 'Towards an older SGSN', but it did not say the functions are limited. It now says 'specific', and the story cites the narrower claim c09 instead of c03. The P-GW part of c09 names Gp only, because the available excerpt does not show the 'Gn or Gp' wording in the proposed correction. The b04 picture's label 'GGSN side: Gn/Gp' should be checked against this at the storyboard step."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "Handover: same S-GW anchor",
+          "problem": "The unqualified label presents the same S-GW as the handover outcome generally. Release 8 also specifies inter-eNodeB handover with S-GW relocation.",
+          "correction": "Example: handover without S-GW relocation",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf#page=122",
+          "locator": "3GPP TS 23.401 V8.18.0, clause 5.5.1.2.2, step 16",
+          "source_quote": "If the Serving GW is relocated, the target Serving GW assigns addresses and TEIDs",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture label only. The verified quote from TS 23.401 clause 5.5.1.2.2 shows the Serving GW can be relocated in a handover, so 'Handover: same S-GW anchor' needs to be marked as an example without S-GW relocation. The narration stays unchanged: 'locally anchors inter-eNodeB handovers' matches the c02 excerpt and does not say the S-GW never changes."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Specified Gp only",
+          "problem": "The diagram presents Gp towards the P-GW as the only specified option without identifying the roaming scenario. In the Release 8 non-roaming scenario, the P-GW provides the corresponding Gn functionality.",
+          "correction": "Label this as a roaming example: “Gp in this roaming case”; alternatively show “Gn or Gp, depending on scenario.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf#page=184",
+          "locator": "3GPP TS 23.401 V8.18.0, Annex D.2.2",
+          "source_quote": "Gn functionality as specified between Gn/Gp SGSN and Gn/Gp GGSN that is provided by the P-GW.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture label only. The verified quote from TS 23.401 Annex D.2.2 shows the P-GW also provides Gn functionality between a Gn/Gp SGSN and a Gn/Gp GGSN, so 'Specified Gp only' is too narrow. The storyboard should use 'Gn or Gp, depending on scenario' and correct the matching visual and animation text, which also mention only Gp. The narration stays unchanged: it says 'GGSN-side ones' without naming an interface, which fits both cases."
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Gp roaming, Gn non-roaming",
+          "problem": "This makes the interface choice sound determined by whether the subscriber is roaming. Gp connects an SGSN and P-GW/GGSN in different PLMNs. A roaming subscriber can instead use local breakout in the visited PLMN, so roaming alone does not imply Gp. The cited Release 8 Annex D roaming example specifically places the P-GW in the home PLMN.",
+          "correction": "Label the illustrated cases more precisely: “Gp: SGSN and P-GW in different PLMNs; Gn: same PLMN.” Alternatively, label the Gp case “roaming, home-routed example.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/08.16.00_60/ts_123060v081600p.pdf",
+          "locator": "3GPP TS 23.060 Release 8, clause 3.3, PDF page 20",
+          "source_quote": "Gp Interface between a SGSN and a P-GW/GGSN in different PLMNs.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 23.060 Release 8 clause 3.3 defines Gp as the interface between an SGSN and a P-GW/GGSN in different PLMNs, so roaming alone does not decide between Gn and Gp. This is a picture and label problem in b04: the span text, on-screen text, visual and animation descriptions should say 'Gp: different PLMNs, Gn: same PLMN' instead of 'Gp roaming, Gn non-roaming'. The narration never mentions roaming, Gn or Gp, so the story stays unchanged."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: 'older SGSN' is too broad. In b04 say: 'Towards a legacy Gn/Gp SGSN, the MME provides specific SGSN-to-SGSN functions; the P-GW provides GGSN-side ones.' Use 'legacy Gn/Gp SGSN' in every label, in the recap and in both descriptions. Change nothing else.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Judged on evidence, since the note says the assistant wrote it, not the channel owner. The c09 excerpt covers only a 'Gn/Gp SGSN', so 'older SGSN' is too broad. Beat 4 now uses the exact wording requested, and the YouTube description and pinned recap say 'legacy Gn/Gp SGSN'. The Instagram caption never mentioned an older SGSN, so it is unchanged. The same term was also corrected in hook 5, the rationale and the first expert question. The longer beat 4 took the narration to 86 words, so one 'and' in the last beat became a semicolon to stay within 85; its meaning is unchanged. For the storyboard step: the beat 4 label 'Old SGSN' and the matching visual and animation text should say 'legacy Gn/Gp SGSN'."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c04",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11",
+    "c12"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'legacy Gn/Gp SGSN' the right name for this node, as distinct from an S4-SGSN, which uses different interfaces towards the EPC?",
+    "Is 'specific SGSN-to-SGSN functions' and 'GGSN-side ones' a fair short form of the Gn/Gp interworking functions in TS 23.401 Annex D.2?",
+    "Is 'Classically, user packets cross it too' enough to allow for later direct tunnel operation, where user traffic can bypass the SGSN?",
+    "Is it fair to say the GGSN can remain for 2G and 3G, given that the Release 8 text describes it as an SGSN preference for UEs that are not E-UTRAN capable?"
+  ]
+}

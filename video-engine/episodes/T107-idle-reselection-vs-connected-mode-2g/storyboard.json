@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "topic_id": "T107",
+  "inputs_hash": "sha256:5188e5ca8f05c7dbd7dc0bf788c0d5e4502fa86cced729d9ed9a9a13de5406eb",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The main idea is which side decides in each phone state, shown through states, conditions and a command message."
+  },
+  "cover": {
+    "title_text": "3G to 2G: phone or network?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Who decided?",
+      "nodes": [
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "3G RNC",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "u",
+          "kind": "tower",
+          "label": "3G cell",
+          "at": [
+            0,
+            1.5
+          ]
+        },
+        {
+          "id": "g",
+          "kind": "tower",
+          "label": "2G cell",
+          "at": [
+            2,
+            1.5
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            1,
+            3
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "r",
+          "to": "u"
+        },
+        {
+          "from": "u",
+          "to": "p"
+        },
+        {
+          "from": "g",
+          "to": "p",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "r",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "3G to 2G: who decided?",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "3G RNC",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "u",
+            "kind": "tower",
+            "label": "3G cell",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "tower",
+            "label": "2G cell",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "u"
+          },
+          {
+            "from": "u",
+            "to": "p"
+          },
+          {
+            "from": "g",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "g",
+              "p"
+            ],
+            "text": "The phone moves to 2G",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.8,
+            "node": "p",
+            "kind": "ask"
+          },
+          {
+            "t": 4,
+            "node": "r",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Who decided: phone or network?",
+      "visual": "A phone between a 3G cell, linked to its RNC, and a 2G cell it only hears.",
+      "animation": "The 2G signal reaches the phone, then a question mark lands on the phone and next on the RNC, as the two are named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Idle phone, Release 99",
+        "nodes": [
+          {
+            "id": "u",
+            "kind": "tower",
+            "label": "3G cell",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "tower",
+            "label": "2G cell",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "u",
+            "to": "p"
+          },
+          {
+            "from": "g",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "u",
+              "p"
+            ],
+            "text": "3G cell broadcasts settings",
+            "kind": "packet"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "g",
+              "p"
+            ],
+            "text": "Phone searches and selects",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.8,
+            "node": "p",
+            "kind": "ask"
+          },
+          {
+            "t": 4.2,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Phone reselects itself, using network-broadcast settings",
+      "visual": "The idle phone camped on the 3G cell, which broadcasts the reselection settings; the phone also hears a 2G cell. No individual handover command is shown.",
+      "animation": "The broadcast travels from the 3G cell to the phone, then the 2G signal arrives and the phone's own search mark turns into a tick.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Idle cell reselection",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "2G ranked better",
+            "detail": "Than the serving 3G cell"
+          },
+          {
+            "t": 2.4,
+            "label": "For a set time",
+            "detail": "The whole Treselection"
+          },
+          {
+            "t": 3.7,
+            "label": "Other conditions",
+            "detail": "Also >1 s camped, access rules"
+          },
+          {
+            "t": 4.7,
+            "label": "Then it reselects",
+            "detail": "Only if all are met"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Cell reselection: better ranked for Treselection, plus other conditions",
+      "visual": "Four cards under the heading of idle cell reselection: the 2G ranking condition, the time it must hold, the other reselection conditions, and the reselection that follows when all are met.",
+      "animation": "The ranking and time cards light as they are spoken, then the other conditions card, and last the reselection card.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Connected: CELL_DCH",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
+          {
+            "t": 3,
+            "from": 1,
+            "to": 0,
+            "label": "Handover command",
+            "sub": "HANDOVER FROM UTRAN"
+          }
+        ],
+        "states": [
+          {
+            "t": 0.3,
+            "actor": 0,
+            "label": "CELL_DCH"
+          },
+          {
+            "t": 0.5,
+            "actor": 1,
+            "label": "UTRAN"
+          },
+          {
+            "t": 4.5,
+            "actor": 0,
+            "label": "Ordered to 2G"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "CELL_DCH: the network gives the order",
+      "visual": "A phone in CELL_DCH and the network, with one command travelling from network to phone.",
+      "animation": "The state tag appears first, then the command travels down to the phone as 'orders the handover' is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7.2,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Event 3A, Release 99",
+        "note": "A network-configured trigger",
+        "labels": [
+          "3G low",
+          "2G high",
+          "Report"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 2.6,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 4.5,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 6.4,
+                "color": "green"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "A reporting trigger"
+          },
+          {
+            "t": 2.6,
+            "text": "3G quality below threshold"
+          },
+          {
+            "t": 4.5,
+            "text": "AND 2G above another"
+          },
+          {
+            "t": 5.4,
+            "text": "Both hold for time to trigger"
+          },
+          {
+            "t": 6.4,
+            "text": "Then: report event 3A"
+          }
+        ],
+        "duration": 7.2
+      },
+      "on_screen_text": "Both hold for time to trigger: report event 3A",
+      "visual": "Two condition lamps, low 3G quality and high enough 2G, then a report lamp that waits for the time to trigger; event 3A is marked as network-configured.",
+      "animation": "The 3G lamp lights, then the 2G lamp; the report lamp lights only after the readout shows both holding for the time to trigger.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Check the state first",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "3G RNC",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "u",
+            "kind": "tower",
+            "label": "3G cell",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "tower",
+            "label": "2G cell",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "u"
+          },
+          {
+            "from": "u",
+            "to": "p"
+          },
+          {
+            "from": "g",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.8,
+            "route": [
+              "g",
+              "p"
+            ],
+            "text": "Idle: phone reselects",
+            "kind": "packet"
+          },
+          {
+            "t": 3.7,
+            "route": [
+              "r",
+              "u",
+              "p"
+            ],
+            "text": "CELL_DCH handover: ordered",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.2,
+            "node": "r",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "CELL_DCH handover: network orders. Other procedures exist too.",
+      "visual": "The same map as the opening, answering for idle reselection and for a CELL_DCH handover, with a short line noting that other connected-mode procedures exist.",
+      "animation": "First the 2G cell's signal reaches the phone while the banner says the idle phone reselects; then the handover command travels RNC to 3G cell to phone, and a single tick lands on the RNC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c05"
+      ]
+    }
+  ]
+}

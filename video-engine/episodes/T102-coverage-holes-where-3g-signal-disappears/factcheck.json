@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "topic_id": "T102",
+  "content_hash": "sha256:e0d40f92680176acf0a84ce42ef5681b9814afe9fcc7404942d7d7f8c901e3f5",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 11,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "each showing the typical total loss by that depth, up to 10 to 100 dB at 100 m",
+          "problem": "The cited recommendation gives a typical range of attenuation rates, not a typical total path-loss range measured from the entrance. The graphic assumes a constant rate over the entire distance and excludes entrance and other losses; the source does not establish those conditions.",
+          "correction": "Label the numbers as an illustrative calculation: “At a constant 0.1–1 dB/m, additional loss over 100 m would be 10–100 dB.” Do not label them total loss or a prediction for a particular tunnel.",
+          "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.1406-2-201507-I!!PDF-E.pdf",
+          "locator": "Annex 1, §7.1, PDF page 13",
+          "source_quote": "Specific attenuation rates for propagation through tunnels vary widely",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c05 excerpt gives a typical attenuation rate of 0.1 to 1 dB/m and says values outside it can easily exist; the verified quote says rates vary widely. Neither supports typical total losses by depth. This is a picture problem for the storyboard step: remove the cumulative dB figures, or label them as an illustrative calculation of additional loss at a constant 0.1 to 1 dB/m (10 to 100 dB over 100 m), not total loss or a prediction. The narration states only the per-metre range and that it varies, so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: remove the road-tunnel sentence and its beat; it is a side point with no truthful picture. Keep the other four beats and their words. Keep the look 3d. Radio shadow beat: cells-3d with a node of kind building labelled 'New building' standing exactly on the line between the serving cell and the phone, for example serving cell at [0.3,0], building at [0.95,1.45], phone at [1.6,3] with off: 0, and one link from the serving cell to the phone with stop set to the building id and bad: true.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note says it was written by the assistant, not the channel owner, so I judged it on merit rather than as an owner instruction. The tunnel sentence is supported by c05 and is not wrong, but it is a side point: the hook and takeaway are about one street corner, and c05 does not link tunnels to coverage holes. I removed that beat, plus the tunnel hook, source mention and expert question that depended on it. The other four beats keep their exact words, about 67 in total. I also shortened both descriptions to meet the writing rules and named Release 10 in their first sentences. For the storyboard step: keep the look 3d and drop the tunnel picture. In the radio shadow beat, place a node of kind building labelled 'New building' exactly on the line between the serving cell and the phone, for example serving cell [0.3,0], building [0.95,1.45], phone [1.6,3] with off: 0. Use one link from the serving cell to the phone, with stop set to the building id and bad: true."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "The signal from the cell ends at the building, a red shadow patch lies behind it and the phone's bars are dark.",
+          "problem": "The visual implies that radio shadow means the signal stops at the obstruction. Shadowing reduces received signal strength; signals can still reach the phone by diffraction or reflection. A coverage hole need not mean zero signal.",
+          "correction": "Show the direct path blocked, with weaker diffracted or reflected signal reaching the phone. Label it “Signal weakened in radio shadow.”",
+          "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.1406-2-201507-I!!PDF-E.pdf",
+          "locator": "Section 3.2, Fading regimes, PDF page 4",
+          "source_quote": "The signal then arrives at the receiver after being diffracted over or around these obstacles, or being reflected from other objects.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified P.1406 clause 3.2 quote says the signal still arrives after diffraction or reflection, and claim c03 speaks of a reduction in signal strength, not a total loss. This is a picture problem: in b03 the storyboard should show the direct path blocked, a weaker signal still reaching the phone by going over or around the building or by reflection, and a label such as 'Signal weakened in radio shadow'. The phone's bars should be low rather than fully dark. The narration only says the phone is left in radio shadow, which c02 and c03 support, so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02, publish",
+          "severity": "major",
+          "quote": "by the 3GPP Release 10 description, it is a coverage hole if neither the serving cell nor any allowed neighbour gives enough signal quality for basic service",
+          "problem": "The cited Annex A describes the basic-service threshold specifically in terms of PDCCH coverage, an LTE channel. It does not establish the quoted test as a 3G-specific acceptance criterion. The broad idea is useful, but its application to 3G should be identified as an adaptation rather than presented as the standard's 3G definition.",
+          "correction": "For a 3G explanation, use: \"A coverage hole is a place where the available 3G cells cannot provide adequate radio coverage for basic service.\" Describe this as a simplified adaptation of the 3GPP coverage-hole concept, and avoid presenting the LTE PDCCH criterion as a 3G test.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+          "locator": "Annex A, printed page 16, PDF page 17",
+          "source_quote": "i.e. coverage of PDCCH.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows the Annex A text ties the basic-service level to PDCCH coverage, so it should not be presented as a 3G-specific test. The narration now says the description is borrowed, and the descriptions and pinned comment say that applying it to 3G is a simplification. The serving-plus-allowed-neighbour wording stays because the c01 excerpt supports it directly. The suggested replacement sentence was not used because it drops that supported point."
+        },
+        {
+          "finding": "F2",
+          "where": "b03, publish",
+          "severity": "minor",
+          "quote": "Often a new building or hill is in the way, leaving the phone in radio shadow.",
+          "problem": "The cited 3GPP passage says coverage holes are usually caused by a group of possibilities that also includes antenna settings and RF planning. It does not establish that a new building or hill alone accounts for an often-occurring share.",
+          "correction": "A building or hill can obstruct the path, leaving the phone in radio shadow.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+          "locator": "Annex A, printed page 16, PDF page 17",
+          "source_quote": "or by unsuitable antenna parameters, or just inadequate RF planning.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c02 excerpt applies 'usually' to a group of causes that includes antenna settings and RF planning, so 'often' for buildings and hills alone is not supported. The line now says a building or hill can obstruct the path."
+        },
+        {
+          "finding": "F3",
+          "where": "b03",
+          "severity": "major",
+          "quote": "the signal ends at the building, a red shadow patch lies behind it and the phone there has dark bars",
+          "problem": "The picture implies that radio shadow means the building completely stops the signal. An obstruction can block the direct path while a weaker signal still reaches the phone through diffraction or reflection; dark bars and loss of service are possible, not automatic.",
+          "correction": "Show the direct path blocked at the building, with a weaker diffracted or reflected path reaching the phone. Label it \"Signal weakened in radio shadow\" and depict loss of service as a possible result when coverage is inadequate.",
+          "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.1406-2-201507-I!!PDF-E.pdf",
+          "locator": "Annex 1, clause 3.2, printed page 2, PDF page 4",
+          "source_quote": "The signal then arrives at the receiver after being diffracted over or around these obstacles, or being reflected from other objects.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified ITU-R P.1406 quote says the signal still arrives after diffraction or reflection, and c03 describes a reduction in strength, not a total stop. This is a picture problem for the storyboard step: show a weakened signal still reaching the phone, and loss of service only as a possible result. The narration says only 'radio shadow', so no story change is needed for this finding."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: in b02 no label may say weak or strong: use 'Quality too low' and 'Quality too low for basic service' for the serving cell and the allowed neighbours. Keep the rest.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "c01's excerpt defines the hole by signal quality (SNR or SINR) being below the level needed for basic service, in both the serving and the allowed neighbour cells, so 'weak' is the wrong word in b02. This is a label problem for the storyboard step: in b02 use 'Quality too low' for the serving cell and 'Quality too low for basic service' for the allowed neighbours, and remove 'weak' from the on-screen text 'Serving and neighbours both too weak: a hole'. The b02 narration already says 'signal quality for basic service', so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "a hole is where neither the serving cell nor any allowed neighbour gives enough signal quality for basic service.",
+          "problem": "The cited Release 10 description explicitly refers to coverage of PDCCH, an LTE downlink control channel. Borrowing it for 3G without identifying that limit makes the two-sided cell-quality condition sound like a complete 3G definition. The same annex separately identifies poor uplink coverage as a cause of call drops.",
+          "correction": "A coverage hole can be a place where the serving cell and usable neighbours all have too little downlink quality for basic service. In 3G, an uplink coverage problem can also prevent a call from working.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+          "locator": "Annex A, Coverage hole and UL coverage; printed page 16, PDF page 17",
+          "source_quote": "basic service (SRB & DL common channels), i.e. coverage of PDCCH.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and the c01 excerpt both tie the description to downlink common channels, and the quote names PDCCH, an LTE channel. Beat 2 now says 'downlink coverage hole' and 'downlink signal quality', and still says the description is borrowed. The suggested uplink sentence is not added to the narration, because narrowing the definition already makes it true and keeps one idea. The uplink point goes in the pinned comment. The beat 2 card should also say 'downlink'."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "A weak serving cell alone does not make a coverage hole. In the 3GPP TS 37.320 Release 10 description, the allowed neighbours must also be below the level needed for basic service.",
+          "problem": "The first sentence states a categorical rule in a 3G explainer, while the cited description is a downlink-oriented example. Adequate neighbour downlink quality does not rule out an uplink coverage problem that prevents a call. The YouTube and Instagram descriptions repeat the same over-broad definition.",
+          "correction": "In the cited 3GPP downlink example, a weak serving cell alone is not enough: allowed neighbours also lack the quality needed for basic service. For a 3G call, investigate uplink coverage as well.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+          "locator": "Annex A, UL coverage; printed page 16, PDF page 17",
+          "source_quote": "Poor UL coverage might impact user experience in terms of call setup failure / call drop / poor UL voice quality.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The first sentence of the pinned comment was a categorical rule that the downlink-oriented source does not support. It is now limited to the Release 10 downlink description, and the comment adds, from the verified quote, that poor uplink coverage might also lead to call drops. The YouTube and Instagram descriptions now say 'downlink' as well."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: keep the narration and all other beats. b02 must not use areas at all. Draw b02 with cells-3d: the same two towers and phone as b01 at the b01 end position, phone off: 0, one dashed link from each tower to the phone (second one at the time the neighbour is spoken), banner 'Serving: quality too low', then 'Neighbours: quality too low', then 'Too low for basic service'. No cross on a tower: the towers are not faulty. In b03 the banner must say 'quality too low', not 'too weak'.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture correction, so the story text stays unchanged and the storyboard step should apply it. Evidence: c01 defines the hole by SNR or SINR of both the serving and allowed neighbour cells being below the level needed for basic service. That supports the banners 'Serving: quality too low', 'Neighbours: quality too low' and 'Too low for basic service', and 'quality too low' instead of 'too weak' in b03. Nothing in the claims says the towers are faulty, so no cross belongs on a tower. For b02: use cells-3d with the b01 towers, the phone at the b01 end position with off: 0, and one dashed link from each tower, the second timed to the spoken neighbour. No areas are drawn. The uplink caveat stays in the b04 note and the pinned comment, and the Release 10 downlink scope stays in the b02 narration."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02; publish",
+          "severity": "major",
+          "quote": "a downlink coverage hole is where neither the serving cell nor any allowed neighbour gives enough downlink signal quality for basic service",
+          "problem": "Presented as a definition for the 3G call, this suggests that assessing each cell separately is enough to determine whether service can continue. In UMTS FDD soft handover, the phone can receive and use signals from multiple active radio links simultaneously. The borrowed Release 10 description is therefore not a sufficient per-cell pass-or-fail test for the 3G call, as the YouTube disclaimer also acknowledges.",
+          "correction": "Borrowing the 3GPP description, a downlink coverage hole is an area where available radio coverage is inadequate for basic service. For a 3G call, assess the active radio links together as well as the available neighbours.",
+          "source_url": "https://www.3gpp.org/ftp/tsg_cn/tsg_cn/tsgn_23/docs/pdf/NP-040010.pdf#page=15",
+          "locator": "Page 15, “Soft handover used in the FDD mode”",
+          "source_quote": "Both signals are received and used by the UE.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted in part. The definition itself is right as worded: it is attributed to 3GPP Release 10 and matches the c01 excerpt, which names both serving and allowed neighbour cells, so it stays. The verified quote shows that a phone in FDD soft handover receives and uses both signals, so a cell-by-cell reading is not a complete 3G test. That limit was only in the YouTube text, so beat 2 now says 'That is a guide, not a 3G test.', both descriptions carry it, and the pinned comment gives the soft handover reason. The proposed rewrite is not used: it replaces the sourced definition with a vaguer one that no excerpt supports, and its instruction to assess active links together is not stated in the quote. Storyboard: beat 2 is now 8 words longer and needs its timing extended."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Look at the serving cell”; “And allowed neighbours”; “Not enough for basic service”; “Assess active links together",
+          "problem": "The sequence presents the serving cell and neighbour as individually insufficient before introducing the active-set check. In 3G FDD soft handover, active downlink signals can be combined, so judging the cells individually does not establish whether the call has enough downlink quality. An allowed neighbour is also not necessarily an active link. The later note and “not a 3G test” caveat do not resolve the apparent conclusion in the picture.",
+          "correction": "Show the two cells as active links only if illustrating soft handover. Say: “In 3G FDD soft handover, assess the combined active links; also check other eligible cells.” Avoid concluding that service is insufficient solely from the individual cell checks.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/17.00.00_60/tr_125942v170000p.pdf#page=30",
+          "locator": "3GPP TR 25.942, downlink macro-diversity modelling",
+          "source_quote": "signal received from active base stations is summed together",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "c10 and the verified TR 25.942 quote support this: in FDD soft handover the phone uses signals from more than one cell, so two separate cell checks do not settle whether service is lost. For the storyboard: do not land a bad mark or 'Not enough for basic service' as a verdict on the 3G phone from the individual checks. Present that wording as the borrowed Release 10 description, then show soft handover with both links in use. Do not label a neighbour as an active link unless soft handover is being shown. The b02 narration now says this too, so the picture and voice can match."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "a downlink coverage hole is where neither the serving cell nor any allowed neighbour gives enough downlink signal quality for basic service",
+          "problem": "Both social descriptions apply the borrowed per-cell wording to a 3G call. The “not a 3G test” caveat does not explain that active downlink links in FDD soft handover may jointly sustain a connection even if an individual link is insufficient. The Instagram description omits the soft-handover qualification entirely.",
+          "correction": "For both descriptions, say: “A coverage hole is a place where usable radio coverage is insufficient to maintain service. For a 3G FDD call, assess the active links together during soft handover and check other eligible cells as well.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/17.00.00_60/tr_125942v170000p.pdf#page=30",
+          "locator": "3GPP TR 25.942, downlink macro-diversity modelling",
+          "source_quote": "signal received from active base stations is summed together",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Both descriptions gave the per-cell wording without saying why it is only a guide for 3G, and Instagram left out soft handover entirely. Both now say that in FDD soft handover the phone uses both signals (c10). The same short statement is added to the b02 narration, because descriptions may only repeat what is narrated, and other lines are trimmed to stay within the word limit. The proposed replacement definition is not used: the current one is attributed to Release 10 and matches the c01 excerpt, while the generic wording has no quoted source."
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02; publish",
+          "severity": "major",
+          "quote": "in FDD soft handover, the phone uses both signals",
+          "problem": "This states the two-link example as a general property. An FDD soft-handover active set can contain more than two radio links, and a link in the active set can be too weak for the UE to use for data detection. The on-screen instruction “assess active links combined” should likewise be tied to the applicable channel and usable links, rather than treated as a universal coverage test.",
+          "correction": "In this two-link FDD soft-handover example, the phone can combine the usable downlink dedicated-channel signals. Assess the applicable channel and active links together, and check other allowed cells too.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/15.02.00_60/ts_125133v150200p.pdf",
+          "locator": "3GPP TS 25.133 Release 15, clauses 5.1.2.1–5.1.2.2 and 7.2.2",
+          "source_quote": "If the UE have radio links in the active set that it can not use for data detection (due to low signal level)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.133 quote shows that an active set can hold radio links the phone cannot use because their signal is too low, so 'the phone uses both signals' is too general. The narration, descriptions, pinned comment and expert question now say the phone 'can use several links'. The longer wording about combining dedicated-channel signals was not adopted: the quote does not state it and the narration is at its word limit. For the storyboard step: label the two links in b02 as an example, and replace the general 'assess them combined' instruction with wording limited to usable active links, keeping the note about other allowed cells."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: the narration of b02 was shortened and all pictures were set and checked by hand; keep the narration and every picture exactly as they are now. Only make both descriptions match the narration.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Both descriptions still carried the FDD soft handover sentence that the shortened b02 narration no longer says. It is removed from the YouTube description and the Instagram caption, which now say 'For 3G, use it as a guide', as the narration does. The narration, beats and pictures are unchanged. The rationale and the expert question that quoted the old sentence were updated to match."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it acceptable to borrow the Release 10 TS 37.320 downlink coverage hole description, which uses SNR or SINR and refers to PDCCH coverage, for a 3G WCDMA example where engineers normally work with CPICH RSCP and Ec/No?",
+    "Is 'For 3G, use it as a guide' a clear enough qualification of the per-cell description in the narration, with FDD soft handover and weak active-set links explained only in the pinned comment?",
+    "Is checking the serving cell and neighbours first, then obstructions, antenna settings and planning, a sensible first-look order in the field?",
+    "Is it enough to limit the narration to the downlink and raise uplink coverage in the pinned comment?",
+    "Does the hook need an on-screen note that repeated drops at one spot can also have non-coverage causes, such as a missing neighbour or interference?"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T113",
+  "inputs_hash": "sha256:11da8788de72705a5a134d945bef3dc0f5fa6ee719c4e254a0f038779892b8ca",
+  "titles": [
+    "LTE Without an RNC: Who Decides Handover?",
+    "RNC vs eNodeB: Where the Handover Decision Moved",
+    "3G to LTE: RNC, eNodeB and MME Roles Explained"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 3G, the RNC makes handover decisions that need signalling to the phone; in Release 8 LTE, the source eNodeB decides for a connected phone. RRC ends at the eNodeB, while the MME handles NAS signalling and its security. This is a simplified view of which node holds which role, not a full handover procedure.\n\nSources: 3GPP TS 25.401 and TS 23.060 (Release 99), 3GPP TS 36.300 (Release 8).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 3G, the RNC makes handover decisions that need signalling to the phone. In Release 8 LTE, the source eNodeB decides for a connected phone. The MME handles NAS signalling and its security."
+  },
+  "hashtags": [
+    "#LTE",
+    "#Telecom",
+    "#eNodeB",
+    "#RNC",
+    "#MME",
+    "#3GPP",
+    "#NetworkEngineering"
+  ],
+  "pinned_comment": "Quick recap: in Release 99 3G, the RNC makes handover decisions that need signalling to the phone. In Release 8 LTE, the source eNodeB decides for a connected phone, and the MME handles NAS signalling and its security.",
+  "engagement_question": "If an interviewer asked what replaced the RNC in LTE, how would you answer in one sentence?",
+  "references": [
+    "3GPP TS 25.401 UTRAN Overall Description, clause 6, PDF page 12: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "L17 Cellular (lecture handout, P. Steenkiste), PDF page 2: https://www.cs.cmu.edu/~prs/wirelessS18/handouts/L17-Cellular.pdf",
+    "3GPP TS 36.300 E-UTRA and E-UTRAN Overall description; Stage 2, clause 4, PDF page 16: https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+    "3GPP TS 36.300 E-UTRA and E-UTRAN Overall description; Stage 2, clause 4.1, PDF page 17: https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+    "L16 Cellular3 (lecture handout, P. Steenkiste), PDF page 5: https://www.cs.cmu.edu/~prs/wirelessS20/handouts/L16-Cellular3.pdf",
+    "3GPP TS 36.300 E-UTRA and E-UTRAN Overall description; Stage 2, clause 10.1.2, handover procedure step 3, PDF page 47: https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+    "NIST SP 800-187 Guide to LTE Security, section 2, PDF page 14: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+    "3GPP TS 36.300, list of MME functions (continued; same document, not independent), clause 4.1, PDF page 17: https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+    "3GPP TS 23.060 GPRS Service description; Stage 2, PDF page 17: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T113-what-lte-changed-in-the-radio/20261228T104248Z-b81204/cover.png"
+}

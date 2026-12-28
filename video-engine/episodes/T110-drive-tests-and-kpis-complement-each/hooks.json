@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T110",
+  "inputs_hash": "sha256:fff431f87087ab279ae34f1c22d71d98b9adff008639d36fbd33dd47acb0b443",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Two vendors each report a drop rate. Can you compare them directly?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers it: check both definitions before you compare.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your drive test and your KPI report sit side by side. What does that KPI count?",
+      "framework": "Workplace situation",
+      "payoff_beat": "The definition may be in a 3GPP standard or in the manufacturer's documentation.",
+      "supporting_claim_ids": [
+        "c02",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A UMTS measurement name begins with VS. What does that tell you?",
+      "framework": "Visible clue",
+      "payoff_beat": "It marks a vendor-specific measurement, so check the manufacturer's documentation.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "3GPP standardises some UMTS KPIs. So where do you look up the other measurements?",
+      "framework": "Gap in the standard",
+      "payoff_beat": "Vendor-specific types follow the manufacturer's documentation.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Before you compare two KPIs, what should you check first?",
+      "framework": "Interview question",
+      "payoff_beat": "Check how each one is defined.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one practical question: whether two reported drop rates can be compared. It moves from a standardised KPI to vendor-specific measurements, then to drive testing, and returns to the question. The standard KPI is named only; no calculation is stated. Its name rests on the text of claim c01, because no verified quote of the clause heading was available. The claims support vendor-specific measurements but not operator-specific KPI definitions, so the narration does not state the operator part of the idea. MDT is left out to keep one idea."
+}

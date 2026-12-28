@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T102",
+  "inputs_hash": "sha256:f083f860f9827f2d1a796dace0015ebc0697791436a2a940d3f01bbf8c48dc07",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your 3G call keeps dropping at the same corner. Is it a coverage hole?",
+      "framework": "Visible symptom plus real question",
+      "payoff_beat": "The last beat says what to check at that corner: serving cell, neighbours, obstructions, antenna settings and planning.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "A new building goes up, and 3G calls nearby start dropping. What happened?",
+      "framework": "Cause and effect mystery",
+      "payoff_beat": "The building can put phones in radio shadow and contribute to a coverage hole.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "The serving cell is weak here. Does that make it a coverage hole?",
+      "framework": "Interview question",
+      "payoff_beat": "Not by itself in the 3GPP Release 10 downlink description: the allowed neighbours fall short too.",
+      "supporting_claim_ids": [
+        "c01",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "What can a new building do to a 3G call?",
+      "framework": "Everyday why question",
+      "payoff_beat": "It can leave the phone in radio shadow, which can contribute to a coverage hole.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Calls drop behind this hill. What would you check first?",
+      "framework": "Field challenge",
+      "payoff_beat": "Check the serving cell and neighbours, then the physical and planning causes.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The chosen hook starts with a symptom engineers recognise and asks a question the script answers. The story stays on one spot: what makes it a hole, what can cause it, and what to check. The 3GPP Release 10 description is presented as a downlink description borrowed for this 3G example, and the narration says to use it as a guide for 3G. The reason, that in FDD soft handover the phone can use several links though some may be too weak to use, is left to the pinned comment. Uplink coverage is raised there too. Tunnels, building glass, the idle-mode selection criterion and phone-reported measurements are left out of the narration to keep one idea."
+}

@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "topic_id": "T113",
+  "inputs_hash": "sha256:569d1335872dae0cf86c6b5128b56a033a0cef8a7eabee60a2519ca98669a0ec",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In 3G (Rel-99), the RNC makes the handover decisions that require signalling to the phone (UE).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401 UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 6, PDF page 12",
+        "excerpt": "the rnc is responsible for the handover decisions that require signalling to the ue.",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "L17 Cellular (lecture handout, P. Steenkiste)",
+          "publication": "Carnegie Mellon University",
+          "type": "other",
+          "url": "https://www.cs.cmu.edu/~prs/wirelessS18/handouts/L17-Cellular.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "enodeb supports radio resource control, admission control, and mobility management (handover) » was originally the responsibility of the rnc",
+          "version": "Spring 2018",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In 3G (Rel-99), the radio control protocol RRC ends in the RNC. The quoted case is signalling on the common control channel (CCCH) over RACH/FACH.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.301 Radio Interface Protocol Architecture",
+        "publication": "ETSI TS 125 301",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+        "locator": "clause 5.6 (protocol termination), PDF page 30",
+        "excerpt": "for rach/fach carrying ccch, mac, rlc and rrc are terminated in the rnc.",
+        "version": "3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3247df1e1c1b4f38753f7e58e77c5b27c985c40c6a51a90d6a778fce4ff7978f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "In LTE, the radio network consists of eNodeBs, and the phone's RRC control protocol ends at the eNodeB.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300 E-UTRA and E-UTRAN Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 4, PDF page 16",
+        "excerpt": "the e-utran consists of enbs, providing the e-utra user plane (pdcp/rlc/mac/phy) and control plane (rrc) protocol terminations towards the ue.",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "L17 Cellular (lecture handout, P. Steenkiste)",
+          "publication": "Carnegie Mellon University",
+          "type": "other",
+          "url": "https://www.cs.cmu.edu/~prs/wirelessS18/handouts/L17-Cellular.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "enodeb is the only logical node in the e-utran » no radio network controller (rnc)",
+          "version": "Spring 2018",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The LTE eNodeB runs radio resource management (bearer control, admission control, connection mobility control, scheduling) and encrypts the user data stream.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300 E-UTRA and E-UTRAN Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 4.1, PDF page 17",
+        "excerpt": "functions for radio resource management: radio bearer control, radio admission control, connection mobility control, dynamic allocation of resources to ues in both uplink and downlink (scheduling); - ip header compression and encryption of user data stream;",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "L16 Cellular3 (lecture handout, P. Steenkiste)",
+          "publication": "Carnegie Mellon University",
+          "type": "other",
+          "url": "https://www.cs.cmu.edu/~prs/wirelessS20/handouts/L16-Cellular3.pdf",
+          "locator": "PDF page 5",
+          "excerpt": "dropped the radio network controller (rnc - ~2g bsc) » enodeb supports radio resource control, admission control, and mobility management (handover)",
+          "version": "Spring 2020",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In LTE, the source eNodeB itself decides to hand a connected phone over, using its measurement report and radio resource information.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300 E-UTRA and E-UTRAN Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 10.1.2, handover procedure step 3, PDF page 47",
+        "excerpt": "source enb makes decision based on measurement report and rrm information to hand off ue.",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The LTE MME handles NAS signalling and its security, AS security control, idle-mode reachability (including paging retransmission), authentication and bearer (session) management.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300 E-UTRA and E-UTRAN Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 4.1, PDF page 17",
+        "excerpt": "the mme hosts the following functions (see 3gpp ts 23.401 [17]): - nas signalling; - nas signalling security; - as security control; - inter cn node signalling for mobility between 3gpp access networks; - idle mode ue reachability",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "NIST SP 800-187 Guide to LTE Security",
+          "publication": "NIST",
+          "type": "standard",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+          "locator": "section 2, PDF page 14",
+          "excerpt": "the mme performs a large number of functions including managing and storing ue contexts, creating temporary identifiers, paging, controlling authentication functions, and selecting the serving gateway (s-gw) and packet data network (pdn) gateway (p-gw), respectively.",
+          "version": "SP 800-187",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "3GPP TS 36.300, list of MME functions (continued; same document, not independent)",
+          "publication": "ETSI TS 136 300",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+          "locator": "clause 4.1, PDF page 17",
+          "excerpt": "roaming; - authentication; - bearer management functions including dedicated bearer establishment;",
+          "version": "8.12.0",
+          "release": "Rel-8",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In 3G packet service (Rel-99), location tracking, security functions and access control already sat in the core-network SGSN, so the MME's roles did not all come from the RNC.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060 GPRS Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "PDF page 17",
+        "excerpt": "the serving gprs support node (sgsn) keeps track of the location of an individual ms and performs security functions and access control.",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"The RNC's jobs were split between the eNodeB and the MME.\" This is too simple. The RNC's radio control mainly went to the eNodeB. The MME's location, security and session roles largely correspond to what the core-network SGSN did in 3G.",
+    "\"3G RRC lived in the core network.\" It did not. It terminated in the RNC, inside UTRAN. HPBN words this wrongly.",
+    "\"The MME makes LTE handover decisions.\" For the eNodeB-to-eNodeB (X2) procedure quoted, the source eNodeB decides.",
+    "\"The MME carries user data.\" NIST says no user traffic is sent through the MME.",
+    "\"All security moved to the MME.\" The eNodeB encrypts the user data. The MME handles NAS security and AS security control.",
+    "\"The MME handles all mobility.\" Connected-mode radio mobility is controlled by the eNodeB. The MME covers idle-mode reachability and core-network signalling.",
+    "\"Mobility management in c01's lecture quote means MME mobility management.\" There it means handover."
+  ],
+  "surprising_facts": [
+    "In LTE the handover decision is taken by the base station itself (source eNodeB).",
+    "The MME, the main control node, carries no user traffic.",
+    "3G could split one user across two RNC roles: a controlling RNC and a serving RNC could be separate RNCs (TS 25.301, PDF page 30)."
+  ],
+  "visual_opportunities": [
+    "Before and after: the RNC box between NodeBs and the core dissolves, and its radio control tags (RRC, admission, handover) slide down into each eNodeB.",
+    "A second, separate arrow from the 3G SGSN to the LTE MME (location, security, session), so viewers do not think these all came from the RNC.",
+    "Two eNodeBs linked by X2: the source eNodeB reads a measurement report and decides the handover.",
+    "A split view of the LTE side: eNodeB tagged RRC, scheduling and user-data encryption; MME tagged NAS, authentication, paging and bearers."
+  ]
+}

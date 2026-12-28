@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "topic_id": "T112",
+  "inputs_hash": "sha256:57b435b660dc83d984086fc1c069450af884e88a76741b4cde5f19750cdbcf70",
+  "learning_outcome": "Point to where the architecture changed between Release 99 3G and Release 8 LTE: the separate radio controller is gone, the eNodeB makes the handover decision, and user traffic does not pass through the MME.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Release 99 3G has a separate radio controller. In LTE, who makes the handover decision?",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "There, each Node B connects to a Radio Network Controller, the RNC, on the way to the core.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node bee"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In Release 8, the LTE radio network consists of eNodeBs, linked to each other over X2.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "eNodeBs",
+          "say": "e node bees"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In the LTE core, user traffic skips the MME. It is tunnelled between the S-GW and the P-GW.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So the picture changes at the controller. In LTE, the eNodeB itself makes the handover decision.",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

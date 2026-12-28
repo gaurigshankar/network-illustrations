@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T118",
+  "inputs_hash": "sha256:9767e40aebfdd3799a7690f2ea0ec8c4fb9e2a979acc541868ce867bdb01ae4a",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone is on LTE. Will a voice call stay there, or move to 3G?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat gives the three outcomes: stay on LTE, fall back at setup, or hand over mid-call.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "A phone leaves LTE for 3G around a voice call. Was that CSFB or SRVCC?",
+      "framework": "Visible consequence",
+      "payoff_beat": "The difference is fallback to make the call versus handover of an ongoing call.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "CSFB, VoLTE, SRVCC: which one moves a call that is already running?",
+      "framework": "Interview question",
+      "payoff_beat": "SRVCC is the handover that can keep an IMS-anchored call going.",
+      "supporting_claim_ids": [
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Two voice calls end up on 3G. Why did they get there differently?",
+      "framework": "Comparison",
+      "payoff_beat": "One fell back to make the call, the other was handed over during it.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What does an LTE phone do when it can't start an IMS voice call?",
+      "framework": "Problem question",
+      "payoff_beat": "It may request CSFB and use overlapping 2G or 3G coverage.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One question, where does the call go, separates the three mechanisms by what happens to the call. The ending answers the hook directly. Release 8 is named at the first mechanism because the main excerpts are Release 8 texts. SRVCC is limited to IMS-anchored calls, as its definition requires."
+}

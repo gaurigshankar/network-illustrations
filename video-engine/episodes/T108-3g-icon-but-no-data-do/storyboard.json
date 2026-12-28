@@ -1,0 +1,542 @@
+{
+  "schema_version": 1,
+  "topic_id": "T108",
+  "inputs_hash": "sha256:02615e339006952223cfd9c5b1ef6258da0c8b51c19abc338182affc89d22dfe",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about the order of steps and states a packet data session needs, plus a cause code and a chain of nodes to check."
+  },
+  "cover": {
+    "title_text": "3G showing, but no data?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Where does it stop?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            2,
+            0
+          ]
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "at": [
+            2,
+            1.5
+          ]
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "at": [
+            0,
+            1.5
+          ]
+        },
+        {
+          "id": "g",
+          "kind": "ggsn",
+          "at": [
+            0,
+            3
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "b"
+        },
+        {
+          "from": "b",
+          "to": "r"
+        },
+        {
+          "from": "r",
+          "to": "s"
+        },
+        {
+          "from": "s",
+          "to": "g"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "3G, but nothing loads",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Shows 3G",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "internet",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b"
+          },
+          {
+            "from": "b",
+            "to": "i",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "p",
+              "b",
+              "i"
+            ],
+            "text": "Nothing loads",
+            "kind": "ask"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "p",
+              "b",
+              "i"
+            ],
+            "text": "What is the cause?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.8,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "3G on screen, nothing loads. Why?",
+      "visual": "A phone showing 3G, a Node B and the internet, with a dashed link for the network in between.",
+      "animation": "A request leaves the phone towards the internet, then a question mark appears on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7.3,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99: idle mode",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Idle mode",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Camped on a 3G cell",
+            "kind": "packet"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Hears system information",
+            "kind": "packet"
+          },
+          {
+            "t": 4.8,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Alone: not a data session",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "Hearing system information is not a data session",
+      "visual": "A phone in idle mode camped on a 3G cell, receiving system information from the Node B.",
+      "animation": "System information travels downlink from the Node B to the phone, then the banner says this alone is not a data session.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Packet data: two steps",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Attach request",
+            "sub": "1: GPRS attach"
+          },
+          {
+            "t": 1.4,
+            "from": 1,
+            "to": 0,
+            "label": "Attach accept"
+          },
+          {
+            "t": 2.5,
+            "from": 0,
+            "to": 1,
+            "label": "Activate PDP context",
+            "sub": "2: before packet data"
+          },
+          {
+            "t": 3.6,
+            "from": 1,
+            "to": 0,
+            "label": "Activation accept"
+          }
+        ],
+        "states": [
+          {
+            "t": 1.9,
+            "actor": 0,
+            "label": "Attached"
+          },
+          {
+            "t": 4.2,
+            "actor": 0,
+            "label": "PDP active"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Packet data: attach, then activate a PDP context",
+      "visual": "For packet-switched data, phone and network exchange the GPRS attach, then the PDP context activation.",
+      "animation": "Messages travel in order and the phone's state changes from Attached to PDP active.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.2,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Rejected? Read the cause",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Activate PDP context"
+          },
+          {
+            "t": 1.6,
+            "from": 1,
+            "to": 0,
+            "label": "Activation reject",
+            "sub": "#27 missing or unknown APN",
+            "kind": "reset"
+          }
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "Attached"
+          },
+          {
+            "t": 2.6,
+            "actor": 0,
+            "label": "Check cause"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "A reject carries a cause code",
+      "visual": "The network answers the activation request with a reject that carries cause 27 as one example.",
+      "animation": "The request goes up, the reject comes back, and the phone's tag says to check the cause.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "PDP active? Check path",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "steps": [
+          {
+            "t": 2.3,
+            "route": [
+              "p",
+              "b"
+            ],
+            "text": "Check Node B",
+            "kind": "ask"
+          },
+          {
+            "t": 3.2,
+            "route": [
+              "b",
+              "r"
+            ],
+            "text": "Then the RNC",
+            "kind": "ask"
+          },
+          {
+            "t": 4.1,
+            "route": [
+              "r",
+              "s"
+            ],
+            "text": "Then the SGSN",
+            "kind": "ask"
+          },
+          {
+            "t": 5,
+            "route": [
+              "s",
+              "g"
+            ],
+            "text": "Then the GGSN",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.8,
+            "node": "b",
+            "kind": "ask"
+          },
+          {
+            "t": 3.7,
+            "node": "r",
+            "kind": "ask"
+          },
+          {
+            "t": 4.6,
+            "node": "s",
+            "kind": "ask"
+          },
+          {
+            "t": 5.5,
+            "node": "g",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "Active context: check each hop",
+      "visual": "Phone, Node B, RNC, SGSN and GGSN joined in a chain.",
+      "animation": "A packet moves hop by hop uplink, and each node gets a question mark as it is named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "The icon proves little",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "1. Camped on 3G",
+            "detail": "Doesn't prove data is active"
+          },
+          {
+            "t": 2.4,
+            "label": "2. GPRS attach",
+            "detail": "For packet data: done?"
+          },
+          {
+            "t": 3.2,
+            "label": "3. PDP context",
+            "detail": "Rejected? Read cause code"
+          },
+          {
+            "t": 4,
+            "label": "4. Data path",
+            "detail": "Node B, RNC, SGSN, GGSN"
+          }
+        ],
+        "duration": 5.5
+      },
+      "on_screen_text": "Don't trust the icon. Check each step.",
+      "visual": "Four stacked checks for packet data, starting with the reminder that camping does not prove a data session is active.",
+      "animation": "Each card lights in turn, ending with the path to the GGSN.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    }
+  ]
+}

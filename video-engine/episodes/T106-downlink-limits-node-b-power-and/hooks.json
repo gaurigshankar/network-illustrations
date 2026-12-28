@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T106",
+  "inputs_hash": "sha256:888fd0ac8d423a4924112a3156c5f1b804b294bf47898da2af678e2d38a9ee92",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A 3G cell has power to spare. Why might it still have no code for a new user?",
+      "framework": "Visible consequence plus question",
+      "payoff_beat": "Power and codes are separate limits, so spare power does not by itself prove a free code.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "What can a 3G downlink run short of, besides power?",
+      "framework": "Direct question",
+      "payoff_beat": "Channelisation codes, which are a scarce resource.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Give one user a code, and other codes on the tree become blocked. Which ones?",
+      "framework": "Cause and effect",
+      "payoff_beat": "Those on its path to the root and in the branch below it.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: name two downlink resources a 3G cell has to share.",
+      "framework": "Interview prompt",
+      "payoff_beat": "Transmit power and channelisation codes.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "HSDPA data keeps one spreading factor. So how do users share the codes?",
+      "framework": "Puzzle",
+      "payoff_beat": "Several users can be code-multiplexed within one interval.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The chosen hook sets up one idea, two separate downlink limits, and the last beat answers it. HSDPA appears as a contrast in how codes are shared. Power assignment by the RNC and adaptive modulation are left out to keep to one idea."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T112",
+  "inputs_hash": "sha256:c8e4429bc5be02a22a60d167f0586bb3006f4b35cabaaddd98ecbf4657896963",
+  "titles": [
+    "3G vs 4G Architecture: Where It Changed",
+    "3G vs LTE: Where Did the RNC Go?",
+    "UTRAN vs E-UTRAN: Who Decides Handover?"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 3G, each Node B connects to a Radio Network Controller on the way to the core, while the Release 8 LTE radio network consists of eNodeBs linked over X2. In LTE, the eNodeB itself makes the handover decision. In the LTE core, user traffic skips the MME and is tunnelled between the S-GW and the P-GW.\n\nThis is a simplified picture of one release of each system, not a full network diagram.\n\nSources: 3GPP TS 25.401 (Release 99), 3GPP TS 36.300 and TS 23.401 (Release 8), NIST SP 800-187.\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 3G, each Node B connects to a separate Radio Network Controller; the Release 8 LTE radio network consists of eNodeBs linked over X2. In LTE, the eNodeB itself makes the handover decision. User traffic skips the MME and is tunnelled between the S-GW and the P-GW."
+  },
+  "hashtags": [
+    "#telecom",
+    "#LTE",
+    "#3G",
+    "#4G",
+    "#UTRAN",
+    "#eNodeB",
+    "#networkengineer",
+    "#telecominterview"
+  ],
+  "pinned_comment": "Scope: the 3G side is Release 99 and the LTE side is Release 8. The change to look for is the separate radio controller: in LTE, the eNodeB itself makes the handover decision.",
+  "engagement_question": "If you had to draw the change from Release 99 3G to LTE in an interview, which box would you start with?",
+  "references": [
+    "3GPP TS 25.401: UTRAN Overall Description, clause 6, PDF page 12: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "University of Pittsburgh TELCOM 2700/2720 lecture slides 11 (D. Tipper), UMTS, UTRAN slide, PDF page 5: https://sites.pitt.edu/~dtipper/2700/2700_Slides11.pdf",
+    "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2, clause 4, PDF page 16: https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+    "Ericsson LTE/EPC lecture slides (hosted by BME TMIT), slide 'functional changes compared to the UMTS architecture', PDF page 6: https://www.tmit.bme.hu/sites/default/files/LTE%20.pdf",
+    "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2, clause 16.1.3, PDF page 77: https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+    "NIST SP 800-187: Guide to LTE Security, section 2.2.3, PDF page 14: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+    "3GPP TS 23.401: GPRS enhancements for E-UTRAN access, clause 4.2.3, PDF page 18: https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+    "Ericsson LTE/EPC lecture slides (hosted by BME TMIT), PDF page 6: https://www.tmit.bme.hu/sites/default/files/LTE%20.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T112-3g-vs-4g-in-one-picture/20261228T100242Z-69e68f/cover.png"
+}

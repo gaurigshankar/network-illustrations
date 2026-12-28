@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "topic_id": "T101",
+  "inputs_hash": "sha256:77d3381e1638590ce3f3068e80de01636068a8752becf26f9f7ea84c0aecf503",
+  "learning_outcome": "Separate a loss of normal service, which can come from the SIM, a registration reject or cell selection, from a weak-signal symptom, where in Release 99 FDD you check pilot level and quality.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone can't get normal service. Is weak signal really the cause?",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Maybe not. A missing SIM can block normal service. So can a PLMN not allowed registration reject, on that network.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "SIM",
+          "say": "sim"
+        },
+        {
+          "term": "PLMN",
+          "say": "P L M N"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Or the phone finds no suitable cell. In Release 99 FDD, a cell must pass both level and quality tests.",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        },
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "Level starts from pilot strength. Quality starts from the pilot's share of received carrier power, noise included.",
+      "claim_ids": [
+        "c05",
+        "c06",
+        "c07",
+        "c08",
+        "c09",
+        "c11"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "If normal service fails, check SIM and registration too. For weak signal, check level and quality.",
+      "claim_ids": [
+        "c01",
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "SIM",
+          "say": "sim"
+        }
+      ]
+    }
+  ]
+}

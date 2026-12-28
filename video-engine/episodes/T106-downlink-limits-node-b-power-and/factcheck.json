@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T106",
+  "content_hash": "sha256:3b177d27e57418c98fd78133801027d308c2a60078b97ff645ee7dfba65834f1",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "cover, b01, b02",
+          "severity": "major",
+          "quote": "\"parts\": [\"User 1\", \"User 2\"], \"total\": \"Carrier Tx\"",
+          "problem": "The stack labels the sum of two users’ contributions as total carrier transmit power, omitting common channels. A WCDMA cell also transmits a primary common pilot channel, so the picture understates what the carrier-power total includes.",
+          "correction": "Add a segment labelled \"Common channels\" to the stack, or replace the individual user segments with a single bar labelled \"Total carrier power\".",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/06.09.00_60/ts_125211v060900p.pdf",
+          "locator": "3GPP TS 25.211 Release 6, clause 5.3.3.1.1, printed page 29",
+          "source_quote": "There is one and only one P-CPICH per cell",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote (TS 25.211 clause 5.3.3.1.1: one and only one P-CPICH per cell) shows a cell transmits a common pilot as well as user channels, so two user segments alone cannot be labelled as total carrier power. This is a picture problem only: the storyboard step should add a \"Common channels\" segment to the stack in the cover, b01 and b02, or use a single \"Total carrier power\" bar. The narration does not say what makes up the total, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "The code tree rule is cited from a Release 6 report but follows a Release 99 FDD beat. Is it correct to present it as applying from Release 99 onward?",
+    "Is it fair to say a cell can have spare power yet no code for a new user, given that a secondary scrambling code may provide another code tree?",
+    "Does 'Several users can share an interval' clearly convey code multiplexing of users within one HS-DSCH TTI in Release 5 FDD?"
+  ]
+}

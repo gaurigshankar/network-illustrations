@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "topic_id": "T099",
+  "inputs_hash": "sha256:1233ef540dd9737f68e54074dc70770c71556b7d7a6f9ed141fdeb70b1913bce",
+  "learning_outcome": "Name the interface on each 3G UMTS hop, and explain why the CS and PS sides of Iu are drawn as separate links: Iu-CS to the MSC and Iu-PS to the SGSN.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In classic 3G UMTS, circuit traffic and packet data leave the radio network on different interfaces. Can you name both?",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "The phone reaches the Node B by radio, over Uu.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node B"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The Node B connects to the RNC over Iub.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node B"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "RNC to RNC is Iur: a logical link, not necessarily a direct cable.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "Towards the core, Iu has different names. In Release 99, Iu-CS reaches the MSC, and Iu-PS reaches the SGSN.",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So circuit traffic takes Iu-CS, and packet data takes Iu-PS.",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

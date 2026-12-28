@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "topic_id": "T113",
+  "content_hash": "sha256:88136dbdac22198a2644cfe9b9dba209eddd66015a13c4e002a7bab78d9c26fa",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Plus radio resource info",
+          "problem": "The picture sends this as a second packet from the phone to the source eNodeB. The cited procedure distinguishes the UE's measurement report from the RRM information used in the decision; it does not say that the phone sends that RRM information as a separate message.",
+          "correction": "Keep the measurement report travelling from the phone to the source eNodeB. Show “RRM information” at the source eNodeB as an additional decision input, without depicting a separate phone-to-eNodeB packet.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+          "locator": "3GPP TS 36.300 Release 8, clause 10.1.2.1, procedure steps 2–3, PDF page 47",
+          "source_quote": "Source eNB makes decision based on MEASUREMENT REPORT and RRM information to hand off UE.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and c05 name the measurement report and RRM information as two inputs to the source eNodeB's decision. Neither says the phone sends the RRM information. The storyboard step should remove the second phone-to-eNodeB packet in b04 and show 'RRM information' at the source eNodeB, keeping the measurement report travelling from the phone. The narration already says only that the source eNodeB decides using both, so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "For a connected phone, the source eNodeB decides, using measurement reports and radio information.",
+          "problem": "This presents UE measurement reports as an input to every LTE handover decision. The cited procedure is a specific measurement-based example; Release 8 also permits blind inter-RAT handover without UE measurement reports.",
+          "correction": "For a connected phone, the source eNodeB can decide using a measurement report and radio resource information. Label the pictured procedure as a measurement-based LTE-to-LTE example.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+          "locator": "3GPP TS 36.300 V8.12.0, clause 10.2.3, printed page 60",
+          "source_quote": "Blind HO (i.e., HO without measurement reports from UE) is possible.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 36.300 clause 10.2.3 says handover without UE measurement reports is possible, so the line should not imply a report is used every time. The b04 narration now says the source eNodeB 'can decide using a measurement report and radio information', and the payoff of the third hook is softened to match. The blind handover case is not added to the narration, because the narrower wording is enough. The storyboard step should label the b04 picture as a measurement-based LTE-to-LTE example."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'with no RNC' a fair reading of TS 36.300 clause 4, which says the E-UTRAN consists of eNBs?",
+    "The handover excerpt comes from the procedure in TS 36.300 clause 10.1.2. Is the closing line, 'LTE's handover decision sits in the source eNodeB', acceptable without naming that procedure?",
+    "Does 'can decide using a measurement report' leave enough room for blind handover, which TS 36.300 clause 10.2.3 allows without UE measurement reports?",
+    "Does the SGSN line make it clear enough that 3G security was not performed only in the SGSN?",
+    "Is 'admission and scheduling' a clear short form of radio admission control and dynamic resource allocation?"
+  ]
+}

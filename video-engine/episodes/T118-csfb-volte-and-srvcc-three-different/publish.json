@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T118",
+  "inputs_hash": "sha256:dfef894b73053d1e11d31876cc2996a97221306610533af85a9e9f48150cbc34",
+  "titles": [
+    "CSFB vs VoLTE vs SRVCC: What Is the Difference?",
+    "CSFB, VoLTE and SRVCC Explained Simply",
+    "LTE Voice Calls: CSFB, VoLTE and SRVCC"
+  ],
+  "descriptions": {
+    "youtube": "In 3GPP Release 8, a phone on LTE that can't start an IMS voice call may request CSFB and use overlapping 2G or 3G. VoLTE voice runs on IMS over packet access, while SRVCC is a handover that can keep an IMS-anchored call going while moving from LTE to circuit-switched 2G or 3G. This is simplified: it compares the three mechanisms and does not show the full signalling. Sources: 3GPP TS 23.272, TS 23.228 and TS 23.216. Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In 3GPP Release 8, a phone on LTE that can't start an IMS voice call may request CSFB and use overlapping 2G or 3G. VoLTE voice runs on IMS over packet access. SRVCC is a handover that can keep an IMS-anchored call going while moving from LTE to circuit-switched 2G or 3G."
+  },
+  "hashtags": [
+    "#VoLTE",
+    "#CSFB",
+    "#SRVCC",
+    "#LTE",
+    "#IMS",
+    "#Telecom",
+    "#3GPP"
+  ],
+  "pinned_comment": "Quick recap for Release 8: CSFB falls back to 2G or 3G at call setup, VoLTE carries voice on IMS over packet access, and SRVCC can hand over an ongoing IMS-anchored call.",
+  "engagement_question": "How would you explain the difference between CSFB and SRVCC in an interview?",
+  "references": [
+    "3GPP TS 23.272: Circuit Switched (CS) fallback in Evolved Packet System (EPS); Stage 2, clause 4.1, PDF page 10: https://www.etsi.org/deliver/etsi_ts/123200_123299/123272/08.12.00_60/ts_123272v081200p.pdf",
+    "Circuit-Switched Fallback: the first phase of voice evolution for mobile LTE devices, PDF page 3: https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Qualcomm_CSFB_White_Paper_Final_5.7.12.pdf",
+    "3GPP TS 23.272: Circuit Switched (CS) fallback in Evolved Packet System (EPS); Stage 2, clause 6.2, step 1a, PDF page 21: https://www.etsi.org/deliver/etsi_ts/123200_123299/123272/08.12.00_60/ts_123272v081200p.pdf",
+    "Circuit-Switched Fallback: the first phase of voice evolution for mobile LTE devices, PDF page 2: https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Qualcomm_CSFB_White_Paper_Final_5.7.12.pdf",
+    "3GPP TS 23.228: IP Multimedia Subsystem (IMS); Stage 2, clause 4.1, PDF page 22: https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/08.12.00_60/ts_123228v081200p.pdf",
+    "IR.92 IMS Profile for Voice and SMS, clause 1.1, PDF page 5: https://www.gsma.com/newsroom/wp-content/uploads/IR.92-v12.0.pdf",
+    "3GPP TS 23.216: Single Radio Voice Call Continuity (SRVCC); Stage 2, clause 3.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/123200_123299/123216/08.08.00_60/ts_123216v080800p.pdf",
+    "VoLTE with SRVCC: the second phase of voice evolution for mobile LTE devices, PDF page 3: https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Qualcomm_SRVCC_White_Paper_FINAL_Rev2_10.31.12..pdf",
+    "3GPP TS 23.216: Single Radio Voice Call Continuity (SRVCC); Stage 2, clause 4.2.2, PDF page 10: https://www.etsi.org/deliver/etsi_ts/123200_123299/123216/08.08.00_60/ts_123216v080800p.pdf",
+    "3GPP TS 23.216: Single Radio Voice Call Continuity (SRVCC); Stage 2, clause 4.1.2, principle 4, PDF page 9: https://www.etsi.org/deliver/etsi_ts/123200_123299/123216/08.08.00_60/ts_123216v080800p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T118-csfb-volte-and-srvcc-three-different/20261228T113742Z-1a3658/cover.png"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "topic_id": "T103",
+  "slug": "indoor-3g-is-weak-building-loss",
+  "gates": {
+    "script": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

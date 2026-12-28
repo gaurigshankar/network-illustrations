@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T111",
+  "inputs_hash": "sha256:9bc440d85b206e31b0529923f4919becd02d0e79887fe8af0a0c80ebd98ad28b",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "3G UMTS has a separate radio controller. 4G does not. Why?",
+      "framework": "visible difference plus question",
+      "payoff_beat": "The last beat answers with the stated aims: a simpler radio network, faster data and shorter delay.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "What did 3GPP want from 4G that led to a new radio network?",
+      "framework": "direct question",
+      "payoff_beat": "Names the stated goals for the new radio network.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "One 4G requirement was simple: simplify the radio network.",
+      "framework": "surprising requirement",
+      "payoff_beat": "Shows the UMTS controller arrangement beside the 4G eNodeBs.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Faster data was one goal for 4G. What were the others?",
+      "framework": "incomplete list",
+      "payoff_beat": "Adds lower latency and a simpler radio network to the goal of higher data rates.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: why did 4G follow 3G?",
+      "framework": "interview prompt",
+      "payoff_beat": "Gives a short answer built on the stated requirements.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The missing controller is a difference engineers can see in a network diagram, so it opens the story and the stated design aims close it. The 3G side is named as UMTS because the source describes UTRAN only. Lower latency is given as a design aim with no number, because the figures in the requirements need conditions the video has no time for. The 2011 smartphone finding (c02) is left out because it was reported after the 4G requirements and could be misheard as their cause."
+}

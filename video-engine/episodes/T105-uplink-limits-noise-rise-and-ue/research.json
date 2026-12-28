@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "topic_id": "T105",
+  "inputs_hash": "sha256:97280885511160657658b917bb812cce1f716d003dc69258cc00bd378138bcce",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The uplink is a shared interference budget: the total received power level at the Node B reflects all uplink traffic in the cell plus external interferers.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "clause 14.1, PDF page 32",
+        "excerpt": "the value reflects total interference including contributions from all uplink traffic and external interferers.",
+        "version": "V6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "A New Methodology for RF Failure Detection in UMTS Networks",
+          "publication": "UPC (GRCM) conference paper",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+          "locator": "Introduction, PDF page 1",
+          "excerpt": "wcdma networks are intrinsically interference limited, with many coupling effects between cells of the network",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Even with no traffic there is a noise floor: the Node B's total wideband received power measurement includes noise generated in its own receiver.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.2.1, PDF page 12",
+        "excerpt": "the received wide band power, including noise generated in the receiver, within the bandwidth defined by the pulse shaping filter.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Noise rise is tied to load relative to the CDMA pole capacity: 6 dB of noise rise over thermal noise equals 75 % of pole capacity.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+        "locator": "clause 5.1.7.1.1, PDF page 31",
+        "excerpt": "it is evaluated according to a 6 db noise rise over the thermal noise in the ul (6 db noise rise is equivalent to 75 % of the pole capacity of a cdma system)",
+        "version": "V3.3.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7f039f6519427375f6146246c23d1e972c8e76d6174b245f0cb248dbcb91f119"
+      },
+      "cross_checks": [
+        {
+          "title": "Evaluation of Load Control Strategies in an UTRA/FDD Network",
+          "publication": "Rave, Koehler, Fettweis et al., IEEE VTC Spring 2001 (author copy, Vodafone Chair)",
+          "type": "paper",
+          "url": "https://www.vodafone-chair.org/pbls/legacy/wolfgang-rave/Evaluation_of_Load_Control_Strategies_in_an_UTRAFDD_Network.pdf",
+          "locator": "Section 1, PDF page 1",
+          "excerpt": "for a given spreading factor (processing gain) a critical number of users exists for which the required transmit power diverges.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A UE has a hard power ceiling set by its power class. In Rel-99 the nominal maximum output powers for classes 1 to 4 are +33, +27, +24 and +21 dBm.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+        "locator": "clause 6.2.1, Table 6.1, PDF page 14",
+        "excerpt": "table 6.1: ue power classes power class 1 2 3 4 nominal maximum output power +33 dbm +27 dbm +24 dbm +21 dbm",
+        "version": "V3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:96a9a512d64b8cebd6ec7280c13b2bdfc08c08732afc87fc1b0ac5a63951a9a9"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA RF Measurement with CMW500 according to 3GPP TS 34.121",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1cm95/1CM95_v1.pdf",
+          "locator": "Frequency error section intro, PDF page 15",
+          "excerpt": "the maximum output power for a power class 3 ue must be within the range of 24 +1.7/–3.7 dbm.",
+          "version": "1CM95",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Uplink power control cannot push a UE past its limit: the ceiling is the lower of the power class maximum and any value set by higher-layer signalling.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.1, PDF page 13",
+        "excerpt": "the ue transmit power shall not exceed a maximum allowed value which is the lower out of the maximum output power of the terminal power class and a value which may be set by higher layer signalling.",
+        "version": "V3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "When the UE's required total power would exceed the maximum allowed, the UE scales its transmission down to that maximum, so it sends less than power control asked for.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.6, PDF page 20",
+        "excerpt": "would exceed the maximum allowed value, the ue shall apply additional scaling to the total transmit power so that it is equal to the maximum allowed power.",
+        "version": "V3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "UPC (GRCM) conference paper",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "Section III, PDF page 3",
+          "excerpt": "users that have not got enough power to reach the target eb/no.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Evaluation of Load Control Strategies in an UTRA/FDD Network",
+          "publication": "Rave et al., IEEE VTC Spring 2001 (author copy)",
+          "type": "paper",
+          "url": "https://www.vodafone-chair.org/pbls/legacy/wolfgang-rave/Evaluation_of_Load_Control_Strategies_in_an_UTRAFDD_Network.pdf",
+          "locator": "Section 3, PDF page 2",
+          "excerpt": "timeout occurs for ues close the cell edges which hit their maximum power level for some time",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The network can cap total uplink received power to control cell coverage, so the noise rise allowed for capacity is linked to how far the cell reaches.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "clause 14.1, PDF page 32",
+        "excerpt": "the crnc may send a maximum total rtwp value to the node b to control cell coverage.",
+        "version": "V6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "QoS-Based Performance and Resource Management in 3G Wireless Networks in Realistic Environments",
+          "publication": "The International Arab Journal of Information Technology, vol. 10 no. 1",
+          "type": "paper",
+          "url": "https://www.iajit.org/portal/PDF/vol.10,no.1/3112-13.pdf",
+          "locator": "Section 2, PDF page 2",
+          "excerpt": "when the load increases, the coverage area of the cell shrinks as the interference is increased. therefore, the uplink interference margin (i.e., noise rise) is needed to estimate the coverage of the cell.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"Uplink capacity is a fixed number of users.\" Pole capacity is a theoretical asymptote, and the usable number depends on the noise rise the network allows (and on service and Eb/N0).",
+    "\"6 dB noise rise is the 3GPP limit.\" In TR 25.942 it is a simulation assumption in a study report, not a mandated operating limit.",
+    "\"A UE can always turn up power to beat interference.\" It is capped by its power class or a lower network-set value.",
+    "\"All 3G phones transmit up to the same power.\" Rel-99 defines four power classes, and later releases add more options.",
+    "\"Interference limited and power limited are the same thing.\" One is the shared noise floor at the Node B, the other is one UE's own transmit ceiling.",
+    "\"75 % load means 75 % of users or of hardware.\" It is 75 % of the theoretical pole capacity."
+  ],
+  "surprising_facts": [
+    "6 dB of noise rise, four times the thermal noise power, already corresponds to 75 % of pole capacity (TR 25.942). The 'four times' is arithmetic on 6 dB.",
+    "The Node B's own receiver noise is counted in the total received power it measures.",
+    "The network can use a cap on total received uplink power to control cell coverage (Rel-6 TS 25.309).",
+    "A UE at its ceiling does not break the cap: it scales its whole transmission down."
+  ],
+  "visual_opportunities": [
+    "A 'noise floor' water level at the Node B that rises as each UE joins: receiver noise at the bottom, then each user's slice, plus an external interferer.",
+    "A curve of noise rise against load that shoots up towards a vertical 'pole' line, with 6 dB marked at 75 %. Other points such as 3 dB at 50 % follow from 10·log10(1/(1-load)), but that formula was not proven from a Tier 1 source, so have it checked before showing it.",
+    "A UE power gauge topping out at +24 dBm (class 3) or +21 dBm (class 4) while a cell-edge UE is pushed to the maximum by the rising floor.",
+    "A cell circle shrinking as the noise level rises, stranding the edge UE (cell breathing)."
+  ]
+}

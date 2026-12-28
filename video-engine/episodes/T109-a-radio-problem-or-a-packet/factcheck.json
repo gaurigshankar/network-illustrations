@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "topic_id": "T109",
+  "content_hash": "sha256:b4a414ae18749d4676a281928a9f400f0ed176564b0ac2906b677fa1cdb71e06",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 4,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02, b06, publish",
+          "severity": "major",
+          "quote": "Check both. ... Radio, Iu, session: check each",
+          "problem": "The instructions do not say to check RRC and Iu during a data attempt. Both can be released normally during inactivity, so observing them down at an arbitrary moment does not establish a radio or core fault.",
+          "correction": "During a data attempt, check whether RRC and the PS Iu connection establish; an idle release alone is not a fault.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "TS 23.060 Release 99, clauses 6.12 and 12.7.3, printed pages 93 and 152",
+          "source_quote": "due to a break of the radio connection or due to user inactivity.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 quote gives user inactivity as a release reason, so finding Iu down at an idle moment is not a fault in itself. Beat 2 now says to check both during a data attempt, and the descriptions and pinned comment match. The quote is added as c08. The claim that RRC is also released on inactivity is not added, because the quote does not state it. Storyboard: beats 2 and 6 should show the checks being made during a data attempt."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "major",
+          "quote": "Data stays red with attach alone and turns green only when both are green.",
+          "problem": "The animation makes attach and an active PDP context appear sufficient to restore data. They are necessary, but data can still fail because access resources or another part of the path is unavailable.",
+          "correction": "Show both checks passing without automatically turning Data green; label them as prerequisites and continue testing the data path.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "TS 23.060 Release 99, clause 6.12, printed page 93",
+          "source_quote": "resource reservation for active PDP contexts",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture problem. The excerpts for c03 and c04 make attach and an active PDP context necessary, not sufficient. The narration 'Data needs both' is correct as worded and stays. Storyboard: do not turn the Data lamp green when both checks pass; label the two checks as prerequisites and leave data as still to be tested."
+        },
+        {
+          "finding": "F3",
+          "where": "b06",
+          "severity": "major",
+          "quote": "3. Session — Attach and PDP context",
+          "problem": "The session bar ends at the SGSN and the GGSN is absent, implying that the PDP context is confined to the phone-to-SGSN span. PDP context information is also held in the GGSN.",
+          "correction": "Add the GGSN and depict the PDP context as involving the phone, SGSN and GGSN; show attach separately if using endpoint spans.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "TS 23.060 Release 99, clause 9.1, printed page 117",
+          "source_quote": "more PDP contexts in the MS, the SGSN, and the GGSN.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture problem. The verified quote places PDP contexts in the MS, the SGSN and the GGSN, so a session bar ending at the SGSN misleads. The narration does not say where the context ends, so it stays. Storyboard: add the GGSN to beat 6 and extend the PDP context to it, keeping attach separate if endpoint spans are used."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "On a data attempt: do RRC and Iu set up?",
+          "problem": "This implies that a fresh setup must occur on every data attempt. The phone and SGSN may already be PMM-CONNECTED, with the PS signalling connection established, before the attempt begins. The absence of new setup messages alone does not show a fault.",
+          "correction": "During a data attempt, check whether RRC and PS Iu are established; if either was idle, check whether its setup succeeds.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=36",
+          "locator": "3GPP TS 23.060 Release 99, clause 6.1.2.3, printed page 35",
+          "source_quote": "When an MS and a 3G-SGSN are in the PMM-CONNECTED state, a PS signalling connection is established between the MS and the 3G-SGSN.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 quote shows that the PS signalling connection is already established in PMM-CONNECTED, so a data attempt need not trigger a fresh setup. This is a picture problem in b02: the on-screen text and both 'Does it set up?' bars should ask whether RRC and Iu are up or established during the attempt, for example 'During a data attempt: are RRC and Iu up?'. The narration says only 'Check both during a data attempt', which does not imply a new setup, so it stays as it is."
+        },
+        {
+          "finding": "F2",
+          "where": "b06",
+          "severity": "major",
+          "quote": "3. Session: attach",
+          "problem": "GPRS attach is a mobility-management procedure, not session management. Labeling it as a session can cause an interview candidate to conflate the mobility-management context with PDP context activation.",
+          "correction": "Label the first check “3. GPRS attach” or “3. Mobility: attach”; label the PDP check separately as “4. Session: PDP context.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=47",
+          "locator": "3GPP TS 23.060 Release 99, clause 6.5.2, printed page 46",
+          "source_quote": "After having executed the GPRS attach, the MS is in the PMM-CONNECTED state and MM contexts are established in the MS and the SGSN.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 quote ties GPRS attach to MM contexts, so 'Session: attach' is a wrong label. This is a picture problem in b06: relabel the attach bar '3. GPRS attach' and the PDP bar '4. Session: PDP context'. The narration never calls attach a session, and 'session' in the takeaway fits the PDP context, so the takeaway stays as it is."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: in b05 replace the label 'Radio gone' with 'Context kept, RRC released'. A release is not a fault: do not mark it with a red cross or call it lost. Keep the narration.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted on evidence, with one wording change. The note says it was written by the assistant, not the channel owner, so it was judged like any other finding. The b05 picture title is 'Context kept, radio gone', and 'gone' reads as a fault. The c08 excerpt says an Iu release can be due to a break of the radio connection or to user inactivity, so a release must not be shown as lost, failed or marked with a red cross. The proposed label 'Context kept, RRC released' is not directly supported: c05 and c08 are about Iu release, and no claim excerpt says RRC is released with it. Storyboard step: use 'Context kept, Iu released' as the title, keep the released state neutral (unlit or grey, no red, no cross), and leave the radio lamp as 'not proven' instead of showing it as failed. The narration already says 'after Iu release' and is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "On a data attempt — Already up: no new setup",
+          "problem": "The label does not limit “no new setup” to the RRC and Iu signalling connections. An established signalling connection does not establish that the PDP context has an assigned user-plane radio access bearer; that bearer may still need setup.",
+          "correction": "Use “RRC or Iu already up: no signalling re-setup for that part.” Add “Check the data bearer too” if space permits.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=154",
+          "locator": "3GPP TS 23.060 Release 1999, clause 12.7.4, printed page 153",
+          "source_quote": "if there is any PDP context without radio access bearer assigned",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 23.060 clause 12.7.4 shows that a PDP context can exist without a radio access bearer assigned, so 'Already up: no new setup' is too broad. This is a picture label problem in b02, so the narration stays unchanged. Smallest fix for the storyboard: limit the label to the signalling connections, for example 'RRC or Iu already up: no signalling re-setup for that part', and match the visual and animation text to it. Leave out the optional 'Check the data bearer too' line, because the narration does not cover the bearer and it would add a second idea."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c07",
+    "c08"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is the order RRC and Iu, then attach, then PDP context a sensible first isolation sequence in practice? The order is method, not specification text.",
+    "Is 'check both during a data attempt' enough to stop viewers treating a normal inactivity release as a fault, without implying that every attempt triggers a new RRC or Iu setup?",
+    "Is it fair to say a preserved background PDP context after Iu release does not prove the radio is up? This is an inference from TS 23.060.",
+    "For the picture in the preserved-context beat, is 'Iu released' the right label, or would 'RRC released' also be accurate there? The claims used here only cover Iu release.",
+    "The narration names only the background class, while the source covers background and interactive. Is that shortening acceptable?",
+    "Is 'data needs both' clear enough as shorthand for GPRS attach and an activated PDP context being necessary, not sufficient, in Release 99?",
+    "The narration checks RRC, Iu, attach and PDP context but does not mention that a context may have no radio access bearer assigned. Is that omission acceptable for a first-checks video?"
+  ]
+}

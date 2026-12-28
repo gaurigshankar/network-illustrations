@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "topic_id": "T117",
+  "inputs_hash": "sha256:397900624ad6603695ea61ca0be573f1488bb2b8485a7c24fe5e831b0126fb4e",
+  "learning_outcome": "The viewer can explain that HSPA evolution aimed for a smooth path towards LTE, and that in Release 7 FDD, 64QAM and dual-stream MIMO depend on the phone category and are not used together, even by category 18.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "How do you upgrade a 3G network towards LTE without pushing older phones off the carrier?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "HSPA evolution, or HSPA Plus, aimed for a smooth migration path towards LTE.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "HSPA",
+          "say": "H S P A"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In Release 7 FDD, some connected phones can use 64QAM on the downlink. Some can use dual-stream MIMO.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "64QAM",
+          "say": "sixty-four kwahm"
+        },
+        {
+          "term": "MIMO",
+          "say": "my-moh"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "But check the category. In Release 7, category 18 supports either feature, not both at once.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So what you get depends on the phone. Beyond Release 7, the goal is old and new phones sharing one carrier.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

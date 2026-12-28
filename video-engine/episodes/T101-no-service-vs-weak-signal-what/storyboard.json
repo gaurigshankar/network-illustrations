@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "topic_id": "T101",
+  "inputs_hash": "sha256:12f12210362c1c8ed61ce6ebda88f87ccd922f3c366401061f5a227836121a44",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script explains a list of causes for failing to get normal service and a two-part pass test, which are definitions and comparisons rather than places or distances."
+  },
+  "cover": {
+    "title_text": "No normal service: is it weak signal?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "No normal service?",
+      "nodes": [
+        {
+          "id": "t",
+          "kind": "tower",
+          "label": "3G cell",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "t",
+          "to": "p",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "No normal service?",
+        "nodes": [
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "3G cell",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.2
+          }
+        ],
+        "links": [
+          {
+            "from": "t",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.9,
+            "route": [
+              "t",
+              "p"
+            ],
+            "text": "Is the signal too weak?",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.5,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Is weak signal really the cause?",
+      "visual": "A phone sits below a 3G cell under the title 'No normal service?', joined by a dashed link, with a question mark on the phone.",
+      "animation": "The phone and cell appear, the question mark lands on the phone, then a signal pulse travels down from the cell.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 8.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Not only radio",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "No SIM",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Has SIM",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 3.3
+          },
+          {
+            "id": "n",
+            "kind": "msc",
+            "label": "PLMN A",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 3.3
+          },
+          {
+            "id": "o",
+            "kind": "msc",
+            "label": "Other PLMN",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 6.6
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "n",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 3.7,
+            "route": [
+              "b",
+              "n"
+            ],
+            "text": "Phone tries to register",
+            "kind": "ask"
+          },
+          {
+            "t": 5,
+            "route": [
+              "n",
+              "b"
+            ],
+            "text": "Reject: PLMN not allowed",
+            "kind": "reject"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "a",
+            "kind": "bad"
+          },
+          {
+            "t": 6,
+            "node": "n",
+            "kind": "bad"
+          },
+          {
+            "t": 7,
+            "node": "o",
+            "kind": "ask"
+          }
+        ],
+        "duration": 8.4
+      },
+      "on_screen_text": "Blocked on that network; phone may find another allowed one",
+      "visual": "Two separate cases: a phone with no SIM, then a phone with a SIM whose registration is rejected by PLMN A. The red mark sits on PLMN A, so the block is on that network. Another network then appears with a question mark, as one the phone may find allowed.",
+      "animation": "The No SIM phone gets a red mark. The second phone sends a registration request, PLMN A returns a reject and gets a red mark, then another network appears with a question mark.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8.1,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Rel-99 FDD: both must pass",
+        "note": "Example: good level, poor quality",
+        "labels": [
+          "Level",
+          "Quality",
+          "Cell"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 5.4,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 6.4,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 7.1,
+                "color": "red"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "No suitable cell?"
+          },
+          {
+            "t": 2.9,
+            "text": "In Release 99 FDD"
+          },
+          {
+            "t": 5.4,
+            "text": "Level: pass"
+          },
+          {
+            "t": 6.4,
+            "text": "Quality: fail"
+          },
+          {
+            "t": 7.1,
+            "text": "Cell fails the test"
+          }
+        ],
+        "duration": 8.1
+      },
+      "on_screen_text": "In Release 99 FDD, a cell must pass level and quality",
+      "visual": "Under the title 'Rel-99 FDD: both must pass', three status lamps for Level, Quality and Cell show an example where level passes, quality fails and so the cell fails.",
+      "animation": "The lamps start off. Level turns green, Quality turns red, then the Cell lamp turns red.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.9,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "Release 99 FDD selection",
+        "parts": [
+          "Pilot",
+          "Rest+noise"
+        ],
+        "total": "Carrier RSSI",
+        "stages": [
+          {
+            "t": 0,
+            "values": [
+              [
+                0.22,
+                0.58
+              ]
+            ],
+            "text": "Level: pilot strength (RSCP)"
+          },
+          {
+            "t": 3,
+            "values": [
+              [
+                0.22,
+                0.58
+              ]
+            ],
+            "text": "Quality: Pilot ÷ RSSI"
+          },
+          {
+            "t": 5.5,
+            "values": [
+              [
+                0.22,
+                0.58
+              ]
+            ],
+            "text": "RSSI includes noise"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "Carrier RSSI: wideband received power, including thermal and receiver noise",
+      "visual": "A stack with the pilot at the bottom and the rest plus noise above it, bracketed as carrier RSSI. From the start of the beat the step box reads 'Level: pilot strength (RSCP)', naming the Pilot block. The quality text appears only when the quality sentence starts. The scene has no block-highlight setting, so the step text is what points to the Pilot block.",
+      "animation": "The stack and the level text appear together at the start and hold through the level sentence. At 3.0 s the text changes to pilot over RSSI, then at 5.5 s notes that RSSI includes noise.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06",
+        "c07",
+        "c08",
+        "c09",
+        "c11"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "No normal service? Check",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "SIM",
+            "detail": "Is one present?"
+          },
+          {
+            "t": 1.6,
+            "label": "Registration",
+            "detail": "PLMN not allowed reject?"
+          },
+          {
+            "t": 3.6,
+            "label": "3G FDD level",
+            "detail": "Starts from pilot strength"
+          },
+          {
+            "t": 4.8,
+            "label": "3G FDD quality",
+            "detail": "Pilot ÷ RSSI, noise included"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Check SIM, registration, then level and quality",
+      "visual": "A four-item checklist: SIM, registration, then the 3G FDD level (which starts from pilot strength) and quality (which starts from pilot over carrier RSSI, noise included).",
+      "animation": "The cards light one after another as the narration names each check.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

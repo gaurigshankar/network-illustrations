@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T111",
+  "inputs_hash": "sha256:6d080e87dfa1093cd6b30a1b4734155c1723261475d31bcfaa78fbe9822d86ef",
+  "titles": [
+    "Why 4G Came After 3G: The Design Goals",
+    "Why 4G Has No Separate Radio Controller",
+    "UMTS to 4G: Why the Radio Network Changed"
+  ],
+  "descriptions": {
+    "youtube": "In 3G UMTS, each Node B normally connects to a radio network controller, the RNC, while in Release 8 4G, eNodeBs handle the phone's radio protocols. The 4G requirements asked for a simpler radio network, higher data rates and lower latency. This is simplified: it compares the basic radio network layouts and states design aims, not measured results.\n\nSources: 3GPP TR 25.913, 3GPP TS 25.401 and 3GPP TS 36.300 (Release 8).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In 3G UMTS, each Node B normally connects to an RNC, while in Release 8 4G, eNodeBs handle the phone's radio protocols. 4G aimed for a simpler radio network, faster data and shorter delay."
+  },
+  "hashtags": [
+    "#4G",
+    "#LTE",
+    "#UMTS",
+    "#Telecom",
+    "#3GPP",
+    "#NetworkEngineer",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "The goals in this video come from 3GPP TR 25.913, the 4G radio requirements report. They are design aims, not measured results. The radio network layouts come from TS 25.401 for 3G UMTS and TS 36.300 for 4G, both Release 8.",
+  "engagement_question": "In an interview, which reason would you give first for 4G: a simpler radio network, faster data or shorter delay?",
+  "references": [
+    "3GPP TR 25.913: Requirements for Evolved UTRA and Evolved UTRAN, Introduction, PDF page 7: https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+    "High Performance Browser Networking: Mobile Networks, section Long Term Evolution (LTE), web page: https://hpbn.co/mobile-networks/",
+    "UMTS Long Term Evolution (LTE) Technology Introduction (1MA111), section 1, PDF page 5: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+    "3GPP TS 25.401: UTRAN overall description, UTRAN architecture clause, PDF page 16: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/08.02.00_60/ts_125401v080200p.pdf",
+    "3GPP TS 36.300: E-UTRA and E-UTRAN overall description, Stage 2, clause 4, PDF page 16: https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+    "UMTS Long Term Evolution (LTE) Technology Introduction (1MA111), PDF page 15: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+    "3GPP TR 25.913: Requirements for Evolved UTRA and Evolved UTRAN, E-UTRAN architecture requirements, item d, PDF page 14: https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+    "High Performance Browser Networking: Mobile Networks, LTE architecture section, web page: https://hpbn.co/mobile-networks/"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T111-4g-came-the-problems-3g-left/20261228T121341Z-8e24d8/cover.png"
+}

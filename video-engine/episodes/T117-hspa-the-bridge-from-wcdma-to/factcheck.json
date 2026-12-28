@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "topic_id": "T117",
+  "content_hash": "sha256:355fa8d376969ee7a451382044c14c4d5fe9a4ac111b4e0b17588238f3508e9e",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [],
+  "history": [],
+  "no_independent_cross_check": [
+    "c01",
+    "c02"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it acceptable to treat 'HSPA Plus' as another name for 3GPP's 'HSPA evolution'? The supplied excerpts use only the latter.",
+    "Is 'some connected phones' a fair plain-language form of 'certain categories of UE in CELL_DCH state', and is it also fair for 64QAM, where the excerpt mentions only UE capability?",
+    "Does 'category 18 supports either feature, not both at once' correctly express the Release 7 note on categories 14 and 16?",
+    "TR 25.999 states carrier sharing as an objective for evolution beyond Release 7. Is the closing line clear that this is a goal and not a guarantee?"
+  ]
+}

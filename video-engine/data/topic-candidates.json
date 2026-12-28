@@ -2827,6 +2827,567 @@
     "complexity": 2,
     "monetization": 3
    }
+  },
+  {
+   "id": "T099",
+   "bucket": "explore",
+   "title": "The 3G interfaces: Uu, Iub, Iur, Iu-CS and Iu-PS",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch2",
+   "hook_seed": "Phone to Node B (Uu), Node B to RNC (Iub), RNC to RNC (Iur), RNC to the CS core (Iu-CS) and to the SGSN (Iu-PS). Never show Iu as one link.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T100",
+   "bucket": "explore",
+   "title": "3G, step one: what 'no service' means",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Out of coverage, SIM, network selection or a registration problem.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T101",
+   "bucket": "explore",
+   "title": "No service vs weak signal: what each points to",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Different symptoms, different first checks.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T102",
+   "bucket": "explore",
+   "title": "Coverage holes: where 3G signal disappears",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Buildings, terrain, tunnels and a first-look checklist.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T103",
+   "look": "3d",
+   "bucket": "explore",
+   "title": "Why indoor 3G is weak: building loss",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Walls reduce signal; mention frequency effect only if sourced.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T104",
+   "bucket": "explore",
+   "title": "Downlink interference versus uplink noise rise",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Different symptoms and different measurements.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T105",
+   "bucket": "explore",
+   "title": "Uplink limits: noise rise and UE power",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Uplink capacity is interference and power limited.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T106",
+   "bucket": "explore",
+   "title": "Downlink limits: Node B power and the code tree",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Downlink resources are transmit power and channelisation codes; HSDPA shares resources differently.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T107",
+   "bucket": "explore",
+   "title": "Idle reselection vs connected-mode 2G/3G handover",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Different procedures with different triggers.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T108",
+   "bucket": "explore",
+   "title": "3G icon but no data: do not guess the cause",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "APN, PDP context, backhaul or core; list checks, claim none.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T109",
+   "bucket": "explore",
+   "title": "A radio problem or a packet-core problem? First isolation steps",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Separate radio from core before blaming either.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T110",
+   "bucket": "explore",
+   "title": "How drive tests and KPIs complement each other",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "KPI definitions are local to operator and vendor.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T111",
+   "bucket": "explore",
+   "title": "Why 4G came: the problems 3G left",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch6",
+   "hook_seed": "Data demand, complexity and latency; every claim sourced.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T112",
+   "bucket": "explore",
+   "title": "3G vs 4G in one picture: where the architecture changed",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch6",
+   "hook_seed": "LTE has a flatter RAN, an MME for control, S-GW and P-GW for user plane; do not say flat all-IP casually.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T113",
+   "bucket": "explore",
+   "title": "What LTE changed in the radio network: the RNC's roles move",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch6",
+   "hook_seed": "The eNodeB owns RRC and much radio control; the MME holds mobility, session and security control.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T114",
+   "bucket": "explore",
+   "title": "LTE control plane versus user plane: eNodeB, MME, S-GW, P-GW",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch6",
+   "hook_seed": "Who handles signalling and who carries packets.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T115",
+   "bucket": "explore",
+   "title": "From SGSN and GGSN to MME, S-GW and P-GW: not a two-for-two swap",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch6",
+   "hook_seed": "MME takes major control functions, S-GW anchors user plane, P-GW is closest to the GGSN; SGSN/GGSN can remain for 2G/3G.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T116",
+   "bucket": "explore",
+   "title": "WCDMA vs LTE radio: downlink OFDMA, uplink SC-FDMA",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch6",
+   "hook_seed": "Different ways to share the air in each direction.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T117",
+   "bucket": "explore",
+   "title": "HSPA+: the bridge from WCDMA to LTE",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch6",
+   "hook_seed": "Release 7 features, carefully scoped; the only HSPA+ Short.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T118",
+   "bucket": "explore",
+   "title": "CSFB, VoLTE and SRVCC: three different voice stories",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch6",
+   "hook_seed": "Keep three mechanisms separate.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
   }
  ]
 }

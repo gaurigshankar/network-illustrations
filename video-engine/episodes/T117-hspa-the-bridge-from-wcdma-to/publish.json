@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T117",
+  "inputs_hash": "sha256:403750f84f454642bd97c327e07842524d3068cd19a838089b8f10f5988152da",
+  "titles": [
+    "HSPA+ Explained: The Bridge from WCDMA to LTE",
+    "HSPA+ in Release 7: 64QAM or MIMO?",
+    "How HSPA+ Led 3G Towards LTE"
+  ],
+  "descriptions": {
+    "youtube": "In Release 7 FDD, some connected phones can use 64QAM on the HSPA+ downlink and some can use dual-stream MIMO, but category 18 supports either feature, not both at once. HSPA evolution aimed for a smooth migration path towards LTE, and beyond Release 7 the goal is old and new phones sharing one carrier. This is simplified: it shows two downlink features and one phone category, not the full feature set.\n\nSources: 3GPP TR 25.999, TS 25.308 and TS 25.306 (Release 7).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 7 FDD, some connected phones can use 64QAM on the HSPA+ downlink, and some can use dual-stream MIMO. Category 18 supports either feature, not both at once. Beyond Release 7, the goal is old and new phones sharing one carrier on the path towards LTE."
+  },
+  "hashtags": [
+    "#HSPA",
+    "#WCDMA",
+    "#LTE",
+    "#3GPP",
+    "#Telecom",
+    "#NetworkEngineering",
+    "#HopByBit"
+  ],
+  "pinned_comment": "Scope note: the 64QAM or MIMO limit shown here is for category 18 in Release 7. Sharing one carrier is a stated goal for HSPA evolution beyond Release 7, not a measured result. Sources: 3GPP TR 25.999, TS 25.308, TS 25.306.",
+  "engagement_question": "When you check a phone's HSPA+ features, do you start with its category or with the cell configuration?",
+  "references": [
+    "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD, clause 4 (Introduction), PDF page 8: https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+    "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD, clause 5, objective 4, PDF page 8: https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+    "3GPP TS 25.308: HSDPA; Overall description; Stage 2, HS-DSCH attributes list, item 5 (Modulation), PDF page 17: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/07.09.00_60/ts_125308v070900p.pdf",
+    "R&S 1MA205: HSPA+ Technology Introduction, section 2.2, PDF page 23: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma205/1MA205_2E_HSPA_technology.pdf",
+    "3GPP TS 25.308: HSDPA; Overall description; Stage 2, clause 13, PDF page 45: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/07.09.00_60/ts_125308v070900p.pdf",
+    "R&S 1MA111: UMTS Long Term Evolution (LTE) Technology Introduction, section 1, PDF page 5: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+    "3GPP TS 25.306: UE Radio Access capabilities, clause 5.1, Table 5.1a, note 3, PDF page 34 (modulations per category on page 33): https://www.etsi.org/deliver/etsi_ts/125300_125399/125306/07.11.00_60/ts_125306v071100p.pdf",
+    "R&S 1MA205: HSPA+ Technology Introduction, section 2.2, PDF page 24: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma205/1MA205_2E_HSPA_technology.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T117-hspa-the-bridge-from-wcdma-to/20261228T112237Z-45386b/cover.png"
+}

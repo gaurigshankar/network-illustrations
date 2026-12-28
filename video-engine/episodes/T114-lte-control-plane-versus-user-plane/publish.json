@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T114",
+  "inputs_hash": "sha256:82e4c3cd7749c0c90c43864ade86232e6b0d22fdf68a1610a41bf810780bf2a3",
+  "titles": [
+    "LTE Control Plane vs User Plane Explained",
+    "MME, S-GW and P-GW: Who Carries LTE Packets?",
+    "Does LTE User Traffic Pass Through the MME?"
+  ],
+  "descriptions": {
+    "youtube": "In Release 8 LTE, the eNodeB faces the phone for both signalling and user data, and behind it the paths split: signalling goes to the MME, and user packets go to the Serving Gateway. The P-GW is the exit towards outside packet networks, and the MME and Serving Gateway exchange signalling over S11. This is a simplified view of the basic LTE design.\n\nSources: 3GPP TS 36.300 (Release 8), 3GPP TS 23.401 (Release 8), NIST SP 800-187.\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 8 LTE, the eNodeB faces the phone for both signalling and user data. Behind it, signalling goes to the MME and user packets go to the Serving Gateway. In basic LTE, the MME handles signalling, not user traffic."
+  },
+  "hashtags": [
+    "#LTE",
+    "#Telecom",
+    "#MME",
+    "#EPC",
+    "#4G",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Scope: this is the basic Release 8 LTE design. Release 13 added an IoT exception that lets small data go through the MME.",
+  "engagement_question": "Which LTE interface do you find hardest to explain in an interview: S1-MME, S1-U or S11?",
+  "references": [
+    "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2, clause 4, PDF page 16: https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+    "NIST SP 800-187: Guide to LTE Security, section 2, PDF page 13: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+    "3GPP TS 23.401: GPRS enhancements for E-UTRAN access, clause 4.2.3, PDF page 18: https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+    "L17 Cellular (wireless networks lecture slides), PDF page 3: https://www.cs.cmu.edu/~prs/wirelessS18/handouts/L17-Cellular.pdf",
+    "3GPP TS 23.401: GPRS enhancements for E-UTRAN access, clause 4.4.2, PDF page 30: https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+    "ITU-T Focus Group IMT-2020 Deliverables, page 318, annex on EPS architecture: https://www.itu.int/en/publications/Documents/tsb/2017-IMT2020-deliverables/files/basic-html/page318.html",
+    "NIST SP 800-187: Guide to LTE Security, section 2.2.3, PDF page 14: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+    "3GPP TS 23.401: GPRS enhancements for E-UTRAN access, clause 4.4.3.3, PDF page 31: https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+    "3GPP TS 23.401: GPRS enhancements for E-UTRAN access, clause 5.1.1.8, PDF page 46: https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T114-lte-control-plane-versus-user-plane/20261228T105454Z-242f5d/cover.png"
+}

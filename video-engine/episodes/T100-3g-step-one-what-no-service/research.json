@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "topic_id": "T100",
+  "inputs_hash": "sha256:cb551ee19dfaf167afdf52323225e38ab4b859ae49e4fbb1f535c6055eb70036",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3G defines a 'limited service' state: the phone camps on a cell regardless of which network it belongs to, and can only attempt emergency calls.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 4.1, PDF page 10",
+        "excerpt": "it attempts to camp on a cell irrespective of the plmn identity, and enters a \"limited service\" state in which it can only attempt to make emergency calls.",
+        "version": "V3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "cross_checks": [
+        {
+          "title": "5G NR Cell Selection",
+          "publication": "ShareTechnote (5G NR; same camped-state idea, not a 3G text)",
+          "type": "blog",
+          "url": "https://www.sharetechnote.com/html/5G/5G_Cell_Selection.html",
+          "locator": "camped states table",
+          "excerpt": "camped on any cell any cell selection found an acceptable cell emergency calls and emergency alerts (etws / cmas) only.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Different faults stop normal service: no suitable cell of the selected network, no SIM, or a registration refused (for example 'PLMN not allowed', 'illegal MS', 'illegal ME' or 'IMSI unknown in HLR').",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.122: NAS functions related to Mobile Station in idle mode",
+        "publication": "ETSI TS 123 122",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123122/03.10.00_60/ts_123122v031000p.pdf",
+        "locator": "clause 3.5, PDF page 12",
+        "excerpt": "these include: a) failure to find a suitable cell of the selected plmn; b) no sim in the ms; c) a \"plmn not allowed\" response to an lr; d) an \"illegal ms\", \"illegal me\" or \"imsi unknown in hlr\" response to an lr;",
+        "version": "V3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:d32a101fc07267bb0385e620989149d281edd7b473dd209cd11f1cb49b18b48b"
+      },
+      "cross_checks": [
+        {
+          "title": "'Emergency calls only' message showing",
+          "publication": "One NZ (operator help page)",
+          "type": "vendor",
+          "url": "https://one.nz/faq/emergency-calls-only-or-no-service-message-on-my-mobile",
+          "locator": "What causes this issue",
+          "excerpt": "if your phone shows \"emergency calls only\" or \"no service\", it means your phone isn't connecting to our mobile network. this can be caused by a sim card issue, a phone fault, or a network outage.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "If the phone finds no acceptable cell at all (true out of coverage), it is not camped on any cell and stays searching until it finds one.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.8, PDF page 26",
+        "excerpt": "the ue, which is not camped on any cell, shall stay in this state until an acceptable cell is found.",
+        "version": "V3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "cross_checks": [
+        {
+          "title": "5G NR Cell Selection",
+          "publication": "ShareTechnote (5G NR; same state name, not a 3G text)",
+          "type": "blog",
+          "url": "https://www.sharetechnote.com/html/5G/5G_Cell_Selection.html",
+          "locator": "camped states table",
+          "excerpt": "any cell selection state not even an acceptable cell yet no service at all. the ue is still searching.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "There are two levels for the public: emergency calls only on an 'acceptable' cell, and normal service on a 'suitable' cell. Seeing a cell is not the same as having service.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 4.3, PDF page 13",
+        "excerpt": "limited service (emergency calls on an acceptable cell) - normal service (for public use on a suitable cell)",
+        "version": "V3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "cross_checks": [
+        {
+          "title": "5G NR Cell Selection",
+          "publication": "ShareTechnote (5G NR; same suitable/acceptable split)",
+          "type": "blog",
+          "url": "https://www.sharetechnote.com/html/5G/5G_Cell_Selection.html",
+          "locator": "camped states note",
+          "excerpt": "the phone looks alive - it has bars, it shows a network - but nothing except an emergency call will work.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Network selection is part of the chain: if the phone loses its network's coverage, it either selects a new network automatically or shows the user which networks are available for manual selection.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.122: NAS functions related to Mobile Station in idle mode",
+        "publication": "ETSI TS 123 122",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123122/03.10.00_60/ts_123122v031000p.pdf",
+        "locator": "general description (clause 2), PDF page 10",
+        "excerpt": "if the ms loses coverage of a plmn, either a new plmn is selected automatically, or an indication of which plmns are available is given to the user, so that a manual selection can be made.",
+        "version": "V3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:d32a101fc07267bb0385e620989149d281edd7b473dd209cd11f1cb49b18b48b"
+      },
+      "cross_checks": [
+        {
+          "title": "Cellular (CS 168 textbook)",
+          "publication": "UC Berkeley CS 168 (general teaching model, no 3G names)",
+          "type": "book",
+          "url": "https://textbook.cs168.io/wireless/cellular.html",
+          "locator": "High-level steps of cellular operation, step 1",
+          "excerpt": "their phone must discover which nearby towers are available, and must also pick a tower to use.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "After certain refusals the SIM is treated as invalid for circuit (non-GPRS) services until the phone is switched off or the SIM is removed.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 24.008: Mobile radio interface Layer 3 specification; Core network protocols",
+        "publication": "ETSI TS 124 008",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.19.00_60/ts_124008v031900p.pdf",
+        "locator": "location updating not accepted, causes #2, #3, #6, PDF page 76",
+        "excerpt": "delete any tmsi, stored lai and ciphering key sequence number and shall consider the sim as invalid for non-gprs services until switch-off or the sim is removed.",
+        "version": "V3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b60fd36c6d9d250a820c762333a91e9009970921c983ffd7e3b3cac003cbce8c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "A cell that the network marks as barred cannot be selected at all, not even for an emergency call.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.3.1.1, PDF page 27",
+        "excerpt": "the ue is not permitted to select/re-select this cell, not even for emergency calls.",
+        "version": "V3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "If the phone finds no acceptable cell, it is not camped on any cell and stays searching until it finds one. This alone does not prove it is out of coverage, because an acceptable cell must also not be barred.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.8, PDF page 26",
+        "excerpt": "the ue, which is not camped on any cell, shall stay in this state until an acceptable cell is found.",
+        "version": "3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 25.304: UE procedures in idle mode",
+          "publication": "3GPP / ETSI",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+          "locator": "clause 4.3, PDF page 13",
+          "excerpt": "The cell is not barred",
+          "version": "3.14.0",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'No service' always means no signal. A phone can receive a cell and still be refused normal service (no SIM, or registration rejected). It is then in limited service.",
+    "'No service' and 'Emergency calls only' are 3GPP states. 3GPP defines states such as limited service and 'any cell selection'. The words and icons on screen are chosen by the phone or platform maker.",
+    "Any visible signal means calls and data will work. An acceptable cell gives emergency calls only.",
+    "Emergency calls always work. They need at least an acceptable, non-barred cell.",
+    "No SIM means the phone ignores the network. It can still camp on a cell for emergency calls under the 3GPP procedures. Local regulations on SIM-less emergency calls vary, so do not promise this worldwide."
+  ],
+  "surprising_facts": [
+    "A phone in limited service may be camped on a different operator's cell, because network identity is ignored for emergency calls.",
+    "In limited service the network need not even know the phone is there (TS 23.122, clause 3.5).",
+    "A rejected SIM can stay 'invalid' until you switch the phone off or remove the SIM (TS 24.008 Rel-99). This is one real reason a restart can change things.",
+    "A barred cell is off limits even for emergency calls."
+  ],
+  "visual_opportunities": [
+    "A decision ladder with three outcomes: no acceptable cell (nothing, keep searching), acceptable cell only (emergency calls only), suitable cell plus successful registration (normal service).",
+    "Three gates the phone passes in order: find a cell, pick an allowed network, register with the SIM. A red stop at any gate shows where the fault is.",
+    "One phone, four causes shown as icons: empty coverage, missing SIM, wrong network, registration refused.",
+    "A tower with a visible signal and a locked door: bars present, but only the emergency button is lit.",
+    "Caption the screen text as 'wording varies by phone' so that no icon is presented as a 3GPP definition."
+  ]
+}

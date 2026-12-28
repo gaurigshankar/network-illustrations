@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "topic_id": "T118",
+  "inputs_hash": "sha256:41cdd1d80b56da3c95ff368ac780e353270d8a3aff80b4690a617fe3e701fbd1",
+  "learning_outcome": "Tell apart CSFB (fallback to 2G or 3G to make the call), VoLTE (IMS voice over packet access) and SRVCC (handover of an ongoing IMS-anchored call).",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone is on LTE. Will a voice call stay there, or move to 3G?",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 8, a phone that can't start an IMS voice call may request CSFB. It uses overlapping 2G or 3G.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "IMS",
+          "say": "I M S"
+        },
+        {
+          "term": "CSFB",
+          "say": "C S F B"
+        },
+        {
+          "term": "2G",
+          "say": "two G"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "VoLTE voice runs on IMS, over packet access, independent of the circuit-switched domain.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "VoLTE",
+          "say": "voh L T E"
+        },
+        {
+          "term": "IMS",
+          "say": "I M S"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "SRVCC is a handover. It can keep an IMS-anchored call going while moving from LTE to circuit-switched 2G or 3G.",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "SRVCC",
+          "say": "S R V C C"
+        },
+        {
+          "term": "IMS",
+          "say": "I M S"
+        },
+        {
+          "term": "2G",
+          "say": "two G"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "It can stay on VoLTE, fall back at setup, or hand over mid-call.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "VoLTE",
+          "say": "voh L T E"
+        }
+      ]
+    }
+  ]
+}

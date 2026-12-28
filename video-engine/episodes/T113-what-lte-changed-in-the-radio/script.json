@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "topic_id": "T113",
+  "inputs_hash": "sha256:4e50da9f69e58c8bc0153199c48938a3b69702d0d9b175ece209dc60e25480f0",
+  "learning_outcome": "The viewer can say where the handover decision sits in Release 99 3G and in Release 8 LTE, and why the MME is not simply a renamed RNC.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "LTE's radio network is eNodeBs, with no RNC. So who decides a handover?",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "eNodeBs",
+          "say": "e node bees"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 3G, the RNC makes handover decisions that need signalling to the phone.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In Release 8 LTE, RRC ends at the eNodeB, which handles admission and scheduling.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 8",
+          "say": "release eight"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "For a connected phone, the source eNodeB can decide using a measurement report and radio information.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "The MME handles NAS signalling and its security. In 3G packet service, the SGSN already performed security functions.",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "NAS",
+          "say": "N A S"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So LTE's handover decision sits in the source eNodeB.",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "topic_id": "T101",
+  "inputs_hash": "sha256:bce8b155e07db3efb1f845096ab3eee0b73289ee309c4f7f300db888e97b1c04",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Failing to get normal service is not only a radio problem. The causes include finding no suitable cell of the selected network, having no SIM, or a 'PLMN not allowed' rejection when the phone registers.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.122: NAS functions related to Mobile Station (MS) in idle mode",
+        "publication": "ETSI TS 123 122",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123122/03.09.00_60/ts_123122v030900p.pdf",
+        "locator": "clause 3.5, PDF page 11",
+        "excerpt": "unable to obtain normal service from a plmn. these include: a) failure to find a suitable cell of the selected plmn; b) no sim in the ms; c) a \"plmn not allowed\" response to an lr;",
+        "version": "V3.9.0 (2002-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:fe98e5d008e2ce668ed5eec6b60643e1ab3cd482b4c69226d04efbafbfd34d87"
+      },
+      "cross_checks": [
+        {
+          "title": "Training material: UMTS cell selection and reselection",
+          "publication": "SlideShare",
+          "type": "other",
+          "url": "https://www.slideshare.net/slideshow/training-material-umts-cell-selection-and-reselection/48792590",
+          "locator": "slide 14",
+          "excerpt": "the state any cell selection is also entered if the nas indicates that a location registration is rejected or there is no sim/usim in the ue.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In 'limited service' the phone camps on a cell regardless of which network it belongs to, and can only attempt emergency calls.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 4.1, PDF page 10",
+        "excerpt": "it attempts to camp on a cell irrespective of the plmn identity, and enters a \"limited service\" state in which it can only attempt to make emergency calls.",
+        "version": "V3.14.0 (2004-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "cross_checks": [
+        {
+          "title": "Training material: UMTS cell selection and reselection",
+          "publication": "SlideShare",
+          "type": "other",
+          "url": "https://www.slideshare.net/slideshow/training-material-umts-cell-selection-and-reselection/48792590",
+          "locator": "slide 14",
+          "excerpt": "if an acceptable cell is found, the ue will inform the nas and camp on this cell and obtain limited service, state camped on any cell.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Even an emergency-only cell must pass a radio test: the minimum requirements are that it is not barred and that it meets the cell selection criteria.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 4.3, PDF page 13",
+        "excerpt": "such a cell shall fulfil the following requirements, which is the minimum set of requirements to initiate an emergency call in a utran network: - the cell is not barred, see subclause 5.3.1.1; - the cell selection criteria are fulfilled",
+        "version": "V3.14.0 (2004-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A 3G FDD cell passes the selection test only if both its received level (Srxlev) and its quality (Squal) are above the minimum: both values must be greater than zero.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.3.1.2, PDF page 18",
+        "excerpt": "the cell selection criterion s is fulfilled when: for fdd cells: srxlev > 0 and squal > 0",
+        "version": "V3.14.0 (2004-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "cross_checks": [
+        {
+          "title": "Training material: UMTS cell selection and reselection",
+          "publication": "SlideShare",
+          "type": "other",
+          "url": "https://www.slideshare.net/slideshow/training-material-umts-cell-selection-and-reselection/48792590",
+          "locator": "slide 17",
+          "excerpt": "for fdd cells: srxlev &gt; 0 and squal &gt; 0 for tdd cells: srxlev &gt; 0",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In that test, quality is measured as CPICH Ec/N0 (dB) and received level as CPICH RSCP (dBm), so they are two different measurements of the pilot channel.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.3.1.2, PDF page 18",
+        "excerpt": "expressed in cpich ec/n0 (db) for fdd cells. cpich ec/n0 shall be averaged as specified in [10]. applicable only for fdd cells. measured cell rx level value. this is received signal, cpich rscp for fdd cells (dbm)",
+        "version": "V3.14.0 (2004-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "cross_checks": [
+        {
+          "title": "Training material: UMTS cell selection and reselection",
+          "publication": "SlideShare",
+          "type": "other",
+          "url": "https://www.slideshare.net/slideshow/training-material-umts-cell-selection-and-reselection/48792590",
+          "locator": "slide 18",
+          "excerpt": "measured cell quality value. applicable only for fdd cells. the quality of the received signal expressed in cpich ec/n0 (db).",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "RSCP is the received power on one code, measured on the primary pilot channel (CPICH): the strength of that pilot alone.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.1, PDF page 8",
+        "excerpt": "received signal code power, the received power on one code measured on the primary cpich.",
+        "version": "V3.13.0 (2005-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "A new methodology for RF failure detection in UMTS networks",
+          "publication": "UPC (GRCM) conference paper",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "covering only three metrics: cpich ec/no (common pilot channel per chip over total received power), cpich rscp (received signal code power of the pilot channel)",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Ec/No is a ratio: pilot energy per chip divided by the power density in the band. It equals CPICH RSCP divided by the carrier RSSI (total received power).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.5, PDF page 9",
+        "excerpt": "the received energy per chip divided by the power density in the band. the cpich ec/no is identical to cpich rscp/utra carrier rssi.",
+        "version": "V3.13.0 (2005-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "UPC (GRCM) conference paper",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the quality of the cpich signal is evaluated in terms of ec/io, i.e., the ratio of the received energy per chip for the cpich to the total received power spectral density at the ue antenna connector",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 99 cell selection, the level value Srxlev is the measured received level minus the minimum required level and a compensation term (Pcompensation).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.3.1.2, PDF page 18",
+        "excerpt": "Srxlev = Qrxlevmeas - Qrxlevmin - Pcompensation",
+        "version": "3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "In Release 99 FDD cell selection, the quality value Squal is the measured quality minus the minimum required quality.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.3.1.2, PDF page 18",
+        "excerpt": "Squal = Qqualmeas – Qqualmin",
+        "version": "3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "In Release 99, a 'PLMN not allowed' response to registration, listed as event (c), would normally cause the phone to make a new PLMN selection.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.122: NAS functions related to Mobile Station (MS) in idle mode",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123122/03.09.00_60/ts_123122v030900p.pdf",
+        "locator": "clause 3.5, PDF page 11",
+        "excerpt": "events (a), (c) and (e) would normally cause a new PLMN selection",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:fe98e5d008e2ce668ed5eec6b60643e1ab3cd482b4c69226d04efbafbfd34d87"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c11",
+      "text": "The UTRA carrier RSSI used in CPICH Ec/No is the received wideband power, including thermal noise and noise generated in the receiver.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.3, PDF page 8",
+        "excerpt": "The received wide band power, including thermal noise and noise generated in the receiver",
+        "version": "3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Emergency calls only' means no coverage. Per c02 and c03, the phone has found a cell that passes the radio selection test; the block may be the SIM, a registration rejection, or no suitable cell of the chosen network.",
+    "'Limited service' always points to the radio. TS 23.122 lists SIM and registration-rejection causes alongside failure to find a suitable cell.",
+    "A strong signal means a good signal. RSCP (strength) and Ec/No (share of total received power) are separate measurements, and the selection test needs both to pass.",
+    "'No service' and 'emergency calls only' are not the same thing. The specs define limited service; the wording on a phone screen is up to the handset, so do not present screen text as a 3GPP state."
+  ],
+  "surprising_facts": [
+    "In limited service the phone may camp on another operator's cell, irrespective of network identity, so that emergency calls can be made.",
+    "Because Ec/No equals RSCP divided by RSSI, Ec/No can fall while the pilot's own power stays the same, if total received power rises. This is arithmetic from the definition, not a quoted statement.",
+    "A cell can fail the 3G selection test on quality alone even when its level passes."
+  ],
+  "visual_opportunities": [
+    "A fork with two symptoms: 'Emergency only / no service' goes to checks on SIM, registration rejection and allowed network, then coverage. 'Weak or poor signal' goes to radio measurements. Label the screen wording as typical handset text.",
+    "Two gates in a row labelled Srxlev > 0 (RSCP, level) and Squal > 0 (Ec/N0, quality); both must open for a cell to be selected.",
+    "A pie or bar of total received power (RSSI) with one slice for the pilot (RSCP). Ec/No is the slice's share, so it shrinks when the rest of the bar grows while the slice stays the same size.",
+    "A phone latching onto a different operator's tower with an 'emergency only' badge."
+  ]
+}

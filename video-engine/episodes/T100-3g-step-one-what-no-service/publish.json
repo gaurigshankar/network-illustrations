@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T100",
+  "inputs_hash": "sha256:f91a139d72829b52dac5cff8852bd19710b4d89419afcfb4ae4b565726966877",
+  "titles": [
+    "3G No Service: Coverage, SIM or Registration?",
+    "What No Service Means on a 3G Phone",
+    "3G Limited Service vs No Acceptable Cell"
+  ],
+  "descriptions": {
+    "youtube": "In 3GPP Release 99, a 3G phone without normal service may have found no acceptable cell, or it may be camped on a cell in limited service, where it can only attempt emergency calls. This short separates the two cases and shows what to check.\n\nSimplified or left out: this describes classic 3G (Release 99) idle mode behaviour. The words and icons a phone displays are not covered by the sources used here, so \"no service\" on screen may not match one exact state. Having no acceptable cell does not prove a coverage fault: a phone is not permitted to select a barred cell, even for emergency calls. \"Certain registration refusals\" stands for specific responses to a location registration request, such as \"PLMN not allowed\", \"illegal MS\", \"illegal ME\" and \"IMSI unknown in HLR\"; not every refusal is handled this way. The causes and checks shown are not a full list. Automatic and manual network selection, the detailed cell selection rules, and how a phone treats the SIM after certain refusals are left out.\n\nSources:\n- 3GPP TS 25.304, UE procedures in idle mode, Release 99 (clauses 4.1, 4.3, 5.2.2.4, 5.2.8 and 5.3.1.1)\n- 3GPP TS 23.122, NAS functions related to Mobile Station in idle mode, Release 99 (clause 3.5)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "A 3G phone (3GPP Release 99) shows no service. Has it found no acceptable cell, or is it camped on one with limited service? For the first, check coverage and cell barring. For the second, check the selected network, the SIM and registration. Phone displays may word it differently. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#Telecom",
+    "#NetworkEngineer",
+    "#RAN",
+    "#TelecomInterview",
+    "#3GPP"
+  ],
+  "pinned_comment": "Two cases to separate: no acceptable cell, so the phone keeps searching, or camped in limited service, where it can only attempt emergency calls. Based on 3GPP TS 25.304 and TS 23.122, Release 99. The text on the phone's screen may not tell you which one it is.",
+  "engagement_question": "When a 3G phone has no normal service, what do you check first: coverage, the SIM or registration?",
+  "references": [
+    "3GPP TS 25.304: UE procedures in idle mode, clause 4.1, PDF page 10: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "5G NR Cell Selection, camped states table: https://www.sharetechnote.com/html/5G/5G_Cell_Selection.html",
+    "3GPP TS 23.122: NAS functions related to Mobile Station in idle mode, clause 3.5, PDF page 12: https://www.etsi.org/deliver/etsi_ts/123100_123199/123122/03.10.00_60/ts_123122v031000p.pdf",
+    "'Emergency calls only' message showing, What causes this issue: https://one.nz/faq/emergency-calls-only-or-no-service-message-on-my-mobile",
+    "3GPP TS 25.304: UE procedures in idle mode, clause 4.3, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "5G NR Cell Selection, camped states note: https://www.sharetechnote.com/html/5G/5G_Cell_Selection.html",
+    "3GPP TS 25.304: UE procedures in idle mode, clause 5.3.1.1, PDF page 27: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "3GPP TS 25.304: UE procedures in idle mode, clause 5.2.8, PDF page 26: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T100-3g-step-one-what-no-service/20261228T075104Z-f0fcfb/cover.png"
+}

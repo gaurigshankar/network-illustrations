@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "topic_id": "T109",
+  "inputs_hash": "sha256:bc1846ac2d99b4cd53937d9328e7e0a1141883d2fb119056b31c6792641e9c74",
+  "learning_outcome": "The viewer can split a Release 99 packet data fault into separate checks (RRC and Iu during a data attempt, then attach and PDP context) before blaming radio or core.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "No data on the phone. Is it the radio, or the packet core?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, packet signalling to the SGSN has two parts: radio-side RRC, and Iu. Check both during a data attempt.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Has the phone attached? PDP context active? Data needs both.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "Activation rejected? Read the cause code, such as missing or unknown APN.",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "curiosity",
+      "narration": "A context alone doesn't prove the radio is up: the SGSN can keep a background one after Iu release.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Check radio, Iu and session separately before blaming either.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

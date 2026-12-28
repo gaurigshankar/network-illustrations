@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "topic_id": "T103",
+  "inputs_hash": "sha256:55edbc1d16848bbc1d8dfff8ea3653609aa253f243aa619edbd23eb4e1c1dfa0",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Building entry loss is the extra loss caused by the terminal being inside a building.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R P.2109-2: Prediction of building entry loss",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I!!PDF-E.pdf",
+        "locator": "Annex 2, clause 3.1, PDF page 10",
+        "excerpt": "building entry loss is the additional loss due to a terminal being inside a building.",
+        "version": "P.2109-2 (08/2023)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:e3d1e3d9d96209e019b48b2e543fb08ca473ffdc23da2e20d470e88217d73b16"
+      },
+      "cross_checks": [
+        {
+          "title": "Penetration Loss (in-building study, Vilicom; copy hosted at UCSC)",
+          "publication": "Vilicom / people.ucsc.edu",
+          "type": "other",
+          "url": "https://people.ucsc.edu/~warner/in-bldg/Penetration-Loss.pdf",
+          "locator": "Introduction, PDF page 2",
+          "excerpt": "this reference level takes account of losses estimated for the signal to penetrate to the inside of the building in question.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In the 3GPP channel model, the loss through glass, IRR (infrared-reflective) glass, concrete and wood rises with frequency, and IRR glass and concrete lose more than standard glass at 2 GHz (the comparison is arithmetic from the quoted formulas).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 38.901: Study on channel model for frequencies from 0.5 to 100 GHz",
+        "publication": "ETSI / 3GPP",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf",
+        "locator": "Clause 7.4.3.1, Table 7.4.3-1, PDF page 32",
+        "excerpt": "standard multi-pane glass lglass = 2 + 0.2 f irr glass liirglass = 23 + 0.3 f concrete lconcrete = 5 + 4 f wood lwood = 4.85 + 0.12 f",
+        "version": "V18.0.0 (2024-05)",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:e408aa476e6a42efb7ce9000f6cd9260d595dd500bc68f99454e7e43625a6e8d"
+      },
+      "cross_checks": [
+        {
+          "title": "The effect of building materials on indoor mobile performance (ComReg 18/73), windows tested 0.4-2.2 GHz",
+          "publication": "ComReg",
+          "type": "other",
+          "url": "https://www.comreg.ie/media/dlm_uploads/2018/08/ComReg-1873.pdf",
+          "locator": "Conclusions, Windows, PDF page 19",
+          "excerpt": "for all window materials tested (shown in section 4.1) there was between 15 and 45 db additional power loss compared to the reference loss. losses tended to increase with frequency.",
+          "version": "ComReg 18/73 (2018)",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Indoor loss has two parts: the loss through the external wall, plus a further loss that depends on how deep into the building the user is.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 38.901: Study on channel model for frequencies from 0.5 to 100 GHz",
+        "publication": "ETSI / 3GPP",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf",
+        "locator": "Clause 7.4.3.1, PDF page 32",
+        "excerpt": "pltw is the building penetration loss through the external wall, pl in is the inside loss dependent on the depth into the building",
+        "version": "V18.0.0 (2024-05)",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:e408aa476e6a42efb7ce9000f6cd9260d595dd500bc68f99454e7e43625a6e8d"
+      },
+      "cross_checks": [
+        {
+          "title": "Recommendation ITU-R P.2109-2: Prediction of building entry loss",
+          "publication": "ITU-R",
+          "type": "standard",
+          "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I!!PDF-E.pdf",
+          "locator": "Annex 1, clause 1, PDF page 4",
+          "excerpt": "the model makes no attempt to separate the loss suffered by a signal penetrating the exterior wall and the attenuation suffered in the path through the building.",
+          "version": "P.2109-2 (08/2023)",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Building entry loss varies greatly, both within one building and between buildings, so no single dB figure applies to every building.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R P.2109-2: Prediction of building entry loss",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I!!PDF-E.pdf",
+        "locator": "Annex 1, clause 1, PDF page 4",
+        "excerpt": "building entry loss exhibits great variability, both within any given building and between different buildings.",
+        "version": "P.2109-2 (08/2023)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:e3d1e3d9d96209e019b48b2e543fb08ca473ffdc23da2e20d470e88217d73b16"
+      },
+      "cross_checks": [
+        {
+          "title": "Penetration Loss (in-building study, Vilicom; copy hosted at UCSC)",
+          "publication": "Vilicom / people.ucsc.edu",
+          "type": "other",
+          "url": "https://people.ucsc.edu/~warner/in-bldg/Penetration-Loss.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "in building penetration losses vary widely. this should be carefully considered when setting the penetration loss in the radio link budget.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The 3GPP channel model also includes a penetration loss deviation that represents variations within and between buildings of the same type.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 38.901: Study on channel model for frequencies from 0.5 to 100 GHz",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf",
+        "locator": "Clauses 7.4.3.1, equation 7.4-2, and 7.6.3, PDF pages 32 and 56",
+        "excerpt": "the penetration loss deviation σp represents variations within and between buildings of the same type.",
+        "version": "18.0.0",
+        "release": "Rel-18",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:e408aa476e6a42efb7ce9000f6cd9260d595dd500bc68f99454e7e43625a6e8d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"2100 MHz always loses far more through walls than 900 MHz.\" Not supported as a general rule. By my calculation from the ITU-R P.2109-2 coefficients, median entry loss is about the same at both (see surprising facts). The 900 MHz indoor advantage in ECC Report 82 is about propagation conditions overall.",
+    "\"Every wall costs a fixed number of dB.\" ITU-R P.2109 is statistical and not site-specific, and loss varies widely within and between buildings.",
+    "\"Newer building means more loss.\" P.2109 says its two classes refer purely to the thermal efficiency of materials, with no assumption about year of construction.",
+    "\"All insulation blocks mobile signal.\" ComReg found plain plasterboard and several insulation products (including Rockwool and Earthwool) had negligible effect, while foil-backed products attenuated strongly."
+  ],
+  "surprising_facts": [
+    "ComReg 18/73 (PDF page 19): foil-backed plasterboard added up to 45 dB at some frequencies, while plain plasterboard barely had any effect. These are lab samples from 0.4 to 2.2 GHz, not whole buildings.",
+    "My calculation from P.2109-2 Table 1 and equations 1-9 (not a quoted figure; check before showing it): median entry loss at horizontal incidence is about 14 dB at 900 MHz and 15 dB at 2.1 GHz for traditional buildings, and about 31 dB at both for thermally-efficient ones.",
+    "My arithmetic from the TR 38.901 formulas at 2.1 GHz: standard multi-pane glass about 2.4 dB, concrete about 13 dB, IRR glass about 24 dB. So coated glass can block more than concrete in this model.",
+    "The Vilicom document says link budgets typically assume 15 dB penetration loss at 2100 MHz, citing Holma and Toskala (2006)."
+  ],
+  "visual_opportunities": [
+    "A signal beam from a mast hits a house wall and arrives thinner inside, labelled 'building entry loss = extra loss from being indoors'.",
+    "Side-by-side houses: traditional versus foil and metallised glass, with the metal layer bouncing part of the wave back outside.",
+    "A user walking from the window to the back room while signal bars fall: wall loss first, then depth loss.",
+    "A material line-up with loss bars at about 2 GHz (glass, concrete, IRR glass), labelled as 3GPP model values.",
+    "A 900 MHz wave and a 2 GHz wave, with 900 reaching deeper indoors. Caption it as better propagation overall, not 'walls only block 2100'."
+  ]
+}

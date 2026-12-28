@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "topic_id": "T111",
+  "inputs_hash": "sha256:b01ff41279f830829b950b220932cbeaa056aafd57e1647b555f84d4afaac087",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The main idea is a comparison of network architectures: which nodes exist, how they connect and where the radio protocols end."
+  },
+  "cover": {
+    "title_text": "UMTS has an RNC. Why does 4G not?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "UMTS vs 4G radio network",
+      "nodes": [
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "UMTS RNC",
+          "at": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "n1",
+          "kind": "tower",
+          "label": "UMTS Node B",
+          "at": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "n2",
+          "kind": "tower",
+          "label": "UMTS Node B",
+          "at": [
+            2,
+            1
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "tower",
+          "label": "4G eNodeB",
+          "at": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "tower",
+          "label": "4G eNodeB",
+          "at": [
+            2,
+            2.5
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "n1",
+          "to": "r"
+        },
+        {
+          "from": "n2",
+          "to": "r"
+        },
+        {
+          "from": "e1",
+          "to": "e2",
+          "label": "X2"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "e1",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "e2",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "UMTS vs 4G radio network",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "UMTS RNC",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "n1",
+            "kind": "tower",
+            "label": "UMTS Node B",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "n2",
+            "kind": "tower",
+            "label": "UMTS Node B",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "e1",
+            "kind": "tower",
+            "label": "4G eNodeB",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "e2",
+            "kind": "tower",
+            "label": "4G eNodeB",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "n1",
+            "to": "r"
+          },
+          {
+            "from": "n2",
+            "to": "r"
+          },
+          {
+            "from": "e1",
+            "to": "e2",
+            "label": "X2"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "n1",
+              "r"
+            ],
+            "text": "UMTS: separate controller",
+            "kind": "packet"
+          },
+          {
+            "t": 2.2,
+            "route": [
+              "e1",
+              "e2"
+            ],
+            "text": "4G: no separate controller",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.7,
+            "node": "e1",
+            "kind": "ask"
+          },
+          {
+            "t": 3.7,
+            "node": "e2",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.8
+      },
+      "on_screen_text": "3G UMTS has an RNC. 4G does not. Why?",
+      "visual": "UMTS on top: two Node Bs wired to an RNC. 4G below: two eNodeBs linked directly, with no controller above them.",
+      "animation": "The UMTS side lights first, then the 4G pair; question marks land on the eNodeBs at the 'Why?'.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.6,
+      "scene_module": "pipe-trip",
+      "params": {
+        "title": "Aim: 10+ years ahead",
+        "labelPipe": "data rate",
+        "labelTrip": "latency",
+        "stages": [
+          {
+            "t": 0.3,
+            "view": "pipe"
+          },
+          {
+            "t": 3.7,
+            "view": "wide"
+          }
+        ],
+        "duration": 6.6
+      },
+      "on_screen_text": "Stay competitive: higher data rates, lower latency",
+      "visual": "A pipe between You and Server, separating data rate (width) from latency (trip time).",
+      "animation": "The pipe and trip appear, then the pipe widens as higher data rates are spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "UMTS: Node Bs and an RNC",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "n1",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "n2",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "n3",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "n1",
+            "to": "r",
+            "label": "Iub"
+          },
+          {
+            "from": "n2",
+            "to": "r"
+          },
+          {
+            "from": "n3",
+            "to": "r",
+            "label": "Iub"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "n1",
+              "r"
+            ],
+            "text": "UMTS: each Node B connects",
+            "kind": "packet"
+          },
+          {
+            "t": 1.9,
+            "route": [
+              "n2",
+              "r"
+            ],
+            "text": "Normally to one RNC",
+            "kind": "packet"
+          },
+          {
+            "t": 3.5,
+            "route": [
+              "n3",
+              "r"
+            ],
+            "text": "RNC: the radio controller",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "UMTS: each Node B connects to the RNC over Iub",
+      "visual": "Three UMTS Node Bs, each with its own Iub link up to a single RNC.",
+      "animation": "Traffic runs up each Iub link in turn and ends at the RNC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Goal: keep it simple",
+        "nodes": [
+          {
+            "id": "e1",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "e2",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "e1",
+            "to": "e2",
+            "label": "X2"
+          },
+          {
+            "from": "p",
+            "to": "e1"
+          }
+        ],
+        "zone": {
+          "label": "4G, Release 8",
+          "ids": [
+            "e1",
+            "e2"
+          ]
+        },
+        "marks": [
+          {
+            "t": 1.6,
+            "node": "e1",
+            "kind": "ok"
+          },
+          {
+            "t": 2.2,
+            "node": "e2",
+            "kind": "ok"
+          }
+        ],
+        "steps": [
+          {
+            "t": 4.1,
+            "route": [
+              "p",
+              "e1"
+            ],
+            "text": "Radio control ends here",
+            "kind": "packet"
+          },
+          {
+            "t": 5.9,
+            "route": [
+              "e1",
+              "p"
+            ],
+            "text": "User data protocols too",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7.8
+      },
+      "on_screen_text": "Release 8: eNodeBs handle the phone's radio protocols",
+      "visual": "The 4G radio network is only eNodeBs, linked by X2; the phone's radio link ends at an eNodeB.",
+      "animation": "The eNodeBs are ticked as simplification is stated, then messages run between phone and eNodeB in both directions.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 4.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Lower latency: an aim",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Design aim",
+            "detail": "Lower latency"
+          },
+          {
+            "t": 2.7,
+            "label": "Not measured",
+            "detail": "Not a measured result"
+          }
+        ],
+        "duration": 4.8
+      },
+      "on_screen_text": "Lower latency: a design aim, not a measured result",
+      "visual": "Two cards separate what was stated, lower latency as a design aim, from a measured result, which this is not. No delay figure is shown.",
+      "animation": "The design-aim card lights first, then the 'Not measured' card as those words are spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Why no separate RNC",
+        "nodes": [
+          {
+            "id": "e1",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "e2",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "e1",
+            "to": "e2",
+            "label": "X2"
+          },
+          {
+            "from": "p",
+            "to": "e1"
+          }
+        ],
+        "zone": {
+          "label": "4G radio",
+          "ids": [
+            "e1",
+            "e2"
+          ]
+        },
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "e1",
+              "e2"
+            ],
+            "text": "Aim: simpler radio network",
+            "kind": "ok"
+          },
+          {
+            "t": 2.3,
+            "route": [
+              "e1",
+              "p"
+            ],
+            "text": "Aim: faster data",
+            "kind": "packet"
+          },
+          {
+            "t": 3.7,
+            "route": [
+              "p",
+              "e1"
+            ],
+            "text": "Aim: shorter delay",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.4,
+            "node": "e2",
+            "kind": "ok"
+          },
+          {
+            "t": 4.5,
+            "node": "e1",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.2
+      },
+      "on_screen_text": "Simpler radio network, faster data, shorter delay",
+      "visual": "The 4G radio network with no RNC, with each aim shown on the path it concerns.",
+      "animation": "The eNodeB-to-eNodeB link lights for simplicity, then data goes to the phone, then back up for delay.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    }
+  ]
+}

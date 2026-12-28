@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "topic_id": "T118",
+  "inputs_hash": "sha256:59670de15a230b857ac65e9a91a712cefbc56c50d6ae6c408cd11f668133bd01",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "CSFB: a phone on LTE (E-UTRAN) can use 2G or 3G (GERAN/UTRAN) to reach the circuit-switched domain. This works only where 2G or 3G coverage overlaps the LTE coverage.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.272: Circuit Switched (CS) fallback in Evolved Packet System (EPS); Stage 2",
+        "publication": "ETSI TS 123 272",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123272/08.12.00_60/ts_123272v081200p.pdf",
+        "locator": "clause 4.1, PDF page 10",
+        "excerpt": "a cs fallback enabled terminal, connected to e-utran may use geran or utran to connect to the cs-domain. this function is only available in case e-utran coverage is overlapped by either geran coverage or utran coverage.",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:afeaf89b797da93604c65d0f278c3b0dd0dd5d4bfc82feb1995b692bacd6767d"
+      },
+      "cross_checks": [
+        {
+          "title": "Circuit-Switched Fallback: the first phase of voice evolution for mobile LTE devices",
+          "publication": "Qualcomm white paper",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Qualcomm_CSFB_White_Paper_Final_5.7.12.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "in the first phase, currently under way, all voice traffic is handled by legacy circuit-switched (cs) networks, while data traffic is handled by lte packet-switched (ps) networks",
+          "version": "May 2012",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "To start a CSFB call, the phone sends an Extended Service Request to the MME. It does this only if it is attached to the CS domain and cannot start an IMS voice session.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.272: Circuit Switched (CS) fallback in Evolved Packet System (EPS); Stage 2",
+        "publication": "ETSI TS 123 272",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123272/08.12.00_60/ts_123272v081200p.pdf",
+        "locator": "clause 6.2, step 1a, PDF page 21",
+        "excerpt": "cs fallback indicator indicates mme to perform cs fallback. the ue only transmits this request if it is attached to cs domain (with a combined eps/imsi attach) and can not initiate an ims voice session",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:afeaf89b797da93604c65d0f278c3b0dd0dd5d4bfc82feb1995b692bacd6767d"
+      },
+      "cross_checks": [
+        {
+          "title": "Circuit-Switched Fallback: the first phase of voice evolution for mobile LTE devices",
+          "publication": "Qualcomm white paper",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Qualcomm_CSFB_White_Paper_Final_5.7.12.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the device responds with a special service request message to the network, and the network signals the device to move (fall back) to 2g/3g to accept the incoming call.",
+          "version": "May 2012",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The IMS, which is what VoLTE voice runs on, carries its signalling and media over the IP access network (on LTE, the packet side). It does not depend on the circuit-switched domain.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.228: IP Multimedia Subsystem (IMS); Stage 2",
+        "publication": "ETSI TS 123 228",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/08.12.00_60/ts_123228v081200p.pdf",
+        "locator": "clause 4.1, PDF page 22",
+        "excerpt": "the ip multimedia subsystem utilizes the ip-can to transport multimedia signalling and bearer traffic. ip-cans that maintain the service while the terminal moves, hide these moves from the ip multimedia subsystem. the ip multimedia subsystem is independent of the cs domain",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0e9309dd1bf18ca9044326d93e2c218b3635ffb0f904892654452951149e92d9"
+      },
+      "cross_checks": [
+        {
+          "title": "IR.92 IMS Profile for Voice and SMS",
+          "publication": "GSMA PRD IR.92",
+          "type": "standard",
+          "url": "https://www.gsma.com/newsroom/wp-content/uploads/IR.92-v12.0.pdf",
+          "locator": "clause 1.1, PDF page 5",
+          "excerpt": "to implement in order to guarantee an interoperable, high quality ims-based telephony service and ims-based and sgs-based short message service (sms) over long term evolution (lte) radio access.",
+          "version": "12.0",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "SRVCC keeps a voice call going between IMS over packet access and circuit-switched access, for calls anchored in IMS, when the phone can use only one of those access networks at a time.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.216: Single Radio Voice Call Continuity (SRVCC); Stage 2",
+        "publication": "ETSI TS 123 216",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123216/08.08.00_60/ts_123216v080800p.pdf",
+        "locator": "clause 3.1, PDF page 8",
+        "excerpt": "voice call continuity between ims over ps access and cs access for calls that are anchored in ims when the ue is capable of transmitting/receiving on only one of those access networks at a given time.",
+        "version": "8.8.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:15e5c77fd4062cedab26e0e9bd5dc52e1af1be42a20f790015584d928d6893fa"
+      },
+      "cross_checks": [
+        {
+          "title": "VoLTE with SRVCC: the second phase of voice evolution for mobile LTE devices",
+          "publication": "Qualcomm white paper",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Qualcomm_SRVCC_White_Paper_FINAL_Rev2_10.31.12..pdf",
+          "locator": "PDF page 3",
+          "excerpt": "with single radio voice call continuity (srvcc) that seamlessly maintains voice calls as mobile users move from lte to non-lte coverage areas.",
+          "version": "October 2012",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In SRVCC from LTE to 2G/3G, an MSC Server enhanced for SRVCC starts a session transfer in IMS and coordinates it with the circuit-switched handover to the target cell.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.216: Single Radio Voice Call Continuity (SRVCC); Stage 2",
+        "publication": "ETSI TS 123 216",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123216/08.08.00_60/ts_123216v080800p.pdf",
+        "locator": "clause 4.2.2, PDF page 10",
+        "excerpt": "msc server enhanced for srvcc then initiates the session transfer procedure to ims and coordinates it with the cs handover procedure to the target cell.",
+        "version": "8.8.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:15e5c77fd4062cedab26e0e9bd5dc52e1af1be42a20f790015584d928d6893fa"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "SRVCC is a handover: it is triggered by the same radio conditions and mechanisms as an ordinary packet-switched handover to UTRAN/GERAN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.216: Single Radio Voice Call Continuity (SRVCC); Stage 2",
+        "publication": "ETSI TS 123 216",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123216/08.08.00_60/ts_123216v080800p.pdf",
+        "locator": "clause 4.1.2, principle 4, PDF page 9",
+        "excerpt": "e-utran/utran (hspa) to utran/geran handover for srvcc is triggered by the same radio handover conditions and mechanisms as for an e-utran/utran (hspa) to utran/geran ps handover.",
+        "version": "8.8.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:15e5c77fd4062cedab26e0e9bd5dc52e1af1be42a20f790015584d928d6893fa"
+      },
+      "cross_checks": [
+        {
+          "title": "VoLTE with SRVCC: the second phase of voice evolution for mobile LTE devices",
+          "publication": "Qualcomm white paper",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Qualcomm_SRVCC_White_Paper_FINAL_Rev2_10.31.12..pdf",
+          "locator": "PDF page 3",
+          "excerpt": "without srvcc, a volte call on a device moving out of lte coverage will be dropped",
+          "version": "October 2012",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "SRVCC is not only LTE-to-2G/3G in later releases: by Rel-11 the specification also covers UTRAN/GERAN to E-UTRAN. Rel-8 does not list that direction.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.216: Single Radio Voice Call Continuity (SRVCC); Stage 2",
+        "publication": "ETSI TS 123 216",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123216/11.09.00_60/ts_123216v110900p.pdf",
+        "locator": "clause 1, PDF page 8",
+        "excerpt": "for voice calls that are anchored in the ims: - from e-utran to 3gpp2 1xcs; - from e-utran to utran/geran; - from utran (hspa) to utran/geran. - from utran/geran to e-utran.",
+        "version": "11.9.0",
+        "release": "Rel-11",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:4adb954ca1c9dbcd383fc1490e3112461212cc4170e6988d9709cf02b56872e3"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"CSFB is a kind of VoLTE.\" It is not. CSFB puts the voice call on the 2G/3G circuit-switched domain, while IMS voice stays on the IP side (c01, c03).",
+    "\"SRVCC and CSFB are the same drop to 3G.\" CSFB is used when the phone cannot start an IMS voice session (c02). SRVCC moves a call anchored in IMS by handover, triggered by radio conditions (c04, c06).",
+    "\"CSFB happens only when LTE coverage is lost.\" It is used while the phone is served by LTE, and it needs overlapping 2G/3G coverage (c01).",
+    "\"SRVCC can move any VoIP app call to 2G/3G.\" The call must be anchored in IMS (c04).",
+    "\"SRVCC only ever goes from LTE down to 2G/3G.\" Later releases add the reverse direction, and it also covers UTRAN (HSPA) sources and 3GPP2 1xCS (c07).",
+    "\"SRVCC needs two radios.\" It is designed for phones that use only one of the two access networks at a time (c04).",
+    "A video should not say or imply that 2G/3G networks are still available everywhere. CSFB and SRVCC to UTRAN/GERAN depend on them, and many operators have since shut down 2G or 3G. This shutdown point was not researched here."
+  ],
+  "surprising_facts": [
+    "SMS over SGs does not cause CS fallback: the message is signalled without moving the phone to 2G/3G, so no overlapping coverage is needed. Excerpt: \"the mo sms and mt sms are signalled over sgs and do not cause any cs fallback to geran/utran rats\" (TS 23.272 v8.12.0, clause 4.1, PDF page 10).",
+    "After a CSFB call, Rel-8 defines no special mechanism to return the phone to LTE. Excerpt: \"once cs service ends in cs domain, existing mechanisms can be used to move the ue to e-utran, no specific cs fallback mechanisms are needed.\" (TS 23.272 v8.12.0, clause 6.5, PDF page 23).",
+    "SRVCC starts from a call that is already on IMS, yet the target leg is a circuit-switched call (c04, c05)."
+  ],
+  "visual_opportunities": [
+    "Three lanes, one phone each. CSFB: the call starts and the phone hops from the LTE tower to the 2G/3G tower before talking. VoLTE: the phone stays on LTE and voice packets go through IMS. SRVCC: a call already in progress slides from LTE to 2G/3G as the phone moves.",
+    "A timing marker per lane for when the switch happens: CSFB at call setup, VoLTE never, SRVCC mid-call.",
+    "For CSFB, show a small 'Extended Service Request' bubble going from the phone to the MME, then an arrow to the 2G/3G cell and the CS core.",
+    "For SRVCC, keep an IMS anchor pin fixed while the access leg changes from packet (LTE) to circuit (MSC Server). Show the MSC Server doing two things at once: session transfer to IMS and CS handover.",
+    "Show the 2G/3G coverage circle overlapping the LTE circle, since CSFB depends on the overlap."
+  ]
+}

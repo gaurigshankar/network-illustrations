@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "topic_id": "T118",
+  "content_hash": "sha256:3b581d2d0313fc38ca248de089e88929dbfe1e7e4bc0503ade329ad1391251b2",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 4,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04, b05",
+          "severity": "major",
+          "quote": "route: [\"p\",\"g\",\"c\",\"i\"]",
+          "problem": "Both diagrams trace the continuing call through the node labelled “MSC Server” to IMS. An MSC Server controls the circuit-switched call and media connections; it is not itself the voice media gateway. The traced route therefore conflates signalling and media.",
+          "correction": "Show the MSC Server coordinating the handover and IMS session transfer with signalling links. If tracing the continuing voice path, show a separate circuit-switched media gateway; alternatively, end the simplified voice trace at the 2G/3G circuit-switched domain without routing it through the MSC Server.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/08.05.00_60/ts_123002v080500p.pdf",
+          "locator": "3GPP TS 23.002 Release 8, MSC Server functional description, PDF page 26",
+          "source_quote": "The MSC Server controls the parts of the call state that pertain to connection control for media channels in a CS-MGW.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.002 quote says the MSC Server controls connection control for media channels in a CS-MGW, so voice media should not be traced through the MSC Server node. This is a picture fault only; the narration never says voice passes through the MSC Server, so the story is unchanged. Storyboard fix for b04 and b05: use the MSC Server only for signalling (session transfer to IMS, coordination with the handover), and end the continuing voice trace at a node labelled 'CS domain' behind the 2G/3G cell, not at or through 'MSC Server'. In b05 this also applies to the CSFB trace, which currently ends at the 'MSC Server' node."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "It does this only if it is attached to the CS domain and cannot start an IMS voice session.",
+          "problem": "Claim c02 applies a condition from the mobile-originating CSFB procedure to CSFB calls generally. An incoming CS call has a separate paging and acceptance procedure; it is not established by the cited originating-call condition. The narration’s narrower 'may request' wording is not itself incorrect.",
+          "correction": "For the Release 8 mobile-originating procedure, the UE sends the request when it is CS-attached and cannot initiate an IMS voice session. For an incoming CS call, CSFB follows the mobile-terminating paging procedure.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123272/08.12.00_60/ts_123272v081200p.pdf",
+          "locator": "TS 23.272 v8.12.0, clauses 6.2 step 1a and 7.2 step 1b, PDF pages 21 and 29",
+          "source_quote": "UE sends an Extended Service Request (CS Fallback Indicator, Reject or Accept) message to MME.",
+          "quote_verified": true,
+          "action": "rejected",
+          "reason": "No story change is needed. The finding itself says the narration's 'may request' wording is not incorrect. The narration speaks of a phone that can't start an IMS voice call, and claim c02 opens with 'To start a CSFB call', so both are already about starting a call. The c02 excerpt supports this. Nothing in the story applies the condition to incoming calls. The verified quote shows a separate Extended Service Request for incoming calls, so the expert questions now ask whether the outgoing-call scope is clear enough."
+        },
+        {
+          "finding": "F2",
+          "where": "b03, b04, b05",
+          "severity": "major",
+          "quote": "Phone, LTE cell and IMS in a row, with bars showing the voice reaching IMS over packet access.",
+          "problem": "The diagrams trace voice to a single IMS server and stop there, including after SRVCC. This conflates IMS session signalling with the media path and omits the other call endpoint. IMS controls the session, but voice media need not traverse the IMS signalling server.",
+          "correction": "Show an IMS control node connected by a signalling path. Separately trace voice media through packet access to the remote party, optionally through a media gateway. After SRVCC, trace the CS access leg through the CS media gateway toward the remote party, with IMS controlling the session transfer.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/08.12.00_60/ts_123228v081200p.pdf",
+          "locator": "TS 23.228 v8.12.0, clause I.3.1.1, step 6, PDF page 222",
+          "source_quote": "The media path is established between the UE (A) and the TrGW, via the IP-CAN, and then between the TrGW and user B.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture problem, so the story stays unchanged. The verified TS 23.228 quote describes a media path from the UE over the IP-CAN to a gateway and on to user B, not ending at an IMS server. The storyboard should show IMS as a control node reached by a signalling path, and trace voice separately over packet access to the other party. After SRVCC, voice should go through the 2G/3G cell and the CS media gateway towards the other party, with IMS handling the session transfer. This applies to b03, b04 and b05, including labels such as 'VoLTE voice on IMS' if they are drawn as a voice path ending at IMS. The narration 'VoLTE voice runs on IMS, over packet access' is supported by c03 and does not say that media ends at an IMS server."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04, publish",
+          "severity": "major",
+          "quote": "It keeps an IMS call going while moving from LTE to 2G or 3G.",
+          "problem": "This omits the IMS anchoring condition and can imply that any IMS call can use SRVCC. Release 8 requires sessions subject to SRVCC to be anchored in the IMS SCC application server; the network and phone must also support the procedure.",
+          "correction": "For a supported, IMS-anchored call, SRVCC can keep voice going during handover from LTE to circuit-switched 2G or 3G. Apply the same qualification to the YouTube and Instagram descriptions.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123216/08.08.00_60/ts_123216v080800p.pdf",
+          "locator": "3GPP TS 23.216 Release 8, clause 4.1.2, principle 5, PDF pages 9–10",
+          "source_quote": "All IMS sessions that may be subject to SRVCC shall be anchored in the IMS (SCC AS).",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified Release 8 quote and the c04 excerpt both limit SRVCC to calls anchored in IMS. Beat 4, both descriptions and the pinned comment now say 'can keep an IMS-anchored call going' and name circuit-switched 2G or 3G as the target. Network and phone support is not spelled out, because the supplied quote does not state it; 'can' avoids implying that every call qualifies."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "No CS domain needed",
+          "problem": "The picture applies this statement to a call with an unspecified other party. IMS itself does not require a CS domain, but a call to a CS-domain endpoint can require interworking with that domain.",
+          "correction": "Label the other party as an IP/IMS endpoint for this example, or change the step to “IMS itself does not require a CS domain.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/08.12.00_60/ts_123228v081200p.pdf",
+          "locator": "3GPP TS 23.228 Release 8, clauses 4.1 and 5.11.5.2, PDF pages 22 and 157",
+          "source_quote": "a PSTN Termination; e.g. CS-domain endpoint",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture label problem, so the story is unchanged. The c03 excerpt says IMS is independent of the CS domain, not that every call avoids it, and the verified quote shows an endpoint can be in the CS domain. In b03 the storyboard should label the other party as an IMS phone, or change 'No CS domain needed' to say that IMS itself does not need the CS domain. The narration already makes the claim about IMS."
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "2. Fall back to CS at setup",
+          "problem": "The fallback animation traces a packet from the phone through the 2G/3G cell to the node labelled “MSC Server.” In this split architecture, the MSC Server handles call control; the media gateway handles bearer transmission. The trace can therefore be read as putting the MSC Server on the voice media path.",
+          "correction": "Trace the fallback voice path from the phone through the 2G/3G cell to the CS media gateway. If control signalling is shown, distinguish it from the voice path and label it as signalling.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123205/04.00.00_60/ts_123205v040000p.pdf#page=12",
+          "locator": "3GPP TS 23.205 Release 4, clause 5, PDF page 12",
+          "source_quote": "the media gateway shall provide the bearer control and transmission resource functions",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.205 quote gives bearer control and transmission to the media gateway, so tracing the fallback call as a packet from the phone through the 2G/3G cell to the MSC Server can be read as voice passing through a control node. This is a picture fix for the storyboard step: in b05, route step 2 phone, 2G/3G cell, CS media GW (p, g, m), stopping there or continuing only as a voice path. If the MSC Server is lit during fallback, show it separately and label it as signalling. Update the b05 animation text to match. The narration never mentions the MSC Server or a media path, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c05",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "The narration says a phone that can't start an IMS voice call 'may request CSFB' and leaves out the combined EPS/IMSI attach condition. Is 'may' enough?",
+    "The CSFB beat describes a phone starting a call; incoming calls have their own procedure in TS 23.272 clause 7. Is that scope clear from 'can't start an IMS voice call', and is 'fall back at setup' still fair for both directions?",
+    "SRVCC is described only from LTE to 2G or 3G, as in Release 8 scope. Release 11 also lists UTRAN/GERAN to E-UTRAN. Is the Release 8 label, spoken in the CSFB beat, clear enough to cover the SRVCC beat?",
+    "The narration says SRVCC 'can keep an IMS-anchored call going' and does not say that the phone and network must support it. Is 'can' enough?"
+  ]
+}

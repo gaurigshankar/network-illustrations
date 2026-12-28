@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "topic_id": "T112",
+  "content_hash": "sha256:53e1492c0a191e85a497a37c556f32a5f5f4730ecd33ddecc2c90f64afe23c3e",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [],
+  "history": [],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to say the eNodeB itself makes the handover decision in Release 8 LTE, given that the MME also takes part in some handovers and the source says connection mobility control is located in the eNB?",
+    "Does the closing line wrongly suggest that every RNC function moved to the eNodeB, or is the handover wording narrow enough?",
+    "Is 'user traffic skips the MME' acceptable without mentioning later options that carry small data over the control plane?",
+    "Is 'tunnelled between the S-GW and the P-GW' clear enough when both functions may be deployed in one node?",
+    "Is 'linked to each other over X2' acceptable when X2 may not be configured between every pair of eNodeBs?"
+  ]
+}

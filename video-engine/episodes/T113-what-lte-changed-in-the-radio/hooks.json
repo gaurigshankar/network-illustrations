@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T113",
+  "inputs_hash": "sha256:1104594339711372ec99454f75dab8051954e0ab1049ce9adc996c402aacefc9",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "LTE's radio network is eNodeBs, with no RNC. So who decides a handover?",
+      "framework": "Missing piece question",
+      "payoff_beat": "The last beat answers it: the source eNodeB decides.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In Release 99 3G, the RNC makes key handover decisions. Who makes them in LTE?",
+      "framework": "Before and after",
+      "payoff_beat": "The source eNodeB makes the decision in LTE.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Your phone sends a measurement report in LTE. Which node acts on it?",
+      "framework": "Follow the message",
+      "payoff_beat": "The source eNodeB can use the report to decide on handover.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Is the LTE MME just the 3G RNC with a new name?",
+      "framework": "Misconception check",
+      "payoff_beat": "No: the eNodeB takes the handover decision, and the SGSN already performed security functions in 3G.",
+      "supporting_claim_ids": [
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: where does RRC end in LTE?",
+      "framework": "Interview prompt",
+      "payoff_beat": "RRC ends at the eNodeB, which also handles admission and scheduling.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One question, who decides the handover, carries the story from the RNC to the source eNodeB. The MME beat stops viewers assuming that every RNC role moved there. Releases are named at first use, the RNC decision keeps its qualifier about signalling to the phone, and the measurement report is given as an input the eNodeB can use, not one it needs every time."
+}

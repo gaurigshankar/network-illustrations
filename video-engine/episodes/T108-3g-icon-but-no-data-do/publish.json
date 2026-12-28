@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T108",
+  "inputs_hash": "sha256:f168fd2a85eaabb37aecc1c662f31657e8eb2acfe4f944e3123f13c2972a1699",
+  "titles": [
+    "3G Icon but No Data: What to Check",
+    "3G Connected but No Internet? Check Each Step",
+    "3G No Data: Attach, PDP Context, APN and Path"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99, a phone camped on a 3G cell in idle mode can hear system information, but that alone is not a data session. For packet-switched data it must first attach, then activate a PDP context; if activation is rejected, check the cause code, and if it is active, check the path through Node B, RNC, SGSN and GGSN. The icon alone does not prove the cause. This is a simplified order of checks, not a full fault-finding procedure. Sources: 3GPP TS 25.304, TS 23.060, TS 24.008 and TS 25.401 (Release 99). Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99, a phone camped on 3G in idle mode does not have a data session from that alone. For packet-switched data, it must first attach, then activate a PDP context. The icon alone does not prove the cause, so check each step."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#Telecom",
+    "#PDPContext",
+    "#APN",
+    "#NetworkEngineer",
+    "#Troubleshooting",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "3G icon but no data? Check the attach, the PDP context, the cause code if activation is rejected, and then the path. The icon alone does not prove which one is at fault. (Based on 3GPP Release 99 packet-switched data.)",
+  "engagement_question": "With a 3G icon and no data, which step do you check first, and why?",
+  "references": [
+    "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode, Idle mode description (purpose of camping), PDF page 10: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, Clause 4, PDF page 17: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "Chapter 2 lecture slides (3GPP packet data networks), Copyright 2004 John Wiley & Sons, Section 2.1.9, PDF page 38: https://people.cs.nycu.edu.tw/~jcc/book/ch2-1in1.pdf",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, Clause 6.1.1.2, PDF page 34: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, Section 1.5.2, PDF page 10: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 24.008: Mobile radio interface Layer 3 specification; Core network protocols; Stage 3, PDP context activation not accepted by the network, PDF page 193: https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.20.00_60/ts_124008v032000p.pdf",
+    "Wireshark dissector packet-gsm_a_gm.c (SM cause values), gsm_a_sm_cause_vals table: https://raw.githubusercontent.com/wireshark/wireshark/master/epan/dissectors/packet-gsm_a_gm.c",
+    "3GPP TS 25.401: UTRAN overall description, UTRAN architecture clause, PDF page 12: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "US patent 9232430 B2 (congestion control within a radio access network), Background section: https://patents.google.com/patent/US9232430",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, User plane protocol description, PDF page 29: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, Section 1.5, PDF page 10: https://www.rfc-editor.org/rfc/rfc3314.txt"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T108-3g-icon-but-no-data-do/20261228T091520Z-db957b/cover.png"
+}

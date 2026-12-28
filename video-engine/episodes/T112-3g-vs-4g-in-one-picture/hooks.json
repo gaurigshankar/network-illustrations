@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T112",
+  "inputs_hash": "sha256:4eeeb3e359e8e26cc7399991fb7abf4e2c5597b415d3be026eb98d23b3c98e8f",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Release 99 3G has a separate radio controller. In LTE, who makes the handover decision?",
+      "framework": "real question",
+      "payoff_beat": "The last beat answers it: the eNodeB itself makes the handover decision.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Put Release 99 3G beside LTE. Which box is missing from the radio network?",
+      "framework": "spot the difference",
+      "payoff_beat": "The separate Radio Network Controller is missing; the LTE radio network consists of eNodeBs.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "In LTE, base stations link to each other. So where is the radio controller?",
+      "framework": "visible consequence",
+      "payoff_beat": "There is no separate one; handover decisions sit in the eNodeB.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: what changed between the Release 99 3G radio network and LTE?",
+      "framework": "interview prompt",
+      "payoff_beat": "The separate controller goes, and the eNodeB makes the handover decision.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Your data crosses the LTE core. Does it pass through the MME?",
+      "framework": "test yourself",
+      "payoff_beat": "No. User data is tunnelled between the S-GW and the P-GW.",
+      "supporting_claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one visible change, the separate radio controller, and asks where the handover decision sits in LTE. It names both releases, avoids the phrase flat all-IP, and does not claim that every controller function moved to the eNodeB. The core beat is limited to the user traffic path. The circuit and packet domain claims are left out to keep one idea."
+}

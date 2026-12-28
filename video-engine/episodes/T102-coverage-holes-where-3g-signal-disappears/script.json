@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "topic_id": "T102",
+  "inputs_hash": "sha256:c0480a2df7b773723f9ec91194126ec64e6c3ef5a43619f19b454fd999e28935",
+  "learning_outcome": "Recognise a possible 3G downlink coverage hole, name its usual causes, and know what to look at first when calls drop at one spot.",
+  "approx_duration_s": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your 3G call keeps dropping at the same corner. Is it a coverage hole?",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "3GPP's Release 10 text describes a downlink coverage hole: neither the serving cell nor any allowed neighbour gives enough signal quality for basic service. For 3G, use it as a guide.",
+      "claim_ids": [
+        "c01",
+        "c09",
+        "c10",
+        "c11"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "A building or hill can leave the phone in radio shadow.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "takeaway",
+      "narration": "Check the serving cell and neighbours there. Then look for new obstructions, poor antenna settings or planning gaps.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

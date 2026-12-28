@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "topic_id": "T105",
+  "inputs_hash": "sha256:2cc2ea6195c768687f7b619b777b83a3fdda045de9f9e7a028874c8adcc8de8d",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "3d",
+    "reason": "The question is about a phone's radio uplink and the powers that add up at the Node B receiver, which are physical things in one place."
+  },
+  "cover": {
+    "title_text": "Phone no louder: what limits uplink?",
+    "scene_module": "cells-3d",
+    "params": {
+      "title": "Uplink limit?",
+      "nodes": [
+        {
+          "id": "s",
+          "kind": "tower",
+          "at": [
+            0.4,
+            0.7
+          ],
+          "label": "Node B"
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1.4,
+            2.4
+          ],
+          "label": "Phone"
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "s"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Asked for more power",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0.4,
+              0.7
+            ],
+            "label": "Node B"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.4,
+              2.4
+            ],
+            "label": "Phone"
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Power control: send more",
+            "route": [
+              "s",
+              "p"
+            ],
+            "kind": "ask",
+            "repeat": true
+          },
+          {
+            "t": 2.2,
+            "text": "Phone gets no louder",
+            "route": [
+              "p",
+              "s"
+            ],
+            "kind": "packet",
+            "repeat": true
+          },
+          {
+            "t": 3.9,
+            "text": "What limits the uplink?"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.9,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "More requested, no louder. Why?",
+      "visual": "A night scene with one Node B and one phone joined by a radio link. The power request goes down to the phone, and the phone's uplink comes back unchanged.",
+      "animation": "Request pulses travel from Node B to phone from 0.3 s, uplink pulses from phone to Node B from 2.2 s, and a question mark appears on the phone at 3.9 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7.5,
+      "scene_module": "stack-3d",
+      "params": {
+        "title": "What the Node B receives",
+        "parts": [
+          "Noise",
+          "Uplink",
+          "Outside"
+        ],
+        "tones": [
+          "muted",
+          "violet",
+          "pink"
+        ],
+        "total": "Total power",
+        "stages": [
+          {
+            "t": 0.4,
+            "values": [
+              [
+                0.2,
+                0.35,
+                0.15
+              ]
+            ],
+            "text": "Measured as one total"
+          },
+          {
+            "t": 2.8,
+            "values": [
+              [
+                0.2,
+                0.35,
+                0.15
+              ]
+            ],
+            "text": "Its own receiver noise"
+          },
+          {
+            "t": 4.4,
+            "values": [
+              [
+                0.2,
+                0.35,
+                0.15
+              ]
+            ],
+            "text": "All uplink traffic in cell"
+          },
+          {
+            "t": 5.8,
+            "values": [
+              [
+                0.2,
+                0.35,
+                0.15
+              ]
+            ],
+            "text": "Plus outside interference"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "UMTS FDD, example proportions"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "One shared total at the Node B",
+      "visual": "Three solid blocks stacked inside one total bracket: receiver noise at the bottom, then uplink traffic, then outside interference.",
+      "animation": "The stack rises at 0.4 s, and the banner names each layer from the bottom up as it is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7.6,
+      "scene_module": "stack-3d",
+      "params": {
+        "title": "6 dB rise = 75% of pole",
+        "parts": [
+          "Noise",
+          "Rise"
+        ],
+        "tones": [
+          "muted",
+          "grey"
+        ],
+        "total": "Total power",
+        "line": {
+          "at": 0.8,
+          "label": "6 dB rise"
+        },
+        "stages": [
+          {
+            "t": 0.4,
+            "values": [
+              [
+                0.2,
+                0.1
+              ]
+            ],
+            "text": "Start from thermal noise"
+          },
+          {
+            "t": 2.6,
+            "values": [
+              [
+                0.2,
+                0.6
+              ]
+            ],
+            "text": "6 dB: 4 times thermal noise"
+          },
+          {
+            "t": 5,
+            "values": [
+              [
+                0.2,
+                0.6
+              ]
+            ],
+            "text": "75% of pole capacity"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Release 99 study"
+          }
+        ],
+        "duration": 7.6
+      },
+      "on_screen_text": "6 dB noise rise: 75% of pole capacity",
+      "visual": "The thermal noise block stays the same while the part above it grows until the total reaches the 6 dB line, four times the noise in true proportion.",
+      "animation": "The upper block grows at 2.6 s up to the dashed line, then the banner states the 75 percent equivalence at 5.0 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Release 99 FDD: ceiling",
+        "actors": [
+          "Node B",
+          "Phone"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Power up",
+            "sub": "power control asks"
+          },
+          {
+            "t": 2.8,
+            "from": 0,
+            "to": 1,
+            "label": "Power up",
+            "sub": "asks again"
+          },
+          {
+            "t": 4.8,
+            "from": 1,
+            "to": 0,
+            "label": "Uplink signal",
+            "sub": "limited to the maximum"
+          }
+        ],
+        "states": [
+          {
+            "t": 1.4,
+            "actor": 1,
+            "label": "Has a ceiling"
+          },
+          {
+            "t": 3.7,
+            "actor": 1,
+            "label": "Calc > max"
+          },
+          {
+            "t": 4.7,
+            "actor": 1,
+            "label": "Capped at max"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Requested power capped at maximum",
+      "visual": "Node B and phone lifelines: power-up requests go down to the phone. Only when the calculated power would exceed the ceiling does the phone cap its uplink at the maximum.",
+      "animation": "The first request arrives at 0.4 s, the ceiling tag appears at 1.4 s, a second request arrives at 2.8 s, the phone finds the calculated power above the maximum at 3.7 s, and the capped uplink travels back at 4.8 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 4.8,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Two things to check",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0.4,
+              0.7
+            ],
+            "label": "Node B"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.4,
+              2.4
+            ],
+            "label": "Phone"
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "Phone may be at its ceiling",
+            "route": [
+              "p",
+              "s"
+            ],
+            "kind": "packet",
+            "repeat": true
+          },
+          {
+            "t": 2,
+            "text": "Check noise rise at Node B"
+          },
+          {
+            "t": 3.3,
+            "text": "Check phone power left"
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.3,
+            "node": "p",
+            "kind": "ask"
+          },
+          {
+            "t": 2,
+            "node": "s",
+            "kind": "ask"
+          },
+          {
+            "t": 3.3,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.8
+      },
+      "on_screen_text": "Check noise rise and phone power left",
+      "visual": "The same Node B and phone, with check marks of inquiry placed where each thing is looked at: the phone's ceiling, noise rise at the Node B, then the phone's remaining power.",
+      "animation": "The phone is marked at 0.3 s, the Node B at 2.0 s for noise rise, and the phone again at 3.3 s for remaining power.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T105",
+  "content_hash": "sha256:d4cf92259b195fb15f1d95d28446cbea30d7dc9c272d8441b072f15f9b494794",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "In Release 99 FDD, phone power has a ceiling. When more is needed, it scales back. / Past the ceiling, the phone scales back",
+          "problem": "The narration suggests the phone scales back whenever more power is needed, including when it still has power available. It also risks implying that the phone reduces its actual output below its previous level. The specified scaling applies when the calculated total transmit power would exceed the maximum; the resulting power is set to that maximum.",
+          "correction": "In Release 99 FDD, phone power has a ceiling. If the calculated power would exceed it, the phone limits its output to that ceiling. On screen: “Requested power capped at maximum.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+          "locator": "3GPP TS 25.214 V3.12.0, clause 5.1.2.6, PDF page 20",
+          "source_quote": "the UE shall apply additional scaling to the total transmit power so that it is equal to the maximum allowed power.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.214 clause 5.1.2.6 quote and the c06 excerpt say scaling applies when the total would exceed the maximum allowed value, and sets it equal to that maximum. 'When more is needed, it scales back' missed that condition and could suggest a drop in output. Beat 4 now says that if required power would exceed the ceiling, output is capped, in shorter words than proposed to stay within 85 words. The storyboard step should change the b04 on-screen text to 'Requested power capped at maximum' and replace the 'Scales back' labels to match."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "phone power has a ceiling, and when more is needed the phone scales back",
+          "problem": "Both the YouTube and Instagram descriptions use this wording. Needing more power does not itself trigger scaling: the calculated total must exceed the allowed maximum. The wording also suggests a reduction in actual output rather than a cap on the calculated output.",
+          "correction": "Phone power has a ceiling. If the calculated transmit power would exceed it, the phone limits its output to that ceiling.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+          "locator": "3GPP TS 25.214 V3.12.0, clause 5.1.2.6, PDF page 20",
+          "source_quote": "the UE shall apply additional scaling to the total transmit power so that it is equal to the maximum allowed power.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The same verified quote applies. Both descriptions now say that output is capped at the ceiling if required power would exceed it. The payoff of the fourth hook and the related expert question were aligned with this wording."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c03",
+    "c05",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to combine the Release 99 received power definition (TS 25.215) with the Release 6 description of its contributors (TS 25.309) under 'In UMTS FDD'?",
+    "TR 25.942 uses 6 dB noise rise as a simulation criterion equal to 75 percent of pole capacity. Is 'In a Release 99 study' enough to stop viewers reading it as a planning rule?",
+    "Is 'if required power would exceed it, output is capped' a fair plain description of scaling the total transmit power to equal the maximum allowed power?",
+    "Is 'remaining phone power' a good plain phrase for UE power headroom in a Release 99 context?"
+  ]
+}

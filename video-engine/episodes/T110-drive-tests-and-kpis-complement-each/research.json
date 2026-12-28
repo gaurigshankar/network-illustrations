@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "topic_id": "T110",
+  "inputs_hash": "sha256:c918d736b24fec647a9d2ed5fad4f49d3a657725502fb78ca5c83528bf696945",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3GPP does standardise some UMTS KPIs. Its RAB abnormal release rate is the number of RAB release requests divided by the number of successful RAB establishments.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 32.410: Key Performance Indicators (KPI) for UMTS and GSM",
+        "publication": "ETSI TS 132 410, 2010-01",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+        "locator": "clause 8.1, PDF page 16",
+        "excerpt": "this kpi is obtained by the number of rab release requests divided by the number of successful rab establishments.",
+        "version": "9.0.0",
+        "release": "Rel-9",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:202a11a1757114bc5b7fd1d9a72e524f7c125e55d271fd8ba559e9d8edc54e43"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The 3GPP measurement standard does not cover vendor-specific measurement types. These follow the manufacturer's documentation.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 32.404: Performance Management (PM); Performance measurements; Definitions and template",
+        "publication": "ETSI TS 132 404, 2012-10",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132404/11.00.00_60/ts_132404v110000p.pdf",
+        "locator": "clause 1 (Scope), PDF page 7",
+        "excerpt": "vendor specific measurements types are not covered. instead, these could be applied according to manufacturer's documentation.",
+        "version": "11.0.0",
+        "release": "Rel-11",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:dc90b6931309d653b9ab9ca9ec0a2f39b5ed9bbbdddbb72706522118104a339e"
+      },
+      "cross_checks": [
+        {
+          "title": "A unified comparison of CDMA EVDO key performance parameters in multi-vendor environment (Anwar, Ahmed). Concerns CDMA2000 EVDO, not UMTS",
+          "publication": "International Journal of Distributed and Parallel Systems, vol. 3 no. 4, July 2012",
+          "type": "paper",
+          "url": "https://mail.airccse.org/journal/ijdps/papers/0712ijdps21.pdf",
+          "locator": "Abstract, PDF page 1",
+          "excerpt": "each telecom vendor continues to develop their equipment as well as network management software for supporting evdo services and defines evdo performance parameters separately.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Standard measurements aim at multi-vendor comparability only for those measurement types that can be standardised across all vendors' implementations.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 32.404: Performance Management (PM); Performance measurements; Definitions and template",
+        "publication": "ETSI TS 132 404, 2012-10",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132404/11.00.00_60/ts_132404v110000p.pdf",
+        "locator": "clause 1 (Scope), PDF page 7",
+        "excerpt": "the definition of the standard measurements is intended to result in comparability of measurement data produced in a multi-vendor network, for those measurement types that can be standardised across all vendors' implementations.",
+        "version": "11.0.0",
+        "release": "Rel-11",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:dc90b6931309d653b9ab9ca9ec0a2f39b5ed9bbbdddbb72706522118104a339e"
+      },
+      "cross_checks": [
+        {
+          "title": "ITU workshop presentation on mobile QoS evaluation (a slide posing the question, not an ITU Recommendation)",
+          "publication": "ITU-T Workshops and Seminars, 2018",
+          "type": "other",
+          "url": "https://www.itu.int/en/ITU-T/Workshops-and-Seminars/qos/201803/Documents/Tahitii_Final.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "what formula should a regulator use to benchmark mobile operators using an nms given that vendors has different counters names and formulas?",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Vendor-specific UMTS and combined GSM/UMTS measurement names begin with the prefix VS.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 32.404: Performance Management (PM); Performance measurements; Definitions and template",
+        "publication": "ETSI TS 132 404, 2012-10",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132404/11.00.00_60/ts_132404v110000p.pdf",
+        "locator": "measurement definition template (measurement type naming), PDF page 12",
+        "excerpt": "the vendor-specific umts and combined gsm/umts measurement names will all begin with the vs prefix.",
+        "version": "11.0.0",
+        "release": "Rel-11",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:dc90b6931309d653b9ab9ca9ec0a2f39b5ed9bbbdddbb72706522118104a339e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Drive testing is a testing method that uses vehicles equipped with network device-testing equipment.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU-T E.806: Measurement campaigns, monitoring systems and sampling methodologies to monitor the quality of service in mobile networks",
+        "publication": "ITU-T Recommendation, 06/2019",
+        "type": "standard",
+        "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-E.806-201906-I!!PDF-E&type=items",
+        "locator": "clause 3.2.2, PDF page 8",
+        "excerpt": "drive testing: a testing method using vehicles equipped with network device-testing equipment.",
+        "version": "E.806 (06/2019)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3f6c9bb0f7d85f719dee8071358f2606be0fcd61eb431daa856c3985c55580c0"
+      },
+      "cross_checks": [
+        {
+          "title": "Nokia white paper on Enhanced Field Performance Validation (vendor marketing for a drive-test alternative)",
+          "publication": "Nokia",
+          "type": "vendor",
+          "url": "https://www.nokia.com/asset/f/212876",
+          "locator": "PDF page 3",
+          "excerpt": "produce a data set that is strictly limited by the drive route and the time it is driven.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "ITU workshop presentation on mobile QoS evaluation (not an ITU Recommendation)",
+          "publication": "ITU-T Workshops and Seminars, 2018",
+          "type": "other",
+          "url": "https://www.itu.int/en/ITU-T/Workshops-and-Seminars/qos/201803/Documents/Tahitii_Final.pdf",
+          "locator": "PDF page 8",
+          "excerpt": "different and complementary approaches to mobile qos – stationary/walk/ drive test – omc-r counter measurement using network management system (nms)",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "From Release 10, Minimization of Drive Tests (MDT) measurements taken by user equipment are to be linked to available location information, or to data from which location can be derived.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 37.320: Radio measurement collection for Minimization of Drive Tests (MDT); Overall description; Stage 2",
+        "publication": "ETSI TS 137 320, 2012-01",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+        "locator": "clause 4.1, item 5, PDF page 8",
+        "excerpt": "the measurements shall be linked to available location information and/or other information or measurements that can be used to derive location information.",
+        "version": "10.4.0",
+        "release": "Rel-10",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64944ea52b9fc074bcf2b4899df91fa35dbc7c09d35b03197e76dca213775489"
+      },
+      "cross_checks": [
+        {
+          "title": "Nokia white paper on Enhanced Field Performance Validation",
+          "publication": "Nokia",
+          "type": "vendor",
+          "url": "https://www.nokia.com/asset/f/212876",
+          "locator": "PDF page 5",
+          "excerpt": "efpv uses gps-based layer 3 mdt data for 3g, 4g and 5g technologies.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"Every KPI is vendor or operator specific\" is too strong. 3GPP TS 32.410 defines standard UMTS and GSM KPIs. The safer line is: the same KPI name may not mean the same formula or counters, so check the definition.",
+    "\"3GPP standards make every vendor's numbers comparable\" is wrong. TS 32.404 aims at comparability only for measurement types that can be standardised across all vendors, and excludes vendor-specific ones.",
+    "MDT is not an early 3G tool; it is Rel-10. Do not say it has replaced drive testing altogether.",
+    "A KPI from counters and a similarly named drive-test figure should not be assumed to be calculated the same way. This is an editorial caution; no Tier 1 quote was found for it."
+  ],
+  "surprising_facts": [
+    "The standard itself marks vendor-specific measurements in their names: UMTS ones begin with VS (c04).",
+    "A regulator-facing ITU workshop slide raises the problem of benchmarking operators when vendors use different counter names and formulas (c03 cross-check)."
+  ],
+  "visual_opportunities": [
+    "Two dashboards both labelled 'Drop rate', opening to show different formula parts underneath. Label the example as illustrative and do not attribute formulas to real vendors.",
+    "A standard 3GPP counter shelf, with a separate shelf of counters tagged 'VS.' for vendor-specific ones.",
+    "The RAB abnormal release rate drawn as a fraction: release requests over successful RAB establishments (standard example, TS 32.410).",
+    "A car following one route and leaving a trail of test points, beside a network-wide counter panel. Present them as complementary views.",
+    "Phones dropping location-tagged points on a map, badged 'MDT, Rel-10+'."
+  ]
+}

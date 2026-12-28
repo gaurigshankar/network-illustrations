@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "topic_id": "T102",
+  "inputs_hash": "sha256:3d66ff8373948974c654a155edaa64c3059c5895e896d7ee54dd5c91853fe3ad",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "3d",
+    "reason": "The script is about a physical place where a phone gets too little signal from the cells around it."
+  },
+  "cover": {
+    "title_text": "Calls drop at the same corner?",
+    "scene_module": "cells-3d",
+    "params": {
+      "title": "Same corner, call drops",
+      "nodes": [
+        {
+          "id": "s",
+          "kind": "tower",
+          "at": [
+            0,
+            0
+          ],
+          "label": "Serving cell"
+        },
+        {
+          "id": "n",
+          "kind": "tower",
+          "at": [
+            2,
+            0
+          ],
+          "label": "Neighbour"
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1,
+            3
+          ],
+          "label": "Your phone",
+          "off": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "s",
+          "dashed": true,
+          "bad": true
+        },
+        {
+          "from": "p",
+          "to": "n",
+          "dashed": true,
+          "bad": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "text": "Coverage hole?"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Same corner, call drops",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0,
+              0
+            ],
+            "label": "Serving cell"
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "at": [
+              2,
+              0
+            ],
+            "label": "Neighbour"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0.2,
+              2.5
+            ],
+            "label": "Your phone",
+            "move": {
+              "t": 0.6,
+              "to": [
+                1,
+                3
+              ],
+              "seconds": 2.2
+            },
+            "off": 3
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p",
+            "until": 3
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "On a call, near the corner",
+            "route": [
+              "s",
+              "p"
+            ],
+            "kind": "packet",
+            "repeat": true
+          },
+          {
+            "t": 3,
+            "text": "At the corner: call drops"
+          },
+          {
+            "t": 4.2,
+            "text": "Coverage hole?"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.1,
+            "node": "p",
+            "kind": "bad"
+          },
+          {
+            "t": 4.2,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Same corner, same drop",
+      "visual": "Night city with two towers. The phone, served by the first tower, moves to the corner, its link vanishes, its bars go dark and a question mark appears.",
+      "animation": "Downlink pulses follow the phone until 3.0 s, then the link drops; a bad mark turns into a question mark at 4.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 12,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Downlink coverage hole",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0,
+              0
+            ],
+            "label": "Serving cell"
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "at": [
+              2,
+              0
+            ],
+            "label": "Neighbour"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "label": "Your phone",
+            "off": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p",
+            "dashed": true,
+            "t": 3.6
+          },
+          {
+            "from": "n",
+            "to": "p",
+            "dashed": true,
+            "t": 5.2
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "3GPP Release 10 description"
+          },
+          {
+            "t": 3.6,
+            "text": "Serving: quality too low"
+          },
+          {
+            "t": 5.2,
+            "text": "Neighbours: quality too low"
+          },
+          {
+            "t": 7.4,
+            "text": "Too low for basic service"
+          },
+          {
+            "t": 10,
+            "text": "For 3G: use it as a guide"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Not to scale"
+          }
+        ],
+        "duration": 12
+      },
+      "on_screen_text": "Serving and neighbours: quality too low",
+      "visual": "Release 10 downlink coverage hole: the serving cell and the neighbour reach the phone only by dashed links, its signal bars are dark, and the banner ends by offering this as a guide for 3G.",
+      "animation": "The banner names the 3GPP Release 10 description at 0.3 s; the dashed serving link appears at 3.6 s and the neighbour link at 5.2 s; the basic service line follows at 7.4 s and the 3G guide line at 10 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c09",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Into radio shadow",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0,
+              0
+            ],
+            "label": "Serving cell"
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "at": [
+              2,
+              0
+            ],
+            "label": "Neighbour"
+          },
+          {
+            "id": "b",
+            "kind": "building",
+            "at": [
+              0.6,
+              1.8
+            ],
+            "label": "Building",
+            "t": 1.2
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "label": "Your phone",
+            "off": 1.2
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p",
+            "until": 1.2
+          },
+          {
+            "from": "s",
+            "to": "p",
+            "stop": "b",
+            "bad": true,
+            "t": 1.2
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "A clear direct path"
+          },
+          {
+            "t": 1.2,
+            "text": "The path is obstructed"
+          },
+          {
+            "t": 3.2,
+            "text": "The phone is in shadow"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Example: indirect paths not drawn"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "The phone is in shadow",
+      "visual": "A building appears on the straight line from the serving cell to the phone; the signal stops at it and a red patch behind it marks the shadow.",
+      "animation": "Drawn by the scene from its times.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 8.1,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "What to check there",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0,
+              0
+            ],
+            "label": "Serving cell"
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "at": [
+              2,
+              0
+            ],
+            "label": "Neighbour"
+          },
+          {
+            "id": "b",
+            "kind": "building",
+            "at": [
+              0.6,
+              1.8
+            ],
+            "label": "Building"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              3
+            ],
+            "label": "Your phone",
+            "off": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p",
+            "stop": "b",
+            "bad": true
+          },
+          {
+            "from": "n",
+            "to": "p",
+            "dashed": true,
+            "t": 1.6
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "Check serving cell there"
+          },
+          {
+            "t": 1.6,
+            "text": "Check its neighbours there"
+          },
+          {
+            "t": 3.4,
+            "text": "Any new obstructions?"
+          },
+          {
+            "t": 5,
+            "text": "Poor antenna settings?"
+          },
+          {
+            "t": 6.4,
+            "text": "A planning gap?"
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.3,
+            "node": "s",
+            "kind": "ask"
+          },
+          {
+            "t": 1.7,
+            "node": "n",
+            "kind": "ask"
+          },
+          {
+            "t": 3.5,
+            "node": "b",
+            "kind": "ask"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Example, not to scale"
+          }
+        ],
+        "duration": 8.1
+      },
+      "on_screen_text": "Serving cell, neighbours, obstructions",
+      "visual": "Question marks appear on the serving cell, the neighbour and the building in the order spoken.",
+      "animation": "Drawn by the scene from its times.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

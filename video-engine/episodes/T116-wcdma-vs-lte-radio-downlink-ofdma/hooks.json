@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T116",
+  "inputs_hash": "sha256:d16f12c8eea9a9ea34b5e51c3584cdf95d08997f961cf2c6186e03cd79d21584",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "LTE sends one way down to your phone and another way back up. What is different?",
+      "framework": "Visible contrast plus question",
+      "payoff_beat": "The uplink is single-carrier, with low peak-to-average power.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Why does the LTE uplink not use the same scheme as the downlink?",
+      "framework": "Interview question",
+      "payoff_beat": "The uplink is based on a low peak-to-average single-carrier signal.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "WCDMA uses codes. What does LTE hand out to phones instead?",
+      "framework": "Generation contrast",
+      "payoff_beat": "LTE can allocate resource blocks at each transmission time interval.",
+      "supporting_claim_ids": [
+        "c02",
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Asked to compare WCDMA and LTE radio? Start with how each one shares the air.",
+      "framework": "Interview preparation",
+      "payoff_beat": "Codes in WCDMA FDD, resource blocks in LTE.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "One LTE link, two transmission schemes. Which one is single-carrier?",
+      "framework": "Quick quiz",
+      "payoff_beat": "The uplink is single-carrier FDMA.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The hook asks what differs between the two LTE directions, and the last beat answers it. WCDMA gives the starting contrast. The low peak-to-average property is stated as a property of the uplink signal, without claims about battery life or amplifiers, because the excerpts do not cover those. The WCDMA code statement is limited to Release 99 FDD and says codes 'help define' physical channels, since other attributes are part of the definition too. The 15 kHz spacing is worded as the normal case, not as the only one."
+}

@@ -1,0 +1,579 @@
+{
+  "schema_version": 1,
+  "topic_id": "T109",
+  "inputs_hash": "sha256:e64ac306511002702298552332026f36bf1ffb8e437d9121e236e975d801c370",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about separate connections, states and a reject message between nodes, not about places, distance or radio paths."
+  },
+  "cover": {
+    "title_text": "No data: radio or packet core?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "No data: where?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            0,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            0,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "RNC",
+          "at": [
+            1,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "label": "SGSN",
+          "at": [
+            2,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "g",
+          "kind": "ggsn",
+          "label": "GGSN",
+          "at": [
+            2,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "b"
+        },
+        {
+          "from": "b",
+          "to": "r"
+        },
+        {
+          "from": "r",
+          "to": "s"
+        },
+        {
+          "from": "s",
+          "to": "g"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "bad"
+        },
+        {
+          "t": 0,
+          "node": "b",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "s",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "No data: where?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.4,
+            "node": "p",
+            "kind": "bad"
+          },
+          {
+            "t": 2.2,
+            "node": "b",
+            "kind": "ask"
+          },
+          {
+            "t": 3.3,
+            "node": "s",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "Radio, or packet core?",
+      "visual": "A 3G map from phone to GGSN. The phone is marked as failing, then question marks land on the radio side and on the SGSN.",
+      "animation": "Phone marked bad at 0.4 s, question mark on Node B at 2.2 s and on SGSN at 3.3 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 8.1,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Release 99: two parts",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B"
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC"
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "s",
+            "label": "PS signalling",
+            "text": "Phone to SGSN"
+          },
+          {
+            "t": 3.6,
+            "from": "p",
+            "to": "r",
+            "label": "RRC connection",
+            "text": "Up? If idle, does it set up?"
+          },
+          {
+            "t": 4.9,
+            "from": "r",
+            "to": "s",
+            "label": "Iu connection (PS)",
+            "text": "Up? If idle, does it set up?"
+          },
+          {
+            "t": 6,
+            "from": "p",
+            "to": "s",
+            "label": "RRC/Iu already up",
+            "text": "No signalling re-setup there"
+          }
+        ],
+        "duration": 8.1
+      },
+      "on_screen_text": "RRC and Iu up? Check the data bearer too",
+      "visual": "The packet signalling span from phone to SGSN splits into an RRC bar up to the RNC and a PS Iu bar from the RNC to the SGSN. Each asks whether it is up and, if it was idle, whether its setup succeeds. A final bar says that an RRC or Iu part already up needs no signalling re-setup. The on-screen line adds that the data bearer still needs checking.",
+      "animation": "Full span first, then the RRC bar, then the Iu bar in spoken order, then the bar noting no signalling re-setup for a part already up.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.4,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Attach, then context",
+        "note": "Needed first, not proof of data",
+        "labels": [
+          "Attach",
+          "PDP ctx",
+          "Data"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.4,
+                "color": "amber",
+                "blink": true
+              },
+              {
+                "t": 1.6,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 2,
+                "color": "amber",
+                "blink": true
+              },
+              {
+                "t": 3.2,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 3.6,
+                "color": "amber",
+                "blink": true
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.4,
+            "text": "Has the phone attached?"
+          },
+          {
+            "t": 2,
+            "text": "Is a PDP context active?"
+          },
+          {
+            "t": 3.6,
+            "text": "Data needs both"
+          },
+          {
+            "t": 4.4,
+            "text": "Then still test the data"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Attach and PDP context: needed, not enough",
+      "visual": "Three lamps: Attach, PDP context and Data. The first two pass, while Data stays amber because it still has to be tested.",
+      "animation": "Attach lamp goes amber then green, the context lamp follows, then the Data lamp blinks amber and never turns green.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.2,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Read the cause code",
+        "actors": [
+          "Phone",
+          "SGSN"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Activate PDP",
+            "sub": "context request"
+          },
+          {
+            "t": 1.4,
+            "from": 1,
+            "to": 0,
+            "label": "Activation reject",
+            "sub": "#27: missing/unknown APN"
+          }
+        ],
+        "states": [
+          {
+            "t": 2.4,
+            "actor": 0,
+            "label": "Read cause"
+          }
+        ],
+        "duration": 5.2
+      },
+      "on_screen_text": "Rejected? Read the cause code",
+      "visual": "The phone asks to activate a PDP context and the SGSN returns a reject carrying cause 27 as an example.",
+      "animation": "Request travels to the SGSN, the reject travels back, then the phone is tagged to read the cause.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7.7,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Context kept, RRC released",
+        "note": "R99: background/interactive PDP",
+        "labels": [
+          "Context",
+          "Iu",
+          "RRC"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.4,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1.6,
+                "color": "amber",
+                "blink": true
+              },
+              {
+                "t": 5.8,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1.6,
+                "color": "amber",
+                "blink": true
+              },
+              {
+                "t": 5.8,
+                "color": "off"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.4,
+            "text": "PDP context exists"
+          },
+          {
+            "t": 1.6,
+            "text": "Is the radio up? Not proven"
+          },
+          {
+            "t": 3.8,
+            "text": "SGSN can keep the context"
+          },
+          {
+            "t": 5.8,
+            "text": "Iu released, context stays"
+          }
+        ],
+        "duration": 7.7
+      },
+      "on_screen_text": "A PDP context doesn't prove radio is up",
+      "visual": "The context lamp stays green while the Iu and RRC lamps go from unknown to unlit on release. Unlit means released, not a fault, so nothing turns red.",
+      "animation": "Context lights first, Iu and RRC blink as unknown, then switch off at the release while context stays lit.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.2,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Check each separately",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B"
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC"
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN"
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.3,
+            "from": "p",
+            "to": "r",
+            "label": "1. Radio (RRC)",
+            "text": "Check the radio"
+          },
+          {
+            "t": 0.9,
+            "from": "r",
+            "to": "s",
+            "label": "2. Iu",
+            "text": "Check Iu"
+          },
+          {
+            "t": 1.5,
+            "from": "p",
+            "to": "s",
+            "label": "3. GPRS attach",
+            "text": "Mobility: phone and SGSN"
+          },
+          {
+            "t": 2.2,
+            "from": "p",
+            "to": "g",
+            "label": "4. Session: PDP ctx",
+            "text": "In phone, SGSN and GGSN"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Check radio, Iu, attach and PDP session",
+      "visual": "The path runs to the GGSN with four check bars: radio, Iu, GPRS attach (mobility) from phone to SGSN, and the session's PDP context held by phone, SGSN and GGSN.",
+      "animation": "Bars appear as spoken: radio, then Iu, then GPRS attach and the PDP context session as two separate checks.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

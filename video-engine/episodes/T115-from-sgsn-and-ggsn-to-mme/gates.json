@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "topic_id": "T115",
+  "slug": "from-sgsn-and-ggsn-to-mme",
+  "gates": {
+    "script": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

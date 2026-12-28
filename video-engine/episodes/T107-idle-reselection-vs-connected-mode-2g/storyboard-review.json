@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "topic_id": "T107",
+  "inputs_hash": "sha256:1616276b2adfbba845753265080e62c6b2b006bda024afcca53d0ed0596b7dce",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The phone performs idle-mode reselection, but it uses network-controlled parameters broadcast by the serving cell. The description incorrectly excludes network involvement altogether.",
+          "fix": "The phone evaluates and performs reselection using parameters broadcast by the network; no individual handover command is shown.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The visual makes the ranking and timer sufficient conditions. The specification also requires more than one second on the current serving cell, and the candidate must meet the applicable selection and access requirements.",
+          "fix": "Show the ranking timer as a necessary condition, followed by “Reselect if the other conditions are met.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The panel implies the reporting event triggers as soon as both threshold conditions are true. For a configured event 3A, the conditions must also hold for the configured time to trigger.",
+          "fix": "Show “Both conditions hold for time to trigger: report event 3A,” and identify event 3A as network-configured.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "As the answer to how a phone moves from 3G to 2G, this implies that CELL_DCH determines the procedure and that every such network-ordered move is a handover. Release 99 also specifies a CELL CHANGE ORDER FROM UTRAN procedure that can be received in CELL_DCH for an eligible packet-domain connection.",
+          "fix": "“For a CELL_DCH handover to 2G, the network gives the order.” Clarify that other connected-mode transfer procedures exist.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: keep the narration, descriptions and all beats except the last. In b06 a tick must sit only on whoever decides: tick on the phone during the idle half, and in the CELL_DCH half a tick on the RNC only. Marks cannot be removed, so use no tick in the idle half (the banner names the phone) and put a single tick on the RNC when the CELL_DCH handover is spoken.",
+          "fix": "This is a picture fix for b06, to be made in the storyboard step; the story stays unchanged. The note asks first for a tick on the phone in the idle half, then rules it out because marks cannot be removed and that tick would still show in the CELL_DCH half. Follow its final instruction: no tick in the idle half, where the banner 'Idle: phone reselects' names the phone, and a single tick on the RNC when the CELL_DCH handover is spoken. This fits c01 (the idle phone selects the better cell) and c05 (UTRAN orders the handover in CELL_DCH). Update the b06 visual and animation text to match, and leave b01 to b05 as they are.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This states the reselection ranking condition as a condition for every idle-mode move to 2G. Other idle-mode cell-selection procedures exist, including selection after a PLMN change, and do not necessarily compare the new cell's rank with the former serving cell for Treselection.",
+          "fix": "For idle cell reselection from 3G to 2G, the 2G cell must be considered better ranked for Treselection, along with the other reselection conditions.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The detail line 'Also >1 s camped, access rules' is much smaller than the other card subtitles and is hard to read on a phone.",
+          "fix": "Set it at the same size as the other subtitles, on two lines or shortened, for example '>1 s camped, access rules'.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The title 'Event 3A, Release 99' sits much higher than the titles in the other beats, at about y=230 on a 1080x1920 frame. That is above the y=300 safe line, where platform controls can cover it, and it makes the title jump between beats.",
+          "fix": "Move the title and subtitle down so the title is at y of 300 or more, in line with the other beats.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "At 9.95s a green tick lands on the phone and the banner reads 'Phone searches and selects', while the narration only says the phone searches. It looks as if 2G is chosen as soon as its signal arrives, before b03 gives the ranking and time conditions.",
+          "fix": "End b02 on a search mark (for example a magnifier) with the banner 'Phone searches by itself'. Keep the tick for after the conditions are met.",
+          "status": "open"
+        },
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The idle-reselection half shows the same yellow envelope travelling from the 2G cell to the phone as the handover command uses from the 3G side. A viewer may read it as the 2G cell sending the phone an order while the banner says the phone reselects.",
+          "fix": "Show the 2G signal as radio waves or a pulse, with a search mark on the phone. Keep the envelope for the network's command only.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

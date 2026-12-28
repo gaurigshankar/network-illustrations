@@ -26,6 +26,7 @@ The content decides, once per video. The studio's storyboard step chooses, write
 | `cells-3d` | towers, phones, RNC, links, coverage circles, moving phones, one Node B with two cells | `core-map` |
 | `stack-3d` | powers that add up; same parameters as the 2D scene | `power-stack` |
 | `timeline-3d` | which links are up when; one frame cut into slots | `state-timeline`, `led-panel` |
+| `wall-3d` | a signal entering a building: outside wall, indoor depth, two wall materials compared | none |
 | `city-3d` | echoes only: one signal, three paths | `echo-paths` |
 | `rake-3d` | the RAKE receiver only | `echo-paths` |
 

@@ -284,9 +284,9 @@
           "title": "The 3G interfaces: Uu, Iub, Iur, Iu-CS and Iu-PS",
           "idea": "Phone to Node B (Uu), Node B to RNC (Iub), RNC to RNC (Iur), RNC to the CS core (Iu-CS) and to the SGSN (Iu-PS). Never show Iu as one link.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T099",
+          "episode_folder": "T099-3g-interfaces-uu-iub-iur-iu",
           "reviewed": "codex-2026-12-22",
           "note": "Largely covered by T052 (Uu, Iub, Iu-CS, Iu-PS) and T055 (Iur); consider dropping or merging."
         },
@@ -914,36 +914,36 @@
           "title": "3G, step one: what 'no service' means",
           "idea": "Out of coverage, SIM, network selection or a registration problem.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T100",
+          "episode_folder": "T100-3g-step-one-what-no-service"
         },
         {
           "id": "3G-05-02",
           "title": "No service vs weak signal: what each points to",
           "idea": "Different symptoms, different first checks.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T101",
+          "episode_folder": "T101-no-service-vs-weak-signal-what"
         },
         {
           "id": "3G-05-06",
           "title": "Coverage holes: where 3G signal disappears",
           "idea": "Buildings, terrain, tunnels and a first-look checklist.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T102",
+          "episode_folder": "T102-coverage-holes-where-3g-signal-disappears"
         },
         {
           "id": "3G-05-07",
           "title": "Why indoor 3G is weak: building loss",
           "idea": "Walls reduce signal; mention frequency effect only if sourced.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T103",
+          "episode_folder": "T103-indoor-3g-is-weak-building-loss"
         },
         {
           "id": "3G-05-08",
@@ -969,9 +969,9 @@
           "title": "Downlink interference versus uplink noise rise",
           "idea": "Different symptoms and different measurements.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T104",
+          "episode_folder": "T104-downlink-interference-versus-uplink-noise-rise",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -1020,9 +1020,9 @@
           "title": "Uplink limits: noise rise and UE power",
           "idea": "Uplink capacity is interference and power limited.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T105",
+          "episode_folder": "T105-uplink-limits-noise-rise-and-ue",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -1030,9 +1030,9 @@
           "title": "Downlink limits: Node B power and the code tree",
           "idea": "Downlink resources are transmit power and channelisation codes; HSDPA shares resources differently.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T106",
+          "episode_folder": "T106-downlink-limits-node-b-power-and",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -1041,9 +1041,9 @@
           "title": "Idle reselection vs connected-mode 2G/3G handover",
           "idea": "Different procedures with different triggers.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T107",
+          "episode_folder": "T107-idle-reselection-vs-connected-mode-2g",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -1051,9 +1051,9 @@
           "title": "3G icon but no data: do not guess the cause",
           "idea": "APN, PDP context, backhaul or core; list checks, claim none.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T108",
+          "episode_folder": "T108-3g-icon-but-no-data-do",
           "links": "compare T030 and T051"
         },
         {
@@ -1061,9 +1061,9 @@
           "title": "A radio problem or a packet-core problem? First isolation steps",
           "idea": "Separate radio from core before blaming either.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T109",
+          "episode_folder": "T109-a-radio-problem-or-a-packet",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true,
           "links": "compare T051 and T030"
@@ -1073,9 +1073,9 @@
           "title": "How drive tests and KPIs complement each other",
           "idea": "KPI definitions are local to operator and vendor.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T110",
+          "episode_folder": "T110-drive-tests-and-kpis-complement-each",
           "reviewed": "codex-2026-12-22"
         }
       ],
@@ -1110,18 +1110,18 @@
           "title": "Why 4G came: the problems 3G left",
           "idea": "Data demand, complexity and latency; every claim sourced.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T111",
+          "episode_folder": "T111-4g-came-the-problems-3g-left"
         },
         {
           "id": "3G-06-09",
           "title": "HSPA+: the bridge from WCDMA to LTE",
           "idea": "Release 7 features, carefully scoped; the only HSPA+ Short.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T117",
+          "episode_folder": "T117-hspa-the-bridge-from-wcdma-to",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -1129,9 +1129,9 @@
           "title": "3G vs 4G in one picture: where the architecture changed",
           "idea": "LTE has a flatter RAN, an MME for control, S-GW and P-GW for user plane; do not say flat all-IP casually.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T112",
+          "episode_folder": "T112-3g-vs-4g-in-one-picture",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -1139,9 +1139,9 @@
           "title": "What LTE changed in the radio network: the RNC's roles move",
           "idea": "The eNodeB owns RRC and much radio control; the MME holds mobility, session and security control.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T113",
+          "episode_folder": "T113-what-lte-changed-in-the-radio",
           "links": "compare T031",
           "reviewed": "codex-2026-12-22"
         },
@@ -1150,9 +1150,9 @@
           "title": "LTE control plane versus user plane: eNodeB, MME, S-GW, P-GW",
           "idea": "Who handles signalling and who carries packets.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T114",
+          "episode_folder": "T114-lte-control-plane-versus-user-plane",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -1161,9 +1161,9 @@
           "title": "From SGSN and GGSN to MME, S-GW and P-GW: not a two-for-two swap",
           "idea": "MME takes major control functions, S-GW anchors user plane, P-GW is closest to the GGSN; SGSN/GGSN can remain for 2G/3G.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T115",
+          "episode_folder": "T115-from-sgsn-and-ggsn-to-mme",
           "links": "compare T026",
           "reviewed": "codex-2026-12-22"
         },
@@ -1172,9 +1172,9 @@
           "title": "WCDMA vs LTE radio: downlink OFDMA, uplink SC-FDMA",
           "idea": "Different ways to share the air in each direction.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T116",
+          "episode_folder": "T116-wcdma-vs-lte-radio-downlink-ofdma",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -1192,9 +1192,9 @@
           "title": "CSFB, VoLTE and SRVCC: three different voice stories",
           "idea": "Keep three mechanisms separate.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T118",
+          "episode_folder": "T118-csfb-volte-and-srvcc-three-different",
           "reviewed": "codex-2026-12-22"
         },
         {

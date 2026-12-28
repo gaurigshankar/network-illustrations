@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T101",
+  "inputs_hash": "sha256:0116e96b50c416161a93ebbb40b06dc8280a426f314de25dbe55806ed3841691",
+  "titles": [
+    "No Service vs Weak Signal: What to Check First",
+    "No Service on Your Phone: SIM, Registration or Radio?",
+    "No Service vs Weak Signal in 3G: RSCP and Ec/No"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 FDD, weak signal is not the only reason a phone can fail to get normal service: a missing SIM, or a \"PLMN not allowed\" registration reject on that network, can also block it. The phone may also find no suitable cell, because a cell must pass both a level test and a quality test. If normal service fails, check SIM and registration too; for weak signal, check level and quality.\n\nThis is simplified: it covers some causes, not every one, and the first checks are practical advice rather than a procedure from the specifications.\n\nSources: 3GPP TS 23.122, TS 25.304 and TS 25.215 (Release 99).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 FDD, weak signal is not the only reason a phone can't get normal service. A missing SIM, or a \"PLMN not allowed\" reject on that network, can also block it. Check SIM and registration too, and for weak signal check level and quality."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#UMTS",
+    "#RFengineering",
+    "#networkengineer",
+    "#troubleshooting",
+    "#telecominterview"
+  ],
+  "pinned_comment": "Quick recap: if a phone can't get normal service, check the SIM and registration as well as radio. A \"PLMN not allowed\" reject applies to that network. For weak signal in Release 99 FDD, check CPICH RSCP (the measurement behind the level test) and CPICH Ec/No (the measurement behind the quality test, which compares the pilot with carrier RSSI, including noise). A cell must pass both tests in cell selection, and those tests also apply the cell's minimums. Sources are in the description.",
+  "engagement_question": "When a user can't get normal service, what do you check first: SIM, registration or radio?",
+  "references": [
+    "3GPP TS 23.122: NAS functions related to Mobile Station (MS) in idle mode, clause 3.5, PDF page 11: https://www.etsi.org/deliver/etsi_ts/123100_123199/123122/03.09.00_60/ts_123122v030900p.pdf",
+    "Training material: UMTS cell selection and reselection, slide 14: https://www.slideshare.net/slideshow/training-material-umts-cell-selection-and-reselection/48792590",
+    "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode, clause 5.2.3.1.2, PDF page 18: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "Training material: UMTS cell selection and reselection, slide 17: https://www.slideshare.net/slideshow/training-material-umts-cell-selection-and-reselection/48792590",
+    "Training material: UMTS cell selection and reselection, slide 18: https://www.slideshare.net/slideshow/training-material-umts-cell-selection-and-reselection/48792590",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "A new methodology for RF failure detection in UMTS networks, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.5, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.3, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T101-no-service-vs-weak-signal-what/20261228T082536Z-afb4d1/cover.png"
+}
