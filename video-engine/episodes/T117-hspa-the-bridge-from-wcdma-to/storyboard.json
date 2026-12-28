@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "topic_id": "T117",
+  "inputs_hash": "sha256:22769b061013198b6fe74b7f87bc5d8e60caf989466f0fa9e78c0b8d48dcf706",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about phone capabilities, a choice between two features and a compatibility goal, not about places, distance or radio paths."
+  },
+  "cover": {
+    "title_text": "Upgrade 3G, keep older phones?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "One carrier, two eras",
+      "nodes": [
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "o",
+          "kind": "phone",
+          "label": "Older phone",
+          "at": [
+            0,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "n",
+          "kind": "phone",
+          "label": "Newer phone",
+          "at": [
+            2,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "b",
+          "to": "o"
+        },
+        {
+          "from": "b",
+          "to": "n"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "o",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Upgrading towards LTE",
+        "nodes": [
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "o",
+            "kind": "phone",
+            "label": "Older phone",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "n",
+            "kind": "phone",
+            "label": "Newer phone",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0.5
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "o"
+          },
+          {
+            "from": "b",
+            "to": "n"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "b",
+              "n"
+            ],
+            "text": "Upgrade the 3G network",
+            "kind": "packet"
+          },
+          {
+            "t": 3.4,
+            "route": [
+              "b",
+              "o"
+            ],
+            "text": "Keep older phones on it?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4,
+            "node": "o",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Upgrade 3G without pushing older phones off?",
+      "visual": "One Node B serving an older phone and a newer phone; a question mark lands on the older one.",
+      "animation": "Downlink packet to the newer phone, then to the older phone, followed by the question mark.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.5,
+      "scene_module": "hop-path",
+      "params": {
+        "title": "The aim: a smooth path",
+        "nodes": [
+          {
+            "id": "h",
+            "label": "HSPA"
+          },
+          {
+            "id": "p",
+            "label": "HSPA+"
+          },
+          {
+            "id": "l",
+            "label": "LTE"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          1.8,
+          4
+        ],
+        "showHop": false,
+        "duration": 5.5
+      },
+      "on_screen_text": "HSPA+ aim: smooth migration towards LTE",
+      "visual": "Three stages in a path: HSPA, HSPA+, LTE.",
+      "animation": "A marker moves from HSPA to HSPA+ as it is named, then on towards LTE.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 7 FDD downlink",
+        "nodes": [
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "q",
+            "kind": "phone",
+            "label": "64QAM phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "m",
+            "kind": "phone",
+            "label": "MIMO phone",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0.5
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "q"
+          },
+          {
+            "from": "b",
+            "to": "m"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "b",
+              "q"
+            ],
+            "text": "Some connected phones: 64QAM",
+            "kind": "packet"
+          },
+          {
+            "t": 4.8,
+            "route": [
+              "b",
+              "m"
+            ],
+            "text": "Some: dual-stream MIMO",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "Some phones: 64QAM. Some: dual-stream MIMO.",
+      "visual": "The same Node B with a 64QAM-capable phone and a MIMO-capable phone.",
+      "animation": "Downlink packets travel to each phone as its feature is named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.8,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Category 18 phone",
+        "note": "Release 7",
+        "labels": [
+          "64QAM",
+          "MIMO",
+          "Both"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 2.6,
+                "color": "green"
+              },
+              {
+                "t": 3.8,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 3.8,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 5,
+                "color": "red"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Check the category"
+          },
+          {
+            "t": 2.6,
+            "text": "Either 64QAM..."
+          },
+          {
+            "t": 3.8,
+            "text": "...or MIMO"
+          },
+          {
+            "t": 5,
+            "text": "Not both at once"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "Category 18: either feature, not both at once",
+      "visual": "Status lamps for 64QAM, MIMO and Both on a category 18 phone.",
+      "animation": "64QAM lights alone, then MIMO lights alone, then the Both lamp turns red.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8.1,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Goal: one shared carrier",
+        "nodes": [
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "o",
+            "kind": "phone",
+            "label": "Older phone",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "q",
+            "kind": "phone",
+            "label": "64QAM phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "phone",
+            "label": "MIMO phone",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "o"
+          },
+          {
+            "from": "b",
+            "to": "q"
+          },
+          {
+            "from": "b",
+            "to": "m"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "b",
+              "q"
+            ],
+            "text": "Features depend on phone",
+            "kind": "packet"
+          },
+          {
+            "t": 1.6,
+            "route": [
+              "b",
+              "m"
+            ],
+            "text": "Features depend on phone",
+            "kind": "packet"
+          },
+          {
+            "t": 3.3,
+            "route": [
+              "b",
+              "o"
+            ],
+            "text": "Goal beyond Release 7",
+            "kind": "packet"
+          },
+          {
+            "t": 4.9,
+            "route": [
+              "b",
+              "o"
+            ],
+            "text": "Old phones...",
+            "kind": "packet"
+          },
+          {
+            "t": 5.9,
+            "route": [
+              "b",
+              "q"
+            ],
+            "text": "...and new phones...",
+            "kind": "packet"
+          },
+          {
+            "t": 6.9,
+            "route": [
+              "b",
+              "o"
+            ],
+            "text": "...share one carrier",
+            "kind": "ok"
+          }
+        ],
+        "zone": {
+          "label": "One carrier",
+          "ids": [
+            "b",
+            "o",
+            "q",
+            "m"
+          ]
+        },
+        "duration": 8.1
+      },
+      "on_screen_text": "Beyond Release 7 goal: old and new share one carrier",
+      "visual": "Older, 64QAM and MIMO phones all served by one Node B inside a single carrier zone.",
+      "animation": "Packets go to the newer phones, then to the older phone, then a newer one, ending on the older phone with an ok.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T099",
+  "inputs_hash": "sha256:e9b18813f8afe532580644311dda6bc2c75c94b7c2abe0a37317dae2dca141b6",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This presents two as the total number of Iu interface types. The cited Release 99 specification also defines Iu-BC towards the broadcast domain.",
+          "fix": "3G: name the CS and PS core interfaces",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The on-screen wording implies that the two pictured interfaces are the only exits. Release 99 also specifies Iu-BC towards the broadcast domain.",
+          "fix": "CS and PS core interfaces: names?",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The narration and the on-screen labels “Release 99: Iu has two sides” and “Release 99: Iu splits” imply an exhaustive two-way division. Release 99 also defines Iu-BC.",
+          "fix": "Towards the CS and PS cores, the interfaces are Iu-CS and Iu-PS. In Release 99, they reach the MSC and SGSN, respectively.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The title incorrectly states that there are only two Iu interfaces; Release 99 also defines Iu-BC.",
+          "fix": "Iu-CS vs Iu-PS: The 3G CS and PS Core Interfaces",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Iur connects two RNCs and is not a mandatory hop on the phone-to-core path. It can support a connection using radio resources from a drift RNS.",
+          "fix": "Five 3G interface names: from the phone to the core, plus the interface between RNCs.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This suggests Iur is a hop on every phone-to-core path. Iur is an interface between RNCs and need not be involved in a given connection.",
+          "fix": "Name the 3G interfaces from the phone to the core—Uu, Iub, Iu-CS and Iu-PS—and the Iur interface between RNCs.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The video and most published titles identify the subject only as 3G. The interfaces shown are from the 3GPP UMTS architecture; 3G also includes other systems, such as cdma2000, with different architectures and interface names.",
+          "fix": "In the opening, say “In classic 3G UMTS...” and identify the interfaces as UMTS interfaces in the cover and published titles and descriptions.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: picture b06 only; keep the words and every other beat. b06: core-map with phone, Node B, RNC, MSC and SGSN drawn with the same kinds as in the other beats. First step, as the voice says circuit traffic: a packet travels RNC to MSC, step text 'Circuit traffic: Iu-CS'. Second step, as the voice says packet data: a packet travels RNC to SGSN, step text 'Packet data: Iu-PS'. No marks.",
+          "fix": "This is a picture-only change to b06, so the storyboard step should make it; the story text is unchanged. The note says the assistant wrote it, not the author, so I judged it on evidence. Claims c04, c05 and c06 support both routes: RNC to MSC is Iu-CS, and RNC to SGSN is Iu-PS. For the storyboard: use core-map with the same node kinds as the other beats (phone, Node B as tower, RNC, MSC, SGSN). First step, on 'circuit traffic': a packet goes RNC to MSC, with text 'Circuit traffic: Iu-CS'. Second step, on 'packet data': a packet goes RNC to SGSN, with text 'Packet data: Iu-PS'. Remove the marks and leave the other beats alone. The current b06 has no moving packet so that the link labels stay readable to the final frame, so check that the new packets do not cover the Iu-CS and Iu-PS labels at the end. Update the b06 visual and animation descriptions to match.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The travelling envelope passes behind the Iu-CS and Iu-PS pills and is partly hidden, so only its top shows at 33.81s and 36.16s. The packet is the thing the viewer should follow.",
+          "fix": "Draw the envelope above the pills, or move the pills to the side of each link so the packet's path stays clear.",
+          "status": "open"
+        },
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Iub is teal in b03 (bar and label), but in b04 it becomes an amber pill, the same style as Iur. The same interface changes colour without a reason.",
+          "fix": "Keep Iub teal in b04, dimmed, or use one interface-label colour in both beats.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "At 7.82s the voice asks \"Can you name both?\", but the MSC side is dimmed and the only banner reads \"Packet data\". The picture points at one path while the question is about two.",
+          "fix": "When the question mark appears, light both the MSC and SGSN links equally. Remove the \"Packet data\" banner or change it to \"Circuit + packet: which interfaces?\".",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

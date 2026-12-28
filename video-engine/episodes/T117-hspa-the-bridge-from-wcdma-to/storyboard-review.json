@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "topic_id": "T117",
+  "inputs_hash": "sha256:403750f84f454642bd97c327e07842524d3068cd19a838089b8f10f5988152da",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The phone labels run into the dashed 'One carrier' border. 'MIMO phone' ends on the right-hand line, and 'Older phone' almost touches the left one.",
+          "fix": "Move the two outer phones inwards, or widen the carrier box slightly while staying within the safe side margins, so each label has clear padding.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "At the older phone, a '?' packet and a round '?' badge are stacked and overlap each other and the phone highlight. It looks like a duplicated, colliding icon.",
+          "fix": "Show only one question mark. Let the packet arrive as a normal envelope and then show a single '?' badge clear of the phone.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The 'Both' lamp turning red looks like a lit lamp, the same as the green MIMO lamp. Only the colour says it is not allowed. The caption helps, but the lamp itself has no non-colour cue.",
+          "fix": "Put a large X or a strike-through on the 'Both' lamp when it turns red.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

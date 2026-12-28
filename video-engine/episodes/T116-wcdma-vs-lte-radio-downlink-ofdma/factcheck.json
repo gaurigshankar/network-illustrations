@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T116",
+  "content_hash": "sha256:1c206409fd2793a409dd0bc36cac305f23edb88af155339d714fe852600340ba",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04; publish (YouTube)",
+          "severity": "major",
+          "quote": "Its downlink uses conventional OFDM, with sub-carriers fifteen kilohertz apart.",
+          "problem": "The statement presents 15 kHz as universal across Release 8 LTE. The cited specification also defines 7.5 kHz spacing for an MBMS-dedicated cell. The YouTube description makes the same unqualified claim.",
+          "correction": "Say “Its downlink normally uses OFDM with 15 kHz sub-carrier spacing.” Apply the same qualification to the YouTube description. The illustrated 15 kHz grid can remain as an example.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+          "locator": "3GPP TS 36.300 Release 8, clause 5.1.1, PDF page 26",
+          "source_quote": "In addition there is also a reduced sub-carrier spacing Δflow = 7.5 kHz, only for MBMS-dedicated cell.",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "Accepted as a narrowing only. The checker's 7.5 kHz quote was not verified by our code, so no 7.5 kHz or MBMS fact is added. The c03 excerpt gives 15 kHz for the basic scheme but does not say it is the only spacing, so 'normally' is the safer wording. It is attached to the spacing, not to OFDM, in beat 4 and the YouTube description. The 15 kHz grid can stay as an example."
+        },
+        {
+          "finding": "F2",
+          "where": "b05",
+          "severity": "major",
+          "quote": "each symbol now fills all of them and the symbols follow one another, as a simplified picture",
+          "problem": "The time-frequency grid depicts each modulation symbol repeated unchanged on every sub-carrier in a separate interval. For PUSCH, a set of modulation symbols is DFT-precoded together for one SC-FDMA symbol; the sub-carrier values are transform outputs, generally combinations of those input symbols. The picture teaches a different mapping.",
+          "correction": "Show input symbols entering a DFT block together, then show its distinct outputs occupying the allocated sub-carriers during one SC-FDMA symbol. Label the grid entries “DFT outputs” rather than repeating one input-symbol label across each column.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/136200_136299/136211/08.03.00_60/ts_136211v080300p.pdf",
+          "locator": "3GPP TS 36.211 Release 8, clauses 5.3.3–5.3.4, PDF page 16",
+          "source_quote": "sets, each corresponding to one SC-FDMA symbol. Transform precoding shall be applied",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 36.211 quote says transform precoding is applied to sets of symbols, each set corresponding to one SC-FDMA symbol. Repeating one input symbol unchanged on every sub-carrier therefore shows the wrong mapping. This is a picture problem for the storyboard step: show a set of symbols entering a DFT together and label the grid entries as DFT outputs. The narration 'single-carrier FDMA, or DFT-spread OFDM' is supported by c04 and stays unchanged."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "In FDD mode, codes define physical channels.",
+          "problem": "This presents codes as the complete definition. Release 99 FDD physical channels also have a carrier frequency and duration; uplink channels additionally have a relative phase.",
+          "correction": "In FDD mode, codes help identify physical channels, along with frequency, timing and, on the uplink, relative phase.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf#page=10",
+          "locator": "3GPP TS 25.211 Release 1999, clause 5",
+          "source_quote": "Physical channels are defined by a specific carrier frequency, scrambling code, channelization code (optional), time start & stop",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.211 quote lists carrier frequency, scrambling code, optional channelization code and time start and stop, so codes alone do not define an FDD physical channel. Narration narrowed to 'codes help define physical channels'. The other attributes are not listed, to keep one idea per beat. The storyboard should change 'FDD: codes define channels' in b02 to match."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "WCDMA uses codes to define physical channels",
+          "problem": "The YouTube and Instagram descriptions repeat the incomplete FDD channel definition. Codes are among the defining attributes, but do not fully specify a channel.",
+          "correction": "WCDMA uses codes as part of its physical-channel definition.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf#page=10",
+          "locator": "3GPP TS 25.211 Release 1999, clause 5",
+          "source_quote": "and, on the uplink, relative phase (0 or π/2)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same incomplete definition as F1, and the verified quote adds relative phase on the uplink. The YouTube and Instagram texts now say codes 'help define' physical channels, and TS 25.211 is added to the sources."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "minor",
+          "quote": "An example with four input symbols A to D entering one DFT together; its four distinct outputs occupy four sub-carriers for the length of one SC-FDMA symbol.",
+          "problem": "The four-point transform is a useful conceptual illustration, but it is presented as an LTE uplink example. Release 8 PUSCH transform sizes are based on whole resource blocks of 12 subcarriers, so four is not an actual PUSCH transform size.",
+          "correction": "Label the picture “Conceptual four-point example; LTE PUSCH uses at least 12 subcarriers,” or depict a 12-point transform.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/136200_136299/136211/08.09.00_60/ts_136211v080900p.pdf#page=16",
+          "locator": "3GPP TS 36.211 Release 8, clauses 5.2.3 and 5.3.3",
+          "source_quote": "represents the bandwidth of the PUSCH in terms of resource blocks",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture-only issue, so the story is unchanged. The verified quote ties PUSCH bandwidth to resource blocks, so a four-sub-carrier transform should not look like a real LTE uplink allocation. The storyboard should label b05 as a conceptual example that is not a real LTE size. The figure of 12 is not in the quoted text, so it need not be shown."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c08"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'codes help define physical channels' a fair short statement for Release 99 FDD, given that TS 25.211 clause 5 also lists carrier frequency, time start and stop and, on the uplink, relative phase?",
+    "Is 'low peak-to-average power' clear enough as shorthand for low PAPR, understood as relative to conventional OFDM?",
+    "The low-PAPR statement comes from the Release 7 study TR 25.912. Is it fine to apply it to the Release 8 uplink without saying so in the narration?",
+    "Is 'can allocate resource blocks each transmission time interval' a fair summary of Release 8 dynamic scheduling in both directions?",
+    "Does 'normally fifteen kilohertz apart' cover the Release 8 downlink well enough? A reviewer cited a 7.5 kHz option for MBMS-dedicated cells in TS 36.300 clause 5.1.1, but our code did not verify that quote."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "topic_id": "T110",
+  "inputs_hash": "sha256:86c9c3a63428ff6528a67ba284b43d2ce511a14e82f512601507b4094986158a",
+  "learning_outcome": "Explain why a KPI's definition should be checked before comparing it across vendors or setting it beside drive test results.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Two vendors each report a drop rate. Can you compare them directly?",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "3GPP does standardise some UMTS KPIs. In Release 9, one is the RAB abnormal release rate.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "KPIs",
+          "say": "K P eyes"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Release 11's measurement standard does not cover vendor-specific types. For those, check the manufacturer's documentation. Their UMTS names begin with VS.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "VS",
+          "say": "V S"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "Drive testing uses vehicles with test equipment. Before setting its results beside a vendor's KPI, check what that KPI counts.",
+      "claim_ids": [
+        "c05",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "KPI",
+          "say": "K P I"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So, those two drop rates? Check both definitions before you compare.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    }
+  ]
+}

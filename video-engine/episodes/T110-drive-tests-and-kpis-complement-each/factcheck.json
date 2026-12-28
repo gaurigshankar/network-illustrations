@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "topic_id": "T110",
+  "content_hash": "sha256:1387d0d62bf4523c0b47c6cae400df397266a862c5504da3291cc6f61ee6517b",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 4,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "blocker",
+          "quote": "RAB abnormal release rate: requests ÷ successful setups",
+          "problem": "The on-screen formula omits the leading ‘1 −’ in the cited Release 9 specification’s formula. The specification’s prose also describes a simple ratio, so the source is internally inconsistent; the graphic presents that prose as an unambiguous formula.",
+          "correction": "Remove the formula from the graphic unless the discrepancy is resolved against an authoritative clarification. A safe replacement is: ‘3GPP defines a RAB abnormal release KPI.’",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf#page=16",
+          "locator": "3GPP TS 32.410 V9.0.0, clause 8.1(d), printed page 15; note on printed page 16",
+          "source_quote": "Note: '.sum' means that sum of possible normal causes",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture problem, so the storyboard step should fix it. The verified note in clause 8.1 refers to a sum of possible normal causes, which the plain 'requests ÷ successful setups' graphic does not reflect. The quote does not itself show the leading '1 −', so do not draw a corrected formula either. Remove the formula and the ratio cues from b02: the on-screen text, 'the top number', 'divide by these', 'requests ÷ successes' and the % sign. Use a plain label such as '3GPP defines a RAB abnormal release KPI'. The narration is unchanged: it speaks no formula, and says only that the rate is defined from release requests and successful establishments, which the c01 excerpt supports."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Its RAB abnormal release rate is the number of RAB release requests divided by the number of successful RAB establishments.",
+          "problem": "This supporting claim repeats the specification’s prose, but omits a consequential conflict with its formula. Clause 8.1(d) calculates 1 minus a ratio whose numerator sums release requests for normal causes. The narration’s broader wording, “from release requests and successful establishments,” avoids stating the formula, but the claim must not be used as its calculation.",
+          "correction": "3GPP Release 9 defines a RAB abnormal release KPI using successful establishments and release-request counters. Its prose and formula differ, so consult the full definition before calculating it.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf#page=16",
+          "locator": "Clause 8.1(c)–(e), PDF pages 16–17",
+          "source_quote": "Note: '.sum' means that sum of possible normal causes",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows the clause's formula sums normal causes, which the prose definition in c01 does not mention. The narration did not speak a formula, but naming the two counts hinted at a calculation. Beat 2 now only says that the RAB abnormal release rate is one of the standardised Release 9 KPIs. The prose and formula conflict is not narrated and goes to the expert questions. The storyboard should drop the 'Release requests' and 'Successful setups' cards, and c01 must not be used as a calculation."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Drive test vs KPI: check what it counts",
+          "problem": "The label and picture present drive-test results and KPIs as opposing categories. Drive-test measurements can themselves be used to derive KPIs, so the comparison should identify the other KPI as a network-counter KPI.",
+          "correction": "Drive-test KPI vs network-counter KPI: check both definitions and measurement scope.",
+          "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-E.806-201906-I!!PDF-E&type=items",
+          "locator": "Clause 6.2.2, recommendation 6, PDF page 11",
+          "source_quote": "if drive testing is used to derive KPIs for a wide area.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified E.806 quote shows drive testing can itself be used to derive KPIs, so 'Drive test vs KPI' is a false opposition. The label and picture are for the storyboard step to correct. Beat 4 and the YouTube description had the same looseness, so 'a KPI' is narrowed to 'a vendor's KPI'. The proposed 'network-counter KPI' wording is not used in the story because no supplied excerpt defines that term."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: name the RAB abnormal release rate only; show and state no calculation or formula for it anywhere. Replace claim c01 in b02 with an added claim that says only that 3GPP defines a KPI of this name, with a verified quote of its name or heading from the same document, and cite that one.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "no decision returned"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02 (supporting claim c01)",
+          "severity": "major",
+          "quote": "Its RAB abnormal release rate is the number of RAB release requests divided by the number of successful RAB establishments.",
+          "problem": "Although the cited prose says this, the formula in the same clause specifies 1 minus a ratio: selected normal-cause RAB and Iu release requests divided by successful RAB establishments. The claim omits both the subtraction and the normal-cause restriction. The formula should not be presented as an unqualified count of all release requests.",
+          "correction": "Release 9 defines the RAB abnormal release rate using 1 minus the ratio of the specified normal-cause release-request counters to the specified successful RAB-establishment counters. Check the exact counters and aggregation in TS 32.410 clause 8.1.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+          "locator": "Clause 8.1, formula (d) and the note on printed pages 15–16 (PDF pages 16–17)",
+          "source_quote": "'.sum' means that sum of possible normal causes",
+          "quote_verified": true,
+          "action": "rejected",
+          "reason": "No story text needs correcting. Beat b02 and both descriptions only name the RAB abnormal release rate as a standardised Release 9 KPI; none of them states a ratio, a formula or a count of all release requests. The wording the finding objects to is in the text of claim c01, which matches its excerpt from the clause's prose. The verified quote shows that '.sum' covers normal causes, but does not itself show the '1 minus' form. Adding the formula would bring in detail the story does not need. The possible mismatch between the clause's prose and its formula is now an expert question, and c01 should not be used to state a calculation until that is settled."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c04"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to use 'drop rate' in the hook as the everyday name for a KPI like the RAB abnormal release rate?",
+    "Does the heading of TS 32.410 Release 9 clause 8.1 give the KPI's name as 'RAB abnormal release rate', or does it carry a qualifier the narration should include?",
+    "In TS 32.410 Release 9 clause 8.1, the prose describes release requests divided by successful establishments, while a reviewer reads the formula as 1 minus a ratio of normal-cause releases. Which is intended? The narration names the KPI only and states no calculation.",
+    "TS 32.404 says vendor-specific UMTS and combined GSM/UMTS names begin with VS. Do real vendor counter names follow this closely enough for the spoken line to stand?",
+    "Drive tests can also be used to derive KPIs. Is 'a vendor's KPI' clear enough to mean the KPI reported from the network side?",
+    "The claims do not support operator-specific KPI definitions, so the narration leaves that out. Is there a source that should be added for it?"
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "topic_id": "T109",
+  "inputs_hash": "sha256:a1bb99c01e95ec27c86c474f01b32433687b046ce2e568368f2944006be1f650",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The RRC connection, the radio-side link, runs between the UE and UTRAN, not between the UE and the packet core.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.301: Radio Interface Protocol Architecture",
+        "publication": "2002-09",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+        "locator": "clause 5.4.2 (RRC functions), PDF page 27",
+        "excerpt": "establishment, re-establishment, maintenance and release of an rrc connection between the ue and utran.",
+        "version": "V3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3247df1e1c1b4f38753f7e58e77c5b27c985c40c6a51a90d6a778fce4ff7978f"
+      },
+      "cross_checks": [
+        {
+          "title": "Course notes, Chapter 2 (NTPU, Wireless and Personal Communications)",
+          "publication": "",
+          "type": "other",
+          "url": "https://www.csie.ntpu.edu.tw/~yschen/course/97-1/WPC/Chapter%202.pdf",
+          "locator": "PDF page 22",
+          "excerpt": "in umts, the radio resource control (rrc) protocol is responsible for reliable connection between an ms and the utran.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The packet-switched signalling connection from the phone to the SGSN has two parts that can be checked separately: an RRC connection and an Iu connection.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 6.1.2 (PMM states), PDF page 36",
+        "excerpt": "the ps signalling connection is made up of two parts: an rrc connection and an iu connection.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Course notes, Chapter 2 (NTPU, Wireless and Personal Communications)",
+          "publication": "",
+          "type": "other",
+          "url": "https://www.csie.ntpu.edu.tw/~yschen/course/97-1/WPC/Chapter%202.pdf",
+          "locator": "PDF page 25",
+          "excerpt": "in umts, the signaling connection consists of an rrc connection between the ms and utran, and an iu connection (\"one ranap instance'') between the utran and the sgsn.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Before a mobile can use packet services, it must first make itself known to the network with a GPRS attach.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 4, PDF page 17",
+        "excerpt": "in order to access the ps services, an ms shall first make its presence known to the network by performing a gprs attach.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Course notes, Chapter 2 (NTPU, Wireless and Personal Communications)",
+          "publication": "",
+          "type": "other",
+          "url": "https://www.csie.ntpu.edu.tw/~yschen/course/97-1/WPC/Chapter%202.pdf",
+          "locator": "PDF page 40",
+          "excerpt": "ps attach procedure allows an ms to be \"known'' by the ps service domain of the network.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Attach is not enough to move data: a PDP context must also be activated before data can be sent or received on it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 6.1.1.2, PDF page 34",
+        "excerpt": "a pdp context shall be activated before data can be transmitted or received for this pdp context.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "2002-09",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.5.2, PDF page 10 as reported by the tool (text file)",
+          "excerpt": "a pdp context is a connection between the ue and the ggsn, over which the packets are transferred.",
+          "version": "RFC 3314",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "A PDP context can outlive its radio access bearer: after Iu release, for example when the radio connection breaks, the SGSN keeps a background or interactive PDP context unchanged. An existing PDP context therefore does not show that the radio path is up.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause on RAB release / Iu release, PDF page 132 (the second sentence of the claim is an inference)",
+        "excerpt": "in the sgsn, for a pdp context using background or interactive traffic class, the pdp context is preserved with no modifications.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Cisco SGSN Administration Guide, StarOS 21.28: SGSN overview",
+          "publication": "",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+          "locator": "PDP Context Preservation",
+          "excerpt": "pdp context preservation for interactive/background class. the sgsn preserves the pdp context as it is.",
+          "version": "StarOS 21.28",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "When the network rejects a PDP context activation requested by the phone, the reject message carries a cause code, such as insufficient resources or missing or unknown APN. Reading that code is a concrete isolation step.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 24.008: Mobile radio interface Layer 3 specification; Core network protocols; Stage 3",
+        "publication": "2005-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.20.00_60/ts_124008v032000p.pdf",
+        "locator": "PDP context activation not accepted by the network, PDF page 193 (calling it an isolation step is method, not spec)",
+        "excerpt": "activate pdp context reject message to the ms. the message shall contain a cause code that typically indicates one of the following causes: # 26: insufficient resources; # 27: missing or unknown apn;",
+        "version": "V3.20.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:56ad116a7dd2a27b491ff6893ad7415fad41e99202ba3c3a39a427870dee3acb"
+      },
+      "cross_checks": [
+        {
+          "title": "Cisco SGSN Administration Guide, StarOS 21.28: SGSN overview",
+          "publication": "",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+          "locator": "APN Aliasing",
+          "excerpt": "the apn provided in the activation request is unacceptable perhaps it does not match with any of the subscribed apns or it is misspelled and would result in the sgsn rejecting the activation request.",
+          "version": "StarOS 21.28",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The radio access bearer is requested from the core side: the SGSN asks the serving RNC to establish it by sending a RAB Assignment Request.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "GSM to UMTS intra-SGSN change, step 11, PDF page 102",
+        "excerpt": "the 2g+3g-sgsn requests the srns to establish a radio access bearer by sending a rab assignment request",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "An Iu release can result from a break of the radio connection or from user inactivity, so a released Iu connection does not by itself show a fault.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description; Stage 2",
+        "publication": "3GPP / ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clauses 6.12 and 12.7.3, printed pages 93 and 152, as cited by the checker (the second half of the claim is an inference)",
+        "excerpt": "due to a break of the radio connection or due to user inactivity.",
+        "version": "3.17.0",
+        "release": "Release 99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "'The phone is attached, so data should work.' Attach and PDP context activation are separate steps (c03, c04).",
+    "'A PDP context is active, so the radio side is fine.' The context can be kept after the radio access bearer is released (c05).",
+    "'A RAB failure is purely a radio fault.' The SGSN requests the RAB and the RNC sets it up, so the failing step spans the radio/core boundary (c07; the conclusion is an inference).",
+    "'Every PDP reject is a core fault.' A cause such as 'insufficient resources' does not by itself say which node or resource ran out (inference; not stated in the spec excerpt)."
+  ],
+  "surprising_facts": [
+    "The packet core can still hold your PDP context after the radio link has broken (background or interactive class, Rel-99).",
+    "For streaming or conversational classes the context is also kept, but its maximum bit rate is downgraded to 0 kbit/s (seen on PDF page 132 of TS 23.060 V3.17.0; not listed as a claim).",
+    "The radio bearer for packet data is ordered by the SGSN, a core node."
+  ],
+  "visual_opportunities": [
+    "A chain UE - UTRAN (NodeB/RNC) - SGSN - GGSN, with a split line marking RRC (UE to UTRAN) and Iu (UTRAN to SGSN).",
+    "A four-step ladder that lights up in turn: RRC connection, GPRS attach, PDP context activation, data. The first dark rung shows where to look. Present this as a method, not a standard.",
+    "The radio bearer snaps while the PDP context card stays lit in the SGSN.",
+    "A reject message arrives stamped '#27 missing or unknown APN', pointing the investigation at APN and subscription settings."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "T105",
+  "inputs_hash": "sha256:d017fa316587727830167532cdcb8df3863c41cc9ca9f7003ff3520aa20b0b87",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The narration suggests the phone scales back whenever more power is needed, including when it still has power available. It also risks implying that the phone reduces its actual output below its previous level. The specified scaling applies when the calculated total transmit power would exceed the maximum; the resulting power is set to that maximum.",
+          "fix": "In Release 99 FDD, phone power has a ceiling. If the calculated power would exceed it, the phone limits its output to that ceiling. On screen: “Requested power capped at maximum.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Both the YouTube and Instagram descriptions use this wording. Needing more power does not itself trigger scaling: the calculated total must exceed the allowed maximum. The wording also suggests a reduction in actual output rather than a cap on the calculated output.",
+          "fix": "Phone power has a ceiling. If the calculated transmit power would exceed it, the phone limits its output to that ceiling.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The purple Uplink and pink Outside layers from b02 become one grey 'Rise' block, close to the grey of Noise. The same power changes colour between beats, and Rise looks like more noise.",
+          "fix": "Keep the purple and pink layers inside the rising part, with one 'Rise' bracket over both. Alternatively, give Rise a clearly distinct brand colour and show the two b02 layers merging into it.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The ceiling tag ('Has a ceiling', 'Capped at max') carries the beat's main point, but its text is much smaller than every other banner and hard to read on a phone.",
+          "fix": "Enlarge the tag text to about the size of the other banners, widening the tag towards the centre so it stays inside the safe side margin.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The final frame's banner reads only 'Check phone power left', and the Node B has just a '?' badge. 'Noise rise', the first of the 'Two things to check', is no longer written anywhere, so the ending does not show both answers together.",
+          "fix": "End on a banner naming both checks, such as 'Check noise rise + phone power left', or keep a 'Noise rise' tag at the Node B and a 'Power left' tag at the phone.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

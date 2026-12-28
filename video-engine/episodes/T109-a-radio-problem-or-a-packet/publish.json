@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T109",
+  "inputs_hash": "sha256:c25860553e406baa252da385d9a7fd25eb1c1f068aceb26ce7b3cda31bca384b",
+  "titles": [
+    "No Data in 3G: Radio or Packet Core Problem?",
+    "3G Data Troubleshooting: RRC, Iu and PDP Context",
+    "Radio or Core Fault? First 3G Isolation Steps"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99, packet signalling to the SGSN has two parts, radio-side RRC and Iu, so check both during a data attempt. Then check attach and the PDP context, and read the cause code if activation was rejected. A context alone doesn't prove the radio is up, because the SGSN can keep a background one after Iu release. This is a simplified first-checks order, not a full troubleshooting procedure. Sources: 3GPP TS 25.301, TS 23.060 and TS 24.008 (Release 99). Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99, packet signalling to the SGSN has two parts: radio-side RRC, and Iu. Check both during a data attempt, then check attach and the PDP context. A context alone doesn't prove the radio is up."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#UMTS",
+    "#PacketCore",
+    "#RAN",
+    "#Troubleshooting",
+    "#NetworkEngineer"
+  ],
+  "pinned_comment": "For a Release 99 no-data fault, check separately: RRC and Iu during a data attempt, then attach and PDP context. If activation was rejected, read the cause code.",
+  "engagement_question": "When a phone has no data, which do you check first: RRC, Iu, attach or the PDP context?",
+  "references": [
+    "3GPP TS 25.301: Radio Interface Protocol Architecture, clause 5.4.2 (RRC functions), PDF page 27: https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+    "Course notes, Chapter 2 (NTPU, Wireless and Personal Communications), PDF page 22: https://www.csie.ntpu.edu.tw/~yschen/course/97-1/WPC/Chapter%202.pdf",
+    "3GPP TS 23.060: GPRS Service description; Stage 2, clause 6.1.2 (PMM states), PDF page 36: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "Course notes, Chapter 2 (NTPU, Wireless and Personal Communications), PDF page 25: https://www.csie.ntpu.edu.tw/~yschen/course/97-1/WPC/Chapter%202.pdf",
+    "3GPP TS 23.060: GPRS Service description; Stage 2, clause 4, PDF page 17: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "Course notes, Chapter 2 (NTPU, Wireless and Personal Communications), PDF page 40: https://www.csie.ntpu.edu.tw/~yschen/course/97-1/WPC/Chapter%202.pdf",
+    "3GPP TS 23.060: GPRS Service description; Stage 2, clause 6.1.1.2, PDF page 34: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, section 1.5.2, PDF page 10 as reported by the tool (text file): https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 23.060: GPRS Service description; Stage 2, clause on RAB release / Iu release, PDF page 132 (the second sentence of the claim is an inference): https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "Cisco SGSN Administration Guide, StarOS 21.28: SGSN overview, PDP Context Preservation: https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+    "3GPP TS 24.008: Mobile radio interface Layer 3 specification; Core network protocols; Stage 3, PDP context activation not accepted by the network, PDF page 193 (calling it an isolation step is method, not spec): https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.20.00_60/ts_124008v032000p.pdf",
+    "Cisco SGSN Administration Guide, StarOS 21.28: SGSN overview, APN Aliasing: https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+    "3GPP TS 23.060: GPRS Service description; Stage 2, Clauses 6.12 and 12.7.3, printed pages 93 and 152, as cited by the checker (the second half of the claim is an inference): https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T109-a-radio-problem-or-a-packet/20261228T101957Z-5070d1/cover.png"
+}

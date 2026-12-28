@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "topic_id": "T100",
+  "inputs_hash": "sha256:f82df4956dbd9fba1b3c055e3098532cbc394fd77a6959751de27660c899e48c",
+  "learning_outcome": "Tell apart a 3G phone that has found no acceptable cell from one that is camped in limited service, and know which causes to check for each.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your 3G phone shows no service. Is it coverage, the SIM, or a refused registration?",
+      "claim_ids": [
+        "c02",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "SIM",
+          "say": "sim"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, a phone that finds no acceptable cell isn't camped anywhere. It keeps searching until one appears.",
+      "claim_ids": [
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "99",
+          "say": "ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "But a phone can camp on a cell and still have limited service: it can only attempt emergency calls.",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "That can mean no suitable cell on its selected network, no SIM, or certain registration refusals.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "SIM",
+          "say": "sim"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "No acceptable cell? Check coverage and cell barring. In limited service, check network, SIM and registration.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "SIM",
+          "say": "sim"
+        }
+      ]
+    }
+  ]
+}

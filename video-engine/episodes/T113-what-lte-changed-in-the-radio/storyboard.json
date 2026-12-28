@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "topic_id": "T113",
+  "inputs_hash": "sha256:a2d22b2a1613e77c89109bb8495f30aae4f21c3ccd50b6e3dc9624aa3af83286",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about which network node holds each function, comparing 3G with LTE, rather than about distance, coverage or movement."
+  },
+  "cover": {
+    "title_text": "LTE has no RNC. Who decides handover?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Who decides handover?",
+      "nodes": [
+        {
+          "id": "a",
+          "kind": "tower",
+          "label": "eNodeB",
+          "at": [
+            0,
+            0.5
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "eNodeB",
+          "at": [
+            2,
+            0.5
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            0.5,
+            2.5
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "a"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "a",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "b",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "LTE radio: no RNC",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "eNodeB",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0.9
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0.5,
+              2.5
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "a"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.6,
+            "node": "a",
+            "kind": "ask"
+          },
+          {
+            "t": 4,
+            "node": "b",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.2
+      },
+      "on_screen_text": "No RNC. So who decides a handover?",
+      "visual": "A phone served by one of two eNodeBs, with no controller node above them.",
+      "animation": "The nodes appear, then question marks land on the eNodeBs as the question is asked.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "net-map",
+      "params": {
+        "title": "3G Rel-99: RNC decides",
+        "labels": {
+          "towers": "Node B",
+          "rnc": "RNC",
+          "iub": "Iub",
+          "uu": "Uu"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0.3,
+          "towers": 0.4,
+          "iub": 1.4,
+          "rnc": 2
+        },
+        "focus": [
+          {
+            "t": 0.3,
+            "ids": [
+              "phones",
+              "uu",
+              "towers",
+              "iub",
+              "rnc"
+            ]
+          },
+          {
+            "t": 2.3,
+            "ids": [
+              "rnc"
+            ]
+          },
+          {
+            "t": 4,
+            "ids": [
+              "rnc",
+              "iub",
+              "towers",
+              "uu",
+              "phones"
+            ]
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "RNC decides handovers that need signalling to the phone",
+      "visual": "The 3G radio access map with the RNC sitting behind the Node Bs.",
+      "animation": "The path builds from phone to RNC, the RNC lights alone for the decision, then the path to the phone lights for the signalling.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.6,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "LTE Release 8",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "e",
+            "kind": "tower",
+            "label": "eNodeB"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "e",
+            "label": "RRC",
+            "text": "RRC ends at the eNodeB"
+          },
+          {
+            "t": 2.9,
+            "from": "p",
+            "to": "e",
+            "label": "Radio resources",
+            "text": "eNodeB: admission, schedule"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "The eNodeB ends RRC and manages radio resources",
+      "visual": "Spans between phone and eNodeB show where RRC stops and who handles the radio resources.",
+      "animation": "The RRC span draws to the eNodeB, then the radio resource span appears for admission and scheduling.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Measured LTE-to-LTE case",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Source eNB",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Target eNB",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0.5,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "a"
+          }
+        ],
+        "zone": {
+          "label": "RRM info",
+          "ids": [
+            "a"
+          ]
+        },
+        "steps": [
+          {
+            "t": 2.4,
+            "route": [
+              "p",
+              "a"
+            ],
+            "text": "Measurement report",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.4,
+            "node": "a",
+            "kind": "ask"
+          },
+          {
+            "t": 4.5,
+            "node": "a",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Measurement-based LTE-to-LTE example: report + radio resource information",
+      "visual": "A measurement-based LTE-to-LTE example: the connected phone sends a measurement report to the source eNodeB, which also has radio resource (RRM) information.",
+      "animation": "Titled as a measured LTE-to-LTE case, the source eNodeB is shown with its RRM info outline and queried, the report travels uplink, then a tick lands on the source as it decides.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Core network roles",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "LTE: MME",
+            "detail": "NAS signalling and security"
+          },
+          {
+            "t": 3.7,
+            "label": "3G packet: SGSN",
+            "detail": "Release 99: security there"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "Core security was not all inherited from the RNC",
+      "visual": "Two cards compare the LTE MME's NAS role with the security the 3G SGSN already performed.",
+      "animation": "The MME card lights first, then the SGSN card lights beside its detail.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 3.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "LTE handover decision",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Source eNB",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Target eNB",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0.5,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "a"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "a"
+            ],
+            "text": "Source eNodeB decides",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2,
+            "node": "a",
+            "kind": "ok"
+          }
+        ],
+        "duration": 3.8
+      },
+      "on_screen_text": "Handover decision: the source eNodeB",
+      "visual": "The same map, with the path to the source eNodeB lit and the source ticked as the answer.",
+      "animation": "The path to the source lights and a tick lands on it as it is named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

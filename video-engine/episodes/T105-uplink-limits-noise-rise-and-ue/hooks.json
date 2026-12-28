@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T105",
+  "inputs_hash": "sha256:72ca7083bba3d68b75b66b2a694c44db0e7e36ca67ed308143d90595e75570c4",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Power control asks for more, but the phone gets no louder. What limits the uplink?",
+      "framework": "Visible consequence plus question",
+      "payoff_beat": "The phone may be at its power ceiling, and noise rise is the other limit to check.",
+      "supporting_claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Two things can hold back a UMTS uplink. Which one do you check first?",
+      "framework": "Diagnostic question",
+      "payoff_beat": "Check both noise rise and remaining phone power.",
+      "supporting_claim_ids": [
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What does six decibels of noise rise say about uplink load?",
+      "framework": "Interview question",
+      "payoff_beat": "In a Release 99 study it equals 75 percent of pole capacity.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "What happens when a phone needs more power than it is allowed to send?",
+      "framework": "What happens when",
+      "payoff_beat": "In Release 99 FDD, its total power is scaled to equal the allowed maximum.",
+      "supporting_claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "The Node B hears more than phones. What else is in its received power?",
+      "framework": "Hidden contributor",
+      "payoff_beat": "Receiver noise and external interference are in the total too.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story opens on a phone that stops getting louder, shows the shared received power at the Node B, then the phone's own ceiling, and closes by checking both. Power class figures and the coverage cap are left out to keep one idea. The takeaway says 'may be' because one symptom does not prove the cause."
+}

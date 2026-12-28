@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "topic_id": "T116",
+  "inputs_hash": "sha256:c35f3ec284dbb8540f3da0b48ad8c8af4246690dfcc2327295bbe867cea3d666",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3G UTRA (WCDMA) uses direct-sequence CDMA, with information spread over about 5 MHz of bandwidth.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.1, PDF page 9",
+        "excerpt": "the access scheme is direct-sequence code division multiple access (ds-cdma) with information spread over approximately 5 mhz bandwidth, thus also often denoted as wideband cdma (wcdma)",
+        "version": "3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "Recommendation ITU-R M.1457-15: terrestrial radio interfaces of IMT-2000",
+          "publication": "ITU-R M.1457",
+          "type": "standard",
+          "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+          "locator": "clause 5.1.1.1, PDF page 8",
+          "excerpt": "the radio-access scheme is direct-sequence cdma (ds-cdma) with information spread over approximately 5 mhz bandwidth using a chip rate of 3.84 mchip/s.",
+          "version": "M.1457-15",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In WCDMA a physical channel is defined by a code (or several codes); TDD mode also adds time slots to the definition.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.1, PDF page 9",
+        "excerpt": "a physical channel is therefore defined as a code (or number of codes) and additionally in tdd mode the sequence of time slots completes the definition of a physical channel.",
+        "version": "3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "Radio interfaces make the difference in 3G cellular systems",
+          "publication": "IEEE Spectrum",
+          "type": "other",
+          "url": "https://spectrum.ieee.org/radio-interfaces-make-the-difference-in-3g-cellular-systems",
+          "locator": "web article, passage on CDMA",
+          "excerpt": "with cdma, however, the conversations occupy the same frequency bands at the same time. but each interaction is multiplied by a different chipping code",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The LTE downlink is based on conventional OFDM with a cyclic prefix and 15 kHz sub-carrier spacing.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 5.1.1, PDF page 26",
+        "excerpt": "the downlink transmission scheme is based on conventional ofdm using a cyclic prefix. the ofdm sub-carrier spacing is δf = 15 khz.",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "Microwave and RF Design I: Radio Systems, section 5.7: 4G",
+          "publication": "LibreTexts (M. Steer)",
+          "type": "book",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.07%3A_4G_Fourth_Generation_Radio",
+          "locator": "section on OFDMA",
+          "excerpt": "orthogonal frequency division multiple access ( ofdma ), also known as multiuser ofdm , is the multiuser version of ofdm that supports simultaneous communication by multiple users and so is an access technology.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The LTE uplink is based on single-carrier FDMA, specifically DFT-spread OFDM (DFTS-OFDM), in both FDD and TDD.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 5.2.1, PDF page 28",
+        "excerpt": "for both fdd and tdd, the uplink transmission scheme is based on single-carrier fdma, more specifically dftsofdm.",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA111: UMTS Long Term Evolution (LTE) Technology Introduction",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+          "locator": "uplink section, PDF page 26",
+          "excerpt": "thus, the lte uplink transmission scheme for fdd and tdd mode is based on scfdma (single carrier frequency division multiple access) with cyclic prefix.",
+          "version": "1MA111_4E",
+          "release": "Rel-8",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The uplink uses SC-FDMA because it has a low peak-to-average power ratio (PAPR); with its cyclic prefix it also keeps users orthogonal to each other.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.912: Feasibility study for evolved UTRA and UTRAN",
+        "publication": "ETSI TR 125 912",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125912/07.02.00_60/tr_125912v070200p.pdf",
+        "locator": "clause 7.2, PDF page 20",
+        "excerpt": "the basic uplink transmission scheme is based on low-papr single-carrier transmission (scfdma) with cyclic prefix to achieve uplink inter-user orthogonality and to enable efficient frequency-domain equalization at the receiver side.",
+        "version": "7.2.0",
+        "release": "Rel-7 (LTE study item)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:c20ae1853ae87d0812245226836a6d5afbd61d7389cf751f6ba5a5f0510e7c37"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA111: UMTS Long Term Evolution (LTE) Technology Introduction",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+          "locator": "uplink section, PDF page 26",
+          "excerpt": "this is mainly due to weaker peak-to-average power ratio (papr) properties of an ofdma signal, resulting in worse uplink coverage and challenges in power amplifier design for battery operated handset",
+          "version": "1MA111_4E",
+          "release": "Rel-8",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "In the LTE downlink the network can dynamically allocate physical resource blocks to UEs at each TTI.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 11.1.1, PDF page 68",
+        "excerpt": "in the downlink, e-utran can dynamically allocate resources (prbs and mcs) to ues at each tti via the c-rnti on pdcch(s).",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA111: UMTS Long Term Evolution (LTE) Technology Introduction",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+          "locator": "OFDMA section, PDF page 11",
+          "excerpt": "for each transmission time interval (tti) of 1 ms, a new scheduling decision is taken regarding which users are assigned to which time/frequency resources during this tti.",
+          "version": "1MA111_4E",
+          "release": "Rel-8",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In the LTE uplink the network likewise can dynamically allocate physical resource blocks to UEs at each TTI.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 11.1.2, PDF page 68",
+        "excerpt": "in the uplink, e-utran can dynamically allocate resources (prbs and mcs) to ues at each tti via the c-rnti on pdcch(s).",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "Microwave and RF Design I: Radio Systems, section 5.7: 4G",
+          "publication": "LibreTexts (M. Steer)",
+          "type": "book",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.07%3A_4G_Fourth_Generation_Radio",
+          "locator": "section on SC-FDMA",
+          "excerpt": "on the downlink the basestation is using all of the subchannels simultaneously communicating with multiple terminal units but in the uplink each terminal unit only uses a few.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 99 FDD, codes are among several attributes that define a physical channel; carrier frequency and start and stop time are others.",
+      "kind": "fact",
+      "source": {
+        "title": "Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "3GPP TS 25.211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf#page=10",
+        "locator": "clause 5, PDF page 10",
+        "excerpt": "Physical channels are defined by a specific carrier frequency, scrambling code, channelization code (optional), time start & stop",
+        "version": "3.12.0",
+        "release": "Release 99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'SC-FDMA uses one single carrier, with no sub-carriers.' False: the LTE uplink still has 15 kHz sub-carriers in groups of 12 (TS 36.300 cl. 5.2.1, PDF p.29).",
+    "'LTE is OFDMA in both directions.' The uplink is SC-FDMA (DFT-spread OFDM).",
+    "'3G shares only by code and LTE only by frequency.' LTE shares in both time and frequency. 3G also has time-slot use in TDD mode, and HSPA adds time scheduling (from general knowledge for HSPA, not verified in this research), so scope the 3G picture to Rel-99 FDD.",
+    "'WCDMA uses one method down and another up.' Both directions are CDMA; the split by direction is the LTE change.",
+    "'The downlink is called OFDMA in TS 36.300 cl. 5.1.1.' That clause says 'conventional OFDM'. OFDMA is the multi-user use of it."
+  ],
+  "surprising_facts": [
+    "LTE's uplink is still built from OFDM machinery: it is DFT-spread OFDM (c04).",
+    "A reason for the asymmetry is the handset: plain OFDMA's high peaks need a very linear power amplifier in a battery-powered device (c05 and its R&S cross-check).",
+    "LTE's resource block is the same width in both directions: 12 sub-carriers of 15 kHz, which works out to 180 kHz (TS 36.300 cl. 5.1.1 and 5.2.1; the 180 kHz is arithmetic, not quoted)."
+  ],
+  "visual_opportunities": [
+    "3G: one roughly 5 MHz block where all users' colours overlap in the same frequency and time, pulled apart by a code 'key' at the receiver.",
+    "LTE downlink: a time-frequency grid with the base station filling tiles for several users at once, reshuffled each 1 ms TTI.",
+    "LTE uplink: each phone sends only its own slice of the grid. Drawing it as one adjacent block per phone is common, but the contiguity rule was not proven here (see not_found).",
+    "Side-by-side power waveform: a spiky OFDMA trace against a flatter SC-FDMA trace, with a small battery and amplifier icon on the phone. Keep it schematic, with no numbers.",
+    "Direction arrows: the tower-to-phone path labelled OFDMA, the phone-to-tower path labelled SC-FDMA."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "topic_id": "T114",
+  "inputs_hash": "sha256:7b9c72cb5817907f06e6c3c3351780e8a8257ce8d71a4877604f11de87d5a293",
+  "learning_outcome": "After watching, the viewer can say which LTE nodes handle signalling, which carry user packets, and why user traffic does not pass through the MME in basic LTE.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A phone loads a web page over LTE. Which core node do its packets skip?",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 8 LTE, the eNodeB faces the phone for both signalling and user data.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Behind it, the paths split. Signalling goes to the MME. User packets go to the Serving Gateway.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "The P-GW is the exit towards outside packet networks.",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "The split isn't total: the MME and Serving Gateway exchange signalling over S11.",
+      "claim_ids": [
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "S11",
+          "say": "S eleven"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "The skipped node is the MME: in basic LTE, it handles signalling, not user traffic.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

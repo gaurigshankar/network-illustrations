@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "topic_id": "T104",
+  "inputs_hash": "sha256:350a951b9d29887a2f2558f5ffe8ea8cdafd0f4aa48170ed6f63248d88e44d3c",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "3d",
+    "reason": "The script turns on where each direction is measured, which way the signal travels and which received powers add up there."
+  },
+  "cover": {
+    "title_text": "Bad 3G calls: downlink or uplink?",
+    "scene_module": "cells-3d",
+    "params": {
+      "title": "Downlink or uplink?",
+      "nodes": [
+        {
+          "id": "s",
+          "kind": "tower",
+          "at": [
+            0.5,
+            0.5
+          ],
+          "label": "This cell"
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1.4,
+            2.3
+          ],
+          "label": "Phone"
+        }
+      ],
+      "links": [
+        {
+          "from": "s",
+          "to": "p"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "s",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Bad calls in a 3G cell",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0.5,
+              0.5
+            ],
+            "label": "This cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.4,
+              2.3
+            ],
+            "label": "Phone"
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "Calls are going badly"
+          },
+          {
+            "t": 1.6,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "Downlink trouble?",
+            "kind": "ask",
+            "repeat": true
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "Or uplink trouble?",
+            "kind": "ask",
+            "repeat": true
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.3,
+            "node": "p",
+            "kind": "bad"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Not to scale"
+          }
+        ],
+        "duration": 4
+      },
+      "on_screen_text": "Downlink or uplink?",
+      "visual": "A night-time cell with one tower and a phone marked as having a bad call. A question travels down to the phone, then up to the tower.",
+      "animation": "The bad mark appears at once. A pulse runs tower to phone on 'downlink', then phone to tower on 'uplink'.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7.4,
+      "scene_module": "stack-3d",
+      "params": {
+        "title": "Downlink: Ec/No",
+        "parts": [
+          "Pilot",
+          "Rest"
+        ],
+        "tones": [
+          "cyan",
+          "grey"
+        ],
+        "total": "Carrier RSSI",
+        "stages": [
+          {
+            "t": 0.4,
+            "values": [
+              [
+                0.2,
+                0.6
+              ]
+            ],
+            "text": "The phone measures this"
+          },
+          {
+            "t": 3,
+            "values": [
+              [
+                0.2,
+                0.6
+              ]
+            ],
+            "text": "Pilot: power on one code"
+          },
+          {
+            "t": 4.6,
+            "values": [
+              [
+                0.2,
+                0.6
+              ]
+            ],
+            "text": "Total: in carrier bandwidth"
+          },
+          {
+            "t": 6.1,
+            "values": [
+              [
+                0.2,
+                0.6
+              ]
+            ],
+            "text": "Ec/No = pilot ÷ total"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Release 99, FDD. Example values"
+          }
+        ],
+        "duration": 7.4
+      },
+      "on_screen_text": "Ec/No = pilot ÷ total power in carrier bandwidth",
+      "visual": "What the phone receives in the carrier's measurement bandwidth, stacked as blocks: a small pilot block under the rest, with one Carrier RSSI bracket around the total.",
+      "animation": "The pilot block and the rest rise into the stack. The banner names the pilot, then the total in the carrier bandwidth, then the ratio.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.2,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Strong pilot, poor Ec/No",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0.5,
+              0.5
+            ],
+            "label": "This cell"
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "at": [
+              2,
+              1
+            ],
+            "label": "Other cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.1,
+              2.3
+            ],
+            "label": "Phone"
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p"
+          },
+          {
+            "from": "n",
+            "to": "p",
+            "dashed": true,
+            "bad": true,
+            "t": 3.2
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Check for interference"
+          },
+          {
+            "t": 1.8,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "Own cell can interfere",
+            "kind": "packet",
+            "repeat": true
+          },
+          {
+            "t": 3.5,
+            "route": [
+              "n",
+              "p"
+            ],
+            "text": "So can other cells",
+            "kind": "reject",
+            "repeat": true
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.4,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "notes": [
+          {
+            "t": 1.8,
+            "text": "Multipath: not perfectly orthogonal"
+          }
+        ],
+        "duration": 5.2
+      },
+      "on_screen_text": "Check interference: own cell and others",
+      "visual": "The phone is served by this cell while a second cell, shown only as dashed interference, also reaches it.",
+      "animation": "A downlink pulse from the serving tower lights first, then a red dashed path from the other tower appears and pulses.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.4,
+      "scene_module": "stack-3d",
+      "params": {
+        "title": "Uplink: RTWP",
+        "parts": [
+          "Noise",
+          "Signals"
+        ],
+        "tones": [
+          "muted",
+          "pink"
+        ],
+        "total": "RTWP",
+        "stages": [
+          {
+            "t": 0.4,
+            "values": [
+              [
+                0.25,
+                0.3
+              ]
+            ],
+            "text": "The network side measures it"
+          },
+          {
+            "t": 2.4,
+            "values": [
+              [
+                0.25,
+                0.3
+              ]
+            ],
+            "text": "Total received wideband power"
+          },
+          {
+            "t": 3.9,
+            "values": [
+              [
+                0.25,
+                0.3
+              ]
+            ],
+            "text": "Receiver noise is included"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Release 99, FDD. Example values"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "RTWP includes receiver noise",
+      "visual": "What the network's receiver picks up, stacked: its own noise at the bottom, received signals above, and one RTWP bracket around both.",
+      "animation": "The noise block lands first, signals stack on it, and the bracket spans both as the banner names them.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.8,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "If interference rises",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0.5,
+              0.5
+            ],
+            "label": "This cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.4,
+              2.3
+            ],
+            "label": "Phone"
+          },
+          {
+            "id": "q",
+            "kind": "phone",
+            "at": [
+              0.2,
+              2
+            ],
+            "label": "Phone 2"
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s"
+          },
+          {
+            "from": "q",
+            "to": "s"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Uplink interference rises"
+          },
+          {
+            "t": 2.1,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "Affected phones may need",
+            "kind": "packet",
+            "repeat": true
+          },
+          {
+            "t": 3.5,
+            "route": [
+              "q",
+              "s"
+            ],
+            "text": "More transmit power",
+            "kind": "packet",
+            "repeat": true
+          },
+          {
+            "t": 5,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "To hold their SIR target",
+            "kind": "packet",
+            "repeat": true
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.4,
+            "node": "s",
+            "kind": "bad"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "SIR: signal-to-interference ratio"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "Affected phones may need to transmit harder",
+      "visual": "The tower's receiver is marked as suffering more uplink interference, and two affected phones send uplink toward it.",
+      "animation": "The mark appears on the tower as the interference rises, then uplink pulses travel from each phone up to it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 6.6,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Read both",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "at": [
+              0.5,
+              0.5
+            ],
+            "label": "This cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.4,
+              2.3
+            ],
+            "label": "Phone"
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Read both readings"
+          },
+          {
+            "t": 1.2,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "Downlink: Ec/No, at phone",
+            "kind": "packet",
+            "repeat": true
+          },
+          {
+            "t": 3,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "Uplink: RTWP, at network",
+            "kind": "packet",
+            "repeat": true
+          },
+          {
+            "t": 4.8,
+            "text": "Neither alone proves cause"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.9,
+            "node": "p",
+            "kind": "ok"
+          },
+          {
+            "t": 3.7,
+            "node": "s",
+            "kind": "ok"
+          },
+          {
+            "t": 4.9,
+            "node": "p",
+            "kind": "ask"
+          },
+          {
+            "t": 4.9,
+            "node": "s",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.6
+      },
+      "on_screen_text": "Ec/No: downlink. RTWP: uplink.",
+      "visual": "The same tower and phone: the downlink is read at the phone, the uplink at the network, and then both get a question mark for the cause.",
+      "animation": "A pulse goes down and the phone is ticked, a pulse goes up and the tower is ticked, then both marks turn to questions.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

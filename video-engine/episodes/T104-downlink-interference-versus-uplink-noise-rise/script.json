@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T104",
+  "inputs_hash": "sha256:67c1cd7579adfc2a7f73b1e3457abc4ecd4e052e43ccd8bb74e997cbff3dc679",
+  "learning_outcome": "The viewer can say which side measures each direction in Release 99 FDD: the phone reports Ec/No for the downlink, the network measures RTWP for the uplink, and neither reading alone proves a cause.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Bad calls in a 3G cell: downlink trouble, or uplink?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 FDD, the phone checks the downlink: pilot power against total received power. That's Ec/No.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "curiosity",
+      "narration": "Strong pilot but poor Ec/No? Check interference from its own cell or others.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c06",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "The network measures the uplink: RTWP, total received power including receiver noise.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "RTWP",
+          "say": "R T W P"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "If uplink interference rises, affected phones may need to transmit harder to hold their signal-to-interference target.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So read both: Ec/No for the downlink, RTWP for the uplink. Neither alone proves the cause.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        },
+        {
+          "term": "RTWP",
+          "say": "R T W P"
+        }
+      ]
+    }
+  ]
+}

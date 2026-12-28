@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "topic_id": "T104",
+  "content_hash": "sha256:79ca4652453eff279c9063b58d910aa9605b9d07aa591b94bf110b82e9472627",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "If it rises, phones may need to transmit harder to hold their signal-to-interference target.",
+          "problem": "A rise in RTWP alone does not establish that the interference seen by a particular phone’s uplink has risen. RTWP includes that phone’s own received signal, so its increase can also raise the total. The sentence implies that any RTWP rise can create a need for higher transmit power.",
+          "correction": "If uplink interference rises, affected phones may need to transmit harder to hold their signal-to-interference target.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+          "locator": "TS 25.215 Release 1999, clause 5.2.1, PDF page 12",
+          "source_quote": "The received wide band power, including noise generated in the receiver, within the bandwidth defined by the pulse shaping filter.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.215 quote defines RTWP as total wideband power including receiver noise, so a rise in RTWP does not by itself show that a given phone's uplink interference has risen. The power control rule in c04 is about signal-to-interference ratio, so beat 5 now starts from uplink interference rising and no longer cites c01. The beat 5 picture still says 'If RTWP rises' and 'RTWP rises at the receiver'; the storyboard step should change both to uplink interference. The description, third hook payoff and expert question were aligned."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "Ec/No compares the pilot with all the power the phone receives.",
+          "problem": "The denominator is UTRA carrier RSSI within the receiver pulse-shaping filter bandwidth, including receiver noise; it is not all power received across all frequencies.",
+          "correction": "Ec/No compares the pilot’s received code power with total received power in the carrier measurement bandwidth.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+          "locator": "TS 25.215 Release 1999, clauses 5.1.3 and 5.1.5, PDF pages 8–9",
+          "source_quote": "The received wide band power, including thermal noise and noise generated in the receiver, within the bandwidth defined by the receiver pulse shaping filter.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote limits RSSI to the receiver filter bandwidth, so 'all the power the phone receives' is too broad. The Instagram caption now says 'total carrier power the phone receives', which matches c02 and is simpler than the proposed wording. The narration says 'total received power', not all power, and is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'strong pilot but poor Ec/No: check interference from its own cell or others' a fair first check, given that own-cell load also raises RSSI?",
+    "Is it fair to say that affected phones may need to transmit harder when uplink interference rises? The cited text covers only holding the SIR target; the rest is reasoning from that rule.",
+    "Is 'E C over N O' the natural spoken form of Ec/No for field engineers, or would 'E C N O' be better?",
+    "Is 'the network measures the uplink' precise enough for RTWP, or should the narration name the Node B?"
+  ]
+}

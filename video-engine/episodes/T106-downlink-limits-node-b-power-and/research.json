@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "topic_id": "T106",
+  "inputs_hash": "sha256:37d6c9a30ff13640d4003e3080555bdd19be6fa1947f461e953cde1738acd26d",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Node B downlink power has a ceiling. The network measures a carrier's total transmitted power as a ratio of the cell's configured maximum transmission power.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.2.4, PDF page 12",
+        "excerpt": "transmitted carrier power, is the ratio between the total transmitted power and the maximum transmission power.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "Universitat Politècnica de Catalunya (GRCM)",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 4 (downlink capacity analysis)",
+          "excerpt": "the system will be considered to have reached the capacity peak when one of the bs in the scenario is transmitting at its maximum power.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Downlink code tree rule: a channelisation code can be given to a UE only if no code between it and the root, and no code in the branch below it, is already assigned.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+        "locator": "OVSF code tree section (Figure 8-1), PDF page 47",
+        "excerpt": "in the downlink a channelisation code can be assigned to a ue if and only if no other code on the path from the specific code to the root of the tree or in the sub-tree below the specific code is assigned.",
+        "version": "V6.3.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:30cf3f4217d1d54277c66988e6f1a9e13a7625740c12a0fa5570898d992da34d"
+      },
+      "cross_checks": [
+        {
+          "title": "Orthogonal variable spreading code (OVSF) allocation telecommunications network",
+          "publication": "US Patent US7054294B2 (Google Patents)",
+          "type": "other",
+          "url": "https://patents.google.com/patent/US7054294B2/en",
+          "locator": "description, code allocation restrictions",
+          "excerpt": "subtree are busy, and no other smaller spreading factor code on the path to the root of the tree can be used (they are unavailable).",
+          "version": "B2",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Downlink codes are scarce. A UE holding more bit rate than it needs (a low spreading factor) must be moved to a code with a higher spreading factor.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+        "locator": "clause 7.1.2.3, PDF page 44",
+        "excerpt": "since downlink channelisation codes are a scarce resource, a ue with a too high, allocated gross bit rate (low spreading factor) must be reconfigured and use a more appropriate channelisation code (with higher spreading factor).",
+        "version": "V6.3.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:30cf3f4217d1d54277c66988e6f1a9e13a7625740c12a0fa5570898d992da34d"
+      },
+      "cross_checks": [
+        {
+          "title": "Holma & Toskala, WCDMA for UMTS, chapter 11: High-speed downlink packet access",
+          "publication": "John Wiley & Sons, 2002 (copy hosted at sites.pitt.edu)",
+          "type": "book",
+          "url": "https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+          "locator": "clause 11.1, PDF page 2",
+          "excerpt": "reserving the code tree for a very high peak rate with low actual duty cycle is obviously not a very efficient use of code resources.",
+          "release": "Rel-99/Rel-5",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "HSDPA's data channel (HS-DSCH, FDD) uses channelisation codes of one fixed spreading factor, SF16. It does not change the spreading factor to change the rate.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "clause 5.2.4.1, PDF page 13",
+        "excerpt": "hs-dsch relies on channelisation codes at a fixed spreading factor, sf=16.",
+        "version": "V5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "Holma & Toskala, WCDMA for UMTS, chapter 11: High-speed downlink packet access",
+          "publication": "John Wiley & Sons, 2002 (copy hosted at sites.pitt.edu)",
+          "type": "book",
+          "url": "https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+          "locator": "clause 11.2, PDF page 2",
+          "excerpt": "with hsdpa, two of the most fundamental features of wcdma, variable sf and fast power control, are disabled and replaced by means of adaptive modulation and coding",
+          "release": "Rel-5",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In HSDPA one UE can get several codes in the same TTI, and several UEs can also be code-multiplexed within that TTI.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "clause 5.2.4.1, PDF page 13",
+        "excerpt": "a ue may be assigned multiple channelisation codes in the same tti, depending on its ue capability. furthermore, multiplexing of multiple ues in the code domain within a hs-dsch tti is allowed.",
+        "version": "V5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "Holma & Toskala, WCDMA for UMTS, chapter 11: High-speed downlink packet access",
+          "publication": "John Wiley & Sons, 2002 (copy hosted at sites.pitt.edu)",
+          "type": "book",
+          "url": "https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+          "locator": "PDF page 15",
+          "excerpt": "with time and code multiplexing of users, these theoretical data rates can be achieved by a single user or divided between several users.",
+          "release": "Rel-5",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Per cell, the controlling RNC assigns HSDPA resources to the Node B, including the power that can be used for HS-DSCH and its control channel HS-SCCH.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "clause 10 Resource management, PDF page 28",
+        "excerpt": "power that can be used for hs-dsch, i.e. for hs-dschs and hs-scchs. the hs-dsch resources are assigned by the crnc to a node b on a cell basis.",
+        "version": "V5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "Holma & Toskala, WCDMA for UMTS, chapter 11: High-speed downlink packet access",
+          "publication": "John Wiley & Sons, 2002 (copy hosted at sites.pitt.edu)",
+          "type": "book",
+          "url": "https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+          "locator": "PDF page 15",
+          "excerpt": "this way, the network can match the allocated power/code resources to the terminal capabilities and data requirements of the active terminals.",
+          "release": "Rel-5",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "With adaptive modulation and coding, transmit power is held constant over a frame interval, and the modulation and coding change to match the user's signal quality.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.950: UTRA high speed downlink packet access",
+        "publication": "ETSI TR 125 950",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125950/04.00.00_60/tr_125950v040000p.pdf",
+        "locator": "clause 5.1 Adaptive modulation and coding, PDF page 8",
+        "excerpt": "with amc, the power of the transmitted signal is held constant over a frame interval, and the modulation and coding format is changed to match the current received signal quality or channel conditions.",
+        "version": "V4.0.0",
+        "release": "Rel-4 (study report; HSDPA itself is Rel-5)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:59344e345bfa76f3d8b60129e29d06f7e79f4c0ddf96ca9dd9e597d099686a99"
+      },
+      "cross_checks": [
+        {
+          "title": "Holma & Toskala, WCDMA for UMTS, chapter 11: High-speed downlink packet access",
+          "publication": "John Wiley & Sons, 2002 (copy hosted at sites.pitt.edu)",
+          "type": "book",
+          "url": "https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+          "locator": "clause 11.2, PDF page 2",
+          "excerpt": "with hsdpa, two of the most fundamental features of wcdma, variable sf and fast power control, are disabled and replaced by means of adaptive modulation and coding",
+          "release": "Rel-5",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "'HSDPA has no power control at all.' Too broad. The HS-DSCH drops fast power control, but the associated dedicated channel stays. Do not say HSDPA power never changes: c07 only says it is held constant over a frame interval.",
+    "'HSDPA adds extra power or extra codes.' It takes its codes and power from the same cell. The RNC assigns what HS-DSCH and HS-SCCH may use.",
+    "'Any free code in the tree can be used.' A code is blocked if a code above it on the path to the root, or below it in its branch, is already in use.",
+    "'Low spreading factor means low rate.' It is the reverse: a low spreading factor means a high bit rate and takes a bigger share of the code tree.",
+    "'The uplink runs out of codes in the same way.' Per TR 25.922 (PDF page 45), every UE has its own uplink code tree, so uplink codes are not short in the same way.",
+    "'HSDPA gives all the codes to one user at a time.' Several UEs can also be code-multiplexed in the same TTI."
+  ],
+  "surprising_facts": [
+    "One badly placed low-rate code can block high-rate codes: TR 25.922 (PDF page 47) warns that random assignment of large-SF codes may preclude a large number of small-SF codes.",
+    "The dedicated channel in Rel-99 downlink reserves code space for the peak rate of the connection, even if the data is rarely at that peak (Holma & Toskala, PDF pages 1 and 2).",
+    "The Rel-4 study report TR 25.950 has simulations with spreading factor 32 and up to 20 or 28 codes (PDF page 25). The Rel-5 specification fixed SF16. Do not show SF32 as HSDPA.",
+    "Holma & Toskala say HSDPA scheduling can give most of the cell capacity to one user for a very short time when conditions are favourable (PDF page 3)."
+  ],
+  "visual_opportunities": [
+    "A code tree (SF1, SF2, SF4 and so on) where lighting one code greys out its whole branch below and the path up to the root.",
+    "A single power bar for one cell with a maximum line, split into blocks, with an HSDPA block (HS-DSCH plus HS-SCCH) set by the RNC. Keep the block sizes illustrative, with no percentages.",
+    "Rel-99 side: each user holds a code of a different size and its power rises and falls. HSDPA side: a fixed set of SF16 codes reshuffled between users every TTI.",
+    "A user near the mast and one far away: same HSDPA power for the frame interval, different modulation and coding."
+  ]
+}

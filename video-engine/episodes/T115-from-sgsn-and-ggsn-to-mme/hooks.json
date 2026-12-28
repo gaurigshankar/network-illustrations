@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T115",
+  "inputs_hash": "sha256:77e6f7f35395dc7315c4fccd24dc2c12ebcd270cb972941f9a81938b1f2a327e",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Did LTE simply swap the SGSN for an MME, and the GGSN for a P-GW?",
+      "framework": "Common assumption as a question",
+      "payoff_beat": "No: the roles span three logical functions, and the SGSN and GGSN can remain for 2G and 3G.",
+      "supporting_claim_ids": [
+        "c09",
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Two core nodes in GPRS, three core functions in this LTE picture. So which one replaced the SGSN?",
+      "framework": "Counting mismatch",
+      "payoff_beat": "No single function is a straight replacement, and the SGSN itself can remain.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Interview question: is the MME just an SGSN with a new name?",
+      "framework": "Interview question",
+      "payoff_beat": "It takes signalling jobs, while a separate function, the S-GW, locally anchors handovers between eNodeBs.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The LTE core arrived. Why can an SGSN still be there?",
+      "framework": "Visible consequence",
+      "payoff_beat": "It stays for 2G and 3G and gains signalling for mobility with LTE access.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "How can an MME work with a legacy Gn/Gp SGSN?",
+      "framework": "Puzzle",
+      "payoff_beat": "The MME provides the Gn functionality specified between two Gn/Gp SGSNs.",
+      "supporting_claim_ids": [
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The chosen hook states the common two-for-two assumption, and the last beat answers it directly. The middle shows what the SGSN did, how Release 8 places signalling and local handover anchoring in separate logical functions, and which specific functions the MME and P-GW provide towards a legacy Gn/Gp SGSN. Release limits are spoken where they first matter."
+}

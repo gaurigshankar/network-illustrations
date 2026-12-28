@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T100",
+  "inputs_hash": "sha256:bdb32a43a107ee17241a37c213c5decc50472016ddca5ba7309afc7cb65f3258",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your 3G phone shows no service. Is it coverage, the SIM, or a refused registration?",
+      "framework": "Real diagnostic question",
+      "payoff_beat": "The last beat separates the no-acceptable-cell case from limited service and says what to check.",
+      "supporting_claim_ids": [
+        "c02",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "A 3G phone can camp on a cell and still not have normal service. Why?",
+      "framework": "Counterintuitive fact",
+      "payoff_beat": "Limited service is explained, with its possible causes.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "No service on 3G: has the phone found no acceptable cell, or one it can't use normally?",
+      "framework": "Either-or question",
+      "payoff_beat": "The two states are separated and matched to checks.",
+      "supporting_claim_ids": [
+        "c08",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "This 3G phone can only attempt emergency calls. What went wrong?",
+      "framework": "Visible symptom",
+      "payoff_beat": "The causes behind limited service are named.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: a 3G phone has no normal service. What do you check first?",
+      "framework": "Interview prompt",
+      "payoff_beat": "The first check is whether the phone has found an acceptable cell.",
+      "supporting_claim_ids": [
+        "c02",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one split: no acceptable cell, or a cell with limited service. The hook names three suspects and the last beat sorts them. Cell barring gets a brief mention as a check, because lack of coverage is not the only reason a phone may have no acceptable cell. Registration refusals are limited to certain ones, because not every reject leads to this state. Release 99 is named in the narration because the sources are Release 99 texts. Automatic or manual network selection and SIM invalidation after a refusal are left out of the narration to keep one idea."
+}

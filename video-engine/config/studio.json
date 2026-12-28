@@ -8,8 +8,8 @@
   "frames": {"model": "sonnet", "max_usd": 0.6}
  },
  "factcheck": {"tool": "codex", "effort": "high", "timeout_min": 20},
- "max_correction_rounds": 2,
- "max_visual_rounds": 2,
+ "max_correction_rounds": 4,
+ "max_visual_rounds": 3,
  "max_fix_retries": 2,
  "plain_scenes": ["state-timeline", "sequence-diagram", "hop-path", "led-panel"],
  "max_text_card_beats": 2

@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "playlist_id": "3g-chapter-5-troubleshooting",
+ "series": "3G (WCDMA) series, chapter 5",
+ "title": "3G troubleshooting explained: coverage, interference and dropped calls (UMTS/WCDMA)",
+ "description": "How to think through common 3G (UMTS/WCDMA) faults, one short at a time: pilot strength and quality (CPICH RSCP and Ec/No), no service, coverage holes, weak indoor signal, pilot pollution, uplink and downlink limits, missing neighbours, dropped calls, and a 3G icon with no data. Each video is about 30 seconds. Watch in order.\n\nThese are first checks, not a diagnosis: tools, names and limits differ by vendor and operator. Simplified for learners; telecom engineers, please correct us. Narration is synthetic (text-to-speech). Sources are listed in each video's description.\n\nHop by Bit: networking and telecom, one hop at a time.",
+ "note": "Written 2026-12-28. The author creates the playlist. Leave out any video the author has not approved. Chapters 1 and 4 have no videos yet.",
+ "videos": [
+  {
+   "position": 1,
+   "id": "T090",
+   "folder": "T090-what-cpich-rscp-means-pilot-signal",
+   "title": "What CPICH RSCP Means in 3G",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 2,
+   "id": "T091",
+   "folder": "T091-what-cpich-ec-no-means-pilot",
+   "title": "CPICH Ec/No Explained: Pilot Quality in 3G",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 3,
+   "id": "T092",
+   "folder": "T092-cpich-rscp-vs-ec-no-strong",
+   "title": "CPICH RSCP vs Ec/No: Strong Pilot, Poor Quality",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 4,
+   "id": "T100",
+   "folder": "T100-3g-step-one-what-no-service",
+   "title": "3G No Service: Coverage, SIM or Registration?",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 5,
+   "id": "T101",
+   "folder": "T101-no-service-vs-weak-signal-what",
+   "title": "No Service vs Weak Signal: What to Check First",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 6,
+   "id": "T102",
+   "folder": "T102-coverage-holes-where-3g-signal-disappears",
+   "title": "3G Coverage Holes: Causes and First Checks",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 7,
+   "id": "T103",
+   "folder": "T103-indoor-3g-is-weak-building-loss",
+   "title": "Why Indoor 3G Is Weak: Building Entry Loss",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 8,
+   "id": "T093",
+   "folder": "T093-pilot-pollution-too-many-strong-cells",
+   "title": "Pilot Pollution in 3G: Too Many Strong Cells",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 9,
+   "id": "T094",
+   "folder": "T094-uplink-interference-when-the-node-b",
+   "title": "Uplink Noise Rise in 3G: Why Coverage Can Shrink",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 10,
+   "id": "T104",
+   "folder": "T104-downlink-interference-versus-uplink-noise-rise",
+   "title": "Ec/No vs RTWP: Downlink or Uplink Interference?",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 11,
+   "id": "T095",
+   "folder": "T095-a-missing-neighbour-can-prevent-normal",
+   "title": "Missing Neighbour Cell: Can the Phone Still Report It?",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 12,
+   "id": "T096",
+   "folder": "T096-active-set-and-soft-handover-failure",
+   "title": "3G Active Set Update Failure Explained",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 13,
+   "id": "T097",
+   "folder": "T097-call-setup-failure-vs-dropped-call",
+   "title": "Call Setup Failure vs Dropped Call in 3G",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 14,
+   "id": "T098",
+   "folder": "T098-four-radio-side-hypotheses-to-test",
+   "title": "3G Call Drops: Four Radio Checks to Try First",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 15,
+   "id": "T105",
+   "folder": "T105-uplink-limits-noise-rise-and-ue",
+   "title": "UMTS Uplink Limits: Noise Rise and UE Power",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 16,
+   "id": "T106",
+   "folder": "T106-downlink-limits-node-b-power-and",
+   "title": "3G Downlink Limits: Power and the Code Tree",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 17,
+   "id": "T107",
+   "folder": "T107-idle-reselection-vs-connected-mode-2g",
+   "title": "Idle Reselection vs 3G to 2G Handover",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 18,
+   "id": "T108",
+   "folder": "T108-3g-icon-but-no-data-do",
+   "title": "3G Icon but No Data: What to Check",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 19,
+   "id": "T109",
+   "folder": "T109-a-radio-problem-or-a-packet",
+   "title": "No Data in 3G: Radio or Packet Core Problem?",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 20,
+   "id": "T110",
+   "folder": "T110-drive-tests-and-kpis-complement-each",
+   "title": "Drive Tests and KPIs: Check the Definition First",
+   "gates": "pending author review",
+   "uploaded": false
+  }
+ ]
+}

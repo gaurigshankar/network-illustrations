@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "topic_id": "T100",
+  "inputs_hash": "sha256:f91a139d72829b52dac5cff8852bd19710b4d89419afcfb4ae4b565726966877",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "A cell can be detectable but unacceptable because it is barred or fails the cell-selection criteria. The on-screen text “No cell: coverage” and the picture of a phone with no cell reinforce the same incorrect diagnosis.",
+          "fix": "No acceptable cell: check radio coverage and cell availability. With limited service, check the network, SIM and registration. Label the first picture “No acceptable cell” rather than “No cell.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The Instagram text implies that finding no acceptable cell identifies a coverage problem. A detectable cell can instead be unacceptable because it is barred or fails the cell-selection criteria.",
+          "fix": "For the first, check radio coverage and cell availability.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "Not finding an acceptable cell does not prove the phone is out of radio coverage. A detectable cell may be barred or fail the cell-selection criteria. The published YouTube text correctly makes this distinction, but claim c03 contradicts it.",
+          "fix": "If the phone finds no acceptable cell, it is not camped on a cell and continues searching.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The unqualified reference to a refused registration suggests any registration rejection can lead to this limited-service case. The cited Release 99 procedure excludes location-registration reject causes 14 and 15 from the general transition to any-cell selection.",
+          "fix": "That can mean no suitable cell on its selected network, no SIM, or certain registration refusals.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: no beat may suggest that finding no acceptable cell proves a coverage fault; the narration already says check coverage and cell barring, keep that. Drop c03 from every beat. Keep the look 3d. In every beat where the phone has found no cell, draw it with off: 0 so its signal bars are dark; a phone in limited service is camped, so its bars are lit.",
+          "fix": "Story: no beat or hook cites c03, and the narration does not say that finding no acceptable cell proves a coverage fault. The takeaway line 'Check coverage and cell barring' is kept word for word, supported by c08 and c07. Storyboard: keep the look 3d. Where a phone has found no acceptable cell (b02 and the left phone in b05), draw it with off: 0 so its bars are dark. A phone in limited service is camped (c01), so its bars stay lit in b03 and on the right in b05. Separately, to meet the scope rule, 'In classic 3G' in beat 2 becomes 'In Release 99', and the first sentence of both descriptions now names Release 99, because every excerpt is from a Release 99 text.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "At 13.21s the tick on the 'Acceptable' cell is only a tiny dot, far smaller than the red cross badge on the barred cell. The banner already says an acceptable cell has appeared, but the tick is barely visible on a phone.",
+          "fix": "Make the tick badge the same size as the cross badge, and have it reach full size earlier so it holds before the beat ends.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "By the end all three lamps are lit red together. This can read as all three faults being present at once, while the narration says any of them ('or') can cause limited service. Only the small grey subtitle corrects this.",
+          "fix": "Highlight only the lamp being named and dim earlier ones to an outline. Alternatively, keep them lit but put a visible 'or' between the lamps.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The beat drops the 3D city, phone and cell for a flat lamp panel on a plain background. It looks like it comes from a different video, and the viewer loses the link to the SOS-only phone.",
+          "fix": "Keep the dimmed city and the SOS-only phone behind or above the three lamps.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

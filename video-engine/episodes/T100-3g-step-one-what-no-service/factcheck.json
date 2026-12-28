@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "topic_id": "T100",
+  "content_hash": "sha256:cc7d828393e631fa9494e2c7a4b00c1476e1e4a19be106b49c4b2cc5a7fbce68",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "No acceptable cell points to coverage. With limited service, check network, SIM and registration.",
+          "problem": "A cell can be detectable but unacceptable because it is barred or fails the cell-selection criteria. The on-screen text “No cell: coverage” and the picture of a phone with no cell reinforce the same incorrect diagnosis.",
+          "correction": "No acceptable cell: check radio coverage and cell availability. With limited service, check the network, SIM and registration. Label the first picture “No acceptable cell” rather than “No cell.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf#page=13",
+          "locator": "3GPP TS 25.304 Release 99, clause 4.3, PDF page 13",
+          "source_quote": "The cell is not barred",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 25.304 clause 4.3 makes 'not barred' a condition for an acceptable cell, and claim c07 says a barred cell cannot be selected even for emergency calls. So having no acceptable cell does not by itself prove a coverage fault. The takeaway now says to check coverage and cell barring. I used 'cell barring' instead of the suggested 'cell availability' because it is more specific and c07 supports it. Storyboard: in b05, change the on-screen text 'No cell: coverage' to include barring, and label the first phone 'No acceptable cell'."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "The first points to coverage.",
+          "problem": "The Instagram text implies that finding no acceptable cell identifies a coverage problem. A detectable cell can instead be unacceptable because it is barred or fails the cell-selection criteria.",
+          "correction": "For the first, check radio coverage and cell availability.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf#page=13",
+          "locator": "3GPP TS 25.304 Release 99, clause 4.3, PDF page 13",
+          "source_quote": "The cell selection criteria are fulfilled",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The caption made the same over-diagnosis as beat 5. The verified clause 4.3 quote shows that a cell must also meet the selection criteria to be acceptable, and c07 supports the barred-cell case. The caption now says to check coverage and cell barring. The description, rationale, third title and expert question were changed to match."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02 (claim c03)",
+          "severity": "major",
+          "quote": "no acceptable cell at all (true out of coverage)",
+          "problem": "Not finding an acceptable cell does not prove the phone is out of radio coverage. A detectable cell may be barred or fail the cell-selection criteria. The published YouTube text correctly makes this distinction, but claim c03 contradicts it.",
+          "correction": "If the phone finds no acceptable cell, it is not camped on a cell and continues searching.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+          "locator": "3GPP TS 25.304 Release 99, clause 4.3, PDF page 13",
+          "source_quote": "The cell is not barred",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows an acceptable cell must also not be barred, so finding none does not prove the phone is out of coverage. The narration never said it did, so its wording stays. The fault is the parenthetical in claim c03. Corrected claim c08 drops it and replaces c03 wherever the story cited it."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "major",
+          "quote": "That can mean no suitable cell on its selected network, no SIM, or a refused registration.",
+          "problem": "The unqualified reference to a refused registration suggests any registration rejection can lead to this limited-service case. The cited Release 99 procedure excludes location-registration reject causes 14 and 15 from the general transition to any-cell selection.",
+          "correction": "That can mean no suitable cell on its selected network, no SIM, or certain registration refusals.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+          "locator": "3GPP TS 25.304 Release 99, clause 5.2.2.4, PDF page 17",
+          "source_quote": "except if the LR is rejected with cause #14 or cause #15",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote excludes location registration rejects with cause #14 or #15, and claim c02 lists specific responses only. Beat 4 now says 'certain registration refusals', and the description and expert question match. The hook stays because it only asks whether a refusal is the cause."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: no beat may suggest that finding no acceptable cell proves a coverage fault; the narration already says check coverage and cell barring, keep that. Drop c03 from every beat. Keep the look 3d. In every beat where the phone has found no cell, draw it with off: 0 so its signal bars are dark; a phone in limited service is camped, so its bars are lit.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Story: no beat or hook cites c03, and the narration does not say that finding no acceptable cell proves a coverage fault. The takeaway line 'Check coverage and cell barring' is kept word for word, supported by c08 and c07. Storyboard: keep the look 3d. Where a phone has found no acceptable cell (b02 and the left phone in b05), draw it with off: 0 so its bars are dark. A phone in limited service is camped (c01), so its bars stay lit in b03 and on the right in b05. Separately, to meet the scope rule, 'In classic 3G' in beat 2 becomes 'In Release 99', and the first sentence of both descriptions now names Release 99, because every excerpt is from a Release 99 text."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c06",
+    "c07",
+    "c08"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to use the on-screen words 'no service' for both the no-acceptable-cell case and limited service, given that many phones show 'emergency calls only' for the second?",
+    "Are coverage and cell barring the right first checks when a phone finds no acceptable cell, given that a phone radio fault could also leave it without one?",
+    "Is 'certain registration refusals' a clear enough short form for the responses listed in TS 23.122 clause 3.5, given that TS 25.304 clause 5.2.2.4 excepts causes #14 and #15?"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "topic_id": "T111",
+  "inputs_hash": "sha256:6d080e87dfa1093cd6b30a1b4734155c1723261475d31bcfaa78fbe9822d86ef",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The cited clause 5 objective describes UE–RNC-or-corresponding-node–UE, a round trip. The picture instead shows a one-way span from the phone to the eNodeB. The same report's more specific user-plane requirement is under 5 ms one way for a small IP packet under unloaded conditions. The draft therefore assigns the 10 ms figure to the wrong path and omits the conditions of the specific requirement.",
+          "fix": "Change the narration to: “The requirement was under five milliseconds one way for a small IP packet in an unloaded network.” Label the span “One way: under 5 ms” and identify it as an unloaded-network requirement, not a measured result.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "These descriptions omit that the cited below-10-ms objective is a UE-to-network-to-UE round trip. Read with the video's phone-to-eNodeB graphic, they imply a one-way figure. Clause 6.2.2 separately specifies a conditional under-5-ms one-way requirement.",
+          "fix": "Replace both references with: “TR 25.913 specified under 5 ms one way for a small IP packet in an unloaded network; this was a requirement, not a measured result.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "TR 25.913 lists the possibility of a sub-10 ms UE–RNC-or-corresponding-node–UE round trip as an early objective. Its detailed latency requirement instead specifies less than 5 ms one way between the UE and RAN edge at the IP layer, under unloaded conditions for a small IP packet. The narration and diagram omit those conditions and make the round-trip figure sound like the detailed requirement for any user-data exchange.",
+          "fix": "The detailed target was under five milliseconds one way between the phone and the radio network edge, for a small IP packet under unloaded conditions. Show one arrow, not a round trip.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The YouTube description and the separate published explanation present the early round-trip objective without distinguishing it from the detailed, conditional one-way requirement in the same report.",
+          "fix": "Replace both explanations with: “TR 25.913 specified a user-plane target of under 5 ms one way between the UE and RAN edge at the IP layer, for a small IP packet under unloaded conditions. It was a design requirement, not a measured result.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "Node B, RNC and Iub describe the 3GPP UMTS/UTRAN architecture, not every 3G system. The narration, scene labels and published descriptions repeatedly present this as the architecture of 3G in general; 3G also includes other radio-access families such as CDMA2000.",
+          "fix": "Say “In 3G UMTS, each Node B connects to an RNC over Iub,” and identify the 3G side of the comparison as UMTS or UTRAN in the cover, scenes and published descriptions.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: in b05 and in both descriptions drop the ten-millisecond round trip. Either use the checker's requirement (under five milliseconds one way between phone and radio-network edge, for a small IP packet in an unloaded network, a requirement and not a measurement) with a verified quote from clause 6.2.2, or, if the quote cannot be verified, state only that lower latency was an objective, with no number.",
+          "fix": "The ten-millisecond round trip is removed from the narration, the YouTube description, the pinned comment, the spare hook and the expert questions; the Instagram caption never had it. The finding carries no quote from TR 25.913 clause 6.2.2, and none of the supplied claims covers the under-five-millisecond requirement, so that number cannot be used. The note's fallback applies: lower latency is stated as a design aim, with no number, supported by c01 ('important parts of such a long-term evolution include reduced latency'). For the storyboard step: beat b05 must drop 'Round trip below 10 ms' from its message label, on-screen text, visual and animation notes, and must not show any other latency figure.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: change only the picture title of b04: 'Goal: fewer interfaces' says more than the source, which asks to simplify and minimise the interfaces introduced. Use 'Goal: keep it simple'. Keep everything else.",
+          "fix": "The c05 excerpt says the architecture shall 'simplify and minimize the introduced number of interfaces where possible'. 'Goal: fewer interfaces' reads as a promised reduction compared with 3G, which the excerpt does not say. The storyboard step should change only the b04 picture title to 'Goal: keep it simple'. The narration already matches the source, so the story is unchanged.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The 'UMTS Node B' labels are much smaller than the other node labels and are hard to read on a phone, especially once dimmed in the second tile.",
+          "fix": "Enlarge these labels to match the '4G eNodeB' labels, and keep the dimmed UMTS group a little brighter so the comparison stays readable.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The yellow 'latency' bar is the same length in both tiles, including when 'lower latency' is spoken. The pipe shows higher data rate, but nothing shows delay getting lower.",
+          "fix": "Shorten the latency bar, or make the yellow dot's trip visibly quicker, as 'lower latency' is spoken. A small down arrow beside 'latency' would also work.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The ending answers 'Why no separate RNC' with 4G parts only. The RNC contrast from the opening never returns, so the payoff relies on the viewer remembering it. In the first b06 tile only the right eNodeB has a tick, while b04 ticked both.",
+          "fix": "Briefly show a faded or crossed-out RNC above the eNodeB pair as 'simpler radio network' is spoken. Tick both eNodeBs or neither.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The beat is two text cards with no picture of delay or measurement. The second card says the same thing twice ('Not measured' / 'Not a measured result'). The short connector between the cards reads like a step from one to the other.",
+          "fix": "Show a phone-to-network delay path tagged 'Design aim', with an empty stopwatch or gauge tagged 'Not a measured result'. Remove the connector and the repeated line.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

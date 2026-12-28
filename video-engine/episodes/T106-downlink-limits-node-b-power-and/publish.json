@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T106",
+  "inputs_hash": "sha256:0f4a8ef9fe1c592a078f36988efe256e1852e40cd63f2f6cffc8279d9274939d",
+  "titles": [
+    "3G Downlink Limits: Power and the Code Tree",
+    "WCDMA Code Tree: Why Spare Power Is Not Enough",
+    "UMTS Downlink Capacity: Power vs Channelisation Codes"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 FDD, a 3G cell's carrier power is measured against a maximum, and downlink codes are scarce too. Assigning a code on the tree blocks its path to the root and the branch below, so spare power does not by itself prove a free code. In Release 5 FDD, HSDPA data uses fixed spreading factor sixteen codes, and several users can share an interval. This is simplified: the code tree is described by its assignment rule only.\n\nSources: 3GPP TS 25.215 (Release 99), 3GPP TR 25.922 (Release 6), 3GPP TS 25.308 (Release 5).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 FDD, a 3G cell's carrier power is measured against a maximum, and codes are scarce too. Assigning a code blocks its path to the root and the branch below. So check both: spare power does not by itself prove a free code."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#WCDMA",
+    "#HSDPA",
+    "#3G",
+    "#Telecom",
+    "#RAN",
+    "#NetworkEngineering"
+  ],
+  "pinned_comment": "Two separate checks on a 3G downlink: is there power left, and is there a free code on the tree? One does not by itself prove the other.",
+  "engagement_question": "When a 3G cell is short of downlink capacity, which do you check first: power or codes?",
+  "references": [
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.2.4, PDF page 12: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, PDF page 4 (downlink capacity analysis): https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "3GPP TR 25.922: Radio resource management strategies, OVSF code tree section (Figure 8-1), PDF page 47: https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+    "Orthogonal variable spreading code (OVSF) allocation telecommunications network, description, code allocation restrictions: https://patents.google.com/patent/US7054294B2/en",
+    "3GPP TR 25.922: Radio resource management strategies, clause 7.1.2.3, PDF page 44: https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+    "Holma & Toskala, WCDMA for UMTS, chapter 11: High-speed downlink packet access, clause 11.1, PDF page 2: https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+    "3GPP TS 25.308: HSDPA; Overall description; Stage 2, clause 5.2.4.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+    "Holma & Toskala, WCDMA for UMTS, chapter 11: High-speed downlink packet access, clause 11.2, PDF page 2: https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+    "Holma & Toskala, WCDMA for UMTS, chapter 11: High-speed downlink packet access, PDF page 15: https://sites.pitt.edu/~dtipper/hsdpa.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T106-downlink-limits-node-b-power-and/20261228T085642Z-6fa7bc/cover.png"
+}

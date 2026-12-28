@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "topic_id": "T099",
+  "inputs_hash": "sha256:4ac4ab02f89a942ce2d458044cdf5af13954b30b5941c78abf08c1df0637a8b7",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Uu is the radio interface between the UTRAN (the 3G radio network) and the phone (user equipment).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401 UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 3 (definitions), PDF page 8",
+        "excerpt": "uu: radio interface between utran and the user equipment",
+        "version": "3.10.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "Understanding UMTS Architecture: A Deep Dive into 3G Networks",
+          "publication": "RF Wireless World",
+          "type": "blog",
+          "url": "https://www.rfwireless-world.com/tutorials/umts-architecture-3g-network",
+          "locator": "UMTS architecture interfaces",
+          "excerpt": "uu interface: the air interface between the ue and the nodeb.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The Node B does the radio transmission and reception to and from the phone, and terminates the Iub interface towards the RNC. So Node B to RNC is Iub.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401 UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 3 (definitions), PDF page 8",
+        "excerpt": "node b: logical node in the rns responsible for radio transmission / reception in one or more cells to/from the ue the logical node terminates the iub interface towards the rnc.",
+        "version": "3.10.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "Iub Interface (glossary)",
+          "publication": "Mpirical",
+          "type": "other",
+          "url": "https://www.mpirical.com/glossary/iub-interface",
+          "locator": "glossary entry: Iub Interface",
+          "excerpt": "this interface is located on a umts network and is found between the rnc (radio network controller) and the node b.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Iur is a logical interface between two RNCs. It is drawn as point to point, but the physical path need not be a direct link.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401 UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 3 (definitions), PDF page 7",
+        "excerpt": "iur: logical interface between two rncs whilst logically representing a point to point link between rncs, the physical realisation need not be a point to point link.",
+        "version": "3.10.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "Iur Interface (glossary)",
+          "publication": "Mpirical",
+          "type": "other",
+          "url": "https://www.mpirical.com/glossary/iur-interface",
+          "locator": "glossary entry: Iur Interface",
+          "excerpt": "this interface is located on a umts network and is found between two rnc (radio network controller).",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Iu is not one link. Towards the packet-switched core it is called Iu-PS, and towards the circuit-switched core it is called Iu-CS.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.410 UTRAN Iu Interface: General Aspects and Principles",
+        "publication": "ETSI TS 125 410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+        "locator": "clause 4.1.1, PDF page 9",
+        "excerpt": "the iu interface towards the ps-domain of the core network is called iu-ps, and the iu interface towards the cs-domain is called iu-cs.",
+        "version": "3.8.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:233bf59b2bdae820f8be851bc79620c7e855c39be2fc8ee052a889e849737819"
+      },
+      "cross_checks": [
+        {
+          "title": "Understanding UMTS Architecture: A Deep Dive into 3G Networks",
+          "publication": "RF Wireless World",
+          "type": "blog",
+          "url": "https://www.rfwireless-world.com/tutorials/umts-architecture-3g-network",
+          "locator": "UMTS architecture interfaces",
+          "excerpt": "iu-cs is the interface between rnc and msc. iu-ps interface: connects the rnc to the packet-switched core network (ps-cn).",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Iu-CS is the interface between the radio network subsystem (the RNC side) and the MSC.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002 Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 6.2.1.2, PDF page 27",
+        "excerpt": "interface between the msc and rns (iu_cs interface) the interface between the msc and its rns is specified in the 25.41x-series of umts technical specifications.",
+        "version": "3.6.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "Iu-CS Interface (Circuit Switched) (glossary)",
+          "publication": "Mpirical",
+          "type": "other",
+          "url": "https://www.mpirical.com/glossary/iu-cs-interface-iu-cs-interface-circuit-switched",
+          "locator": "glossary entry: Iu-CS Interface",
+          "excerpt": "this is the interface in umts which links the rnc (radio network controller) with a 3g msc (3g mobile switching centre).",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Iu-PS is the interface between the radio network subsystem (the RNC side) and the SGSN, used for packet data and mobility management.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002 Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 6.2.2.2, PDF page 27",
+        "excerpt": "interface between sgsn and rns (iu_ps-interface) the rns-3g-sgsn interface is used to carry information concerning: - packet data transmission; - mobility management.",
+        "version": "3.6.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "Iu-PS Interface (Packet Switched) (glossary)",
+          "publication": "Mpirical",
+          "type": "other",
+          "url": "https://www.mpirical.com/glossary/iu-ps-interface-iu-ps-interface-packet-switched",
+          "locator": "glossary entry: Iu-PS Interface",
+          "excerpt": "this is the interface in umts which links the rnc (radio network controller) with a 3g sgsn (3g serving gprs support node).",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "From Rel-4, in the bearer-independent CS core, the user-traffic (bearer) side of Iu ends at a Media Gateway, which is controlled by an MSC Server. A single 'MSC' box at the end of Iu-CS is the Rel-99 picture.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.205 Bearer-independent circuit-switched core network; Stage 2",
+        "publication": "ETSI TS 123 205",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123205/04.11.00_60/ts_123205v041100p.pdf",
+        "locator": "clause 5.1.1.3, PDF page 13",
+        "excerpt": "the media gateway terminates the signalling over the mc interface from the (g)msc servers. it also terminates the bearer part of the signalling over the iu interface and the nb interface.",
+        "version": "4.11.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5ec830296cd3d9dac9021f59d3125ae60c98bf932173dfa810daa6bf4f2cd227"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 99, the Iu interface towards the broadcast domain is called Iu-BC, so Iu-CS and Iu-PS are not the full set of Iu interfaces.",
+      "kind": "fact",
+      "source": {
+        "title": "UTRAN Iu Interface: General Aspects and Principles",
+        "publication": "3GPP TS 25.410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+        "locator": "clause 4.1.1, PDF page 9",
+        "excerpt": "The Iu interface to the Broadcast domain is called Iu-BC.",
+        "version": "3.8.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:233bf59b2bdae820f8be851bc79620c7e855c39be2fc8ee052a889e849737819"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "Drawing Iu as one link from the RNC to 'the core'. It is Iu-CS and Iu-PS (c04). TS 25.410 clause 4.1.1 also defines a third, Iu-BC, for broadcast, so do not say Iu has only two forms. Saying 'two core domains' for voice and data is safe.",
+    "Thinking the Node B connects straight to the core. The Node B's link is Iub to the RNC (c02), and Iu starts at the RNC side.",
+    "Thinking Iur goes from a Node B to another Node B. It is RNC to RNC only (c03).",
+    "Assuming Iur is a dedicated cable. It is logical and need not be a physical point-to-point link (c03).",
+    "Saying Iu-CS always ends in one MSC box. From Rel-4 the bearer can end at a Media Gateway under an MSC Server (c07).",
+    "Using Iu-CS = 'voice only' and Iu-PS = 'internet only'. The safe labels are circuit-switched domain and packet-switched domain."
+  ],
+  "surprising_facts": [
+    "Iur is logically point to point, but the physical route between the two RNCs need not be (c03).",
+    "The two Iu branches carry user data differently in Rel-99: AAL2 towards the CS domain and GTP-U towards the PS domain. TS 25.410 clauses 4.5.2.1-4.5.2.2, PDF page 14: 'aal2 is used as the user data bearer towards the cs domain.' and 'gtp-u is used as the user data bearer towards the ps domain.' This is true for Rel-99; later releases add IP transport options that were not checked here.",
+    "An RNC has no more than one Iu-CS and one Iu-PS. TS 25.410 clause 4.1.1, PDF page 9: 'there shall not be more than one iu interface (iu-cs) towards the cs domain and one iu interface (iu-ps) towards the ps-domain from any one rnc.' This is the Rel-99 rule. Later releases allow an RNC to connect to several core nodes (Iu flex), which was not checked here.",
+    "Iur supports mobility between radio network subsystems. TS 25.420 clause 4.4.1, PDF page 10: 'the iur interface provides capability to support radio interface mobility between rnss, of ues having a connection with utran.'"
+  ],
+  "visual_opportunities": [
+    "Build the chain left to right and light up one label at a time: phone, Uu (wireless waves), Node B, Iub, RNC.",
+    "Put a second RNC with its own Node B below the first and join the two RNCs with Iur. Show a moving phone, with its traffic relayed over Iur back to the first RNC.",
+    "At the RNC, fork into two visibly separate lines from the start: Iu-CS up to the MSC and Iu-PS down to the SGSN. Never draw a shared trunk.",
+    "Draw Uu as radio waves and the others as solid lines. Draw Iur as a dashed or curved 'logical' link to suggest that the physical route may differ.",
+    "Add a small 'Rel-99' tag on screen, because the MSC endpoint and the transport details change in later releases."
+  ]
+}

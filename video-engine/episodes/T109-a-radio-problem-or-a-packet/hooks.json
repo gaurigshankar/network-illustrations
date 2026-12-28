@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T109",
+  "inputs_hash": "sha256:526f5039d1eb14a02e8aacddcb527c57ed2f39ad33b5e18a6aeb06d1f1271e08",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "No data on the phone. Is it the radio, or the packet core?",
+      "framework": "Visible symptom plus real question",
+      "payoff_beat": "The last beat answers with separate checks of radio, Iu and session before blaming either.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The phone has a PDP context. Does that prove the radio is up?",
+      "framework": "Test an assumption",
+      "payoff_beat": "No: the SGSN can keep a background context after Iu release.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Radio team or core team: who gets this no-data ticket?",
+      "framework": "Workplace decision",
+      "payoff_beat": "Check each part separately before assigning the fault.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The phone is attached, but no data moves. What is missing?",
+      "framework": "Missing step",
+      "payoff_beat": "A PDP context must also be activated, so check it next.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "The network rejected the data session. Where do you look first?",
+      "framework": "Interview question",
+      "payoff_beat": "Read the cause code in the reject message.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One symptom leads through the checks in order: the two signalling parts during a data attempt, then attach and the PDP context, then the reject cause. The data attempt matters because Iu can also be released through inactivity. The surviving-context trap shows why one healthy check does not clear the radio side. The RAB Assignment claim is left out because its excerpt comes from a specific GSM to UMTS change procedure and would add a second idea. The finding in this round concerns a picture label, so the narration is unchanged."
+}

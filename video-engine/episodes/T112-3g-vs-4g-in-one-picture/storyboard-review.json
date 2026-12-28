@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "topic_id": "T112",
+  "inputs_hash": "sha256:c8e4429bc5be02a22a60d167f0586bb3006f4b35cabaaddd98ecbf4657896963",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The 'CS core' and 'PS core' labels sit off-centre to the right inside their clouds. The text runs up to or over the right-hand outline and looks misaligned.",
+          "fix": "Centre each label in the cloud body, or widen the clouds so there is padding on both sides.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The RNC is drawn here as a plain box with 'RNC' inside. In b01 and b05 the 3G RNC is a box with a branching-network icon and the label below, so the same item looks like a different device.",
+          "fix": "Use the same RNC icon and label style in b01, b02 and b05.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The two X2 spans are different colours (blue, then teal), although they are the same interface. A viewer may think the second is a different kind of link.",
+          "fix": "Draw both X2 spans and their labels in one colour, using brightness alone to show which is newest.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "At 9.27s the caption says 'a Radio Network Controller', but there is no RNC on screen. The three Iub lines end in empty space, with packet dots already on them.",
+          "fix": "Bring in the RNC as or before it is named, and draw the Iub links into it.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The narration says user traffic skips the MME, but the picture shows only S-GW to P-GW with a dim, unconnected MME above. No path visibly goes past the MME, so the 'skips' idea rests mostly on the banner.",
+          "fix": "Show the user-traffic path entering from the eNodeB side into the S-GW, running below the MME. The MME could also have a dim signalling link, to contrast it with the bright user path.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

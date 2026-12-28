@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "topic_id": "T107",
+  "inputs_hash": "sha256:81cf06680d2520c309988283bb0689bc0ffcb7b11f467ae8a4108494f9ff204e",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "While camped on a cell (idle mode), the 3G phone itself keeps looking for a better cell and selects it, which may mean switching radio technology (for example 3G to 2G).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.1, PDF page 14",
+        "excerpt": "when camped on a cell, the ue shall regularly search for a better cell according to the cell reselection criteria. if a better cell is found, that cell is selected. the change of cell may imply a change of rat.",
+        "version": "V3.14.0 (2004-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA-GSM handover (Ericsson Review article, hosted on SlideShare)",
+          "publication": "Ericsson Review No. 1, 2003",
+          "type": "vendor",
+          "url": "https://www.slideshare.net/slideshow/handover-wcdma-gsm/4069151",
+          "locator": "article page on mobility modes (mobile terminal-controlled mode)",
+          "excerpt": "mobile terminal selects the cell to which it will connect. however, the network can broadcast various parameters to influence this process.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "US6978138B2: Inter-RAT cell reselection in a wireless communication network",
+          "publication": "US patent (Google Patents)",
+          "type": "other",
+          "url": "https://patents.google.com/patent/US6978138",
+          "locator": "description, GSM idle mode to UTRAN reselection",
+          "excerpt": "if the ue determines that one of the neighboring utran cells has a stronger signal level than the serving and neighboring gsm cells, and the signal level satisfies a network-specified threshold, the ue selects the utran cell for communication services.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Idle-mode trigger to start measuring (3G side, hierarchical cell structures not used): while the serving-cell value Sx is above the SsearchRAT threshold the phone need not measure the other technology; at or below it, the phone measures those cells. If the threshold is not sent, it measures them.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.6.1 (measurement rules), PDF page 19",
+        "excerpt": "if sx > ssearchrat m, ue need not perform measurements on cells of rat \"m\". if sx <= ssearchrat m, perform measurements on cells of rat \"m\".",
+        "version": "V3.14.0 (2004-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Idle-mode trigger to move: the phone reselects only if the new cell is ranked better than the serving cell for the whole Treselection interval (it must also have camped on the current cell for more than 1 second).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.6.1.4, PDF page 24",
+        "excerpt": "the ue shall reselect the new cell, only if the following conditions are met: - the new cell is better ranked than the serving cell during a time interval treselection.",
+        "version": "V3.14.0 (2004-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "After an idle reselection, location registration with the network is performed if the new cell is in a different registration area.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 4.1, PDF page 10",
+        "excerpt": "if the ue finds a more suitable cell, it reselects onto that cell and camps on it. if the new cell is in a different registration area, location registration is performed.",
+        "version": "V3.14.0 (2004-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "3G-to-2G handover is ordered by the network: for a phone in the CELL_DCH connected state, UTRAN sends a HANDOVER FROM UTRAN COMMAND message.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.3.7.2, PDF page 184",
+        "excerpt": "the procedure is initiated when utran orders a ue in cell_dch state, to make a handover to a radio access technology other than utran, e.g. gsm. to initiate the procedure, utran sends a handover from utran command message.",
+        "version": "V3.21.0 (2004-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "UC Berkeley CS 168 textbook: Cellular",
+          "publication": "textbook.cs168.io",
+          "type": "book",
+          "url": "https://textbook.cs168.io/wireless/cellular.html",
+          "locator": "Step 4: Handover (simplified model, not 3G-specific)",
+          "excerpt": "during handovers, the old tower will tell users exactly which data frequency to use on the new tower.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Connected-mode reporting uses its own triggers. One, event 3A, is: the current 3G frequency's estimated quality is below a threshold AND the other system's (for example GSM) is above a threshold.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 10.3.7.30, PDF page 515 (procedure in clause 14.3.1.1, PDF page 810)",
+        "excerpt": "event 3a: the estimated quality of the currently used utran frequency is below a certain threshold and the estimated quality of the other system is above a certain threshold.",
+        "version": "V3.21.0 (2004-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "US6615044: WCDMA coverage based handover triggering (network-initiated inter-system measurement)",
+          "publication": "US patent (Google Patents)",
+          "type": "other",
+          "url": "https://patents.google.com/patent/US6615044",
+          "locator": "description, WCDMA to GSM handover sequence (supports network-run measurement, not event 3A itself)",
+          "excerpt": "the rnc initiates inter-system (is) measurement for a handover from a wcdma to a gsm/2g system. the rnc informs the mobile terminal (of single-receiver type) of the compressed mode pattern and provides the latter a neighbor list.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Connected mode does not always mean handover: in the CELL_PCH connected state, the phone moves between cells by cell reselection.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Annex B, clause B.3.3.3 (CELL_PCH), PDF page 858",
+        "excerpt": "in the cell_pch state, the ue mobility is performed through cell reselection procedures, which may differ from the one defined in [4].",
+        "version": "V3.21.0 (2004-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 99, a phone can also receive a CELL CHANGE ORDER FROM UTRAN message in CELL_DCH, so a handover command is not the sole network order possible in that state.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clauses 8.3.11.3 and 8.3.11.5, PDF pages 190-191",
+        "excerpt": "if it received the CELL CHANGE ORDER FROM UTRAN message in state CELL_DCH",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"Idle = reselection, connected = handover\" is too simple. In 3G, connected states such as CELL_FACH, CELL_PCH and URA_PCH use cell reselection (c07). The handover command in c05 applies to CELL_DCH.",
+    "Reselection is not a quiet handover: no handover command is involved. The phone applies rules using parameters the network broadcasts. Do not say the network has no influence.",
+    "Do not say idle reselection never involves signalling. A change of registration area triggers location registration (c04).",
+    "Do not show event 3A as the handover itself, or as the only trigger. It is a measurement reporting event; the move happens when the network sends the command. Other 3x events exist, and the network's decision algorithm is implementation-specific.",
+    "Not every connected 3G-to-2G move is a handover. TS 25.331 clause 8.3.11 also defines CELL CHANGE ORDER FROM UTRAN, used for packet-switched cases.",
+    "The ranking rule in c03 is the Rel-99 one. Later releases added other reselection rules (priority-based), so label the video as classic 3G behaviour."
+  ],
+  "surprising_facts": [
+    "The phone must be able to perform the 3G-to-GSM handover even if it has never measured the target cell. TS 25.331 V3.21.0 clause 8.3.7.3, PDF page 184: \"perform an inter-rat handover, even if no prior ue measurements have been performed on the target cell.\"",
+    "A single-receiver 3G phone can need deliberate gaps (compressed mode) in its transmission and reception to measure GSM during a call. Ericsson Review 2003: \"ericsson has introduced what it calls the compressed mode method. as seen in fig- ure 2, a short gap is created in transmission and reception.\" This is a vendor source only, so prove it against 3GPP before using it as a claim.",
+    "A phone in CELL_PCH is in connected mode yet moves by reselection, much like an idle phone."
+  ],
+  "visual_opportunities": [
+    "Split screen. Left (idle): the phone holds the steering wheel, comparing two cells itself, with no command arrow from the network. Right (CELL_DCH): the phone sends a report arrow up and the RNC sends a command arrow down.",
+    "Idle side: a serving-cell level gauge falling past an SsearchRAT line wakes up GSM measurement, then a Treselection stopwatch runs while the GSM cell stays ranked higher, then the phone hops.",
+    "Connected side: two threshold lines, with 3G quality dropping below one AND GSM quality rising above the other, light an \"event 3A\" report, followed by HANDOVER FROM UTRAN COMMAND.",
+    "End card: a small state ladder showing CELL_DCH = handover command; CELL_FACH, CELL_PCH, URA_PCH and idle = reselection. The CELL_FACH and URA_PCH entries rest on TS 25.331 Annex B and clause 8, which are only partly quoted in c07."
+  ]
+}

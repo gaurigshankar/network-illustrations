@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "topic_id": "T099",
+  "content_hash": "sha256:cedb63abe415be6bd0be807dac5b86cd1945fc9f67691441c867aa87a41465ff",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "cover",
+          "severity": "major",
+          "quote": "3G: two ways into the core. Name both",
+          "problem": "This presents two as the total number of Iu interface types. The cited Release 99 specification also defines Iu-BC towards the broadcast domain.",
+          "correction": "3G: name the CS and PS core interfaces",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+          "locator": "3GPP TS 25.410 Release 99, clause 4.1.1, PDF page 9",
+          "source_quote": "The Iu interface to the Broadcast domain is called Iu-BC.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 25.410 clause 4.1.1 names a third Iu interface, Iu-BC, so 'two ways into the core' reads as a wrong total. Storyboard step: change the cover text to refer to the CS and PS core interfaces, without a total count."
+        },
+        {
+          "finding": "F2",
+          "where": "b01",
+          "severity": "major",
+          "quote": "Two exits from the radio network. Names?",
+          "problem": "The on-screen wording implies that the two pictured interfaces are the only exits. Release 99 also specifies Iu-BC towards the broadcast domain.",
+          "correction": "CS and PS core interfaces: names?",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+          "locator": "3GPP TS 25.410 Release 99, clause 4.1.1, PDF page 9",
+          "source_quote": "The Iu interface to the Broadcast domain is called Iu-BC.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same verified Iu-BC quote. Storyboard step: replace 'Two exits from the radio network' and the scene title 'Two ways out' with wording limited to the CS and PS interfaces. The spoken hook is unchanged: 'both' refers to circuit traffic and packet data, which it names."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Towards the core, Iu splits in two. In Release 99, Iu-CS reaches the MSC, and Iu-PS reaches the SGSN.",
+          "problem": "The narration and the on-screen labels “Release 99: Iu has two sides” and “Release 99: Iu splits” imply an exhaustive two-way division. Release 99 also defines Iu-BC.",
+          "correction": "Towards the CS and PS cores, the interfaces are Iu-CS and Iu-PS. In Release 99, they reach the MSC and SGSN, respectively.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+          "locator": "3GPP TS 25.410 Release 99, clause 4.1.1, PDF page 9",
+          "source_quote": "The Iu interface to the Broadcast domain is called Iu-BC.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "'Iu splits in two' implies a complete two-way division, which the verified Iu-BC quote contradicts. The narration now says Iu has different names towards the core, a smaller fix than the proposed rewrite. Storyboard step: drop 'Iu has two sides' and 'Iu splits' from the b05 labels."
+        },
+        {
+          "finding": "F4",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Iu-CS vs Iu-PS: The Two Iu Interfaces in 3G",
+          "problem": "The title incorrectly states that there are only two Iu interfaces; Release 99 also defines Iu-BC.",
+          "correction": "Iu-CS vs Iu-PS: The 3G CS and PS Core Interfaces",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+          "locator": "3GPP TS 25.410 Release 99, clause 4.1.1, PDF page 9",
+          "source_quote": "The Iu interface to the Broadcast domain is called Iu-BC.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "'The Two Iu Interfaces in 3G' states a total that the verified Iu-BC quote contradicts. The title now uses the proposed CS and PS wording. The same implication was removed from the learning outcome, the second hook's payoff, the rationale and the first expert question."
+        },
+        {
+          "finding": "F5",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Five 3G interface names, one path from the phone to the core.",
+          "problem": "Iur connects two RNCs and is not a mandatory hop on the phone-to-core path. It can support a connection using radio resources from a drift RNS.",
+          "correction": "Five 3G interface names: from the phone to the core, plus the interface between RNCs.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+          "locator": "3GPP TS 25.401 Release 99, clause 3, PDF pages 7–8",
+          "source_quote": "Iur: logical interface between two RNCs",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Claim c03 and the verified quote define Iur as an interface between two RNCs, so listing it as part of one phone-to-core path is misleading. The caption opening is corrected."
+        },
+        {
+          "finding": "F6",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Follow the 3G path from the phone to the core and name the interface on each hop: Uu, Iub, Iur, Iu-CS and Iu-PS.",
+          "problem": "This suggests Iur is a hop on every phone-to-core path. Iur is an interface between RNCs and need not be involved in a given connection.",
+          "correction": "Name the 3G interfaces from the phone to the core—Uu, Iub, Iu-CS and Iu-PS—and the Iur interface between RNCs.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+          "locator": "3GPP TS 25.401 Release 99, clause 3, PDF pages 7–8",
+          "source_quote": "Iur: logical interface between two RNCs",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same evidence as F5. The description opening now separates Iur from the phone-to-core hops, and a short note says Iu-BC is left out."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b01, cover, publish",
+          "severity": "major",
+          "quote": "In classic 3G, circuit traffic and packet data leave the radio network on different interfaces. Can you name both?",
+          "problem": "The video and most published titles identify the subject only as 3G. The interfaces shown are from the 3GPP UMTS architecture; 3G also includes other systems, such as cdma2000, with different architectures and interface names.",
+          "correction": "In the opening, say “In classic 3G UMTS...” and identify the interfaces as UMTS interfaces in the cover and published titles and descriptions.",
+          "source_url": "https://www.itu.int/ITU-D/tech/NGN/Manual/ManualAddReferences/A_3_2_5.pdf",
+          "locator": "Page 14, UMTS terrestrial radio access discussion",
+          "source_quote": "IMT-2000 is a multimode standard, which provides compatibility across multiple core network and air-interface standards.",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "The checker's quote was not verified, so it is not relied on, and no statement about cdma2000 or other 3G systems is added. The narrowing itself is supported by our own claims: c01 defines Uu for UTRAN, and the c05 excerpt places the MSC to RNS interface in the UMTS technical specifications. The opening now says 'In classic 3G UMTS', and the titles, description, caption, alternative hooks and engagement question name UMTS. The cover should also say UMTS, for example '3G UMTS: name the CS and PS core interfaces'; that is for the storyboard step."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: picture b06 only; keep the words and every other beat. b06: core-map with phone, Node B, RNC, MSC and SGSN drawn with the same kinds as in the other beats. First step, as the voice says circuit traffic: a packet travels RNC to MSC, step text 'Circuit traffic: Iu-CS'. Second step, as the voice says packet data: a packet travels RNC to SGSN, step text 'Packet data: Iu-PS'. No marks.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture-only change to b06, so the storyboard step should make it; the story text is unchanged. The note says the assistant wrote it, not the author, so I judged it on evidence. Claims c04, c05 and c06 support both routes: RNC to MSC is Iu-CS, and RNC to SGSN is Iu-PS. For the storyboard: use core-map with the same node kinds as the other beats (phone, Node B as tower, RNC, MSC, SGSN). First step, on 'circuit traffic': a packet goes RNC to MSC, with text 'Circuit traffic: Iu-CS'. Second step, on 'packet data': a packet goes RNC to SGSN, with text 'Packet data: Iu-PS'. Remove the marks and leave the other beats alone. The current b06 has no moving packet so that the link labels stay readable to the final frame, so check that the new packets do not cover the Iu-CS and Iu-PS labels at the end. Update the b06 visual and animation descriptions to match."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it enough to mention Iu-BC, towards the broadcast domain, in the description while the video covers just Iu-CS and Iu-PS?",
+    "Is 'circuit traffic takes Iu-CS, and packet data takes Iu-PS' an acceptable summary, with signalling and mobility management on Iu-PS mentioned only in the description?",
+    "Is 'not necessarily a direct cable' a fair plain-language version of the statement that Iur need not be a physical point to point link?"
+  ]
+}

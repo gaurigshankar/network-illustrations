@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "topic_id": "T101",
+  "inputs_hash": "sha256:0116e96b50c416161a93ebbb40b06dc8280a426f314de25dbe55806ed3841691",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "11/11"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This states an FDD criterion as a rule for all 3G. In Release 99, the TDD cell-selection criterion specifies Srxlev alone. The on-screen FDD label does not correct the broader narration.",
+          "fix": "In 3G FDD, a cell must pass both the level and quality tests.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The recap omits the FDD restriction. It also implies that merely meeting the two stated measurement minima is sufficient: the FDD selection test uses strict greater-than conditions, and its level calculation includes a UE transmit-power compensation term.",
+          "fix": "For weak signal in 3G FDD, check CPICH RSCP and Ec/No. For the cell-selection test, both Srxlev and Squal must be greater than zero; Srxlev also accounts for transmit-power compensation.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The opening treats a phone’s displayed “No service” message as interchangeable with the 3GPP concept of failure to obtain normal service. The cited examples can lead to limited service, including an emergency-call attempt on an acceptable cell; they do not establish which message a particular phone will display. A PLMN rejection can also trigger selection of another network.",
+          "fix": "Use “No normal service?” as the technical framing, and say that a missing SIM or a registration rejection can prevent normal service on the affected network. Add that the phone may show an emergency-only or another status, depending on the device and available networks.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The equality requires linear power values. In the surrounding discussion, RSCP and Ec/No are commonly expressed in dBm and dB, so readers could incorrectly divide logarithmic values.",
+          "fix": "State: “In linear units, CPICH Ec/No equals CPICH RSCP divided by UTRA carrier RSSI. In logarithmic units, Ec/No (dB) equals RSCP (dBm) minus carrier RSSI (dBm).”",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: the video is about Release 99 FDD; say 'In Release 99 FDD' where the level and quality tests first appear, and in the first sentence of both descriptions. Remove the equation and the dB subtraction from every picture and text: say only that level is the pilot's own strength and quality compares the pilot with the total received power. In the descriptions, limit the emergency-calls statement to Release 99. Keep the look 2d.",
+          "fix": "The level and quality excerpts (c04 to c07) come from Release 99 texts and are stated for FDD cells, so the narration now says 'In Release 99 FDD' where the tests first appear, and both descriptions say it in their first sentence. The ratio, the linear and dB notes and the greater-than-zero conditions are removed from the story text; level is described as the pilot's own strength and quality as the pilot compared with total received power. The emergency-calls statement is limited to Release 99. For the storyboard: remove the RSCP/RSSI division, the dB subtraction and the 'above zero' conditions from the b04 and b05 pictures and on-screen text, change '3G FDD' labels to 'Release 99 FDD', and keep the look 2d.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "Following the cell-selection tests in b03, this describes the level test as though it used pilot strength alone. CPICH RSCP is the measured input, but the selection value Srxlev also subtracts the configured minimum and a transmit-power compensation term. A cell can therefore fail the level test even when RSCP exceeds the stated minimum.",
+          "fix": "Pilot strength is measured as RSCP. The level test also accounts for the cell's minimum and any required transmit-power compensation.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This equates the selection-test level with CPICH RSCP. RSCP is the measured level used to calculate Srxlev, which also includes the minimum level and transmit-power compensation.",
+          "fix": "For Release 99 FDD cell selection, CPICH RSCP measures pilot strength. The level selection value Srxlev also accounts for the cell's minimum level and transmit-power compensation; Squal is derived from CPICH Ec/No and the minimum quality.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "In the context of a phone unable to get normal service, this suggests that one rejection necessarily leaves the phone without normal service altogether. The rejection blocks normal service on that PLMN; in automatic mode the phone normally selects another PLMN and may obtain service there.",
+          "fix": "A ‘PLMN not allowed’ reject can block normal service on that network, though the phone may find another allowed network.",
+          "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The diagram and wording leave the denominator as unspecified total received power. The relevant denominator is UTRA carrier RSSI: wideband power within the receiver filter bandwidth, including thermal and receiver-generated noise. The same shorthand appears in the checklist and published text.",
+          "fix": "Quality starts from pilot power compared with carrier-wide received power, including noise. Label the diagram’s total ‘Carrier RSSI, including noise’ and use the same qualification in the checklist and published text.",
+          "status": "fixed"
+        },
+        {
+          "id": "f10",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: the narration and pictures are settled, keep them. Shorten both descriptions to what the narration says: two or three sentences for YouTube plus one on simplification, at most three for Instagram. Remove every statement about PLMN selection modes, emergency calls and what later releases do.",
+          "fix": "The descriptions carried facts the narration does not state (limited service, emergency calls, new network selection, selection formulas, other releases). The YouTube description is now three sentences plus one on simplification, followed by sources and the required closing lines. The Instagram caption is three sentences. The remark about finding another allowed network is also removed from the pinned comment for consistency. Narration, hooks and titles are unchanged, and no picture change is requested.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The card sub-lines shrink from card to card. 'Starts from pilot strength' and especially 'Pilot ÷ RSSI, noise included' are very small for a phone screen and much smaller than 'Is one present?'.",
+          "fix": "Use one larger sub-line size on all four cards, wrapping or shortening the longer lines, for example 'Pilot ÷ RSSI (with noise)'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The 'No SIM' phone still shows green signal bars, the same icon as the working phones. Beside the words about a missing SIM blocking normal service, this can look like the phone has service.",
+          "fix": "Show the No SIM phone with an empty SIM slot or greyed bars, keeping the red cross.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f13",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Pass and fail on the Level, Quality and Cell lamps are shown only by green versus red. The small grey subtitle is the only other cue, and red-green colour-blind viewers may see three similar lit lamps.",
+          "fix": "Put a tick in the passing lamp and a cross in the failing lamps, or add PASS and FAIL under each label.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

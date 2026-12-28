@@ -6,5 +6,5 @@ const sb = (style, ...s) => ({ look: { style, reason: 'x' }, cover: { scene_modu
 test('one look per video', () => {
   assert.deepEqual(lookProblems(sb('2d', 'core-map', 'led-panel')), []); assert.match(lookProblems(sb('2d', 'core-map', 'rake-3d')).join(), /b02: rake-3d is a 3D scene/);
   assert.deepEqual(lookProblems(sb('3d', 'city-3d', 'power-stack', 'rake-3d', 'city-3d')), []); assert.match(lookProblems(sb('3d', 'city-3d', 'core-map')).join(), /last beat must be a 3D scene/);
-  assert.match(lookProblems(sb('3d', 'city-3d', 'core-map', 'core-map', 'core-map', 'city-3d')).join(), /at most 2/); assert.match(lookProblems(sb('2d', 'core-map'), '3d').join(), /author chose 3d/);
+  assert.match(lookProblems(sb('3d', 'city-3d', 'core-map', 'core-map', 'core-map', 'city-3d')).join(), /at most 2/); assert.match(lookProblems(sb('2d', 'core-map'), '3d').join(), /already fixed as 3d/);
 });

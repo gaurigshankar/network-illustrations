@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "topic_id": "T103",
+  "inputs_hash": "sha256:15400b8b95297987b836aaeb940f0c9916e511e0fc790feb15baaf0669a609f4",
+  "learning_outcome": "The viewer can explain that a building can add loss, that a 3GPP channel model includes external wall loss and a depth-dependent inside loss, and that the amount varies greatly.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Why can 3G signal drop when you step indoors, even though the mast has not moved?",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "The building itself adds loss. Engineers call this building entry loss.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "3GPP's Release 18 channel model includes loss through the outside wall, plus further loss that depends on depth inside.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "Material matters. In that model, at two gigahertz, concrete loses more than standard glass.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So with the same mast, the building can weaken your signal. How much varies greatly, even within one building.",
+      "claim_ids": [
+        "c01",
+        "c07"
+      ]
+    }
+  ]
+}

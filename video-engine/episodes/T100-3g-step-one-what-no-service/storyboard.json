@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "topic_id": "T100",
+  "inputs_hash": "sha256:ee62c44bf1c2863e353ec8e6441d49d12efdb53e28ed92703ffb05afe2e8f0ed",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "3d",
+    "reason": "The script turns on whether a phone can find and camp on a cell, so phones and cells placed in one scene show each state truthfully."
+  },
+  "cover": {
+    "title_text": "3G no service: which fault is it?",
+    "scene_module": "cells-3d",
+    "params": {
+      "title": "3G: no service",
+      "nodes": [
+        {
+          "id": "c",
+          "kind": "tower",
+          "at": [
+            1,
+            0.7
+          ],
+          "label": "3G cell"
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1,
+            2.4
+          ],
+          "label": "No service",
+          "off": 0
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "text": "Where is the fault?"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.8,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "No service: why?",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "at": [
+              1,
+              0.7
+            ],
+            "label": "3G cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.4
+            ],
+            "label": "No service",
+            "off": 0
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.2,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "3G phone: no service"
+          },
+          {
+            "t": 2.6,
+            "text": "Coverage?"
+          },
+          {
+            "t": 3.4,
+            "text": "The SIM?"
+          },
+          {
+            "t": 4.3,
+            "text": "Registration refused?"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "One message, several possible causes",
+      "visual": "A 3G phone with dark signal bars from the first frame stands near a cell, and the cause of its lost service is still unknown.",
+      "animation": "The phone's bars are dark from the start, a question mark appears, and the banner names each suspect in turn.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.9,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "No acceptable cell",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "at": [
+              1.7,
+              0.7
+            ],
+            "label": "Acceptable",
+            "t": 5.4
+          },
+          {
+            "id": "u",
+            "kind": "tower",
+            "at": [
+              0.3,
+              0.7
+            ],
+            "label": "Barred cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.4
+            ],
+            "label": "Searching",
+            "off": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "u",
+            "dashed": true,
+            "t": 0.5,
+            "until": 4
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.5,
+            "node": "u",
+            "kind": "bad"
+          },
+          {
+            "t": 6,
+            "node": "c",
+            "kind": "ok"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "No acceptable cell"
+          },
+          {
+            "t": 1.5,
+            "text": "A barred cell doesn't count"
+          },
+          {
+            "t": 3,
+            "text": "Not camped: keeps searching"
+          },
+          {
+            "t": 5.4,
+            "text": "An acceptable cell appears"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Release 99"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "Not camped: keeps searching until an acceptable cell appears",
+      "visual": "A searching phone with dark bars hears a barred cell over a dashed link but is not camped on it; an acceptable cell appears only at the end.",
+      "animation": "The barred cell is heard and crossed, the phone keeps searching where it is, then an acceptable cell appears with a tick.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.9,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Camped, but limited",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "at": [
+              1,
+              0.7
+            ],
+            "label": "3G cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.4
+            ],
+            "label": "SOS only"
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "c",
+            "t": 0.5
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Camped on a cell"
+          },
+          {
+            "t": 2.4,
+            "text": "Limited service"
+          },
+          {
+            "t": 3.9,
+            "route": [
+              "p",
+              "c"
+            ],
+            "kind": "ask",
+            "text": "Only emergency call attempts"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "Limited service: a cell, but not normal service",
+      "visual": "A phone labelled SOS only, with lit bars, is camped on a 3G cell, yet all it can try is an emergency call.",
+      "animation": "The solid link to the cell appears, then an emergency call attempt travels from phone to cell.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Limited service: causes",
+        "note": "Any one can stop normal service",
+        "labels": [
+          "Network",
+          "SIM",
+          "Refused"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.5,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 3.3,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 4.4,
+                "color": "red"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.5,
+            "text": "No suitable cell on network"
+          },
+          {
+            "t": 3.3,
+            "text": "No SIM"
+          },
+          {
+            "t": 4.4,
+            "text": "Certain registration refusals"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "No suitable cell on selected network, no SIM, certain refusals",
+      "visual": "A status panel names the faults: selected network, SIM and certain registration refusals.",
+      "animation": "Each lamp turns red in turn while the readout states its fault in a complete line.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.8,
+      "scene_module": "cells-3d",
+      "params": {
+        "title": "Which case is it?",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "at": [
+              1.7,
+              0.7
+            ],
+            "label": "3G cell",
+            "t": 2.8
+          },
+          {
+            "id": "u",
+            "kind": "tower",
+            "at": [
+              0.3,
+              0.7
+            ],
+            "label": "Barred cell"
+          },
+          {
+            "id": "n",
+            "kind": "phone",
+            "at": [
+              0.3,
+              2.4
+            ],
+            "label": "Not camped",
+            "off": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.7,
+              2.4
+            ],
+            "label": "SOS only",
+            "t": 3
+          }
+        ],
+        "links": [
+          {
+            "from": "n",
+            "to": "u",
+            "dashed": true,
+            "t": 0.6
+          },
+          {
+            "from": "p",
+            "to": "c",
+            "t": 3.2
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.6,
+            "node": "u",
+            "kind": "bad"
+          },
+          {
+            "t": 4,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "No acceptable cell?"
+          },
+          {
+            "t": 1.2,
+            "text": "Check coverage, cell barring"
+          },
+          {
+            "t": 2.9,
+            "text": "In limited service, check"
+          },
+          {
+            "t": 4,
+            "text": "Network, SIM, registration"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "No acceptable cell: check coverage, barring. Limited: network, SIM, registration.",
+      "visual": "Left: a phone with dark bars is not camped and only hears a barred cell. Right: a phone marked SOS only, with lit bars, is camped on a cell.",
+      "animation": "The barred cell is heard over a dashed link and crossed, then the limited phone and its cell appear with a question mark as the banner lists what to check.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08",
+        "c07"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "topic_id": "T107",
+  "content_hash": "sha256:1e9c31a66fb29970ba2b11c30d27688750c8de2222bf5f12a6423d640fceb5c5",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "no network controller takes part",
+          "problem": "The phone performs idle-mode reselection, but it uses network-controlled parameters broadcast by the serving cell. The description incorrectly excludes network involvement altogether.",
+          "correction": "The phone evaluates and performs reselection using parameters broadcast by the network; no individual handover command is shown.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf#page=24",
+          "locator": "3GPP TS 25.304 Release 99, clause 5.2.6.1.5, PDF page 24",
+          "source_quote": "Cell reselection parameters are broadcast in system information",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows that reselection parameters are broadcast in system information, so the b02 picture description must not say the network takes no part. This is for the storyboard: show the phone evaluating cells with broadcast parameters and no individual handover command. The narration only says the idle phone searches itself, which c01 supports, so it is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "major",
+          "quote": "2G cell ranks better → For a set time → Then it reselects",
+          "problem": "The visual makes the ranking and timer sufficient conditions. The specification also requires more than one second on the current serving cell, and the candidate must meet the applicable selection and access requirements.",
+          "correction": "Show the ranking timer as a necessary condition, followed by “Reselect if the other conditions are met.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf#page=24",
+          "locator": "3GPP TS 25.304 Release 99, clause 5.2.6.1.4, PDF page 24",
+          "source_quote": "more than 1 second has elapsed since the UE camped on the current serving cell.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and c03 show a further condition: more than 1 second camped on the current cell. The b03 cards should not present ranking plus Treselection as sufficient; the storyboard should end with wording such as 'Reselects if other conditions are met'. The narration says 'only if', which states a necessary condition, so it is unchanged."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Both true: event 3A",
+          "problem": "The panel implies the reporting event triggers as soon as both threshold conditions are true. For a configured event 3A, the conditions must also hold for the configured time to trigger.",
+          "correction": "Show “Both conditions hold for time to trigger: report event 3A,” and identify event 3A as network-configured.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf#page=810",
+          "locator": "3GPP TS 25.331 Release 99, clause 14.3.1.1, PDF page 810",
+          "source_quote": "if equations 1 and 2 below have both been fulfilled for a time period indicated by \"Time to trigger\"",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says both conditions must be fulfilled for the 'Time to trigger' period, so the b05 panel must not light event 3A the moment both are true. The storyboard should show both conditions holding for time to trigger. The narration gives the event 3A definition as in c06 and claims no immediate report, so it is unchanged."
+        },
+        {
+          "finding": "F4",
+          "where": "b06",
+          "severity": "major",
+          "quote": "CELL_DCH: the network orders handover.",
+          "problem": "As the answer to how a phone moves from 3G to 2G, this implies that CELL_DCH determines the procedure and that every such network-ordered move is a handover. Release 99 also specifies a CELL CHANGE ORDER FROM UTRAN procedure that can be received in CELL_DCH for an eligible packet-domain connection.",
+          "correction": "“For a CELL_DCH handover to 2G, the network gives the order.” Clarify that other connected-mode transfer procedures exist.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf#page=191",
+          "locator": "3GPP TS 25.331 Release 99, clauses 8.3.11.3 and 8.3.11.5, PDF pages 190–191",
+          "source_quote": "if it received the CELL CHANGE ORDER FROM UTRAN message in state CELL_DCH",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows that a CELL CHANGE ORDER FROM UTRAN message can also be received in CELL_DCH, so the state alone does not prove a handover. The takeaway now speaks only of a CELL_DCH handover, the simplification sentence and hook payoffs are narrowed, and the pinned comment mentions the other procedure using new claim c08. The storyboard should match the b06 labels to this wording."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: keep the narration, descriptions and all beats except the last. In b06 a tick must sit only on whoever decides: tick on the phone during the idle half, and in the CELL_DCH half a tick on the RNC only. Marks cannot be removed, so use no tick in the idle half (the banner names the phone) and put a single tick on the RNC when the CELL_DCH handover is spoken.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture fix for b06, to be made in the storyboard step; the story stays unchanged. The note asks first for a tick on the phone in the idle half, then rules it out because marks cannot be removed and that tick would still show in the CELL_DCH half. Follow its final instruction: no tick in the idle half, where the banner 'Idle: phone reselects' names the phone, and a single tick on the RNC when the CELL_DCH handover is spoken. This fits c01 (the idle phone selects the better cell) and c05 (UTRAN orders the handover in CELL_DCH). Update the b06 visual and animation text to match, and leave b01 to b05 as they are."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03; publish (YouTube)",
+          "severity": "major",
+          "quote": "It moves to 2G only if that cell ranks better for a set time.",
+          "problem": "This states the reselection ranking condition as a condition for every idle-mode move to 2G. Other idle-mode cell-selection procedures exist, including selection after a PLMN change, and do not necessarily compare the new cell's rank with the former serving cell for Treselection.",
+          "correction": "For idle cell reselection from 3G to 2G, the 2G cell must be considered better ranked for Treselection, along with the other reselection conditions.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+          "locator": "3GPP TS 25.304 V3.14.0, clauses 5.2.2.5 and 5.2.6.1.4, printed pages 16 and 23",
+          "source_quote": "The 'PLMN selection ' process may select a new PLMN at any time in idle mode",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows PLMN selection may pick a new PLMN at any time in idle mode, and the c03 excerpt gives the ranking and Treselection condition for reselection, not for every idle-mode move. 'It moves to 2G only if' was therefore too broad. Beat 3 and the YouTube description now say 'reselects to 2G only if'. The remaining reselection conditions are already shown in the beat 3 picture and listed in the expert questions, so no new detail was added to the narration."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c06",
+    "c07",
+    "c08"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'the phone reselects' a fair short form, given that the network broadcasts the thresholds and timers the phone uses?",
+    "Is it acceptable to state the ranking and Treselection condition for reselection to 2G as 'only if', without mentioning the additional condition of more than 1 second camped on the current cell, or hierarchical cell structures?",
+    "Is it clear enough that event 3A triggers a measurement report, after its time to trigger, and does not by itself cause the handover command?",
+    "Is it sufficient to limit the connected side to CELL_DCH handover, with CELL_PCH reselection and CELL CHANGE ORDER FROM UTRAN left to the pinned comment?"
+  ]
+}

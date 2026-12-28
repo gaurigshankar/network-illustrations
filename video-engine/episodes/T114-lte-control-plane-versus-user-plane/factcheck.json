@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "topic_id": "T114",
+  "content_hash": "sha256:247b4b7260c1fe2bb4b751549ee4855ff105ca8d92853705a2282c6fe270217e",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "Release 13 added an IoT exception that lets small data go through the MME.",
+      "problem": "The published source list names Release 8 specifications and a NIST guide, but does not cite a source for the later Release 13 exception. The NIST excerpt says no user traffic passes through the MME and does not establish this exception.",
+      "correction": "Keep the scope statement and add 3GPP TS 23.401 Release 13, clause 4.3.5.10, to the published sources. Optionally name the feature: Control Plane CIoT EPS Optimisation.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/13.13.00_60/ts_123401v131300p.pdf",
+      "locator": "3GPP TS 23.401 V13.13.0, clause 4.3.5.10",
+      "source_quote": "transports user data or SMS messages via MME by encapsulating them in NAS",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Control plane ends here",
+          "problem": "RRC terminates at the eNodeB, but the control plane also includes NAS signalling, which terminates at the MME. The label incorrectly implies that all control-plane signalling ends at the eNodeB.",
+          "correction": "RRC terminates at the eNodeB",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+          "locator": "3GPP TS 36.300 Release 8, clause 4.3.2, PDF page 19",
+          "source_quote": "NAS control protocol (terminated in MME on the network side)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 36.300 quote shows NAS control terminates in the MME, and c01 supports only RRC terminating at the eNodeB. The b02 picture label 'Control plane ends here' is too broad; the storyboard step should narrow it to RRC, e.g. 'RRC ends at the eNodeB'. The narration says only that the eNodeB faces the phone for both, so the story is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b02",
+          "severity": "major",
+          "quote": "User plane ends here too",
+          "problem": "The radio user-plane protocol sublayers terminate at the eNodeB, but the user plane continues towards the S-GW and P-GW. The label implies that user traffic stops at the base station.",
+          "correction": "Radio user-plane layers terminate at the eNodeB",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+          "locator": "3GPP TS 23.401 Release 8, clause 5.1.2.1, PDF page 48",
+          "source_quote": "This protocol tunnels user data between eNodeB and the S-GW",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.401 quote shows user data is tunnelled onward between eNodeB and S-GW, and c02 agrees. The b02 picture label 'User plane ends here too' wrongly suggests user traffic stops there; the storyboard step should narrow it to the radio layers, e.g. 'Radio layers end at the eNodeB'. The narration already sends user packets on to the Serving Gateway, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'basic LTE' clear enough in the narration to exclude the Release 13 IoT small-data exception, which is spelled out in the pinned comment?",
+    "Is it acceptable to say signalling goes to the MME without mentioning that RRC signalling terminates at the eNodeB?"
+  ]
+}

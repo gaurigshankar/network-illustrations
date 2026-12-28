@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "topic_id": "T116",
+  "inputs_hash": "sha256:f0d12ed1fe9c9abc64cfbfc61b615054d2b460336ced39fdfea4368e2e173a3e",
+  "learning_outcome": "The viewer can contrast the role of codes in Release 99 WCDMA FDD with resource-block sharing in Release 8 LTE, and say how the LTE uplink signal differs from the downlink.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "LTE sends one way down to your phone and another way back up. What is different?",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, 3G's WCDMA spreads information over about five megahertz. In FDD mode, codes help define physical channels.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G's",
+          "say": "three G's"
+        },
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "curiosity",
+      "narration": "In Release 8, LTE can allocate resource blocks to phones each transmission time interval, both ways.",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Its downlink uses conventional OFDM, with sub-carriers normally fifteen kilohertz apart.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "OFDM",
+          "say": "O F D M"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "Its uplink uses single-carrier FDMA, or DFT-spread OFDM.",
+      "claim_ids": [
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDMA",
+          "say": "F D M A"
+        },
+        {
+          "term": "DFT",
+          "say": "D F T"
+        },
+        {
+          "term": "OFDM",
+          "say": "O F D M"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So the uplink differs: single-carrier, with low peak-to-average power.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

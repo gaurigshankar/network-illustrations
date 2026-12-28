@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T105",
+  "inputs_hash": "sha256:d017fa316587727830167532cdcb8df3863c41cc9ca9f7003ff3520aa20b0b87",
+  "titles": [
+    "UMTS Uplink Limits: Noise Rise and UE Power",
+    "What Limits the WCDMA Uplink? Noise Rise vs UE Power",
+    "Noise Rise and UE Power Explained (UMTS FDD)"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 UMTS FDD, phone power has a ceiling, and if required power would exceed it, output is capped at that ceiling. The Node B measures total received power, made of its own noise, uplink traffic and outside interference, and a Release 99 study equates 6 dB of noise rise over thermal noise with 75 percent of pole capacity. This is simplified: the two limits are shown separately, for one phone and one cell. Sources: 3GPP TS 25.214, TS 25.215 and TR 25.942 (Release 99), and TS 25.309 (Release 6). Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 UMTS FDD, phone power has a ceiling, and if required power would exceed it, output is capped there. The Node B also measures its own noise, uplink traffic and outside interference together. Check noise rise and remaining phone power."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#WCDMA",
+    "#Uplink",
+    "#NoiseRise",
+    "#PowerControl",
+    "#RFEngineering",
+    "#TelecomEngineer",
+    "#3GPP"
+  ],
+  "pinned_comment": "Two uplink limits to check in Release 99 UMTS FDD: noise rise at the Node B, and the power the phone has left. A phone that gets no louder may be at its ceiling, but that symptom does not by itself prove the cause.",
+  "engagement_question": "When a UMTS uplink struggles, which do you check first: noise rise or remaining phone power?",
+  "references": [
+    "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2, clause 14.1, PDF page 32: https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+    "A New Methodology for RF Failure Detection in UMTS Networks, Introduction, PDF page 1: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.2.1, PDF page 12: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "3GPP TR 25.942: RF system scenarios, clause 5.1.7.1.1, PDF page 31: https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+    "Evaluation of Load Control Strategies in an UTRA/FDD Network, Section 1, PDF page 1: https://www.vodafone-chair.org/pbls/legacy/wolfgang-rave/Evaluation_of_Load_Control_Strategies_in_an_UTRAFDD_Network.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 5.1.2.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 5.1.2.6, PDF page 20: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, Section III, PDF page 3: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "Evaluation of Load Control Strategies in an UTRA/FDD Network, Section 3, PDF page 2: https://www.vodafone-chair.org/pbls/legacy/wolfgang-rave/Evaluation_of_Load_Control_Strategies_in_an_UTRAFDD_Network.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T105-uplink-limits-noise-rise-and-ue/20261228T084306Z-52e2b0/cover.png"
+}

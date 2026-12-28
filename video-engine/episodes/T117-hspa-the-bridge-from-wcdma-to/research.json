@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "topic_id": "T117",
+  "inputs_hash": "sha256:5d0db13d0902d5588fa4488054d60c895f45bded4e1d89544d565848a8f98e5a",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3GPP's HSPA evolution study says HSPA networks, as they evolve, should provide a smooth migration path towards LTE. This is the 'bridge', stated as an aim.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD",
+        "publication": "ETSI TR 125 999",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+        "locator": "clause 4 (Introduction), PDF page 8",
+        "excerpt": "hspa networks will form an integral part of future 3g systems and as they evolve, should provide a smooth migration path towards lte.",
+        "version": "V7.1.0 (2008-04)",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:15dc40308913928a909d0869fa925f98eade38a5fab41310a39a027916cdf40f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "A guiding principle for HSPA evolution (beyond Release 7) is backward compatibility: older R99 and HSPA phones share the same carrier with newer terminals without performance degradation.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD",
+        "publication": "ETSI TR 125 999",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+        "locator": "clause 5, objective 4, PDF page 8",
+        "excerpt": "legacy terminals (r99-dch and hspa mobiles) shall be able to share the same carrier with terminals implementing the latest features of the hspa evolution track without any performance degradation",
+        "version": "V7.1.0 (2008-04)",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:15dc40308913928a909d0869fa925f98eade38a5fab41310a39a027916cdf40f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In Release 7 the HSDPA downlink can use 64QAM. QPSK is mandatory in the phone, while 16QAM and 64QAM depend on the phone's capability.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/07.09.00_60/ts_125308v070900p.pdf",
+        "locator": "HS-DSCH attributes list, item 5 (Modulation), PDF page 17",
+        "excerpt": "support for qpsk is mandatory in the ue whereas support for 16qam and 64 qam depends on the ue capability.",
+        "version": "V7.9.0 (2009-01)",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0fb753ef12c959211fa240f6292eb4776da4cd7ac1dc88df56859e18fe1cc65d"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA205: HSPA+ Technology Introduction",
+          "publication": "Rohde & Schwarz application note 1MA205",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma205/1MA205_2E_HSPA_technology.pdf",
+          "locator": "section 2.2, PDF page 23",
+          "excerpt": "with the possibility to use 64qam in downlink, hspa+ can achieve downlink data rates of 21 mbps.",
+          "version": "2E",
+          "release": "Rel-7",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Release 7 HSDPA adds dual-stream MIMO in FDD, which certain phone categories can be configured to use.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/07.09.00_60/ts_125308v070900p.pdf",
+        "locator": "clause 13, PDF page 45",
+        "excerpt": "in fdd, certain categories of ue in cell_dch state may be configured to operate in a dual stream mimo mode.",
+        "version": "V7.9.0 (2009-01)",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0fb753ef12c959211fa240f6292eb4776da4cd7ac1dc88df56859e18fe1cc65d"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA111: UMTS Long Term Evolution (LTE) Technology Introduction",
+          "publication": "Rohde & Schwarz application note 1MA111",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+          "locator": "section 1, PDF page 5",
+          "excerpt": "important release 7 features of hspa+ are downlink mimo (multiple input multiple output), higher order modulation for uplink (16qam) and downlink (64qam), improvements of layer 2 protocols, and continuous packet connectivity.",
+          "version": "4E",
+          "release": "Rel-7",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In Release 7 even a category 18 phone cannot combine the two: it has the capabilities of category 14 (64QAM, no MIMO) or category 16 (MIMO), but not both simultaneously.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.306: UE Radio Access capabilities",
+        "publication": "ETSI TS 125 306",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125306/07.11.00_60/ts_125306v071100p.pdf",
+        "locator": "clause 5.1, Table 5.1a, note 3, PDF page 34 (modulations per category on page 33)",
+        "excerpt": "a ue of category 18 supports the physical capabilities of categories 14 and 16, but not simultaneously.",
+        "version": "V7.11.0 (2011-03)",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:8f68f3a0c07989cfebbce2834d41b0d57281624eabacef24de5e3959d9021854"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA205: HSPA+ Technology Introduction",
+          "publication": "Rohde & Schwarz application note 1MA205",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma205/1MA205_2E_HSPA_technology.pdf",
+          "locator": "section 2.2, PDF page 24",
+          "excerpt": "maximum data rate of category 18 is 28 mbps when mimo is used and 21 mbps when 64qam is used",
+          "version": "2E",
+          "release": "Rel-7",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Release 7 lets a connected phone (CELL_DCH) keep its resources but send its uplink control channel and receive the downlink only intermittently when there is no data (DTX/DRX).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/07.09.00_60/ts_125308v070900p.pdf",
+        "locator": "clause 11, PDF page 40",
+        "excerpt": "where the resources are allocated but discontinuous uplink dpcch transmission (uplink dtx) and discontinuous downlink reception (downlink drx) are possible during data inactivity.",
+        "version": "V7.9.0 (2009-01)",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0fb753ef12c959211fa240f6292eb4776da4cd7ac1dc88df56859e18fe1cc65d"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA205: HSPA+ Technology Introduction",
+          "publication": "Rohde & Schwarz application note 1MA205",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma205/1MA205_2E_HSPA_technology.pdf",
+          "locator": "section 2.4.3, PDF page 35",
+          "excerpt": "in hspa+, the network can limit the number of subframes where the ue has to monitor the hs-scch in order to reduce ue battery consumption.",
+          "version": "2E",
+          "release": "Rel-7",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The Release 7 enhanced uplink includes higher order modulation, 16QAM, for both FDD and TDD.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.319: Enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 319",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125319/07.07.00_60/ts_125319v070700p.pdf",
+        "locator": "clause 4, PDF page 9",
+        "excerpt": "hybrid arq: rapid retransmissions of erroneously received data packets between ue and node b. - higher order modulation (16qam) (tdd and fdd).",
+        "version": "V7.7.0",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:db388313c8afe781fb5f62197dac6045a8c45c5e8851a8940f4c600ce4328a48"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA205: HSPA+ Technology Introduction",
+          "publication": "Rohde & Schwarz application note 1MA205",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma205/1MA205_2E_HSPA_technology.pdf",
+          "locator": "section 2.3, PDF page 27",
+          "excerpt": "with the possibility to use 16qam on e-dch (enhanced dedicated channel) in uplink, hspa+ can achieve uplink peak data rates of 11.5 mbps.",
+          "version": "2E",
+          "release": "Rel-7",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "'HSPA+ Release 7 does 42 Mbps.' Wrong: combining 64QAM with MIMO is a Release 8 addition (R&S 1MA205, PDF pages 7 and 24). Release 7 peaks are 21 Mbps (64QAM) or 28 Mbps (MIMO with 16QAM).",
+    "'Dual-carrier HSDPA is part of Release 7 HSPA+.' R&S 1MA205 (PDF page 7) lists dual cell HSDPA under Release 8.",
+    "'Every HSPA+ phone gets the headline rate.' 64QAM and MIMO depend on the UE category.",
+    "'HSPA+ is LTE, or an early form of LTE's radio.' It evolves the WCDMA 5 MHz carrier (R&S 1MA111, PDF page 5). LTE uses OFDMA in the downlink and SC-FDMA in the uplink.",
+    "'TR 25.999 defines the Release 7 features.' It is a study report whose objectives are written for evolution beyond Release 7. Use TS 25.308, 25.306 and 25.319 for features."
+  ],
+  "surprising_facts": [
+    "In Release 7, 64QAM and MIMO are either/or, even for the category 18 phone that supports both.",
+    "On these figures the MIMO mode (28 Mbps) is faster than the 64QAM mode (21 Mbps). The Mbps values are from the Rohde & Schwarz note, not quoted from a 3GPP text.",
+    "Part of HSPA+ is about doing less: the phone can stop sending and listening continuously between bursts of data, which saves battery."
+  ],
+  "visual_opportunities": [
+    "A bridge from a 'WCDMA/HSPA' bank to an 'LTE' bank, with HSPA+ as the span. Label it as a migration path, not as the same radio.",
+    "Constellation dots multiplying: downlink 16 to 64, uplink moving up to 16. Each dot carries 6 bits at 64QAM and 4 bits at 16QAM.",
+    "A switch with two positions, '64QAM: 21 Mbps' and '2 streams MIMO: 28 Mbps', that cannot both be on. A small 'Rel-8: both' tag for later.",
+    "A phone's transmit and receive timeline changing from a solid bar to sparse blips during silence, with a battery icon.",
+    "Old R99 and HSPA phones and a new phone sharing one 5 MHz carrier. Label it as a design aim."
+  ]
+}

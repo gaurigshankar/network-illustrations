@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "topic_id": "T111",
+  "inputs_hash": "sha256:19b5aa399b24bb7bf5d72e197f953758aeb0f88f08c929435a3b68f5413eb3e7",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3GPP started the long-term evolution work to stay competitive for 10 years and beyond. Key parts were lower latency, higher user data rates, better capacity and coverage, and lower cost for the operator.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.913: Requirements for Evolved UTRA and Evolved UTRAN",
+        "publication": "ETSI TR 125 913",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+        "locator": "Introduction, PDF page 7",
+        "excerpt": "to ensure competitiveness in an even longer time frame, i.e. for the next 10 years and beyond, a long-term evolution of the 3gpp radio-access technology needs to be considered. important parts of such a long-term evolution include reduced latency, higher user data rates,",
+        "version": "8.0.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:1e1b70dc30c65b2a6745909526176dd33797720900e0f4c102cfaa8f719df9c2"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "section Long Term Evolution (LTE), web page",
+          "excerpt": "the increased demand for high data transmission speeds and lower latencies exposed a number of inherent design limitations in the earlier umts technologies.",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "UMTS Long Term Evolution (LTE) Technology Introduction (1MA111)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+          "locator": "section 1, PDF page 5",
+          "excerpt": "objectives are higher data rates, lower latency on the user plane and control plane and a packet-optimized radio access technology.",
+          "version": "1MA111_4E",
+          "release": "Rel-8",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "ITU-R reported in 2011 that smartphones, tablets and new user behaviour had emerged, and that these developments had not been foreseen in the study period before WRC-07.",
+      "kind": "fact",
+      "source": {
+        "title": "Report ITU-R M.2243: Assessment of the global mobile broadband deployments and forecasts for International Mobile Telecommunications",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2243-2011-PDF-E.pdf",
+        "locator": "PDF page 5",
+        "excerpt": "new types of mobile devices, such as smartphones and tablets, and new user behaviours have emerged. these developments were not foreseen in the last study period (before wrc-07),",
+        "version": "M.2243 (2011)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:15ca882f538488207f155bc9a4fc21fad38767d8d4ed7b112f6ea177b88b8361"
+      },
+      "cross_checks": [
+        {
+          "title": "@CTIA: Ericsson: Global mobile data use has surpassed voice traffic",
+          "publication": "RCR Wireless News",
+          "type": "other",
+          "url": "https://www.rcrwireless.com/20100324/network-infrastructure/ctia-ericsson-global-mobile-data-use-has-surpassed-voice-traffic",
+          "locator": "article body, web page (supports the growth in data demand, not the forecasting point)",
+          "excerpt": "global mobile data traffic surpassed voice traffic in december, according to",
+          "version": "24 March 2010",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In 3G (UTRAN), each radio network subsystem has a Radio Network Controller (RNC) with one or more Node Bs, and each Node B connects to the RNC over the Iub interface.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN overall description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/08.02.00_60/ts_125401v080200p.pdf",
+        "locator": "UTRAN architecture clause, PDF page 16",
+        "excerpt": "a rns consists of a radio network controller one or more node bs and optionally one sas. a node b is connected to the rnc through the iub interface.",
+        "version": "8.2.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:f32ad7f0ddfb9849d15e188b6ecb8d4627a6b918b43c0c5f84f7d6225c6135c5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The 4G radio network (E-UTRAN) consists of eNBs, which terminate both the user plane and control plane (RRC) radio protocols towards the device and are linked to each other by X2.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN overall description, Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 4, PDF page 16",
+        "excerpt": "the e-utran consists of enbs, providing the e-utra user plane (pdcp/rlc/mac/phy) and control plane (rrc) protocol terminations towards the ue. the enbs are interconnected with each other by means of the x2 interface.",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS Long Term Evolution (LTE) Technology Introduction (1MA111)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+          "locator": "PDF page 15",
+          "excerpt": "all scheduling decisions for downlink and uplink are done in the base station (enhanced nodeb, enodeb or enb).",
+          "version": "1MA111_4E",
+          "release": "Rel-8",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "A stated 4G design requirement was to simplify the radio network and minimise the number of interfaces where possible.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.913: Requirements for Evolved UTRA and Evolved UTRAN",
+        "publication": "ETSI TR 125 913",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+        "locator": "E-UTRAN architecture requirements, item d, PDF page 14",
+        "excerpt": "e-utran architecture shall simplify and minimize the introduced number of interfaces where possible",
+        "version": "8.0.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:1e1b70dc30c65b2a6745909526176dd33797720900e0f4c102cfaa8f719df9c2"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "LTE architecture section, web page",
+          "excerpt": "one of the key features of lte is its simplified architecture: fewer components and fewer dependencies also enable improved performance.",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "4G targeted less than 100 ms to go from a camped state (such as Release 6 idle) to an active state with the user plane established, excluding paging and NAS signalling delay.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.913: Requirements for Evolved UTRA and Evolved UTRAN",
+        "publication": "ETSI TR 125 913",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+        "locator": "clause 6.2.1, PDF page 8",
+        "excerpt": "transition time (excluding downlink paging delay and nas signalling delay) of less than 100 ms from a camped-state, such as release 6 idle mode, to an active state such as release 6 cell_dch, in such a way that the user plane is established.",
+        "version": "8.0.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:1e1b70dc30c65b2a6745909526176dd33797720900e0f4c102cfaa8f719df9c2"
+      },
+      "cross_checks": [
+        {
+          "title": "Latency in HSPA Data Networks",
+          "publication": "Qualcomm Research",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/media/documents/files/qualcomm-research-latency-in-hspa-data-networks.pdf",
+          "locator": "PDF page 6 (modelled 3G figure with 3.4 kbps dedicated signalling channels; gives context, does not confirm the target)",
+          "excerpt": "the average total delay incurred in a mo ps call setup from idle is ~ 1.7sec, when signaling is carried on 3.4 kbps dedicated channels.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "4G targeted a user-plane radio access network latency, between the device and the RNC or corresponding node, of below 10 ms. This was a requirement, not a measured result.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.913: Requirements for Evolved UTRA and Evolved UTRAN",
+        "publication": "ETSI TR 125 913",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125913/08.00.00_60/tr_125913v080000p.pdf",
+        "locator": "clause 5 Objectives, PDF page 7",
+        "excerpt": "possibility for a radio-access network latency (user-plane ue – rnc (or corresponding node above node b) ue) below 10 ms",
+        "version": "8.0.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:1e1b70dc30c65b2a6745909526176dd33797720900e0f4c102cfaa8f719df9c2"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "section Long Term Evolution (LTE), web page",
+          "excerpt": "to address this, 3gpp set out to redesign both the core and the radio networks, which led to the creation of the aptly named long term evolution (lte) standard:",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'4G came because smartphones swamped 3G.' TR 25.913 justifies the study by long-term competitiveness, and ITU-R says the smartphone and tablet developments were not foreseen before WRC-07. Do not show the smartphone boom as the trigger.",
+    "'3G could not do fast data.' TR 25.913 says that with HSDPA and Enhanced Uplink, 3GPP radio access would be highly competitive for several years. LTE was about the longer term.",
+    "'The 10 ms and 100 ms figures are measured 4G performance.' They are design targets. TR 25.913 page 9 also sets a tighter u-plane target of less than 5 ms, unloaded, with a single user and small packet. R&S quotes a 30 ms limit under a different wording. Do not mix these numbers on screen.",
+    "'Under 100 ms is the whole connection setup time.' It excludes downlink paging delay and NAS signalling delay.",
+    "'In 3G the radio control sat in the core network.' HPBN says the RRC was managed at the serving gateway, which is wrong: in 3G it sits in the RNC, inside UTRAN. Do not use that sentence.",
+    "'4G removed all controllers and the core.' The E-UTRAN has no RNC-like node in its eNB-only description, but the eNBs still connect over S1 to the core (MME and Serving Gateway).",
+    "The 1.7 s Qualcomm figure and the 100 ms target are not like for like, so do not show them as a before-and-after bar chart. It is a modelled case with slow 3.4 kbps signalling channels, and Qualcomm shows HSPA can do much better with signalling on HSPA channels."
+  ],
+  "surprising_facts": [
+    "ITU-R M.2243 (PDF page 25, quoting Cisco) says that in 2010 a typical smartphone generated 24 times more mobile data traffic (79 MB a month) than a basic phone (3.3 MB).",
+    "79 MB a month was the typical smartphone figure in 2010, tiny by today's standards.",
+    "Ericsson measured that mobile data passed voice traffic worldwide in December 2009, at about 140,000 terabytes a month each (RCR Wireless report; Ericsson's own page could not be opened).",
+    "TR 25.913 (PDF page 8) set a peak target of 100 Mb/s downlink and 50 Mb/s uplink in 20 MHz.",
+    "TR 25.913 (PDF page 7) says the 4G study should focus on services from the packet-switched domain."
+  ],
+  "visual_opportunities": [
+    "3G tree (Node Bs hanging off an RNC over Iub) collapsing into a flat row of eNBs linked by X2 and connected by S1 to the core. This is c03 and c04.",
+    "A stopwatch for waking from idle to active, with the label 'target: under 100 ms, excluding paging and NAS delay'.",
+    "A traffic pipe filling up as a basic phone is swapped for a smartphone: 3.3 MB against 79 MB a month (2010, ITU-R M.2243 page 25, quoting Cisco).",
+    "A three-part checklist of the 4G brief: faster data, lower latency, simpler network (c01 and c05).",
+    "A timeline with no invented dates: 3GPP study justified by the next 10 years, then the smartphone surge that ITU-R says was not foreseen."
+  ]
+}

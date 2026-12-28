@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "topic_id": "T115",
+  "inputs_hash": "sha256:1f8df5ceafcf3d816a3b8b5a5fb94378a18af67e89f289831f613864e49ad109",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The MME takes on core signalling jobs: NAS signalling, NAS security, and signalling between core nodes for mobility between 3GPP access networks.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401 GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "clause 4.4.2, PDF page 30",
+        "excerpt": "mme functions include: - nas signalling; - nas signalling security; - inter cn node signalling for mobility between 3gpp access networks (terminating s3);",
+        "version": "V8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 6459 IPv6 in 3GPP Evolved Packet System",
+          "publication": "IETF RFC 6459 (Informational)",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc6459.txt",
+          "locator": "section 2.1, PDF page 7",
+          "excerpt": "the mme is essentially the control-plane part of the sgsn in the gprs. the user-plane traffic bypasses the mme.",
+          "version": "January 2012",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Guide to LTE Security",
+          "publication": "NIST SP 800-187",
+          "type": "standard",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+          "locator": "section 2.2.3, PDF page 14",
+          "excerpt": "no user traffic is sent through the mme.",
+          "version": "SP 800-187",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The Serving GW is the local mobility anchor when a device hands over between eNodeBs.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401 GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "clause 4.4.3.2, PDF page 31",
+        "excerpt": "the functions of the serving gw, for both the gtp-based and the pmip-based s5/s8, include: - the local mobility anchor point for inter-enodeb handover;",
+        "version": "V8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 6459 IPv6 in 3GPP Evolved Packet System",
+          "publication": "IETF RFC 6459 (Informational)",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc6459.txt",
+          "locator": "section 2.1, PDF page 9",
+          "excerpt": "the sgw is essentially the user-plane part of the gprs's sgsn.",
+          "version": "January 2012",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Guide to LTE Security",
+          "publication": "NIST SP 800-187",
+          "type": "standard",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+          "locator": "section 2.2.3, PDF page 14",
+          "excerpt": "the s-gw anchors the ues for intra-enodeb handoffs and routes information between the p-gw and the eutran.",
+          "version": "SP 800-187",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Seen from an old Gn/Gp SGSN, the MME behaves like another SGSN and the P-GW behaves like its GGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401 GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "Annex D.2.1, PDF page 183",
+        "excerpt": "gn functionality as specified between two gn/gp sgsns, which is provided by the mme, and - gp functionality as specified between gn/gp sgsn and gn/gp ggsn that is provided by the p-gw.",
+        "version": "V8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 6459 IPv6 in 3GPP Evolved Packet System",
+          "publication": "IETF RFC 6459 (Informational)",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc6459.txt",
+          "locator": "section 3, PDF page 10",
+          "excerpt": "the gateway in a 3gpp network is the ggsn or pdn-gw.",
+          "version": "January 2012",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In GPRS, one node, the SGSN, tracks the device's location and also performs security functions and access control.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060 GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 4, PDF page 17",
+        "excerpt": "the serving gprs support node (sgsn) keeps track of the location of an individual ms and performs security functions and access control.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In the classic GPRS design, user packets travel through the SGSN, in a per-device tunnel between GGSN and SGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 6459 IPv6 in 3GPP Evolved Packet System",
+        "publication": "IETF RFC 6459 (Informational)",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc6459.txt",
+        "locator": "section 2.1, PDF page 9",
+        "excerpt": "a per-ue point-to-point (p2p) tunnel between the ggsn and sgsn transports the packets between the ue and the gateway.",
+        "version": "January 2012",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:6c93f61936eb2e5acee396dba4d572050430b93f943e6af1d459dd02f1f5a92c"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 23.060 GPRS Service description, Stage 2",
+          "publication": "ETSI TS 123 060",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "clause 4, PDF page 17",
+          "excerpt": "data packets are equipped with ps-specific protocol information and transferred between the ms and the ggsn.",
+          "version": "V3.17.0",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The SGSN does not disappear with the EPC: it stays for 2G/3G and gains signalling for mobility to and from E-UTRAN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401 GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "clause 4.4.4, PDF page 32",
+        "excerpt": "in addition to the functions described in ts 23.060 [7], sgsn functions include: - inter epc node signalling for mobility between 2g/3g and e-utran 3gpp access networks;",
+        "version": "V8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "A GGSN can stay in use: the SGSN may prefer a P-GW for LTE-capable devices and a GGSN for devices that are not LTE-capable.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060 GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/08.16.00_60/ts_123060v081600p.pdf",
+        "locator": "Annex A (APN and P-GW/GGSN selection), PDF page 273",
+        "excerpt": "the sgsn may give priority for a configuration using p-gw for e-utran capable ues, and ggsn for non e-utran capable ue.",
+        "version": "V8.16.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:2fc5b186709f6043234d47b11318ca3633be3f1992e14c0741c8147a2f991c57"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 8, the Serving GW and the MME may be implemented in one physical node, so they are separate functions but not necessarily separate boxes.",
+      "kind": "fact",
+      "source": {
+        "title": "GPRS enhancements for E-UTRAN access",
+        "publication": "3GPP TS 23.401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "Clause 4.4.2, PDF page 30",
+        "excerpt": "The Serving GW and the MME may be implemented in one physical node",
+        "version": "8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "For interworking with a Gn/Gp SGSN in Release 8, the MME provides the Gn functionality specified between two Gn/Gp SGSNs, and the P-GW provides the Gp functionality specified between a Gn/Gp SGSN and a Gn/Gp GGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "GPRS enhancements for E-UTRAN access",
+        "publication": "3GPP TS 23.401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "Annex D.2.1, PDF page 183",
+        "excerpt": "gn functionality as specified between two gn/gp sgsns, which is provided by the mme, and - gp functionality as specified between gn/gp sgsn and gn/gp ggsn that is provided by the p-gw.",
+        "version": "8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "In Release 8 interworking, the P-GW can also provide the Gn functionality specified between a Gn/Gp SGSN and a Gn/Gp GGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "GPRS enhancements for E-UTRAN access",
+        "publication": "3GPP TS 23.401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "Annex D.2.2, PDF page 184",
+        "excerpt": "Gn functionality as specified between Gn/Gp SGSN and Gn/Gp GGSN that is provided by the P-GW.",
+        "version": "8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c11",
+      "text": "In Release 8, the Serving GW can be relocated during a handover, in which case the target Serving GW assigns addresses and TEIDs.",
+      "kind": "fact",
+      "source": {
+        "title": "GPRS enhancements for E-UTRAN access",
+        "publication": "3GPP TS 23.401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "Clause 5.5.1.2.2, step 16, PDF page 122",
+        "excerpt": "If the Serving GW is relocated, the target Serving GW assigns addresses and TEIDs",
+        "version": "8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c12",
+      "text": "In Release 8, Gp is the interface between an SGSN and a P-GW or GGSN in different PLMNs.",
+      "kind": "fact",
+      "source": {
+        "title": "GPRS Service description, Stage 2",
+        "publication": "3GPP TS 23.060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/08.16.00_60/ts_123060v081600p.pdf",
+        "locator": "Clause 3.3, PDF page 20",
+        "excerpt": "Gp Interface between a SGSN and a P-GW/GGSN in different PLMNs.",
+        "version": "8.16.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:2fc5b186709f6043234d47b11318ca3633be3f1992e14c0741c8147a2f991c57"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'SGSN became MME, GGSN became P-GW, done.' The SGSN's role is split: RFC 6459 calls the MME essentially its control-plane part and the S-GW essentially its user-plane part. 'Essentially' matters, so do not draw it as an exact cut.",
+    "'The S-GW is the new SGSN.' It has no MME-type NAS signalling role, and it is not purely a user-plane box: it has control interfaces (S11, S4).",
+    "'The P-GW is just a renamed GGSN.' It is the closest match, but it has its own EPS function list (TS 23.401 clause 4.4.3.3). Say 'closest to'.",
+    "'LTE removed the SGSN and GGSN.' 2G/3G SGSNs remain, and a GGSN may still serve devices that are not LTE-capable.",
+    "'All 2G/3G user traffic always passes through the SGSN.' That is true of the Rel-99 design. Direct Tunnel (from Rel-7, and S12 to the S-GW in EPS) can bypass the SGSN.",
+    "'Every SGSN talks to the MME and S-GW the same way.' Gn/Gp SGSNs use the old interfaces, while S4-SGSNs use S3 to the MME and S4 to the S-GW."
+  ],
+  "surprising_facts": [
+    "To an old Gn/Gp SGSN, the MME looks like another SGSN and the P-GW looks like a GGSN (TS 23.401 Annex D, PDF page 183).",
+    "The S-GW cannot connect to a GGSN: TS 23.401 clause 4.4.3.2 (PDF page 31) says 'connectivity to a ggsn is not supported'.",
+    "The P-GW also serves 2G/3G-only devices: 'the p-gw provides pdn connectivity to both geran/utran only ues and e-utran capable ues' (TS 23.401, PDF page 32).",
+    "MME and S-GW may be implemented in one physical node or separately, and so may S-GW and P-GW (TS 23.401 clauses 4.4.2 and 4.4.3.1, PDF page 30). The boxes are logical functions."
+  ],
+  "visual_opportunities": [
+    "Open with two boxes (SGSN, GGSN) and three boxes (MME, S-GW, P-GW) and two straight arrows that fail to fit. Then split the SGSN into a control half going to the MME and a user-plane half going to the S-GW, and send the GGSN to the P-GW with a label 'closest match'.",
+    "Colour signalling and user packets differently: in GPRS both pass through the SGSN; in the EPC packets go eNodeB to S-GW to P-GW and bypass the MME.",
+    "Move a phone between two eNodeBs while the S-GW stays fixed as an anchor pin.",
+    "Coexistence view: the 2G/3G path through the SGSN stays lit beside the LTE path, with S3 drawn to the MME and S4 to the S-GW (S4-SGSN case).",
+    "Final beat: an LTE-capable phone is steered to the P-GW and a 2G/3G-only phone to a GGSN, labelled 'may'."
+  ]
+}

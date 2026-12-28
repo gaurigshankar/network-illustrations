@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T101",
+  "inputs_hash": "sha256:36a59f99f28dfe8d647ee58d03e285b063d6f59d4d9307d72ca3b6fc70785305",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone can't get normal service. Is weak signal really the cause?",
+      "framework": "Question an assumption",
+      "payoff_beat": "The last beat gives separate first checks for losing normal service and for weak signal.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "No normal service and weak signal can need different first checks.",
+      "framework": "Contrast",
+      "payoff_beat": "SIM and registration on one side, level and quality on the other.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Can a phone lose normal service for a reason that isn't radio?",
+      "framework": "Direct question",
+      "payoff_beat": "Yes: a missing SIM, or a PLMN not allowed reject on that network.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A user can't get normal service. What do you check first?",
+      "framework": "Interview scenario",
+      "payoff_beat": "Check SIM and registration as well as radio.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "In Release 99 FDD, a strong pilot can still fail cell selection. Why?",
+      "framework": "Counterintuitive result",
+      "payoff_beat": "Level and quality must both pass, and they start from different measurements.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story starts from a symptom viewers know, shows two non-radio causes, then moves to the radio cause and the measurements behind its two tests. It says 'normal service' because that is what the source describes; the message a phone displays may differ. The registration reject is limited to 'that network' because the phone would normally make a new network selection afterwards. The two-part test is limited to Release 99 FDD in the narration because the source is a Release 99 text and states it for FDD cells. The narration says level and quality 'start from' the pilot measurements because the selection values also apply minimums and, for level, a compensation term. The quality comparison names received carrier power with noise included, matching the definition of carrier RSSI. Formulas are left out of the narration. The close pays off the hook with a first check for each symptom. Limited service and emergency calls are left out of the narration and descriptions to keep one idea. The troubleshooting advice is inferred from the listed causes, not quoted from a specification."
+}

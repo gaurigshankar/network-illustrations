@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "topic_id": "T108",
+  "inputs_hash": "sha256:10d26d9bdaa1916e9de971f80da1be7d0a7754b4ac4c49833d5ec8a8192c107c",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A phone camped on a 3G cell in idle mode can receive the network's system information. This by itself is not a data session.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "Idle mode description (purpose of camping), PDF page 10",
+        "excerpt": "the purpose of camping on a cell in idle mode is fourfold: a) it enables the ue to receive system information from the plmn.",
+        "version": "V3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c02",
+      "text": "Before using packet-switched (data) services, the phone must first do a GPRS attach.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 4, PDF page 17",
+        "excerpt": "in order to access the ps services, an ms shall first make its presence known to the network by performing a gprs attach.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Chapter 2 lecture slides (3GPP packet data networks), Copyright 2004 John Wiley & Sons",
+          "publication": "NYCU course site",
+          "type": "book",
+          "url": "https://people.cs.nycu.edu.tw/~jcc/book/ch2-1in1.pdf",
+          "locator": "Section 2.1.9, PDF page 38",
+          "excerpt": "a mobile can request the network to establish and activate a pdp context for its pdp address after the mobile has performed gprs attach successfully.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Attach is not enough: a PDP context must be activated before data can be sent or received on it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 6.1.1.2, PDF page 34",
+        "excerpt": "a pdp context shall be activated before data can be transmitted or received for this pdp context.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "Section 1.5.2, PDF page 10",
+          "excerpt": "a pdp context is a connection between the ue and the ggsn, over which the packets are transferred.",
+          "version": "RFC 3314",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In the GPRS backbone the APN is a reference to a GGSN, the gateway towards the external network.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.003: Numbering, addressing and identification",
+        "publication": "ETSI TS 123 003",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123003/03.15.00_60/ts_123003v031500p.pdf",
+        "locator": "Clause 9, PDF page 21",
+        "excerpt": "in the gprs backbone, an access point name (apn) is a reference to a ggsn.",
+        "version": "V3.15.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:c012d31c1e21732c6af0f3ee3a60b1de79f78e515a379c7c1a60bc7100621344"
+      },
+      "cross_checks": [
+        {
+          "title": "Chapter 2 lecture slides (3GPP packet data networks), Copyright 2004 John Wiley & Sons",
+          "publication": "NYCU course site",
+          "type": "book",
+          "url": "https://people.cs.nycu.edu.tw/~jcc/book/ch2-1in1.pdf",
+          "locator": "PDF page 54",
+          "excerpt": "access point name (apn) select a service (or a ggsn) in the ps domain or a contact point in an external packet network",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "If the network rejects a PDP context activation, it returns a cause code. Examples include insufficient resources, missing or unknown APN, unknown PDP address or type, and user authentication failed.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 24.008: Mobile radio interface Layer 3 specification; Core network protocols; Stage 3",
+        "publication": "ETSI TS 124 008",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/03.20.00_60/ts_124008v032000p.pdf",
+        "locator": "PDP context activation not accepted by the network, PDF page 193",
+        "excerpt": "the message shall contain a cause code that typically indicates one of the following causes: # 26: insufficient resources; # 27: missing or unknown apn; # 28: unknown pdp address or pdp type; # 29: user authentication failed;",
+        "version": "V3.20.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:56ad116a7dd2a27b491ff6893ad7415fad41e99202ba3c3a39a427870dee3acb"
+      },
+      "cross_checks": [
+        {
+          "title": "Wireshark dissector packet-gsm_a_gm.c (SM cause values)",
+          "publication": "Wireshark project source code",
+          "type": "other",
+          "url": "https://raw.githubusercontent.com/wireshark/wireshark/master/epan/dissectors/packet-gsm_a_gm.c",
+          "locator": "gsm_a_sm_cause_vals table",
+          "excerpt": "{ 0x1a, \"insufficient resources\" }, { 0x1b, \"missing or unknown apn\" }, { 0x1c, \"unknown pdp address or pdp type\" }, { 0x1d, \"user authentication failed\" }",
+          "version": "master branch",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "On the access side, each Node B connects to its RNC through the Iub interface. This is the backhaul leg that is worth checking.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN overall description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "UTRAN architecture clause, PDF page 12",
+        "excerpt": "a rns consists of a radio network controller and one or more node bs. a node b is connected to the rnc through the iub interface.",
+        "version": "V3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "US patent 9232430 B2 (congestion control within a radio access network)",
+          "publication": "Google Patents",
+          "type": "other",
+          "url": "https://patents.google.com/patent/US9232430",
+          "locator": "Background section",
+          "excerpt": "user and control data is routed between ues and a core network via the nodebs and the rncs. the interface between a nodeb and an rnc is referred to as the iub interface.",
+          "version": "US9232430B2",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Beyond the radio network, user data is tunnelled with GTP-U from UTRAN to the 3G-SGSN and then between GSNs (SGSN to GGSN) across the core.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "User plane protocol description, PDF page 29",
+        "excerpt": "this protocol tunnels user data between utran and the 3g-sgsn, and between the gsns in the backbone network.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "Section 1.5, PDF page 10",
+          "excerpt": "a simple tunnelling protocol running over udp/ip and used to route packets between rnc, sgsn and ggsn within the same, or between different, umts backbone(s).",
+          "version": "RFC 3314",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "A 3G icon means data is working. The specs treat camping, GPRS attach and PDP context activation as separate things.",
+    "GPRS attach alone gives internet access. A PDP context must also be activated.",
+    "No data with a 3G icon means the APN is wrong. A wrong APN is only one possibility; reject causes also include resources and authentication, and faults can sit in the access or core path.",
+    "An active PDP context proves the whole path works. It is a necessary step, not proof that the transport and the external network are healthy. This is an engineering inference, not a quoted spec statement."
+  ],
+  "surprising_facts": [
+    "GPRS attach makes the phone reachable for SMS over PS and paging via the SGSN, yet it still cannot send or receive PS data until a PDP context is activated (TS 23.060 clause 4).",
+    "The network's PDP context reject message carries a cause code, so 'no data' can often be narrowed down from a signalling trace instead of guessed.",
+    "A patent on Iub congestion control says thin E1 or T1 Iub links limit how many 384 kbps connections can be admitted. It is a patent, not a standard, so use it only as colour."
+  ],
+  "visual_opportunities": [
+    "A chain: Phone, Node B, (Iub) RNC, SGSN, GGSN, Internet, with each hop shown as 'check?' and none marked as the culprit.",
+    "Three separate indicators: cell camped (lit), GPRS attach (check), PDP context (check), to show that a lit icon does not light the others.",
+    "A rejected activation popping up a cause card such as #27 missing or unknown APN or #29 user authentication failed.",
+    "A question mark that moves along APN, PDP context, backhaul and core, ending with 'check, don't guess'."
+  ]
+}

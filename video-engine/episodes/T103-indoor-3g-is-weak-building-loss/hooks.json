@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T103",
+  "inputs_hash": "sha256:e3f6bfb1c00a8f0ff3ccbe27bff050c5b0992304ae29a573d29cfe582b9a2e11",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Why can 3G signal drop when you step indoors, even though the mast has not moved?",
+      "framework": "Everyday question",
+      "payoff_beat": "The building can add loss, and how much varies greatly, even within one building.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Same building, same phone. Why can one room have a weaker signal than another?",
+      "framework": "Visible contrast",
+      "payoff_beat": "Entry loss varies within one building, and a 3GPP model includes an inside loss that depends on depth.",
+      "supporting_claim_ids": [
+        "c05",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What happens to a mobile signal between the street and your desk?",
+      "framework": "Follow the path",
+      "payoff_beat": "A 3GPP model includes loss through the external wall, plus further loss that depends on depth inside.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Two windows can look alike. Why might one weaken a mobile signal far more?",
+      "framework": "Hidden difference",
+      "payoff_beat": "In the 3GPP model, infrared-reflective glass has more loss than standard glass at 2 GHz.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "How many dB does a building cost you? Why is there no single answer?",
+      "framework": "Interview question",
+      "payoff_beat": "Entry loss varies greatly, both within a building and between buildings.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook is a familiar situation, and the last beat answers it with the same mast. The middle shows two losses that a 3GPP Release 18 channel model includes, a wall loss and a depth loss, with one material comparison as proof. Both are labelled as model results because they are not 3G measurements or a full account of every real path. The descriptions repeat only what the narration says, so the video holds to one idea. No dB figure is spoken because entry loss varies greatly."
+}

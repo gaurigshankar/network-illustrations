@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "topic_id": "T115",
+  "inputs_hash": "sha256:c92c0565c4d3b8cc4a658278ec8c77a50f02503825503bfd78a8e6128b9e1600",
+  "learning_outcome": "Explain why the move from SGSN and GGSN to MME, S-GW and P-GW is a re-split of roles across logical functions, not a one-to-one replacement.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Did LTE simply swap the SGSN for an MME, and the GGSN for a P-GW?",
+      "claim_ids": [
+        "c09",
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 GPRS, the SGSN tracks location and performs security functions. Classically, user packets cross it too.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "Release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In Release 8 LTE, the MME handles NAS signalling and security. A separate function, the S-GW, locally anchors inter-eNodeB handovers.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "NAS",
+          "say": "nass"
+        },
+        {
+          "term": "inter-eNodeB",
+          "say": "inter ee node bee"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "Towards a legacy Gn/Gp SGSN, the MME provides specific SGSN-to-SGSN functions; the P-GW provides GGSN-side ones.",
+      "claim_ids": [
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "Gn/Gp",
+          "say": "G N, G P"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "No. Roles span three logical functions; the SGSN and GGSN can remain for 2G and 3G.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c09",
+        "c06",
+        "c07",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "2G",
+          "say": "two G"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    }
+  ]
+}

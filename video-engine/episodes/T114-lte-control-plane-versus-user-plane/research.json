@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "topic_id": "T114",
+  "inputs_hash": "sha256:495c7836e5569988d2397227db79b791cbc1f4ba303d4df1d7c45d6a56108217",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The eNodeB, the LTE base station, faces the phone on both planes: it terminates the user plane (PDCP/RLC/MAC/PHY) and the control plane (RRC) towards the UE.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 4, PDF page 16",
+        "excerpt": "the e-utran consists of enbs, providing the e-utra user plane (pdcp/rlc/mac/phy) and control plane (rrc) protocol terminations towards the ue.",
+        "version": "8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "NIST SP 800-187: Guide to LTE Security",
+          "publication": "NIST",
+          "type": "standard",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+          "locator": "section 2, PDF page 13",
+          "excerpt": "a base station, or evolved node b, modulates and demodulates radio signals to communicate with ues. enodebs then act as a relay point to create and send ip packets to and from the core network.",
+          "version": "SP 800-187",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Behind the eNodeB the two planes split: S1-MME carries the control plane to the MME, and S1-U carries user plane tunnels to the Serving GW.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401: GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "clause 4.2.3, PDF page 18",
+        "excerpt": "s1-mme: reference point for the control plane protocol between e-utran and mme. s1-u: reference point between e-utran and serving gw for the per bearer user plane tunnelling",
+        "version": "8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "cross_checks": [
+        {
+          "title": "L17 Cellular (wireless networks lecture slides)",
+          "publication": "Carnegie Mellon University",
+          "type": "other",
+          "url": "https://www.cs.cmu.edu/~prs/wirelessS18/handouts/L17-Cellular.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "s1 interface between the e-utran and the epc – for both control purposes and for user plane data traffic",
+          "version": "Spring 2018",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The MME handles signalling: its functions include NAS signalling (the signalling between phone and core network) and securing it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401: GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "clause 4.4.2, PDF page 30",
+        "excerpt": "mme functions include: - nas signalling; - nas signalling security; - inter cn node signalling for mobility between 3gpp access networks",
+        "version": "8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "cross_checks": [
+        {
+          "title": "ITU-T Focus Group IMT-2020 Deliverables",
+          "publication": "ITU",
+          "type": "standard",
+          "url": "https://www.itu.int/en/publications/Documents/tsb/2017-IMT2020-deliverables/files/basic-html/page318.html",
+          "locator": "page 318, annex on EPS architecture",
+          "excerpt": "mme is the pure control plane element in charge of mobility management, nas signalling",
+          "version": "2017",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In the basic LTE design, user traffic does not pass through the MME. (Rel-13 added an IoT exception for small data.)",
+      "kind": "fact",
+      "source": {
+        "title": "NIST SP 800-187: Guide to LTE Security",
+        "publication": "NIST",
+        "type": "standard",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+        "locator": "section 2.2.3, PDF page 14",
+        "excerpt": "no user traffic is sent through the mme.",
+        "version": "SP 800-187",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3058142a1960edd01d5b4c06dc39e374d970bbb77211886c2cee04692cc4d750"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The Serving GW is the gateway facing the radio network (E-UTRAN), and each attached UE has a single Serving GW at any given time.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401: GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "clause 4.4.3.2, PDF page 31",
+        "excerpt": "the serving gw is the gateway which terminates the interface towards e-utran. for each ue associated with the eps, at a given point of time, there is a single serving gw.",
+        "version": "8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "cross_checks": [
+        {
+          "title": "L17 Cellular (wireless networks lecture slides)",
+          "publication": "Carnegie Mellon University",
+          "type": "other",
+          "url": "https://www.cs.cmu.edu/~prs/wirelessS18/handouts/L17-Cellular.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "serving gateway (sgw) » receives and sends packets between the enodeb and the core network",
+          "version": "Spring 2018",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The PDN GW (P-GW) is the exit to outside packet networks: it terminates the SGi interface towards the PDN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401: GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "clause 4.4.3.3, PDF page 31",
+        "excerpt": "the pdn gw is the gateway which terminates the sgi interface towards the pdn.",
+        "version": "8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "cross_checks": [
+        {
+          "title": "L17 Cellular (wireless networks lecture slides)",
+          "publication": "Carnegie Mellon University",
+          "type": "other",
+          "url": "https://www.cs.cmu.edu/~prs/wirelessS18/handouts/L17-Cellular.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "packet data network gateway (pgw) » connects the epc with external networks",
+          "version": "Spring 2018",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The gateways are not purely user plane: the MME and Serving GW exchange signalling over S11 using GTP-C, the control plane tunnelling protocol.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401: GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "clause 5.1.1.8, PDF page 46",
+        "excerpt": "gprs tunnelling protocol for the control plane (gtp-c): this protocol tunnels signalling messages between mme and s-gw (s11).",
+        "version": "8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'S-GW and P-GW are user plane only.' They also handle control signalling: GTP-C runs on S11 (MME to S-GW) and on S5/S8 (S-GW to P-GW). See c07 and TS 23.401 clause 5.1.1.6, PDF page 45.",
+    "'The eNodeB is only a user plane box' or 'only a radio'. It terminates both RRC and the user plane towards the UE.",
+    "'Everything goes through the MME.' In the basic design, user packets go eNodeB to S-GW to P-GW, bypassing the MME.",
+    "'The MME never carries user data, in any release.' This is false from Rel-13: Control Plane CIoT EPS optimisation carries small data through the MME inside NAS.",
+    "'S-GW and P-GW are always two separate boxes.' The ITU page cited in c03 says they may be implemented in one physical node or in separate ones."
+  ],
+  "surprising_facts": [
+    "Rel-13 IoT exception (TS 23.401 V13.13.0, PDF page 94, https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/13.13.00_60/ts_123401v131300p.pdf): control plane ciot eps optimisation 'transports user data or sms messages via mme by encapsulating them in nas'.",
+    "The MME, which carries no ordinary user traffic, is the node that selects both the S-GW and the P-GW (TS 23.401 clause 4.4.2; NIST SP 800-187 PDF page 14).",
+    "The eNodeB can select the MME when the UE's information does not allow routing to one (TS 36.300 V8.12.0, PDF page 17)."
+  ],
+  "visual_opportunities": [
+    "A fork at the eNodeB: one coloured line (signalling, S1-MME) goes up to the MME, another (packets, S1-U) goes straight to the S-GW, then the P-GW, then the outside network over SGi.",
+    "Animate packets flowing UE, eNodeB, S-GW, P-GW while the MME sits off the data path and only sends signalling.",
+    "Add a thin dashed S11 control line from the MME to the S-GW, so the MME is seen directing the path without carrying it. A further dashed control line on S5/S8 runs between S-GW and P-GW.",
+    "Label the radio hop as carrying both colours (RRC and user plane), since the split into separate destinations happens at the eNodeB.",
+    "A small footnote badge 'basic LTE; Rel-13 IoT can send small data via MME' next to the bypassed MME."
+  ]
+}

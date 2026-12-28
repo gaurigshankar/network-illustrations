@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "topic_id": "T111",
+  "inputs_hash": "sha256:9945566efc98cc728fc50769ec17d0a3c8a256f0b290d37281b60328da6b7145",
+  "learning_outcome": "Explain the stated goals behind 4G (simpler radio network, higher data rates, lower latency) and how the Release 8 radio network differs from the 3G UMTS Node B and RNC arrangement.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "3G UMTS has a separate radio controller. 4G does not. Why?",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "4G",
+          "say": "four G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "3GPP wanted to stay competitive for ten years and beyond, with higher data rates and lower latency.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In UMTS, each Node B normally connects to a radio network controller, the RNC.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node bee"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "4G's requirements said simplify, with minimal interfaces where possible. In Release 8, eNodeBs handle the phone's radio protocols.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "4G",
+          "say": "four G"
+        },
+        {
+          "term": "eNodeBs",
+          "say": "e node bees"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "Lower latency was a stated design aim, not a measured result.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So 4G aimed for a simpler radio network, faster data and shorter delay.",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "4G",
+          "say": "four G"
+        }
+      ]
+    }
+  ]
+}

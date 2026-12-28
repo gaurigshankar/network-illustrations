@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "topic_id": "T116",
+  "inputs_hash": "sha256:f7b976f77bd8a4ec24dccca1c4e008844e5dd740873808b006e181029a666047",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The statement presents 15 kHz as universal across Release 8 LTE. The cited specification also defines 7.5 kHz spacing for an MBMS-dedicated cell. The YouTube description makes the same unqualified claim.",
+          "fix": "Say “Its downlink normally uses OFDM with 15 kHz sub-carrier spacing.” Apply the same qualification to the YouTube description. The illustrated 15 kHz grid can remain as an example.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The time-frequency grid depicts each modulation symbol repeated unchanged on every sub-carrier in a separate interval. For PUSCH, a set of modulation symbols is DFT-precoded together for one SC-FDMA symbol; the sub-carrier values are transform outputs, generally combinations of those input symbols. The picture teaches a different mapping.",
+          "fix": "Show input symbols entering a DFT block together, then show its distinct outputs occupying the allocated sub-carriers during one SC-FDMA symbol. Label the grid entries “DFT outputs” rather than repeating one input-symbol label across each column.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "This presents codes as the complete definition. Release 99 FDD physical channels also have a carrier frequency and duration; uplink channels additionally have a relative phase.",
+          "fix": "In FDD mode, codes help identify physical channels, along with frequency, timing and, on the uplink, relative phase.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The YouTube and Instagram descriptions repeat the incomplete FDD channel definition. Codes are among the defining attributes, but do not fully specify a channel.",
+          "fix": "WCDMA uses codes as part of its physical-channel definition.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The four-point transform is a useful conceptual illustration, but it is presented as an LTE uplink example. Release 8 PUSCH transform sizes are based on whole resource blocks of 12 subcarriers, so four is not an actual PUSCH transform size.",
+          "fix": "Label the picture “Conceptual four-point example; LTE PUSCH uses at least 12 subcarriers,” or depict a 12-point transform.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The card sub-lines ('4-point idea; PUSCH uses 12+', 'Mix of A, B, C, D', 'Four data values') are very small for a phone screen. The key idea 'Mix of A, B, C, D' is in this small type.",
+          "fix": "Enlarge the sub-lines to at least the size of the b04 block labels, using fewer or taller cards if needed.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The sub-carrier axis labels '+45 kHz', '+30 kHz' and '+15 kHz' are tiny, while '0 kHz' is noticeably larger. These labels carry the 15 kHz spacing being spoken.",
+          "fix": "Set all four frequency labels to the same size as '0 kHz' or larger, narrowing the grid slightly if needed.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "b03 and b04 show downlink as teal and b03 shows uplink as blue. In b06 both the downlink and uplink bars use the same blue with purple on top, so the direction colours are dropped in the payoff.",
+          "fix": "Colour the DL OFDM bar teal and the UL SC-FDMA bar blue, with a lighter or outlined segment for 'Peak extra'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The DFT-spread beat is a stack of six text cards. It does not show the outputs sitting on sub-carriers along a frequency axis, so it is hard to compare with the downlink picture in b04, where each sub-carrier carries one data value.",
+          "fix": "Reuse the b04 sub-carrier grid. Feed A B C D through one DFT box into the four rows, and label each row 'Mix of A, B, C, D'.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

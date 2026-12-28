@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T110",
+  "inputs_hash": "sha256:2a3ad1022a7367459d038e724cf79652939c8a748dfdb6e9ca01fd9deae34dde",
+  "titles": [
+    "Drive Tests and KPIs: Check the Definition First",
+    "Can You Compare KPIs Between Two Vendors?",
+    "UMTS KPIs: Standard vs Vendor-Specific Measurements"
+  ],
+  "descriptions": {
+    "youtube": "In UMTS, 3GPP Release 9 defines a RAB abnormal release rate, but the Release 11 measurement standard does not cover vendor-specific measurement types. For those, check the manufacturer's documentation, and check what a vendor's KPI counts before setting drive test results beside it. This is simplified: the two drop rates are an illustrative example, not real network data. Sources: 3GPP TS 32.410 (Release 9), 3GPP TS 32.404 (Release 11) and ITU-T E.806. Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In UMTS, 3GPP Release 9 standardises some KPIs, but the Release 11 measurement standard does not cover vendor-specific types. For those, check the manufacturer's documentation. Check both definitions before you compare two drop rates."
+  },
+  "hashtags": [
+    "#telecom",
+    "#UMTS",
+    "#KPI",
+    "#DriveTest",
+    "#RAN",
+    "#3GPP",
+    "#NetworkEngineering"
+  ],
+  "pinned_comment": "Before you compare two drop rates, check both definitions. For vendor-specific measurements, check the manufacturer's documentation.",
+  "engagement_question": "Which KPI definition do you check first before comparing two vendors?",
+  "references": [
+    "3GPP TS 32.410: Key Performance Indicators (KPI) for UMTS and GSM, clause 8.1, PDF page 16: https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+    "3GPP TS 32.404: Performance Management (PM); Performance measurements; Definitions and template, clause 1 (Scope), PDF page 7: https://www.etsi.org/deliver/etsi_ts/132400_132499/132404/11.00.00_60/ts_132404v110000p.pdf",
+    "A unified comparison of CDMA EVDO key performance parameters in multi-vendor environment (Anwar, Ahmed). Concerns CDMA2000 EVDO, not UMTS, Abstract, PDF page 1: https://mail.airccse.org/journal/ijdps/papers/0712ijdps21.pdf",
+    "ITU workshop presentation on mobile QoS evaluation (a slide posing the question, not an ITU Recommendation), PDF page 2: https://www.itu.int/en/ITU-T/Workshops-and-Seminars/qos/201803/Documents/Tahitii_Final.pdf",
+    "3GPP TS 32.404: Performance Management (PM); Performance measurements; Definitions and template, measurement definition template (measurement type naming), PDF page 12: https://www.etsi.org/deliver/etsi_ts/132400_132499/132404/11.00.00_60/ts_132404v110000p.pdf",
+    "ITU-T E.806: Measurement campaigns, monitoring systems and sampling methodologies to monitor the quality of service in mobile networks, clause 3.2.2, PDF page 8: https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-E.806-201906-I!!PDF-E&type=items",
+    "Nokia white paper on Enhanced Field Performance Validation (vendor marketing for a drive-test alternative), PDF page 3: https://www.nokia.com/asset/f/212876",
+    "ITU workshop presentation on mobile QoS evaluation (not an ITU Recommendation), PDF page 8: https://www.itu.int/en/ITU-T/Workshops-and-Seminars/qos/201803/Documents/Tahitii_Final.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T110-drive-tests-and-kpis-complement-each/20261228T102856Z-5e006e/cover.png"
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T106",
+  "inputs_hash": "sha256:0f4a8ef9fe1c592a078f36988efe256e1852e40cd63f2f6cffc8279d9274939d",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The stack labels the sum of two users’ contributions as total carrier transmit power, omitting common channels. A WCDMA cell also transmits a primary common pilot channel, so the picture understates what the carrier-power total includes.",
+          "fix": "Add a segment labelled \"Common channels\" to the stack, or replace the individual user segments with a single bar labelled \"Total carrier power\".",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "At 12.49s a green square with a cross-like mark sits half hidden under the green tick on 'New code'. It reads as a clipped or doubled badge, and as a cross on a code that has just been assigned. A similar red square sits on the lower branch line at 15.84s.",
+          "fix": "Remove the travelling square marker, or make it a plain dot that never overlaps the tick badge.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Colours change meaning between beats. The blue used for 'Common ch.' in b01–b02 becomes UE 1, and the purple of 'User 1' becomes UE 3.",
+          "fix": "Give the UE blocks the user colours from the power stack and keep blue for common channels only.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "At 15.84s the blocked Root and Parent are as dim as the 'Stays free' nodes, and the lines up to the root stay dark, while the blocked 'Below' nodes are bright. The path to the root looks much less blocked than the branch below; only the small cross badges carry it.",
+          "fix": "Draw Root, Parent and their connecting lines in the same bright blocked style as the branch below, and keep only the free nodes dim.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The label says 'SF16 codes in one TTI' and the narration talks about codes, but the picture is three unbroken blocks of different widths. No individual code is visible, so the viewer cannot see that users are splitting a set of codes.",
+          "fix": "Divide the bar into equal-width code cells, grouped and coloured by UE.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The payoff is three text cards with no link back to the power stack or code tree. The third card's explanatory line is noticeably small for a phone.",
+          "fix": "Add a small power-stack icon (with headroom) and a code-tree icon (with blocked nodes) to the cards, and enlarge the sublines, especially 'Does not prove a free code'.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

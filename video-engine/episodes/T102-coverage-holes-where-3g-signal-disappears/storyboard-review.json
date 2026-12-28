@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "topic_id": "T102",
+  "inputs_hash": "sha256:448fca4c0d286f83a392542b7e5257c4131274b98244aa400e522fa4211b42f9",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "11/11"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The cited recommendation gives a typical range of attenuation rates, not a typical total path-loss range measured from the entrance. The graphic assumes a constant rate over the entire distance and excludes entrance and other losses; the source does not establish those conditions.",
+          "fix": "Label the numbers as an illustrative calculation: “At a constant 0.1–1 dB/m, additional loss over 100 m would be 10–100 dB.” Do not label them total loss or a prediction for a particular tunnel.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: remove the road-tunnel sentence and its beat; it is a side point with no truthful picture. Keep the other four beats and their words. Keep the look 3d. Radio shadow beat: cells-3d with a node of kind building labelled 'New building' standing exactly on the line between the serving cell and the phone, for example serving cell at [0.3,0], building at [0.95,1.45], phone at [1.6,3] with off: 0, and one link from the serving cell to the phone with stop set to the building id and bad: true.",
+          "fix": "The note says it was written by the assistant, not the channel owner, so I judged it on merit rather than as an owner instruction. The tunnel sentence is supported by c05 and is not wrong, but it is a side point: the hook and takeaway are about one street corner, and c05 does not link tunnels to coverage holes. I removed that beat, plus the tunnel hook, source mention and expert question that depended on it. The other four beats keep their exact words, about 67 in total. I also shortened both descriptions to meet the writing rules and named Release 10 in their first sentences. For the storyboard step: keep the look 3d and drop the tunnel picture. In the radio shadow beat, place a node of kind building labelled 'New building' exactly on the line between the serving cell and the phone, for example serving cell [0.3,0], building [0.95,1.45], phone [1.6,3] with off: 0. Use one link from the serving cell to the phone, with stop set to the building id and bad: true.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The visual implies that radio shadow means the signal stops at the obstruction. Shadowing reduces received signal strength; signals can still reach the phone by diffraction or reflection. A coverage hole need not mean zero signal.",
+          "fix": "Show the direct path blocked, with weaker diffracted or reflected signal reaching the phone. Label it “Signal weakened in radio shadow.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The cited Annex A describes the basic-service threshold specifically in terms of PDCCH coverage, an LTE channel. It does not establish the quoted test as a 3G-specific acceptance criterion. The broad idea is useful, but its application to 3G should be identified as an adaptation rather than presented as the standard's 3G definition.",
+          "fix": "For a 3G explanation, use: \"A coverage hole is a place where the available 3G cells cannot provide adequate radio coverage for basic service.\" Describe this as a simplified adaptation of the 3GPP coverage-hole concept, and avoid presenting the LTE PDCCH criterion as a 3G test.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The cited 3GPP passage says coverage holes are usually caused by a group of possibilities that also includes antenna settings and RF planning. It does not establish that a new building or hill alone accounts for an often-occurring share.",
+          "fix": "A building or hill can obstruct the path, leaving the phone in radio shadow.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The picture implies that radio shadow means the building completely stops the signal. An obstruction can block the direct path while a weaker signal still reaches the phone through diffraction or reflection; dark bars and loss of service are possible, not automatic.",
+          "fix": "Show the direct path blocked at the building, with a weaker diffracted or reflected path reaching the phone. Label it \"Signal weakened in radio shadow\" and depict loss of service as a possible result when coverage is inadequate.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: in b02 no label may say weak or strong: use 'Quality too low' and 'Quality too low for basic service' for the serving cell and the allowed neighbours. Keep the rest.",
+          "fix": "c01's excerpt defines the hole by signal quality (SNR or SINR) being below the level needed for basic service, in both the serving and the allowed neighbour cells, so 'weak' is the wrong word in b02. This is a label problem for the storyboard step: in b02 use 'Quality too low' for the serving cell and 'Quality too low for basic service' for the allowed neighbours, and remove 'weak' from the on-screen text 'Serving and neighbours both too weak: a hole'. The b02 narration already says 'signal quality for basic service', so the story is unchanged.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The cited Release 10 description explicitly refers to coverage of PDCCH, an LTE downlink control channel. Borrowing it for 3G without identifying that limit makes the two-sided cell-quality condition sound like a complete 3G definition. The same annex separately identifies poor uplink coverage as a cause of call drops.",
+          "fix": "A coverage hole can be a place where the serving cell and usable neighbours all have too little downlink quality for basic service. In 3G, an uplink coverage problem can also prevent a call from working.",
+          "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The first sentence states a categorical rule in a 3G explainer, while the cited description is a downlink-oriented example. Adequate neighbour downlink quality does not rule out an uplink coverage problem that prevents a call. The YouTube and Instagram descriptions repeat the same over-broad definition.",
+          "fix": "In the cited 3GPP downlink example, a weak serving cell alone is not enough: allowed neighbours also lack the quality needed for basic service. For a 3G call, investigate uplink coverage as well.",
+          "status": "fixed"
+        },
+        {
+          "id": "f10",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: keep the narration and all other beats. b02 must not use areas at all. Draw b02 with cells-3d: the same two towers and phone as b01 at the b01 end position, phone off: 0, one dashed link from each tower to the phone (second one at the time the neighbour is spoken), banner 'Serving: quality too low', then 'Neighbours: quality too low', then 'Too low for basic service'. No cross on a tower: the towers are not faulty. In b03 the banner must say 'quality too low', not 'too weak'.",
+          "fix": "This is a picture correction, so the story text stays unchanged and the storyboard step should apply it. Evidence: c01 defines the hole by SNR or SINR of both the serving and allowed neighbour cells being below the level needed for basic service. That supports the banners 'Serving: quality too low', 'Neighbours: quality too low' and 'Too low for basic service', and 'quality too low' instead of 'too weak' in b03. Nothing in the claims says the towers are faulty, so no cross belongs on a tower. For b02: use cells-3d with the b01 towers, the phone at the b01 end position with off: 0, and one dashed link from each tower, the second timed to the spoken neighbour. No areas are drawn. The uplink caveat stays in the b04 note and the pinned comment, and the Release 10 downlink scope stays in the b02 narration.",
+          "status": "fixed"
+        },
+        {
+          "id": "f11",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "Presented as a definition for the 3G call, this suggests that assessing each cell separately is enough to determine whether service can continue. In UMTS FDD soft handover, the phone can receive and use signals from multiple active radio links simultaneously. The borrowed Release 10 description is therefore not a sufficient per-cell pass-or-fail test for the 3G call, as the YouTube disclaimer also acknowledges.",
+          "fix": "Borrowing the 3GPP description, a downlink coverage hole is an area where available radio coverage is inadequate for basic service. For a 3G call, assess the active radio links together as well as the available neighbours.",
+          "status": "fixed"
+        },
+        {
+          "id": "f12",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The sequence presents the serving cell and neighbour as individually insufficient before introducing the active-set check. In 3G FDD soft handover, active downlink signals can be combined, so judging the cells individually does not establish whether the call has enough downlink quality. An allowed neighbour is also not necessarily an active link. The later note and “not a 3G test” caveat do not resolve the apparent conclusion in the picture.",
+          "fix": "Show the two cells as active links only if illustrating soft handover. Say: “In 3G FDD soft handover, assess the combined active links; also check other eligible cells.” Avoid concluding that service is insufficient solely from the individual cell checks.",
+          "status": "fixed"
+        },
+        {
+          "id": "f13",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Both social descriptions apply the borrowed per-cell wording to a 3G call. The “not a 3G test” caveat does not explain that active downlink links in FDD soft handover may jointly sustain a connection even if an individual link is insufficient. The Instagram description omits the soft-handover qualification entirely.",
+          "fix": "For both descriptions, say: “A coverage hole is a place where usable radio coverage is insufficient to maintain service. For a 3G FDD call, assess the active links together during soft handover and check other eligible cells as well.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f14",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "This states the two-link example as a general property. An FDD soft-handover active set can contain more than two radio links, and a link in the active set can be too weak for the UE to use for data detection. The on-screen instruction “assess active links combined” should likewise be tied to the applicable channel and usable links, rather than treated as a universal coverage test.",
+          "fix": "In this two-link FDD soft-handover example, the phone can combine the usable downlink dedicated-channel signals. Assess the applicable channel and active links together, and check other allowed cells too.",
+          "status": "fixed"
+        },
+        {
+          "id": "f15",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: the narration of b02 was shortened and all pictures were set and checked by hand; keep the narration and every picture exactly as they are now. Only make both descriptions match the narration.",
+          "fix": "Both descriptions still carried the FDD soft handover sentence that the shortened b02 narration no longer says. It is removed from the YouTube description and the Instagram caption, which now say 'For 3G, use it as a guide', as the narration does. The narration, beats and pictures are unchanged. The rationale and the expert question that quoted the old sentence were updated to match.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f16",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The red serving path stops in mid-air just above the 'Building' label, not at the building itself. It can read as a line pointing at the label. Apart from the banner, only the change to red shows that the path is blocked. The same happens in b04.",
+          "fix": "End the path on the building's face or roof, move the 'Building' label clear of the line, and put a blocked mark (a cross or bar) at the point where the path ends.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f17",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The opening asks 'Is it a coverage hole?', but the last beat lists things to check without coming back to that question. The end picture shows question marks and 'A planning gap?', so the hook is left open.",
+          "fix": "Add a short closing line that answers the opening, for example that it may be a coverage hole and these checks at that corner will help tell.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

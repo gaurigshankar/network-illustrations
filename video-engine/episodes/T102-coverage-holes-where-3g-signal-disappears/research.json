@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "topic_id": "T102",
+  "inputs_hash": "sha256:73568542349148432ae149ed7d44b0d64a0d1e443d340da8c4c8bdb6b30c3e7d",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A coverage hole is an area where neither the serving cell nor any allowed neighbour cell gives enough signal quality (SNR or SINR) to keep basic service.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 37.320: Radio measurement collection for Minimization of Drive Tests (MDT); Stage 2",
+        "publication": "ETSI TS 137 320",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+        "locator": "Annex A (informative), Coverage hole; PDF page 17",
+        "excerpt": "a coverage hole is an area where the signal level snr (or sinr) of both serving and allowed neighbor cells is below the level needed to maintain basic service (srb & dl common channels)",
+        "version": "10.4.0",
+        "release": "Rel-10",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64944ea52b9fc074bcf2b4899df91fa35dbc7c09d35b03197e76dca213775489"
+      },
+      "cross_checks": [
+        {
+          "title": "UAV-Assisted Coverage Hole Detection Using Reinforcement Learning in Urban Cellular Networks",
+          "publication": "arXiv:2503.06494",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/2503.06494",
+          "locator": "Section I; PDF page 1",
+          "excerpt": "they can create small zones with weak or no coverage, commonly referred to as coverage holes (chs).",
+          "version": "v2",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Holes are usually caused by physical obstructions such as new buildings and hills, or by poor antenna settings or RF planning. A phone in one suffers call drops and radio link failure.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 37.320: Radio measurement collection for Minimization of Drive Tests (MDT); Stage 2",
+        "publication": "ETSI TS 137 320",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+        "locator": "Annex A (informative), Coverage hole; PDF page 17",
+        "excerpt": "coverage holes are usually caused by physical obstructions such as new buildings, hills, or by unsuitable antenna parameters, or just inadequate rf planning. ue in coverage hole will suffer from call drop and radio link failure.",
+        "version": "10.4.0",
+        "release": "Rel-10",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64944ea52b9fc074bcf2b4899df91fa35dbc7c09d35b03197e76dca213775489"
+      },
+      "cross_checks": [
+        {
+          "title": "UAV-Assisted Coverage Hole Detection Using Reinforcement Learning in Urban Cellular Networks",
+          "publication": "arXiv:2503.06494",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/2503.06494",
+          "locator": "Section I, contributions (simulated data); PDF page 2",
+          "excerpt": "our experimental results, using signal strength data generated with nvidia sionna, reveal that coverage holes are disproportionately more frequent near buildings.",
+          "version": "v2",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Signal strength drops when the receiver is in the radio shadow of buildings, trees or terrain.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R P.1406: Propagation effects relating to terrestrial land mobile and broadcasting services in the VHF and UHF bands",
+        "publication": "ITU-R P.1406",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.1406-2-201507-I!!PDF-E.pdf",
+        "locator": "Annex 1, clause 3.2 Fading regimes; PDF page 4",
+        "excerpt": "a reduction in signal strength occurs when the receiver is in the shadow of trees or buildings or of terrain obstacles or other objects.",
+        "version": "P.1406-2 (07/2015)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:4c6b46a053db5292b86f36219f1924ac2a4b7c32ce6edb95d3b8aa6fcc155916"
+      },
+      "cross_checks": [
+        {
+          "title": "UAV-Assisted Coverage Hole Detection Using Reinforcement Learning in Urban Cellular Networks",
+          "publication": "arXiv:2503.06494",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/2503.06494",
+          "locator": "Section I; PDF page 1",
+          "excerpt": "high-rise buildings with varying geometrical shapes and heights contribute to signal attenuation, reflection, diffraction, and scattering effects.",
+          "version": "v2",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Energy-efficient buildings (metallised glass, foil-backed panels) generally block significantly more signal than traditional buildings.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R P.2109: Prediction of building entry loss",
+        "publication": "ITU-R P.2109",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I!!PDF-E.pdf",
+        "locator": "Annex 1, Introduction; PDF page 5",
+        "excerpt": "where modern, thermally-efficient building methods are used (metallised glass, foil-backed panels) building entry loss is generally significantly higher than for 'traditional' buildings without such materials.",
+        "version": "P.2109-2 (08/2023)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:e3d1e3d9d96209e019b48b2e543fb08ca473ffdc23da2e20d470e88217d73b16"
+      },
+      "cross_checks": [
+        {
+          "title": "In-building entry loss measurements (Anderson, URSI 2024)",
+          "publication": "NTIA Institute for Telecommunication Sciences",
+          "type": "paper",
+          "url": "https://its.ntia.gov/publications/download/Anderson_InBuilding_URSI2024.pdf",
+          "locator": "Abstract; PDF page 1 (supports that materials matter; it finds the two-class split too coarse)",
+          "excerpt": "the findings reveal that both the construction material type and the density of materials significantly influence the entry loss.",
+          "version": "2024",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In a typical road tunnel, signal loss of 0.1 to 1 dB per metre is regarded as typical, although values outside that range easily occur.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R P.1406: Propagation effects relating to terrestrial land mobile and broadcasting services in the VHF and UHF bands",
+        "publication": "ITU-R P.1406",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.1406-2-201507-I!!PDF-E.pdf",
+        "locator": "Annex 1, clause 7.1 Propagation in tunnels; PDF page 13",
+        "excerpt": "in a typical road tunnel attenuation figures in the range 0.1 to 1 db/m can be regarded as typical, but values outside this range can easily exist.",
+        "version": "P.1406-2 (07/2015)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:4c6b46a053db5292b86f36219f1924ac2a4b7c32ce6edb95d3b8aa6fcc155916"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "In Rel-99 FDD, a cell passes the selection criterion S only if both the received level value (Srxlev) and the quality value (Squal) are above zero.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "Clause 5.2.3.1.2; PDF page 18",
+        "excerpt": "the cell selection criterion s is fulfilled when: for fdd cells: srxlev > 0 and squal > 0",
+        "version": "3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Measurements reported by users' phones (MDT, defined from Rel-10 for UTRAN and E-UTRAN) can be used to monitor and detect coverage problems.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 37.320: Radio measurement collection for Minimization of Drive Tests (MDT); Stage 2",
+        "publication": "ETSI TS 137 320",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+        "locator": "Annex A (informative), Coverage use cases; PDF page 17",
+        "excerpt": "the mdt data reported from ues may be used to monitor and detect coverage problems in the network.",
+        "version": "10.4.0",
+        "release": "Rel-10",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64944ea52b9fc074bcf2b4899df91fa35dbc7c09d35b03197e76dca213775489"
+      },
+      "cross_checks": [
+        {
+          "title": "Turkka, doctoral thesis on Minimization of Drive Tests",
+          "publication": "Tampere University repository (Trepo)",
+          "type": "paper",
+          "url": "https://trepo.tuni.fi/bitstream/10024/114069/2/turkka.pdf",
+          "locator": "Coverage optimization use case; PDF page 47",
+          "excerpt": "the purpose of the coverage optimization use case is to support coverage mapping and detect network problems such as coverage holes",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "Poor uplink coverage might affect users through call setup failure, call drops or poor uplink voice quality.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio measurement collection for Minimization of Drive Tests (MDT); Stage 2",
+        "publication": "3GPP TS 37.320 (ETSI TS 137 320)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+        "locator": "Annex A (informative), UL coverage; printed page 16, PDF page 17",
+        "excerpt": "Poor UL coverage might impact user experience in terms of call setup failure / call drop / poor UL voice quality.",
+        "version": "10.4.0",
+        "release": "Rel-10",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64944ea52b9fc074bcf2b4899df91fa35dbc7c09d35b03197e76dca213775489"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "The Release 10 coverage hole description is about the downlink: it refers to downlink common channels and coverage of PDCCH.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio measurement collection for Minimization of Drive Tests (MDT); Stage 2",
+        "publication": "3GPP TS 37.320 (ETSI TS 137 320)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+        "locator": "Annex A (informative), Coverage hole; printed page 16, PDF page 17",
+        "excerpt": "basic service (SRB & DL common channels), i.e. coverage of PDCCH.",
+        "version": "10.4.0",
+        "release": "Rel-10",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64944ea52b9fc074bcf2b4899df91fa35dbc7c09d35b03197e76dca213775489"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "In soft handover used in the FDD mode, both signals are received and used by the phone.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TSG CN meeting document NP-040010",
+        "publication": "3GPP",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/tsg_cn/tsg_cn/tsgn_23/docs/pdf/NP-040010.pdf#page=15",
+        "locator": "Page 15, \"Soft handover used in the FDD mode\"",
+        "excerpt": "Both signals are received and used by the UE.",
+        "version": "Not stated in the finding",
+        "release": "Not stated in the finding",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:22eb61049b8455383db45d3ff84762a2b2139653eaa7e8677df80737bc197f03"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c11",
+      "text": "In FDD, a phone's active set can include radio links that it cannot use for data detection because their signal level is too low.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.133: Requirements for support of radio resource management (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/15.02.00_60/ts_125133v150200p.pdf",
+        "locator": "Clauses 5.1.2.1-5.1.2.2 and 7.2.2, as given in the finding",
+        "excerpt": "If the UE have radio links in the active set that it can not use for data detection (due to low signal level)",
+        "version": "15.2.0",
+        "release": "Rel-15",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:d279a6123c46bd38038cf3979b0870d235be404b0ebb5254a24a84565d8c3669"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Any bad signal is a coverage hole.' TS 37.320 Annex A separates a coverage hole (serving and allowed neighbours all below basic-service level) from weak coverage (serving cell below the level for planned performance, e.g. cell-edge bit rate) and from pilot pollution (heavy overlap and interference). PDF page 17.",
+    "'A strong signal level is enough.' The Rel-99 selection criterion needs both level (Srxlev) and quality (Squal) to be above zero.",
+    "'MDT existed in early 3G.' The spec cited is Rel-10, so do not present phone-reported MDT as a Rel-99 feature.",
+    "'Every modern building blocks more.' P.2109 says its two classes refer only to thermal efficiency of materials, not the year of construction. NTIA measurements found a modern energy-efficient building closer to the traditional curve on its first floor.",
+    "The TS 37.320 definition is written with LTE wording too ('coverage of PDCCH'). Do not show PDCCH on a 3G graphic."
+  ],
+  "surprising_facts": [
+    "Tunnel loss adds up quickly. At P.1406's typical 0.1 to 1 dB/m, 100 m would be 10 to 100 dB. This is my arithmetic, not an ITU statement, and the real figure varies with bends, obstructions and traffic.",
+    "Tunnels act somewhat like waveguides. P.1406-2 clause 7.1 says that in normal transport tunnels UHF is well above the cut-off frequency (PDF page 12), so signals do travel in, but with loss. Do not show the signal stopping dead at the entrance.",
+    "The usual tunnel fix is a leaky cable. P.1406-2 clause 7.2 (PDF page 13): 'leaky feeders are often used to overcome obstacles to propagation within a tunnel'. A UK Department for Transport rail-tunnel study (PDF page 45) also describes leaky feeders as suited for tunnel applications."
+  ],
+  "visual_opportunities": [
+    "A map with serving and neighbour cell footprints and a gap between them: the hole is where all of them fall below the basic-service level.",
+    "A hill and a new building casting 'radio shadows' behind them, with signal bending weakly over the edge.",
+    "Two buildings side by side, traditional versus metallised glass, with less signal getting into the second. Avoid numeric dB values.",
+    "A tunnel cross-section where the signal fades with distance from the mouth, then a leaky cable along the wall restores it.",
+    "Two gauges, level (Srxlev) and quality (Squal), both needing to be above zero.",
+    "Phones as small probes reporting measurements that paint the hole on a map, labelled 'MDT, Rel-10+'.",
+    "A first-look checklist card: new building or terrain? indoors or tunnel? level AND quality? antenna settings? neighbour cells? phone or drive-test reports? This is an editorial synthesis, not a standardised checklist."
+  ]
+}

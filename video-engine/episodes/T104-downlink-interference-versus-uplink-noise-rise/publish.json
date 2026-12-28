@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T104",
+  "inputs_hash": "sha256:354a6ed2a65db2b78970d140c38974fe0a449dd26dbc18e121974556422f7a05",
+  "titles": [
+    "Ec/No vs RTWP: Downlink or Uplink Interference?",
+    "3G Downlink Interference vs Uplink Noise Rise",
+    "WCDMA Interference: Which Side Measures What?"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 FDD (classic 3G WCDMA), downlink and uplink interference show up in different measurements, taken at different ends of the radio link.\n\nThe phone measures CPICH Ec/No, which is the pilot's code power (RSCP) divided by the total carrier power it receives (RSSI). The network measures Received Total Wideband Power (RTWP), which is the whole wideband power in the receive filter bandwidth, including the receiver's own noise.\n\nSimplified or left out: RTWP is total power, not interference alone, so a rise can also come from normal traffic. Poor Ec/No does not by itself prove interference from another cell. We give no alarm thresholds, skip the noise rise formula and do not cover later-release features. The link from rising uplink interference to higher phone transmit power is engineering reasoning based on the power control rule, not a quoted sentence from the specification.\n\nSources:\n3GPP TS 25.215 (Release 99), clauses 5.1.1, 5.1.5 and 5.2.1\n3GPP TS 25.214 (Release 99), clause 5.1.2.2.1\n3GPP TR 25.942 (Release 6), clause 5.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 FDD (classic 3G WCDMA), the phone measures downlink quality and the network measures total uplink power. Ec/No compares the pilot's code power with the total carrier power the phone receives. RTWP is the total received wideband power on the network side, including receiver noise. Read both, and remember that neither one alone proves the cause. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#RTWP",
+    "#EcNo",
+    "#RFOptimization",
+    "#TelecomEngineer",
+    "#HopByBit"
+  ],
+  "pinned_comment": "Quick recap for Release 99 FDD: Ec/No is measured by the phone and describes the downlink. RTWP is measured on the network side and describes total uplink power, including receiver noise. RTWP is not interference alone, so a high value can also come from normal traffic load.",
+  "engagement_question": "When users report bad calls, which do you check first, Ec/No or RTWP, and why?",
+  "references": [
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.2.1, PDF page 12 (UTRAN measurement abilities): https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "WCDMA Network Planning and Optimization (Qualcomm ESG), PDF page 7: https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/WCDMA_NetworkPlanningOptimization.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.5, PDF page 9 (UE measurement abilities): https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "WCDMA Network Planning and Optimization (Qualcomm ESG), PDF page 9: https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/WCDMA_NetworkPlanningOptimization.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "WCDMA Network Planning and Optimization (Qualcomm ESG), PDF page 8: https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/WCDMA_NetworkPlanningOptimization.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 5.1.2.2.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "3GPP TR 25.942: RF system scenarios, downlink simulation description, clause 5.1, PDF page 31: https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.04.00_60/tr_125942v060400p.pdf",
+    "WCDMA network planning, lecture 8, PDF page 7: http://www.comlab.hut.fi/opetus/238/lecture8_Planning.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T104-downlink-interference-versus-uplink-noise-rise/20261228T081426Z-33bba7/cover.png"
+}

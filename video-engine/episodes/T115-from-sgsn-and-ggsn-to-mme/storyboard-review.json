@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "topic_id": "T115",
+  "inputs_hash": "sha256:151dc31bb7dc49d6c4151e18143443d49e6ee81527920717edb3a5760f7c05dd",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "12/12"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The narration and diagrams can be read as requiring three separate physical nodes. MME, S-GW and P-GW are distinct logical functions, but Release 8 permits the MME and S-GW to share a physical node, and also permits the S-GW and P-GW to share one.",
+          "fix": "Say: “The S-GW is a separate logical function that locally anchors inter-eNodeB handovers.” In b05, use “three logical functions” instead of “three nodes,” and make the same distinction in the published text.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "This presents a broad equivalence. The cited annex specifies particular Gn/Gp interworking functions for a legacy Gn/Gp-only SGSN, not that the MME or P-GW behaves in every respect as the corresponding legacy node. The b04 labels “MME acts as SGSN” and “P-GW acts as GGSN” make the same overstatement.",
+          "fix": "Say: “For legacy Gn/Gp interworking, the MME provides SGSN-to-SGSN Gn functions, and the P-GW provides the SGSN-facing GGSN functions.” Change the picture labels and published text to match.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "Claim c03 implies node-wide equivalence. The cited specification establishes particular Gn/Gp interworking functions, not that the MME performs all SGSN functions or that the P-GW is an unrestricted replacement for a GGSN. The b04 visual is more precise because it labels the specific interfaces.",
+          "fix": "For interworking with a legacy Gn/Gp SGSN, the MME provides specified SGSN-to-SGSN Gn functions, while the P-GW provides specified GGSN-side Gn or Gp functions.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The unqualified label presents the same S-GW as the handover outcome generally. Release 8 also specifies inter-eNodeB handover with S-GW relocation.",
+          "fix": "Example: handover without S-GW relocation",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The diagram presents Gp towards the P-GW as the only specified option without identifying the roaming scenario. In the Release 8 non-roaming scenario, the P-GW provides the corresponding Gn functionality.",
+          "fix": "Label this as a roaming example: “Gp in this roaming case”; alternatively show “Gn or Gp, depending on scenario.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "This makes the interface choice sound determined by whether the subscriber is roaming. Gp connects an SGSN and P-GW/GGSN in different PLMNs. A roaming subscriber can instead use local breakout in the visited PLMN, so roaming alone does not imply Gp. The cited Release 8 Annex D roaming example specifically places the P-GW in the home PLMN.",
+          "fix": "Label the illustrated cases more precisely: “Gp: SGSN and P-GW in different PLMNs; Gn: same PLMN.” Alternatively, label the Gp case “roaming, home-routed example.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: 'older SGSN' is too broad. In b04 say: 'Towards a legacy Gn/Gp SGSN, the MME provides specific SGSN-to-SGSN functions; the P-GW provides GGSN-side ones.' Use 'legacy Gn/Gp SGSN' in every label, in the recap and in both descriptions. Change nothing else.",
+          "fix": "Judged on evidence, since the note says the assistant wrote it, not the channel owner. The c09 excerpt covers only a 'Gn/Gp SGSN', so 'older SGSN' is too broad. Beat 4 now uses the exact wording requested, and the YouTube description and pinned recap say 'legacy Gn/Gp SGSN'. The Instagram caption never mentioned an older SGSN, so it is unchanged. The same term was also corrected in hook 5, the rationale and the first expert question. The longer beat 4 took the narration to 86 words, so one 'and' in the last beat became a semicolon to stay within 85; its meaning is unchanged. For the storyboard step: the beat 4 label 'Old SGSN' and the matching visual and animation text should say 'legacy Gn/Gp SGSN'.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "In the second tile (39.66s), the dotted guide line dropping from the Gn/Gp node to the lower P-GW span runs straight through the dimmed 'Specified Gn only' label.",
+          "fix": "Break the guide line around the label, or move the label left or above its span so the line does not cross the text.",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The tick badge on the SGSN covers the top-right corner of its server icon, hiding part of the top row.",
+          "fix": "Move the SGSN tick up and to the right so it only touches the icon's corner, as on the other nodes.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The middle node is labelled only 'Gn/Gp', which reads like an interface name rather than the legacy SGSN the narration mentions. Only the title says it is an SGSN.",
+          "fix": "Label the node 'Gn/Gp SGSN', on two lines if needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

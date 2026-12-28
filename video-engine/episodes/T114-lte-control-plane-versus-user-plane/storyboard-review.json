@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "T114",
+  "inputs_hash": "sha256:82e4c3cd7749c0c90c43864ade86232e6b0d22fdf68a1610a41bf810780bf2a3",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "RRC terminates at the eNodeB, but the control plane also includes NAS signalling, which terminates at the MME. The label incorrectly implies that all control-plane signalling ends at the eNodeB.",
+          "fix": "RRC terminates at the eNodeB",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The radio user-plane protocol sublayers terminate at the eNodeB, but the user plane continues towards the S-GW and P-GW. The label implies that user traffic stops at the base station.",
+          "fix": "Radio user-plane layers terminate at the eNodeB",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The published source list names Release 8 specifications and a NIST guide, but does not cite a source for the later Release 13 exception. The NIST excerpt says no user traffic passes through the MME and does not establish this exception.",
+          "fix": "Keep the scope statement and add 3GPP TS 23.401 Release 13, clause 4.3.5.10, to the published sources. Optionally name the feature: Control Plane CIoT EPS Optimisation.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The whole diagram (eNodeB, link, phone) sits in the left third under a centred title and banner, leaving the other two thirds empty. The picture looks unbalanced and the icons are small for a two-node scene.",
+          "fix": "For b02, centre and enlarge the phone–eNodeB pair, then slide it to its map position at the start of b03.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "P-GW and the Networks cloud are already joined by a grey link, and a separate 'SGi interface' bar with the packet dots sits far below on dotted guides. It reads as two different connections. P-GW has also left its place on the path used in b01 and b06, so a cold viewer cannot tell where this exit sits.",
+          "fix": "Make the link between P-GW and Networks itself the labelled SGi link, with the packets running on it and no detached bar. Keep the dimmed S-GW and earlier path in their usual map positions so P-GW is visibly the last hop.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

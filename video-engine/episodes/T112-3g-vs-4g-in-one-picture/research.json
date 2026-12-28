@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "topic_id": "T112",
+  "inputs_hash": "sha256:ccd749a9d26e8bb2967237e2d78dd304f03f5a1578f68d61385b85d81d8ceccc",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3G radio network (Rel-99 UTRAN): each Radio Network Subsystem is one Radio Network Controller (RNC) plus one or more Node Bs. The Node B connects to the RNC over Iub, and the subsystems connect to the core network over Iu.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN Overall Description",
+        "publication": "ETSI TS 125 401, 2002-06",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 6, PDF page 12",
+        "excerpt": "the utran consists of a set of radio network subsystems connected to the core network through the iu. a rns consists of a radio network controller and one or more node bs. a node b is connected to the rnc through the iub interface.",
+        "version": "V3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "University of Pittsburgh TELCOM 2700/2720 lecture slides 11 (D. Tipper), UMTS",
+          "publication": "University of Pittsburgh course slides",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2700/2700_Slides11.pdf",
+          "locator": "UTRAN slide, PDF page 5",
+          "excerpt": "rnc (radio network controller) (equivalent to gsm bsc) • responsible for radio resource management and control of the node bs. • handoff decisions, congestion control, power control, encryption, admission control",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The 3G (Rel-99) core network has two domains, circuit switched (CS) and packet switched (PS), which differ in how they carry user traffic.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network Architecture",
+        "publication": "ETSI TS 123 002, 2002-09",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 3.3, PDF page 10",
+        "excerpt": "the cn is constituted of a circuit switched (cs) domain and a packet switched (ps) domain. these two domains differ by the way they support user traffic",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "University of Pittsburgh TELCOM 2700/2720 lecture slides 11 (D. Tipper), UMTS",
+          "publication": "University of Pittsburgh course slides",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2700/2700_Slides11.pdf",
+          "locator": "Core network slide, PDF page 6",
+          "excerpt": "the core network (cn) and the interface iu are separated into two logical domains: • circuit switched domain (csd)",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "LTE radio network (E-UTRAN) consists of eNBs, which terminate both the user plane and control plane radio protocols toward the phone and are interconnected by the X2 interface.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2",
+        "publication": "ETSI TS 136 300, 2010-04",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 4, PDF page 16",
+        "excerpt": "the e-utran consists of enbs, providing the e-utra user plane (pdcp/rlc/mac/phy) and control plane (rrc) protocol terminations towards the ue. the enbs are interconnected with each other by means of the x2 interface.",
+        "version": "V8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "Ericsson LTE/EPC lecture slides (hosted by BME TMIT)",
+          "publication": "Ericsson, 2012-04-25",
+          "type": "vendor",
+          "url": "https://www.tmit.bme.hu/sites/default/files/LTE%20.pdf",
+          "locator": "slide 'functional changes compared to the UMTS architecture', PDF page 6",
+          "excerpt": "rnc functions moved to enodeb. • no central radio controller node • ofdm radio, no soft handover",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In LTE, control of connection mobility (including handover decisions) sits in the eNB itself, not in a separate radio controller.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2",
+        "publication": "ETSI TS 136 300, 2010-04",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 16.1.3, PDF page 77",
+        "excerpt": "handover decisions may take other inputs, such as neighbour cell load, traffic distribution, transport and hardware resources and operator defined policies into account. cmc is located in the enb.",
+        "version": "V8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "Ericsson LTE/EPC lecture slides (hosted by BME TMIT)",
+          "publication": "Ericsson, 2012-04-25",
+          "type": "vendor",
+          "url": "https://www.tmit.bme.hu/sites/default/files/LTE%20.pdf",
+          "locator": "slide 'functional changes compared to the UMTS architecture', PDF page 6",
+          "excerpt": "rnc functions moved to enodeb. • no central radio controller node",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In the LTE core, the MME is control only: no user traffic passes through it.",
+      "kind": "fact",
+      "source": {
+        "title": "NIST SP 800-187: Guide to LTE Security",
+        "publication": "NIST, December 2017",
+        "type": "standard",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+        "locator": "section 2.2.3, PDF page 14",
+        "excerpt": "no user traffic is sent through the mme.",
+        "version": "SP 800-187",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3058142a1960edd01d5b4c06dc39e374d970bbb77211886c2cee04692cc4d750"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 23.401: GPRS enhancements for E-UTRAN access",
+          "publication": "ETSI TS 123 401, 2013-04",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+          "locator": "clause 4.2.3, PDF page 18",
+          "excerpt": "s1-mme: reference point for the control plane protocol between e-utran and mme.",
+          "version": "V8.18.0",
+          "release": "Rel-8",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Ericsson LTE/EPC lecture slides (hosted by BME TMIT)",
+          "publication": "Ericsson, 2012-04-25",
+          "type": "vendor",
+          "url": "https://www.tmit.bme.hu/sites/default/files/LTE%20.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "mme control plane only • typically centralized and pooled",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "LTE user data goes through two gateway functions: the Serving GW (S-GW) and the PDN GW (P-GW), joined for the user plane by the S5 reference point.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401: GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401, 2013-04",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "clause 4.2.3, PDF page 18",
+        "excerpt": "s5: it provides user plane tunnelling and tunnel management between serving gw and pdn gw.",
+        "version": "V8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "cross_checks": [
+        {
+          "title": "NIST SP 800-187: Guide to LTE Security",
+          "publication": "NIST, December 2017",
+          "type": "standard",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+          "locator": "section 2.2.3, PDF page 14",
+          "excerpt": "routes information between the p-gw and the eutran. the p-gw is the default router for the ue",
+          "version": "SP 800-187",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Unlike earlier networks that used circuit switching for voice and packet switching for data, LTE uses only packet-switched, IP-based technology.",
+      "kind": "fact",
+      "source": {
+        "title": "NIST SP 800-187: Guide to LTE Security",
+        "publication": "NIST, December 2017",
+        "type": "standard",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf",
+        "locator": "section 2, PDF page 11",
+        "excerpt": "in contrast to earlier cellular network technologies that use a hybrid of circuit-switched technology for voice and packet-switched technology for data, lte solely uses packet switched, ip-based technology.",
+        "version": "SP 800-187",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3058142a1960edd01d5b4c06dc39e374d970bbb77211886c2cee04692cc4d750"
+      },
+      "cross_checks": [
+        {
+          "title": "Ericsson LTE/EPC lecture slides (hosted by BME TMIT)",
+          "publication": "Ericsson, 2012-04-25",
+          "type": "vendor",
+          "url": "https://www.tmit.bme.hu/sites/default/files/LTE%20.pdf",
+          "locator": "PDF page 5",
+          "excerpt": "flat architecture – fewer nodes - packet switched only",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'LTE is just flat all-IP.' The specific changes are: no RNC, eNBs linked by X2, no circuit-switched domain, and MME (control) separated from the gateways (user data). Flat does not mean the phone's data goes straight from eNB to the internet: it still passes S-GW and P-GW.",
+    "'The eNB is just a renamed Node B.' It also takes on radio control work that the RNC did in 3G.",
+    "'User data passes through the MME.' It does not (c05).",
+    "'SGSN became MME and GGSN became P-GW, one for one.' This is only a loose analogy. Sources map it differently (one tutorial says the P-GW has the role of both GGSN and SGSN). Do not draw one-to-one arrows.",
+    "'S-GW and P-GW, or MME and S-GW, are always separate boxes.' TS 23.401 notes that each pair may be implemented in one physical node. They are logical functions.",
+    "'LTE cannot do voice.' Voice goes over the packet connection (VoLTE), or falls back to older circuit networks (CSFB), per NIST SP 800-187."
+  ],
+  "surprising_facts": [
+    "LTE has no circuit-switched domain, so voice has to be carried as packets (VoLTE) or handed back to 2G/3G with circuit-switched fallback (NIST SP 800-187, PDF pages 11-12).",
+    "An LTE base station can talk directly to its neighbour over X2. In Rel-99 3G, the comparable inter-controller link (Iur) is between RNCs, not Node Bs.",
+    "NIST SP 800-187 says the S-GW anchors 'intra-eNodeB' handoffs, but TS 36.300 says it is the anchor for inter-eNB handover. Do not copy the NIST wording."
+  ],
+  "visual_opportunities": [
+    "Split screen, 3G on top and 4G below. 3G: phone, Node B, RNC, then a fork to CS core (MSC) and PS core (SGSN, GGSN). 4G: phone, eNB, then MME on a control path and S-GW to P-GW on a data path. Label the 3G side 'Rel-99' and the 4G side 'Rel-8'.",
+    "Animate the RNC dissolving into the eNBs, then an X2 line appearing between eNBs. The handover decision icon moves from RNC to eNB (TS 25.401 clause 6, PDF page 12: the RNC is responsible for handover decisions that require signalling to the UE).",
+    "Fade out the whole circuit-switched branch to show that LTE is packet only.",
+    "Colour the control path (S1-MME) differently from the data path (S1-U, S5). The data path never touches the MME.",
+    "Draw S-GW and P-GW as two functions, and do not imply they must be two physical boxes."
+  ]
+}

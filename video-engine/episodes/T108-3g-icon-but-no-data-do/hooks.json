@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T108",
+  "inputs_hash": "sha256:026fae7d35fa103ce122c08a0e1906d91b4c7fef4ea2f989a87c7d577e90ff82",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone shows 3G, but nothing loads. Can you name the cause?",
+      "framework": "Visible symptom plus question",
+      "payoff_beat": "The last beat answers no: the icon alone does not prove the cause, so check each step.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The phone shows 3G. Does that mean it has a data session?",
+      "framework": "Test an assumption",
+      "payoff_beat": "Camping on a cell in idle mode is not by itself a data session.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "3G icon, no data. What would you check first?",
+      "framework": "Interview question",
+      "payoff_beat": "The story walks through attach, PDP context, cause code and path.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "No data on 3G. Is it the APN, or something else?",
+      "framework": "Challenge the first guess",
+      "payoff_beat": "A missing or unknown APN is one of several possible rejection causes.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A phone can camp on 3G and still have no data session. What is missing?",
+      "framework": "Gap between two states",
+      "payoff_beat": "The phone must attach and activate a PDP context before packet-switched data can flow.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one fault from the symptom through the steps packet-switched data needs, in order. It offers checks and not a diagnosis, and the last beat answers the opening question."
+}

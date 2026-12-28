@@ -1,0 +1,57 @@
+// wall-3d: a signal meets a building, on a dark shiny floor. The only scene that shows a wall, a room and indoor depth. Not to scale. Two views.
+// view room: a mast on the left and a cut-open building on the right with a doorway in its outside wall. The beam from the mast gets thinner at the wall and again with depth. phones: 1 or 2, each {label (up to 10), at, move?:{t, to, seconds?}, bars?}. at and to: 'out' = in the street, or a depth inside from 0.2 (near the outside wall) to 0.9 (deep inside); two phones stand at least 0.4 apart. A phone that moves in walks through the doorway. Its signal bars drop by themselves: 4 in the street, then 3, 2, 1 with depth; they are an example. bars (1 to 4) sets the bars of an indoor phone when the script says so.
+// tags (room only): a gold name for a part from second t on: {t, part:'wall'|'depth', text (up to 16)}. wall outlines the outside wall; depth draws an arrow along the floor into the building.
+// view materials: two wall samples, one above the other, each {label (up to 16), kind:'concrete'|'glass', loss: number in dB, text (up to 14, what is written behind the wall, for example 'about 13 dB'), t?}. The thickness of the beam after the wall is worked out from loss (beam area = power left), so give only sourced numbers. text appears at t.
+// steps: the banner, {t, text (up to 28)}. mast names the mast (up to 10).
+// params: { view?:'room'|'materials', title?, mast?, phones?:[...], tags?:[...], walls?:[...], steps?:[{t,text}], notes?:[{t,text}], duration? }
+import { el, words, fontFor, clamp, ease } from '../../scene-lib/net-art.js';
+import { T, B, V, FPS, col, track, mat, box, ball, rod, merged, halo, lamps, camera, shinyFloor, mount3d, frameText } from '../../scene-lib/three-kit.js';
+const need = (ok, why) => { if (!ok) throw new Error(why); }, DEEP = 10.5, HIGH = 8, MAST = V(-8.3, 0.6, 11.2), xOf = (a) => (a === 'out' ? -3.4 : a * DEEP);
+const DEMO = { room: { title: 'Step indoors', phones: [{ label: 'Phone', at: 'out', move: { t: 1, to: 0.45 } }], tags: [{ t: 2.8, part: 'wall', text: 'Outside wall' }], steps: [{ t: 0.3, text: 'In the street' }, { t: 2.6, text: 'Inside: it can drop' }] }, materials: { title: 'Two materials', walls: [{ label: 'Concrete', kind: 'concrete', loss: 13, text: '13 dB' }, { label: 'Glass', kind: 'glass', loss: 2.4, text: '2.4 dB' }], steps: [{ t: 0.3, text: 'Example' }] } };
+const clear = (c, o, own = 0.5) => { const m = mat(c, own); m.transparent = true; m.opacity = o; m.depthWrite = false; return m; };
+/** A beam in two pieces with a pulse; a -> w thick, w -> b thin. pulse(f, from, period) moves the ball. */
+function beam(g, r0, r1, r2) {
+  const m = mat(B.cyan, 0.8), one = rod([0, 0, 0], [0, 0, 1], r0, m), two = rod([0, 0, 0], [0, 0, 1], r1, m, r2), p = ball([0, 0, 0], 1, m), h = halo(B.cyan, 1); g.add(one, two, p, h); [one, two, p].forEach((o) => { o.castShadow = o.receiveShadow = false; });
+  return (f, a, w, b, every = 48) => { const cut = !!w, end = w ?? b; one.to(a.toArray(), end.toArray()); two.visible = cut; if (cut) two.to(w.toArray(), b.toArray()); const A = a.distanceTo(end), L = A + (cut ? w.distanceTo(b) : 0), d = ((f % every) / every) * L, first = d <= A; p.position.copy(first ? a.clone().lerp(end, d / A) : w.clone().lerp(b, (d - A) / (L - A))); const r = first ? r0 : r1, s = Math.max(0.16, r * (r > 0.3 ? 1.35 : 2.3)); p.scale.setScalar(s); h.position.copy(p.position); h.scale.setScalar(s * (s > 0.6 ? 3 : 5.5)); };
+}
+function room(P, dur, S, run, keys) {
+  const add = (...o) => (S.add(...o), o[0]), st = mat(B.steel, 0.15), wallM = mat(B.grey, 0.35), t = 0.55;
+  // mast
+  const leg = (a, z) => { const q = (a * Math.PI * 2) / 3 + 0.5, r = 1.25 - z * 0.085; return [MAST.x + r * Math.cos(q), MAST.y + r * Math.sin(q), z]; };
+  for (let a = 0; a < 3; a++) { add(rod(leg(a, 0), leg(a, 12), 0.11, st)); for (const z of [1.5, 4, 6.4, 8.6]) add(rod(leg(a, z), leg(a + 1, z), 0.06, st), rod(leg(a, z), leg(a + 1, z + 2.2), 0.05, st)); }
+  [[-0.85, -0.6], [0, 0], [0.85, 0.6]].forEach(([x, q]) => { const p = box([MAST.x + x, MAST.y - 0.5 + Math.abs(x) * 0.3, MAST.z], [0.68, 0.28, 2.7], mat(B.cyan, 0.5), 0.1); p.rotation.z = q; add(p); });
+  // building, open at the front and on top; the doorway is in the front part of the outside wall
+  const X = DEEP + 0.6; add(box([X / 2, 0, 0.1], [X + 0.6, 6.6, 0.2], mat(B.idle, 0.4), 0.05)); add(box([X / 2, 3, HIGH / 2], [X, 0.4, HIGH], mat(B.surface, 0.7), 0.05)); add(box([X, 0, HIGH / 2], [0.4, 6.4, HIGH], mat(B.surface, 0.7), 0.05));
+  add(box([0, 1.35, HIGH / 2], [t, 3.7, HIGH], wallM, 0.05), box([0, -1.85, 6.1], [t, 2.7, HIGH - 4.2], wallM, 0.05), box([0, -3.05, HIGH / 2], [t, 0.3, HIGH], wallM, 0.05)); const pane = []; for (const x of [2.4, 5.3, 8.2]) pane.push({ p: [x, 2.76, 5], d: [1.7, 0.06, 2], bev: 0 }); add(merged(pane, mat(B.grey, 0.4)));
+  const gold = mat(B.gold, 0.8), on = (k) => (P.tags ?? []).find((q) => q.part === k), w = on('wall'), d = on('depth');
+  if (w) { const y0 = -3.22, y1 = 3.22, rim = [[[0, y0, 0.2], [0, y0, HIGH]], [[0, y0, HIGH], [0, y1, HIGH]], [[0, y1, HIGH], [0, y1, 0.2]]].map(([a, b]) => add(rod(a.map((v, i) => (i ? v : -0.3)), b.map((v, i) => (i ? v : -0.3)), 0.1, gold))); run.push((f) => rim.forEach((o) => { o.visible = f >= w.t * FPS; o.castShadow = false; })); }
+  if (d) { const bar = add(rod([0, 0, 0], [0, 0, 1], 0.1, gold)), tip = add(new T.Mesh(new T.ConeGeometry(0.36, 0.95, 32).rotateZ(-Math.PI / 2), gold)); run.push((f) => { const k = ease((f - d.t * FPS) / 24), x = 0.7 + k * (DEEP - 1.6); bar.visible = tip.visible = k > 0.02; bar.to([0.7, -3, 0.42], [x, -3, 0.42]); tip.position.set(x + 0.4, -3, 0.42); }); }
+  Object.assign(keys, { sideA: V(MAST.x - 1.25, MAST.y, 0), sideB: V(MAST.x - 1.3, MAST.y, MAST.z), sideC: V(X + 0.35, 3.3, 0.1), sideD: V(X + 0.35, -3.3, 0.1), sideE: V(X + 0.2, 3.2, HIGH) });   // the outer edges, so the scene stops if they leave the phone-safe area
+  keys.mast = V(MAST.x, 0, 13); keys.wall = V(0, 0, HIGH + 0.2); keys.depth = V(DEEP / 2 + 0.3, -3, 0.2);
+  P.phones.forEach((q, i) => {
+    const Y = P.phones.length > 1 ? -1.6 : -1.9, x = q.move ? track([[q.move.t * FPS, xOf(q.at)], [(q.move.t + (q.move.seconds ?? 1.8)) * FPS, xOf(q.move.to)]]) : () => xOf(q.at), g = add(new T.Group()), lit = [], ray = beam(S, 0.2, 0.11, 0.05); g.add(box([0, 0, 0], [1.75, 0.24, 3.3], mat(B.muted, 0.25), 0.1, 5), box([0, -0.13, 0], [1.52, 0.04, 2.98], mat(B.background, 0.6), 0.01));
+    for (let k = 0; k < 4; k++) lit.push([mat(B.green, 0.7), mat(B.grey, 0.4)].map((m) => { const o = box([-0.45 + k * 0.3, -0.17, -0.3 + k * 0.12], [0.2, 0.04, 0.36 + k * 0.24], m, 0.01); g.add(o); return o; }));
+    keys[`foot${i}`] = V(); run.push((f) => { const p = V(x(f), Y, 1.95), a = V(MAST.x + 0.3, MAST.y - 0.6, MAST.z), b = p.clone().add(V(-0.1, 0, 1.2)), inside = p.x > 0.3, n = p.x < 0.3 ? 4 : q.bars ?? (p.x < 0.35 * DEEP ? 3 : p.x < 0.65 * DEEP ? 2 : 1); g.position.copy(p); lit.forEach(([u, v], k) => { u.visible = k < n; v.visible = k >= n; }); ray(f + i * 20, a, inside ? a.clone().lerp(b, (0 - a.x) / (b.x - a.x)) : null, b); keys[`foot${i}`].set(p.x, Y, 0.2); });
+  });
+}
+function materials(P, S, run, keys) {
+  P.walls.forEach((q, i) => { const z = i ? 2.6 : 10, left = 10 ** (-q.loss / 20), g = q.kind === 'glass'; S.add(box([0, 0, z - 2.45], [19, 4.6, 0.3], mat(B.idle, 0.4), 0.08)); const ray = beam(S, 0.62, 0.62 * left, 0.62 * left); run.push((f) => ray(f + i * 14, V(-8.8, 0, z), V(0, 0, z), V(8.8, 0, z), 54));
+    if (g) { const p = box([0, 0, z], [0.5, 4.2, 4.6], clear(B.steel, 0.38), 0.05); p.renderOrder = 3; p.castShadow = false; S.add(p); for (const y of [-2.1, 2.1]) S.add(box([0, y, z], [0.62, 0.22, 4.6], mat(B.steel, 0.2), 0.04)); S.add(box([0, 0, z + 2.3], [0.62, 4.4, 0.22], mat(B.steel, 0.2), 0.04)); } else S.add(box([0, 0, z], [2, 4.2, 4.6], mat(B.grey, 0.4), 0.08));
+    for (const [k, x, y] of [['a', -9.5, 2.3], ['b', -9.5, -2.3], ['c', 9.5, 2.3], ['d', 9.5, -2.3]]) keys[`side${i}${k}`] = V(x, y, z - 2.45); keys[`name${i}`] = V(0, 0, z + 2.5); keys[`loss${i}`] = V(5.4, 0, z + 1.1); });
+}
+export function mount(root, params = {}) {
+  const view = params.view ?? 'room'; need(view === 'room' || view === 'materials', `unknown view "${view}"; use room or materials`);
+  const P = params.phones || params.walls ? params : { ...DEMO[view], ...params }, steps = P.steps ?? [], tags = P.tags ?? [], notes = P.notes ?? [{ t: 0, text: view === 'room' ? 'Not to scale' : 'Beam area = power left' }], moves = (P.phones ?? []).flatMap((p) => (p.move ? [p.move] : [])), duration = P.duration ?? Math.max(2, ...steps.map((s) => s.t)) + 2.5;
+  for (const x of [...steps, ...tags, ...moves, ...(P.walls ?? [])]) need((x.t ?? 0) < duration, `something starts at ${x.t} s but the picture lasts ${duration} s`);
+  if (view === 'room') { const n = P.phones?.length, ok = (a) => a === 'out' || (a >= 0.2 && a <= 0.9); need(n === 1 || n === 2, 'phones: use one or two'); need(!P.walls, 'walls belong to view materials'); for (const q of P.phones) { need(ok(q.at) && (!q.move || ok(q.move.to)), `phone "${q.label ?? ''}": at and to are 'out' or a depth from 0.2 to 0.9`); need(q.bars === undefined || [1, 2, 3, 4].includes(q.bars), 'bars: 1 to 4'); }
+    if (n === 2) { const [a, b] = P.phones; need(!moves.length, 'with two phones, neither can move'); need(Math.abs(xOf(a.at) - xOf(b.at)) >= 0.4 * DEEP, 'the two phones stand too close; keep them 0.4 apart'); } for (const q of tags) need(q.part === 'wall' || q.part === 'depth', `unknown part "${q.part}"; use wall or depth`); }
+  else { need(P.walls?.length === 2, 'walls: give exactly two'); need(!P.phones && !tags.length, 'phones and tags belong to view room'); for (const q of P.walls) { need(['concrete', 'glass'].includes(q.kind), `unknown wall kind "${q.kind}"; use concrete or glass`); need(q.loss > 0 && q.loss <= 30, 'loss: a number of dB above 0, up to 30'); } }
+  const shot = () => { const scene = new T.Scene(), g = new T.Group(), run = [], keys = {}, e = duration * FPS, R = view === 'room'; scene.background = col(B.background); scene.add(g); lamps(scene, [-16, -30, 34], 1.5, 0.7, 20).shadow.radius = 5; if (R) room(P, duration, g, run, keys); else materials(P, g, run, keys);
+    const aim = R ? [0.9, 0, 5.2] : [0, 0, 5.6], at = (a, h) => { const q = T.MathUtils.degToRad(a), k = T.MathUtils.degToRad(h); return [aim[0] - 60 * Math.sin(q) * Math.cos(k), -60 * Math.cos(q) * Math.cos(k), aim[2] + 60 * Math.sin(k)]; };
+    return { scene, root: g, run, keys, floor: shinyFloor(scene, g, 0.22), safe: [0, e], cam: camera([[0, at(R ? 25 : 27, 17), aim], [e, at(R ? 19 : 21, 17), aim]], { ortho: R ? [[0, 48], [e, 47.4]] : [[0, 45.5], [e, 45]] }) }; };
+  return mount3d(root, { from: 0, duration, shot, draw: (svg, t, a) => {
+    const txt = frameText(svg, t, { title: P.title, notes, steps });
+    if (view === 'room') { const m = P.mast ?? 'Mast'; txt(Math.max(190, a.mast[0]), a.mast[1] - 24, m, fontFor(m, 38, 230)); P.phones.forEach((q, i) => { const s = q.label ?? 'Phone', [x, y] = a[`foot${i}`]; txt(x, y + 52, s, fontFor(s, 38, 260)); }); for (const q of tags) { const [x, y] = a[q.part]; txt(x, q.part === 'wall' ? y - 60 : y + 112, q.text, fontFor(q.text, 40, 360), { fill: B.gold, from: q.t }); } }
+    else P.walls.forEach((q, i) => { const [x, y] = a[`name${i}`], [u, v] = a[`loss${i}`]; txt(x, y - 34, q.label, fontFor(q.label, 42, 420)); if (q.text) txt(u, v - 26, q.text, fontFor(q.text, 42, 330), { fill: B.gold, from: q.t ?? 0 }); });
+  } });
+}

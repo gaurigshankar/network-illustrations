@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "topic_id": "T102",
+  "inputs_hash": "sha256:448fca4c0d286f83a392542b7e5257c4131274b98244aa400e522fa4211b42f9",
+  "titles": [
+    "3G Coverage Holes: Causes and First Checks",
+    "What Is a Coverage Hole in 3G?",
+    "Why 3G Calls Drop at the Same Spot"
+  ],
+  "descriptions": {
+    "youtube": "A 3G call keeps dropping at the same corner: 3GPP's Release 10 text describes a downlink coverage hole as a place where neither the serving cell nor any allowed neighbour gives enough signal quality for basic service. For 3G, use it as a guide. A building or hill can leave the phone in radio shadow, so check the serving cell and neighbours there, then look for new obstructions, poor antenna settings or planning gaps.\n\nSimplified: the 3GPP downlink description is adapted here to a 3G example, the checking order is a teaching aid, and dropped calls do not by themselves prove a coverage hole.\n\nSources:\n3GPP TS 37.320 (Release 10), Annex A\nRecommendation ITU-R P.1406\n3GPP document NP-040010\n3GPP TS 25.133 (Release 15)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Same corner, same dropped 3G call: 3GPP's Release 10 text describes a downlink coverage hole as a place where neither the serving cell nor any allowed neighbour gives enough signal quality for basic service. For 3G, use it as a guide. Check the serving cell and neighbours there, then look for new obstructions, poor antenna settings or planning gaps."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#WCDMA",
+    "#RFPlanning",
+    "#CoverageHole",
+    "#Telecom",
+    "#NetworkEngineering"
+  ],
+  "pinned_comment": "In the 3GPP TS 37.320 Release 10 downlink description, a weak serving cell alone is not enough for a coverage hole: the allowed neighbours are also below the level needed for basic service. We adapt the idea to a 3G example here; it is not a 3G-specific test. In FDD soft handover the phone can use several links, though a link in the active set may be too weak to use, so looking at each cell on its own does not settle the question. The description covers the downlink. The same annex notes that poor uplink coverage might also lead to call drops, so look at the uplink too. The order of checks is a teaching aid, not a standard procedure.",
+  "engagement_question": "What caused the last coverage hole you tracked down: a building, terrain, antenna settings or planning?",
+  "references": [
+    "3GPP TS 37.320: Radio measurement collection for Minimization of Drive Tests (MDT); Stage 2, Annex A (informative), Coverage hole; PDF page 17: https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+    "UAV-Assisted Coverage Hole Detection Using Reinforcement Learning in Urban Cellular Networks, Section I; PDF page 1: https://arxiv.org/pdf/2503.06494",
+    "UAV-Assisted Coverage Hole Detection Using Reinforcement Learning in Urban Cellular Networks, Section I, contributions (simulated data); PDF page 2: https://arxiv.org/pdf/2503.06494",
+    "Recommendation ITU-R P.1406: Propagation effects relating to terrestrial land mobile and broadcasting services in the VHF and UHF bands, Annex 1, clause 3.2 Fading regimes; PDF page 4: https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.1406-2-201507-I!!PDF-E.pdf",
+    "Radio measurement collection for Minimization of Drive Tests (MDT); Stage 2, Annex A (informative), Coverage hole; printed page 16, PDF page 17: https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/10.04.00_60/ts_137320v100400p.pdf",
+    "3GPP TSG CN meeting document NP-040010, Page 15, \"Soft handover used in the FDD mode\": https://www.3gpp.org/ftp/tsg_cn/tsg_cn/tsgn_23/docs/pdf/NP-040010.pdf#page=15",
+    "3GPP TS 25.133: Requirements for support of radio resource management (FDD), Clauses 5.1.2.1-5.1.2.2 and 7.2.2, as given in the finding: https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/15.02.00_60/ts_125133v150200p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T102-coverage-holes-where-3g-signal-disappears/20261228T121944Z-da9c28/cover.png"
+}

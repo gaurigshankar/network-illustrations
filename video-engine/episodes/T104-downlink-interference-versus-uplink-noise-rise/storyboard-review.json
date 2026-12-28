@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "topic_id": "T104",
+  "inputs_hash": "sha256:354a6ed2a65db2b78970d140c38974fe0a449dd26dbc18e121974556422f7a05",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "A rise in RTWP alone does not establish that the interference seen by a particular phone’s uplink has risen. RTWP includes that phone’s own received signal, so its increase can also raise the total. The sentence implies that any RTWP rise can create a need for higher transmit power.",
+          "fix": "If uplink interference rises, affected phones may need to transmit harder to hold their signal-to-interference target.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The denominator is UTRA carrier RSSI within the receiver pulse-shaping filter bandwidth, including receiver noise; it is not all power received across all frequencies.",
+          "fix": "Ec/No compares the pilot’s received code power with total received power in the carrier measurement bandwidth.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The pulse at the tower is yellow in b01, while the pulses on the same link in b03, b05 and b06 are cyan. The colour change has no visible reason, and yellow is also used for the banners and question marks.",
+          "fix": "Use the same cyan pulse on this link in b01 as in the other beats.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The bracket over the stack is labelled 'Carrier RSSI', but the narration calls it 'total received power' and never says RSSI. A cold viewer may not connect the two.",
+          "fix": "Label the bracket 'Total received power', or 'Total power (RSSI)'.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The subtitle says 'Example values', but no values appear in this beat or in the RTWP beat (b04).",
+          "fix": "Drop 'Example values' from the b02 and b04 subtitles, or add the example numbers to the blocks.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "A red X sits on 'This cell' while the words are about rising uplink interference. It can read as the cell having failed, and nothing in either tile shows interference itself.",
+          "fix": "Replace the X with a labelled 'Interference up' marker, or a rising noise block or ripple at the tower.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The first tile (0.31s) has no bad-call mark on the phone, although the mark is meant to appear at once. It shows a healthy link with full green bars while the words say 'Bad calls', and the banner is still faded.",
+          "fix": "Show the red X on the phone and the banner at full strength from frame 0.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

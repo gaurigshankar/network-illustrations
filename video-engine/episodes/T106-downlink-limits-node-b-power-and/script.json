@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "topic_id": "T106",
+  "inputs_hash": "sha256:ec40297c317fbe7050291d2db5be914a15acdf24ca30d35f7e4853d3fe5812ab",
+  "learning_outcome": "Explain why a UMTS cell can have downlink power left but no free channelisation code, and how HSDPA shares codes differently.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A 3G cell has power to spare. Why might it still have no code for a new user?",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 FDD, carrier power is measured against a maximum.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Codes are scarce too. Assign one on the tree, and its path to the root and the branch below are blocked.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "In Release 5 FDD, HSDPA data uses fixed spreading factor sixteen codes. Several users can share an interval.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So check both: spare power does not by itself prove a free code.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    }
+  ]
+}

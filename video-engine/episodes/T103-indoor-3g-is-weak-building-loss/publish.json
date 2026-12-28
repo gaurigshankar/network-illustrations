@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "topic_id": "T103",
+  "inputs_hash": "sha256:f31acae819b2fa719b064055a21e6fe2e0db33a73992c401341b35fac1a43dbd",
+  "titles": [
+    "Why Indoor 3G Is Weak: Building Entry Loss",
+    "Building Entry Loss Explained for Telecom Engineers",
+    "Why Mobile Signal Drops Indoors: Walls and Depth"
+  ],
+  "descriptions": {
+    "youtube": "3G signal can drop indoors because the building itself adds loss, called building entry loss; 3GPP's Release 18 channel model includes loss through the outside wall, plus further loss that depends on depth inside. In that model, at 2 GHz, concrete loses more than standard glass. How much the building weakens your signal varies greatly, even within one building.\n\nThis is a simplified view: the wall, depth and material points come from a channel model, not from 3G field measurements.\n\nSources:\nRecommendation ITU-R P.2109-2, Prediction of building entry loss\nhttps://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I!!PDF-E.pdf\n3GPP TR 38.901, Release 18, clause 7.4.3.1\nhttps://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "3G signal can drop indoors because the building itself adds loss; 3GPP's Release 18 channel model includes loss through the outside wall, plus further loss that depends on depth inside. In that model, at 2 GHz, concrete loses more than standard glass. How much the building weakens your signal varies greatly, even within one building."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#UMTS",
+    "#RFengineering",
+    "#IndoorCoverage",
+    "#BuildingEntryLoss",
+    "#NetworkEngineer"
+  ],
+  "pinned_comment": "Scope note: the concrete and glass comparison is arithmetic from the Release 18 3GPP TR 38.901 formulas at 2 GHz. It is a model result, not a 3G measurement. ITU-R P.2109-2 says building entry loss varies greatly within and between buildings, so treat any single dB figure with care.",
+  "engagement_question": "Which building material has given you the most trouble with indoor coverage?",
+  "references": [
+    "Recommendation ITU-R P.2109-2: Prediction of building entry loss, Annex 2, clause 3.1, PDF page 10: https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I!!PDF-E.pdf",
+    "Penetration Loss (in-building study, Vilicom; copy hosted at UCSC), Introduction, PDF page 2: https://people.ucsc.edu/~warner/in-bldg/Penetration-Loss.pdf",
+    "3GPP TR 38.901: Study on channel model for frequencies from 0.5 to 100 GHz, Clause 7.4.3.1, Table 7.4.3-1, PDF page 32: https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf",
+    "The effect of building materials on indoor mobile performance (ComReg 18/73), windows tested 0.4-2.2 GHz, Conclusions, Windows, PDF page 19: https://www.comreg.ie/media/dlm_uploads/2018/08/ComReg-1873.pdf",
+    "3GPP TR 38.901: Study on channel model for frequencies from 0.5 to 100 GHz, Clause 7.4.3.1, PDF page 32: https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf",
+    "Recommendation ITU-R P.2109-2: Prediction of building entry loss, Annex 1, clause 1, PDF page 4: https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I!!PDF-E.pdf",
+    "Penetration Loss (in-building study, Vilicom; copy hosted at UCSC), PDF page 2: https://people.ucsc.edu/~warner/in-bldg/Penetration-Loss.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T103-indoor-3g-is-weak-building-loss/20261228T123441Z-46f3cc/cover.png"
+}

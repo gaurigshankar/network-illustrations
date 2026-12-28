@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "topic_id": "T109",
+  "inputs_hash": "sha256:c25860553e406baa252da385d9a7fd25eb1c1f068aceb26ce7b3cda31bca384b",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The instructions do not say to check RRC and Iu during a data attempt. Both can be released normally during inactivity, so observing them down at an arbitrary moment does not establish a radio or core fault.",
+          "fix": "During a data attempt, check whether RRC and the PS Iu connection establish; an idle release alone is not a fault.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The animation makes attach and an active PDP context appear sufficient to restore data. They are necessary, but data can still fail because access resources or another part of the path is unavailable.",
+          "fix": "Show both checks passing without automatically turning Data green; label them as prerequisites and continue testing the data path.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The session bar ends at the SGSN and the GGSN is absent, implying that the PDP context is confined to the phone-to-SGSN span. PDP context information is also held in the GGSN.",
+          "fix": "Add the GGSN and depict the PDP context as involving the phone, SGSN and GGSN; show attach separately if using endpoint spans.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "This implies that a fresh setup must occur on every data attempt. The phone and SGSN may already be PMM-CONNECTED, with the PS signalling connection established, before the attempt begins. The absence of new setup messages alone does not show a fault.",
+          "fix": "During a data attempt, check whether RRC and PS Iu are established; if either was idle, check whether its setup succeeds.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "GPRS attach is a mobility-management procedure, not session management. Labeling it as a session can cause an interview candidate to conflate the mobility-management context with PDP context activation.",
+          "fix": "Label the first check “3. GPRS attach” or “3. Mobility: attach”; label the PDP check separately as “4. Session: PDP context.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: in b05 replace the label 'Radio gone' with 'Context kept, RRC released'. A release is not a fault: do not mark it with a red cross or call it lost. Keep the narration.",
+          "fix": "Accepted on evidence, with one wording change. The note says it was written by the assistant, not the channel owner, so it was judged like any other finding. The b05 picture title is 'Context kept, radio gone', and 'gone' reads as a fault. The c08 excerpt says an Iu release can be due to a break of the radio connection or to user inactivity, so a release must not be shown as lost, failed or marked with a red cross. The proposed label 'Context kept, RRC released' is not directly supported: c05 and c08 are about Iu release, and no claim excerpt says RRC is released with it. Storyboard step: use 'Context kept, Iu released' as the title, keep the released state neutral (unlit or grey, no red, no cross), and leave the radio lamp as 'not proven' instead of showing it as failed. The narration already says 'after Iu release' and is unchanged.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The label does not limit “no new setup” to the RRC and Iu signalling connections. An established signalling connection does not establish that the PDP context has an assigned user-plane radio access bearer; that bearer may still need setup.",
+          "fix": "Use “RRC or Iu already up: no signalling re-setup for that part.” Add “Check the data bearer too” if space permits.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The same links change colour between beats. In b02 the RRC bar is teal and the Iu bar is purple. In b06 the Radio (RRC) bar is blue, Iu is teal and purple now means GPRS attach.",
+          "fix": "Keep RRC teal and Iu purple in b06, and give GPRS attach a different brand colour.",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "Bars that have already been spoken dim so far that their labels ('1. Radio (RRC)', '2. Iu', '3. GPRS attach') are hard to read on a phone, including in the final summary frame. The dimmed labels in b02 have the same problem.",
+          "fix": "Dim only the bar fill and keep the labels near full brightness. Restore all four bars to full strength for the closing frame.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "While the voice says 'Check both during a data attempt', the brightest items are a third bar, 'RRC/Iu already up', and the box 'No signalling re-setup there'. The narration never mentions this, and the two parts to check are dimmed.",
+          "fix": "Keep the RRC and Iu bars highlighted during 'Check both', and show the already-up note smaller and quieter, or drop it.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

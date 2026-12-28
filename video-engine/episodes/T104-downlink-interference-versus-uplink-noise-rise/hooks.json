@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T104",
+  "inputs_hash": "sha256:4616818982f33fc57e41a7bfa49958df3cd9cccc904082c82565c1f085e82902",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Bad calls in a 3G cell: downlink trouble, or uplink?",
+      "framework": "Diagnostic question",
+      "payoff_beat": "The last beat says which reading to check for each direction.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The pilot is strong, but the quality is poor. What should you check?",
+      "framework": "Visible contradiction",
+      "payoff_beat": "Ec/No compares the pilot with total received carrier power, so interference is worth checking.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Why might a phone transmit harder when it hasn't moved?",
+      "framework": "Unexpected behaviour",
+      "payoff_beat": "Uplink interference can rise, and power control works to hold a target ratio.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "One 3G cell, two interference problems. Who measures which?",
+      "framework": "Compare and contrast",
+      "payoff_beat": "The phone measures the downlink and the network measures the uplink.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: is Ec/No or RTWP your uplink reading?",
+      "framework": "Interview question",
+      "payoff_beat": "RTWP is the uplink reading, taken on the network side.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 5
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one complaint through two measuring points, the phone and then the network. The hook asks which direction is in trouble, and the last beat gives the reading for each while warning that neither proves a cause. The power control beat starts from uplink interference, not from RTWP, because RTWP is total power. The noise rise formula, the pole capacity figure and thresholds are left out to keep one idea."
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "topic_id": "T108",
+  "inputs_hash": "sha256:f168fd2a85eaabb37aecc1c662f31657e8eb2acfe4f944e3123f13c2972a1699",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "This labels camping as a stage before a data session. A phone can be camped in idle mode while a previously activated PDP context remains established. Camping alone does not prove whether a context is active.",
+          "fix": "1. Camped on 3G — Does not prove a data session is active",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This states the GPRS procedure as a requirement for all data. Release 99 UMTS also supports circuit-switched data, which does not use a GPRS attach and PDP context. The same unqualified claim appears in the YouTube and Instagram text.",
+          "fix": "For packet-switched data, the phone must first perform a GPRS attach, then activate a PDP context. Apply the same qualification to the published descriptions.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The subtitle on card 1 (\"Doesn't prove data is active\") is clearly smaller than the subtitles on cards 2 to 4 and is hard to read on a phone. Card 3's subtitle is also slightly smaller than those on cards 2 and 4.",
+          "fix": "Set all four card subtitles to the same size as \"For packet data: done?\". Shorten card 1's text if needed, for example \"Not proof of data\".",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

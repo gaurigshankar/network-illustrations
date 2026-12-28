@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "topic_id": "T103",
+  "inputs_hash": "sha256:d3a14c431d1716ecd52ccdbf28f06c4b03ea9fe0e93c32c981ee0dec45460e73",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "3d",
+    "reason": "The script is about where a phone stands, a signal passing through a building's outside wall, depth inside and wall materials."
+  },
+  "cover": {
+    "title_text": "Why can 3G signal drop indoors?",
+    "scene_module": "wall-3d",
+    "params": {
+      "title": "Same mast, now indoors",
+      "phones": [
+        {
+          "label": "Indoors",
+          "at": 0.45
+        }
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "text": "Step inside: it can drop"
+        }
+      ],
+      "notes": [
+        {
+          "t": 0,
+          "text": "Example, not to scale"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "wall-3d",
+      "params": {
+        "title": "Why does it drop indoors?",
+        "phones": [
+          {
+            "label": "Phone",
+            "at": "out",
+            "move": {
+              "t": 1.6,
+              "to": 0.45,
+              "seconds": 2.2
+            }
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "Outdoors, near the mast"
+          },
+          {
+            "t": 3.2,
+            "text": "Step indoors: it can drop"
+          },
+          {
+            "t": 5,
+            "text": "Mast unmoved. Why?"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Example, not to scale"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Step indoors: it can drop",
+      "visual": "A mast sends a beam to a phone in the street; the phone walks through a doorway, the beam gets thinner behind the wall and the signal bars drop.",
+      "animation": "Drawn by the scene from its times.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 4.5,
+      "scene_module": "wall-3d",
+      "params": {
+        "title": "The building adds loss",
+        "phones": [
+          {
+            "label": "Phone",
+            "at": 0.45
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "The building adds loss"
+          },
+          {
+            "t": 2.2,
+            "text": "Building entry loss"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Example, not to scale"
+          }
+        ],
+        "duration": 4.5
+      },
+      "on_screen_text": "Building entry loss",
+      "visual": "The phone stands inside; the beam is thick outside and thinner inside the building.",
+      "animation": "Drawn by the scene from its times.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8.5,
+      "scene_module": "wall-3d",
+      "params": {
+        "title": "Two parts in the model",
+        "phones": [
+          {
+            "label": "Phone",
+            "at": 0.8
+          }
+        ],
+        "tags": [
+          {
+            "t": 2.9,
+            "part": "wall",
+            "text": "Outside wall"
+          },
+          {
+            "t": 5.4,
+            "part": "depth",
+            "text": "Depth inside"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "3GPP Release 18 model"
+          },
+          {
+            "t": 2.9,
+            "text": "Loss through outside wall"
+          },
+          {
+            "t": 5.4,
+            "text": "Plus loss by depth inside"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Simplified, not to scale"
+          }
+        ],
+        "duration": 8.5
+      },
+      "on_screen_text": "Outside wall, then depth inside",
+      "visual": "The outside wall is outlined in gold, then an arrow along the floor shows depth into the building.",
+      "animation": "Drawn by the scene from its times.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 8,
+      "scene_module": "wall-3d",
+      "params": {
+        "view": "materials",
+        "title": "Material matters",
+        "walls": [
+          {
+            "label": "Concrete",
+            "kind": "concrete",
+            "loss": 13,
+            "text": "about 13 dB",
+            "t": 4
+          },
+          {
+            "label": "Standard glass",
+            "kind": "glass",
+            "loss": 2.4,
+            "text": "about 2.4 dB",
+            "t": 5.6
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "Same model, at 2 GHz"
+          },
+          {
+            "t": 4,
+            "text": "Concrete loses more"
+          },
+          {
+            "t": 5.6,
+            "text": "Standard glass loses less"
+          }
+        ],
+        "duration": 8
+      },
+      "on_screen_text": "Concrete about 13 dB, standard glass about 2.4 dB",
+      "visual": "The same beam meets a concrete sample and a glass sample; the beam after each wall is drawn from its loss.",
+      "animation": "Drawn by the scene from its times.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "wall-3d",
+      "params": {
+        "title": "Same mast, same building",
+        "phones": [
+          {
+            "label": "Spot A",
+            "at": 0.85
+          },
+          {
+            "label": "Spot B",
+            "at": 0.3
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "The building weakens it"
+          },
+          {
+            "t": 3.4,
+            "text": "How much varies greatly"
+          },
+          {
+            "t": 5,
+            "text": "Even within one building"
+          }
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Example, not to scale"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Even within one building",
+      "visual": "Two phones in one building, one near the outside wall and one deep inside, with different signal bars.",
+      "animation": "Drawn by the scene from its times.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c07"
+      ]
+    }
+  ]
+}

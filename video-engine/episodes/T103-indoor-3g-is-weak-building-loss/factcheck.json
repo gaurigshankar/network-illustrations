@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "topic_id": "T103",
+  "content_hash": "sha256:d1abc15fed0f77ffa9e6678eb2478b1160e037d07b5b153e749444d55981c458",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 10,
+  "open": [],
+  "minor": [
+    {
+      "where": "b03",
+      "severity": "minor",
+      "quote": "Two parts in the model",
+      "problem": "The wall and indoor-depth terms are included in the model, but they are not its only components: the path-loss equation also includes a random penetration-loss term. The narration correctly says the model includes the two terms.",
+      "correction": "Two terms in the model",
+      "source_url": "https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf",
+      "locator": "Clause 7.4.3.1, equation 7.4-2 and Table 7.4.3-2, PDF page 32",
+      "source_quote": "Table 7.4.3-2 gives PLtw, PLin and σP for two O2I penetration loss models.",
+      "quote_verified": false
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "First, the signal goes through the outside wall. Then there is further loss, depending on how deep inside you are.",
+          "problem": "This presents one simplified outdoor-to-indoor model as the only physical path. Signals can also enter through openings, and the received signal combines multiple paths. Depth-dependent loss is a model term, not a guarantee that the signal falls monotonically at every indoor position.",
+          "correction": "A signal can lose strength entering through the building’s exterior. In a 3GPP model, additional indoor loss depends on depth into the building.",
+          "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I%21%21PDF-E.pdf#page=10",
+          "locator": "Annex 2, clauses 3.3–3.4, PDF page 10",
+          "source_quote": "openings on the walls like windows",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c05 excerpt defines two terms of a 3GPP path loss model, not the only physical route into a building, and the verified ITU quote mentions openings such as windows. Beat 3 now attributes the two-part split to the Release 18 channel model. The shorter wording adds no new fact. Beat 4 now says 'in that model' to avoid repetition."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "The video follows the signal through the external wall, then further inside, where loss depends on depth into the building.",
+          "problem": "The YouTube text presents a modeled wall-and-depth decomposition as the general physical path and an unconditional depth relationship. The Instagram description makes the same claim.",
+          "correction": "The video illustrates a 3GPP outdoor-to-indoor model with exterior-wall loss and an additional loss term that depends on indoor depth. Real signals can arrive over multiple paths.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf#page=32",
+          "locator": "3GPP TR 38.901 Release 18, clause 7.4.3.1, PDF page 32",
+          "source_quote": "the inside loss dependent on the depth into the building",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote is the model's definition of its inside loss term. Both descriptions, the learning outcome and the related hook payoffs now present the wall-and-depth split as a model. The multipath sentence was not copied in because no claim covers it; the text says instead that the model is a simplification."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Same mast, weaker inside",
+          "problem": "The title states an unconditional outcome. An indoor signal can be stronger than an outdoor signal at particular locations because of propagation and multipath; the narration correctly says the building can weaken it.",
+          "correction": "Same mast, signal can weaken",
+          "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I%21%21PDF-E.pdf#page=9",
+          "locator": "Annex 2, clause 2.1, PDF page 9",
+          "source_quote": "possible to have a stronger signal inside than outside",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified ITU quote says a stronger signal inside than outside is possible, so the picture title 'Same mast, weaker inside' is too absolute. This is a picture label for the storyboard step to change, for example to 'Same mast, signal can weaken'. The narration already says 'can weaken' and is unchanged."
+        },
+        {
+          "finding": "F4",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "Simplified or left out: the loss formulas, dB values, and the frequency effect.",
+          "problem": "The video displays the two modeled dB values in b04, so the description incorrectly says they were left out.",
+          "correction": "Left out: the loss formulas and the frequency effect. The video shows the model’s material-loss values at 2 GHz.",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "The b04 picture shows about 13 dB and about 2.4 dB, so the description was wrong to say dB values are left out. It now lists only the formulas and the frequency effect as left out, and says any dB values on screen are rounded model results at 2 GHz."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03, publish",
+          "severity": "major",
+          "quote": "3GPP's Release 18 channel model splits indoor loss in two: loss through the outside wall, plus further loss that depends on depth inside.",
+          "problem": "The wall and depth terms are not the complete model: the outdoor-to-indoor path-loss equation also includes a random penetration-loss term. The published descriptions repeat the two-part characterization.",
+          "correction": "3GPP's Release 18 model includes wall and indoor-depth loss terms, plus a random term for variation. Update both published descriptions to match.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf",
+          "locator": "Clauses 7.4.3.1, equation 7.4-2, and 7.6.3, PDF pages 32 and 56",
+          "source_quote": "the penetration loss deviation σp represents variations within and between buildings of the same type.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows the model also has a penetration loss deviation for variation within and between buildings, so 'splits indoor loss in two' overstated completeness. Beat 3 now says the model 'includes' the wall and depth losses, without claiming they are the whole model. The variation term is named in both descriptions, supported by new claim c08, and kept out of the narration so the video holds to one idea. Matching wording was corrected in the learning outcome, hook payoffs, rationale and expert questions."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: the narration is settled, keep it. Shorten both descriptions to what the narration says: two or three sentences for YouTube plus one on simplification, at most three for Instagram. Do not list what is left out, so nothing contradicts the picture in b03.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Both descriptions broke the length rule and listed omitted details, including a statement that the video leaves out the variation term, which the b03 picture shows. They are cut to what the narration says, plus one simplification sentence for YouTube. The narration is unchanged. The rationale and third expert question referred to the removed text, so they are updated to match."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: keep the narration and descriptions. Set the look to 3d and rebuild the pictures with the new scene wall-3d. b01: view room, phone from 'out' moving to 0.45. b02: view room, phone at 0.45, tag wall. b03: view room, phone at 0.8, tags wall ('Outside wall') then depth ('Depth inside'). b04: view materials, concrete loss 13 and standard glass loss 2.4, in the order spoken. b05: view room, two phones, 'Spot A' at 0.85 and 'Spot B' at 0.3. Put 'Example' or 'Not to scale' in the notes.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted on its merits: the note says it was written by the assistant, so it is not treated as the channel owner's own instruction. It asks for picture changes only, which the storyboard step makes, so the story is unchanged. The requested pictures fit the claims. Outside wall and depth inside match c05. Two spots in one building with different loss match c07. The 2 GHz values follow from the c04 formulas: concrete 5 + 4 x 2 = 13 dB, standard multi-pane glass 2 + 0.2 x 2 = 2.4 dB. For the storyboard: b04 must keep the Release 18 model and 2 GHz label, and the room views need 'Example' or 'Not to scale', because phone positions and signal levels are illustrative. Separately, the third expert question says the penetration loss deviation appears in the beat 3 picture, but the current beat 3 picture does not show it. It is left as is because this finding does not cover it, and it should be checked after the rebuild."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: the look is now fixed as 3d. Keep the narration and descriptions. Rebuild every picture with the scene wall-3d. b01: view room, phone from 'out' moving to 0.45. b02: view room, phone at 0.45, tag wall. b03: view room, phone at 0.8, tags wall ('Outside wall') then depth ('Depth inside'). b04: view materials, concrete loss 13 and standard glass loss 2.4, in the order spoken. b05: view room, two phones, 'Spot A' at 0.85 and 'Spot B' at 0.3. The cover also uses wall-3d.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture change, so the storyboard step should rebuild the cover and all five beats with wall-3d as specified. The requested views fit the claims: wall and depth loss (c05), concrete about 13 dB against standard glass about 2.4 dB at 2 GHz (c04, 5 + 4f and 2 + 0.2f), and variation within one building (c07). The narration, titles, descriptions and caption are unchanged, as the note asks. One expert question was reworded because it said the penetration loss deviation appears in the beat 3 picture, which is not true of the current or the requested picture."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: look stays 3d, narration and descriptions stay. At least two different scenes are required, so use wall-3d for cover, b01, b03, b04 and b05, and stack-3d for b02. b01: view room, phone from 'out' moving to 0.45. b02: stack-3d, parts Noise (tone muted, 0.15 in every stage) and Signal (tone cyan, 0.65 then 0.3), one bar, line at 0.8 labelled 'Outdoors', banner 'Building entry loss' at the end. b03: view room, phone at 0.8, tags wall ('Outside wall') then depth ('Depth inside'). b04: view materials, concrete loss 13 and standard glass loss 2.4, in the order spoken. b05: view room, two phones, 'Spot A' at 0.85 and 'Spot B' at 0.3.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture-only change, so the storyboard step should apply it and the story stays unchanged, as the note asks. The note says it was written by the assistant, not the channel owner, so it was judged on evidence rather than treated as an owner instruction. The scenes fit the claims: wall then depth matches c05, two spots in one building matches c07, and the 2 GHz values follow from c04 (concrete 5 + 4 x 2 = 13 dB, standard glass 2 + 0.2 x 2 = 2.4 dB) in the order spoken. Two points for the storyboard step: the note says the look 'stays 3d', but the current pictures are marked 2d, so the look field and look_reason must change too. Spot A and Spot B positions and the stack heights should stay marked as examples, because the claims give no figures for them."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Going inside, the Signal block shrinks while Noise stays the same, leaving a gap below the line that the banner names building entry loss.",
+          "problem": "The diagram labels a change in total received signal-plus-noise as building entry loss. Building entry loss concerns the change in signal level, expressed in dB; it is not the difference between two signal-plus-noise totals. A comparison between outdoor and indoor locations may also need an adjustment for the change in free-space path loss.",
+          "correction": "Show outdoor and indoor signal levels on a dB scale, without adding noise to the comparison. Label their difference as an illustrative building entry loss, with the outdoor reference representing the field that would exist at the indoor location without the building.",
+          "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I!!PDF-E.pdf",
+          "locator": "Annex 2, section 4.1, PDF page 10",
+          "source_quote": "loss = spatial median external field – spatial median internal field",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified ITU-R P.2109-2 quote defines the loss as spatial median external field minus spatial median internal field, so it is a difference between signal levels, not between signal-plus-noise totals. This is a picture problem, so the storyboard step should fix b02: remove the Noise block and the 'Received' total, show only an outdoor and an indoor signal level, and mark the gap between them as an example of building entry loss. The narration of beat 2 matches c01 and stays unchanged. The free-space path loss adjustment is not covered by the quoted text, so it should not be added as an on-screen fact; an 'Example levels' note is enough."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Example gap: 15 dB",
+          "problem": "The scene equates the difference between received powers at two different locations with building entry loss and labels the wall as the entry loss. The observed difference can also include changes in propagation and multipath; entry loss is not necessarily the entire measured gap or just the wall loss.",
+          "correction": "Remove the dBm values and gap, label the wall “Wall penetration loss,” and describe building entry loss as additional loss associated with being indoors. Alternatively, explicitly present 15 dB as a hypothetical entry-loss contribution under otherwise matched conditions.",
+          "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.2109-2-202308-I!!PDF-E.pdf",
+          "locator": "Annex 2, sections 2.1 and 3.1, PDF pages 8–10",
+          "source_quote": "It is thus possible to have a stronger signal inside than outside.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture problem, for the storyboard step. The verified ITU-R quote says a signal can be stronger inside than outside, so a gap between two received levels is not the same thing as building entry loss, and the wall alone is not all of it. In b02, remove the -70 dBm and -85 dBm labels and the 15 dB gap, tag the wall as wall loss, and tie the term building entry loss to being inside the building. The narration already says only that the building adds loss, which c01 supports, so the story is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "major",
+          "quote": "parts: [\"Wall loss\", \"Depth loss\"], total: \"Indoor loss\"",
+          "problem": "The diagram presents the two blocks as the complete Release 18 outdoor-to-indoor loss model. Equation 7.4-2 also includes a random penetration-loss term; the wall and depth terms alone are a simplified representation, not the complete modeled loss.",
+          "correction": "Label the stack “Wall and depth contributions” instead of “Indoor loss,” and add “Simplified; variability omitted.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf",
+          "locator": "Clause 7.4.3.1, equation 7.4-2 and its definitions, PDF page 32",
+          "source_quote": "and σP is the standard deviation for the penetration loss.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture problem, for the storyboard step. The verified quote and c08 show the model also has a penetration loss deviation, so wall and depth blocks should not be totalled as the complete indoor loss. In b03, relabel the total as wall and depth contributions and add a note such as 'Simplified; variability omitted'. The same 'Indoor loss' total appears in b05 and needs the same change. The narration says the model 'includes' these losses and does not claim they are the full model, so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: all pictures were set and checked by hand with wall-3d; keep the narration and every picture exactly as they are now.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note says it was written by the assistant, not the channel owner, so it was judged on its merits rather than as an owner instruction. It asks for no change, and none is needed: each beat is supported by its cited excerpts (c01, c04, c05, c07), including concrete at 13 dB against standard glass at 2.4 dB at 2 GHz from the c04 formulas. Narration and story text are returned unchanged, and the pictures need no change from this finding."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: the side-margin problem came from the scene wall-3d and is fixed there. Keep the narration and every picture exactly as they are now.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The side-margin problem was in the wall-3d scene and is fixed there. As the note asks, the narration and all story text are returned unchanged and no picture change is requested."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c04",
+    "c07",
+    "c08"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it acceptable to use the Release 18 TR 38.901 material loss formulas at 2 GHz to illustrate an indoor 3G problem, given that the narration names the model and release?",
+    "Is it fair to pair the ITU-R term building entry loss with the 3GPP model's external wall loss and depth-dependent inside loss, as beats 2 and 3 do?",
+    "Is it acceptable that the narration names the wall and depth losses but does not mention the model's penetration loss deviation?"
+  ]
+}

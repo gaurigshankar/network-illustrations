@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "topic_id": "T118",
+  "inputs_hash": "sha256:dfef894b73053d1e11d31876cc2996a97221306610533af85a9e9f48150cbc34",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "Both diagrams trace the continuing call through the node labelled “MSC Server” to IMS. An MSC Server controls the circuit-switched call and media connections; it is not itself the voice media gateway. The traced route therefore conflates signalling and media.",
+          "fix": "Show the MSC Server coordinating the handover and IMS session transfer with signalling links. If tracing the continuing voice path, show a separate circuit-switched media gateway; alternatively, end the simplified voice trace at the 2G/3G circuit-switched domain without routing it through the MSC Server.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The diagrams trace voice to a single IMS server and stop there, including after SRVCC. This conflates IMS session signalling with the media path and omits the other call endpoint. IMS controls the session, but voice media need not traverse the IMS signalling server.",
+          "fix": "Show an IMS control node connected by a signalling path. Separately trace voice media through packet access to the remote party, optionally through a media gateway. After SRVCC, trace the CS access leg through the CS media gateway toward the remote party, with IMS controlling the session transfer.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "This omits the IMS anchoring condition and can imply that any IMS call can use SRVCC. Release 8 requires sessions subject to SRVCC to be anchored in the IMS SCC application server; the network and phone must also support the procedure.",
+          "fix": "For a supported, IMS-anchored call, SRVCC can keep voice going during handover from LTE to circuit-switched 2G or 3G. Apply the same qualification to the YouTube and Instagram descriptions.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The picture applies this statement to a call with an unspecified other party. IMS itself does not require a CS domain, but a call to a CS-domain endpoint can require interworking with that domain.",
+          "fix": "Label the other party as an IP/IMS endpoint for this example, or change the step to “IMS itself does not require a CS domain.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The fallback animation traces a packet from the phone through the 2G/3G cell to the node labelled “MSC Server.” In this split architecture, the MSC Server handles call control; the media gateway handles bearer transmission. The trace can therefore be read as putting the MSC Server on the voice media path.",
+          "fix": "Trace the fallback voice path from the phone through the 2G/3G cell to the CS media gateway. If control signalling is shown, distinguish it from the voice path and label it as signalling.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "In the SRVCC network view, which b05 reuses, the node labels are very small for a phone, especially 'IMS endpoint', 'IMS control' and 'CS media GW'. They are much smaller than 'LTE cell' and 'Phone'.",
+          "fix": "Set all node labels to the same larger size as 'LTE cell' and 'Phone'. Apply this to b03 as well.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The dotted links IMS endpoint to CS media GW and LTE cell to IMS control cross in an X beside IMS control. This makes it hard to tell which nodes are connected, including in the dimmed state also seen in b05.",
+          "fix": "Move IMS control or the CS media GW, or curve one link, so the two paths do not cross.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The SRVCC signalling from the MSC Server to IMS control is drawn as a '?' message, as in b04. In b02 the '?' stood for a request, so here it reads as doubt about whether the handover happens.",
+          "fix": "Use a plain envelope or a transfer-arrow icon for the session transfer signalling in b04 and b05.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

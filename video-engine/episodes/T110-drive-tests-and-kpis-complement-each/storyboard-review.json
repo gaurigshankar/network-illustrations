@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "topic_id": "T110",
+  "inputs_hash": "sha256:2a3ad1022a7367459d038e724cf79652939c8a748dfdb6e9ca01fd9deae34dde",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "6/6"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "blocker",
+          "beat_id": "b02",
+          "issue": "The on-screen formula omits the leading ‘1 −’ in the cited Release 9 specification’s formula. The specification’s prose also describes a simple ratio, so the source is internally inconsistent; the graphic presents that prose as an unambiguous formula.",
+          "fix": "Remove the formula from the graphic unless the discrepancy is resolved against an authoritative clarification. A safe replacement is: ‘3GPP defines a RAB abnormal release KPI.’",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "This supporting claim repeats the specification’s prose, but omits a consequential conflict with its formula. Clause 8.1(d) calculates 1 minus a ratio whose numerator sums release requests for normal causes. The narration’s broader wording, “from release requests and successful establishments,” avoids stating the formula, but the claim must not be used as its calculation.",
+          "fix": "3GPP Release 9 defines a RAB abnormal release KPI using successful establishments and release-request counters. Its prose and formula differ, so consult the full definition before calculating it.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The label and picture present drive-test results and KPIs as opposing categories. Drive-test measurements can themselves be used to derive KPIs, so the comparison should identify the other KPI as a network-counter KPI.",
+          "fix": "Drive-test KPI vs network-counter KPI: check both definitions and measurement scope.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: name the RAB abnormal release rate only; show and state no calculation or formula for it anywhere. Replace claim c01 in b02 with an added claim that says only that 3GPP defines a KPI of this name, with a verified quote of its name or heading from the same document, and cite that one.",
+          "fix": "no decision returned",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The node labels 'Car test kit' and 'Side by side' are very small next to the titles and step text, and hard to read on a phone. 'Your report' in b01 and b05 is the same size.",
+          "fix": "Set all node labels to at least the size of the 'Vendor A' / 'Vendor B' labels.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The narration and step text say vehicles with test equipment, but the 'Car test kit' picture is a plain handset with signal bars. No vehicle is visible.",
+          "fix": "Draw a car or van with the test equipment for this node.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The three lamps labelled 'Rel-11', 'Maker' and 'Name' do not show their meaning. A green 'Maker' lamp does not read as 'check the manufacturer's documentation', and 'Name' is vague.",
+          "fix": "Use small icons with clear labels, for example a crossed-out standard for 'Rel-11', a manual for 'Maker docs' and a 'VS.' name tag.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "Both vendors keep a '?' badge after their definitions are checked, while the report gets a green tick. The picture reads as still unresolved and approved at once.",
+          "fix": "Mark each checked definition with a different badge, such as a magnifier or a small tick, in place of '?'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}
