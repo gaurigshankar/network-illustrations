@@ -10,7 +10,7 @@ Prioritisation: topics are ranked by the nine-score priority in the workbook; de
 ## 2. Brand and visual guide
 - **Name/promise:** Hop by Bit: networks and telecom, one hop at a time (plan 4.7). Tone: calm, precise, no hype, no fake personas, no "experts say".
 - **Format:** 1080x1920, 30 fps, 30-60 s. **Safe zones:** content y=200-1440; captions 1470-1590; bottom 330 px and top 200 px reserved for platform UI. Left/right margin >= 90 px.
-- **Palette (initial, dark UI):** background `#0f172a`; surface `#1e293b`; link idle `#334155`; active `#38bdf8`; highlight `#fbbf24`; alarm `#ef4444`; text `#e2e8f0`, muted `#94a3b8`. Colour never carries meaning alone: pair with label/shape (accessibility lens).
+- **Palette:** the full list is `config/brand-colors.json`, and no scene may use another colour (checked). Signals and parts: cyan `#38bdf8`, violet `#a78bfa`, pink `#f472b6`, teal `#2dd4bf`; yes: green `#34d399`. When to use 2D or 3D: `docs/41-three-js-scenes.md`. Main colours: background `#0f172a`; surface `#1e293b`; link idle `#334155`; active `#38bdf8`; highlight `#fbbf24`; alarm `#ef4444`; text `#e2e8f0`, muted `#94a3b8`. Colour never carries meaning alone: pair with label/shape (accessibility lens).
 - **Type:** DejaVu Sans now; **vendor a font file before the first public upload** (reproducibility). Body >= 44 px on 1080 wide, on-screen text <= 14 words, captions 64 px bold with 4 px outline.
 - **Motion:** one new idea or visual change every 3-5 s; hard cuts are allowed, flashing > 3/s is forbidden; no decorative loops.
 - **Every video shows:** one source/reference line on screen at the proof beat; the diagram labels use the same terms as the narration.

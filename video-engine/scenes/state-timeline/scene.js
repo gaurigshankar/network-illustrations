@@ -17,8 +17,8 @@ export function mount(root, params = {}) {
   function seek(t) {
     let k = -1; states.forEach((s, i) => { if (t >= s.t) k = i; });
     items.forEach((it, i) => { const on = i <= k, cur = i === k; it.link?.setAttribute('opacity', on ? 1 : 0.15);
-      it.r.setAttribute('fill', on ? '#1e293b' : '#131c2f'); it.r.setAttribute('stroke', cur ? '#fbbf24' : on ? '#38bdf8' : '#334155'); it.c.setAttribute('fill', cur ? '#fbbf24' : on ? '#0369a1' : '#1e293b'); it.c.setAttribute('stroke', on ? '#38bdf8' : '#475569');
-      it.t.setAttribute('fill', cur ? '#fbbf24' : on ? '#f1f5f9' : '#64748b'); it.d.setAttribute('opacity', on ? 1 : 0); });
+      it.r.setAttribute('fill', on ? '#1e293b' : '#0f172a'); it.r.setAttribute('stroke', cur ? '#fbbf24' : on ? '#38bdf8' : '#334155'); it.c.setAttribute('fill', cur ? '#fbbf24' : on ? '#334155' : '#1e293b'); it.c.setAttribute('stroke', on ? '#38bdf8' : '#475569');
+      it.t.setAttribute('fill', cur ? '#fbbf24' : on ? '#e2e8f0' : '#64748b'); it.d.setAttribute('opacity', on ? 1 : 0); });
   }
   seek(0);
   return { seek, duration: natural };

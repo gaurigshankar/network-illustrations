@@ -51,3 +51,4 @@ Phones taller than 9:16 crop about 50 px off each side of a Short, and the app's
 
 The edge margin is now a mechanical check in `npm run check` (`edge_margin`) and the rules are in AGENTS.md under "Phone-safe layout rules": read them before writing any scene or storyboard.
 - 2026-12-25: T058-T060 (3G ch2 batch 3) author-approved: script, storyboard, final_video. Not uploaded; expert check still needed.
+- 2026-12-27: 2D or 3D is chosen by content, one look per video, brand colours enforced by code. Rules: docs/41.

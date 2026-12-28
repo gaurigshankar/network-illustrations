@@ -1,6 +1,6 @@
 // The production line for one topic: research -> story -> storyboard -> independent fact-check -> judge -> voice/render -> frame review -> ready for the author.
 // Deterministic apart from saved AI answers (see ai.mjs), so running it again continues where it stopped. It cannot approve or upload anything.
-import { sceneSource } from '../lib/scene-source.mjs'; import { sceneProblems, storyboardPictures } from '../lib/scene-check.mjs'; import fs from 'node:fs'; import path from 'node:path'; import { spawn, spawnSync } from 'node:child_process';
+import { sceneSource, is3d } from '../lib/scene-source.mjs'; import { brandProblems } from '../lib/brand.mjs'; import { sceneProblems, storyboardPictures } from '../lib/scene-check.mjs'; import fs from 'node:fs'; import path from 'node:path'; import { spawn, spawnSync } from 'node:child_process';
 import { hashJson, sha256 } from '../lib/hash.mjs'; import { root, readJson, writeJson, latestFinal, episodeRenderDir, ffmpegPath } from '../lib/run.mjs'; import { validate } from '../lib/validate.mjs';
 import { runChecks, contentHash } from '../lib/checks.mjs'; import { checkCitations, loadSource, normalise } from '../lib/citations.mjs'; import { loadPolicy, tierOf, claimProblems, independentCheck } from '../lib/source-policy.mjs';
 import { claude, codex, NeedsAuthor, OutOfAllowance, childEnv } from './ai.mjs'; import * as SHAPE from './shapes.mjs'; import { sourceHints } from './hints.mjs';
@@ -34,10 +34,17 @@ export function assemble(topic, slug, research, story, sb) {
   const words = story.beats.reduce((n, b) => n + b.narration.split(/\s+/).length, 0);
   const script = { ...H, inputs_hash: hashJson(hooks), learning_outcome: story.learning_outcome, approx_duration_s: Math.min(60, Math.round(words / 2.6 + 0.35 * (story.beats.length - 1))), beats: story.beats.map((b, i) => ({ id: bid(i), role: b.role, narration: b.narration, claim_ids: b.claim_ids, ...(b.pronunciation.length ? { pronunciation: b.pronunciation } : {}) })) };
   if (!sb) return { hooks, script };
-  const storyboard = { ...H, inputs_hash: hashJson(script), fps: 30, width: 1080, height: 1920, cover: { title_text: sb.cover.title_text, scene_module: sb.cover.scene_module, params: JSON.parse(sb.cover.params_json) }, beats: sb.beats.map((b) => ({ beat_id: b.beat_id, duration_hint_s: b.seconds, scene_module: b.scene_module, params: JSON.parse(b.params_json), on_screen_text: b.on_screen_text, visual: b.visual, animation: b.animation, caption_style: 'default', claim_ids: script.beats.find((x) => x.id === b.beat_id)?.claim_ids ?? [] })) };
+  const storyboard = { ...H, inputs_hash: hashJson(script), fps: 30, width: 1080, height: 1920, ...(sb.look ? { look: { style: sb.look, reason: sb.look_reason } } : {}), cover: { title_text: sb.cover.title_text, scene_module: sb.cover.scene_module, params: JSON.parse(sb.cover.params_json) }, beats: sb.beats.map((b) => ({ beat_id: b.beat_id, duration_hint_s: b.seconds, scene_module: b.scene_module, params: JSON.parse(b.params_json), on_screen_text: b.on_screen_text, visual: b.visual, animation: b.animation, caption_style: 'default', claim_ids: script.beats.find((x) => x.id === b.beat_id)?.claim_ids ?? [] })) };
   const refs = [...new Set(research.claims.filter((c) => script.beats.some((b) => b.claim_ids.includes(c.id))).flatMap((c) => [c.source, ...(c.cross_checks ?? [])]).map((s) => `${s.title}${s.locator ? ', ' + s.locator : ''}: ${s.url}`))];
   const publish = { ...H, inputs_hash: hashJson(storyboard), titles: story.titles, descriptions: { youtube: story.youtube_description, instagram: story.instagram_caption }, hashtags: story.hashtags.map((h) => '#' + h.replace(/^#/, '').replace(/\s/g, '')), pinned_comment: story.pinned_comment, engagement_question: story.engagement_question, references: refs, disclosures: { synthetic_voice: true, altered_content_label: true } };
   return { hooks, script, storyboard, publish };
+}
+/** One look per video (docs/41): a 2D video has no 3D picture; a 3D video opens and ends in 3D, and at most two beats in between stay 2D. want = the look the author fixed for the topic, if any. */
+export function lookProblems(sb, want) {
+  const look = sb.look?.style, e = [], flat = sb.beats.filter((b) => !is3d(b.scene_module)); if (want && look !== want) e.push(`the author chose ${want} for this topic; set look to ${want}`);
+  if (look === '2d') for (const [n, s] of [['cover', sb.cover.scene_module], ...sb.beats.map((b) => [b.beat_id, b.scene_module])]) if (is3d(s)) e.push(`${n}: ${s} is a 3D scene but this video's look is 2d; use one look for the whole video`);
+  if (look === '3d') { for (const [n, s] of [['cover', sb.cover.scene_module], ['the first beat', sb.beats[0].scene_module], ['the last beat', sb.beats.at(-1).scene_module]]) if (!is3d(s)) e.push(`${n} must be a 3D scene, because this video's look is 3d`); if (flat.length > 2) e.push(`${flat.length} beats are 2D; a 3D video may have at most 2. If the 3D scenes cannot show this topic, choose look 2d`); }
+  return e;
 }
 /** Rules on top of the mechanical checks. */
 export function studioRules(a) {
@@ -72,6 +79,7 @@ function contactSheets(dir, work, runId, sb, words) {
 export async function make(topic, { slug, log = console.log, remake = false, pictures = false } = {}) {
   const id = topic.id, old = fs.readdirSync(path.join(root, 'episodes')).find((d) => d.startsWith(id + '-')), dir = path.join(root, 'episodes', old ?? `${id}-${slug}`), work = workDir(id), policy = loadPolicy(), P = Object.fromEntries(['research', 'story', 'storyboard', 'factcheck', 'judge', 'frames'].map((n) => [n, promptText(n)]));
   if (!remake && old && fs.existsSync(path.join(dir, 'gates.json')) && Object.values(readJson(path.join(dir, 'gates.json')).gates).some((g) => g.status === 'approved')) throw new NeedsAuthor('you already approved this episode; remaking it would discard that approval, so nothing was touched. If you want that, add --remake');
+  const off = brandProblems(); if (off.length) throw new Error('colours outside config/brand-colors.json: ' + off.join('; '));
   if (topic.author_insight === 'required') throw new NeedsAuthor('this topic needs your own field insight, which cannot be generated');
   fs.mkdirSync(work, { recursive: true }); const say = (m) => log(`[${id}] ${m}`), st = { id, episode: path.basename(dir), state: 'working', judge_rounds: 0 }, save = (x) => writeJson(path.join(work, 'status.json'), Object.assign(st, x, { updated: new Date().toISOString() }));
   const lock = path.join(work, 'lock'); if (fs.existsSync(lock)) { let alive = true; try { process.kill(Number(fs.readFileSync(lock, 'utf8')), 0); } catch { alive = false; } if (alive) throw new Error(`${id} is already being made by process ${fs.readFileSync(lock, 'utf8')}`); } fs.writeFileSync(lock, String(process.pid));
@@ -104,8 +112,8 @@ export async function make(topic, { slug, log = console.log, remake = false, pic
     keep = (stopped) => { if (sb) writeJson(stp, { at: stopped ? new Date().toISOString() : applied || new Date().toISOString(), research, story, sb, history, ...(stopped ? { stopped } : {}) }); };
     const draw = async () => {
       const scr = assemble(topic, slug, research, story).script; save({ step: 'storyboard', judge_rounds: judged }); say('storyboard (Sonnet)');
-      const sbAsk = `SCRIPT:\n${J(scr.beats)}\n\nCLAIMS:\n${claimsText()}\n\nSCENES:\n${guide}\n\nRECENT SCENE ORDERS TO AVOID:\n${orders}${sb ? `\n\nCURRENT STORYBOARD (change only what the script or the feedback requires):\n${J(sb)}` : ''}${sbFeedback ? `\n\nFEEDBACK TO ACT ON:\n${sbFeedback}` : ''}`;
-      sb = await fixLoop(null, (x) => claude(work, 'storyboard', { system: P.storyboard, schema: SHAPE.STORYBOARD, prompt: sbAsk + x }), async (b) => { const x = assemble(topic, slug, research, story, b), bad = problems({ research, ...x }, dir); return bad.length ? bad : sceneProblems(storyboardPictures(x.storyboard)); }, 'storyboard');
+      const sbAsk = `SCRIPT:\n${J(scr.beats)}\n\nCLAIMS:\n${claimsText()}\n\nSCENES:\n${guide}${topic.look ? `\n\nLOOK CHOSEN BY THE AUTHOR: ${topic.look}` : ''}\n\nRECENT SCENE ORDERS TO AVOID:\n${orders}${sb ? `\n\nCURRENT STORYBOARD (change only what the script or the feedback requires):\n${J(sb)}` : ''}${sbFeedback ? `\n\nFEEDBACK TO ACT ON:\n${sbFeedback}` : ''}`;
+      sb = await fixLoop(null, (x) => claude(work, 'storyboard', { system: P.storyboard, schema: SHAPE.STORYBOARD, prompt: sbAsk + x }), async (b) => { const x = assemble(topic, slug, research, story, b), bad = [...problems({ research, ...x }, dir), ...lookProblems(x.storyboard, topic.look)]; return bad.length ? bad : sceneProblems(storyboardPictures(x.storyboard)); }, 'storyboard'); say(`look: ${sb.look}, because ${sb.look_reason}`);
     };
     /** Writes the episode, builds it and looks at the frames. Returns what is wrong with the pictures, or ''. */
     const look = async () => {

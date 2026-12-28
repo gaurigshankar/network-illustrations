@@ -2,6 +2,7 @@
  "required":["schema_version","topic_id","inputs_hash","fps","width","height","cover","beats"],
  "properties":{"schema_version":{"const":1},"topic_id":{"$ref":"common#/$defs/topicId"},"inputs_hash":{"$ref":"common#/$defs/sha256"},
   "fps":{"const":30},"width":{"const":1080},"height":{"const":1920},
+  "look": { "type": "object", "additionalProperties": false, "required": ["style", "reason"], "properties": { "style": { "enum": ["2d", "3d"] }, "reason": { "type": "string", "minLength": 10 } } },
   "cover":{"type":"object","additionalProperties":false,"required":["title_text","scene_module"],"properties":{"title_text":{"type":"string","maxLength":60},"scene_module":{"type":"string"},"params":{"type":"object"}}},
   "beats":{"type":"array","minItems":4,"items":{"type":"object","additionalProperties":false,
    "required":["beat_id","duration_hint_s","on_screen_text","visual","animation","claim_ids"],
