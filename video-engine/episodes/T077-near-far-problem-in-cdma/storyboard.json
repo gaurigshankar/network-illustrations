@@ -5,41 +5,41 @@
   "fps": 30,
   "width": 1080,
   "height": 1920,
+  "look": {
+    "style": "3d",
+    "reason": "The idea is where a phone stands: far from its own station and close to another."
+  },
   "cover": {
     "title_text": "Can your phone disturb another tower?",
-    "scene_module": "core-map",
+    "scene_module": "cells-3d",
     "params": {
-      "title": "The near-far problem",
       "nodes": [
         {
           "id": "own",
           "kind": "tower",
-          "label": "Own station",
           "at": [
             0,
             0
           ],
-          "t": 0
-        },
-        {
-          "id": "p",
-          "kind": "phone",
-          "label": "Our phone",
-          "at": [
-            1,
-            3
-          ],
-          "t": 0
+          "label": "Own station"
         },
         {
           "id": "ob",
           "kind": "tower",
-          "label": "Another one",
           "at": [
             2,
+            2.1
+          ],
+          "label": "Another one"
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1.3,
             3
           ],
-          "t": 0
+          "label": "Our phone"
         }
       ],
       "links": [
@@ -50,7 +50,8 @@
         {
           "from": "p",
           "to": "ob",
-          "dashed": true
+          "dashed": true,
+          "bad": true
         }
       ],
       "marks": [
@@ -66,40 +67,37 @@
   "beats": [
     {
       "beat_id": "b01",
-      "duration_hint_s": 4.2,
-      "scene_module": "core-map",
+      "duration_hint_s": 3.5,
+      "scene_module": "cells-3d",
       "params": {
         "title": "A station it isn't using",
         "nodes": [
           {
             "id": "own",
             "kind": "tower",
-            "label": "Own station",
             "at": [
               0,
               0
             ],
-            "t": 0
-          },
-          {
-            "id": "p",
-            "kind": "phone",
-            "label": "Our phone",
-            "at": [
-              1,
-              3
-            ],
-            "t": 0
+            "label": "Own station"
           },
           {
             "id": "ob",
             "kind": "tower",
-            "label": "Another one",
             "at": [
               2,
+              2.1
+            ],
+            "label": "Another one"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.3,
               3
             ],
-            "t": 0.4
+            "label": "Our phone"
           }
         ],
         "links": [
@@ -115,36 +113,35 @@
         ],
         "steps": [
           {
-            "t": 0.8,
+            "t": 0.2,
+            "text": "Served by its own station",
             "route": [
               "p",
               "own"
-            ],
-            "text": "Served by this one",
-            "kind": "packet"
+            ]
           },
           {
-            "t": 2.4,
+            "t": 1.5,
+            "text": "Can it disturb another one?",
             "route": [
               "p",
               "ob"
             ],
-            "text": "Can it disturb this one?",
             "kind": "ask"
           }
         ],
         "marks": [
           {
-            "t": 2.8,
+            "t": 2.4,
             "node": "ob",
             "kind": "ask"
           }
         ],
-        "duration": 4.2
+        "duration": 3.44
       },
       "on_screen_text": "Can it disturb a station it isn't using?",
-      "visual": "Our phone sits low in the frame, far from its own station at the top left and right beside another station. A solid link runs to its own station and a short dashed link to the other.",
-      "animation": "Uplink travels the long way to the own station, then the short hop toward the other station, where a question mark appears.",
+      "visual": "A 3D city: our phone is linked to its own distant station by a solid line, and to another, nearer station by a dashed line. A question mark lands on the nearer one.",
+      "animation": "A pulse goes to its own station, then a gold one towards the other station; the question mark appears at 2.4 s.",
       "caption_style": "default",
       "claim_ids": [
         "c02"
@@ -152,30 +149,28 @@
     },
     {
       "beat_id": "b02",
-      "duration_hint_s": 5.8,
-      "scene_module": "core-map",
+      "duration_hint_s": 4.6,
+      "scene_module": "cells-3d",
       "params": {
         "title": "Far from its own station",
         "nodes": [
           {
             "id": "own",
             "kind": "tower",
-            "label": "Own station",
             "at": [
               0,
               0
             ],
-            "t": 0
+            "label": "Own station"
           },
           {
             "id": "p",
             "kind": "phone",
-            "label": "Our phone",
             "at": [
-              1,
+              1.3,
               3
             ],
-            "t": 0.3
+            "label": "Our phone"
           }
         ],
         "links": [
@@ -186,29 +181,25 @@
         ],
         "steps": [
           {
-            "t": 1,
-            "route": [
-              "p",
-              "own"
-            ],
-            "text": "A long way to its station",
-            "kind": "packet"
+            "t": 0.3,
+            "text": "Far from its own station"
           },
           {
-            "t": 3.3,
+            "t": 2.9,
+            "text": "Sending at high power",
             "route": [
               "p",
               "own"
             ],
-            "text": "Here it sends at high power",
-            "kind": "packet"
+            "repeat": true
           }
         ],
-        "duration": 5.8
+        "view": "left",
+        "duration": 4.47
       },
       "on_screen_text": "Far away, it may need high power",
-      "visual": "Our phone, in the same low position, joined to its distant station at the top left by one long solid radio link.",
-      "animation": "Uplink packets travel from phone to station while the step text turns to high power in this pictured case.",
+      "visual": "Only our phone and its own station, a long way apart in the 3D city.",
+      "animation": "The banner names the distance, then pulses leave the phone as the voice says it transmits at high power.",
       "caption_style": "default",
       "claim_ids": [
         "c02"
@@ -216,50 +207,46 @@
     },
     {
       "beat_id": "b03",
-      "duration_hint_s": 6.5,
-      "scene_module": "core-map",
+      "duration_hint_s": 4.8999999999999995,
+      "scene_module": "cells-3d",
       "params": {
         "title": "Close to another receiver",
         "nodes": [
           {
             "id": "own",
             "kind": "tower",
-            "label": "Own station",
             "at": [
               0,
               0
             ],
-            "t": 0
-          },
-          {
-            "id": "p",
-            "kind": "phone",
-            "label": "Our phone",
-            "at": [
-              1,
-              3
-            ],
-            "t": 0
+            "label": "Own station"
           },
           {
             "id": "ob",
             "kind": "tower",
-            "label": "Another one",
             "at": [
               2,
+              2.1
+            ],
+            "label": "Another one"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.3,
               3
             ],
-            "t": 0
+            "label": "Our phone"
           },
           {
             "id": "p2",
             "kind": "phone",
-            "label": "Its far user",
             "at": [
-              2,
+              1.15,
               0
             ],
-            "t": 0.3
+            "label": "Its far user"
           }
         ],
         "links": [
@@ -270,7 +257,15 @@
           {
             "from": "p",
             "to": "ob",
-            "dashed": true
+            "dashed": true,
+            "until": 3.3
+          },
+          {
+            "from": "p",
+            "to": "ob",
+            "dashed": true,
+            "bad": true,
+            "t": 3.3
           },
           {
             "from": "p2",
@@ -280,44 +275,38 @@
         "steps": [
           {
             "t": 0.3,
-            "route": [
-              "p",
-              "ob"
-            ],
-            "text": "Our phone: close to it",
-            "kind": "packet"
+            "text": "Close to another receiver"
           },
           {
-            "t": 3.4,
+            "t": 1.7,
+            "text": "Its own user is far away",
             "route": [
               "p2",
               "ob"
-            ],
-            "text": "Its own user: far, weak",
-            "kind": "packet"
+            ]
           },
           {
-            "t": 4.7,
+            "t": 3.4,
+            "text": "Our signal can interfere",
             "route": [
               "p",
               "ob"
             ],
-            "text": "Ours can interfere",
             "kind": "reject"
           }
         ],
         "marks": [
           {
-            "t": 5.5,
+            "t": 3.8,
             "node": "ob",
             "kind": "bad"
           }
         ],
-        "duration": 6.5
+        "duration": 4.81
       },
       "on_screen_text": "Near-far: a strong signal can drown out a weaker one",
-      "visual": "Our phone is right beside the other station on a short dashed interference link, still linked to its own distant station. That station's own user, labelled as its far user, sits far above it on a long solid link.",
-      "animation": "Our phone and the short hop light first while 'close' is spoken. Then the far user's uplink travels down, named as that station's own user and weak. Last, our uplink crosses the short hop again and a bad mark lands on the other station.",
+      "visual": "Our phone stands near the other station, whose own user is far from it. Our phone is still linked to its own distant station.",
+      "animation": "The other station hears its own far user; at 3.3 s the dashed line from our phone turns red and a fault mark lands on that station.",
       "caption_style": "default",
       "claim_ids": [
         "c02"
@@ -325,54 +314,82 @@
     },
     {
       "beat_id": "b04",
-      "duration_hint_s": 7.5,
-      "scene_module": "sequence-diagram",
+      "duration_hint_s": 10.2,
+      "scene_module": "cells-3d",
       "params": {
         "title": "UMTS FDD uplink power",
-        "actors": [
-          "Phone",
-          "Serving Node B"
-        ],
-        "messages": [
+        "nodes": [
           {
-            "t": 0.4,
-            "from": 0,
-            "to": 1,
-            "label": "Uplink signal",
-            "sub": "sent at current power"
+            "id": "own",
+            "kind": "tower",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "label": "Serving Node B"
           },
           {
-            "t": 3,
-            "from": 1,
-            "to": 0,
-            "label": "Power command",
-            "sub": "raise or lower"
-          },
-          {
-            "t": 5.2,
-            "from": 0,
-            "to": 1,
-            "label": "Uplink signal",
-            "sub": "at the adjusted power"
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.4,
+              2.8
+            ],
+            "label": "Phone"
           }
         ],
-        "states": [
+        "links": [
           {
-            "t": 1.6,
-            "actor": 1,
-            "label": "SIR vs target"
-          },
-          {
-            "t": 4.2,
-            "actor": 0,
-            "label": "Adjusts power"
+            "from": "p",
+            "to": "own"
           }
         ],
-        "duration": 7.5
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Phone sends on the uplink",
+            "route": [
+              "p",
+              "own"
+            ],
+            "repeat": true
+          },
+          {
+            "t": 3.9,
+            "text": "Node B checks SIR vs target"
+          },
+          {
+            "t": 5.1,
+            "text": "Command: raise or lower",
+            "route": [
+              "own",
+              "p"
+            ]
+          },
+          {
+            "t": 6.4,
+            "text": "Phone adjusts its power",
+            "route": [
+              "p",
+              "own"
+            ]
+          },
+          {
+            "t": 7.9,
+            "text": "Aim: hold SIR at the target",
+            "route": [
+              "p",
+              "own"
+            ],
+            "repeat": true
+          }
+        ],
+        "view": "right",
+        "duration": 10.1
       },
       "on_screen_text": "UMTS FDD: aim to hold SIR at a set target",
-      "visual": "A UMTS FDD uplink power control loop between the phone and its serving station: signal up, command down, adjusted signal up.",
-      "animation": "Uplink arrives, the serving station compares it with the target, a command travels down and the phone adjusts.",
+      "visual": "One phone and its serving Node B. The uplink signal goes up, a power command comes back, and the adjusted signal goes up.",
+      "animation": "Pulses show each direction in turn; the comparison with the target is banner text, because the Node B does it by itself.",
       "caption_style": "default",
       "claim_ids": [
         "c03"
@@ -380,32 +397,38 @@
     },
     {
       "beat_id": "b05",
-      "duration_hint_s": 5.6,
-      "scene_module": "state-timeline",
+      "duration_hint_s": 6.6,
+      "scene_module": "timeline-3d",
       "params": {
         "title": "UMTS FDD dedicated uplink",
-        "states": [
+        "view": "slots",
+        "count": 15,
+        "frame": "1 frame = 10 ms",
+        "slot": "1 slot = 1 control period",
+        "at": [
+          0.4,
+          3,
+          4.6
+        ],
+        "steps": [
           {
-            "t": 0.3,
-            "label": "1 dedicated frame",
-            "detail": "uplink, lasts 10 ms"
+            "t": 0.4,
+            "text": "One dedicated uplink frame"
           },
           {
-            "t": 1.9,
-            "label": "15 slots",
-            "detail": "inside that one frame"
+            "t": 3,
+            "text": "15 equal slots"
           },
           {
-            "t": 3.6,
-            "label": "Each slot",
-            "detail": "one power-control period"
+            "t": 4.6,
+            "text": "15 power-control periods"
           }
         ],
-        "duration": 5.6
+        "duration": 6.45
       },
       "on_screen_text": "Dedicated uplink: 15 power-control periods every 10 ms",
-      "visual": "Three stacked cards break a dedicated uplink frame into slots and each slot into a control period.",
-      "animation": "Cards light one after another, earlier ones staying visible.",
+      "visual": "One solid 3D frame of 10 ms is cut into 15 equal slots, and one slot turns gold as one power-control period.",
+      "animation": "The frame grows, splits into 15 blocks at 3 s, and one block turns gold at 4.6 s.",
       "caption_style": "default",
       "claim_ids": [
         "c05",
@@ -414,50 +437,37 @@
     },
     {
       "beat_id": "b06",
-      "duration_hint_s": 4.6,
-      "scene_module": "core-map",
+      "duration_hint_s": 4.3,
+      "scene_module": "cells-3d",
       "params": {
         "title": "So yes, it can",
         "nodes": [
           {
             "id": "own",
             "kind": "tower",
-            "label": "Own station",
             "at": [
               0,
               0
             ],
-            "t": 0
-          },
-          {
-            "id": "p",
-            "kind": "phone",
-            "label": "Our phone",
-            "at": [
-              1,
-              3
-            ],
-            "t": 0
+            "label": "Own station"
           },
           {
             "id": "ob",
             "kind": "tower",
-            "label": "Another one",
             "at": [
               2,
-              3
+              2.1
             ],
-            "t": 0
+            "label": "Another one"
           },
           {
-            "id": "p2",
+            "id": "p",
             "kind": "phone",
-            "label": "Its own user",
             "at": [
-              2,
-              0
+              1.3,
+              3
             ],
-            "t": 0
+            "label": "Our phone"
           }
         ],
         "links": [
@@ -468,45 +478,45 @@
           {
             "from": "p",
             "to": "ob",
-            "dashed": true
-          },
-          {
-            "from": "p2",
-            "to": "ob"
+            "dashed": true,
+            "bad": true
           }
         ],
         "steps": [
           {
-            "t": 0.5,
+            "t": 0.1,
+            "text": "Yes: it can disturb it"
+          },
+          {
+            "t": 1.5,
+            "text": "Far from its own station",
             "route": [
               "p",
               "own"
-            ],
-            "text": "Far from its own station",
-            "kind": "packet"
+            ]
           },
           {
             "t": 2.6,
+            "text": "Close to another one",
             "route": [
               "p",
               "ob"
             ],
-            "text": "Close to another one",
             "kind": "reject"
           }
         ],
         "marks": [
           {
-            "t": 3.3,
+            "t": 0.5,
             "node": "ob",
             "kind": "bad"
           }
         ],
-        "duration": 4.6
+        "duration": 4.18
       },
       "on_screen_text": "Far from its own, close to another",
-      "visual": "The same layout returns: our phone far from its own station and right beside the other one, which is marked as disturbed.",
-      "animation": "The long uplink lights first, then the short dashed hop, ending in a bad mark.",
+      "visual": "The opening city returns with the answer: the line to the other station is red and that station carries a fault mark.",
+      "animation": "A pulse goes the long way to its own station, then a red one the short way to the other station.",
       "caption_style": "default",
       "claim_ids": [
         "c02"

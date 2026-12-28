@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T077",
-  "inputs_hash": "sha256:13669d8d111dc0c8b2a9d381fc2605e7dc3c2ea55af316b87bdb862bc6b3689e",
+  "inputs_hash": "sha256:e28b6d6be832d581caedc8d3111c21f4612d86d77d188da6c95ed32708b51950",
   "titles": [
     "Can a Phone Interfere With Another Base Station?",
     "Uplink Interference and UMTS FDD Power Control",
@@ -37,5 +37,5 @@
     "synthetic_voice": true,
     "altered_content_label": true
   },
-  "cover_file": "renders/T077-near-far-problem-in-cdma/20261227T211109Z-8d5285/cover.png"
+  "cover_file": "renders/T077-near-far-problem-in-cdma/20261228T060948Z-3fd794/cover.png"
 }

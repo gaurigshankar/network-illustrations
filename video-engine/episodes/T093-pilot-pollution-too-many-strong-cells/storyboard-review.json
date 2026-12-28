@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T093",
-  "inputs_hash": "sha256:7089d80b7feb151b458509ee665a6e72addb565aed1ac794e528b8d9603961f4",
+  "inputs_hash": "sha256:9f1132c3b20ed027967133acd870ccfecc77f8021951ad97960579cd47ee42f0",
   "round": 1,
   "mechanical": [
     {
@@ -82,6 +82,14 @@
           "issue": "Fix note written by the assistant (Claude), not by the author: Wherever radio-band share shows the pilot against received power, use power-stack with one bar, parts Pilot, Other and Noise, instead. When the noise or interference grows, Pilot keeps the same number in every stage and the total grows; at present the pilot block shrinks, which wrongly suggests a weaker pilot. Keep every other beat and the narration as they are.",
           "fix": "Picture-only change for beat b05; story and narration stay unchanged. Claims c06, c07 and c09 define Ec/No (no receiver diversity) as pilot power divided by total received carrier power including noise, so more noise or interference raises the total and lowers the ratio without weakening the pilot. The shrinking pilot block in radio-band share wrongly suggests a weaker pilot. Storyboard step: in b05 replace radio-band share with power-stack, one bar with parts Pilot, Other and Noise; keep Pilot at the same number in every stage and let the total grow when noise or interference grows. Update b05's visual and animation text to match. Keep every other beat as it is.",
           "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "“In range” can imply that merely receiving a new pilot for long enough triggers a report. Event 1A uses a configured measurement-based reporting range, and reporting can also depend on the reporting deactivation threshold and other configured conditions.",
+          "fix": "In WCDMA, if configured event 1A conditions are met for the time to trigger, the phone may report the cell.",
+          "status": "fixed"
         }
       ]
     },
@@ -90,11 +98,11 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f9",
+          "id": "f10",
           "severity": "minor",
-          "beat_id": "b01",
-          "issue": "The device and tower labels ('Your phone', 'Strong cell', and later 'Serving cell') are very small for a phone screen, noticeably smaller than the 'Cell A/B/C' labels in b02.",
-          "fix": "Raise these labels to the same size as the b02 labels.",
+          "beat_id": "b02",
+          "issue": "The coverage ring outlines run through the 'Your phone' label, both here and again in b06, which makes the label harder to read.",
+          "fix": "Give the label a dark backing plate or draw it above the rings, or move the ring edges below the label.",
           "status": "open"
         }
       ]
@@ -104,27 +112,11 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f10",
-          "severity": "minor",
-          "beat_id": "b03",
-          "issue": "At 17.59s a yellow tag with only a '?' sits on the phone to serving cell link. The report was drawn as an envelope earlier in the beat, so a cold viewer can read this as an unknown or failed message while the words say the active set may change.",
-          "fix": "Use the same envelope icon for the report going through the serving cell to the RNC, or label the tag 'Report'.",
-          "status": "open"
-        },
-        {
           "id": "f11",
           "severity": "minor",
-          "beat_id": "b04",
-          "issue": "The two other cells are marked with ticks and 'In set', but the strong cell has no mark showing that it is left out. The key point, 'a strong cell may stay out', has to be inferred from the missing tick.",
-          "fix": "Label the bottom tower 'Strong cell: not in set' and add a distinct non-tick icon as the words 'stay out' are spoken.",
-          "status": "open"
-        },
-        {
-          "id": "f12",
-          "severity": "minor",
-          "beat_id": "b05",
-          "issue": "The narration opens on 'Low Ec/No', but the sampled frames never show the term Ec/No. The viewer is not told that the pilot ÷ total ratio in the picture is Ec/No.",
-          "fix": "Change the formula box to 'Ec/No = pilot ÷ total' and keep the 'no diversity' condition in the title or a small note.",
+          "beat_id": "b03",
+          "issue": "At 18.42s the phone already shows a green tick and the chip says 'Active set may then change', but the yellow report dot is still at the serving cell and has not reached the RNC. The new cell's link is also still dashed. A viewer could read this as success before the report arrives.",
+          "fix": "Show the dot reaching the RNC first, then turn the new cell's link solid. Put the tick on that link or show it only after the change.",
           "status": "open"
         }
       ]

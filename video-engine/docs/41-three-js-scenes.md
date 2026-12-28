@@ -20,6 +20,17 @@ The content decides, once per video. The studio's storyboard step chooses, write
 - Same title position, banner, captions and phone-safe area in both looks. Same colour for the same item from the first beat to the last.
 - Meaning of colours: cyan, violet, pink and teal are signals and parts; gold is the highlight or the question; green is yes; red is a fault or a limit; slate greys are scenery.
 
+## 3D scenes to choose from
+| Scene | Use it for | 2D partner |
+|---|---|---|
+| `cells-3d` | towers, phones, RNC, links, coverage circles, moving phones, one Node B with two cells | `core-map` |
+| `stack-3d` | powers that add up; same parameters as the 2D scene | `power-stack` |
+| `timeline-3d` | which links are up when; one frame cut into slots | `state-timeline`, `led-panel` |
+| `city-3d` | echoes only: one signal, three paths | `echo-paths` |
+| `rake-3d` | the RAKE receiver only | `echo-paths` |
+
+The first three take any layout, so a new topic normally needs no new scene. They stop with a plain message when objects cover each other, leave the phone-safe area, or a pulse uses a link that is not there.
+
 ## The three.js decision
 
 **Decision (author, 2026-12-27):** 3D videos are made with three.js. Blender stays available for a rare shot that needs realistic objects, glass or smoke.
@@ -27,7 +38,7 @@ The content decides, once per video. The studio's storyboard step chooses, write
 
 ## How it fits
 - `scene-lib/three-kit.js`: shapes, lamps, camera moves, shiny floor, labels. `tools/lib/scene-source.mjs` puts three.js (0.188.0, from `node_modules`) and the colours in front of the scene, so nothing comes from the internet.
-- `scenes/city-3d`, `scenes/rake-3d`: used from a storyboard like any other scene, with the same `mount` and `seek(t)`.
+- All `scenes/*-3d`: used from a storyboard like any other scene, with the same `mount` and `seek(t)`.
 - All on-screen wording that can vary is in the storyboard parameters, so the fact-check sees it. Fixed labels are listed in the scene header.
 - `browserArgs` turns the graphics chip on only when a storyboard uses a 3D scene. 2D videos are drawn as before.
 

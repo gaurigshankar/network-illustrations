@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T085",
-  "inputs_hash": "sha256:856e7fc2aefcac074a76052a859ace5b0de402327477c6c8a12bc06a59f53d76",
+  "inputs_hash": "sha256:2e83fce95f06fe2ac7ae28842e6971fa72cd1942c2459e130b6fb061f7e80b24",
   "titles": [
     "Cell Breathing in 3G: Why Coverage Shrinks With Load",
     "Why a Busy CDMA Cell Can Cover Less Ground",
@@ -34,5 +34,5 @@
     "synthetic_voice": true,
     "altered_content_label": true
   },
-  "cover_file": "renders/T085-cell-breathing-why-coverage-shrinks-as/20261227T224702Z-d848e9/cover.png"
+  "cover_file": "renders/T085-cell-breathing-why-coverage-shrinks-as/20261228T063922Z-be7d94/cover.png"
 }

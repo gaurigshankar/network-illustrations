@@ -5,40 +5,41 @@
   "fps": 30,
   "width": 1080,
   "height": 1920,
+  "look": {
+    "style": "3d",
+    "reason": "The idea is a phone moving between cells while its radio links overlap."
+  },
   "cover": {
     "title_text": "3G: change cells without letting go",
-    "scene_module": "core-map",
+    "scene_module": "cells-3d",
     "params": {
-      "title": "Two links at once",
       "nodes": [
         {
           "id": "a",
           "kind": "tower",
-          "label": "Cell A",
           "at": [
-            0,
-            0.5
+            0.1,
+            0.4
           ],
-          "t": 0
+          "label": "Cell A"
         },
         {
           "id": "b",
           "kind": "tower",
-          "label": "Cell B",
           "at": [
-            2,
-            0.5
+            1.9,
+            0.4
           ],
-          "t": 0
+          "label": "Cell B"
         },
         {
           "id": "p",
           "kind": "phone",
           "at": [
             1,
-            2
+            2.4
           ],
-          "t": 0
+          "label": "Phone"
         }
       ],
       "links": [
@@ -64,39 +65,37 @@
   "beats": [
     {
       "beat_id": "b01",
-      "duration_hint_s": 6.2,
-      "scene_module": "core-map",
+      "duration_hint_s": 5.5,
+      "scene_module": "cells-3d",
       "params": {
         "title": "Changing cells",
         "nodes": [
           {
             "id": "a",
             "kind": "tower",
-            "label": "Cell A",
             "at": [
-              0,
-              0.5
+              0.1,
+              0.4
             ],
-            "t": 0
+            "label": "Cell A"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "at": [
+              1.9,
+              0.4
+            ],
+            "label": "Cell B"
           },
           {
             "id": "p",
             "kind": "phone",
             "at": [
               1,
-              2
+              2.4
             ],
-            "t": 0.3
-          },
-          {
-            "id": "b",
-            "kind": "tower",
-            "label": "Cell B",
-            "at": [
-              2,
-              0.5
-            ],
-            "t": 1.8
+            "label": "Phone"
           }
         ],
         "links": [
@@ -107,50 +106,40 @@
           {
             "from": "b",
             "to": "p",
-            "dashed": true
+            "dashed": true,
+            "t": 1.9
           }
         ],
         "steps": [
           {
-            "t": 0.5,
-            "route": [
-              "a",
-              "p"
-            ],
+            "t": 0.3,
             "text": "Served by cell A",
-            "kind": "packet"
-          },
-          {
-            "t": 2.4,
-            "route": [
-              "b",
-              "p"
-            ],
-            "text": "Cell B is heard",
-            "kind": "packet"
-          },
-          {
-            "t": 4.3,
             "route": [
               "a",
               "p"
-            ],
-            "text": "Must A be dropped first?",
-            "kind": "ask"
+            ]
+          },
+          {
+            "t": 1.9,
+            "text": "Cell B is heard"
+          },
+          {
+            "t": 3.3,
+            "text": "Must A be dropped first?"
           }
         ],
         "marks": [
           {
-            "t": 4.3,
+            "t": 3.5,
             "node": "p",
             "kind": "ask"
           }
         ],
-        "duration": 6.2
+        "duration": 5.38
       },
       "on_screen_text": "Change cells without letting go first?",
-      "visual": "A phone served by cell A (solid link) also hears cell B (dashed link). A question mark lands on the phone.",
-      "animation": "Cell A and the phone appear, cell B fades in with a dashed link, then the question mark.",
+      "visual": "A 3D city with two cells and one phone. Cell A serves it with a solid line; cell B is only heard, shown by a dashed line with no traffic on it.",
+      "animation": "Cell B appears as a dashed line at 1.9 s; a question mark lands on the phone at 3.5 s.",
       "caption_style": "default",
       "claim_ids": [
         "c03"
@@ -158,49 +147,46 @@
     },
     {
       "beat_id": "b02",
-      "duration_hint_s": 7.3,
-      "scene_module": "core-map",
+      "duration_hint_s": 6.4,
+      "scene_module": "cells-3d",
       "params": {
         "title": "Several links at once",
         "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "at": [
+              0,
+              0.9
+            ],
+            "label": "Cell A"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "at": [
+              1,
+              0
+            ],
+            "label": "Cell B"
+          },
+          {
+            "id": "c",
+            "kind": "tower",
+            "at": [
+              2,
+              0.9
+            ],
+            "label": "Cell C"
+          },
           {
             "id": "p",
             "kind": "phone",
             "at": [
               1,
-              3
+              2.7
             ],
-            "t": 0
-          },
-          {
-            "id": "a",
-            "kind": "tower",
-            "label": "Cell A",
-            "at": [
-              0,
-              0.5
-            ],
-            "t": 0.3
-          },
-          {
-            "id": "b",
-            "kind": "tower",
-            "label": "Cell B",
-            "at": [
-              1,
-              0.5
-            ],
-            "t": 1.3
-          },
-          {
-            "id": "c",
-            "kind": "tower",
-            "label": "Cell C",
-            "at": [
-              2,
-              0.5
-            ],
-            "t": 2.3
+            "label": "Phone"
           }
         ],
         "links": [
@@ -210,43 +196,52 @@
           },
           {
             "from": "b",
-            "to": "p"
+            "to": "p",
+            "t": 1
           },
           {
             "from": "c",
-            "to": "p"
+            "to": "p",
+            "t": 1.7
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "One phone, several cells"
+          },
+          {
+            "t": 2.4,
+            "text": "Several radio links"
+          },
+          {
+            "t": 4.3,
+            "text": "These links: its active set"
           }
         ],
         "marks": [
           {
-            "t": 4.8,
+            "t": 4.7,
             "node": "a",
             "kind": "ok"
           },
           {
-            "t": 4.8,
+            "t": 4.7,
             "node": "b",
             "kind": "ok"
           },
           {
-            "t": 4.8,
+            "t": 4.7,
             "node": "c",
             "kind": "ok"
           }
         ],
-        "zone": {
-          "label": "Active set",
-          "ids": [
-            "a",
-            "b",
-            "c"
-          ]
-        },
-        "duration": 7.3
+        "view": "left",
+        "duration": 6.32
       },
       "on_screen_text": "Active set: the links in use together",
-      "visual": "Three cells in a row, grouped as the active set, each join one phone below with a solid link. All three links and towers stay bright together.",
-      "animation": "Towers and their links appear one by one and stay lit. Check marks land on all three together as the active set is named.",
+      "visual": "Three cells each hold a solid link to one phone at the same time.",
+      "animation": "The links to cells B and C are added at 1.0 and 1.7 s; all three stay, and are marked as the active set at 4.7 s.",
       "caption_style": "default",
       "claim_ids": [
         "c01",
@@ -255,55 +250,39 @@
     },
     {
       "beat_id": "b03",
-      "duration_hint_s": 6.2,
-      "scene_module": "led-panel",
+      "duration_hint_s": 5.9,
+      "scene_module": "timeline-3d",
       "params": {
         "title": "Soft handover",
-        "note": "Same carrier frequency only",
-        "labels": [
-          "Link A",
-          "Link B",
-          "Link C"
-        ],
-        "leds": [
+        "view": "rows",
+        "rows": [
           {
-            "steps": [
-              {
-                "t": 0,
-                "color": "green"
-              },
-              {
-                "t": 2.7,
-                "color": "off"
-              }
-            ]
+            "label": "Link A",
+            "from": 0,
+            "to": 0.42
           },
           {
-            "steps": [
-              {
-                "t": 0,
-                "color": "off"
-              },
-              {
-                "t": 1.3,
-                "color": "green"
-              }
-            ]
+            "label": "Link B",
+            "from": 0.2,
+            "to": 1
           },
           {
-            "steps": [
-              {
-                "t": 0,
-                "color": "off"
-              },
-              {
-                "t": 3.9,
-                "color": "green"
-              }
-            ]
+            "label": "Link C",
+            "from": 0.65,
+            "to": 1
           }
         ],
-        "readout": [
+        "play": [
+          0.3,
+          5.2
+        ],
+        "notes": [
+          {
+            "t": 0,
+            "text": "Same carrier frequency only"
+          }
+        ],
+        "steps": [
           {
             "t": 0.3,
             "text": "Link A is up"
@@ -313,23 +292,23 @@
             "text": "Add link B"
           },
           {
-            "t": 2.7,
+            "t": 2.4,
             "text": "Remove link A"
           },
           {
-            "t": 3.9,
+            "t": 3.5,
             "text": "Add link C"
           },
           {
-            "t": 4.9,
-            "text": "Never zero links"
+            "t": 4.5,
+            "text": "At least one link stays up"
           }
         ],
-        "duration": 6.2
+        "duration": 5.81
       },
       "on_screen_text": "Links come and go. One always stays.",
-      "visual": "Three link lamps: B turns on before A turns off, then C joins, so at least one lamp is always lit.",
-      "animation": "Lamps switch in sequence with a readout naming each add or remove.",
+      "visual": "Three solid 3D bars on a time axis show when each link is up. The bars overlap, so there is never a moment without a link.",
+      "animation": "A gold marker moves along the time axis; B starts before A ends, and C joins later.",
       "caption_style": "default",
       "claim_ids": [
         "c03"
@@ -337,75 +316,61 @@
     },
     {
       "beat_id": "b04",
-      "duration_hint_s": 5,
-      "scene_module": "core-map",
+      "duration_hint_s": 4.6,
+      "scene_module": "cells-3d",
       "params": {
-        "title": "Softer handover",
+        "title": "Two cells, one Node B",
         "nodes": [
           {
             "id": "a",
             "kind": "tower",
-            "label": "Cell 1",
             "at": [
-              0,
-              0
+              1,
+              0.2
             ],
-            "t": 0
-          },
-          {
-            "id": "b",
-            "kind": "tower",
-            "label": "Cell 2",
-            "at": [
-              2,
-              0
-            ],
-            "t": 0.3
+            "label": "One Node B",
+            "cells": [
+              "Cell 1",
+              "Cell 2"
+            ]
           },
           {
             "id": "p",
             "kind": "phone",
             "at": [
               1,
-              2.5
+              2.2
             ],
-            "t": 0
+            "label": "Phone"
           }
         ],
         "links": [
           {
             "from": "a",
-            "to": "p"
+            "to": "p",
+            "cell": 0
           },
           {
-            "from": "b",
-            "to": "p"
+            "from": "a",
+            "to": "p",
+            "cell": 1
           }
         ],
-        "marks": [
+        "steps": [
           {
-            "t": 3,
-            "node": "a",
-            "kind": "ok"
+            "t": 0.3,
+            "text": "Both links: same Node B"
           },
           {
-            "t": 3,
-            "node": "b",
-            "kind": "ok"
+            "t": 2.8,
+            "text": "This is softer handover"
           }
         ],
-        "zone": {
-          "label": "One Node B",
-          "ids": [
-            "a",
-            "b"
-          ]
-        },
-        "duration": 5
+        "duration": 4.47
       },
       "on_screen_text": "Same Node B? That's softer handover.",
-      "visual": "Two cells enclosed in a single Node B boundary, each with a solid link to the phone. Both towers and both links stay bright for the whole beat.",
-      "animation": "Cell 1 and cell 2 appear inside the One Node B box with their links. Check marks then land on both cells together; nothing dims.",
+      "visual": "One Node B mast covers two overlapping cells, cyan and violet. The phone stands in the overlap with one link to each cell.",
+      "animation": "Both links stay on; the name softer handover appears as it is spoken.",
       "caption_style": "default",
       "claim_ids": [
         "c04"
@@ -413,74 +378,95 @@
     },
     {
       "beat_id": "b05",
-      "duration_hint_s": 5.8,
-      "scene_module": "core-map",
+      "duration_hint_s": 5.5,
+      "scene_module": "cells-3d",
       "params": {
-        "title": "Overlap: both links up",
+        "title": "Active set changes",
         "nodes": [
-          {
-            "id": "p",
-            "kind": "phone",
-            "at": [
-              1,
-              2
-            ],
-            "t": 0
-          },
           {
             "id": "a",
             "kind": "tower",
-            "label": "Old cell",
             "at": [
               0,
-              0.5
+              0.4
             ],
-            "t": 0
+            "label": "Old cell"
           },
           {
             "id": "b",
             "kind": "tower",
-            "label": "New cell",
             "at": [
               2,
-              0.5
+              0.4
             ],
-            "t": 0.5
+            "label": "New cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0.6,
+              2.5
+            ],
+            "label": "Phone",
+            "move": {
+              "t": 1.7,
+              "to": [
+                1.5,
+                2.5
+              ],
+              "seconds": 1.8
+            }
           }
         ],
         "links": [
           {
             "from": "a",
-            "to": "p"
+            "to": "p",
+            "until": 3.2
           },
           {
             "from": "b",
-            "to": "p"
+            "to": "p",
+            "t": 0.7
           }
         ],
         "steps": [
           {
-            "t": 3.7,
+            "t": 0.1,
+            "text": "Linked to the old cell"
+          },
+          {
+            "t": 0.9,
+            "text": "Overlap: both links up"
+          },
+          {
+            "t": 3.2,
+            "text": "The old link can go"
+          },
+          {
+            "t": 4,
+            "text": "At least one link stays",
             "route": [
               "b",
               "p"
             ],
-            "text": "Old can go; one stays",
-            "kind": "packet"
+            "kind": "ok"
           }
         ],
         "marks": [
           {
-            "t": 4.5,
+            "t": 4.2,
             "node": "p",
             "kind": "ok"
           }
         ],
-        "duration": 5.8
+        "view": "right",
+        "duration": 5.36
       },
       "on_screen_text": "Overlap: the set changes, a link stays",
-      "visual": "The opening question answered: old and new cells are both bright with solid links to the phone and held that way. Only then does the old one dim, while the new link stays and the phone gets a check mark.",
-      "animation": "The new cell joins beside the old one and both stay lit for about three seconds. Then a downlink pulse on the new link dims the old one, and a check lands on the phone.",
+      "visual": "The phone moves from the old cell towards the new one. For a while both links are up; then the old one goes and the new one stays. The title, 'Active set changes', stays true from the first frame to the last.",
+      "animation": "The new link is added at 0.7 s, the phone moves from 1.7 s, the old link goes at 3.2 s, and a green tick lands on the phone.",
       "caption_style": "default",
       "claim_ids": [
         "c01",

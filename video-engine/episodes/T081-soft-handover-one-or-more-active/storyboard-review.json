@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T081",
-  "inputs_hash": "sha256:b8e476e0f30b68a88856a64a86069022464e9b0147149fc2f9f5aa6ea0c7b3d4",
+  "inputs_hash": "sha256:38d51931f5d8197a013e6165961cbaef1dd68b2e6fe346473174619df9f9d2d5",
   "round": 2,
   "mechanical": [
     {
@@ -26,38 +26,6 @@
           "issue": "The definition in the YouTube description and recap is too restrictive. Even Release 6 supports active-set radio links using fractional DPCH (F-DPCH). The conventional DPCH definition requires an explicit scope qualifier.",
           "fix": "The active set comprises the radio links simultaneously involved in communication between the UE and UTRAN. In conventional downlink DPCH operation, these correspond to the cells assigning a downlink DPCH to the UE.",
           "status": "fixed"
-        },
-        {
-          "id": "f2",
-          "severity": "minor",
-          "beat_id": "b01",
-          "issue": "The explanation describes UTRA FDD soft handover. The opening leaves this technology-specific condition implicit.",
-          "fix": "In 3G WCDMA, how can a phone change cells without first letting go of the network?",
-          "status": "open"
-        },
-        {
-          "id": "f3",
-          "severity": "minor",
-          "beat_id": "b01",
-          "issue": "Animating a packet from Cell B risks implying dedicated traffic reception before its radio link has been added to the active set.",
-          "fix": "Show a pilot signal from Cell B travelling along the dashed path. Label it 'Cell B detected'.",
-          "status": "open"
-        },
-        {
-          "id": "f4",
-          "severity": "minor",
-          "beat_id": "b02",
-          "issue": "The definition immediately follows an example involving several links. Explicitly including a single-link active set would prevent candidates from inferring that an active set exists only during soft handover.",
-          "fix": "Its active set contains one or more radio links.",
-          "status": "open"
-        },
-        {
-          "id": "f5",
-          "severity": "minor",
-          "beat_id": "b01",
-          "issue": "The standalone Instagram description omits the UTRA FDD scope already correctly stated in the YouTube description.",
-          "fix": "In 3G WCDMA (UTRA FDD), a phone can talk to several cells at once.",
-          "status": "open"
         }
       ]
     },
@@ -66,19 +34,27 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f6",
+          "id": "f2",
           "severity": "minor",
-          "beat_id": "b02",
-          "issue": "In b02 to b04, and at the start of b05, links that are meant to be up are drawn in dull grey. In b01 and b05, the working link is bright blue and grey reads as inactive.",
-          "fix": "Draw every established link in the bright active style. Keep dim grey for links that are absent or removed.",
+          "beat_id": "b04",
+          "issue": "Both coverage arcs (Cell 1 and Cell 2) run off the left and right edges of the frame, so the two cell shapes look cut off.",
+          "fix": "Shrink the sector radius or pull the camera back so both arcs close within x 90..990.",
           "status": "open"
         },
         {
-          "id": "f7",
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "In the later timeline frame, a faint reflection of the pink and purple bars and the yellow cursor shows below the time axis, behind the label box and caption. It looks like a ghost or rendering artefact.",
+          "fix": "Turn off the floor reflection in the timeline scene, or keep it from extending below the time axis.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
           "severity": "minor",
           "beat_id": "b05",
-          "issue": "The green check beside the envelope near the phone is tiny and unreadable on a phone screen; it looks like a stray dot.",
-          "fix": "Enlarge the check to the size of the badges in b02 and b04, or remove it.",
+          "issue": "In the last frame, a tiny green check mark sits beside the phone's top right corner. At phone size it reads as a stray speck.",
+          "fix": "Enlarge the check to the size of the badges used in b02, or remove it.",
           "status": "open"
         }
       ]
@@ -86,24 +62,7 @@
     {
       "lens": "pedagogy_cold_viewer",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f8",
-          "severity": "minor",
-          "beat_id": "b05",
-          "issue": "At 26.17s the title still says \"Overlap: both links up\", but the old cell and its link are faded out, so the title contradicts the picture.",
-          "fix": "Change the title when the old link drops (for example \"Old link removed, one stays\"), or keep both links lit while that title is showing.",
-          "status": "open"
-        },
-        {
-          "id": "f9",
-          "severity": "minor",
-          "beat_id": "b05",
-          "issue": "The narration says \"the active set changes\", but b05 has no Active set outline, unlike b02. The viewer cannot see the set change.",
-          "fix": "Draw the same dashed Active set outline in b05. Have it cover both cells during the overlap, then shrink to the new cell.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     },
     {
       "lens": "hook_retention_payoff",
@@ -113,16 +72,7 @@
     {
       "lens": "originality_accessibility",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f10",
-          "severity": "minor",
-          "beat_id": "b03",
-          "issue": "The lamp panel drops the phone and cells used in the other beats. A cold viewer has to work out that Link A, B and C are the links to Cells A, B and C.",
-          "fix": "Show the add and remove on the phone-and-three-cells diagram, or label the lamps \"Cell A\", \"Cell B\" and \"Cell C\" with small tower icons.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     }
   ]
 }

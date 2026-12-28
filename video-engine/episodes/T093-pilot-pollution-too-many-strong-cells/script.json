@@ -25,7 +25,7 @@
     {
       "id": "b03",
       "role": "explanation",
-      "narration": "In classic 3G, a new pilot in range long enough normally triggers a report. The active set may then change.",
+      "narration": "In classic 3G, a new pilot meeting configured conditions long enough can trigger a report. The active set may then change.",
       "claim_ids": [
         "c03",
         "c08"

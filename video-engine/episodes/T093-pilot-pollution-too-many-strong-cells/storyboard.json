@@ -1,71 +1,101 @@
 {
   "schema_version": 1,
   "topic_id": "T093",
-  "inputs_hash": "sha256:aa93b31e879117e8e7d08dd155e47f13277008158231460e76cea04ec8524553",
+  "inputs_hash": "sha256:324a8db1f6ac2f6d42122e6778ebf544c4ded308085b816ecefb14e58bcc4e39",
   "fps": 30,
   "width": 1080,
   "height": 1920,
+  "look": {
+    "style": "3d",
+    "reason": "The idea is a place where the coverage of several cells overlaps."
+  },
   "cover": {
     "title_text": "Strong cells, poor performance?",
-    "scene_module": "core-map",
+    "scene_module": "cells-3d",
     "params": {
-      "title": "Pilot pollution",
       "nodes": [
-        {
-          "id": "p",
-          "kind": "phone",
-          "label": "Your phone",
-          "at": [
-            0,
-            1.5
-          ],
-          "t": 0
-        },
         {
           "id": "a",
           "kind": "tower",
-          "label": "Cell A",
           "at": [
-            2,
+            1,
             0
           ],
-          "t": 0
+          "label": "Cell A"
         },
         {
           "id": "b",
           "kind": "tower",
-          "label": "Cell B",
           "at": [
-            2,
-            1.5
+            0,
+            0.9
           ],
-          "t": 0
+          "label": "Cell B"
         },
         {
           "id": "c",
           "kind": "tower",
-          "label": "Cell C",
           "at": [
             2,
-            3
+            0.9
           ],
-          "t": 0
+          "label": "Cell C"
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1,
+            2.6
+          ],
+          "label": "Your phone"
         }
       ],
       "links": [
         {
           "from": "a",
-          "to": "p",
-          "dashed": true
+          "to": "p"
         },
         {
           "from": "b",
-          "to": "p"
+          "to": "p",
+          "dashed": true,
+          "bad": true
         },
         {
           "from": "c",
           "to": "p",
-          "dashed": true
+          "dashed": true,
+          "bad": true
+        }
+      ],
+      "areas": [
+        {
+          "node": "a",
+          "r": [
+            [
+              0,
+              2.4
+            ]
+          ]
+        },
+        {
+          "node": "b",
+          "r": [
+            [
+              0,
+              1.9
+            ]
+          ]
+        },
+        {
+          "node": "c",
+          "r": [
+            [
+              0,
+              1.9
+            ]
+          ]
         }
       ],
       "marks": [
@@ -81,61 +111,57 @@
   "beats": [
     {
       "beat_id": "b01",
-      "duration_hint_s": 4.6,
-      "scene_module": "core-map",
+      "duration_hint_s": 5,
+      "scene_module": "cells-3d",
       "params": {
         "title": "Many strong cells. Why?",
         "nodes": [
           {
-            "id": "p",
-            "kind": "phone",
-            "label": "Your phone",
-            "at": [
-              0,
-              1.5
-            ],
-            "t": 0
-          },
-          {
             "id": "a",
             "kind": "tower",
-            "label": "Strong cell",
             "at": [
-              2,
+              1,
               0
             ],
-            "t": 0.3
+            "label": "Cell A"
           },
           {
             "id": "b",
             "kind": "tower",
-            "label": "Strong cell",
             "at": [
-              2,
-              1.5
+              0,
+              0.9
             ],
-            "t": 0.9
+            "label": "Cell B"
           },
           {
             "id": "c",
             "kind": "tower",
-            "label": "Strong cell",
             "at": [
               2,
-              3
+              0.9
             ],
-            "t": 1.5
+            "label": "Cell C"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.6
+            ],
+            "label": "Your phone"
           }
         ],
         "links": [
           {
             "from": "a",
-            "to": "p",
-            "dashed": true
+            "to": "p"
           },
           {
             "from": "b",
-            "to": "p"
+            "to": "p",
+            "dashed": true
           },
           {
             "from": "c",
@@ -143,18 +169,28 @@
             "dashed": true
           }
         ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Multiple strong cells"
+          },
+          {
+            "t": 2.4,
+            "text": "Yet performance may be low"
+          }
+        ],
         "marks": [
           {
-            "t": 2.8,
+            "t": 4,
             "node": "p",
             "kind": "ask"
           }
         ],
-        "duration": 4.6
+        "duration": 4.87
       },
       "on_screen_text": "Strong signals, yet performance may be low",
-      "visual": "The phone stands on the left and three strong cells on the right, with links that stay clear of every label.",
-      "animation": "The three cells appear one after another, then a question mark appears on the phone.",
+      "visual": "A 3D city: your phone is served by cell A with a solid line and hears cells B and C strongly, shown by dashed lines. All three are there from the first frame.",
+      "animation": "The three cells are in place from the start; a question mark lands on the phone at 4 s.",
       "caption_style": "default",
       "claim_ids": [
         "c01",
@@ -163,89 +199,160 @@
     },
     {
       "beat_id": "b02",
-      "duration_hint_s": 5.8,
-      "scene_module": "core-map",
+      "duration_hint_s": 6.3,
+      "scene_module": "cells-3d",
       "params": {
         "title": "3GPP: pilot pollution",
         "nodes": [
           {
-            "id": "p",
-            "kind": "phone",
-            "label": "Phone",
-            "at": [
-              0,
-              1.5
-            ],
-            "t": 0
-          },
-          {
             "id": "a",
             "kind": "tower",
-            "label": "Cell A",
             "at": [
-              2,
+              1,
               0
             ],
-            "t": 0
+            "label": "Cell A"
           },
           {
             "id": "b",
             "kind": "tower",
-            "label": "Cell B",
             "at": [
-              2,
-              1.5
+              0,
+              0.9
             ],
-            "t": 0
+            "label": "Cell B"
           },
           {
             "id": "c",
             "kind": "tower",
-            "label": "Cell C",
             "at": [
               2,
-              3
+              0.9
             ],
-            "t": 0
+            "label": "Cell C"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.6
+            ],
+            "label": "Your phone"
           }
         ],
         "links": [
           {
             "from": "a",
-            "to": "p",
-            "dashed": true
+            "to": "p"
           },
           {
             "from": "b",
-            "to": "p"
+            "to": "p",
+            "dashed": true,
+            "until": 1.9
           },
           {
             "from": "c",
             "to": "p",
-            "dashed": true
+            "dashed": true,
+            "until": 1.9
+          },
+          {
+            "from": "b",
+            "to": "p",
+            "dashed": true,
+            "bad": true,
+            "t": 1.9
+          },
+          {
+            "from": "c",
+            "to": "p",
+            "dashed": true,
+            "bad": true,
+            "t": 1.9
           }
         ],
-        "zone": {
-          "label": "Heavy overlap",
-          "ids": [
-            "p",
-            "a",
-            "b",
-            "c"
-          ]
-        },
+        "areas": [
+          {
+            "node": "a",
+            "r": [
+              [
+                0,
+                1.4
+              ],
+              [
+                0.4,
+                1.4
+              ],
+              [
+                1.4,
+                2.4
+              ]
+            ]
+          },
+          {
+            "node": "b",
+            "r": [
+              [
+                0,
+                1.1
+              ],
+              [
+                0.4,
+                1.1
+              ],
+              [
+                1.4,
+                1.9
+              ]
+            ]
+          },
+          {
+            "node": "c",
+            "r": [
+              [
+                0,
+                1.1
+              ],
+              [
+                0.4,
+                1.1
+              ],
+              [
+                1.4,
+                1.9
+              ]
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Coverage overlaps a lot"
+          },
+          {
+            "t": 1.9,
+            "text": "Interference is high"
+          },
+          {
+            "t": 4.4,
+            "text": "Name: pilot pollution"
+          }
+        ],
         "marks": [
           {
-            "t": 2.6,
+            "t": 2.4,
             "node": "p",
             "kind": "bad"
           }
         ],
-        "duration": 5.8
+        "view": "left",
+        "duration": 6.22
       },
       "on_screen_text": "Heavy overlap, high interference: pilot pollution",
-      "visual": "All three cells and their links are lit together inside one heavy-overlap area around the phone.",
-      "animation": "All signals are shown at once, then the interference mark appears on the phone itself.",
+      "visual": "Coverage circles of the three cells overlap around the phone. The lines from the other two strong cells turn red as interference. Circle sizes are illustrative.",
+      "animation": "The circles are drawn out to their overlap by 1.4 s; the two dashed lines turn red at 1.9 s.",
       "caption_style": "default",
       "claim_ids": [
         "c01"
@@ -254,60 +361,55 @@
     {
       "beat_id": "b03",
       "duration_hint_s": 8.1,
-      "scene_module": "core-map",
+      "scene_module": "cells-3d",
       "params": {
         "title": "WCDMA: event 1A",
         "nodes": [
           {
-            "id": "n",
-            "kind": "tower",
-            "label": "New cell",
-            "at": [
-              0,
-              0
-            ],
-            "t": 0
-          },
-          {
-            "id": "p",
-            "kind": "phone",
-            "label": "Phone",
-            "at": [
-              0,
-              2
-            ],
-            "t": 0
-          },
-          {
             "id": "s",
             "kind": "tower",
-            "label": "Serving cell",
             "at": [
-              2,
-              2
+              1.9,
+              1.5
             ],
-            "t": 0
+            "label": "Serving cell"
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "at": [
+              0,
+              0.5
+            ],
+            "label": "New cell"
           },
           {
             "id": "r",
             "kind": "rnc",
-            "label": "RNC",
             "at": [
-              2,
+              1.3,
               0
+            ]
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0.8,
+              3
             ],
-            "t": 0
+            "label": "Phone"
           }
         ],
         "links": [
           {
+            "from": "p",
+            "to": "s"
+          },
+          {
             "from": "n",
             "to": "p",
             "dashed": true
-          },
-          {
-            "from": "p",
-            "to": "s"
           },
           {
             "from": "s",
@@ -316,56 +418,63 @@
         ],
         "steps": [
           {
-            "t": 0.4,
+            "t": 0.3,
+            "text": "Phone measures new pilot",
             "route": [
               "n",
               "p"
             ],
-            "text": "Measures broadcast P-CPICH",
-            "kind": "packet"
+            "repeat": true
           },
           {
-            "t": 2.2,
+            "t": 1.8,
+            "text": "Configured 1A conditions met",
             "route": [
               "n",
               "p"
             ],
-            "text": "Met for time-to-trigger",
-            "kind": "packet"
+            "repeat": true
           },
           {
-            "t": 4.2,
+            "t": 3.3,
+            "text": "Held for time-to-trigger",
+            "route": [
+              "n",
+              "p"
+            ]
+          },
+          {
+            "t": 4.6,
+            "text": "Phone may report the cell",
             "route": [
               "p",
               "s",
               "r"
-            ],
-            "text": "Event 1A: phone sends report",
-            "kind": "packet"
+            ]
           },
           {
             "t": 6.3,
+            "text": "Active set may then change",
             "route": [
               "r",
               "s",
               "p"
             ],
-            "text": "Active set may be updated",
             "kind": "ask"
           }
         ],
         "marks": [
           {
-            "t": 3.6,
+            "t": 4.1,
             "node": "p",
             "kind": "ok"
           }
         ],
-        "duration": 8.1
+        "duration": 7.99
       },
-      "on_screen_text": "WCDMA FDD, CELL_DCH: configured event 1A, then report",
-      "visual": "The phone measures the new cell's broadcast primary pilot; the serving cell and RNC carry the report and any update.",
-      "animation": "The pilot arrives downlink, the phone marks event 1A itself after the time-to-trigger, the report goes up to the RNC, and a possible update comes back.",
+      "on_screen_text": "WCDMA: configured 1A conditions held long enough: may report",
+      "visual": "The phone measures the new cell's pilot over a dashed line. Once the configured event 1A conditions have held for the time to trigger, a report may go through the serving cell to the RNC, and a possible active set change comes back the same way.",
+      "animation": "Pilot pulses arrive first; the conditions are named at 1.8 s and the time to trigger at 3.3 s; the possible report leaves at 4.6 s and the possible change returns at 6.3 s.",
       "caption_style": "default",
       "claim_ids": [
         "c03",
@@ -374,49 +483,46 @@
     },
     {
       "beat_id": "b04",
-      "duration_hint_s": 4.6,
-      "scene_module": "core-map",
+      "duration_hint_s": 3.5,
+      "scene_module": "cells-3d",
       "params": {
         "title": "Network capacity shortage",
         "nodes": [
           {
             "id": "a",
             "kind": "tower",
-            "label": "In set",
             "at": [
-              0,
+              1,
               0
             ],
-            "t": 0
+            "label": "In the set"
           },
           {
             "id": "b",
             "kind": "tower",
-            "label": "In set",
             "at": [
-              2,
-              0
+              0,
+              0.9
             ],
-            "t": 0
+            "label": "In the set"
           },
           {
             "id": "c",
             "kind": "tower",
-            "label": "Strong cell",
             "at": [
-              1,
-              3
+              2,
+              0.9
             ],
-            "t": 0.4
+            "label": "Strong cell"
           },
           {
             "id": "p",
             "kind": "phone",
             "at": [
               1,
-              1.5
+              2.6
             ],
-            "t": 0
+            "label": "Your phone"
           }
         ],
         "links": [
@@ -436,41 +542,36 @@
         ],
         "steps": [
           {
-            "t": 0.5,
-            "route": [
-              "c",
-              "p"
-            ],
-            "text": "Its pilot still arrives",
-            "kind": "packet"
+            "t": 0.2,
+            "text": "If capacity is short"
           },
           {
-            "t": 2.4,
+            "t": 1.6,
+            "text": "A strong cell may stay out",
             "route": [
               "c",
               "p"
-            ],
-            "text": "Pilot keeps broadcasting",
-            "kind": "packet"
+            ]
           }
         ],
         "marks": [
           {
-            "t": 0.5,
+            "t": 0.3,
             "node": "a",
             "kind": "ok"
           },
           {
-            "t": 0.5,
+            "t": 0.3,
             "node": "b",
             "kind": "ok"
           }
         ],
-        "duration": 4.6
+        "view": "right",
+        "duration": 3.38
       },
       "on_screen_text": "Example: capacity short, strong cell may stay out",
-      "visual": "A fixed capacity-shortage heading over two unchanged active-set cells with solid links, and a strong third cell outside the set, heard over a dashed link.",
-      "animation": "The two active-set cells stay marked and unchanged while only the third cell's pilot travels down to the phone.",
+      "visual": "Two cells are in the active set with solid lines. The third strong cell stays outside it and is only heard over a dashed line.",
+      "animation": "The two active cells carry green ticks; a pilot pulse still arrives from the strong cell that stays out.",
       "caption_style": "default",
       "claim_ids": [
         "c04"
@@ -478,56 +579,82 @@
     },
     {
       "beat_id": "b05",
-      "duration_hint_s": 7.7,
-      "scene_module": "power-stack",
+      "duration_hint_s": 10.5,
+      "scene_module": "stack-3d",
       "params": {
-        "title": "Single-receiver example",
+        "title": "Ec/No = Pilot ÷ Total",
         "parts": [
           "Pilot",
-          "Other",
-          "Noise"
+          "Rest+noise"
         ],
         "total": "Total power",
+        "bars": [
+          {
+            "label": "Before"
+          },
+          {
+            "label": "After"
+          }
+        ],
         "stages": [
           {
             "t": 0.4,
             "values": [
               [
                 0.18,
-                0.27,
-                0.12
+                0.39
+              ],
+              [
+                0.18,
+                0.39
               ]
             ],
             "text": "Low Ec/No: not proof alone"
           },
           {
-            "t": 2.6,
+            "t": 3.6,
             "values": [
               [
                 0.18,
-                0.27,
-                0.12
+                0.39
+              ],
+              [
+                0.18,
+                0.39
               ]
             ],
-            "text": "No diversity: pilot ÷ total"
+            "text": "Pilot ÷ total = 32%"
           },
           {
-            "t": 5.6,
+            "t": 7.8,
             "values": [
               [
                 0.18,
-                0.27,
-                0.45
+                0.39
+              ],
+              [
+                0.18,
+                0.72
               ]
             ],
-            "text": "More noise, lower ratio"
+            "text": "More noise: 32% falls to 20%"
           }
         ],
-        "duration": 7.7
+        "notes": [
+          {
+            "t": 0,
+            "text": "Example values, no receiver diversity"
+          }
+        ],
+        "duration": 10.42,
+        "tones": [
+          "cyan",
+          "grey"
+        ]
       },
-      "on_screen_text": "No receiver diversity: total includes noise",
-      "visual": "One stack of received carrier power, with pilot at the bottom, other power and noise on top, and a bracket around the total, labelled as a single-receiver example.",
-      "animation": "The noise part grows and the total rises while the pilot stays exactly the same size, so its share of the total falls.",
+      "on_screen_text": "No receiver diversity: Ec/No = pilot ÷ total, noise included",
+      "visual": "The title keeps the ratio Ec/No = Pilot ÷ Total in view. Two 3D stacks of received carrier power start equal, each with only two blocks: the pilot, and all the rest including noise, with a total bracket. No separate block takes the third cell's colour. Example values for a single receiver.",
+      "animation": "The banner gives the pilot share, 32%, at 3.6 s. At 7.8 s the Rest+noise block in the After stack grows with added noise and its total rises, while its pilot block stays the same size as in Before; the banner shows the share falling to 20%.",
       "caption_style": "default",
       "claim_ids": [
         "c06",
@@ -537,73 +664,145 @@
     },
     {
       "beat_id": "b06",
-      "duration_hint_s": 3.9,
-      "scene_module": "led-panel",
+      "duration_hint_s": 4.1,
+      "scene_module": "cells-3d",
       "params": {
-        "title": "Check for both signs",
-        "note": "Cells on the same carrier",
-        "labels": [
-          "Cells",
-          "Interf.",
-          "Suspect"
+        "title": "Look for both signs",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "at": [
+              1,
+              0
+            ],
+            "label": "Cell A"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "at": [
+              0,
+              0.9
+            ],
+            "label": "Cell B"
+          },
+          {
+            "id": "c",
+            "kind": "tower",
+            "at": [
+              2,
+              0.9
+            ],
+            "label": "Cell C"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.6
+            ],
+            "label": "Your phone"
+          }
         ],
-        "leds": [
+        "links": [
           {
-            "steps": [
-              {
-                "t": 0,
-                "color": "off"
-              },
-              {
-                "t": 0.4,
-                "color": "amber"
-              }
+            "from": "a",
+            "to": "p"
+          },
+          {
+            "from": "b",
+            "to": "p",
+            "dashed": true,
+            "until": 2.2
+          },
+          {
+            "from": "c",
+            "to": "p",
+            "dashed": true,
+            "until": 2.2
+          },
+          {
+            "from": "b",
+            "to": "p",
+            "dashed": true,
+            "bad": true,
+            "t": 2.2
+          },
+          {
+            "from": "c",
+            "to": "p",
+            "dashed": true,
+            "bad": true,
+            "t": 2.2
+          }
+        ],
+        "areas": [
+          {
+            "node": "a",
+            "r": [
+              [
+                0,
+                2.4
+              ]
             ]
           },
           {
-            "steps": [
-              {
-                "t": 0,
-                "color": "off"
-              },
-              {
-                "t": 1.6,
-                "color": "amber"
-              }
+            "node": "b",
+            "r": [
+              [
+                0,
+                1.9
+              ]
             ]
           },
           {
-            "steps": [
-              {
-                "t": 0,
-                "color": "off"
-              },
-              {
-                "t": 2.7,
-                "color": "red"
-              }
+            "node": "c",
+            "r": [
+              [
+                0,
+                1.9
+              ]
             ]
           }
         ],
-        "readout": [
+        "notes": [
           {
-            "t": 0.4,
-            "text": "Strong pilots, same carrier"
+            "t": 0,
+            "text": "Not to scale"
           },
           {
-            "t": 1.6,
-            "text": "+ high interference"
-          },
-          {
-            "t": 2.7,
-            "text": "Suspect pilot pollution"
+            "t": 2.9,
+            "text": "Both together: suspect pilot pollution"
           }
         ],
-        "duration": 3.9
+        "steps": [
+          {
+            "t": 0.2,
+            "text": "Check two signs"
+          },
+          {
+            "t": 1.3,
+            "text": "1: multiple strong cells"
+          },
+          {
+            "t": 2.2,
+            "text": "2: high interference"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.6,
+            "node": "p",
+            "kind": "bad"
+          }
+        ],
+        "duration": 4.01
       },
       "on_screen_text": "Same carrier: strong cells + high interference",
-      "visual": "A three-lamp checklist for same-carrier cells: strong pilots, interference, then suspicion of pollution.",
-      "animation": "The lamps light in turn, the third only after the first two.",
+      "visual": "The three overlapping cells return. The first sign is several strong cells on the same carrier, the second is high interference, shown by red dashed lines.",
+      "animation": "The first sign is named at 1.3 s; at 2.2 s the lines turn red for the second sign.",
       "caption_style": "default",
       "claim_ids": [
         "c01",

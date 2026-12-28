@@ -1,57 +1,12 @@
 {
   "schema_version": 1,
   "topic_id": "T081",
-  "content_hash": "sha256:ecca8686a015bf36810c85d0cd3310832ccdea7ae8af1b7604cb6930b62dc16f",
+  "content_hash": "sha256:d96ad82e5b7b26647da4a17de99b520e9b4b3e2939ee0812cd857ba05b796596",
   "checker": "codex, live web search",
-  "checked_on": "2026-12-27",
+  "checked_on": "2026-12-28",
   "correction_rounds": 1,
   "open": [],
-  "minor": [
-    {
-      "where": "b01",
-      "severity": "minor",
-      "quote": "In classic 3G, how can a phone change cells without first letting go of the network?",
-      "problem": "The explanation describes UTRA FDD soft handover. The opening leaves this technology-specific condition implicit.",
-      "correction": "In 3G WCDMA, how can a phone change cells without first letting go of the network?",
-      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/06.11.00_60/ts_125331v061100p.pdf",
-      "locator": "3GPP TS 25.331 V6.11.0, clause 8.3.4.1, page 196",
-      "source_quote": "This procedure is only used in FDD mode.",
-      "quote_verified": true
-    },
-    {
-      "where": "b01",
-      "severity": "minor",
-      "quote": "\"route\":[\"b\",\"p\"],\"text\":\"Cell B is heard\",\"kind\":\"packet\"",
-      "problem": "Animating a packet from Cell B risks implying dedicated traffic reception before its radio link has been added to the active set.",
-      "correction": "Show a pilot signal from Cell B travelling along the dashed path. Label it 'Cell B detected'.",
-      "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/06.24.00_60/ts_125133v062400p.pdf",
-      "locator": "3GPP TS 25.133 V6.24.0, clause 8.1.2.2, FDD intra-frequency measurements",
-      "source_quote": "the UE shall continuously measure identified intra frequency cells and search for new intra frequency cells in the monitoring set.",
-      "quote_verified": true
-    },
-    {
-      "where": "b02",
-      "severity": "minor",
-      "quote": "Those links form its active set.",
-      "problem": "The definition immediately follows an example involving several links. Explicitly including a single-link active set would prevent candidates from inferring that an active set exists only during soft handover.",
-      "correction": "Its active set contains one or more radio links.",
-      "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/06.12.00_60/ts_125133v061200p.pdf",
-      "locator": "3GPP TS 25.133 V6.12.0, clause 7.1.2, page 35",
-      "source_quote": "When the UE is not in soft handover, the reference cell shall be the one the UE has in the active set.",
-      "quote_verified": true
-    },
-    {
-      "where": "publish",
-      "severity": "minor",
-      "quote": "In classic 3G, a phone can talk to several cells at once.",
-      "problem": "The standalone Instagram description omits the UTRA FDD scope already correctly stated in the YouTube description.",
-      "correction": "In 3G WCDMA (UTRA FDD), a phone can talk to several cells at once.",
-      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
-      "locator": "3GPP TS 25.331 V3.21.0, clause 8.3.4.1, page 172",
-      "source_quote": "This procedure is only used in FDD mode.",
-      "quote_verified": true
-    }
-  ],
+  "minor": [],
   "history": [
     {
       "round": 1,
