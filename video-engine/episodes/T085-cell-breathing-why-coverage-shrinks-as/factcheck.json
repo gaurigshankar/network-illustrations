@@ -1,12 +1,24 @@
 {
   "schema_version": 1,
   "topic_id": "T085",
-  "content_hash": "sha256:bf0d6ccf022c598470c8bccdce7712eb1ed89aa296991cadc999d24ffc31d6ed",
+  "content_hash": "sha256:a4b6d688ee7a03e8e6be6f33912c8b7d09ea9d5ea491bc238bf64e9d2e6064c6",
   "checker": "codex, live web search",
-  "checked_on": "2026-12-27",
+  "checked_on": "2026-12-28",
   "correction_rounds": 3,
   "open": [],
-  "minor": [],
+  "minor": [
+    {
+      "where": "b04",
+      "severity": "minor",
+      "quote": "Both have the same thermal base, so the extra noise rise is easy to compare without a reference line.",
+      "problem": "The stack values do not quite match the labelled 0.5 dB rise. With a thermal base of 0.63 and an added interference block of 0.10, the total-to-thermal power ratio represents approximately 0.64 dB. The second stack, with an added block of 0.37, represents approximately 2.0 dB.",
+      "correction": "If stack heights represent linear power, use approximately 0.077 for the first added block and 0.369 for the second, keeping the thermal base at 0.63.",
+      "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1654-0-200306-I!!PDF-E.pdf",
+      "locator": "Appendix 1 to Annex 1, Stage 1, equation (6) and Table 2, PDF pages 11–13",
+      "source_quote": "uplink noise rise (between thermal noise to system noise)",
+      "quote_verified": true
+    }
+  ],
   "history": [
     {
       "round": 1,

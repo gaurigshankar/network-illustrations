@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T077",
-  "inputs_hash": "sha256:13669d8d111dc0c8b2a9d381fc2605e7dc3c2ea55af316b87bdb862bc6b3689e",
+  "inputs_hash": "sha256:e28b6d6be832d581caedc8d3111c21f4612d86d77d188da6c95ed32708b51950",
   "round": 1,
   "mechanical": [
     {
@@ -32,35 +32,34 @@
     {
       "lens": "visual_clarity",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f2",
-          "severity": "minor",
-          "beat_id": "b04",
-          "issue": "'Serving Node B' is set much smaller than 'Phone' in the matching header box and is hard to read on a phone. The bottom tags 'SIR vs target' and 'Adjusts power' are also small.",
-          "fix": "Widen the header box or wrap it onto two lines so 'Serving Node B' is close to the size of 'Phone', and enlarge the bottom tags.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     },
     {
       "lens": "pedagogy_cold_viewer",
       "verdict": "pass",
       "findings": [
         {
-          "id": "f3",
+          "id": "f2",
           "severity": "minor",
           "beat_id": "b04",
-          "issue": "The station called 'Own station' in the map scenes becomes 'Serving Node B' in the ladder diagram. A cold viewer may not realise it is the same station.",
-          "fix": "Label the header 'Own station (Node B)' or add the same tower icon beside it.",
+          "issue": "The narration says power control adjusts the phone's power, but in both sampled frames (16.25s, 21.61s) the picture shows only a phone, a link and a dot at the Node B. Nothing shows the power changing or any command going back to the phone.",
+          "fix": "Add a visible adjustment: up/down command pulses from the Node B to the phone, with a power meter or link thickness on the phone stepping up and down.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "A second phone labelled \"Its far user\", with its own solid purple link, appears. The narration never mentions it, so it competes with the point about our phone being close to the other receiver.",
+          "fix": "Remove the far user, or dim it well below our phone and the dashed interference path.",
           "status": "open"
         },
         {
           "id": "f4",
           "severity": "minor",
-          "beat_id": "b06",
-          "issue": "The second station's phone is labelled 'Its far user' in b03 but 'Its own user' in b06, although it is the same icon in the same place.",
-          "fix": "Use one label, 'Its far user', in both beats.",
+          "beat_id": "b02",
+          "issue": "\"Transmitting at high power\" looks the same as an ordinary link (7.37s). Apart from the text chip, only a small dot travels on the line, so high power is not visible.",
+          "fix": "Show high power with a thicker or brighter uplink, or strong wavefronts or a full power meter at the phone.",
           "status": "open"
         }
       ]
@@ -68,30 +67,12 @@
     {
       "lens": "hook_retention_payoff",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f5",
-          "severity": "minor",
-          "beat_id": "b01",
-          "issue": "The first tile is titled 'A station it isn't using', but the only station on screen is 'Own station', which the phone is using. The other station appears only later in the beat.",
-          "fix": "Show 'Another one', with its question mark, from the first frame.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     },
     {
       "lens": "originality_accessibility",
       "verdict": "pass",
-      "findings": [
-        {
-          "id": "f6",
-          "severity": "minor",
-          "beat_id": "b05",
-          "issue": "The frame and slot structure is shown as three stacked text cards. Nothing pictures a 10 ms frame divided into 15 slots.",
-          "fix": "Draw one 10 ms bar split into 15 equal cells, then highlight one cell and label it 'one power-control period'.",
-          "status": "open"
-        }
-      ]
+      "findings": []
     }
   ]
 }

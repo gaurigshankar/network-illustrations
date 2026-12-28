@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T085",
-  "inputs_hash": "sha256:856e7fc2aefcac074a76052a859ace5b0de402327477c6c8a12bc06a59f53d76",
+  "inputs_hash": "sha256:2e83fce95f06fe2ac7ae28842e6971fa72cd1942c2459e130b6fb061f7e80b24",
   "round": 2,
   "mechanical": [
     {
@@ -42,6 +42,14 @@
           "issue": "The model includes interference from other cells, assumed to be 55% of own-cell interference. The wording attributes the entire rise to the stated users alone.",
           "fix": "In one ITU uplink model, about eleven voice users per cell correspond to a half-decibel noise rise; about thirty-seven correspond to two decibels, including assumed interference from other cells.",
           "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The stack values do not quite match the labelled 0.5 dB rise. With a thermal base of 0.63 and an added interference block of 0.10, the total-to-thermal power ratio represents approximately 0.64 dB. The second stack, with an added block of 0.37, represents approximately 2.0 dB.",
+          "fix": "If stack heights represent linear power, use approximately 0.077 for the first added block and 0.369 for the second, keeping the thermal base at 0.63.",
+          "status": "open"
         }
       ]
     },
@@ -50,11 +58,19 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f4",
+          "id": "f5",
           "severity": "minor",
           "beat_id": "b01",
-          "issue": "In the opening frames the far phone, its label and the dotted path are very faint on the dark background. On a phone, the \"less reach\" question has little visible target.",
-          "fix": "Draw the far phone and dotted path at higher brightness in b01. Keep the dimmed state for the payoff in b06, where the phone drops out of range.",
+          "issue": "The large coverage ring runs off the left edge of the frame in the opening shot and again in b06 (30.44s). The full footprint is never visible before it shrinks, which weakens the size comparison.",
+          "fix": "Pull the camera back or reduce the starting radius so the whole large ring sits inside the side margins in both b01 and b06.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The labels inside the thin slabs ('Other cell', 'Own signal', and 'Noise rise' in b04) are very small and would be hard to read on a phone.",
+          "fix": "Enlarge these labels, either by making the thin slabs taller or by placing the labels beside the stacks with leader lines.",
           "status": "open"
         }
       ]
@@ -64,19 +80,19 @@
       "verdict": "pass",
       "findings": [
         {
-          "id": "f5",
+          "id": "f7",
           "severity": "minor",
-          "beat_id": "b04",
-          "issue": "In the frame at 22.36s the narration says about thirty-seven users match a two dB rise, but neither number is on screen. The only user count shown is \"At 11 users\", and the chip reads \"Rise includes other cells\". The taller bar is unlabelled.",
-          "fix": "When the bar grows, label it \"37 users: 2 dB rise\" in the chip or beside the bar. Show the other-cells note afterwards or as small secondary text.",
+          "beat_id": "b01",
+          "issue": "At 4.46s the far phone is outside the shrunken ring but still shows full green signal bars and a dashed link, with only a '?' badge. The picture reads as both covered and not covered.",
+          "fix": "Dim or drop the far phone's bars and fade its link once the ring passes inside it, keeping the '?' badge.",
           "status": "open"
         },
         {
-          "id": "f6",
+          "id": "f8",
           "severity": "minor",
           "beat_id": "b02",
-          "issue": "The title says \"A new call joins\", but no new call appears. Only Call A and Call B are drawn, and their \"Others\" blocks simply grow, so the cause of the growth is visible only in the text.",
-          "fix": "Show a third phone or bar labelled \"New call\" arriving, with its contribution moving into the \"Others\" block of A and B.",
+          "issue": "The title and tag say a new call joins, but the sampled frames show only Call A and Call B. The 'Others' blocks grow with no visible new call causing it.",
+          "fix": "Show a third phone or 'New call' item arriving, with a purple piece moving from it onto the A and B stacks.",
           "status": "open"
         }
       ]

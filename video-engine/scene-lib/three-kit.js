@@ -59,6 +59,6 @@ export const label = (g, t) => (x, y, str, size, { fill = B.ink, from = -9 } = {
 /** Title, small note (the latest of notes), and the banner with the latest step. Returns the label function. */
 export function frameText(svg, t, { title, notes = [], steps = [] }) {
   const g = el('g', { style: `paint-order:stroke;stroke:${B.background};stroke-linejoin:round` }, svg), txt = label(g, t), now = (l) => l.filter((x) => t >= x.t).at(-1), n = now(notes), b = now(steps);
-  txt(540, 340, title ?? '', 56); if (n) txt(540, 398, n.text, fontFor(n.text, 34, 880), { fill: B.steel });
+  txt(540, 340, title ?? '', Math.max(38, Math.min(56, 1430 / Math.max(1, (title ?? '').length)))); if (n) txt(540, 398, n.text, fontFor(n.text, 34, 880), { fill: B.steel });
   if (b) { const k = el('g', { opacity: ease((t - b.t) / 0.25) }, svg); el('rect', { x: 95, y: 1338, width: 890, height: 92, rx: 24, fill: B.surface, stroke: B.gold, 'stroke-width': 4 }, k); words(k, 540, 1399, b.text, fontFor(b.text, 44, 850)); } return txt;
 }

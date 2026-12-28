@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "topic_id": "T093",
-  "content_hash": "sha256:1c267e1c631c23d6b5d0f3f637611e136c5cb947037437f623bb69ac6070440f",
+  "content_hash": "sha256:c70d769a6126817badbff00fd907ee9e036d571beff5eab77af6450471539083",
   "checker": "codex, live web search",
-  "checked_on": "2026-12-27",
-  "correction_rounds": 3,
+  "checked_on": "2026-12-28",
+  "correction_rounds": 4,
   "open": [],
   "minor": [],
   "history": [
@@ -134,6 +134,25 @@
           "reason": "Picture-only change for beat b05; story and narration stay unchanged. Claims c06, c07 and c09 define Ec/No (no receiver diversity) as pilot power divided by total received carrier power including noise, so more noise or interference raises the total and lowers the ratio without weakening the pilot. The shrinking pilot block in radio-band share wrongly suggests a weaker pilot. Storyboard step: in b05 replace radio-band share with power-stack, one bar with parts Pilot, Other and Noise; keep Pilot at the same number in every stage and let the total grow when noise or interference grows. Update b05's visual and animation text to match. Keep every other beat as it is."
         }
       ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "In classic 3G, a new pilot in range long enough normally triggers a report.",
+          "problem": "“In range” can imply that merely receiving a new pilot for long enough triggers a report. Event 1A uses a configured measurement-based reporting range, and reporting can also depend on the reporting deactivation threshold and other configured conditions.",
+          "correction": "In WCDMA, if configured event 1A conditions are met for the time to trigger, the phone may report the cell.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf#page=778",
+          "locator": "3GPP TS 25.331 Release 1999, clause 14.1.2.1, printed page 777",
+          "source_quote": "if the equations have been fulfilled for a time period indicated by \"Time to trigger\"",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and c08 tie the event 1A report to conditions being fulfilled for the time to trigger, while 'in range long enough' can sound like merely receiving the pilot. Beat 3 now says 'meeting configured conditions long enough can trigger a report'. This is shorter than the proposed wording, to stay within the word limit. The description and the matching expert question are updated too. The reporting deactivation threshold is not mentioned because no supplied excerpt covers it."
+        }
+      ]
     }
   ],
   "no_independent_cross_check": [
@@ -149,7 +168,7 @@
     "Is it fair to describe pilot pollution as multiple strong cells plus high interference, without giving a cell count or a dB window relative to the best pilot?",
     "TS 37.320 describes high SNR to more than one cell. Is 'multiple strong cells' an acceptable plain wording of that in a 3G context?",
     "Is 'Low Ec/No alone doesn't prove pollution' a sound conclusion from the CPICH Ec/No and UTRA carrier RSSI definitions?",
-    "Is 'a new pilot in range long enough normally triggers a report' a fair plain wording of event 1A with time to trigger?",
+    "Is 'a new pilot meeting configured conditions long enough can trigger a report' a fair plain wording of event 1A with time to trigger?",
     "Is it enough to state the same-carrier assumption in the description and pictures, or should the narration say it too?",
     "Is it acceptable to combine the Rel-16 informative description of pilot pollution with Rel-99 event 1A behaviour in one story?",
     "Is 'E C over N O' the preferred spoken form of Ec/No, or should it be 'E C over N zero'?",

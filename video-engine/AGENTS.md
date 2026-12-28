@@ -35,7 +35,7 @@ Series trackers (expert-provided topic lists, not yet generated): `data/series/*
 **Illustrated scenes (2026-12-26):** `core-map`, `area-move`, `tunnel-view`, `path-spans` share the drawings in `scene-lib/net-art.js`, which `tools/lib/scene-source.mjs` inlines (always load scenes through it). They throw a plain error for a wrong layout; `tools/lib/scene-check.mjs` draws every picture and reports errors before the fact-check. Changing `scene-lib/` changes every scene that uses it. Guide: `docs/39-illustrated-scenes.md`.
 
 **2D or 3D (2026-12-27):** the content decides, one look per video, rules in `docs/41-three-js-scenes.md`; the studio checks it. All scenes, 2D and 3D, use only `config/brand-colors.json`.
-**3D scenes (2026-12-27):** `city-3d` and `rake-3d` use three.js through `scene-lib/three-kit.js`; colours only from `config/brand-colors.json`. Guide: `docs/41-three-js-scenes.md`.
+**3D scenes (2026-12-27):** `cells-3d`, `stack-3d`, `timeline-3d` (reusable), `city-3d` and `rake-3d` use three.js through `scene-lib/three-kit.js`; colours only from `config/brand-colors.json`. Guide: `docs/41-three-js-scenes.md`.
 
 ## Phone-safe layout rules (permanent; learned 2026-12-22 from T012 being cropped on a real phone)
 Phones taller than 9:16 crop about 50 px off each side of a Short, and the app's top icons cover about the first 300 px. Every new scene and storyboard must obey:

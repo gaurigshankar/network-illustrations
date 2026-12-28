@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "topic_id": "T081",
-  "inputs_hash": "sha256:b8e476e0f30b68a88856a64a86069022464e9b0147149fc2f9f5aa6ea0c7b3d4",
+  "inputs_hash": "sha256:38d51931f5d8197a013e6165961cbaef1dd68b2e6fe346473174619df9f9d2d5",
   "titles": [
     "3G Soft Handover and the Active Set Explained",
     "Soft vs Softer Handover in UMTS",
@@ -35,5 +35,5 @@
     "synthetic_voice": true,
     "altered_content_label": true
   },
-  "cover_file": "renders/T081-soft-handover-one-or-more-active/20261227T125708Z-1094a5/cover.png"
+  "cover_file": "renders/T081-soft-handover-one-or-more-active/20261228T060601Z-ffb06e/cover.png"
 }
