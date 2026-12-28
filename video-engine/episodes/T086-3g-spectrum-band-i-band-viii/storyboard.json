@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "topic_id": "T086",
+  "inputs_hash": "sha256:d715251722f9f6becf23c7f779e79a54a2c5becbfa4fc858066d06a51db645db",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Is 3G downlink always near 2100 MHz?",
+    "scene_module": "state-timeline",
+    "params": {
+      "title": "Same 3G, far apart",
+      "states": [
+        {
+          "t": 0,
+          "label": "2110–2170 MHz",
+          "detail": "Band I · above 2100"
+        },
+        {
+          "t": 0.2,
+          "label": "925–960 MHz",
+          "detail": "Band VIII · far below 2100"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "3G downlink",
+        "nodes": [
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "Base station",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "t",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "t",
+              "p"
+            ],
+            "text": "Downlink: station to phone",
+            "kind": "packet"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "t",
+              "p"
+            ],
+            "text": "Must it be near 2100 MHz?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.6,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Must 3G downlink be near 2100 MHz?",
+      "visual": "A base station sends to a 3G phone, with a question mark at the phone.",
+      "animation": "Station and phone appear, a packet travels down to the phone, then the question mark lands.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99 downlink",
+        "nodes": [
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "Base station",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "t",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "t",
+              "p"
+            ],
+            "text": "Release 99: 2110–2170 MHz",
+            "kind": "packet"
+          },
+          {
+            "t": 4,
+            "route": [
+              "t",
+              "p"
+            ],
+            "text": "Later numbered Band I",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Release 99: downlink 2110–2170 MHz",
+      "visual": "A base station above a 3G phone, with the downlink running from the station down to the phone.",
+      "animation": "Station and phone appear, a packet travels down with the 2110–2170 MHz step text, then a second one as the text names Band I.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Highest frequency on top",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "2110–2170 MHz",
+            "detail": "Band I · above 2100"
+          },
+          {
+            "t": 2.4,
+            "label": "1930–1990 MHz",
+            "detail": "Band II · Region 2, below 2100"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "Region 2: downlink 1930–1990 MHz",
+      "visual": "Two band cards only, highest frequency on top: Band I above 2100 MHz and Band II below it. The 2100 MHz reference is written in each card's detail line.",
+      "animation": "The Band I card lights first, then the Band II card lights below it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.2,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Release 7: 3 of 10 bands",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "2110–2170 MHz",
+            "detail": "Band I · above 2100"
+          },
+          {
+            "t": 1,
+            "label": "1930–1990 MHz",
+            "detail": "Band II · below 2100"
+          },
+          {
+            "t": 3.6,
+            "label": "925–960 MHz",
+            "detail": "Band VIII · far below 2100"
+          }
+        ],
+        "duration": 7.2
+      },
+      "on_screen_text": "Band VIII: downlink 925–960 MHz",
+      "visual": "Three band cards for three of the ten bands, highest frequency on top, with Band VIII at the bottom, marked as far below 2100 MHz.",
+      "animation": "The Band I and Band II cards light quickly, then the Band VIII card lights at the bottom as it is named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.1,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Which band is it?",
+        "nodes": [
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "Base station",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "t",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "t",
+              "p"
+            ],
+            "text": "No: not always near 2100",
+            "kind": "packet"
+          },
+          {
+            "t": 1.6,
+            "route": [
+              "t",
+              "p"
+            ],
+            "text": "Band VIII: 925–960 MHz",
+            "kind": "packet"
+          },
+          {
+            "t": 3.7,
+            "route": [
+              "t",
+              "p"
+            ],
+            "text": "Check the band first",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.3,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.1
+      },
+      "on_screen_text": "No. Check the band first.",
+      "visual": "The opening station and phone return, now with the answer on the downlink.",
+      "animation": "Packets travel down to the phone as the answer and the Band VIII example appear, then a check mark lands.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "topic_id": "T087",
+  "inputs_hash": "sha256:9a0403ae0e5ac0af838e31820f14291610b23af3b5893c5fd093b8dd87b866f9",
+  "learning_outcome": "The viewer can explain that UMTS FDD separates uplink and downlink by frequency in paired bands, while TDD separates them by time slot on one frequency in unpaired bands.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "How does a 3G phone keep uplink and downlink apart? UMTS has two answers.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Paired bands use FDD. Uplink gets one radio frequency, downlink gets another.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "proof",
+      "narration": "In one Release 99 band, they normally sit 190 megahertz apart.",
+      "claim_ids": [
+        "c05",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        },
+        {
+          "term": "190",
+          "say": "one hundred and ninety"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Unpaired bands use TDD. Both directions share one frequency and take turns.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "TDD",
+          "say": "T D D"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "In Release 99 TDD, a ten millisecond frame has fifteen slots. Each goes to uplink or downlink, so the split can be uneven.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        },
+        {
+          "term": "TDD",
+          "say": "T D D"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So FDD separates the directions by frequency. TDD separates them by time.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "TDD",
+          "say": "T D D"
+        }
+      ]
+    }
+  ]
+}

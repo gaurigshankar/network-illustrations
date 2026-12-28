@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T075",
+  "inputs_hash": "sha256:cfdb0e4f8e867d55a2b3bd51e940d1773c45e8a45243be34df82926c903a5414",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Same code family in both directions. So why do 3G uplink users still interfere with each other?",
+      "framework": "Apparent contradiction",
+      "payoff_beat": "Uplink channelisation codes work within one user, not between users.",
+      "supporting_claim_ids": [
+        "c02",
+        "c10"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "On the 3G uplink, other users show up as interference. Don't orthogonal codes prevent that?",
+      "framework": "Visible consequence",
+      "payoff_beat": "The orthogonality is between one user's own channels.",
+      "supporting_claim_ids": [
+        "c01",
+        "c10"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What do channelisation codes separate on the WCDMA uplink: users, or channels?",
+      "framework": "Interview question",
+      "payoff_beat": "They separate one user's channels; scrambling codes separate users.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "One code family, two directions, two different jobs. What changes on the 3G uplink?",
+      "framework": "Compare and contrast",
+      "payoff_beat": "Downlink codes separate channels under one scrambling code; uplink codes separate channels within a user.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "If downlink channels are orthogonal, why can users in one 3G cell still interfere?",
+      "framework": "Puzzle",
+      "payoff_beat": "Multipath partly breaks downlink orthogonality.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook sets up a real puzzle: the same code family is used both ways, yet uplink users interfere. The story contrasts the two directions, limits the downlink statement to one scrambling code, brings in uplink scrambling codes, qualifies the downlink with multipath, and answers the hook in the last beat. FDD is named in the narration, and 'normally' allows for the synchronisation channel exception and the code allocation condition, which the description explains."
+}

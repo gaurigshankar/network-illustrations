@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "topic_id": "T084",
+  "inputs_hash": "sha256:9fda069eca2bdadd5e154ea6a3e5954bfcb3570300aaf61b176ab8934449119d",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The opening frames the subsequent procedure as generally applicable to 3G. The preamble and AICH sequence specifically describes UMTS FDD. UMTS TDD uses a different random-access procedure.",
+          "fix": "In UMTS FDD, how does a phone ask for a connection on a channel where requests can collide?",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This conflates the RACH transport channel with the PRACH physical channel. The preamble is a physical-layer signal associated with PRACH. RACH is mapped onto the PRACH message part. This distinction matters in telecom interviews.",
+          "fix": "In UMTS FDD, the UE sends a short preamble on the PRACH (Physical Random Access Channel).",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The configured power increment applies to commanded preamble power. Actual transmitted power is subject to power limits, and retransmission is conditional on the attempt remaining eligible to continue. The narration's use of 'normally' appropriately qualifies the illustrated example.",
+          "fix": "If retrying, use the next available slot and raise target power one step.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The title leaves the duplex-mode scope unspecified. The depicted procedure is specific to UMTS FDD.",
+          "fix": "UMTS FDD random access: knock, then ask",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The configured increment applies to commanded preamble power. Actual transmit power is subject to limits. The on-screen text correctly uses target power.",
+          "fix": "It normally tries the next available slot, with its target power one step higher.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The separate uplink packet animation at t=4.8 implies another transmission after the RRC Connection Request. The next message in successful RRC connection establishment is the downlink RRC Connection Setup.",
+          "fix": "Display the closing phrase as static text, with the RRC Connection Request remaining the final animated transmission.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The Instagram caption omits the distinction between commanded power and actual transmit power, which can be capped. The YouTube description already acknowledges this distinction.",
+          "fix": "If it detects no answer, it normally tries the next available slot, increasing its target power by one configured step.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The 'Calculates power' status box uses much smaller text than everything else and is hard to read on a phone. It also sits at the foot of the UE lifeline, away from the pilot measurement it follows from.",
+          "fix": "Enlarge the box text to match the arrow sublabels, and place the box on the UE lifeline between the pilot arrow and the preamble arrow.",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The 'No answer heard' and 'Target raised' boxes use very small text that is hard to read on a phone. 'No answer heard' carries the key condition of this beat.",
+          "fix": "Enlarge both status boxes and their text to at least the arrow sublabel size.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The narration names the RRC Connection Request, but in the sampled frame the message going up is only an unlabelled envelope. The banner repeats the title 'Knock first, then ask', so nothing on screen names what is being sent.",
+          "fix": "While the envelope travels up, label it or set the banner to 'RRC Connection Request', and leave 'Knock first, then ask' to the title only.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

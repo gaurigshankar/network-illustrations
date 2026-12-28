@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "topic_id": "T097",
+  "inputs_hash": "sha256:7bb9f74810c93166806619554b4964ccf0e5c81c42d4852f776930d9964cabe2",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "12/12"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Accept both points. After radio link failure the phone may try a cell update, depending on the re-establishment timers T314 and T315; otherwise the bearers are released. b05: neutral title such as \"After radio link failure\", showing both outcomes, and never implying that the call always survives. If the b05 narration says recovery always follows, change it to \"may\". Add the timer condition in one sentence to the description.",
+          "fix": "Accepted in part. The note is marked AUTHOR but says it was written by the assistant, so it was judged on evidence. Applied: c07's excerpt makes the cell update conditional (no ongoing procedure, or none that specifies actions), so 'normally attempts' becomes 'may attempt' in the b05 narration, hook payoffs and caption. The description now says the attempt does not mean the call survives. Not applied: the sentence on timers T314 and T315 and the release of bearers. No claim excerpt or verified quote covers it, the finding supplies no source quote, and I had no way to open the specification in this step. It is now an expert question and can be added once a quote from TS 25.331 is verified. For the storyboard: replace the b05 title 'Not a drop yet' with a neutral one such as 'After radio link failure', and do not imply that the call survives. The outcome can be shown as open, but T314, T315 or bearer release should not be labelled until sourced.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The failure mark immediately after the rejection implies that an RRC CONNECTION REJECT necessarily ends setup. Depending on the reject message and retry counter, the UE can wait and send another request.",
+          "fix": "Show the rejection without an immediate failure mark, or label it as a rejected request that may be retried. If showing a failed procedure, specify a condition that ends it, such as a zero wait time.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The picture presents cell update and bearer release as mutually exclusive outcomes. The procedure can release bearers associated with one zero-valued re-establishment timer while continuing the cell update for other bearers. It can also end immediately under specified timer and bearer conditions.",
+          "fix": "Show that the UE may initiate a cell update and that affected bearers may be released depending on their associated timer values; avoid presenting release as the sole alternative to an update.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "In a sequence explaining why a call fails to start, this presents an RRC request rejection as a setup failure without saying that the phone may retry. A rejection alone does not establish that the RRC establishment procedure or the call attempt failed.",
+          "fix": "Or the network may reject a request, perhaps because of congestion. The phone may retry, so a rejection alone does not mean the call failed.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Accept the point on c02. The narration does not use the formula, so remove it from the supporting claim. Reword c02 to: 'In 3G KPI terms, staying connected after setup is measured separately, as retainability.' Shorten its excerpt to the exact words 'this kpi reflects service retainability across utran.' and drop its GERAN cross-check, which is the same document. Do not call the KPI a ratio of release requests to establishments anywhere. In the description and pinned comment, say only that the retainability formula takes normal release causes into account, so a release request on its own is not a dropped call. b06: change the Retainability card detail to 'Staying connected after setup' and the Accessibility detail stays as it is. Do not change the narration or any other scene.",
+          "fix": "The note says it was written by the assistant rather than the channel owner, so I judged it on evidence. It holds: the narration does not use the retainability formula, and c08 shows the formula accounts for normal release causes, so describing the KPI as release requests compared with establishments is misleading. I cannot edit c02 from here, so I added c13 with the narrower wording and the exact shortened excerpt, taken from c02's own excerpt, and no cross-check. The story now cites c13 wherever it cited c02. c02 and its GERAN cross-check are no longer used by the story and can be dropped. The description and pinned comment now say only that the formula takes normal release causes into account, so a release request on its own is not a dropped call. I also reworded the expert question that spelled out a ratio. Narration is unchanged. For the storyboard step: in b06, change the Retainability card detail to 'Staying connected after setup', update the b06 visual text to match, keep the Accessibility detail, and change no other scene.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This states the outcome categorically. An RRC connection rejection can end the establishment procedure; for example, in the cited Release 99 procedure, a wait time of zero makes the UE consider it unsuccessful. Other rejection cases can lead to a retry.",
+          "fix": "A rejection may not be final",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The 'May recover' label under the phone is tiny and hard to read on a phone screen. It is much smaller than the 'RNC' and 'Node B' labels.",
+          "fix": "Set 'May recover' at least as large as the node labels, or drop it, since the 'May attempt a cell update' pill already carries the idea.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The explanatory lines inside the score cards ('RRC + RAB setup success rates', 'Staying connected after setup') are very small compared with the card headings and the empty space around them.",
+          "fix": "Enlarge the card sublines and make the cards taller to fit.",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "A short stub line joins the two cards near their left edge. It looks like a stray fragment and suggests that one score leads into the other, although they are presented as separate.",
+          "fix": "Remove the connector between the Accessibility and Retainability cards.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The ending shows two abstract score cards and does not visibly return to the opening's Call 1 and Call 2.",
+          "fix": "Tag the Accessibility card 'Call 1: failed to start' and the Retainability card 'Call 2: dropped midway', or add the matching phone icons.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

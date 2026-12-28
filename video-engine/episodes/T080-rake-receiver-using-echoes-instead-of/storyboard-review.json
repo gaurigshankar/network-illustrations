@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "topic_id": "T080",
+  "inputs_hash": "sha256:4bc5f40823ebec1e9ba48d6af0ddb1aafc83a0c4693a8470794464ec655cc8ad",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: The caption maker now keeps captions to two lines, so they no longer cover the banner. b05: use only two steps, \"RAKE can use echoes\" and then \"Some use an equaliser\", each on screen for at least 2 seconds. Keep every other beat and the narration as they are.",
+          "fix": "This is a picture-only change for the storyboard step: b05 should carry two steps, \"RAKE can use echoes\" then \"Some use an equaliser\", each on screen for at least 2 seconds within the 5.4 s beat. Both captions are within the evidence: c02 supports the RAKE combining multipath, and c06 and c09 support equaliser-based HSDPA receiver types and requirements. The second caption should be read in that HSDPA context, which the b05 narration supplies. As the note asks, the narration and every other beat stay as they are, so the story is returned unchanged.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The picture presents the evaluation as eight distinct timings from one received signal. The cited evaluation used two antenna branches, with four candidates detected by each branch's searcher. The illustration loses that distinction and can imply eight distinct propagation paths.",
+          "fix": "Show two labeled antenna branches, each supplying four candidate timings, then select the four strongest branch-and-timing candidates for the fingers.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The label states a general rule that later paths are weaker. In this particular fading test model, the specified values are relative mean powers; individual instantaneous path amplitudes vary and need not remain in that order. The proposed bar heights represent square roots of relative mean powers, not fixed received amplitudes.",
+          "fix": "Use: \"In this test: later paths have lower mean power. Height shows relative RMS amplitude.\" Treat the heights as a summary of the model, not instantaneous fading amplitudes.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The cards present eight candidate timings as one undifferentiated list. In the cited evaluation, two antenna branches each had a searcher, and each searcher detected four candidates. The visual therefore obscures the antenna-diversity setup behind the example and can be read as a single searcher finding eight timings.",
+          "fix": "Label the first four candidates as detected on antenna branch 1 and the other four as detected on branch 2. Then show the four strongest candidate timings assigned to the fingers.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Pictures only; do not change the narration. b02: do not use waterfall, because its equal bars make the four paths look equally strong. Use echo-paths view combine with four fingers, delays 0, 0.333, 0.667, 1 and levels 1, 0.71, 0.5, 0.35 (relative RMS amplitude for 0, -3, -6, -9 dB mean power). Set align and sum later than the end of the beat, so nothing is lined up or added in this scene. Step texts, one at a time: '0, 260, 521, 781 ns late', then 'Mean power 0,-3,-6,-9 dB', then 'Test model: RMS heights'. Do not write 'later paths are weaker' or any other general rule. b03: remove every number code (#1:3, F1 and similar). Use state-timeline with four cards: 'A RAKE has fingers' / 'Each takes one path timing'; 'Antenna branch 1' / 'Searcher finds 4 timings'; 'Antenna branch 2' / 'Searcher finds 4 timings'; 'Keep the 4 strongest' / 'Of 8 candidates, for 4 fingers'. Keep b01, b04 and b05 exactly as they are.",
+          "fix": "This is a pictures-only change for the storyboard step, so the narration and the rest of the story stay as they are. b02: c01 gives relative mean powers of 0, -3, -6 and -9 dB, so equal bars wrongly suggest equal strength. Use echo-paths view combine with four fingers at delays 0, 0.333, 0.667, 1 (260, 521 and 781 ns divided by 781) and levels 1, 0.71, 0.5, 0.35 (the amplitude ratios for those powers). Set align and sum later than the end of the beat. Show the step texts one at a time: '0, 260, 521, 781 ns late', 'Mean power 0,-3,-6,-9 dB', 'Test model: RMS heights'. Do not add a general rule such as 'later paths are weaker'. b03: remove every number code and invented strength value, including the on-screen note about example strengths. Use state-timeline with four cards: 'A RAKE has fingers' / 'Each takes one path timing'; 'Antenna branch 1' / 'Searcher finds 4 timings'; 'Antenna branch 2' / 'Searcher finds 4 timings'; 'Keep the 4 strongest' / 'Of 8 candidates, for 4 fingers'. c03 supports four of eight and c08 supports two branches with one searcher each. The split of four timings per branch is not in a claim excerpt, and it stays listed in the expert questions. Keep b01, b04 and b05 exactly as they are.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: b02 and b03 only; keep b01, b04 and b05 exactly as they are. This replaces my earlier note about b02 and b03. b02: narration stays the same; use echo-paths with view 'arrivals', title 'Test model: four paths', height 'Taller bar = stronger on average', arrivals {delay 0, level 1, name '0 ns', note '0 dB'}, {delay 0.333, level 0.71, name '260 ns', note '-3 dB'}, {delay 0.667, level 0.5, name '521 ns', note '-6 dB'}, {delay 1, level 0.35, name '781 ns', note '-9 dB'}, no pick. Step texts: 'Four paths in a test model', then 'dB values: mean power'. b03: change the narration to exactly: 'In classic 3G, a RAKE receiver has fingers. In one evaluation, they were set to the strongest path timings found.' The count of eight candidates and the two antenna branches are already explained in the description, so leave them out of the voice and the picture. b03 picture: echo-paths view 'arrivals', title 'Fingers take timings', five arrivals with no names and no notes, delays 0, 0.25, 0.5, 0.75, 1 and levels 1, 0.7, 0.3, 0.8, 0.55, and pick bars [0,1,3,4] at the moment the voice says 'strongest'. Step texts: 'Illustrative path timings', then 'Strongest ones get a finger'. No antennas, searchers, codes or candidate counts in the picture.",
+          "fix": "The b03 narration now uses the requested wording exactly. Claim c03 supports it: the timings with the largest powers, out of the candidates found, were set to the fingers. Because the voice no longer gives the four-of-eight count, the description and pinned comment now state it in full, and two expert questions were updated to match. Narration for b01, b02, b04 and b05 is unchanged. The b02 and b03 picture changes (echo-paths 'arrivals' view, titles, bars, picks and step texts as specified, with no antennas, searchers, codes or candidate counts) are for the storyboard step to apply; the b01, b04 and b05 pictures stay as they are.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The accompanying chart shows five candidate bars and selects four, while the cited evaluation selected four timings from eight candidates found across two antenna branches. Although the chart is labelled illustrative, pairing it with the specific evaluation can make viewers think five candidates were tested.",
+          "fix": "Show eight candidate bars, indicating that four candidates came from each of two antenna branches, and select the four strongest. Alternatively, remove the reference to the specific evaluation from this visual and identify the five-bar chart as a hypothetical illustration.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The header is crowded by the city scene. 'Not to scale' sits right against the 'Node B' label and the top of the mast, so the two labels nearly collide and read as one cluster.",
+          "fix": "Lower the city camera framing or the tower in b05, as in b01, so that 'Node B' and the mast sit clearly below the subtitle.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The opening frame shows no echoes yet, only small dots bunched at the mast, and the bottom banner is still faded and barely readable. The 'delayed echoes' hook is not visible at a glance.",
+          "fix": "Start with the three paths already partly drawn, or the pulses already separated along them, and show the banner at full opacity from the first frame.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "topic_id": "T097",
+  "content_hash": "sha256:fa8862bba657934d2b3c1520c276a64255af6db8f34b3e5b0bd688ccd2566b85",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 5,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Accept both points. After radio link failure the phone may try a cell update, depending on the re-establishment timers T314 and T315; otherwise the bearers are released. b05: neutral title such as \"After radio link failure\", showing both outcomes, and never implying that the call always survives. If the b05 narration says recovery always follows, change it to \"may\". Add the timer condition in one sentence to the description.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted in part. The note is marked AUTHOR but says it was written by the assistant, so it was judged on evidence. Applied: c07's excerpt makes the cell update conditional (no ongoing procedure, or none that specifies actions), so 'normally attempts' becomes 'may attempt' in the b05 narration, hook payoffs and caption. The description now says the attempt does not mean the call survives. Not applied: the sentence on timers T314 and T315 and the release of bearers. No claim excerpt or verified quote covers it, the finding supplies no source quote, and I had no way to open the specification in this step. It is now an expert question and can be added once a quote from TS 25.331 is verified. For the storyboard: replace the b05 title 'Not a drop yet' with a neutral one such as 'After radio link failure', and do not imply that the call survives. The outcome can be shown as open, but T314, T315 or bearer release should not be labelled until sourced."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "The request climbs from phone through Node B to the RNC, and a rejection comes back down to the phone.",
+          "problem": "The failure mark immediately after the rejection implies that an RRC CONNECTION REJECT necessarily ends setup. Depending on the reject message and retry counter, the UE can wait and send another request.",
+          "correction": "Show the rejection without an immediate failure mark, or label it as a rejected request that may be retried. If showing a failed procedure, specify a condition that ends it, such as a zero wait time.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "3GPP TS 25.331 Release 99, clause 8.1.3.9, pages 71–72",
+          "source_quote": "submit a new RRC CONNECTION REQUEST message to the lower layers for transmission",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 25.331 clause 8.1.3.9 shows the phone can submit a new RRC CONNECTION REQUEST after a rejection, so a failure mark straight after the reject overstates it. This is a picture problem: the storyboard should remove the failure mark in b03, or label it as a rejected request that may be retried. The narration only says the network rejects the request, which c05 supports, and the description already says that what follows a rejection is not covered. Story unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b05",
+          "severity": "major",
+          "quote": "T314/T315 allow: cell update; Else release",
+          "problem": "The picture presents cell update and bearer release as mutually exclusive outcomes. The procedure can release bearers associated with one zero-valued re-establishment timer while continuing the cell update for other bearers. It can also end immediately under specified timer and bearer conditions.",
+          "correction": "Show that the UE may initiate a cell update and that affected bearers may be released depending on their associated timer values; avoid presenting release as the sole alternative to an update.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "3GPP TS 25.331 Release 99, clause 8.3.1.2, pages 142–143",
+          "source_quote": "if the stored value of the timer T314 is equal to zero",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 25.331 clause 8.3.1.2 shows that T314 is checked on its own for a zero value, which supports the point that release depends on each bearer's timer and is not simply the alternative to a cell update. This is a picture problem: the storyboard should drop the 'Else release' either/or split in b05 and show that the phone may attempt a cell update, with the outcome left open. The narration says only that the phone may attempt a cell update, which c07 supports. Story unchanged."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "Or the network rejects the request, perhaps because of congestion.",
+          "problem": "In a sequence explaining why a call fails to start, this presents an RRC request rejection as a setup failure without saying that the phone may retry. A rejection alone does not establish that the RRC establishment procedure or the call attempt failed.",
+          "correction": "Or the network may reject a request, perhaps because of congestion. The phone may retry, so a rejection alone does not mean the call failed.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "3GPP TS 25.331 Release 1999, clause 8.1.3.9, PDF pages 72–73",
+          "source_quote": "wait at least the time stated in the IE \"wait time\"",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified clause 8.1.3.9 quote shows that the phone can be made to wait after a rejection, so a rejection alone does not prove the setup failed. c11 confirms that the connection request can be retransmitted. Beat 3 now says the phone may wait and retry, worded more briefly than the proposed correction to stay within 85 words. The description, pinned comment, rationale and third hook payoff now match. The existing b03 picture, which has no failure mark, still fits."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Accept the point on c02. The narration does not use the formula, so remove it from the supporting claim. Reword c02 to: 'In 3G KPI terms, staying connected after setup is measured separately, as retainability.' Shorten its excerpt to the exact words 'this kpi reflects service retainability across utran.' and drop its GERAN cross-check, which is the same document. Do not call the KPI a ratio of release requests to establishments anywhere. In the description and pinned comment, say only that the retainability formula takes normal release causes into account, so a release request on its own is not a dropped call. b06: change the Retainability card detail to 'Staying connected after setup' and the Accessibility detail stays as it is. Do not change the narration or any other scene.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note says it was written by the assistant rather than the channel owner, so I judged it on evidence. It holds: the narration does not use the retainability formula, and c08 shows the formula accounts for normal release causes, so describing the KPI as release requests compared with establishments is misleading. I cannot edit c02 from here, so I added c13 with the narrower wording and the exact shortened excerpt, taken from c02's own excerpt, and no cross-check. The story now cites c13 wherever it cited c02. c02 and its GERAN cross-check are no longer used by the story and can be dropped. The description and pinned comment now say only that the formula takes normal release causes into account, so a release request on its own is not a dropped call. I also reworded the expert question that spelled out a ratio. Narration is unchanged. For the storyboard step: in b06, change the Retainability card detail to 'Staying connected after setup', update the b06 visual text to match, keep the Accessibility detail, and change no other scene."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "Rejected is not final",
+          "problem": "This states the outcome categorically. An RRC connection rejection can end the establishment procedure; for example, in the cited Release 99 procedure, a wait time of zero makes the UE consider it unsuccessful. Other rejection cases can lead to a retry.",
+          "correction": "A rejection may not be final",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf#page=73",
+          "locator": "3GPP TS 25.331 v3.21.0, clause 8.1.3.9, printed page 72",
+          "source_quote": "if the IE \"wait time\" = '0':",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 25.331 clause 8.1.3.9 shows a separate branch for a wait time of 0, and c12 only supports that a rejection alone does not show the attempt has ended. The picture title 'Rejected is not final' in b03 is therefore too categorical. The storyboard step should change it to 'A rejection may not be final' or a shorter equivalent such as 'Rejected: maybe not final'. The story is unchanged because the narration already says the phone 'may wait and retry', and the description says the exact retry conditions are not covered."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c04",
+    "c05",
+    "c07",
+    "c10",
+    "c11",
+    "c08",
+    "c09",
+    "c12",
+    "c13"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "The setup failure shown happens at the RRC connection step, which has its own success rate. Is it fair to group RRC and RAB setup success under 'accessibility' in the closing line?",
+    "Please confirm the retry conditions after an RRC connection rejection in TS 25.331 Release 99 clause 8.1.3.9: when does the phone wait and resend the request, and when does it go to idle instead?",
+    "Please confirm how the clause 8.1 retainability formula in TS 32.410 treats normal release causes. Is it right to say that a release request on its own is not a dropped call?",
+    "After radio link failure in Release 99, does the cell update attempt depend on re-establishment timers T314 and T315, with the bearers released otherwise? Please give the TS 25.331 clause and wording so that the condition can be added to the description.",
+    "Is it clear enough that the timer starts on consecutive out of sync indications in CELL_DCH, when the narration says 'repeated' and leaves the state to the description?"
+  ]
+}

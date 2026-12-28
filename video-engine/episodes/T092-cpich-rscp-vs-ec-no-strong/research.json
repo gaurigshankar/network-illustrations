@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "topic_id": "T092",
+  "inputs_hash": "sha256:50ffda2f3a58edb53ba78bcff7e5628a05c26c2949532be38084314fc1ec2ee5",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "CPICH RSCP is the received power on one code, measured on the Primary CPICH (the pilot). It measures the pilot's own strength at the phone's antenna connector.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD), ETSI TS 125 215",
+        "publication": "2005-03",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.1, PDF page 8",
+        "excerpt": "received signal code power, the received power on one code measured on the primary cpich. the reference point for the rscp shall be the antenna connector of the ue.",
+        "version": "3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA for UMTS (Holma, Toskala)",
+          "publication": "",
+          "type": "book",
+          "url": "https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+          "locator": "PDF page 170",
+          "excerpt": "received signal code power (rscp), which is the received power on one code after despreading, deﬁned on the pilot symbols.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Some GSM, UMTS and LTE Measurement Units (WirelessMoves)",
+          "publication": "2010-02",
+          "type": "blog",
+          "url": "https://blog.wirelessmoves.com/2010/02/some-gsm-umts-and-lte-measurement-units.html",
+          "locator": "web page, RSCP entry",
+          "excerpt": "the power level the pilot channel of a cell is received with and usually expressed in dbm",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "UTRA carrier RSSI is the whole wideband power received in the carrier's filter bandwidth, including thermal noise and noise generated in the receiver.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD), ETSI TS 125 215",
+        "publication": "2005-03",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.3 (UTRA carrier RSSI), PDF page 8",
+        "excerpt": "the received wide band power, including thermal noise and noise generated in the receiver, within the bandwidth defined by the receiver pulse shaping filter.",
+        "version": "3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "Some GSM, UMTS and LTE Measurement Units (WirelessMoves)",
+          "publication": "2010-02",
+          "type": "blog",
+          "url": "https://blog.wirelessmoves.com/2010/02/some-gsm-umts-and-lte-measurement-units.html",
+          "locator": "web page, RSSI entry",
+          "excerpt": "the signal power over the complete 5 mhz carrier which includes all components received, including the signals from the current and neighboring cells on the same frequency.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "WCDMA for UMTS (Holma, Toskala)",
+          "publication": "",
+          "type": "book",
+          "url": "https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+          "locator": "PDF page 170",
+          "excerpt": "received signal strength indicator (rssi), which is the wideband received power within the channel bandwidth.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "CPICH Ec/No is a ratio: CPICH RSCP divided by UTRA carrier RSSI. It compares the pilot with everything received, so it is not a measure of pilot strength alone.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD), ETSI TS 125 215",
+        "publication": "2005-03",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.5, PDF page 9",
+        "excerpt": "the received energy per chip divided by the power density in the band. the cpich ec/no is identical to cpich rscp/utra carrier rssi.",
+        "version": "3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario (UPC)",
+          "publication": "",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the quality of the cpich signal is evaluated in terms of ec/io, i.e., the ratio of the received energy per chip for the cpich to the total received power spectral density at the ue antenna connector",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "US patent 7970399 (inter-RAT handover), text on Google Patents",
+          "publication": "",
+          "type": "other",
+          "url": "https://patents.google.com/patent/US7970399",
+          "locator": "description, discussion of Fig. 2",
+          "excerpt": "both the ec/no and the rscp value at a certain geographical location can be very good at a low traffic load in the network, while the same spot may show a quite bad ec/no value at a higher traffic load",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "For an FDD cell to pass the cell selection criterion S, both the level test (Srxlev > 0) and the quality test (Squal > 0) must pass.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode, ETSI TS 125 304",
+        "publication": "2004-03",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.3.1.2, PDF page 18",
+        "excerpt": "the cell selection criterion s is fulfilled when: for fdd cells: srxlev > 0 and squal > 0",
+        "version": "3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In that cell selection test, the quality value is CPICH Ec/N0 and the level value is CPICH RSCP, so the phone judges the two separately.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode, ETSI TS 125 304",
+        "publication": "2004-03",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.3.1.2, PDF page 18",
+        "excerpt": "the quality of the received signal expressed in cpich ec/n0 (db) for fdd cells. cpich ec/n0 shall be averaged as specified in [10]. applicable only for fdd cells. measured cell rx level value. this is received signal, cpich rscp for fdd cells (dbm)",
+        "version": "3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Each cell has exactly one Primary CPICH, and it is broadcast over the entire cell.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), ETSI TS 125 211",
+        "publication": "2002-09",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.3.3.1.1, PDF page 26",
+        "excerpt": "there is one and only one p-cpich per cell; - the p-cpich is broadcast over the entire cell.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In later releases of the specification, CPICH Ec/No is identical to CPICH RSCP divided by UTRA carrier RSSI if the UE is not using receiver diversity.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/19.00.00_60/ts_125215v190000p.pdf",
+        "locator": "clause 5.1.5, PDF page 11",
+        "excerpt": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+        "version": "19.0.0",
+        "release": "Rel-19",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:9d20b93730e1fc6656e174f097360b4f545b3c2861d5055c0a8aa89cd33c6550"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+          "publication": "ETSI TS 125 215",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/18.00.00_60/ts_125215v180000p.pdf",
+          "locator": "clause 5.1.5, PDF page 11",
+          "excerpt": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+          "version": "18.0.0",
+          "release": "Rel-18",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"Strong signal means good signal.\" RSCP is the pilot's own power. Ec/No divides that by everything received, so the two can disagree (TS 25.215).",
+    "\"RSSI is the serving cell's signal.\" It is all wideband power in the carrier, including noise and, per the cross-checks, other cells.",
+    "\"Phone bars show quality.\" No 3GPP definition of bars was found. How bars are calculated depends on the software and carrier settings.",
+    "\"Poor Ec/No always means pilot pollution.\" Higher traffic load can also lower Ec/No (patent cross-check). Pilot pollution is one cause among several.",
+    "Ec/No is not the same as the SIR or Eb/No of the user's own traffic channel. Don't label it 'call quality' or 'speed'; 'pilot quality' is safer."
+  ],
+  "surprising_facts": [
+    "Android's open-source code (current main branch, not tied to a 3GPP release) calculates WCDMA signal level from RSSI by default, so total power, interference included, can feed the bars. Source text: 'default to rssi for backwards compatibility with older devices' (https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/telephony/java/android/telephony/CellSignalStrengthWcdma.java). Carrier settings can switch it to RSCP, and phone makers may differ. Say 'some phones', never 'all phones'. This is a vendor source, not Tier 1.",
+    "In Rel-99 TS 25.304 (PDF page 14), an FDD PLMN is reported as 'high quality' when Primary CPICH RSCP is at least -95 dBm. That label rests on strength, not Ec/No.",
+    "Arithmetic from the c03 definition: if RSCP stays the same while total RSSI rises by 6 dB, Ec/No drops by 6 dB. This is derived from the formula, not quoted."
+  ],
+  "visual_opportunities": [
+    "Two gauges side by side: the RSCP needle stays high and still while the Ec/No needle falls as more transmissions appear.",
+    "A stacked bar of RSSI: the pilot slice stays the same height while other-user, neighbour-cell and noise slices grow. Ec/No is the pilot slice's share of the whole bar. Label the other-cell and traffic slices as illustrative.",
+    "Full signal bars icon beside a poor Ec/No readout, captioned 'on some phones'.",
+    "A two-gate check for cell selection: a level gate (RSCP) and a quality gate (Ec/No), both of which must open.",
+    "Room analogy: your friend's voice stays equally loud (RSCP) while the room noise rises (RSSI), so it gets harder to pick out (Ec/No)."
+  ]
+}

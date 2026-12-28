@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "topic_id": "T093",
+  "inputs_hash": "sha256:7089d80b7feb151b458509ee665a6e72addb565aed1ac794e528b8d9603961f4",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "Event 1A is specific to WCDMA FDD in CELL_DCH. Reporting must be configured, and the triggering conditions must remain satisfied for the configured time-to-trigger. Simply entering the reporting range is insufficient.",
+          "fix": "In WCDMA, when a primary pilot meets the configured event 1A conditions, the phone sends a measurement report.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The sequence diagram depicts CPICH arrival as a discrete network message. The primary CPICH is a broadcast physical channel, and event 1A arises from measurements performed by the UE.",
+          "fix": "Show the phone measuring the broadcast primary CPICH and detecting event 1A locally, followed by the measurement report and possible active set update.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The unconditional equality also shown as \"Ec/No = pilot ÷ total\" follows Release 99. Later specifications qualify this equality for UEs operating without receiver diversity. The denominator must also refer to the relevant carrier bandwidth.",
+          "fix": "Without receiver diversity, it's primary pilot power divided by total received carrier power, including noise. Label the diagram as a single-receiver example.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The diagnostic checklist omits the same-carrier condition. Strong pilots on separate carriers can coexist without producing the co-channel pilot interference illustrated in this video.",
+          "fix": "Multiple strong pilots on the same carrier + high interference. Establish the same-carrier condition in b02 as well.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The recap and Instagram description repeat the unconditional Release 99 formula. Later WCDMA specifications qualify it when receiver diversity is used.",
+          "fix": "Without receiver diversity, CPICH Ec/No equals CPICH RSCP divided by UTRA carrier RSSI, including noise. Low Ec/No alone cannot establish pilot pollution. Apply this qualification to the Instagram description and cite the updated specification.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The cited clause supports event 1A and the capacity-shortage example. The event 1C replacement example in the published description appears in the following clause. Claim c05 also has this incorrect locator.",
+          "fix": "3GPP TS 25.331, Rel-99, Clauses 14.1.4.1 and 14.1.4.2.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The packet animation implies that the non-active cell directly informs the phone of a capacity shortage or rejection. Active-set management is controlled by UTRAN. The excluded cell continues broadcasting its pilot.",
+          "fix": "Show the third cell's pilot reaching the phone over the dashed link. Display 'Network capacity shortage' as a stationary annotation and leave the existing active set unchanged. Remove both capacity-related packet animations.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Wherever radio-band share shows the pilot against received power, use power-stack with one bar, parts Pilot, Other and Noise, instead. When the noise or interference grows, Pilot keeps the same number in every stage and the total grows; at present the pilot block shrinks, which wrongly suggests a weaker pilot. Keep every other beat and the narration as they are.",
+          "fix": "Picture-only change for beat b05; story and narration stay unchanged. Claims c06, c07 and c09 define Ec/No (no receiver diversity) as pilot power divided by total received carrier power including noise, so more noise or interference raises the total and lowers the ratio without weakening the pilot. The shrinking pilot block in radio-band share wrongly suggests a weaker pilot. Storyboard step: in b05 replace radio-band share with power-stack, one bar with parts Pilot, Other and Noise; keep Pilot at the same number in every stage and let the total grow when noise or interference grows. Update b05's visual and animation text to match. Keep every other beat as it is.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The device and tower labels ('Your phone', 'Strong cell', and later 'Serving cell') are very small for a phone screen, noticeably smaller than the 'Cell A/B/C' labels in b02.",
+          "fix": "Raise these labels to the same size as the b02 labels.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "At 17.59s a yellow tag with only a '?' sits on the phone to serving cell link. The report was drawn as an envelope earlier in the beat, so a cold viewer can read this as an unknown or failed message while the words say the active set may change.",
+          "fix": "Use the same envelope icon for the report going through the serving cell to the RNC, or label the tag 'Report'.",
+          "status": "open"
+        },
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The two other cells are marked with ticks and 'In set', but the strong cell has no mark showing that it is left out. The key point, 'a strong cell may stay out', has to be inferred from the missing tick.",
+          "fix": "Label the bottom tower 'Strong cell: not in set' and add a distinct non-tick icon as the words 'stay out' are spoken.",
+          "status": "open"
+        },
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The narration opens on 'Low Ec/No', but the sampled frames never show the term Ec/No. The viewer is not told that the pilot ÷ total ratio in the picture is Ec/No.",
+          "fix": "Change the formula box to 'Ec/No = pilot ÷ total' and keep the 'no diversity' condition in the title or a small note.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

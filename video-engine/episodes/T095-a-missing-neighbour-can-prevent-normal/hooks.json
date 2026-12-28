@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T095",
+  "inputs_hash": "sha256:abd0dc158c8597a7a2216b396c1a6d553bf91a450a9f160bbeff3f5381f218b4",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A cell is missing from the phone's measurement list. Can the phone still report it?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers that unlisted does not automatically mean invisible to the phone.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Is a cell that is missing from the phone's measurement list invisible to the phone?",
+      "framework": "Myth check",
+      "payoff_beat": "Not automatically: LTE phones can also report detected cells that are not listed.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "The phone reports a cell the base station never listed. What happens next?",
+      "framework": "Situation and next step",
+      "payoff_beat": "The base station can follow up to identify the cell.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "An LTE phone first reports an unlisted cell. Which identity is missing from that report?",
+      "framework": "Interview question",
+      "payoff_beat": "The first report has the physical cell identity but not the global one.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Can 3G and LTE phones both report a cell that is not listed?",
+      "framework": "Comparison",
+      "payoff_beat": "Both can, but UMTS Release 99 limits detected-set reporting to same-frequency measurements in CELL_DCH.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04",
+        "c10"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The script follows one idea: an unlisted cell can still be reported, but the first report may not fully identify it. 'List' means the cells listed for the phone's measurements, which is what the claims cover. The claims do not directly state that a missing neighbour prevents handover, so the narration does not say so. The 3G limit is stated for detected-set reporting in UMTS Release 99 only, because that is what the source covers. Blacklists and blind handover are named only as topics not covered."
+}

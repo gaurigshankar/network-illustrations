@@ -75,11 +75,15 @@ export async function make(topic, { slug, log = console.log, remake = false, pic
   if (topic.author_insight === 'required') throw new NeedsAuthor('this topic needs your own field insight, which cannot be generated');
   fs.mkdirSync(work, { recursive: true }); const say = (m) => log(`[${id}] ${m}`), st = { id, episode: path.basename(dir), state: 'working', judge_rounds: 0 }, save = (x) => writeJson(path.join(work, 'status.json'), Object.assign(st, x, { updated: new Date().toISOString() }));
   const lock = path.join(work, 'lock'); if (fs.existsSync(lock)) { let alive = true; try { process.kill(Number(fs.readFileSync(lock, 'utf8')), 0); } catch { alive = false; } if (alive) throw new Error(`${id} is already being made by process ${fs.readFileSync(lock, 'utf8')}`); } fs.writeFileSync(lock, String(process.pid));
+  let keep = () => {};
   try {
+    // start.json: the last story and pictures of a stopped or finished topic. A new note continues from there, so older versions are not drawn and fact-checked again.
+    const stp = path.join(work, 'start.json'); if (remake) fs.rmSync(stp, { force: true });
     // redraw.json: checked words to keep, and pictures to start from. It stays, so a resumed run asks the same questions.
     const rp = path.join(work, 'redraw.json'), fp = path.join(work, 'final.json'); if (pictures && !(fs.existsSync(rp) && readJson(rp).open)) { if (!fs.existsSync(fp)) throw new NeedsAuthor('there is no finished studio version to redraw; run make without --pictures'); writeJson(rp, { ...readJson(fp), at: new Date().toISOString(), open: true }); }
-    const seed = fs.existsSync(rp) ? readJson(rp) : null, notesNow = () => readNotes(id).filter((n) => !seed || n.at > seed.at);
-    save({ step: 'research' }); say(seed ? 'keeping the checked facts and words; redrawing the pictures' : 'research (Sonnet)');
+    const redraw = fs.existsSync(rp) ? readJson(rp) : null, begin = fs.existsSync(stp) ? readJson(stp) : null, start = begin && (!redraw || begin.at > redraw.at) ? begin : null, seed = start ?? redraw, notesNow = () => readNotes(id).filter((n) => !seed || n.at > seed.at);
+    if (start?.stopped && !notesNow().length) throw new NeedsAuthor(start.stopped);
+    save({ step: 'research' }); say(start ? 'continuing from the last version' : seed ? 'keeping the checked facts and words; redrawing the pictures' : 'research (Sonnet)');
     // the first research request is kept, so a growing source list does not silently restart a finished topic
     const ap = path.join(work, 'ask.json'); if (!fs.existsSync(ap)) writeJson(ap, { system: P.research, text: `TOPIC: ${topic.title}\nIDEA: ${topic.idea ?? topic.hook_seed ?? ''}\nKNOWN ACCURACY RISK: ${topic.accuracy_risk ?? 'unknown'}\n\nWHERE TO START (trusted master list):\n${sourceHints(topic, policy.master)}` });
     const ask = readJson(ap).text; P.research = readJson(ap).system; let research, story, sb, why = [];
@@ -96,17 +100,40 @@ export async function make(topic, { slug, log = console.log, remake = false, pic
     save({ step: 'story' }); if (!seed) say('story (Opus)'); story = await fixLoop(seed?.story ?? null, (x) => claude(work, 'story', { system: P.story, schema: SHAPE.STORY, prompt: storyAsk() + x }), testStory, 'story');
     // other episodes change over time; keep the examples this topic started with, so a resumed run asks the same questions. A scene whose documented parameters change refreshes them; a pure drawing fix only re-renders.
     const cp = path.join(work, 'context.json'), code = sha256(fs.readdirSync(path.join(root, 'scenes')).map((s) => fs.readFileSync(path.join(root, 'scenes', s, 'scene.js'), 'utf8').split('\n').filter((l) => l.startsWith('//')).join('\n')).join('\n')); if (!fs.existsSync(cp) || readJson(cp).code !== code) writeJson(cp, { code, guide: sceneGuide(id), orders: recentOrders(id).join('\n') });
-    const { guide, orders } = readJson(cp), history = [...(seed?.history ?? [])]; sb = seed?.sb ?? null; let judged = 0, visual = 0, sbFeedback = '', fc, frames, built, A;
-    for (let turn = 0; turn < 12; turn++) {
+    const { guide, orders } = readJson(cp), history = [...(seed?.history ?? [])]; sb = seed?.sb ?? null; let judged = 0, applied = start ? start.at : '', visual = 0, sbFeedback = '', fc, frames, built, A;
+    keep = (stopped) => { if (sb) writeJson(stp, { at: stopped ? new Date().toISOString() : applied || new Date().toISOString(), research, story, sb, history, ...(stopped ? { stopped } : {}) }); };
+    const draw = async () => {
       const scr = assemble(topic, slug, research, story).script; save({ step: 'storyboard', judge_rounds: judged }); say('storyboard (Sonnet)');
       const sbAsk = `SCRIPT:\n${J(scr.beats)}\n\nCLAIMS:\n${claimsText()}\n\nSCENES:\n${guide}\n\nRECENT SCENE ORDERS TO AVOID:\n${orders}${sb ? `\n\nCURRENT STORYBOARD (change only what the script or the feedback requires):\n${J(sb)}` : ''}${sbFeedback ? `\n\nFEEDBACK TO ACT ON:\n${sbFeedback}` : ''}`;
       sb = await fixLoop(null, (x) => claude(work, 'storyboard', { system: P.storyboard, schema: SHAPE.STORYBOARD, prompt: sbAsk + x }), async (b) => { const x = assemble(topic, slug, research, story, b), bad = problems({ research, ...x }, dir); return bad.length ? bad : sceneProblems(storyboardPictures(x.storyboard)); }, 'storyboard');
+    };
+    /** Writes the episode, builds it and looks at the frames. Returns what is wrong with the pictures, or ''. */
+    const look = async () => {
+      const H = { schema_version: 1, topic_id: id }; fs.mkdirSync(path.join(dir, 'runs'), { recursive: true }); for (const n of ['words', 'qa', 'storyboard-review', 'factcheck']) fs.rmSync(path.join(dir, `${n}.json`), { force: true });
+      for (const n of ['research', 'hooks', 'script', 'storyboard']) writeJson(path.join(dir, `${n}.json`), A[n]);
+      writeJson(path.join(dir, 'gates.json'), { ...H, slug: path.basename(dir).slice(id.length + 1), gates: Object.fromEntries(['script', 'storyboard', 'draft_render', 'final_video'].map((g) => [g, { status: 'pending' }])) });
+      save({ step: 'render' }); built = await build(dir, work, say); let feedback = built.error;
+      if (!feedback) { const c = spawnSync('node', ['tools/check-episode.mjs', dir], { cwd: root, encoding: 'utf8', env: childEnv() }); feedback = c.stdout.split('\n').filter((l) => l.startsWith('FAIL')).join('\n'); }
+      if (!feedback) {
+        save({ step: 'frame review' }); say('looking at the frames (Sonnet)'); const cs = contactSheets(dir, work, built.runId, A.storyboard, built.words);
+        frames = await claude(work, 'frames', { system: P.frames, tools: 'images', images: cs.sheets, schema: SHAPE.FRAMES, prompt: `IMAGES: ${cs.sheets.map((s) => path.basename(s)).join(', ')} (six tiles per sheet, three per row)\nTILES IN ORDER:\n${cs.list.map((l, i) => `${i + 1}. ${l}`).join('\n')}\n\nNARRATION:\n${A.script.beats.map((b) => `${b.id}: ${b.narration}`).join('\n')}` });
+        const bad = frames.findings.filter(serious); if (bad.length) feedback = bad.map((f) => `${f.beat_id} (${f.lens}, ${f.severity}): ${f.issue} Fix: ${f.fix}`).join('\n');
+      }
+      return feedback ?? '';
+    };
+    for (let turn = 0; turn < 12; turn++) {
+      const asIs = turn === 0 && start && !(await sceneProblems(storyboardPictures(assemble(topic, slug, research, story, sb).storyboard))).length; if (!asIs) await draw();
       A = { research, ...assemble(topic, slug, research, story, sb) };
-      save({ step: 'fact-check' }); say('independent fact-check (Codex, live web)');
+      const noteFirst = turn === 0 && start && notesNow().length > 0;   // act on the new notes before asking for a fact-check
+      if (!noteFirst && process.env.STUDIO_HOLD_CODEX) {
+        let bad = await look(); for (let k = 0; bad && k < cfg.max_visual_rounds; k++) { say(`picture needs work: ${bad.slice(0, 200)}`); sbFeedback = bad; await draw(); A = { research, ...assemble(topic, slug, research, story, sb) }; bad = await look(); }
+        applied = new Date().toISOString(); keep(); throw new OutOfAllowance(`Prepared; the fact-check is on hold.${bad ? ' Pictures still to fix: ' + bad.slice(0, 700) : ' Pictures are clean.'}`);
+      }
+      save({ step: 'fact-check' }); if (!noteFirst) say('independent fact-check (Codex, live web)');
       const rebuttals = history.flatMap((h) => h.decisions.filter((d) => d.action === 'rejected').map((d) => `- "${d.quote}": ${d.reason}`));
-      fc = await codex(work, 'factcheck', { schema: SHAPE.FACTCHECK, prompt: `${P.factcheck}\n\nTOPIC: ${topic.title}\n\nCLAIMS AND EXCERPTS:\n${claimsText()}\n\nNARRATION:\n${A.script.beats.map((b) => `${b.id} [${b.claim_ids}]: ${b.narration}`).join('\n')}\n\nPICTURES AND ON-SCREEN TEXT:\ncover: ${J(A.storyboard.cover)}\n${A.storyboard.beats.map((b) => `${b.beat_id} ${b.scene_module}: text "${b.on_screen_text}"; ${b.visual}; ${JSON.stringify(b.params)}`).join('\n')}\n\nPUBLISHED TEXT:\n${J([A.publish.titles, A.publish.descriptions, A.publish.pinned_comment])}${rebuttals.length ? `\n\nPOINTS ANSWERED EARLIER. Raise one again only if the answer is wrong, and say why:\n${rebuttals.join('\n')}` : ''}` });
+      fc = noteFirst ? { findings: [] } : await codex(work, 'factcheck', { schema: SHAPE.FACTCHECK, prompt: `${P.factcheck}\n\nTOPIC: ${topic.title}\n\nCLAIMS AND EXCERPTS:\n${claimsText()}\n\nNARRATION:\n${A.script.beats.map((b) => `${b.id} [${b.claim_ids}]: ${b.narration}`).join('\n')}\n\nPICTURES AND ON-SCREEN TEXT:\ncover: ${J(A.storyboard.cover)}\n${A.storyboard.beats.map((b) => `${b.beat_id} ${b.scene_module}: text "${b.on_screen_text}"; ${b.visual}; ${JSON.stringify(b.params)}`).join('\n')}\n\nPUBLISHED TEXT:\n${J([A.publish.titles, A.publish.descriptions, A.publish.pinned_comment])}${rebuttals.length ? `\n\nPOINTS ANSWERED EARLIER. Raise one again only if the answer is wrong, and say why:\n${rebuttals.join('\n')}` : ''}` });
       for (const f of fc.findings) { const s = f.source_url && f.source_quote ? await loadSource({ url: f.source_url }).catch((e) => ({ error: e.message })) : null; f.quote_verified = !!s && !s.error && normalise(s.text).includes(normalise(f.source_quote)); }
-      const notes = notesNow().filter((n) => n.after_round === judged).map((n) => ({ where: 'AUTHOR', severity: 'major', quote: '', problem: n.text, correction: '', source_url: '', locator: '', source_quote: '', quote_verified: true }));
+      const notes = notesNow().filter((n) => (start ? noteFirst : n.after_round === judged)).map((n) => ({ where: 'AUTHOR', severity: 'major', quote: '', problem: n.text, correction: '', source_url: '', locator: '', source_quote: '', quote_verified: true }));
       const fromFrames = (frames?.findings ?? []).filter((f) => serious(f) && f.fix_in === 'script').map((f) => ({ where: f.beat_id, severity: f.severity, quote: '', problem: `${f.lens}: ${f.issue}`, correction: f.fix, source_url: '', locator: '', source_quote: '', quote_verified: false })); frames = null;
       const open = [...notes, ...fromFrames, ...fc.findings.filter(serious)];
       if (open.length) {
@@ -119,17 +146,7 @@ export async function make(topic, { slug, log = console.log, remake = false, pic
         const dec = all.map((f) => { const d = j.decisions.find((q) => q.finding === f.finding); return { ...f, action: d?.action ?? 'accepted', reason: d?.reason ?? 'no decision returned' }; }); history.push({ round: ++judged, decisions: dec }); save({ judge_rounds: judged });
         sbFeedback = dec.filter((d) => d.action === 'accepted').map((d) => `${d.where}: ${d.problem} Suggested: ${d.correction}`).join('\n'); continue;
       }
-      // text is clean: write it, build it, look at it
-      const H = { schema_version: 1, topic_id: id }; fs.mkdirSync(path.join(dir, 'runs'), { recursive: true }); for (const n of ['words', 'qa', 'storyboard-review', 'factcheck']) fs.rmSync(path.join(dir, `${n}.json`), { force: true });
-      for (const n of ['research', 'hooks', 'script', 'storyboard']) writeJson(path.join(dir, `${n}.json`), A[n]);
-      writeJson(path.join(dir, 'gates.json'), { ...H, slug: path.basename(dir).slice(id.length + 1), gates: Object.fromEntries(['script', 'storyboard', 'draft_render', 'final_video'].map((g) => [g, { status: 'pending' }])) });
-      save({ step: 'render' }); built = await build(dir, work, say); let feedback = built.error;
-      if (!feedback) { const c = spawnSync('node', ['tools/check-episode.mjs', dir], { cwd: root, encoding: 'utf8', env: childEnv() }); feedback = c.stdout.split('\n').filter((l) => l.startsWith('FAIL')).join('\n'); }
-      if (!feedback) {
-        save({ step: 'frame review' }); say('looking at the frames (Sonnet)'); const cs = contactSheets(dir, work, built.runId, A.storyboard, built.words);
-        frames = await claude(work, 'frames', { system: P.frames, tools: 'images', images: cs.sheets, schema: SHAPE.FRAMES, prompt: `IMAGES: ${cs.sheets.map((s) => path.basename(s)).join(', ')} (six tiles per sheet, three per row)\nTILES IN ORDER:\n${cs.list.map((l, i) => `${i + 1}. ${l}`).join('\n')}\n\nNARRATION:\n${A.script.beats.map((b) => `${b.id}: ${b.narration}`).join('\n')}` });
-        const bad = frames.findings.filter(serious); if (!bad.length) break; feedback = bad.map((f) => `${f.beat_id} (${f.lens}, ${f.severity}): ${f.issue} Fix: ${f.fix}`).join('\n');
-      }
+      let feedback = await look(); if (!feedback) break;
       say(`picture needs work: ${feedback.slice(0, 200)}`); if (visual++ >= cfg.max_visual_rounds) { save({ state: 'needs you', step: 'visuals', open: [{ where: 'pictures', problem: feedback }] }); throw new NeedsAuthor(`the pictures still have problems after ${cfg.max_visual_rounds} tries: ${feedback.slice(0, 600)}`); } sbFeedback = feedback;
     }
     if (!frames || frames.findings.some(serious)) throw new NeedsAuthor('stopped after too many rounds');
@@ -140,11 +157,11 @@ export async function make(topic, { slug, log = console.log, remake = false, pic
       lens('accuracy', [...history.flatMap((h) => h.decisions.filter((d) => d.action === 'accepted').map((d) => ({ id: `f${++n}`, severity: d.severity, beat_id: beatOf(d.where), issue: d.problem, fix: d.correction || d.reason, status: 'fixed' }))), ...fc.findings.map((f) => ({ id: `f${++n}`, severity: f.severity, beat_id: beatOf(f.where), issue: f.problem, fix: f.correction, status: 'open' }))]),
       ...['visual_clarity', 'pedagogy_cold_viewer', 'hook_retention_payoff', 'originality_accessibility'].map((l) => lens(l, frames.findings.filter((f) => f.lens === l).map((f) => ({ id: `f${++n}`, severity: f.severity, beat_id: beatOf(f.beat_id), issue: f.issue, fix: f.fix, status: 'open' }))))] });
     const publish = { ...A.publish, cover_file: path.relative(root, path.join(episodeRenderDir(dir, built.runId), 'cover.png')) }; W('publish', publish);
-    writeJson(path.join(dir, 'factcheck.json'), { schema_version: 1, topic_id: id, content_hash: contentHash({ ...A, publish }), checker: 'codex, live web search', checked_on: today(), correction_rounds: judged, open: [], minor: fc.findings, history, no_independent_cross_check: research.claims.filter((c) => !independentCheck(c, policy)).map((c) => c.id), risk: story.risk, expert_questions: story.expert_questions });
+    writeJson(path.join(dir, 'factcheck.json'), { schema_version: 1, topic_id: id, content_hash: contentHash({ ...A, publish }), checker: 'codex, live web search', checked_on: today(), correction_rounds: history.length, open: [], minor: fc.findings, history, no_independent_cross_check: research.claims.filter((c) => !independentCheck(c, policy)).map((c) => c.id), risk: story.risk, expert_questions: story.expert_questions });
     W('qa', { ...H, checks: [{ name: 'independent fact-check', result: 'pass', detail: `${judged} correction round(s)` }, { name: 'frame review', result: 'pass', detail: `${frames.findings.length} minor note(s)` }], human_review: { technical_accuracy: 'pending', final_approval: 'pending', phone_check: 'pending', reviewer_notes: `Made by ${MAKER}. Not yet checked by a human telecom expert.` } });
     const c = spawnSync('node', ['tools/check-episode.mjs', dir], { cwd: root, encoding: 'utf8', env: childEnv() }); if (c.status) throw new Error('final checks failed: ' + c.stdout.split('\n').filter((l) => l.startsWith('FAIL')).join('; '));
     const use = fs.readFileSync(path.join(work, 'usage.jsonl'), 'utf8').trim().split('\n').map(JSON.parse), usd = use.reduce((s, u) => s + (u.usd ?? 0), 0), tok = use.reduce((s, u) => s + (u.tokens ?? 0), 0);
-    writeJson(fp, { research, story, sb, history }); if (seed) writeJson(rp, { ...seed, open: false });
+    writeJson(fp, { research, story, sb, history }); applied = new Date().toISOString(); keep(); if (redraw) writeJson(rp, { ...redraw, open: false });
     save({ state: 'ready for review', step: 'done', open: [], run_id: built.runId, risk: story.risk, claude_usd: +usd.toFixed(2), codex_tokens: tok }); say(`READY FOR YOUR REVIEW: ${c.stdout.trim().split('\n').at(-1)}; Claude $${usd.toFixed(2)} at list price, Codex ${tok} tokens`); return st;
-  } catch (e) { save(e instanceof NeedsAuthor ? { state: 'needs you', reason: e.message } : { state: e instanceof OutOfAllowance ? 'paused' : 'stopped', reason: e.message }); throw e; } finally { fs.rmSync(lock, { force: true }); }
+  } catch (e) { if (e instanceof NeedsAuthor) keep(e.message); save(e instanceof NeedsAuthor ? { state: 'needs you', reason: e.message } : { state: e instanceof OutOfAllowance ? 'paused' : 'stopped', reason: e.message }); throw e; } finally { fs.rmSync(lock, { force: true }); }
 }

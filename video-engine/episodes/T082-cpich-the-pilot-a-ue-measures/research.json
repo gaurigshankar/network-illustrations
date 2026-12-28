@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "topic_id": "T082",
+  "inputs_hash": "sha256:f93e155844c99ac9503729fd49f24fcde3ec53ed0cb79cbd86229d760a731176",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The CPICH (common pilot channel) is a fixed-rate downlink physical channel (30 kbps, spreading factor 256) that carries a pre-defined bit sequence.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.3.3.1, PDF page 25",
+        "excerpt": "the cpich is a fixed rate (30 kbps, sf=256) downlink physical channel that carries a pre-defined bit sequence.",
+        "version": "V3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA and cdma2000: the radio interfaces for future mobile multimedia communications",
+          "publication": "University of British Columbia (ECE) course-hosted paper",
+          "type": "paper",
+          "url": "https://people.ece.ubc.ca/~emrey/academic_html/comp_wcdma_cdma2000_part2.pdf",
+          "locator": "PDF page 9",
+          "excerpt": "common pilot channel (cpich), dl - is a fixed rate (30 kbps, sf=256) downlink physical channel that carries a pre-defined bit/symbol sequence.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Each cell has exactly one Primary CPICH. It always uses the same channelisation code, is scrambled by the cell's primary scrambling code, and is broadcast over the entire cell.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.3.3.1.1, PDF page 26",
+        "excerpt": "the same channelization code is always used for the p-cpich, see [4]; - the p-cpich is scrambled by the primary scrambling code, see [4]; - there is one and only one p-cpich per cell; - the p-cpich is broadcast over the entire cell.",
+        "version": "V3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA and cdma2000: the radio interfaces for future mobile multimedia communications",
+          "publication": "University of British Columbia (ECE) course-hosted paper",
+          "type": "paper",
+          "url": "https://people.ece.ubc.ca/~emrey/academic_html/comp_wcdma_cdma2000_part2.pdf",
+          "locator": "PDF page 17",
+          "excerpt": "the same channelization code is always used for this channel • scrambled by the primary scrambling code • one per cell • broadcast over the entire cell",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The Primary CPICH is the phase reference for other downlink channels, including SCH, Primary CCPCH, AICH, PICH and S-CCPCH.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.3.3.1.1, PDF page 26",
+        "excerpt": "the primary cpich is a phase reference for the following downlink channels: sch, primary ccpch, aich, pich ap-aich, cd/ca-ich, csich, dl-dpcch for cpch and the s-ccpch.",
+        "version": "V3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA and cdma2000: the radio interfaces for future mobile multimedia communications",
+          "publication": "University of British Columbia (ECE) course-hosted paper",
+          "type": "paper",
+          "url": "https://people.ece.ubc.ca/~emrey/academic_html/comp_wcdma_cdma2000_part2.pdf",
+          "locator": "PDF page 17",
+          "excerpt": "the primary cpich is the phase reference for the following downlink channels: sch, primary ccpch, aich, pich.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "WCDMA Physical Layer (Chapter 6), S-72.238 lecture",
+          "publication": "Helsinki University of Technology, Communications Laboratory",
+          "type": "other",
+          "url": "http://www.comlab.hut.fi/opetus/238/lecture6_ch6.pdf",
+          "locator": "PDF page 33",
+          "excerpt": "scrambled with the cell-specific primary scrambling code. • use for channel estimation reference at the terminal.",
+          "version": "26.01.2002",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "CPICH RSCP is the power the UE receives on one code, measured on the Primary CPICH at the UE antenna connector.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215 (2005-03)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.1, PDF page 8",
+        "excerpt": "received signal code power, the received power on one code measured on the primary cpich. the reference point for the rscp shall be the antenna connector of the ue.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "CPICH Ec/No is the received energy per chip divided by the power density in the band. It equals CPICH RSCP divided by UTRA carrier RSSI, and is measured on the Primary CPICH.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215 (2005-03)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "CPICH Ec/No definition (clause 5.1), PDF page 9",
+        "excerpt": "the received energy per chip divided by the power density in the band. the cpich ec/no is identical to cpich rscp/utra carrier rssi. measurement shall be performed on the primary cpich.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "Universitat Politècnica de Catalunya (GRCM) and Telefónica Móviles",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the quality of the cpich signal is evaluated in terms of ec/io, i.e., the ratio of the received energy per chip for the cpich to the total received power spectral density at the ue antenna connector [1].",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Adelantado et al., WCDMA base station selection letter",
+          "publication": "IEEE letter, UOC repository copy",
+          "type": "paper",
+          "url": "https://openaccess.uoc.edu/bitstream/10609/149724/3/Adelantado_IEEE_WCDMA.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the mobile is connected to the base station with the best received (ec /i0 ) [1], measured as the ratio between the received pilot power and the total received power at the antenna input [2].",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "In cell reselection, the UE derives an FDD cell's quality value from the averaged CPICH Ec/No or CPICH RSCP.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "cell reselection criteria (clause 5.2), PDF page 22",
+        "excerpt": "the quality value of the received signal derived from the averaged cpich ec/no or cpich rscp for fdd cells,",
+        "version": "V3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA Physical Layer (Chapter 6), S-72.238 lecture",
+          "publication": "Helsinki University of Technology, Communications Laboratory",
+          "type": "other",
+          "url": "http://www.comlab.hut.fi/opetus/238/lecture6_ch6.pdf",
+          "locator": "PDF page 33",
+          "excerpt": "primary cpich • the measurements for the handover and cell selection / reselection.",
+          "version": "26.01.2002",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Intra-frequency measurement reporting events in FDD, used for handover decisions, are defined on Primary CPICHs: one entering the reporting range (1A), leaving it (1B), or a non-active one becoming better than an active one (1C).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "intra-frequency measurement reporting criteria, PDF page 519 (see also clause 14.1.2)",
+        "excerpt": "event 1a: a primary cpich enters the reporting range (fdd only). event 1b: a primary cpich leaves the reporting range (fdd only). event 1c: a non-active primary cpich becomes better than an active primary cpich (fdd only).",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "Universitat Politècnica de Catalunya (GRCM) and Telefónica Móviles",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the network orders the ue to add (remove) a bs to (from) its as according to quality measurements made by the ue on the cpich signal.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "WCDMA Physical Layer (Chapter 6), S-72.238 lecture",
+          "publication": "Helsinki University of Technology, Communications Laboratory",
+          "type": "other",
+          "url": "http://www.comlab.hut.fi/opetus/238/lecture6_ch6.pdf",
+          "locator": "PDF page 47",
+          "excerpt": "rely on the ec/no measurement performed from the cpich.",
+          "version": "26.01.2002",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"A strong pilot means a good cell.\" RSCP is only the pilot's own received power. Ec/No divides it by the total carrier RSSI (c05), so a strong pilot can still have poor Ec/No. This reading follows from the formula; no quote states it in these words.",
+    "\"Ec/No and RSCP are the same measurement.\" RSCP is power on one code (c04); Ec/No is a ratio to everything received in the band (c05).",
+    "\"The UE always ranks cells by Ec/No.\" The spec allows CPICH Ec/No or CPICH RSCP (c06). For FDD the choice is signalled by the network.",
+    "\"The pilot carries cell information such as the cell identity in its bits.\" The bits are pre-defined (c01). Cells are told apart by scrambling code (c02).",
+    "\"Every CPICH is one-per-cell.\" That applies to the Primary CPICH only. TS 25.211 allows zero, one or several Secondary CPICHs per cell, which may cover only part of it.",
+    "Do not carry this over unchanged to LTE or 5G NR. This is UMTS FDD (WCDMA). TDD cells use P-CCPCH RSCP instead."
+  ],
+  "surprising_facts": [
+    "Without transmit diversity, the pilot's bits are all zeros. TS 25.211 V3.12.0, PDF page 25: \"in case of no transmit diversity, the bit sequence of antenna 1 in figure 14 is used.\" The antenna 1 row in that figure reads \"00 00 00 00 ...\". The on-air signal is still spread and scrambled, so don't draw it as a flat or empty signal.",
+    "The Primary CPICH channelisation code is fixed. TS 25.213 V3.9.0, PDF page 20: \"the channelization code for the primary cpich is fixed to cch,256,0\".",
+    "There are 512 primary scrambling codes. TS 25.213 V3.9.0, PDF page 21: \"the primary scrambling codes consist of scrambling codes n=16*i where i=0…511.\" Codes are therefore reused across a network.",
+    "The pilot costs downlink capacity. ETSI TR 125 991 V5.1.0 (Rel-5), PDF page 8: \"a primary cpich (p-cpich) power allocation value of 10% (i.e., p-cpich_ec/ior = -10 db) is suggested in [9]\". This is a study or test assumption, not a mandated network setting."
+  ],
+  "visual_opportunities": [
+    "One cell broadcasting a single steady beacon over its whole area. Label: same channelisation code Cch,256,0 in every cell, different primary scrambling code per cell.",
+    "Two or three overlapping cells with differently coloured pilots. The UE separates them by scrambling code and shows a reading for each.",
+    "Two-bar meter: RSCP is the pilot slice alone, RSSI is everything in the band. Ec/No is the slice divided by the whole. Add traffic and the whole grows while the slice stays put, so Ec/No falls. Show this as holding for an unchanged pilot level.",
+    "Event 1A / 1C animation: a neighbour's pilot curve rises into the reporting range, then overtakes an active one, and the UE sends a report to the network. The network, not the UE, decides the active-set change.",
+    "Phase reference: the known pilot arrives rotated by the radio channel, and the UE uses that rotation to straighten the other channels."
+  ]
+}

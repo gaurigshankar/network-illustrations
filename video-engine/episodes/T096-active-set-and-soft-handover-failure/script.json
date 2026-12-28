@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "T096",
+  "inputs_hash": "sha256:42320a38e2b0f72ab5489b19b7c8fd2e516def2887517f833f16f9d0d3f6018d",
+  "learning_outcome": "Explain what the 3G active set is, what the UE does when it cannot support an ordered active set update, and why that differs from radio link failure.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A 3G phone is ordered to change its soft-handover cells, but can't support the change. What happens?",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In classic 3G FDD, soft-handover cells form the active set. User information normally comes from all of them.",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The network orders links added, removed, or both.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "With an unsupported configuration, the phone keeps its previous active set and sends Active Set Update Failure.",
+      "claim_ids": [
+        "c07"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "Separately, N313 consecutive out-of-sync indications for the dedicated physical channel start timer T313. Expiry means radio link failure.",
+      "claim_ids": [
+        "c10",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "N313",
+          "say": "N three one three"
+        },
+        {
+          "term": "T313",
+          "say": "T three one three"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Unsupported order: not applied, old set kept.",
+      "claim_ids": [
+        "c07"
+      ]
+    }
+  ]
+}

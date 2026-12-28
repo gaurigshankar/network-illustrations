@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "topic_id": "T080",
+  "inputs_hash": "sha256:ff299e2444781439f13ccc489229c40f3e239d6e8d8a7df7b6426ada41c380c4",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Can a 3G phone use radio echoes?",
+    "scene_module": "city-3d",
+    "params": {
+      "title": "One signal, many echoes",
+      "view": "paths",
+      "send": 0.35,
+      "notes": [
+        {
+          "t": 0,
+          "text": "Not to scale"
+        }
+      ]
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.1,
+      "scene_module": "city-3d",
+      "params": {
+        "title": "One signal, many arrivals",
+        "view": "paths",
+        "send": 0.35,
+        "question": 3.94,
+        "notes": [
+          {
+            "t": 0,
+            "text": "Not to scale"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.35,
+            "text": "Sent once by the Node B"
+          },
+          {
+            "t": 2.2,
+            "text": "Longer paths arrive later"
+          },
+          {
+            "t": 3.94,
+            "text": "Can the receiver use them?"
+          }
+        ],
+        "duration": 5.107
+      },
+      "on_screen_text": "Echoes: can the receiver use them?",
+      "visual": "A 3D night city, marked not to scale. The Node B sends once. One pulse travels straight to the phone; two bounce once off tall buildings. All three move at one speed, so the longer paths arrive later.",
+      "animation": "The pulses leave together at 0.35 s and reach the phone at 2.2, 2.7 and 3.3 s. A question mark appears at 3.94 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 9.4,
+      "scene_module": "rake-3d",
+      "params": {
+        "title": "Test model: four paths",
+        "view": "model",
+        "notes": [
+          {
+            "t": 0,
+            "text": "Height = RMS amplitude, dB = mean power"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.39,
+            "text": "Four paths in a test model"
+          },
+          {
+            "t": 3.96,
+            "text": "Last: 781 ns late, -9 dB"
+          },
+          {
+            "t": 6.69,
+            "text": "A model, not a real street"
+          }
+        ],
+        "duration": 9.438
+      },
+      "on_screen_text": "Four paths in one 3GPP test model",
+      "visual": "Four 3D columns on a time rail at 0, 260, 521 and 781 ns, labelled 0, -3, -6 and -9 dB. The labels are mean power; the column heights are the matching RMS amplitudes 1, 0.708, 0.501 and 0.355. No fingers are shown.",
+      "animation": "The columns rise one after another from 0.7 s. The 781 ns label turns gold as it is spoken, then the -9 dB label.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7.8,
+      "scene_module": "rake-3d",
+      "params": {
+        "title": "Hypothetical example",
+        "view": "fingers",
+        "notes": [
+          {
+            "t": 0,
+            "text": "Illustrative: not the evaluation's counts"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.26,
+            "text": "Hypothetical path timings"
+          },
+          {
+            "t": 5.71,
+            "text": "Strongest ones get a finger"
+          }
+        ],
+        "duration": 7.753
+      },
+      "on_screen_text": "Hypothetical example: strongest timings get fingers",
+      "visual": "Five unnamed signals stand on a time rail, taller meaning stronger. A real rake with Finger 1 to Finger 4 comes down and holds the four strongest. The weakest, last one gets no finger and goes dark. Marked as hypothetical and not the counts of the evaluation for the whole beat.",
+      "animation": "The signals rise from 0.1 s, the rake arrives by 2.4 s and opens its rings, and they lock on from 5.7 s as the voice says strongest.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "rake-3d",
+      "params": {
+        "title": "Combine the echoes",
+        "view": "combine",
+        "notes": [
+          {
+            "t": 0,
+            "text": "Disc radius = amplitude, pointer = phase"
+          },
+          {
+            "t": 2.55,
+            "text": "Radius and height = weighted share"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.1,
+            "text": "Fingers despread each delay"
+          },
+          {
+            "t": 1,
+            "text": "Line up the symbol timing"
+          },
+          {
+            "t": 2,
+            "text": "Align phase, weight symbols"
+          },
+          {
+            "t": 3,
+            "text": "Sum: max ratio combining"
+          },
+          {
+            "t": 4.6,
+            "text": "Multipath gives diversity"
+          }
+        ],
+        "duration": 7.027
+      },
+      "on_screen_text": "Align phase, weight, then sum",
+      "visual": "The same four fingers and colours. Each finger turns its chips by the code and adds them into one symbol, shown as a disc whose pointer is its phase. The symbols wait for the latest one, their phases line up, each is weighted, and they stack into one block marked Combined, ideal, no noise.",
+      "animation": "Despreading to 0.9 s, time alignment from 1.1 s, phase alignment from 2.0 s, weighting from 2.6 s, stacking from 3.0 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7.3,
+      "scene_module": "city-3d",
+      "params": {
+        "title": "RAKE is not the only one",
+        "view": "answer",
+        "send": -1.475,
+        "tick": 1.275,
+        "notes": [
+          {
+            "t": 0,
+            "text": "Not to scale"
+          }
+        ],
+        "cards": [
+          {
+            "t": 1.475,
+            "head": "RAKE receiver",
+            "text": "Yes: it can use echoes",
+            "tone": "yes"
+          },
+          {
+            "t": 2.005,
+            "head": "HSDPA type 2 requirements",
+            "text": "equaliser-based",
+            "tone": "info"
+          }
+        ],
+        "duration": 7.348
+      },
+      "on_screen_text": "RAKE can use echoes; equalisers also feature",
+      "visual": "Back in the same 3D city with all three paths fully in view, the last echo reaches the phone and a green tick appears. Two cards: a RAKE receiver can use echoes; HSDPA type 2 performance requirements are equaliser-based.",
+      "animation": "The tick appears at 1.3 s with the spoken answer, the RAKE card at 1.5 s and the HSDPA card at 2 s; both stay to the end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c06",
+        "c09"
+      ]
+    }
+  ]
+}

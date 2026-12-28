@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "topic_id": "T087",
+  "content_hash": "sha256:6e9b5a117e107fd7e6e7bddf63fea01ddc7f5912adf1e08b56b8ce744948c993",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "In TDD, at least one slot is kept for each direction.",
+      "problem": "This is true for the Release 99 TDD frame described in the preceding sentences, but the sentence states it as a general TDD rule. Later specifications allow no uplink slots when the entire carrier is dedicated to MBSFN.",
+      "correction": "In Release 99 TDD, at least one slot is allocated to each direction.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125221/11.00.00_60/ts_125221v110000p.pdf#page=19",
+      "locator": "3GPP TS 25.221 Release 11, clause 5.1, printed page 17",
+      "source_quote": "with the exception of no uplink timeslots when the entire carrier is dedicated to MBSFN",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: The freq-time chart now has its own vertical Frequency arrow and a separate horizontal Time arrow, so the axis problem is fixed in the scene. Keep the freq-time pictures as they are. Keep every other beat and the narration as they are.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note reports that the freq-time scene now draws separate Frequency and Time axes, and asks for no change to the narration or other beats. This is a picture matter, so the story is returned unchanged. Storyboard step: keep the freq-time pictures and every other beat as they are. The scene fix is taken from the note; it was not checked here."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "The brief says UTRA-FDD (WCDMA) is the mode most networks used. No supplied claim supports this, so it is not in the script. Can you confirm it and suggest a citable source?",
+    "Does the FDD definition in TS 25.201 clause 4.2 say uplink and downlink use two separate radio frequencies? The supplied excerpt quotes just the TDD definition.",
+    "Is it right to limit the fifteen-slot statement to Release 99 TDD, given that the later 1.28 Mcps option uses a different slot structure?",
+    "Is 'normally sit 190 megahertz apart' a fair short form of the Tx-Rx frequency separation for the 1920-1980 / 2110-2170 MHz band, given that TS 25.101 clause 5.3 also allows variable separation?",
+    "Is 'the split can be uneven' clear enough without saying that at least one slot is kept for each direction? That limit is given in the description."
+  ]
+}

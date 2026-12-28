@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "topic_id": "T081",
+  "content_hash": "sha256:ecca8686a015bf36810c85d0cd3310832ccdea7ae8af1b7604cb6930b62dc16f",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "b01",
+      "severity": "minor",
+      "quote": "In classic 3G, how can a phone change cells without first letting go of the network?",
+      "problem": "The explanation describes UTRA FDD soft handover. The opening leaves this technology-specific condition implicit.",
+      "correction": "In 3G WCDMA, how can a phone change cells without first letting go of the network?",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/06.11.00_60/ts_125331v061100p.pdf",
+      "locator": "3GPP TS 25.331 V6.11.0, clause 8.3.4.1, page 196",
+      "source_quote": "This procedure is only used in FDD mode.",
+      "quote_verified": true
+    },
+    {
+      "where": "b01",
+      "severity": "minor",
+      "quote": "\"route\":[\"b\",\"p\"],\"text\":\"Cell B is heard\",\"kind\":\"packet\"",
+      "problem": "Animating a packet from Cell B risks implying dedicated traffic reception before its radio link has been added to the active set.",
+      "correction": "Show a pilot signal from Cell B travelling along the dashed path. Label it 'Cell B detected'.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/06.24.00_60/ts_125133v062400p.pdf",
+      "locator": "3GPP TS 25.133 V6.24.0, clause 8.1.2.2, FDD intra-frequency measurements",
+      "source_quote": "the UE shall continuously measure identified intra frequency cells and search for new intra frequency cells in the monitoring set.",
+      "quote_verified": true
+    },
+    {
+      "where": "b02",
+      "severity": "minor",
+      "quote": "Those links form its active set.",
+      "problem": "The definition immediately follows an example involving several links. Explicitly including a single-link active set would prevent candidates from inferring that an active set exists only during soft handover.",
+      "correction": "Its active set contains one or more radio links.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/06.12.00_60/ts_125133v061200p.pdf",
+      "locator": "3GPP TS 25.133 V6.12.0, clause 7.1.2, page 35",
+      "source_quote": "When the UE is not in soft handover, the reference cell shall be the one the UE has in the active set.",
+      "quote_verified": true
+    },
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "In classic 3G, a phone can talk to several cells at once.",
+      "problem": "The standalone Instagram description omits the UTRA FDD scope already correctly stated in the YouTube description.",
+      "correction": "In 3G WCDMA (UTRA FDD), a phone can talk to several cells at once.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+      "locator": "3GPP TS 25.331 V3.21.0, clause 8.3.4.1, page 172",
+      "source_quote": "This procedure is only used in FDD mode.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "major",
+          "quote": "the cells currently assigning a downlink DPCH to the UE",
+          "problem": "The definition in the YouTube description and recap is too restrictive. Even Release 6 supports active-set radio links using fractional DPCH (F-DPCH). The conventional DPCH definition requires an explicit scope qualifier.",
+          "correction": "The active set comprises the radio links simultaneously involved in communication between the UE and UTRAN. In conventional downlink DPCH operation, these correspond to the cells assigning a downlink DPCH to the UE.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/06.11.00_60/ts_125331v061100p.pdf",
+          "locator": "3GPP TS 25.331 V6.11.0, clause 8.3.4.2, page 196",
+          "source_quote": "create active sets that contain at least one common radio link across a DPCH or F-DPCH frame boundary",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.331 Rel-6 quote refers to active-set radio links across a DPCH or F-DPCH frame boundary, so defining the set only by downlink DPCH is too narrow without a qualifier. The description, the pinned comment and the fourth hook's payoff now define the active set by its radio links and limit the DPCH wording to conventional DPCH operation. The narration already defines it by links and is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c03",
+    "c05",
+    "c07",
+    "c08"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'classic 3G' clear enough as shorthand for UTRA FDD on dedicated channels, or should the screen also show 'UTRA FDD'?",
+    "Is it acceptable to say the links form the active set, while the on-screen cells represent those links?",
+    "Is 'When those links belong to the same Node B' clear that it means the links being added and removed, including when the active set also holds a cell from another Node B?",
+    "Is 'conventional DPCH operation' the right qualifier in the description to separate the TR 25.922 definition from F-DPCH operation?"
+  ]
+}

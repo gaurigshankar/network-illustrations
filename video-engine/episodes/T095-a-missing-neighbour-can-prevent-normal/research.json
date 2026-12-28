@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "topic_id": "T095",
+  "inputs_hash": "sha256:cda8ab7fce6ad78ae21c445a04baee436073724b6de7de84fbae8533c2ccee22",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In UMTS, a cell in the CELL_INFO_LIST but outside the active set is in the monitored set. A cell the phone detects that is in neither is in the detected set. So an unlisted neighbour is not automatically invisible to the phone.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.4.0, PDF page 194",
+        "excerpt": "3. cells detected by the ue, which are neither in the cell_info_list nor in the active set belong to the detected set.",
+        "version": "V3.21.0 (2004-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "Patent application EP2009932A1 (missing adjacent cell determination)",
+          "publication": "European Patent Office, EP 2009932",
+          "type": "other",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP2009932NWA1/document.pdf",
+          "locator": "paragraph [0013], PDF page 2",
+          "excerpt": "the detected set is a set of cells disconnected from the ue currently and not included in the monitored set, whose signals can be detected by the ue.",
+          "version": "A1",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In UMTS Rel-99, detected-set measurement reporting applies only to intra-frequency measurements by phones in CELL_DCH state.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.4.0, PDF page 194",
+        "excerpt": "reporting of measurements of the detected set is only applicable to intra-frequency measurements made by ues in cell_dch state.",
+        "version": "V3.21.0 (2004-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "UMTS measurement control can indicate that detected-set cells may trigger an intra-frequency reporting event, so the phone can be configured to report an unlisted cell.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.6.7 (measurement IE handling), PDF page 298",
+        "excerpt": "if detected set cells are indicated as possibly triggering the event within the ies \"triggering condition 2\"",
+        "version": "V3.21.0 (2004-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "Patent application EP2009932A1 (missing adjacent cell determination)",
+          "publication": "European Patent Office, EP 2009932",
+          "type": "other",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP2009932NWA1/document.pdf",
+          "locator": "background section, PDF page 3",
+          "excerpt": "the ue can report cells of a detected set, but the rnc is unable to originate handover accordingly and call drops are still caused to the ue.",
+          "version": "A1",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c04",
+      "text": "In LTE, the phone measures and reports the serving cell, listed cells and also detected cells that are not listed in the measurement object.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.331: E-UTRA Radio Resource Control (RRC); Protocol specification",
+        "publication": "ETSI TS 136 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136331/08.20.00_60/ts_136331v082000p.pdf",
+        "locator": "clause 5.5.1, PDF page 59",
+        "excerpt": "for e-utra, the ue measures and reports on the serving cell, listed cells and detected cells.",
+        "version": "V8.20.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5e9421a75b0530ee926d1d435d44501f425a9ecb57a6a1ef1b7d07d9b7291193"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In LTE automatic neighbour relation (ANR), the phone's first report about cell B carries its physical cell identity (PCI) but not its global identity (ECGI). The base station can then follow up to identify the cell.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 22.3.3, PDF page 123",
+        "excerpt": "this report contains cell b\"s pci, but not its ecgi. when the enb receives a ue measurement report containing the pci, the following sequence may be used.",
+        "version": "V8.12.0 (2010-04)",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "LTE Handbook: ANR",
+          "publication": "ShareTechnote",
+          "type": "other",
+          "url": "https://www.sharetechnote.com/html/Handbook_LTE_ANR.html",
+          "locator": "intra-frequency ANR sequence, figure 1",
+          "excerpt": "1. measurementreport : physcellid of b, no ecgi 2. rrcconnectionreconfiguration cellforwhichtoreportcgi = that pci, purpose = reportcgi",
+          "version": "web page",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "LTE also allows blind handover, meaning handover without measurement reports from the phone.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2",
+        "publication": "ETSI TS 136 300",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+        "locator": "clause 10.2.3, PDF page 61",
+        "excerpt": "blind ho (i.e., ho without measurement reports from ue) is possible.",
+        "version": "V8.12.0 (2010-04)",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:26c3782a9e6bf31268fdeb123970632c210c95cd14a16f0eeecd93b3cb8e3a63"
+      },
+      "cross_checks": [
+        {
+          "title": "Blind handover",
+          "publication": "Aaron's home (engineering blog, Aaron Shi)",
+          "type": "blog",
+          "url": "https://aaronshi.blogspot.com/2015/04/blind-handover.html",
+          "locator": "main post",
+          "excerpt": "the term \"blind\" refers to the fact that the alternative frequency/rat will be selected and enforced without any measurements on it prior to the decision",
+          "version": "20 April 2015",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c11",
+      "text": "In LTE Rel-8, when reporting is configured with the purpose reportStrongestCellsForSON, any neighbouring cell detected on the associated frequency is considered applicable. This is a separate rule from the normal blacklist check.",
+      "kind": "fact",
+      "source": {
+        "title": "TS 36.331: E-UTRA Radio Resource Control (RRC); Protocol specification",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136331/08.20.00_60/ts_136331v082000p.pdf",
+        "locator": "Clause 5.5.4.1, printed page 64, reportStrongestCellsForSON branch",
+        "excerpt": "consider any neighbouring cell detected on the associated frequency to be applicable;",
+        "version": "8.20.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5e9421a75b0530ee926d1d435d44501f425a9ecb57a6a1ef1b7d07d9b7291193"
+      },
+      "cross_checks": [
+        {
+          "title": "TS 36.331: E-UTRA Radio Resource Control (RRC); Protocol specification",
+          "publication": "3GPP / ETSI",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136331/08.20.00_60/ts_136331v082000p.pdf",
+          "locator": "Clause 5.5.4.1, printed page 64",
+          "excerpt": "if the corresponding reportConfig includes a purpose set to 'reportStrongestCellsForSON'",
+          "version": "8.20.0",
+          "release": "Rel-8",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In LTE, the detected cells a phone measures and reports are those on the carrier frequencies indicated by its measurement objects.",
+      "kind": "fact",
+      "source": {
+        "title": "TS 36.331: E-UTRA Radio Resource Control (RRC); Protocol specification",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136331/08.20.00_60/ts_136331v082000p.pdf",
+        "locator": "clause 5.5.1, printed pages 57-58",
+        "excerpt": "the carrier frequency(ies) indicated by the measurement object(s).",
+        "version": "8.20.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5e9421a75b0530ee926d1d435d44501f425a9ecb57a6a1ef1b7d07d9b7291193"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In LTE, blacklisted cells are not considered in event evaluation or measurement reporting.",
+      "kind": "fact",
+      "source": {
+        "title": "TS 36.331: E-UTRA Radio Resource Control (RRC); Protocol specification",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136331/08.20.00_60/ts_136331v082000p.pdf",
+        "locator": "clause 5.5.1, printed page 57",
+        "excerpt": "Blacklisted cells are not considered in event evaluation or measurement reporting.",
+        "version": "8.20.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5e9421a75b0530ee926d1d435d44501f425a9ecb57a6a1ef1b7d07d9b7291193"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "In UMTS Rel-99, the allowed values of Triggering condition 2 include detected set cells, so measurement control can let such cells trigger an intra-frequency reporting event.",
+      "kind": "fact",
+      "source": {
+        "title": "TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 10.3.7.39, printed page 519",
+        "excerpt": "Detected set cells and monitored set cells",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"A missing neighbour means the phone cannot see or use the cell.\" In UMTS an unlisted cell can be in the detected set, and LTE phones report detected cells.",
+    "\"A detected cell is as good as a listed one.\" In UMTS detected-set reporting is limited to intra-frequency measurements in CELL_DCH. Whether the network then hands over depends on its implementation.",
+    "\"No measurement report means no handover is possible.\" LTE allows blind handover.",
+    "\"LTE ANR learns the full cell identity from the first report.\" The first report has the PCI, not the ECGI.",
+    "UMTS and LTE should not be merged: monitored set and detected set are UMTS terms."
+  ],
+  "surprising_facts": [
+    "A UMTS phone can report a cell that is not on its neighbour list (detected set), if configured to do so.",
+    "In LTE ANR, the phone's own reports help the base station discover missing neighbour relations.",
+    "Handover can be ordered with no measurement report at all (blind handover)."
+  ],
+  "visual_opportunities": [
+    "Three concentric groups around a phone: active set, monitored set (listed), detected set (heard but unlisted).",
+    "A phone report with an unlisted cell reaching the controller, which has no entry for it in its neighbour table. Label this 'may not hand over (implementation dependent)' and not 'cannot'.",
+    "LTE ANR in steps: report PCI, ask for the global identity, read the broadcast, report ECGI, add the relation.",
+    "Split screen: measurement-based handover (report then command) against blind handover (command with no report).",
+    "Safe on-screen line: 'Missing neighbour: normal handover may not happen.'"
+  ]
+}

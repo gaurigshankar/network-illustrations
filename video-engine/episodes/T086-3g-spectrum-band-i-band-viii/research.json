@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "topic_id": "T086",
+  "inputs_hash": "sha256:7d74a62464b01573559daf1c64140b625ea566b0a57b08308ec530cfa93a4437",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In Release 99, UTRA/FDD (3G) has a paired band of 1920-1980 MHz uplink (phone to base station) and 2110-2170 MHz downlink (base station to phone). This pair was later numbered Band I; the Rel-99 text only calls it (a).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+        "locator": "clause 5.2, PDF page 13",
+        "excerpt": "utra/fdd is designed to operate in either of the following paired bands: (a) 1920 - 1980 mhz: 2110 - 2170 mhz: up-link (ue transmit, node b receive) down-link (node b transmit, ue receive)",
+        "version": "V3.19.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:96a9a512d64b8cebd6ec7280c13b2bdfc08c08732afc87fc1b0ac5a63951a9a9"
+      },
+      "cross_checks": [
+        {
+          "title": "UTRA FDD Frequency Bands",
+          "publication": "Telecom ABC",
+          "type": "other",
+          "url": "https://telecomabc.com/u/umts-bands.html",
+          "locator": "band table",
+          "excerpt": "band number name uplink (mhz) downlink (mhz) remarks i umts2100 1920 - 1980 2110 - 2170 imt-2000 / umts core band",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Band I was never the only 3G band: Release 99 already listed a second pair, 1850-1910 MHz uplink and 1930-1990 MHz downlink, used in ITU Region 2 (the Americas). This pair was later numbered Band II.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+        "locator": "clause 5.2, PDF page 13",
+        "excerpt": "(b)* 1850 - 1910 mhz: 1930 - 1990 mhz: up-link (ue transmit, node b receive) down-link (node b transmit, ue receive) * used in region 2.",
+        "version": "V3.19.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:96a9a512d64b8cebd6ec7280c13b2bdfc08c08732afc87fc1b0ac5a63951a9a9"
+      },
+      "cross_checks": [
+        {
+          "title": "UTRA FDD Frequency Bands",
+          "publication": "Telecom ABC",
+          "type": "other",
+          "url": "https://telecomabc.com/u/umts-bands.html",
+          "locator": "band table",
+          "excerpt": "ii 1850 - 1910 1930 - 1990 gsm1900 band iii umts1800 1710 - 1785 1805 - 1880 gsm1800 band",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "By Release 7 the FDD bands are numbered I to X. In column order, the uplink ranges start: I 1920-1980, II 1850-1910, III 1710-1785, IV 1710-1755, V 824-849 MHz.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/07.18.00_60/ts_125101v071800p.pdf",
+        "locator": "clause 5.2, Table 5.0, PDF page 15",
+        "excerpt": "i ii iii iv v vi vii viii ix x ul frequencies ue transmit, node b receive 1920 - 1980 mhz 1850 -1910 mhz 1710-1785 mhz 1710-1755 mhz 824 - 849 mhz",
+        "version": "V7.18.0 (2010-10)",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:4bedc864581fc58baa34cb2720ab465a0a8eb39bf52504cc9e8e377cdeba64a1"
+      },
+      "cross_checks": [
+        {
+          "title": "3G UMTS WCDMA Frequency Bands & UARFCN",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/frequency-bands-channels-uarfcn.php",
+          "locator": "FDD band table (uplink column only relied on; its Band I downlink figure is wrong)",
+          "excerpt": "2 1900 pcs a-f 1850 - 1910 1930 - 1990 3 1800 dcs 1710 - 1785 1805 - 1880 4 1700 aws a-f 1710 - 1755 2110 - 2155 5 850 clr 824 - 849 869 - 894",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The Release 7 downlink row, in the same I to X order, gives: I 2110-2170, II 1930-1990, V 869-894 and VIII 925-960 MHz (the eighth value). Band VIII's uplink is 880-915 MHz.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/07.18.00_60/ts_125101v071800p.pdf",
+        "locator": "clause 5.2, Table 5.0, PDF page 15 (880-915 is the eighth value of the uplink row just above)",
+        "excerpt": "dl frequencies ue receive, node b transmit 2110 -2170 mhz 1930 -1990 mhz 1805-1880 mhz 2110-2155 mhz 869-894 mhz 875-885 mhz 2620-2690 mhz 925 - 960 mhz",
+        "version": "V7.18.0 (2010-10)",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:4bedc864581fc58baa34cb2720ab465a0a8eb39bf52504cc9e8e377cdeba64a1"
+      },
+      "cross_checks": [
+        {
+          "title": "UTRA FDD Frequency Bands",
+          "publication": "Telecom ABC",
+          "type": "other",
+          "url": "https://telecomabc.com/u/umts-bands.html",
+          "locator": "band table",
+          "excerpt": "band viii umts900 880 - 915 925 - 960 gsm900 band ix umts1700 1749.9 - 1784.9 1844.9 - 1879.9",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "ECC Report 82: Compatibility study for UMTS operating within the GSM 900 and GSM 1800 frequency bands",
+          "publication": "CEPT Electronic Communications Committee",
+          "type": "standard",
+          "url": "https://docdb.cept.org/download/395",
+          "locator": "clause 3.2, PDF page 5",
+          "excerpt": "umts900 technical specifications have been developed by 3gpp in release 7",
+          "version": "May 2006",
+          "release": "Rel-7",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'3G means 2100 MHz.' Even Release 99 listed a second pair (1850-1910 / 1930-1990 MHz), and later releases added more, including 850 (Band V) and 900 MHz (Band VIII).",
+    "'Band VIII was in the original 3G spec.' The Rel-99 text of TS 25.101 lists only two pairs; use the Rel-7 table for Band VIII.",
+    "Do not write Band I downlink as 2120-2170 MHz. One engineering reference page (Electronics Notes) prints that, but TS 25.101 says 2110-2170 MHz.",
+    "Do not write 'Band I = 2100 MHz only': its uplink is at 1920-1980 MHz; '2100' refers to the downlink side.",
+    "Refarming does not necessarily mean switching GSM off. The ECC report says UMTS will co-exist with GSM in 900 and 1800 MHz.",
+    "Band numbers are not frequency order: Band VIII (900 MHz) is lower in frequency than Bands I to IV."
+  ],
+  "surprising_facts": [
+    "Release 99 had only two FDD band pairs; by Release 7 the table ran from I to X.",
+    "The 900 MHz band was legally reserved for GSM in the EU under a 1987 directive, and needed a 2009 directive to open it to UMTS.",
+    "A GSMA-commissioned Ovum study claimed up to 40% greater coverage at 900 MHz than at 2100 MHz for the same capital spend. This is an industry claim, so attribute it if used."
+  ],
+  "visual_opportunities": [
+    "A frequency ruler from 800 to 2200 MHz with paired uplink and downlink blocks for Bands V, VIII, II and I lighting up in turn.",
+    "A 900 MHz GSM block where a 5 MHz-wide UMTS carrier slides in and GSM carriers move aside, with a marker showing 2.8 MHz or more from the UMTS centre to the nearest GSM carrier.",
+    "Two cell circles from one mast: a smaller one for 2100 MHz and a larger one for 900 MHz over a rural landscape. Keep it qualitative, with no size ratio.",
+    "A timeline: Rel-99 with two pairs, then Rel-7 with Bands I to X."
+  ]
+}

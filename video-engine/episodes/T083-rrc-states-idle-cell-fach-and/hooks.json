@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T083",
+  "inputs_hash": "sha256:df0e7f5f60a51763cae6f4485b8f3be18aeb42bb4133fdb23f868d79824a4fd4",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In classic 3G, a phone can be connected without a dedicated physical channel. What does it use?",
+      "framework": "Surprising fact plus question",
+      "payoff_beat": "In CELL_FACH the phone is connected and uses common or shared channels.",
+      "supporting_claim_ids": [
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In classic 3G, what does a phone gain when it leaves Idle?",
+      "framework": "Direct question",
+      "payoff_beat": "An RRC connection and a temporary radio identity.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Cell FACH or Cell DCH: which one gives a 3G phone a dedicated physical channel?",
+      "framework": "Interview question",
+      "payoff_beat": "CELL_DCH does, in uplink and downlink. CELL_FACH does not.",
+      "supporting_claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "In classic 3G, UTRAN has no information of its own about an individual Idle phone.",
+      "framework": "Unexpected consequence",
+      "payoff_beat": "Setting up an RRC connection gives the phone a temporary radio identity.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Three 3G radio states. What does the phone have in each one?",
+      "framework": "Compare and contrast",
+      "payoff_beat": "Idle is closed, CELL_FACH uses common or shared channels, CELL_DCH has a dedicated physical channel.",
+      "supporting_claim_ids": [
+        "c02",
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The single idea is that being connected and having a dedicated physical channel are separate things. The story moves from Idle, to an RRC connection, to the two channel arrangements, and the last beat answers the hook. CELL_PCH, URA_PCH and transition triggers are left out because the claims do not cover them."
+}

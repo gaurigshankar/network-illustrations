@@ -2,7 +2,7 @@
 // storyboard.json + words.json + voice run (voice.wav, captions.ass) -> renders/<ep>/<run>/{final|draft}.mp4 + manifest
 import { chromium } from 'playwright'; import { spawn, execFileSync } from 'node:child_process'; import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 import { hashJson, sha256 } from './lib/hash.mjs'; import { validate } from './lib/validate.mjs';
-import { sceneSource } from './lib/scene-source.mjs'; import { root, newRunId, readJson, writeJson, episodeRenderDir, ffmpegPath } from './lib/run.mjs';
+import { sceneSource, browserArgs } from './lib/scene-source.mjs'; import { root, newRunId, readJson, writeJson, episodeRenderDir, ffmpegPath } from './lib/run.mjs';
 
 export async function render(episodeDir, voiceRunId, { draft = false } = {}) {
   const sb = readJson(path.join(episodeDir, 'storyboard.json')), words = readJson(path.join(episodeDir, 'words.json'));
@@ -19,7 +19,7 @@ export async function render(episodeDir, voiceRunId, { draft = false } = {}) {
   const src = Object.fromEntries(scenes.map((s) => [s, sceneSource(s)]));
   const host = `<!doctype html><meta charset=utf-8><style>html,body{margin:0;background:#000;overflow:hidden}.l{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:scale(${SCALE})}</style><div id=r></div>`;
   const hostFile = path.join(out, 'host.html'); fs.writeFileSync(hostFile, host);
-  const browser = await chromium.launch(); const t0 = Date.now();
+  const browser = await chromium.launch(browserArgs(scenes)); const t0 = Date.now();
   const page = await (await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 })).newPage();
   const errs = []; page.on('pageerror', (e) => errs.push(String(e))); await page.goto('file://' + hostFile);
   const info = await page.evaluate(async ({ src, beats, cover, win }) => {

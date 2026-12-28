@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "topic_id": "T095",
+  "inputs_hash": "sha256:fe1739d9dec16d5f0a45389b0e1614b80d135f0f28381993da88af37329531c2",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Not on the list. Still reported?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Not in phone's list?",
+      "nodes": [
+        {
+          "id": "s",
+          "kind": "tower",
+          "label": "Serving",
+          "at": [
+            0,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "x",
+          "kind": "tower",
+          "label": "Unlisted",
+          "at": [
+            2,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "s"
+        },
+        {
+          "from": "p",
+          "to": "x",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "x",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Phone's measurement list",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "label": "Serving",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Listed",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "x",
+            "kind": "tower",
+            "label": "Unlisted",
+            "at": [
+              2,
+              1
+            ],
+            "t": 1.2
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s"
+          },
+          {
+            "from": "p",
+            "to": "n",
+            "dashed": true
+          },
+          {
+            "from": "p",
+            "to": "x",
+            "dashed": true
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.2,
+            "node": "x",
+            "kind": "ask"
+          },
+          {
+            "t": 3.4,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Missing from the list: can it be reported?",
+      "visual": "A phone served by one tower (solid link) also hears a listed cell and an unlisted cell (dashed links). All tower labels stay at full brightness.",
+      "animation": "The listed cell appears, then the unlisted one. A question mark lands on the unlisted cell, then one on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "LTE: on told frequencies",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "label": "Serving",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "x",
+            "kind": "tower",
+            "label": "Detected",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s"
+          },
+          {
+            "from": "p",
+            "to": "x",
+            "dashed": true
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.6,
+            "node": "x",
+            "kind": "ok"
+          }
+        ],
+        "steps": [
+          {
+            "t": 3,
+            "route": [
+              "x",
+              "p",
+              "s"
+            ],
+            "text": "Can report unlisted cells",
+            "kind": "packet"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "LTE: detected cells on frequencies it must measure",
+      "visual": "The serving tower, the phone and the detected cell, all lit at full brightness.",
+      "animation": "The detected cell is ticked. Its signal then reaches the phone, and the report travels uplink to the serving tower.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 10,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "LTE ANR: first report",
+        "actors": [
+          "Phone",
+          "Base station"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "PCI + signal",
+            "sub": "measurements; no ECGI"
+          }
+        ],
+        "states": [
+          {
+            "t": 3.8,
+            "actor": 1,
+            "label": "No ECGI yet"
+          },
+          {
+            "t": 7,
+            "actor": 1,
+            "label": "Can follow up"
+          }
+        ],
+        "duration": 10
+      },
+      "on_screen_text": "First report: PCI and measurements, no ECGI",
+      "visual": "The phone sends the base station a measurement report with the physical cell identity and signal measurements, without the global identity.",
+      "animation": "The report travels uplink. The base station's tag shows the global identity is still missing, then changes to show it can follow up to identify the cell.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99: detected set",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "tower",
+            "label": "Serving",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "x",
+            "kind": "tower",
+            "label": "Detected set",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "CELL_DCH",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s"
+          },
+          {
+            "from": "p",
+            "to": "x",
+            "dashed": true
+          }
+        ],
+        "zone": {
+          "label": "Same frequency",
+          "ids": [
+            "s",
+            "x"
+          ]
+        },
+        "steps": [
+          {
+            "t": 1,
+            "route": [
+              "x",
+              "p"
+            ],
+            "text": "Measured on same frequency",
+            "kind": "packet"
+          },
+          {
+            "t": 3,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "Reporting: CELL_DCH only",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Detected set: same frequency, CELL_DCH.",
+      "visual": "A Release 99 phone in CELL_DCH, its serving tower and a detected-set cell on the same frequency. The picture covers only detected-set reporting and makes no claim about other cells.",
+      "animation": "The detected-set cell's signal reaches the phone on the same frequency. A measurement report then travels uplink to the serving tower, with the step text limiting this reporting to CELL_DCH.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 3.5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Unlisted ≠ invisible",
+        "labels": [
+          "Listed",
+          "Detected",
+          "Report"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.5,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1.6,
+                "color": "amber"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.2,
+            "text": "Not on the phone's list"
+          },
+          {
+            "t": 0.9,
+            "text": "Can still be detected"
+          },
+          {
+            "t": 1.9,
+            "text": "Reporting has rules"
+          }
+        ],
+        "duration": 3.5
+      },
+      "on_screen_text": "Unlisted is not automatically invisible",
+      "visual": "A status panel for one unlisted cell: the list lamp stays off, detection lights up, and reporting is amber because it depends on the rules.",
+      "animation": "The detected lamp turns green, then the report lamp turns amber while the readout steps through.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    }
+  ]
+}

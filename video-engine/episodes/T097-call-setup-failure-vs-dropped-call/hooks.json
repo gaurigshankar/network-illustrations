@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T097",
+  "inputs_hash": "sha256:d335c800864bf7fdfa891df5a4eb31d8f8e3b6c1b3ea7b7975d93665d16252b1",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "One call fails to start. Another dies midway. Why does 3G measure them separately?",
+      "framework": "contrast question",
+      "payoff_beat": "They fail in different ways, and 3G scores them as accessibility and retainability.",
+      "supporting_claim_ids": [
+        "c01",
+        "c13"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Radio link failure in 3G isn't automatically a dropped call. So what happens next?",
+      "framework": "misconception",
+      "payoff_beat": "If no ongoing procedure says otherwise, the phone may attempt a cell update.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Your 3G call won't connect. Did the phone run out of retries, or did the network refuse?",
+      "framework": "diagnostic question",
+      "payoff_beat": "Either is possible: retries can run out, or the network can reject a request, though the phone may wait and retry.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05",
+        "c11",
+        "c12"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: what separates accessibility from retainability in 3G?",
+      "framework": "interview prompt",
+      "payoff_beat": "One is about getting set up, the other about staying connected.",
+      "supporting_claim_ids": [
+        "c01",
+        "c13"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A 3G phone keeps losing sync mid-call. What does it do before giving up?",
+      "framework": "what happens next",
+      "payoff_beat": "It starts a timer, and after a radio link failure it may attempt a cell update.",
+      "supporting_claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook sets two visible failures side by side and asks a question that the last beat answers with the two KPI names. The middle follows a call in time order: failing to start, being rejected but perhaps retrying, then losing sync midway. Counter and timer names stay out of the narration to keep it plain. The rejection beat says the phone may wait and retry, so that a rejection is not taken as a failed call. The cell update beat prevents radio link failure being equated with a dropped call, and says 'may' so that it does not promise recovery. The description gives the exact retry check, and with the pinned comment separates RRC setup success from RAB setup success, because the setup failure shown is an RRC failure. The retainability formula is not spelled out; the description and pinned comment note only that it takes normal release causes into account."
+}

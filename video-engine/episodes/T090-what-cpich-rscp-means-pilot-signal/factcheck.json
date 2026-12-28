@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "topic_id": "T090",
+  "content_hash": "sha256:66c1d39c7359ca0635d6961d8634018978d6415c9a7a19cd28bd8865d75648c4",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: b05: use power-stack with one bar, parts RSCP and Rest, total \"RSSI\": RSCP keeps the same number in every stage and only Rest grows, so RSSI visibly grows. b03 may use power-stack too; do not use radio-band share anywhere in this video. Keep every other beat and the narration as they are.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture-only fix, judged on its merits because the note says the assistant wrote it, not the channel owner. In b05 the share view narrows the RSCP slice while the text says 'Same RSCP', which can look like RSCP itself fell. Storyboard step: in b05 use power-stack with one bar, parts RSCP and Rest, total 'RSSI'; keep the RSCP number the same in every stage and grow only Rest, so RSSI visibly grows. This fits c04 and c09 (Ec/No = RSCP / carrier RSSI). Keep the linear-units and no-receiver-diversity labels. Do not use radio-band share anywhere in the video: b03 can move to power-stack, and the cover, which also uses the share view, needs changing too. Any numbers shown should be marked as illustrative, since no claim supplies them. Narration and all other beats stay unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it clear enough that the last beat describes the level check, with Ec/No quality checked separately for FDD cell selection?",
+    "Is 'see pitch' the pronunciation your engineers expect for CPICH, and 'E C over N O' for Ec/No?",
+    "Is 'the received power on the pilot's code' a fair spoken form of 'the received power on one code measured on the primary CPICH'?",
+    "Is 'without receiver diversity' the right spoken condition for Ec/No being RSCP divided by carrier RSSI?"
+  ]
+}

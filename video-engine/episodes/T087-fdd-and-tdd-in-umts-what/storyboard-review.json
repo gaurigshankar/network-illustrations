@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "T087",
+  "inputs_hash": "sha256:8e8ab0fb27486817e776d20e041c7705f68b669f748595f61d6c787b686ef807",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: The freq-time chart now has its own vertical Frequency arrow and a separate horizontal Time arrow, so the axis problem is fixed in the scene. Keep the freq-time pictures as they are. Keep every other beat and the narration as they are.",
+          "fix": "The note reports that the freq-time scene now draws separate Frequency and Time axes, and asks for no change to the narration or other beats. This is a picture matter, so the story is returned unchanged. Storyboard step: keep the freq-time pictures and every other beat as they are. The scene fix is taken from the note; it was not checked here.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "This is true for the Release 99 TDD frame described in the preceding sentences, but the sentence states it as a general TDD rule. Later specifications allow no uplink slots when the entire carrier is dedicated to MBSFN.",
+          "fix": "In Release 99 TDD, at least one slot is allocated to each direction.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The 'One freq' row label is much smaller than the other labels and hard to read on a phone. It is the label that carries the TDD idea, and it appears again in b06. The 'Frequency' axis label is also small.",
+          "fix": "Enlarge 'One freq' to the size of the DL/UL row labels, on two lines if needed, and enlarge the 'Frequency' axis label.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The narration is about the 190 MHz spacing, but the chart shows only the two band ranges. The figure 190 MHz appears only in the bottom pill, and nothing shows what distance it measures.",
+          "fix": "When '190 megahertz' is spoken, draw a labelled '190 MHz' double arrow between matching points of the UL and DL bands.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The title says 'one phone', but the picture shows three phones, three Node Bs and a dimmed core network (RNC, Iub, Iu-CS, Iu-PS). This draws the eye away from the uplink and downlink question, especially on the very dim opening frame.",
+          "fix": "Show one large phone and one Node B at full brightness from the first frame, with separate arrows labelled 'Uplink' and 'Downlink'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

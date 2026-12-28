@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T087",
+  "inputs_hash": "sha256:492b0d2c4ee1f1919bd5e2d889d4f9ddb1bc1ad4a5387258937ce3be70632567",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "How does a 3G phone keep uplink and downlink apart? UMTS has two answers.",
+      "framework": "real question",
+      "payoff_beat": "The last beat gives both answers: FDD separates by frequency, TDD separates by time.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "One UMTS mode uses two frequencies. The other uses one. How does one frequency carry both directions?",
+      "framework": "contrast question",
+      "payoff_beat": "In TDD, uplink and downlink take turns in synchronised time intervals.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Asked about FDD and TDD in a 3G interview? Start with the spectrum: paired or unpaired.",
+      "framework": "interview prompt",
+      "payoff_beat": "Paired bands lead to FDD and unpaired bands lead to TDD.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Fifteen slots in a 3G TDD frame. Which ones are uplink, and which are downlink?",
+      "framework": "visible puzzle",
+      "payoff_beat": "Each slot is allocated to one direction, so the split can be uneven.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Why would a 3G uplink and downlink sit 190 megahertz apart?",
+      "framework": "surprising number",
+      "payoff_beat": "FDD puts the two directions on separate frequencies, and that is the normal spacing in one Release 99 band.",
+      "supporting_claim_ids": [
+        "c02",
+        "c05",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one question, how the two directions are kept apart, and answers it once by frequency and once by time. The first hook is the clearest and is fully answered by the last beat. The supplied idea says most networks used UTRA-FDD, but no claim supports that, so it is left out of the narration and raised as an expert question. The slot figures are tied to Release 99 because later TDD options may differ. The 190 MHz spacing is worded as the normal value because Release 99 FDD can also support variable separation."
+}

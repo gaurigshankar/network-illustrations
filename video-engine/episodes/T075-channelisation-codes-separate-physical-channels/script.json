@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "topic_id": "T075",
+  "inputs_hash": "sha256:26b8095f83aa34d9cd3afa2850029e92c2cef5c288e90ea86b0a81731ed70379",
+  "learning_outcome": "Explain why suitably allocated WCDMA FDD channelisation codes keep downlink channels orthogonal under one scrambling code, but on the uplink separate only one user's own channels, leaving other users as interference.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Same code family in both directions. So why do 3G uplink users still interfere with each other?",
+      "claim_ids": [
+        "c02",
+        "c10"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In classic WCDMA FDD, channelisation codes normally keep downlink channels orthogonal under one scrambling code.",
+      "claim_ids": [
+        "c02",
+        "c06",
+        "c07",
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "On the uplink, those codes do a narrower job: they separate one user's own channels.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "There, scrambling codes separate different phones. But other users' signals still add up as interference.",
+      "claim_ids": [
+        "c05",
+        "c10"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "The downlink isn't perfect either. Multipath partly breaks its orthogonality.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So uplink channelisation codes keep order within one user, not between users.",
+      "claim_ids": [
+        "c01",
+        "c10"
+      ]
+    }
+  ]
+}

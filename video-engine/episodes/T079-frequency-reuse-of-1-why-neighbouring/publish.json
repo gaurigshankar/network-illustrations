@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T079",
+  "inputs_hash": "sha256:c99e5c0108be545ed594a2843d8160a58b66a7de3fbc05310a36e4ea01a7a841",
+  "titles": [
+    "Frequency Reuse of 1 in UMTS Explained",
+    "Why Neighbouring 3G Cells Share a Carrier",
+    "UMTS Scrambling Codes vs Inter-Cell Interference"
+  ],
+  "descriptions": {
+    "youtube": "In UMTS (WCDMA), adjacent cells can use the same carrier frequency, often called a frequency reuse of 1. Scrambling codes tell the cells apart in FDD mode, but they do not remove inter-cell interference. Processing gain, uplink power control and admission control help the network live with it.\n\nSimplified or left out: this covers UMTS FDD only. Soft handover, downlink power control, channelisation codes, multi-carrier layouts and interference-cancelling receivers are not explained. The signal-to-interference ratio is described as in a 3GPP system simulation model, without the full formula.\n\nSources:\n- 3GPP TR 25.922, Radio resource management strategies (Rel-6), clauses 5.1.4.1 and 6.1\n- 3GPP TS 25.201, Physical layer - general description (Rel-99), clause 4.2.3\n- 3GPP TR 25.963, Interference cancellation for UTRA FDD UE (Rel-9), introductory clause\n- 3GPP TR 25.942, RF system scenarios (Rel-6), clause 5.1.6.2.2\n- 3GPP TS 25.214, Physical layer procedures (FDD) (Rel-99), clause 5.1.2.2.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Neighbouring UMTS cells can share one carrier frequency. Scrambling codes tell the cells apart, but the interference still arrives. Processing gain, uplink power control and admission control help manage it. Simplified, UMTS FDD only. Sources: 3GPP TR 25.922, TS 25.201, TR 25.963, TR 25.942, TS 25.214. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#WCDMA",
+    "#3G",
+    "#Telecom",
+    "#RFEngineering",
+    "#FrequencyReuse",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Two separate jobs: scrambling codes identify the cell, while processing gain, power control and admission control deal with interference. This is UMTS FDD, simplified. Soft handover also matters when adjacent cells share a frequency, and is left out here. Sources are in the description.",
+  "engagement_question": "In an interview, how would you explain the difference between separating cells and removing their interference?",
+  "references": [
+    "3GPP TR 25.922: Radio resource management strategies, clause 5.1.4.1, PDF page 17: https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath), chapter 4 introduction, PDF page 3: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TS 25.201: Physical layer - general description, clause 4.2.3, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath), section 4.3 (IS-95 example), PDF page 16: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TR 25.963: Feasibility study on interference cancellation for UTRA FDD UE, introductory clause, PDF page 6: https://www.etsi.org/deliver/etsi_tr/125900_125999/125963/09.00.00_60/tr_125963v090000p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath), section 4.3.1, PDF page 16 (IS-95 uplink): https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TR 25.942: RF system scenarios, clause 5.1.6.2.2, PDF page 30: https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.04.00_60/tr_125942v060400p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath), section 4.3.1, PDF page 16: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 5.1.2.2.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath), section 4.3, PDF page 10: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TR 25.922: Radio resource management strategies, clause 6.1, PDF page 39: https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath), section 4.3.1, PDF page 23: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T079-frequency-reuse-of-1-why-neighbouring/20261227T122328Z-20dc4e/cover.png"
+}

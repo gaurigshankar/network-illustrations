@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T083",
+  "inputs_hash": "sha256:2d87112f167ebb2c40376d383a54dd24f1a863e2b362639379600daca9a4d43a",
+  "titles": [
+    "3G RRC States: Idle, CELL_FACH and CELL_DCH",
+    "CELL_FACH vs CELL_DCH in 3G UMTS",
+    "UMTS RRC States Explained: Idle, CELL_FACH, CELL_DCH"
+  ],
+  "descriptions": {
+    "youtube": "What does a 3G phone have on the radio side in Idle, CELL_FACH and CELL_DCH?\n\nIn Idle, the connection is closed on all layers of the Access Stratum. Once an RRC connection is established, the UE is in connected mode and is assigned a temporary radio identity (RNTI). In CELL_DCH it has a dedicated physical channel in uplink and downlink. In CELL_FACH it has no dedicated physical channel: it continuously monitors a FACH in the downlink and has a default common or shared uplink channel, for example RACH.\n\nSimplified or left out: this describes classic Release 99 UMTS. The other connected-mode states, CELL_PCH and URA_PCH, are not covered, nor are the triggers and timers for moving between states, or later-release features. \"Phone\" stands for the UE. \"Sends on a common or shared uplink\" is short for using that channel under its access procedure. A closed connection in Idle does not mean the radio is off: a phone camped on a cell still monitors system information and, in most cases, paging information.\n\nSources:\n3GPP TS 25.331, Radio Resource Control (RRC) protocol specification, Release 99, clause 8.1.3 and Annex B\n3GPP TS 25.401, UTRAN Overall Description, Release 99, clause 3.1\n3GPP TS 25.304, Release 99, clause 3.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Connected does not have to mean a dedicated physical channel.\n\nIn classic 3G:\nIdle: the radio connection is closed.\nCELL_FACH: connected, using common or shared channels.\nCELL_DCH: a dedicated physical channel in uplink and downlink.\n\nSimplified from Release 99 UMTS. CELL_PCH and URA_PCH are not covered here. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#3G",
+    "#RRC",
+    "#WCDMA",
+    "#Telecom",
+    "#RAN",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Scope note: this is classic Release 99 UMTS. Connected mode also includes CELL_PCH and URA_PCH, which are left out here. Sources: 3GPP TS 25.331 clause 8.1.3 and Annex B, TS 25.401 clause 3.1 and TS 25.304 clause 3.1.",
+  "engagement_question": "In an interview, how would you explain the difference between CELL_FACH and CELL_DCH in one sentence?",
+  "references": [
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, Annex B.1, PDF page 854: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Characterizing Radio Resource Allocation for 3G Networks (Qian et al.), section 2, PDF page 2: https://www-users.cse.umn.edu/~fengqian/paper/3g_imc10.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, Annex B.3.1, PDF page 854: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "High Performance Browser Networking: Mobile Networks, section HSPA and HSPA+ (UMTS) RRC State Machine (web page): https://hpbn.co/mobile-networks/",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, Annex B.3.2, PDF page 856: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Characterizing Radio Resource Allocation for 3G Networks (Qian et al.), section 2, PDF page 3: https://www-users.cse.umn.edu/~fengqian/paper/3g_imc10.pdf",
+    "UMTS notes, RRC states list (web page): https://tronche.com/wiki/UMTS_notes"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T083-rrc-states-idle-cell-fach-and/20261227T132328Z-7b291e/cover.png"
+}

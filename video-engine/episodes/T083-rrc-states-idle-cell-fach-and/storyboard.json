@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "topic_id": "T083",
+  "inputs_hash": "sha256:272449b3c9bccb359ed1c186f2e047eaf5149b534972d492d22fda348df03239",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "3G: connected on shared radio channels?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "CELL_FACH",
+      "nodes": [
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "RNC",
+          "at": [
+            1,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "n",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            1,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            1,
+            3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "r",
+          "to": "n"
+        },
+        {
+          "from": "p",
+          "to": "n"
+        }
+      ],
+      "zone": {
+        "label": "UTRAN",
+        "ids": [
+          "r",
+          "n"
+        ]
+      },
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.9,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Connected, but how?",
+        "labels": {
+          "uu": "Radio",
+          "utran": "UTRAN"
+        },
+        "reveal": {
+          "phones": 0,
+          "towers": 0.3,
+          "uu": 0.8,
+          "iub": 1.2,
+          "rnc": 1.5,
+          "utran": 1.8
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers",
+              "iub",
+              "rnc",
+              "utran"
+            ]
+          },
+          {
+            "t": 4.8,
+            "ids": [
+              "phones",
+              "uu"
+            ]
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "No dedicated physical channel. How?",
+      "visual": "3G access network map: phones, towers and RNC, then only the phones and their radio side stay lit.",
+      "animation": "The access network builds up; at 4.8 s the focus narrows to phones and radio as the question is asked.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Idle mode",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Idle phone",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.5
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "p",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "r"
+          }
+        ],
+        "zone": {
+          "label": "UTRAN",
+          "ids": [
+            "b",
+            "r"
+          ]
+        },
+        "steps": [
+          {
+            "t": 0.9,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Paging / system info",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4,
+            "node": "r",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "No RRC connection for this phone",
+      "visual": "The idle phone has only an unlabelled dashed path from Node B: it hears paging and system information sent one way, down to it. UTRAN has a question mark.",
+      "animation": "A one-way downlink of paging and system information travels from Node B to the phone at 0.9 s; at 4 s a question mark lands on the RNC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "RRC connection set up",
+        "actors": [
+          "Phone",
+          "UTRAN"
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "Idle"
+          },
+          {
+            "t": 2.7,
+            "actor": 0,
+            "label": "Connected"
+          }
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Request",
+            "sub": "RRC CONNECTION REQUEST"
+          },
+          {
+            "t": 1.4,
+            "from": 1,
+            "to": 0,
+            "label": "Setup",
+            "sub": "carries the U-RNTI"
+          },
+          {
+            "t": 3.5,
+            "from": 0,
+            "to": 1,
+            "label": "Setup complete",
+            "sub": "sent once connected"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "U-RNTI: a temporary radio identity",
+      "visual": "The phone sends the request and UTRAN answers with a setup carrying the U-RNTI. The phone applies it, turns Connected, and only then sends setup complete.",
+      "animation": "Request goes to UTRAN at 0.3 s, Setup comes to the phone at 1.4 s, the phone's state tag turns to Connected at 2.7 s, then Setup complete goes to UTRAN at 3.5 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 4.2,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "CELL_DCH",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "b",
+            "label": "Dedicated uplink",
+            "text": "Phone to UTRAN's Node B"
+          },
+          {
+            "t": 1.8,
+            "from": "p",
+            "to": "b",
+            "label": "Dedicated downlink",
+            "text": "UTRAN's Node B to phone"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Its own physical channel, both directions",
+      "visual": "Phone and Node B, part of UTRAN, with two separate bars between them, one for each dedicated direction.",
+      "animation": "The uplink bar draws at 0.4 s, the downlink bar at 1.8 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "CELL_FACH",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "n"
+          },
+          {
+            "from": "n",
+            "to": "p"
+          }
+        ],
+        "zone": {
+          "label": "UTRAN",
+          "ids": [
+            "r",
+            "n"
+          ]
+        },
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "n",
+              "p"
+            ],
+            "text": "Monitors a FACH downlink",
+            "kind": "packet"
+          },
+          {
+            "t": 3.3,
+            "route": [
+              "p",
+              "n"
+            ],
+            "text": "Uplink: common or shared",
+            "kind": "packet"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "No dedicated physical channel. Uplink example: RACH",
+      "visual": "The phone below Node B, which sits with the RNC inside UTRAN: FACH traffic comes down, then an uplink transmission goes up.",
+      "animation": "A downlink packet travels from Node B to the phone at 0.4 s; an uplink packet travels from the phone to Node B at 3.3 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 3.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Three situations",
+        "states": [
+          {
+            "t": 0,
+            "label": "Idle",
+            "detail": "No RRC connection"
+          },
+          {
+            "t": 0,
+            "label": "CELL_DCH",
+            "detail": "Connected: dedicated physical"
+          },
+          {
+            "t": 0,
+            "label": "CELL_FACH",
+            "detail": "Connected: common or shared"
+          }
+        ],
+        "duration": 3.8
+      },
+      "on_screen_text": "Connected mode can use shared physical channels",
+      "visual": "Three stacked cards compare Idle, CELL_DCH and CELL_FACH. All are filled in from the first frame, with only CELL_FACH highlighted.",
+      "animation": "All three cards appear at 0 s with their details; CELL_FACH, the last card, is the lit one for the whole beat, while Idle and CELL_DCH stay unhighlighted.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

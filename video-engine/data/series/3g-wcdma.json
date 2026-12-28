@@ -520,9 +520,9 @@
           "title": "Channelisation codes: separate physical channels",
           "idea": "Downlink channels of a cell are orthogonal; uplink users are not orthogonal in the same way.",
           "accuracy_risk": "high",
-          "status": "topic_added",
+          "status": "gates_pending",
           "topic_id": "T075",
-          "episode_folder": null,
+          "episode_folder": "T075-channelisation-codes-separate-physical-channels",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -540,9 +540,9 @@
           "title": "Frequency reuse of 1: why neighbouring cells share a carrier",
           "idea": "Reuse of 1 depends on despreading plus strict power control and interference management; scrambling does not remove inter-cell interference.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T079",
+          "episode_folder": "T079-frequency-reuse-of-1-why-neighbouring",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -550,9 +550,9 @@
           "title": "The near-far problem in CDMA",
           "idea": "The symptom: a close phone can drown a far one. Teach this before 03-09.",
           "accuracy_risk": "med",
-          "status": "topic_added",
+          "status": "gates_pending",
           "topic_id": "T077",
-          "episode_folder": null,
+          "episode_folder": "T077-near-far-problem-in-cdma",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -570,18 +570,18 @@
           "title": "RAKE receiver: using echoes instead of fighting them",
           "idea": "Multipath combined in the receiver.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T080",
+          "episode_folder": "T080-rake-receiver-using-echoes-instead-of"
         },
         {
           "id": "3G-03-12",
           "title": "Soft handover: one or more active-set cells",
           "idea": "UTRA FDD: a UE can have several cells in its active set; softer handover is between sectors of one Node B.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T081",
+          "episode_folder": "T081-soft-handover-one-or-more-active",
           "links": "compare T035 handover",
           "reviewed": "codex-2026-12-22"
         },
@@ -590,9 +590,9 @@
           "title": "CPICH: the pilot a UE measures",
           "idea": "The common pilot channel and why phones use it for cell measurements.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T082",
+          "episode_folder": "T082-cpich-the-pilot-a-ue-measures",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -601,9 +601,9 @@
           "title": "RRC states: Idle, Cell_FACH and Cell_DCH",
           "idea": "What each state means for the radio connection.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T083",
+          "episode_folder": "T083-rrc-states-idle-cell-fach-and",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -612,9 +612,9 @@
           "title": "RACH: how a UE first asks for uplink access",
           "idea": "Random access to start a connection.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T084",
+          "episode_folder": "T084-rach-how-a-ue-first-asks",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -623,18 +623,18 @@
           "title": "Cell breathing: why coverage shrinks as load grows",
           "idea": "Interference-limited uplink; only if the source supports it.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T085",
+          "episode_folder": "T085-cell-breathing-why-coverage-shrinks-as"
         },
         {
           "id": "3G-03-14",
           "title": "3G spectrum: Band I, Band VIII and refarming",
           "idea": "Band I is common but not universal; UMTS also used Bands II, V and VIII; cite exact ranges.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T086",
+          "episode_folder": "T086-3g-spectrum-band-i-band-viii",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -642,18 +642,18 @@
           "title": "FDD and TDD in UMTS: what is different",
           "idea": "UTRA-FDD (WCDMA) is the one most networks used.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T087",
+          "episode_folder": "T087-fdd-and-tdd-in-umts-what"
         },
         {
           "id": "3G-03-16",
           "title": "HSDPA in one picture: the Node B schedules",
           "idea": "MAC-hs in the Node B, 2 ms TTI, HARQ and adaptive modulation and coding. Purpose: the mechanism (04-10 is user impact, 06-09 is HSPA+).",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T088",
+          "episode_folder": "T088-hsdpa-in-one-picture-the-node",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -661,9 +661,9 @@
           "title": "HSUPA: what changed on the uplink",
           "idea": "Enhanced uplink in Release 6, kept to sourced features.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T089",
+          "episode_folder": "T089-hsupa-what-changed-on-the-uplink",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         }
@@ -884,9 +884,9 @@
           "title": "What CPICH RSCP means: pilot signal strength",
           "idea": "Received signal code power of the common pilot.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T090",
+          "episode_folder": "T090-what-cpich-rscp-means-pilot-signal",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -894,9 +894,9 @@
           "title": "What CPICH Ec/No means: pilot quality against total received power",
           "idea": "Pilot chip energy relative to total received power density, including interference and noise.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T091",
+          "episode_folder": "T091-what-cpich-ec-no-means-pilot",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -904,9 +904,9 @@
           "title": "CPICH RSCP vs Ec/No: strong pilot, poor quality",
           "idea": "Why signal bars can mislead.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T092",
+          "episode_folder": "T092-cpich-rscp-vs-ec-no-strong",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -950,9 +950,9 @@
           "title": "Pilot pollution: too many strong cells",
           "idea": "Operational definition: several comparable CPICHs, an oversized active set and extra handovers and interference; not an automatic explanation for bad Ec/No.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T093",
+          "episode_folder": "T093-pilot-pollution-too-many-strong-cells",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -960,9 +960,9 @@
           "title": "Uplink interference: when the Node B hears too much noise",
           "idea": "Rise over thermal; what it does to coverage.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T094",
+          "episode_folder": "T094-uplink-interference-when-the-node-b"
         },
         {
           "id": "3G-05-19",
@@ -980,9 +980,9 @@
           "title": "A missing neighbour can prevent normal measurement-based handover",
           "idea": "Directed and blind procedures and implementations differ, so do not say the phone cannot use it.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T095",
+          "episode_folder": "T095-a-missing-neighbour-can-prevent-normal",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -990,9 +990,9 @@
           "title": "Active set and soft-handover failure",
           "idea": "What the active set is and how a failure looks.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T096",
+          "episode_folder": "T096-active-set-and-soft-handover-failure",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -1001,18 +1001,18 @@
           "title": "Call setup failure vs dropped call",
           "idea": "Failed to start versus failed midway; different causes.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T097",
+          "episode_folder": "T097-call-setup-failure-vs-dropped-call"
         },
         {
           "id": "3G-05-10",
           "title": "Four radio-side hypotheses to test first when calls drop",
           "idea": "Coverage, interference, neighbours, handover; transport, core, parameters and the phone also cause drops.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T098",
+          "episode_folder": "T098-four-radio-side-hypotheses-to-test",
           "reviewed": "codex-2026-12-22"
         },
         {

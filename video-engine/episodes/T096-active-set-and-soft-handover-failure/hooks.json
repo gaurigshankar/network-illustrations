@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T096",
+  "inputs_hash": "sha256:ed048cd03f409eaf8694dabeab2e3f27e786a1e363dd0cd8c141c53896e445f9",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A 3G phone is ordered to change its soft-handover cells, but can't support the change. What happens?",
+      "framework": "Situation and question",
+      "payoff_beat": "The phone keeps its previous active set and sends Active Set Update Failure.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your trace shows Active Set Update Failure. Which cells is the phone using now?",
+      "framework": "Trace symptom",
+      "payoff_beat": "If the ordered configuration was unsupported, the active set it had before the update message arrived.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Is an active set update failure the same as a radio link failure?",
+      "framework": "Interview question",
+      "payoff_beat": "No. One can report an unsupported order; the other follows expiry of timer T313.",
+      "supporting_claim_ids": [
+        "c05",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "In 3G soft handover, what does the phone do with an order it can't support?",
+      "framework": "Direct question",
+      "payoff_beat": "It keeps the earlier active set and reports the failure.",
+      "supporting_claim_ids": [
+        "c01",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Several 3G cells can serve one phone. What if the network's next change isn't supported?",
+      "framework": "Setup and complication",
+      "payoff_beat": "The previous active set stays and a failure message goes back.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The script follows one order from the network to the phone's response, so the active set is defined through use. The lead failure is the unsupported-configuration case because it belongs directly to the active set update procedure, and the takeaway is limited to that case. Radio link failure gets one contrasting beat, since the two are easy to confuse. It is tied to N313 consecutive out-of-sync indications for the dedicated physical channel, as the source words it, and is conditional on T313 expiring. The detected set, the N315 in-sync recovery, SSDT and shared-channel reception are left out of the narration to keep one idea."
+}

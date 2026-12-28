@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "topic_id": "T096",
+  "inputs_hash": "sha256:dda205d7efa36cad1ae44a4eef523afb91b7dcbc908973aaff0a501991fa1a82",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The active set is one of the UE's cell categories: user information is sent from all of its cells, and in FDD these cells are the ones in soft handover.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.4 (measurement cell categories), PDF page 194",
+        "excerpt": "cells, which belong to the active set. user information is sent from all these cells. in fdd, the cells in the active set are involved in soft handover.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "Universitat Politècnica de Catalunya",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the set of bs's the ue is simultaneously connected to is known as the \"active set\" (as).",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems",
+          "publication": "Tse and Viswanath",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "PDF page 11",
+          "excerpt": "a user on the edge of a cell can receive or transmit signals to two or more base-stations to improve reception. this is called soft handoff",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The network changes the active set: UTRAN orders a UE in CELL_DCH to add a radio link, remove one, or do both together.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.3.4.2, PDF page 173",
+        "excerpt": "the procedure is initiated when utran orders a ue in cell_dch state, to make the following modifications of the active set of the connection: a) radio link addition; b) radio link removal; c) combined radio link addition and removal.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "Universitat Politècnica de Catalunya",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the network orders the ue to add (remove) a bs to (from) its as according to quality measurements made by the ue on the cpich signal.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In soft handover, radio links are added and removed so that the UE always keeps at least one radio link to UTRAN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies (informative report)",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+        "locator": "Clause 5.1.4.1, PDF page 17",
+        "excerpt": "soft handover is a handover in which the mobile station adds and removes radio links in such a manner that the ue always keeps at least one radio link to utran.",
+        "version": "6.3.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:30cf3f4217d1d54277c66988e6f1a9e13a7625740c12a0fa5570898d992da34d"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems",
+          "publication": "Tse and Viswanath",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "PDF page 20 (IS-95 CDMA context)",
+          "excerpt": "traditionally, handoffs are hard: users are either assigned to one cell or the other but not both. in cdma systems, since all the cells share the same spectrum, soft handoffs are possible:",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A failing link starts a countdown: after N313 consecutive \"out of sync\" indications from layer 1 in CELL_DCH, the UE starts timer T313.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.5.6, PDF page 218",
+        "excerpt": "after receiving n313 consecutive \"out of sync\" indications from layer 1 for the established dpcch physical channel in fdd, and the dpch associated with mapped dcchs in tdd, the ue shall: 1> start timer t313;",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "UE WCDMA/UMTS Timers Explained",
+          "publication": "RF Wireless World",
+          "type": "other",
+          "url": "https://www.rfwireless-world.com/Terminology/UE-WCDMA-UMTS-timers.html",
+          "locator": "Timer table, T313 row",
+          "excerpt": "t313 timer starts when ue detects consecutive n313 \"out of sync\" indication from layer-1(phy)",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "N315 successive \"in sync\" indications stop and reset T313; if T313 expires instead, the UE treats it as a radio link failure.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.5.6, PDF page 218",
+        "excerpt": "upon receiving n315 successive \"in sync\" indications from layer 1 and upon change of ue state: 2> stop and reset timer t313. 1> if t313 expires: 2> consider it as a \"radio link failure\".",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "UE WCDMA/UMTS Timers Explained",
+          "publication": "RF Wireless World",
+          "type": "other",
+          "url": "https://www.rfwireless-world.com/Terminology/UE-WCDMA-UMTS-timers.html",
+          "locator": "Timer table, T313 row",
+          "excerpt": "stops when ue detects consecutive n315 \"in sync\" indication from layer-1(phy). timer expires when the criteria for radio link failure is fulfilled",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "A cell the UE detects that is neither in its neighbour list (CELL_INFO_LIST) nor in the active set belongs to the \"detected set\".",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.4 (measurement cell categories), PDF page 194",
+        "excerpt": "cells detected by the ue, which are neither in the cell_info_list nor in the active set belong to the detected set.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS call drop analysis",
+          "publication": "telecom-knowledge blog",
+          "type": "blog",
+          "url": "https://telecom-knowledge.blogspot.com/2014/12/umts-call-drop-analysis.html",
+          "locator": "Case of call drop: unconfigured neighboring cell",
+          "excerpt": "the cell with sc 9 is in the detection set and cannot be added to the active set when the quality of the serving cell with sc 74 is extremely poor. this is a typical unconfigured neighboring cell.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "If UTRAN orders a configuration the UE does not support, the UE keeps its previous active set and sends ACTIVE SET UPDATE FAILURE.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.3.4.4, PDF page 174",
+        "excerpt": "configuration that it does not support, the ue shall: 1> keep the active set as it was before the active set update message was received; 1> transmit an active set update failure message",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "The UE can be configured to receive the PDSCH, a shared channel, from a specified radio link within the active set.",
+      "kind": "fact",
+      "source": {
+        "title": "TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.6.6.9, printed page 268",
+        "excerpt": "configure itself to receive the PDSCH from the specified radio link within the active set",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "With SSDT (Site Selection Diversity Transmission) in FDD, a non-primary cell can switch off its DPDCH output, so not every active set cell has to be sending user data.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "Clause 5.2.1.4.5, printed page 26",
+        "excerpt": "In SSDT, a non-primary cell can switch off its DPDCH output (i.e. no transmissions).",
+        "version": "V3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "In FDD, after N313 consecutive \"out of sync\" indications from layer 1 for the established DPCCH, a dedicated physical channel, the UE starts timer T313.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.5.6, PDF page 218",
+        "excerpt": "after receiving n313 consecutive \"out of sync\" indications from layer 1 for the established dpcch physical channel in fdd, and the dpch associated with mapped dcchs in tdd, the ue shall: 1> start timer t313;",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"Soft handover failure\" is not the same as the ACTIVE SET UPDATE FAILURE message. The 8.3.4 cases read here are about configuration problems (unsupported or invalid configuration, clashing reconfiguration). A weak-radio drop shows up as radio link failure (clause 8.5.6).",
+    "A radio link failure does not happen at the first \"out of sync\": N313 consecutive indications start T313, and the link can still recover before it expires.",
+    "The UE does not decide on its own to add a cell. It measures and reports, and UTRAN orders the change.",
+    "A strong cell seen by the UE is not necessarily in the active set. It can sit in the detected set, outside the neighbour list.",
+    "The active set and monitored set differ: monitored cells are on the list but not in the active set, and do not carry the user's data."
+  ],
+  "surprising_facts": [
+    "After radio link failure in CELL_DCH, the UE can try to recover with a Cell Update using the cause \"radio link failure\" (TS 25.331 v3.21.0, PDF page 142), so the failure is not instantly a released call.",
+    "In TDD the active set is always just one cell (TS 25.331 v3.21.0, PDF page 194), so this soft handover picture is FDD only.",
+    "When an Active Set Update cannot be applied because of an unsupported configuration, the UE does not apply it partly: it keeps the old active set."
+  ],
+  "visual_opportunities": [
+    "A phone between cells with beams from two or three of them, the linked cells ringed and labelled \"active set\".",
+    "Make-before-break: a new link lights up before the old one goes dark, so at least one line is always attached.",
+    "Three labelled buckets: active set, monitored set, detected set. A strong cell glows in \"detected\" while the serving link fades (illustrates a missing neighbour, a field example from a blog).",
+    "Failure timeline: out-of-sync ticks count up to N313, the T313 countdown starts, then either N315 in-sync ticks cancel it or it expires into \"radio link failure\". Use the symbolic names, not numbers."
+  ]
+}

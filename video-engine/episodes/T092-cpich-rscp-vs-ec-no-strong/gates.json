@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "topic_id": "T092",
+  "slug": "cpich-rscp-vs-ec-no-strong",
+  "gates": {
+    "script": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

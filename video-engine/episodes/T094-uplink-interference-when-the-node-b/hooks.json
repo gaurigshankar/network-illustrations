@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T094",
+  "inputs_hash": "sha256:300223418337be744e72c8c02d2826939421b6c551185e1e84a27ddeb1145f51",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A 3G phone at the cell edge is told to send louder. What if it has no louder left?",
+      "framework": "Consequence plus question",
+      "payoff_beat": "The phone has a nominal maximum power, so more noise near that limit can shrink coverage.",
+      "supporting_claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Can a 3G cell lose coverage when nobody has touched the antenna?",
+      "framework": "Real question",
+      "payoff_beat": "More uplink noise calls for more phone power, and phone power is limited.",
+      "supporting_claim_ids": [
+        "c03",
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "In a 3G cell, each new call makes the others harder to hear. Who feels it first?",
+      "framework": "Situation plus question",
+      "payoff_beat": "A phone already near its maximum power has little room to respond.",
+      "supporting_claim_ids": [
+        "c03",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 3,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Six decibels of uplink noise rise: what cell load does that represent in simulations?",
+      "framework": "Number question",
+      "payoff_beat": "In a 3GPP system scenarios report, it is equivalent to 75 percent of pole capacity.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: why can uplink noise shrink a 3G cell?",
+      "framework": "Interview prompt",
+      "payoff_beat": "Power control requests more power, but the phone has a nominal maximum.",
+      "supporting_claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The hook puts the viewer at the cell edge with a phone that is asked for more power. The story then moves from rising interference to measurement, a sense of scale from simulations, the power request and the power limit. The final link to coverage is an inference from the power control and power class claims, so it is worded as 'can' and flagged for expert review."
+}

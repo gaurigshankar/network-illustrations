@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T077",
+  "inputs_hash": "sha256:13669d8d111dc0c8b2a9d381fc2605e7dc3c2ea55af316b87bdb862bc6b3689e",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "12/12"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: The phone must stand visibly far from its own station and right beside the other one, in the same place throughout. In b01, b02, b03 and b06 use core-map with these exact positions: tower 'Own station' at [0,0], phone 'Our phone' at [1,3], tower 'Another one' at [2,3]. Our phone to Own station is a solid link; Our phone to Another one is dashed. In b02 leave out Another one. In b03 add phone 'Its own user' at [2,0] with a solid link to Another one; first step from Its own user to Another one, text 'Weak: far away'; second step from Our phone to Another one, kind reject, text 'Strong: right beside it', held to the end; one bad mark on Another one. No link labels. The phone does not move, so if the b03 narration says it 'comes close', change it to say that this spot is close to another base station's receiver. Keep all other beats.",
+          "fix": "The note says it was written by the assistant, not the channel owner, so I judged it on merit. The phone stays in one place in the pictures, so 'Now it comes close' would contradict them. Beat 3 now says 'This spot is close to another base station's receiver.' The c02 excerpt supports this: high power far from its own station, with interference possible close to a receiving one. The YouTube description now matches. All other beats are unchanged. The layout, positions, links, step texts and bad mark are for the storyboard step. The storyboard step should note that c02 does not mention the other station's own user, so 'Weak: far away' is illustrative only. On-screen text should not call this case near-far, because the narration and scope note do not.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "'Serving Node B' is set much smaller than 'Phone' in the matching header box and is hard to read on a phone. The bottom tags 'SIR vs target' and 'Adjusts power' are also small.",
+          "fix": "Widen the header box or wrap it onto two lines so 'Serving Node B' is close to the size of 'Phone', and enlarge the bottom tags.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The station called 'Own station' in the map scenes becomes 'Serving Node B' in the ladder diagram. A cold viewer may not realise it is the same station.",
+          "fix": "Label the header 'Own station (Node B)' or add the same tower icon beside it.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The second station's phone is labelled 'Its far user' in b03 but 'Its own user' in b06, although it is the same icon in the same place.",
+          "fix": "Use one label, 'Its far user', in both beats.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The first tile is titled 'A station it isn't using', but the only station on screen is 'Own station', which the phone is using. The other station appears only later in the beat.",
+          "fix": "Show 'Another one', with its question mark, from the first frame.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The frame and slot structure is shown as three stacked text cards. Nothing pictures a 10 ms frame divided into 15 slots.",
+          "fix": "Draw one 10 ms bar split into 15 equal cells, then highlight one cell and label it 'one power-control period'.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

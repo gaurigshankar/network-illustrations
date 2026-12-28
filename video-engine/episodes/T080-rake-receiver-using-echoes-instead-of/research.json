@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "topic_id": "T080",
+  "inputs_hash": "sha256:bf90e4399b9cc18ccaeb51cf058fac9fe3bde2f67f99f1a6fd34676660deb9a3",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "One of 3GPP's multipath test conditions for UMTS phones (Case 3, 120 km/h) uses four paths: delayed 0, 260, 521 and 781 ns, at relative powers of 0, -3, -6 and -9 dB. It is a test model, not a measurement of a particular street.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE Radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.13.00_60/ts_125101v031300p.pdf",
+        "locator": "Annex B, Table B.1, PDF page 53",
+        "excerpt": "case 3, speed 120 km/h relative delay [ns] 0 260 521 781 relative mean power [db] 0 -3 -6 -9",
+        "version": "3.13.0 (2003-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:c43c1234a3b8d1b425639c35c70448c5a7058ff78d6cbce684f7c02dcf3c5993"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 9: IS-95 (on what causes multipath only, not these values)",
+          "publication": "University of Pittsburgh course slides (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "multipath: reflection, diffraction, and dispersion of the signal energy caused by natural obstacles such as buildings or hills",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "An ETSI evaluation of the UMTS radio concept lists multipath as a form of diversity: a RAKE receiver with maximum ratio combining, in both the base station and the mobile.",
+      "kind": "fact",
+      "source": {
+        "title": "Concept evaluation for UMTS Terrestrial Radio Access (UMTS 30.06)",
+        "publication": "ETSI TR 101 146",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+        "locator": "Concept evaluation answers on diversity, PDF page 86",
+        "excerpt": "multipath diversity: rake receiver with maximum ratio combining in both bs and ms.",
+        "version": "3.0.0 (1997-12)",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b1a51afd4edabcc05a93d138d076aa7f5db6da0eadfb2564a42ee52758248dc8"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 3",
+          "publication": "Tse and Viswanath, Cambridge University Press (author copy at Stanford)",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter3.pdf",
+          "locator": "Section 3.4.2, PDF page 46",
+          "excerpt": "thus, we see that the rake receiver in this case is nothing more than a maximal ratio combiner of the signals from the l diversity branches.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "RAKE 'fingers' are assigned to the strongest path timings that a searcher finds. In one ETSI-reported simulation, the four strongest of eight candidate timings were given to the fingers.",
+      "kind": "fact",
+      "source": {
+        "title": "Concept evaluation for UMTS Terrestrial Radio Access (UMTS 30.06)",
+        "publication": "ETSI TR 101 146",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+        "locator": "Searcher performance, PDF page 63",
+        "excerpt": "path timings with the four largest powers were set to rake receiver fingers out of 8 path timing candidates",
+        "version": "3.0.0 (1997-12)",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b1a51afd4edabcc05a93d138d076aa7f5db6da0eadfb2564a42ee52758248dc8"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 3",
+          "publication": "Tse and Viswanath, Cambridge University Press (author copy at Stanford)",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter3.pdf",
+          "locator": "Section 3.4.2, PDF page 45",
+          "excerpt": "due to hardware limitations, the actual number of fingers used in a rake receiver may be less than the total number of taps l in the range of the delay spread.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "TELCOM 2720 Slides 9: IS-95",
+          "publication": "University of Pittsburgh course slides (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "each path is despread separately by \"fingers\" of the rake receiver and then combined",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "UMTS FDD spreads the signal at 3.84 million chips per second.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "Clause 4.4.1, PDF page 19",
+        "excerpt": "the modulating chip rate is 3.84 mcps.",
+        "version": "3.9.0 (2003-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The cell broadcasts a primary common pilot channel (P-CPICH) that serves as a phase reference for downlink channels. A RAKE can use a pilot like this to estimate each path before combining (that use comes from the textbook cross-check, not from 3GPP).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "Clause 5.3.3.1.1, PDF page 26",
+        "excerpt": "the primary cpich is a phase reference for the following downlink channels: sch, primary ccpch, aich, pich",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 3",
+          "publication": "Tse and Viswanath, Cambridge University Press (author copy at Stanford)",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter3.pdf",
+          "locator": "Section 3.4.2, PDF page 45",
+          "excerpt": "in practice, these gains have to be estimated and tracked from either a pilot signal or in a decision-directed mode using the previously detected symbols.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "RAKE is not the only UMTS receiver: for HSDPA testing, type 0 is based on a basic RAKE, while type 2 is based on an equaliser.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 37.901: UE application layer data throughput performance",
+        "publication": "ETSI TR 137 901",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/137900_137999/137901/14.00.00_60/tr_137901v140000p.pdf",
+        "locator": "HSDPA modem performance in conformance tests, PDF page 30",
+        "excerpt": "type 0 (based on basic rake receiver), type 1(based on rx diversity), type 2 (based on equaliser)",
+        "version": "14.0.0",
+        "release": "Rel-14",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:73063a9b684b38e53a8ffe828506aab72860e2fc4567542be003037219dc1ec7"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The ETSI-reported searcher evaluation behind the four-of-eight finger example was derived from testbed results.",
+      "kind": "fact",
+      "source": {
+        "title": "Concept evaluation for UMTS Terrestrial Radio Access (UMTS 30.06)",
+        "publication": "ETSI TR 101 146",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+        "locator": "Section 3.1.1.2, printed pp. 62-63",
+        "excerpt": "derived from the testbed results",
+        "version": "3.0.0",
+        "release": "UMTS 30.06",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b1a51afd4edabcc05a93d138d076aa7f5db6da0eadfb2564a42ee52758248dc8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "That searcher evaluation used two antenna branches, with one searcher per branch.",
+      "kind": "fact",
+      "source": {
+        "title": "Concept evaluation for UMTS Terrestrial Radio Access (UMTS 30.06)",
+        "publication": "ETSI TR 101 146",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+        "locator": "Section 3.1.1.2, printed pp. 62-63",
+        "excerpt": "Two antenna branches were used, and one searcher was provided per one antenna branch.",
+        "version": "3.0.0",
+        "release": "UMTS 30.06",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b1a51afd4edabcc05a93d138d076aa7f5db6da0eadfb2564a42ee52758248dc8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "The HSDPA enhanced performance requirements type 2 in TS 25.101 are based on a chip level equaliser.",
+      "kind": "fact",
+      "source": {
+        "title": "User Equipment (UE) radio transmission and reception (FDD)",
+        "publication": "3GPP TS 25.101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/09.06.00_60/ts_125101v090600p.pdf",
+        "locator": "Section 9.2.1.7",
+        "excerpt": "Enhanced performance requirements type 2 as specified in Table 9.8H are based on chip level equaliser.",
+        "version": "9.6.0",
+        "release": "Rel-9",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5742af2cf5661fb8f887eb8f247e792ce5f7e4a58ebcca96c19a076d4f7f7cda"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "3GPP does not specify how the receiver is built. Do not say 'the standard requires a RAKE'; it sets performance requirements under multipath test conditions.",
+    "Not every echo can be separated. Per Holma and Toskala, paths need to differ by about one chip (0.26 microseconds, about 78 m of extra path). Closer echoes cannot be split into separate fingers.",
+    "The echoes are not simply added raw. Each finger despreads its own path, and the outputs are weighted by channel estimates before summing (maximum ratio combining).",
+    "There is no fixed finger count. 'Four fingers' or 'six fingers' are choices made in particular designs or simulations (TR 26.935 simulates 6 fingers).",
+    "Do not present RAKE as how LTE or 5G phones handle multipath. This research covers CDMA (UMTS and IS-95) only.",
+    "Later UMTS phones may use equaliser receivers for HSDPA, so 'every 3G phone uses only a RAKE' is wrong."
+  ],
+  "surprising_facts": [
+    "At 3.84 Mchip/s one chip is about 0.26 microseconds, which is roughly 78 m of extra path (Holma and Toskala, PDF page 83). The 260 ns step in the 3GPP Case 3 profile is about one chip (our comparison).",
+    "The 1997 ETSI evaluation notes one chip is about 73 m of propagation distance, at the 4.096 Mchip/s proposed then, not the final 3.84 (TR 101 146, PDF page 55).",
+    "A RAKE can also combine signals from several base stations or sectors at once, which supports soft handover (Pittsburgh slides, PDF page 14, IS-95).",
+    "In a 3GPP TR 37.901 example, many UEs beat the basic-RAKE-based minimum requirements by a wide margin (PDF page 30)."
+  ],
+  "visual_opportunities": [
+    "One transmitter, a direct ray and three reflections off buildings, arriving as four pulses on a time axis at 0, 260, 521 and 781 ns with shrinking heights (0, -3, -6, -9 dB). Label it '3GPP test profile'.",
+    "Rake metaphor: each tine (finger) locks to one delay, despreads it, shifts it back into line, then the aligned copies add into one taller pulse. Weight the stronger fingers more.",
+    "A chip-width ruler (0.26 µs, about 78 m): two echoes further apart get two fingers; two closer together blur into one.",
+    "A searcher sweeping the delay profile and moving fingers to the strongest peaks."
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "topic_id": "T088",
+  "inputs_hash": "sha256:fc7fb070d424e153585c82ade57f153f944f0252e1e9c1c5e2d4823b1fb3f716",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In HSDPA (Rel-5), HARQ and HS-DSCH scheduling sit in a new MAC entity, MAC-hs, located in the Node B.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308 (2004-12)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "clause 5.1, PDF page 8",
+        "excerpt": "the new functionalities of hybrid arq and hs-dsch scheduling are included in the mac layer. in the utran these functions are included in a new entity called mac-hs located in node b.",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "HSDPA Test and Measurement Requirements (1MA82)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "an intelligent algorithm in the node b decides which subscriber will receive a data packet at which time.",
+          "version": "1MA82_0e",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Scheduling moved to the Node B so the scheduler can work with the most recent channel information, adapt modulation to current conditions, and serve users while their fading is favourable.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.950: UTRA high speed downlink packet access",
+        "publication": "ETSI TR 125 950 (2001-03)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125950/04.00.00_60/tr_125950v040000p.pdf",
+        "locator": "clause 6.1, PDF page 9",
+        "excerpt": "by allowing the scheduler to work with the most recent channel information. the scheduler can adapt the modulation to better match the current channel conditions and fading environment. moreover, the scheduler can exploit the multi-user diversity by scheduling only those users",
+        "version": "4.0.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59344e345bfa76f3d8b60129e29d06f7e79f4c0ddf96ca9dd9e597d099686a99"
+      },
+      "cross_checks": [
+        {
+          "title": "HSDPA Test and Measurement Requirements (1MA82)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "multiple users share the air interface resources available on this channel. an intelligent algorithm in the node b decides which subscriber will receive a data packet at which time.",
+          "version": "1MA82_0e",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In FDD, the HS-DSCH transmission time interval is fixed at 2 ms.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308 (2004-12)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "clause 5.3, PDF page 13",
+        "excerpt": "for fdd the hs-dsch tti is fixed and equal to 2ms.",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "HSDPA Test and Measurement Requirements (1MA82)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "in contrast to umts, where a new data packet can be transmitted at least every 10 ms, with hsdpa data packet transmission can occur every 2 ms.",
+          "version": "1MA82_0e",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The UE sends back uplink signalling for HS-DSCH: a HARQ acknowledgement and a channel quality indicator (CQI).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308 (2004-12)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "clause 5.2 (uplink signalling), PDF page 13",
+        "excerpt": "the hs-dsch related uplink signalling consists of h-arq acknowledgement and channel quality indicator.",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "HSDPA Test and Measurement Requirements (1MA82)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "every subscriber regularly sends messages regarding the channel quality to the node b.",
+          "version": "1MA82_0e",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Modulation is chosen dynamically, for first transmissions and retransmissions: QPSK, which every HSDPA UE supports, or 16QAM, which depends on UE capability.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308 (2004-12)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "clause 5.3, PDF page 13",
+        "excerpt": "modulation - dynamic for first transmission and retransmission. support for qpsk is mandatory in the ue whereas support for 16qam depends on the ue capability.",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "HSDPA Test and Measurement Requirements (1MA82)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "depending on the quality of the mobile radio channel, the node b selects a suitable modulation and coding for the data packet that offers satisfactory protection against transmission errors",
+          "version": "1MA82_0e",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "HSDPA's HARQ combines transmissions using incremental redundancy; Chase combining counts as a special case of it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308 (2004-12)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "clause 7, PDF page 19",
+        "excerpt": "the arq combining scheme is based on incremental redundancy. chase combining is considered to be a particular case of incremental redundancy.",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "HSDPA Test and Measurement Requirements (1MA82)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "if a ue receives a data packet with errors, it requests the data packet again. when repeating the packet transmission, the node b can select a different coding version",
+          "version": "1MA82_0e",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "RLC does not move to the Node B: the PDCP, RLC and MAC-d layers are unchanged from the Release 99 and Release 4 architecture.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308 (2004-12)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "clause 5.1, PDF page 8",
+        "excerpt": "the pdcp, rlc and mac-d layers are unchanged from the release '99 and release 4 architecture.",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'All retransmissions moved to the Node B.' Only the HARQ layer is added in the Node B. RLC is unchanged and can still retransmit; TS 25.308 refers to 'retransmissions originating in the rlc layer' (clause 6.2, PDF page 18).",
+    "'The RNC is out of the picture.' MAC-d stays in the serving RNC (TS 25.308 clause 5.1), and the Iub is still in the path.",
+    "'HSDPA always uses 16QAM.' In Rel-5 16QAM depends on UE capability; only QPSK is mandatory. 64QAM is not Rel-5, although the TR 25.950 study text mentions it as an AMC example.",
+    "'2 ms applies to every HSDPA mode.' It is FDD only: TDD uses 10 ms (3.84 Mcps) or 5 ms (1.28 Mcps).",
+    "'Every UE can receive in every 2 ms TTI.' Lower categories can only handle every second or third TTI (R&S 1MA82, PDF page 5).",
+    "'Each user gets a dedicated fast pipe.' HS-DSCH is a shared channel."
+  ],
+  "surprising_facts": [
+    "TR 25.950 (study stage) illustrates three transmission attempts as 230 ms with RNC-based HARQ against 10.67 ms with Node B HARQ. It assumes 100 ms Iub delays and a 3.33 ms frame, not the final 2 ms TTI, so do not show these figures as real HSDPA performance (PDF page 18).",
+    "A retransmission keeps the same transport block size as the first transmission, although its modulation can change (TS 25.308 clause 5.3, PDF page 13).",
+    "HARQ is asynchronous on the downlink and synchronous on the uplink (TS 25.308 clause 7, PDF page 19)."
+  ],
+  "visual_opportunities": [
+    "One picture: UE, Node B and RNC in a row. A 'MAC-hs: scheduler + HARQ' box lights up inside the Node B, while RLC and MAC-d stay in the RNC.",
+    "A timeline of 2 ms slots, each coloured for the user the scheduler picks, with fading curves for two or three UEs above it. Show the pick following good conditions as an example, not as a mandated algorithm: the spec leaves the choice to priority handling and the implementation.",
+    "A loop: the UE sends CQI and ACK/NACK up, and the Node B sends data down.",
+    "A constellation switching between 4 points (QPSK) and 16 points (16QAM) as channel quality changes.",
+    "A NACKed block stays in the UE's soft memory; a retransmission with a different redundancy version adds to it and the block decodes."
+  ]
+}

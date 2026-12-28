@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "topic_id": "T082",
+  "content_hash": "sha256:d77f462f821f5ff205b001b295d33b45f3cbfd740b028f33aee6701aa4d29d05",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "b04",
+      "severity": "minor",
+      "quote": "One bar for everything received on the carrier, with the pilot's code as a slice of it.",
+      "problem": "UTRA carrier RSSI also includes noise generated within the receiver itself. The picture description could imply that RSSI consists entirely of incoming radio signals.",
+      "correction": "Show the total carrier RSSI as a bar containing pilot power, other signals and noise. Rename 'Rest' to 'Other signals + noise'.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+      "locator": "Clause 5.1.3, PDF page 8",
+      "source_quote": "The received wide band power, including thermal noise and noise generated in the receiver",
+      "quote_verified": true
+    },
+    {
+      "where": "b05",
+      "severity": "minor",
+      "quote": "Reselection is shown as something the phone does by itself, with no message.",
+      "problem": "The reselection decision is UE-controlled, but reselection in connected mode can trigger CELL UPDATE or URA UPDATE signalling. The illustration should distinguish the local decision from subsequent signalling.",
+      "correction": "Label the phone's local action 'Reselection decision'. Keep subsequent update signalling outside this illustration.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+      "locator": "Clause 8.3.1.1, PDF page 141",
+      "source_quote": "to update UTRAN with the current cell the UE is camping on after cell reselection",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b01",
+          "severity": "major",
+          "quote": "In classic 3G, how does a phone compare one cell with another?",
+          "problem": "The narration generalises an FDD-specific mechanism to all 3G. UMTS TDD measures the P-CCPCH instead.",
+          "correction": "In UMTS FDD, how does a phone compare one cell with another?",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+          "locator": "TS 25.215 V3.13.0, clause 5.1.2",
+          "source_quote": "the received power on one code measured on the PCCPCH from a TDD cell.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows a separate PCCPCH measurement for TDD cells, and our reselection and event claims are worded for FDD. The hook now says 'UMTS FDD', and the alternative hooks, learning outcome, description and caption are scoped the same way. The storyboard step should change the cover text 'How does 3G compare two cells?' to match."
+        },
+        {
+          "finding": "F2",
+          "where": "b02",
+          "severity": "blocker",
+          "quote": "One pilot per cell",
+          "problem": "A cell may also transmit multiple Secondary CPICHs. The uniqueness requirement applies specifically to the Primary CPICH.",
+          "correction": "One Primary CPICH per cell",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+          "locator": "TS 25.211 V3.12.0, clause 5.3.3.1.2",
+          "source_quote": "There may be zero, one, or several S-CPICH per cell;",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote allows zero, one or several S-CPICH per cell, so the picture title 'One pilot per cell' is too broad. The storyboard step should use 'One Primary CPICH per cell'. The narration already says 'one Primary CPICH', which c02 supports, so it is unchanged."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Reselection: averaged values",
+          "problem": "The animation sends the averaged values from Cell A to the phone. These values are derived from measurements made by the UE.",
+          "correction": "Label the downlink arrow 'Primary CPICH' and show 'UE averages measurements' at the phone.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+          "locator": "TS 25.304 V3.14.0, clause 5.2.6.1.4, Qmeas definition",
+          "source_quote": "The quality value of the received signal derived from the averaged CPICH Ec/No or CPICH RSCP for FDD cells",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The quality value is derived from averaged measurements of the received signal, so a downlink arrow should not carry 'averaged values'. This is a picture fix for the storyboard step: label the downlink arrow 'Primary CPICH' and show the averaging at the phone. The narration does not say the cell sends the values, so it needs no change for this."
+        },
+        {
+          "finding": "F4",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Averaged Ec/No or RSCP feeds cell reselection. Event 1A reports a pilot entering the reporting range.",
+          "problem": "The sequential animation risks presenting event 1A reporting as part of cell reselection. Event 1A is a configured CELL_DCH measurement-reporting procedure used for connected-mode mobility.",
+          "correction": "Averaged pilot measurements feed reselection. In CELL_DCH, configured event 1A reports a pilot meeting the reporting-range criteria. Label the two uses separately in the picture.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "TS 25.331 V3.21.0, clauses 8.4.2.2 and 14.1.2.1",
+          "source_quote": "In CELL_DCH state, the UE shall: 1> transmit a MEASUREMENT REPORT message on the uplink DCCH",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted in narrower form. Reselection and event 1A reporting are separate uses, so the narration now says 'Separately, event 1A reports...'. The CELL_DCH wording is not added to the narration because the supplied quote does not itself name event 1A; it is raised as an expert question instead. The storyboard step should label the two uses separately."
+        },
+        {
+          "finding": "F5",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "Quick recap for UMTS FDD: RSCP is the received power on one code, measured on the Primary CPICH. Ec/No is RSCP divided by UTRA carrier RSSI.",
+          "problem": "The standalone recap omits the Release 99 scope. Later specifications qualify the exact ratio when UE receiver diversity is used.",
+          "correction": "Quick recap for Release 99 UMTS FDD: RSCP is the received power on one code, measured on the Primary CPICH. Ec/No is RSCP divided by UTRA carrier RSSI.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/18.00.00_60/ts_125215v180000p.pdf",
+          "locator": "TS 25.215 V18.0.0, clause 5.1.5",
+          "source_quote": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified Release 18 quote makes the exact ratio conditional on receiver diversity not being in use. The pinned comment now says Release 99. The narration and caption carry the same scope beside the ratio because the fact depends on the release."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c06"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'Separately, event 1A reports a pilot entering the reporting range' clear enough without saying that this is configured reporting in CELL_DCH?",
+    "Is 'a pilot entering the reporting range' acceptable shorthand for a Primary CPICH entering the reporting range?",
+    "Do engineers in your region say CPICH as 'C pitch' or spell it out, and is 'E C over N O' the natural reading of Ec/No?"
+  ]
+}

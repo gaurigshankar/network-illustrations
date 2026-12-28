@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T086",
+  "inputs_hash": "sha256:d47ee2e038885127f11a071abe37d51e043663b826a53dc82c3f7c3f68293ffc",
+  "titles": [
+    "3G Frequency Bands: Band I, II and VIII Explained",
+    "Is 3G Only 2100 MHz? UMTS Bands Explained",
+    "UMTS Band I vs Band VIII: Downlink Frequencies"
+  ],
+  "descriptions": {
+    "youtube": "Is 3G tied to 2100 MHz? Band I is well known, but the 3GPP specifications list other UMTS FDD bands too.\n\nRanges (uplink / downlink):\nBand I: 1920-1980 / 2110-2170 MHz\nBand II: 1850-1910 / 1930-1990 MHz\nBand V: 824-849 / 869-894 MHz\nBand VIII: 880-915 / 925-960 MHz\n\nSimplified or left out: the video covers FDD only and compares downlink ranges. Release 99 labels its two pairs (a) and (b); the band numbers came later. Release 7 lists Bands I to X, and we show three of them. A band being in the specification does not mean that a given operator or phone uses it. Spectrum refarming is not covered.\n\nSources:\n3GPP TS 25.101, Release 99, clause 5.2\n3GPP TS 25.101, Release 7, clause 5.2, Table 5.0\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Does a 3G downlink have to sit near 2100 MHz? No.\n\nBand I: 2110-2170 MHz\nBand II: 1930-1990 MHz\nBand VIII: 925-960 MHz\n\nThese are FDD downlink ranges from 3GPP TS 25.101. Check the band before assuming the frequency.\n\nNarration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#WCDMA",
+    "#Telecom",
+    "#RFEngineering",
+    "#Spectrum",
+    "#3GPP"
+  ],
+  "pinned_comment": "FDD uplink / downlink in MHz: Band I 1920-1980 / 2110-2170, Band II 1850-1910 / 1930-1990, Band V 824-849 / 869-894, Band VIII 880-915 / 925-960. Source: 3GPP TS 25.101, Release 7, Table 5.0. Which bands are deployed depends on the country and operator.",
+  "engagement_question": "Which 3G bands have you worked with on live sites?",
+  "references": [
+    "3GPP TS 25.101: UE radio transmission and reception (FDD), clause 5.2, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+    "UTRA FDD Frequency Bands, band table: https://telecomabc.com/u/umts-bands.html",
+    "3GPP TS 25.101: UE radio transmission and reception (FDD), clause 5.2, Table 5.0, PDF page 15: https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/07.18.00_60/ts_125101v071800p.pdf",
+    "3G UMTS WCDMA Frequency Bands & UARFCN, FDD band table (uplink column only relied on; its Band I downlink figure is wrong): https://www.electronics-notes.com/articles/connectivity/3g-umts/frequency-bands-channels-uarfcn.php",
+    "3GPP TS 25.101: UE radio transmission and reception (FDD), clause 5.2, Table 5.0, PDF page 15 (880-915 is the eighth value of the uplink row just above): https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/07.18.00_60/ts_125101v071800p.pdf",
+    "ECC Report 82: Compatibility study for UMTS operating within the GSM 900 and GSM 1800 frequency bands, clause 3.2, PDF page 5: https://docdb.cept.org/download/395"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T086-3g-spectrum-band-i-band-viii/20261227T194203Z-9a49a9/cover.png"
+}

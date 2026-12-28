@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T090",
+  "inputs_hash": "sha256:b422e92598c39de80a5efae1097ff2ed49ec46e34b353e5327f0310e34770b83",
+  "titles": [
+    "What CPICH RSCP Means in 3G",
+    "CPICH RSCP Explained: 3G Pilot Signal Strength",
+    "CPICH RSCP vs Ec/No in WCDMA"
+  ],
+  "descriptions": {
+    "youtube": "CPICH RSCP is the received power on one code, measured on a 3G FDD cell's primary pilot. This short follows that reading from the pilot to path loss and cell selection, and shows how it differs from Ec/No.\n\nSimplified or left out: this covers WCDMA FDD, based mainly on Release 99 specifications. TDD cells use P-CCPCH RSCP instead. Cell selection also checks quality (CPICH Ec/No) separately, and the full selection criterion is not shown. The division in Ec/No applies to linear power values; in dB terms it becomes a subtraction. The Release 19 text states that equality for a phone not using receiver diversity; the diversity case is not covered. Reporting steps and range are not covered.\n\nSources: 3GPP TS 25.215 (physical layer measurements, Release 99 and Release 19), TS 25.211 (physical channels), TS 25.304 (idle mode procedures), TS 25.331 (RRC protocol).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "How does a 3G FDD phone know how strongly a cell reaches it? It measures the received power on the primary pilot's code: CPICH RSCP, in dBm. Pilot transmit power minus RSCP gives path loss in dB. Ec/No is a different figure: without receiver diversity, it is the ratio of RSCP to carrier RSSI in linear power units. In dB terms, that becomes RSCP in dBm minus RSSI in dBm. Covers WCDMA FDD, mainly Release 99. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#3G",
+    "#WCDMA",
+    "#UMTS",
+    "#RSCP",
+    "#CPICH",
+    "#Telecom",
+    "#RFEngineering"
+  ],
+  "pinned_comment": "Quick recap for WCDMA FDD: path loss (dB) = Primary CPICH Tx power - CPICH RSCP, with RSCP in dBm. Without receiver diversity, Ec/No = CPICH RSCP / UTRA carrier RSSI, as a linear ratio. Cell selection checks the RSCP level and, separately, Ec/No quality. Sources: 3GPP TS 25.331, 25.215 and 25.304.",
+  "engagement_question": "When you check a 3G coverage problem, do you look at RSCP or Ec/No first, and why?",
+  "references": [
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.1 (CPICH RSCP), PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "ECC Report 103, RSCP section, PDF page 9: https://docdb.cept.org/download/444",
+    "RSCP vs. Ec/No vs. RSSI: Signal Strength and Quality in WCDMA, web page, 'Understanding the key metrics': https://www.rfwireless-world.com/terminology/rscp-vs-ec-no-vs-rssi",
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), clause 5.3.3.1, PDF page 25: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), clause 5.3.3.1.1, PDF page 26: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1 (CPICH Ec/No), PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "ECC Report 103, RSSI section, equation (1), PDF page 9: https://docdb.cept.org/download/444",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode, clause 5.2.3.1.2 (cell selection criterion S), PDF page 18: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 14.1.1, PDF page 777: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Radio Resource Control (RRC) protocol specification, clause 14.1.1, PDF page 777: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Physical layer; Measurements (FDD), clause 5.1.5: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/19.00.00_60/ts_125215v190000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T090-what-cpich-rscp-means-pilot-signal/20261227T204204Z-f9e743/cover.png"
+}

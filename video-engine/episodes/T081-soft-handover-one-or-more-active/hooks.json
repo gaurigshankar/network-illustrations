@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T081",
+  "inputs_hash": "sha256:e0b9efee9b19a4becd0b784561196463eecb9f71b437afae957c5e4d87f3a2e8",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In classic 3G, how can a phone change cells without first letting go of the network?",
+      "framework": "real question",
+      "payoff_beat": "The active set changes while at least one radio link stays.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In classic 3G, one phone can talk to several cells at the same time.",
+      "framework": "surprising fact",
+      "payoff_beat": "Those simultaneous links form the active set.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Soft or softer handover: what is the difference in classic 3G?",
+      "framework": "interview question",
+      "payoff_beat": "In softer handover, the links added and removed belong to the same Node B.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "In a 3G soft handover, which cells are in the phone's active set?",
+      "framework": "interview question",
+      "payoff_beat": "In conventional DPCH operation, the cells currently assigning the phone a downlink DPCH.",
+      "supporting_claim_ids": [
+        "c01",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A 3G phone is setting up new radio links. What happens to the old ones?",
+      "framework": "visible consequence",
+      "payoff_beat": "The phone should keep using the old links while it configures the new ones.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The question describes something viewers recognise, a phone changing cells while staying connected, and the last beat answers it. The story follows one idea: several links, then links added and removed, then the same-Node-B case. Uplink combining is left out because its source is an early 1999 draft and it would add a second idea."
+}

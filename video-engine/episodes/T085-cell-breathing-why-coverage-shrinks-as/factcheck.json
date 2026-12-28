@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "topic_id": "T085",
+  "content_hash": "sha256:bf0d6ccf022c598470c8bccdce7712eb1ed89aa296991cadc999d24ffc31d6ed",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: b02: core-map, but the new call must be the one that lights up. At any moment only one route is bright, so use exactly two steps: first Call A to Node B, text \"Calls already running\"; then New call to Node B, kind packet, text \"New call adds interference\", held to the end of the beat. After it, one bad mark on Node B, where the interference is received. No later step for Call A or Call B. Keep every other beat and the narration as they are.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture fix for b02 only, so the story and narration stay unchanged. It fits c01: the new call is what raises interference for the ongoing calls, so it should be the lit route. Storyboard step: use exactly two steps in the b02 core-map. First Call A to Node B, text \"Calls already running\"; then New call to Node B, kind packet, text \"New call adds interference\", held to the end of the beat. After that, put one bad mark on Node B, where the uplink interference is received. No later step for Call A or Call B, and keep every other beat as it is. The mark should read as added interference, not as a failed Node B or dropped calls, because c01 says only that interference rises and quality is affected."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: b05 only: use power-stack instead of radio-band share, because its labels are large. One bar, three parts from the bottom up named 'Other', 'Load margin' shortened to at most 10 characters if needed (for example 'Interf.' is not allowed: use the word the narration uses, or 'Load'), and 'Path loss'. Total 'Budget'. The stack height stays the same in every stage: the interference part grows by exactly what the path loss part gives up, and 'Other' never changes. Keep every other scene as it is and do not change the narration.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture-only change, so the story and narration stay exactly as they are. For the storyboard step, b05 only: replace radio-band share with power-stack, one bar, total 'Budget', parts from the bottom up 'Other', 'Load' and 'Path loss'. 'Load' fits the 10-character limit and avoids 'Interf.'. Keep the stack height the same in every stage, never change 'Other', and grow 'Load' by exactly what 'Path loss' gives up. This matches c05, which says interference cuts into the propagation loss available in the link budget. Keep every other scene as it is."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "In CDMA networks, each new call raises interference for the other ongoing calls.",
+          "problem": "This reads as applying to every other call in a CDMA network, including calls on separate carriers or time slots. The interference relationship depends on shared radio resources and the receiver.",
+          "correction": "In a shared CDMA radio channel, a new call can add interference for other calls using the same resources.",
+          "source_url": "https://www.itu.int/dms_pub/itu-r/opb/rep/r-rep-m.2038-2004-pdf-e.pdf",
+          "locator": "Section 3.1.3, page 8",
+          "source_quote": "interference from other CDMA signals present in the time slot",
+          "quote_verified": true,
+          "action": "rejected",
+          "reason": "The line restates 3GPP TR 25.922 clause 6.1 (c01): 'in cdma networks ... each new call increases the interference level of all other ongoing calls'. The draft is already slightly softer, since it drops 'all'. The checker's quote is about signals within a time slot in W-CDMA TDD, a system the description already sets apart. It does not contradict the 3GPP statement, and the proposed 'shared radio channel' and 'same resources' wording is not in any supplied excerpt."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "major",
+          "quote": "In one ITU uplink example, about eleven voice users add half a decibel. About thirty-seven add two.",
+          "problem": "The model includes interference from other cells, assumed to be 55% of own-cell interference. The wording attributes the entire rise to the stated users alone.",
+          "correction": "In one ITU uplink model, about eleven voice users per cell correspond to a half-decibel noise rise; about thirty-seven correspond to two decibels, including assumed interference from other cells.",
+          "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1654-0-200306-I!!PDF-E.pdf",
+          "locator": "Appendix 1 to Annex 1, Stage 1, Tables 1 and 2, pages 12–13",
+          "source_quote": "Other cell to own cell interference ratio, i, for macro cell",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows the ITU-R model includes an other-cell to own-cell interference ratio, so 'add' wrongly credits the whole rise to the stated users. The table (c04) only pairs user counts with noise rises. The narration now says the counts 'match' a noise rise, and the description notes the other-cell term through new claim c10. The 55% value is left out because the verified quote does not contain it."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "major",
+          "quote": "In CDMA networks, each new call adds interference.",
+          "problem": "Both the YouTube and Instagram descriptions state this without limiting it to calls sharing radio resources, implying that a new call interferes with all calls throughout a CDMA network.",
+          "correction": "In a shared CDMA radio channel, a new call can add interference for other calls using the same resources.",
+          "source_url": "https://www.itu.int/dms_pub/itu-r/opb/rep/r-rep-m.2038-2004-pdf-e.pdf",
+          "locator": "Section 3.1.3, page 8",
+          "source_quote": "interference from other CDMA signals present in the time slot",
+          "quote_verified": true,
+          "action": "rejected",
+          "reason": "Same point as F1. The sentence in both descriptions is supported by the 3GPP excerpt in c01, which makes the statement for CDMA networks in general. Neither description says a call affects every call in the network, and the YouTube text already limits the scope to systems such as classic 3G WCDMA and notes the TDD exception."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c10"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "ITU-R M.1654 states the range reduction while studying satellite broadcasting interference into terrestrial systems. Is it fair to apply the same link budget effect to the CDMA system's own load-driven interference, as the narration does?",
+    "The ITU handbook excerpt uses the term 'cell breathing' without defining it. Is 'range can shrink as load grows' an accurate short definition?",
+    "Is 'that leaves less path loss in the link budget' clear and correct shorthand for a lower maximum allowable path loss?",
+    "Is it acceptable to round 10.7 and 36.5 voice users to 'about eleven' and 'about thirty-seven', and to say they 'match' noise rises of 0.5 dB and 2 dB, with the other-cell interference in the model explained only in the description?",
+    "Is 'each new call raises interference for the other ongoing calls', which follows 3GPP TR 25.922, acceptable without adding that the calls share the same carrier?",
+    "Is '3G' in the hook acceptable given that the ITU handbook describes IMT-2000 CDMA TDD, with its TDMA structure and joint detection, as not suffering from cell breathing?"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "topic_id": "T082",
+  "inputs_hash": "sha256:f433edbf224e3cc3e00e08cb37350dcbd79e3c72097442dbe2dad38a8ab9b91d",
+  "learning_outcome": "The viewer can explain that a UMTS FDD phone compares cells by measuring each cell's Primary CPICH, and can tell RSCP from Ec/No.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In UMTS FDD, how does a phone compare one cell with another?",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Each cell broadcasts one Primary CPICH, a common pilot, across the entire cell.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "CPICH",
+          "say": "C pitch"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "It runs at a fixed rate and carries a pre-defined bit sequence.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "The phone measures the pilot's received code power, RSCP. In Release 99, divide that by carrier RSSI to get Ec/No.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        },
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        },
+        {
+          "term": "RSSI",
+          "say": "R S S I"
+        },
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "Averaged Ec/No or RSCP feeds cell reselection. Separately, event 1A reports a pilot entering the reporting range.",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        },
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        },
+        {
+          "term": "1A",
+          "say": "one A"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So the phone compares cells by measuring their pilots.",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "topic_id": "T095",
+  "inputs_hash": "sha256:99bb19232f446e284ac12747ab0db2d60dc5ce789ae60fe4a3f8fb4d9dcbdbfb",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "10/10"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Accept the point. Remove reportStrongestCellsForSON, and any statement that it is an exception to the LTE neighbour blacklist, from the description, captions and pinned comment. Keep the published text to 3G and to the claims used in the narration.",
+          "fix": "The note says it was written by the assistant, not the channel owner, so it was also judged on merit. The SON reporting rule (c11) is never narrated and is a side detail, so removing it loses nothing the story needs. The SON sentence and its clause 5.5.4.1 source are gone from the description; the Instagram caption and pinned comment never mentioned SON. To keep published text to the narrated claims, the statements about blacklisted cells (c08) and blind handover (c06, clause 10.2.3) were also removed; the description now names both only as topics not covered. 'Keep to 3G and to the claims used in the narration' was read as keeping the 3G scope text plus the narrated LTE claims, because the narration itself covers LTE. Narration, hooks and titles are unchanged. For the storyboard step: the beat 2 on-screen line 'Normal mobility reporting: blacklist applies' is supported by c08 and does not claim a SON exception, but it now shows a point that neither the narration nor the published text covers, so consider replacing it with a line on the configured frequencies.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The narration and graphic present the Release 99 restriction as a general 3G rule. Later UMTS releases support inter-frequency detected-set measurement and reporting for capable phones under applicable configuration. The graphic's unqualified “yes” also suggests same-frequency reporting is automatic.",
+          "fix": "Narration: “In UMTS Release 99, detected-set reports are limited to same-frequency measurements in CELL_DCH.” Graphic: “Release 99: same frequency may be reported; other frequency is not reported as a detected-set cell.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Both descriptions state the restriction as a general 3G fact. The later mention of Release 99 does not make clear that later UMTS releases can support inter-frequency detected-set reporting.",
+          "fix": "Replace both passages with: “In UMTS Release 99, detected-set reporting applies only to same-frequency measurements in CELL_DCH.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The cited restriction applies specifically to reporting measurements of detected-set cells. It does not establish a general rule for every cell absent from a particular measurement selection. In Release 99, detected-set membership is defined by absence from both CELL_INFO_LIST and the active set; the separately configured Cells for measurement can select a subset of monitored-set cells.",
+          "fix": "Narration: “In UMTS Release 99, detected-set measurement reporting applies only to same-frequency measurements in CELL_DCH.” On-screen: “Detected set: same frequency, CELL_DCH.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The label can imply that membership in the detected set is restricted to same-frequency cells and CELL_DCH. Those restrictions apply to reporting detected-set measurements; the specification defines the set separately.",
+          "fix": "Detected-set reporting: same frequency, CELL_DCH.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The 'Base station' and 'Can follow up' labels are much smaller than the 'Phone' label and hard to read on a phone. 'Detected set' in b04 is similarly tiny.",
+          "fix": "Enlarge these labels to match the 'Phone' and 'Serving' size, widening the boxes or wrapping onto two lines if needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "In the first b04 frame, the envelope sits on the dotted line between the 'Detected set' cell and the phone. In the next frame it travels to 'Serving'. A cold viewer could think the phone also sends a report to the detected cell, or receives one from it.",
+          "fix": "Show the detected cell being measured with a signal pulse or waves, not an envelope. Keep the envelope only for the report from the phone to the serving cell.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The narration says 'physical cell identity, not the global one', but the screen shows only the acronyms 'PCI' and 'ECGI'. A cold viewer may not connect them with the spoken words.",
+          "fix": "Label the arrow 'Physical cell ID (PCI)' with 'no global ID (ECGI)' underneath.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The opening shows a phone and an unlisted cell with question marks. The ending switches to an abstract panel of three lamps (Listed, Detected, Report), so the opening picture is never visibly answered.",
+          "fix": "Return to the opening scene with the 'Unlisted' tower and phone, replace the question marks with a 'Detected' tick, and keep the 'Reporting has rules' line.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

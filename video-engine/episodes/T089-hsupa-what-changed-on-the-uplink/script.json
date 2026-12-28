@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "topic_id": "T089",
+  "inputs_hash": "sha256:b1e7e76730f424e7050a622562b4d0753fcbaac0c5b540c269a93a0838b47fd9",
+  "learning_outcome": "Explain how Release 6 enhanced uplink (HSUPA) lets the Node B control uplink sending within RNC limits, using a scheduling grant for scheduled data, and what the phone's happy bit reports.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "With HSUPA, a 3G phone can tell the network it's unhappy using one bit. Unhappy about what?",
+      "claim_ids": [
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "HSUPA",
+          "say": "H S U P A"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "This Release 6 enhanced uplink lets the Node B control how much phones may send, within RNC limits.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node bee"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "For scheduled data, a scheduling grant comes down, giving the maximum uplink resources the phone may use.",
+      "claim_ids": [
+        "c05",
+        "c08",
+        "c09"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "The Node B is part of hybrid ARQ too: packets received with errors are rapidly retransmitted.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node bee"
+        },
+        {
+          "term": "ARQ",
+          "say": "A R Q"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "And the unhappy bit? It says the phone isn't satisfied with its current serving grant.",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

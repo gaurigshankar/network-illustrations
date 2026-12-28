@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T098",
+  "inputs_hash": "sha256:0ab4c37d42b85c33cc7788b16e17e0291a3c3bd5a6def2d705d13c9ea3938462",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A 3G call drops. Which four radio checks would you try first?",
+      "framework": "Practical question",
+      "payoff_beat": "The last beat names the four checks, then points beyond radio.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04",
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In classic 3G, a timer can expire just before the phone declares radio link failure. What led there?",
+      "framework": "Work backwards from the symptom",
+      "payoff_beat": "The four checks give places to look for what led to the failure.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Interview question: a 3G call drops. Where do you look first?",
+      "framework": "Interview prompt",
+      "payoff_beat": "A four-part radio answer, plus the core-side caveat.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04",
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A 3G phone detects a cell that is missing from its list. Could that matter when calls drop?",
+      "framework": "Specific clue",
+      "payoff_beat": "The neighbour check covers detected cells outside the phone's list.",
+      "supporting_claim_ids": [
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A 3G call drops. Is it really a radio problem?",
+      "framework": "Challenge the assumption",
+      "payoff_beat": "The last beat shows a reset from the core can release radio resources too.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The chosen hook starts from a symptom engineers recognise and asks a question the last beat answers. The checks are phrased as questions because the claims define measurements and procedures; they do not prove that any one of them causes a given drop. The story moves from the failure, through two pairs of checks, to a recap with a core-side caveat."
+}

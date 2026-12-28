@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "topic_id": "T098",
+  "inputs_hash": "sha256:5559cf788c8b8312be5b695e2d1eb2bd5c924ad3a251d8ab50d3a03a9153cdea",
+  "learning_outcome": "Name four radio-side hypotheses to test for a dropped 3G call (coverage, interference, neighbours, soft handover), and remember that the core side can release radio resources too.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A 3G call drops. Which four radio checks would you try first?",
+      "claim_ids": [
+        "c03",
+        "c04",
+        "c05",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In classic 3G, losing sync can start timer T313. If it expires, the phone declares radio link failure.",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "T313",
+          "say": "T three thirteen"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Check coverage: how strong is the pilot? Then interference: how much total wideband power does the base station measure?",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Neighbours: is a detected cell missing from the phone's list? Then soft handover: did the active set update?",
+      "claim_ids": [
+        "c09",
+        "c06",
+        "c10"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Coverage, interference, neighbours, soft handover. Then look wider: a reset from the core can release radio resources too.",
+      "claim_ids": [
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07",
+        "c10"
+      ]
+    }
+  ]
+}

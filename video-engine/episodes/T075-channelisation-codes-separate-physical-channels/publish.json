@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T075",
+  "inputs_hash": "sha256:96dc51792033913054f66036edb2cf6067ecb563652e31f19f72db1eb4ad8077",
+  "titles": [
+    "WCDMA Channelisation Codes: Uplink vs Downlink",
+    "Why 3G Uplink Users Interfere With Each Other",
+    "OVSF Codes in WCDMA: What Do They Separate?"
+  ],
+  "descriptions": {
+    "youtube": "In WCDMA FDD, uplink and downlink use the same family of channelisation codes, called OVSF codes. On the downlink, suitably allocated codes preserve orthogonality between physical channels that share the same scrambling code. On the uplink they preserve it between one user's own physical channels. Different UEs are separated by scrambling codes, and other users' signals are seen as interference.\n\nWhat is simplified or left out:\n- This covers Release 99 WCDMA FDD, not TDD.\n- Codes in the tree cannot all be used at the same time. Using a downlink code depends on no other code being in use on its path to the root of the tree or in the sub-tree below it. The video does not go into this allocation.\n- Some downlink channels can use a secondary scrambling code. They are not orthogonal to the code tree under the primary scrambling code.\n- The Synchronisation Channel (SCH) is an exception: it does not go through the normal downlink spreading operation.\n- Downlink orthogonality is partly lost through multipath propagation.\n- The uplink interference description follows 3GPP's system model. Receivers using techniques such as multi-user detection can be treated differently.\n- The design of scrambling codes is not covered.\n\nSources:\n- 3GPP TS 25.213, Spreading and modulation (FDD), Release 99, clauses 4.3.1.1, 5.1, 5.2.1 and 5.2.2\n- 3GPP TS 25.201, Physical layer - general description, Release 99, clause 4.2.3\n- 3GPP TR 25.942, RF system scenarios, Release 99, clauses 5.1.6.2.2 and 5.1.6.3.2\n- 3GPP TR 25.922 V3.6.0, Release 99, clause 8.1.1\n- ETSI TR 102 277 V1.2.1, clauses 5.3.7.3 and B.3.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Same code family, two different jobs. In classic WCDMA FDD, suitably allocated channelisation codes normally keep downlink channels orthogonal when they share a scrambling code. On the uplink, they separate one user's own channels, while scrambling codes separate different phones. Other users' signals still add up as interference. Multipath also partly breaks downlink orthogonality. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#OVSF",
+    "#Telecom",
+    "#RAN",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Quick recap for WCDMA FDD: uplink channelisation codes separate one user's own channels, and scrambling codes separate different UEs. On the downlink, the orthogonality applies between channels under the same scrambling code, with suitably allocated codes. One downlink exception is the SCH, which does not go through the normal spreading operation. Sources: 3GPP TS 25.213, TS 25.201, TR 25.942, TR 25.922 and ETSI TR 102 277.",
+  "engagement_question": "In an interview, how would you explain the difference between channelisation codes and scrambling codes on the WCDMA uplink?",
+  "references": [
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 4.3.1.1, PDF page 11: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "TELCOM 2720 Slides 12: UMTS, PDF page 7: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 5.2.1, PDF page 20: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "Introduction to WCDMA (lecture slides), PDF page 27: http://www.comlab.hut.fi/opetus/238/lecture4_Intro_to_WCDMA.pdf",
+    "3GPP TR 25.942: RF system scenarios, clause 5.1.6.3.2, PDF page 30: https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+    "Orthogonality Factor in WCDMA Downlinks in Urban Macrocellular Environments (Mehta, Molisch, Greenstein), abstract, PDF page 1: https://www.merl.com/publications/docs/TR2005-100.pdf",
+    "Introduction to WCDMA (lecture slides), PDF page 25: http://www.comlab.hut.fi/opetus/238/lecture4_Intro_to_WCDMA.pdf",
+    "3GPP TS 25.201: Physical layer - general description, clause 4.2.3, PDF page 10: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 5.1, PDF page 19: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "ETSI TR 102 277, clause B.3.1, Downlink code allocation: https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+    "3GPP TR 25.922: Radio resource management strategies, clause 8.1.1, printed page 32: https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/03.06.00_60/tr_125922v030600p.pdf",
+    "ETSI TR 102 277, clause 5.3.7.3: https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+    "3GPP TR 25.942: RF system scenarios, Clause 5.1.6.2.2, printed page 28, PDF page 29: https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T075-channelisation-codes-separate-physical-channels/20261227T073302Z-3af655/cover.png"
+}

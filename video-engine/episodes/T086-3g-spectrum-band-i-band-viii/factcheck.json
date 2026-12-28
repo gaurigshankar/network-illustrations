@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "topic_id": "T086",
+  "content_hash": "sha256:81495f749d721738338c799fc1e34a961a374473603fdd457e8a0967ab959cdb",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: b02: keep the vertical Node B to Phone downlink used in b01 (core-map, tower above phone, one route from tower to phone) and give 2110-2170 MHz in the step text. No path-spans in b02 and no line from a device to the end of a frequency bar. Keep every other beat and the narration as they are.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture-only change for the storyboard step. The note says it was written by the assistant rather than the channel owner, so it was judged on its merits: b02 should keep the vertical Node B to phone downlink from b01 (core-map, tower above phone, one route from tower to phone) and give 2110-2170 MHz in the step text, which c01 supports. No path-spans, and no line from a device to the end of a frequency bar. Other beats and all narration stay as they are."
+        },
+        {
+          "finding": "F2",
+          "where": "b05",
+          "severity": "minor",
+          "quote": "Then assume the frequency",
+          "problem": "The operating band identifies a frequency range. The actual carrier frequency depends on the assigned radio channel.",
+          "correction": "Then check the frequency range",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/07.18.00_60/ts_125101v071800p.pdf",
+          "locator": "Clause 5.4.3, Channel number, PDF page 16",
+          "source_quote": "The carrier frequency is designated by the UTRA Absolute Radio Frequency Channel Number (UARFCN).",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 25.101 clause 5.4.3 says the carrier frequency is designated by the UARFCN, so the band gives a range and not one frequency. This is a picture label, so the storyboard step should change the b05 detail 'Then assume the frequency' to 'Then check the frequency range'. The narration only says to check the band before assuming the frequency, which does not claim that the band fixes the carrier, so it is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c04"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it accurate to say that Release 99 pairs (a) and (b) in TS 25.101 became Band I and Band II? The ranges match, but the numbering link is not stated in the supplied Release 99 excerpt.",
+    "Please confirm the Band VIII uplink of 880-915 MHz in Release 7 Table 5.0. It appears in the description and pinned comment, but the supplied excerpts do not show that value.",
+    "Is it clear enough that the video covers UTRA FDD only, given that the narration says 3G and FDD is named only in the description and caption?"
+  ]
+}

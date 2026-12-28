@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "topic_id": "T079",
+  "inputs_hash": "sha256:07c15b30fb46b31ed7f3774684293be4a3a3eea28c0102bc74715ae4145a6a3f",
+  "learning_outcome": "Explain why UMTS cells can share a carrier: scrambling codes tell cells apart, while processing gain, power control and admission control deal with the interference that remains.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In 3G UMTS, neighbouring cells can share one carrier frequency. What keeps the signals usable?",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In FDD mode, scrambling codes tell cells apart. But the neighbour's interference still arrives.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Despreading helps: its processing gain multiplies the signal-to-interference ratio.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Fast uplink power control adjusts each phone's power to hold that ratio at a target.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "Each new call adds interference for the others, so admission must be controlled.",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So codes identify the cell. Processing gain, power control and admission control manage the interference.",
+      "claim_ids": [
+        "c02",
+        "c04",
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

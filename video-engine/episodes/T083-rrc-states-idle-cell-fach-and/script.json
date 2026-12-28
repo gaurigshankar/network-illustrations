@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "topic_id": "T083",
+  "inputs_hash": "sha256:c222139f5c589415ac6645fc6d3e6862238ba371ff0f700e1f2c7cb80b22593a",
+  "learning_outcome": "Tell Idle, CELL_FACH and CELL_DCH apart by whether the UE has an RRC connection and whether it has a dedicated physical channel.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In classic 3G, a phone can be connected without a dedicated physical channel. What does it use?",
+      "claim_ids": [
+        "c04",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Idle, the radio connection is closed. UTRAN has no information of its own about that phone.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Setting up an RRC connection gives the phone a temporary radio identity.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In Cell DCH, it gets a dedicated physical channel each way.",
+      "claim_ids": [
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "DCH",
+          "say": "D C H"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "In Cell FACH, it monitors a FACH downlink and sends on a common or shared uplink.",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "FACH",
+          "say": "fatch"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So Cell FACH is connected, using common or shared channels.",
+      "claim_ids": [
+        "c04",
+        "c06",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "FACH",
+          "say": "fatch"
+        }
+      ]
+    }
+  ]
+}

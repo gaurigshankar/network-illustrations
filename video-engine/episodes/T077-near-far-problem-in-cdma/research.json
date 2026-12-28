@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "topic_id": "T077",
+  "inputs_hash": "sha256:df4bb91ba239c385d8785d16880f22cac902f95e53247ae920ab24877e15bf8a",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "UMTS (WCDMA) uses direct-sequence CDMA, with information spread over approximately 5 MHz of bandwidth.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.1, PDF page 9",
+        "excerpt": "the access scheme is direct-sequence code division multiple access (ds-cdma) with information spread over approximately 5 mhz bandwidth, thus also often denoted as wideband cdma (wcdma) due that nature.",
+        "version": "3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The near-far symptom: a mobile far from its own base station transmits at high power, and if it comes close to another receiving base station it can interfere there. The source describes this for coexisting FDD/TDD systems, not two phones in one cell; the same-cell version rests on the Tier 2 cross-checks.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+        "locator": "clause 4.3 (mobile station to base station), PDF page 16",
+        "excerpt": "a mobile station, when far away from its base station, transmits at high power. if it comes close to a receiving base station, interference can occur.",
+        "version": "3.3.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7f039f6519427375f6146246c23d1e972c8e76d6174b245f0cb248dbcb91f119"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 9: IS-95 (cdmaOne)",
+          "publication": "University of Pittsburgh, D. Tipper",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+          "locator": "PDF page 31",
+          "excerpt": "as users transmit at the same time and frequency, a user close to the base station may drown the signal of a user far away from the base station",
+          "release": "IS-95",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems",
+          "publication": "Tse and Viswanath (Cambridge University Press), author copy at Stanford",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3, PDF page 10",
+          "excerpt": "this is so that the interference from users closer to the base-station will not overwhelm users further away (the so-called near–far problem).",
+          "release": "IS-95",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c03",
+      "text": "The fix in UMTS uplink: inner-loop power control adjusts the phone's transmit power to keep the received signal-to-interference ratio at a set target.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.2.1, PDF page 13",
+        "excerpt": "the uplink inner-loop power control adjusts the ue transmit power in order to keep the received uplink signal-to-interference ratio (sir) at a given sir target, sirtarget.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems",
+          "publication": "Tse and Viswanath (Cambridge University Press), author copy at Stanford",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3, PDF page 10",
+          "excerpt": "within the same cell to ensure that the received power of each user is no more than the minimum level needed for demodulation.",
+          "release": "IS-95",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "UMTS WCDMA / HSPA (course slides)",
+          "publication": "National Chengchi University",
+          "type": "other",
+          "url": "https://www.cs.nccu.edu.tw/~jang/teaching/IntroWirelessComm_files/UMTS%20WCDMA%20HSPA.pdf",
+          "locator": "PDF page 25",
+          "excerpt": "near-far effect in the uplink direction without pc received power levels would be unequal",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The base station side sends TPC command 0 when the measured SIR is above target and 1 when it is below (0 means lower power, 1 means raise it; the up/down meaning is from the cross-check).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.2.1, PDF page 13",
+        "excerpt": "if sirest > sirtarget then the tpc command to transmit is \"0\", while if sirest < sirtarget then the tpc command to transmit is \"1\".",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS WCDMA / HSPA (course slides)",
+          "publication": "National Chengchi University",
+          "type": "other",
+          "url": "https://www.cs.nccu.edu.tw/~jang/teaching/IntroWirelessComm_files/UMTS%20WCDMA%20HSPA.pdf",
+          "locator": "PDF page 86",
+          "excerpt": "fast power control if sir < sirtarget, send \"power up\" command to ms",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "A 10 ms UMTS FDD uplink frame has 15 slots, each one power-control period, which works out to 1500 power-control periods per second.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.2.1, PDF page 11",
+        "excerpt": "each radio frame of length 10 ms is split into 15 slots, each of length tslot = 2560 chips, corresponding to one power-control period.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS WCDMA / HSPA (course slides)",
+          "publication": "National Chengchi University",
+          "type": "other",
+          "url": "https://www.cs.nccu.edu.tw/~jang/teaching/IntroWirelessComm_files/UMTS%20WCDMA%20HSPA.pdf",
+          "locator": "PDF page 30",
+          "excerpt": "executed at a rate of 1500 times per second (1.5 khz) for each ms",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "A UMTS FDD phone must be able to turn its output down to below -50 dBm.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+        "locator": "clause 6.4.3.1, PDF page 16",
+        "excerpt": "the minimum output power is defined as the mean power in one time slot. the minimum output power shall be less than -50 dbm.",
+        "version": "3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:96a9a512d64b8cebd6ec7280c13b2bdfc08c08732afc87fc1b0ac5a63951a9a9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "UMTS FDD phone power classes 1 to 4 have nominal maximum outputs of +33, +27, +24 and +21 dBm.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+        "locator": "clause 6.2.1, Table 6.1, PDF page 14",
+        "excerpt": "table 6.1: ue power classes power class 1 2 3 4 nominal maximum output power +33 dbm +27 dbm +24 dbm +21 dbm",
+        "version": "3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:96a9a512d64b8cebd6ec7280c13b2bdfc08c08732afc87fc1b0ac5a63951a9a9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The 10 ms, 15-slot uplink frame structure in TS 25.211 clause 5.2.1 is that of the uplink dedicated physical channels in UMTS FDD.",
+      "kind": "fact",
+      "source": {
+        "title": "Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "3GPP TS 25.211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.2.1",
+        "excerpt": "Figure 1 shows the frame structure of the uplink dedicated physical channels.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c12",
+      "text": "The mobile-to-base-station interference case in TR 25.942 covers mobiles and base stations each operating in FDD or TDD, giving four scenarios, so it is not limited to mixed duplex modes.",
+      "kind": "fact",
+      "source": {
+        "title": "RF system scenarios",
+        "publication": "3GPP TR 25.942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+        "locator": "Clause 4.3(a), Figure 3, printed page 15",
+        "excerpt": "Both the mobile and the base stations can operate in FDD and TDD modes, thus four scenarios are to be considered",
+        "version": "3.3.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7f039f6519427375f6146246c23d1e972c8e76d6174b245f0cb248dbcb91f119"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c11",
+      "text": "In UMTS FDD uplink inner-loop power control, the serving cells generate the TPC (transmit power control) commands.",
+      "kind": "fact",
+      "source": {
+        "title": "Physical layer procedures (FDD)",
+        "publication": "3GPP TS 25.214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "Clause 5.1.2.2.1, printed page 12",
+        "excerpt": "The serving cells should then generate TPC commands",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "In Release 99 UMTS, inner-loop uplink power control applies to FDD mode; TDD mode uses open loop in the uplink and inner loop in the downlink.",
+      "kind": "fact",
+      "source": {
+        "title": "Physical layer - general description",
+        "publication": "3GPP TS 25.201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.03.00_60/ts_125201v030300p.pdf",
+        "locator": "clause 4.2.4, page 9",
+        "excerpt": "The power control, inner loop for FDD mode, and for TDD mode open loop in uplink and inner loop in downlink.",
+        "version": "3.3.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:57af0befc48ac785bb3a5e0ac6adda144d109be578dc2d23567bd2e31a8aa8de"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "The UMTS FDD uplink frame structure with 15 slots per 10 ms frame is that of the uplink dedicated physical channels.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "3GPP TS 25.211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.2.1, page 10, Figure 1",
+        "excerpt": "Figure 1 shows the frame structure of the uplink dedicated physical channels.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'The close phone is doing something wrong or transmitting on the wrong channel.' Same-cell users share the same time and frequency; the problem is only the unequal received level (Pitt slides, IS-95).",
+    "'Power control makes every phone transmit the same power.' The aim is at the receiver: TS 25.214 holds received uplink SIR at a target, so a near phone and a far phone transmit at very different powers.",
+    "'Power control equalises received power exactly, for every user.' UMTS targets SIR, and the target is set per connection by an outer loop, so different services can arrive at different levels. Say 'just enough', not 'all identical'.",
+    "'The rate is 800 per second.' That is IS-95 (Tse p.19). UMTS FDD is 1500 per second.",
+    "'Downlink has the same near-far problem.' The classic problem is uplink. An ETSI study (TR 101 146, p.66) notes a different downlink variant caused by non-orthogonality, so do not say the downlink can never have one."
+  ],
+  "surprising_facts": [
+    "The UMTS uplink power command comes once per slot, 15 slots per 10 ms frame: 1500 times a second (c05).",
+    "A class 3 phone's range runs from +24 dBm down to below -50 dBm, more than 74 dB, a ratio of over 25 million to 1 (my arithmetic from c06 and c07; class 4 gives more than 71 dB).",
+    "Nearby and cell-edge users' channel attenuation can differ by many tens of dB (Tse p.11, Tier 2 only: 'the channel attenuation of nearby and cell edge users can differ by many tens of dbs').",
+    "IS-95 closed-loop control ran at 800 Hz with 1 dB steps (Tse p.19, Tier 2), about half the UMTS rate."
+  ],
+  "visual_opportunities": [
+    "Base station in the middle, one phone close and one far, both at full power: two level bars at the receiver, the near one towering and swallowing the far one. This is the symptom, to be shown before the fix in 03-09.",
+    "Same scene as overlapping signals in one shared 5 MHz band, with the far signal disappearing under the near one.",
+    "Phone-power versus received-level split view: unequal transmit bars, unequal distances, unequal arrival. Keep the fix for the next episode, or show it as a one-line teaser: the near phone is told to turn down.",
+    "A distance slider: the near phone walks closer and the far phone's signal-to-interference meter falls below its target line."
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "topic_id": "T075",
+  "inputs_hash": "sha256:96dc51792033913054f66036edb2cf6067ecb563652e31f19f72db1eb4ad8077",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "10/10"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "Downlink orthogonality is preserved between appropriately allocated channels sharing a scrambling code. Channels using different scrambling codes can interfere even within the same cell and without multipath. Release 99 supports secondary scrambling codes.",
+          "fix": "Narration: On the downlink, channelisation codes preserve orthogonality within the same scrambling code, even at different rates. Visual label: Orthogonal within one scrambling code.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The YouTube and Instagram descriptions omit the shared scrambling code condition. Release 99 permits multiple downlink scrambling codes within a cell.",
+          "fix": "On the downlink, they preserve orthogonality between appropriately allocated physical channels sharing the same scrambling code before radio propagation.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The uplink interference calculation supporting c04 appears in clause 5.1.6.2.2. Clause 5.1.6.3 concerns downlink power control.",
+          "fix": "3GPP TR 25.942, RF system scenarios, Release 99, clauses 5.1.6.2.2 and 5.1.6.3.2",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "Distinct OVSF codes sharing a scrambling code are not automatically mutually orthogonal. An ancestor and descendant in the OVSF tree cannot be allocated simultaneously while preserving orthogonality. The transition to “All three: orthogonal” implies that distinct codes alone are sufficient.",
+          "fix": "Each has a mutually orthogonal code.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The shared scrambling code is a necessary condition for the stated code-tree orthogonality. The channelisation codes must also be appropriately allocated. Apply the same qualification to the Instagram description and quick recap.",
+          "fix": "On the downlink, appropriately allocated OVSF codes preserve orthogonality at transmission between physical channels sharing the same scrambling code.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The c04 evidence locator identifies the downlink power-control section. The quoted uplink interference statement appears in clause 5.1.6.2.2. The YouTube source list already gives the correct clause.",
+          "fix": "3GPP TR 25.942 V3.3.0, clause 5.1.6.2.2, PDF page 29.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Beat b06 needs a plain title such as \"Orthogonal within one user\" and a picture that names what is and is not kept in order: one user's own channels are orthogonal to each other; signals of different users are not, and they add up as interference at the Node B. No ticks on the phones. Keep the narration unless a claim requires a change.",
+          "fix": "The note says it was written by the assistant, not the author, so it was judged on evidence rather than as an owner instruction. The evidence supports it: c01 limits the stated orthogonality to one user's own physical channels, and c04/c10 say other users' signals are summed and seen as interference. For the storyboard step: title b06 'Orthogonal within one user', show one user's own channels as orthogonal to each other, show different users' signals adding up as interference at the Node B, and put no ticks on the phones. The narration is unchanged because no claim requires a change. c10 is now also cited on b06 to support the interference part of the picture.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The label spans the radio path to Node B and may imply that same-user channel orthogonality is preserved at reception. Uplink multipath can also degrade orthogonality.",
+          "fix": "Orthogonal as transmitted",
+          "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The evidence citation for c04 points to the downlink section. The publication copy already lists the correct uplink clause.",
+          "fix": "Clause 5.1.6.2.2, printed page 28, PDF page 29.",
+          "status": "fixed"
+        },
+        {
+          "id": "f10",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Beat b06: keep the core-map picture, but remove the label from both links (no text on any line), because the red X packet stops on top of the 'B: orthogonal' pill and hides it. Say 'Own channels: orthogonal' and 'A vs B: not orthogonal' only in the step captions. Change nothing else.",
+          "fix": "Picture-only fix for the storyboard step: in beat b06 keep the core-map picture, remove the label from both links so no line carries text, and state 'Own channels: orthogonal' and 'A vs B: not orthogonal' only in the step captions. The red X packet currently stops on the 'B: orthogonal' pill and hides it. Change nothing else. The story text is unaffected and stays unchanged.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The downlink picture is three identical green lamps in a box, with no Node B, phone or direction. Nothing visual shows that this is the downlink or that the channels are kept apart; only the text says so.",
+          "fix": "Show Node B sending to a phone, with three distinct, separate channel lanes inside one bracket labelled \"One scrambling code\".",
+          "status": "open"
+        },
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The question-mark badge beside Node B in the opening frame is a tiny dot that is unreadable on a phone, so the hook's question has little visual presence.",
+          "fix": "Draw the \"?\" badge at the same size as the later red X badge or larger.",
+          "status": "open"
+        },
+        {
+          "id": "f13",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The \"Partial overlap\" tag is much smaller than the other labels and sits below the timeline, off to the right, so it is not clearly tied to the two copies. It is the key point of the beat.",
+          "fix": "Enlarge the tag and place it between the direct copy and the echo, or draw the overlapping span of the two arrivals and label that.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f14",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The subtitle \"SCH not spread this way\" sits under the title for the whole beat. The narration never mentions SCH, so a new viewer is pulled to an unexplained exception before the main idea.",
+          "fix": "Remove the subtitle, or move it to a small footnote that appears after the orthogonality point has landed.",
+          "status": "open"
+        },
+        {
+          "id": "f15",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The boxed label \"Another code\" (about 17.7s) appears while the second channel is being drawn and does not say what it refers to.",
+          "fix": "Use a self-explanatory label such as \"Each own channel gets its own code\".",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

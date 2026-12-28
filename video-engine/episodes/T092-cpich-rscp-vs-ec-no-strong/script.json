@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T092",
+  "inputs_hash": "sha256:432ffee817e2163616df0dce12a91c574524ee32ddae228c0fbcc702bf1f7743",
+  "learning_outcome": "Explain why a strong CPICH RSCP can sit alongside a poor CPICH Ec/No, and why UMTS FDD cell selection tests both.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Strong 3G pilot, yet the cell can still fail the phone's selection test. Why?",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Each cell broadcasts one primary pilot, the CPICH. RSCP is the power received on that pilot's code.",
+      "claim_ids": [
+        "c06",
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "CPICH",
+          "say": "C P I C H"
+        },
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "curiosity",
+      "narration": "RSSI is the total power received across the carrier, noise included.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "RSSI",
+          "say": "R S S I"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Without receiver diversity, Ec/No is RSCP divided by that total. Same pilot, more total power, lower Ec/No.",
+      "claim_ids": [
+        "c03",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        },
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "UMTS FDD cell selection tests RSCP for level and Ec/No for quality. Both must pass, so a strong pilot isn't enough.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        },
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        }
+      ]
+    }
+  ]
+}

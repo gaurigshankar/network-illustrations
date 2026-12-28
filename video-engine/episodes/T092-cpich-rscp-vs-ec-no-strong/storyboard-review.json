@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T092",
+  "inputs_hash": "sha256:d8d29fdf081e2387ed8e8494bbeeac72daacd4a93ec89311dfc258ca58b1bd39",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: b03: power-stack with one bar, parts Pilot, Other and Noise, total \"RSSI\". b04: power-stack with two bars labelled A and B, the same parts and colours as b03, Pilot and Noise the same number in both, Other larger in B, total \"RSSI\". Never colour empty space. No radio-band share in this video. Keep every other beat and the narration as they are.",
+          "fix": "This is a picture-only fix, so the storyboard step should apply it and the story stays unchanged. The note says it was written by the assistant, not the channel owner, so it is accepted on its merits. The current b04 picture draws unused scale as a coloured 'Empty' share and folds noise into 'Others', while b03 shows noise separately. Under c02 and c03, RSSI is all received power including noise, and Ec/No is RSCP divided by that total. For b03, use a power-stack with one bar: Pilot, Other and Noise, total 'RSSI'. For b04, use a power-stack with two bars, A and B, with the same parts and colours as b03, Pilot and Noise equal in both, Other larger in B, and total 'RSSI'. Do not colour empty space or use a radio-band share anywhere in this video. If ratios are shown in b04, they must be recalculated from the new bar totals with Noise included. Keep the other beats and all narration as they are.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The label omits “primary” and can imply that a cell has only one pilot channel. A cell has exactly one primary CPICH, but it may also have one or more secondary CPICHs. The scene title “One pilot, whole cell” has the same ambiguity.",
+          "fix": "Use “One primary pilot. RSCP: its power at a phone.” Change the scene title to “Primary pilot, whole cell.”",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "'Quality✗' has no space before the cross and sits tight against 'Select ✗', unlike 'Level ✓' and 'Select ✗'.",
+          "fix": "Add the space in 'Quality ✗' and widen the lamp label spacing, or reduce the label size slightly.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "'Select ✗' is already printed under an unlit lamp at 0.45s, and 'Quality✗' and 'Select ✗' do the same early in b05. The label gives the result before the lamp lights, so the unlit and lit states contradict each other.",
+          "fix": "Show each ✓ or ✗ only when its lamp lights. Before that, show the plain word or a '?'.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "A yellow envelope travels down the pilot line to Phone 1. It reads as a message or data being sent to one phone, while the words describe a pilot broadcast to the whole cell whose power is measured. Phone 2 is also dimmed at this point.",
+          "fix": "Replace the envelope with a signal wave or pulse that reaches both phones, then highlight Phone 1's power reading for RSCP.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The two b03 frames are the same apart from the text box. Nothing in the bar picks out Noise when the narration says 'noise included'.",
+          "fix": "Build the stack as pilot, other, then noise, or outline and pulse the Noise block on 'noise included'.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

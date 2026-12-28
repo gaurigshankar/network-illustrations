@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T096",
+  "content_hash": "sha256:a36d498cfd9f313f8b43f2baa9b7e99b40fb5b94a43af63f7330d6937463c239",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Accept the point. Reword supporting claim c04 so it follows its source: T313 starts after consecutive out-of-sync indications for the established dedicated physical channel as a whole, not because one link in the active set gets worse. If the published text mentions T313, use the same wording. In b05 show one phone-level state, not one failing link.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note is marked as written by the assistant, so I judged it on evidence. The c04 excerpt supports it: N313 consecutive \"out of sync\" indications are counted \"for the established dpcch physical channel in fdd\", and it does not mention one failing link. This output cannot edit c04, so new claim c10 restates it from the same excerpt and replaces it in beat 5. The T313 wording in beat 5, the description, the Instagram caption, the pinned comment and the expert question now names the dedicated physical channel. Beats 3, 5 and 6 were tightened to stay at 85 words. For the storyboard step: b05 should show one phone-level state for the dedicated physical channel, not one failing link or cell. Beat 5's last sentence is now \"Expiry means radio link failure\", and beat 6 now opens \"Update failure:\"."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05, publish",
+          "severity": "major",
+          "quote": "consecutive out-of-sync indications for the dedicated physical channel start timer T313",
+          "problem": "The narration and Instagram text omit the N313 threshold, implying that any consecutive indications start T313. The b05 visual and longer published text give the threshold correctly.",
+          "correction": "In CELL_DCH, N313 consecutive out-of-sync indications from layer 1 for the established DPCCH start T313.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "3GPP TS 25.331 Release 99, clause 8.5.6, printed page 217",
+          "source_quote": "In CELL_DCH State, after receiving N313 consecutive \"out of sync\" indications from layer 1",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and the c10 excerpt both say N313 consecutive out-of-sync indications start T313. Added N313 to the beat 5 narration and the Instagram caption, and CELL_DCH and layer 1 to the caption. The narration leaves out CELL_DCH for length; the picture and description already state it."
+        },
+        {
+          "finding": "F2",
+          "where": "b06",
+          "severity": "major",
+          "quote": "Update failure: order not applied, old set kept.",
+          "problem": "The closing wording generalizes the unsupported-configuration result to every Active Set Update Failure. For example, a failure caused by an incompatible simultaneous reconfiguration leaves other ongoing procedures running; those procedures can affect the configuration independently.",
+          "correction": "For this unsupported configuration: the order is not applied, and the previous active set is kept.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "3GPP TS 25.331 Release 99, clauses 8.3.4.4 and 8.3.4.5b, printed pages 173–175",
+          "source_quote": "continue with any ongoing processes and procedures as if the ACTIVE SET UPDATE message has not been received.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c07 excerpt supports keeping the old set only for an unsupported configuration, and the message has other causes. The takeaway now says 'Unsupported order: not applied, old set kept.' The payoffs of hooks 2 and 3 are narrowed the same way. For the storyboard step: the b06 title 'Update failure means' has the same over-generalisation and should refer to the unsupported order instead."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Pictures only; do not change the narration. b06: a core-map step dims every node that is not on its route, so one kept cell looks dropped. Use core-map with NO steps at all (steps: []), so both cells and all links stay fully lit for the whole beat. Title 'Old set kept'. Keep the zone 'Old set' around Cell A and Cell B, the phone and the network, and put green ok marks on Cell A and Cell B together at about 1.8 s. No mark on the phone or the network. Put 'Unsupported order: not applied' in on_screen_text only. Keep b01 to b05 exactly as they are.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture-only fix for b06, consistent with c07 (the UE keeps the active set as it was). For the storyboard step: use core-map with steps: [], title 'Old set kept', zone 'Old set' around Cell A and Cell B, all nodes and links fully lit for the whole beat, and green ok marks on Cell A and Cell B together at about 1.8 s. No mark on the phone or the network. Put 'Unsupported order: not applied' in on_screen_text only. Keep b01 to b05 exactly as they are. The story and narration are unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c09",
+    "c08",
+    "c10"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to present an unsupported configuration as the example cause of ACTIVE SET UPDATE FAILURE, given that the message can have other causes?",
+    "Is 'Unsupported order: not applied, old set kept' an accurate summary of the unsupported-configuration case in TS 25.331 clause 8.3.4.4?",
+    "Is 'N313 consecutive out-of-sync indications for the dedicated physical channel start timer T313. Expiry means radio link failure' an acceptable short form for the FDD DPCCH case, with the CELL_DCH condition and N315 in-sync recovery left to the picture and description?",
+    "Is the contrast between update failure and radio link failure clear enough, given that a link can also fail around the time of an active set update?",
+    "Is 'normally comes from all of them' enough to cover SSDT, Release 99 shared-channel (PDSCH) reception, and channels such as HSDPA in later releases?"
+  ]
+}

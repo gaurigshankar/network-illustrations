@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T091",
+  "inputs_hash": "sha256:5bbaf4d7d358fd34ba3c722006e85ace37a57a57910b6b1e878dd7c4adb76abf",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In 3G, the pilot's strength hasn't changed, yet its Ec/No got worse. What happened?",
+      "framework": "Visible contradiction",
+      "payoff_beat": "The pilot became a smaller share of the received power.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Same 3G pilot power, two different Ec/No readings. What changed?",
+      "framework": "Side-by-side comparison",
+      "payoff_beat": "The wideband received power under the ratio changed.",
+      "supporting_claim_ids": [
+        "c02",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Interviewer asks: RSCP is steady, but Ec/No drops. Why?",
+      "framework": "Interview question",
+      "payoff_beat": "RSSI, the bottom of the ratio, went up.",
+      "supporting_claim_ids": [
+        "c02",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Does a poor Ec/No mean the 3G pilot is weak?",
+      "framework": "Misconception check",
+      "payoff_beat": "Not by itself: it is a ratio, not an absolute strength.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What is the 3G pilot being compared with in Ec/No?",
+      "framework": "Direct question",
+      "payoff_beat": "The wideband received power, including noise.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook poses a contradiction engineers can see in measurements: steady pilot power, worse Ec/No. The story builds the ratio, states that it assumes no receive diversity, moves only the bottom, and returns to the opening question. The effect of rising interference is arithmetic from the RSCP over RSSI definition, with pilot power held constant."
+}

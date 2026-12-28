@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "topic_id": "T085",
+  "inputs_hash": "sha256:856e7fc2aefcac074a76052a859ace5b0de402327477c6c8a12bc06a59f53d76",
+  "titles": [
+    "Cell Breathing in 3G: Why Coverage Shrinks With Load",
+    "Why a Busy CDMA Cell Can Cover Less Ground",
+    "Cell Breathing Explained: Load, Noise and Range"
+  ],
+  "descriptions": {
+    "youtube": "Why can a busy 3G cell cover less ground when nobody touched the antenna? In CDMA networks, each new call adds interference. Total noise rises, and in a coverage-limited cell that leaves less path loss in the link budget, so range can shrink.\n\nWhat is simplified or left out:\n- This covers CDMA-based systems such as classic 3G WCDMA, and coverage-limited cells such as rural ones.\n- The user counts are rounded from one ITU-R W-CDMA uplink example: 10.7 voice users for a 0.5 dB noise rise and 36.5 for 2.0 dB. The example also includes a ratio for interference from other cells, so the rise is not caused by those users alone. The counts are not limits for a real network.\n- The step from load to range combines several sources. The ITU-R recommendation discusses range loss as part of a study of interference from satellite broadcasting into terrestrial systems.\n- Power control, soft handover, downlink power sharing and admission control are not covered.\n- In its section on IMT-2000 CDMA TDD, an ITU handbook says the system described there, with its TDMA structure and joint detection, does not suffer from cell breathing. That is a statement about that system, not about every system using those techniques.\n\nSources:\n- 3GPP TR 25.922, Radio resource management strategies (Rel-6), clause 6.1\n- Recommendation ITU-R M.1654, uplink noise rise and coverage loss stages\n- ITU, Migration to IMT-2000 Systems: Revised Supplement 1 to the Handbook on Deployment of IMT-2000 Systems\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Nobody touched the antenna, yet a busy 3G cell can cover less ground. In CDMA networks, each new call adds interference. Total noise climbs, and a coverage-limited cell has less path loss left in its link budget. That is cell breathing. User counts are rounded from one ITU-R uplink example. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#CellBreathing",
+    "#WCDMA",
+    "#CDMA",
+    "#3G",
+    "#UMTS",
+    "#RFPlanning",
+    "#LinkBudget",
+    "#TelecomEngineering"
+  ],
+  "pinned_comment": "The numbers come from the W-CDMA uplink example in Recommendation ITU-R M.1654: noise rises of 0.5, 1.0 and 2.0 dB go with 10.7, 20.5 and 36.5 voice users, at uplink load factors of 0.1, 0.2 and 0.4. The example also includes a ratio for interference from other cells. The figures describe that example, not a limit for every cell.",
+  "engagement_question": "Have you seen cell breathing in a live 3G network, and how did you spot it?",
+  "references": [
+    "3GPP TR 25.922: Radio resource management strategies, clause 6.1, PDF page 39: https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+    "Recommendation ITU-R M.1654: A methodology to assess interference from broadcasting-satellite service (sound) into terrestrial IMT-2000 systems, Stage 2: calculation of coverage loss, PDF page 14: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1654-0-200306-I!!PDF-E.pdf",
+    "Recommendation ITU-R M.1654: A methodology to assess interference from broadcasting-satellite service (sound) into terrestrial IMT-2000 systems, Stage 1: uplink noise rise, Table 2, PDF page 13: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1654-0-200306-I!!PDF-E.pdf",
+    "UMTS network planning: capacity, web page, link budget paragraph: https://www.umtsworld.com/technology/capacity.htm",
+    "Migration to IMT-2000 Systems: Revised Supplement 1 to the Handbook on Deployment of IMT-2000 Systems, PDF page 38: https://www.itu.int/dms_pub/itu-r/opb/hdb/R-HDB-46-2011-PDF-E.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T085-cell-breathing-why-coverage-shrinks-as/20261227T224702Z-d848e9/cover.png"
+}

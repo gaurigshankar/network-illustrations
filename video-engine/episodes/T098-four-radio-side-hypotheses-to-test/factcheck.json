@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "topic_id": "T098",
+  "content_hash": "sha256:ea092e2434969f4161190c28fc622d5eff94f10884001f83b8a234463969748b",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [
+    {
+      "where": "b05",
+      "severity": "minor",
+      "quote": "Cells in neither are only 'detected'.",
+      "problem": "Supporting claim c05 omits the requirement that the UE has actually detected the cell. The narration and published definition already include this qualification.",
+      "correction": "Cells detected by the UE that belong to neither the active set nor CELL_INFO_LIST belong to the detected set.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+      "locator": "Clause 8.4.0, PDF page 194",
+      "source_quote": "Cells detected by the UE, which are neither in the CELL_INFO_LIST nor in the active set belong to the detected set.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "blocker",
+          "quote": "Cells in neither that list nor the active set belong to the detected set.",
+          "problem": "The UE must actually detect the cell for it to belong to the detected set. Claim c05 repeats this incorrect definition.",
+          "correction": "Cells detected by the phone that belong to neither CELL_INFO_LIST nor the active set belong to the detected set.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "Clause 8.4.0, PDF page 194",
+          "source_quote": "Cells detected by the UE, which are neither in the CELL_INFO_LIST nor in the active set",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and the c05 excerpt both say 'cells detected by the UE'. The description now says the phone must detect the cell. Added c09 with the corrected definition, and beat 4 cites it in place of c05's loose wording. The narration already says 'a detected cell', so it is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b05",
+          "severity": "major",
+          "quote": "{\"from\":\"r\",\"to\":\"p\",\"dashed\":true}",
+          "problem": "The diagram omits Node B and implies a direct radio link between the RNC and the phone.",
+          "correction": "Show Core → RNC → Node B → Phone. Keep the Reset Resource message travelling from Core to RNC.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+          "locator": "Clauses 3.1 and 6, Figure 4",
+          "source_quote": "responsible for radio transmission / reception in one or more cells to/from the UE",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote places radio transmission and reception to and from the phone at Node B, so a direct RNC-to-phone link is misleading. This is a picture fix for the storyboard step: show Core, RNC, base station, phone, with the reset travelling only from Core to RNC. The narration is unchanged."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "T313 starts after out-of-sync indications.",
+          "problem": "The timer start criterion requires N313 consecutive out-of-sync indications. Nonconsecutive indications do not satisfy that criterion.",
+          "correction": "T313 starts after N313 consecutive out-of-sync indications from Layer 1.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "Clause 8.5.6, PDF page 218",
+          "source_quote": "N313 consecutive \"out of sync\" indications",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote gives N313 consecutive out-of-sync indications as the criterion. The description now says so, supported by new claim c08. The narration 'losing sync can start timer T313' remains a true short form."
+        },
+        {
+          "finding": "F4",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "how much total wideband power reaches the base station?",
+          "problem": "Received Total Wideband Power includes noise generated internally by the base station receiver as well as incoming power. The published explanation correctly includes this contribution.",
+          "correction": "How much total wideband power does the base station measure?",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+          "locator": "Clause 5.2.1, PDF page 12",
+          "source_quote": "including noise generated in the receiver",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c04 excerpt and the verified quote include noise generated in the receiver, so 'reaches the base station' is not accurate. Beat 3 now asks how much total wideband power the base station measures."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "Total: all signals + noise",
+          "problem": "The animation places this label on a packet travelling from the other phone to the base station. RTWP is an aggregate measurement made inside the base station receiver, including locally generated receiver noise and received power within the measurement bandwidth.",
+          "correction": "Label the travelling signal 'Other uplink signal'. Display 'Total received power + receiver noise' at the base station itself.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+          "locator": "Clause 5.2.1, printed page 11, PDF page 12",
+          "source_quote": "The received wide band power, including noise generated in the receiver, within the bandwidth defined by the pulse shaping filter.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and c04 define total wideband power as a measurement at the base station that includes its own receiver noise, so it should not label a signal in flight. This is a picture label: the storyboard step should label the travelling signal 'Other uplink signal' and show the total at the base station. The narration already says the base station measures it, so the story is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "Then handover: did the active set update?",
+          "problem": "Active Set Update concerns soft and softer handover. UMTS FDD also supports hard handover through separate procedures. The generic handover label obscures this distinction.",
+          "correction": "Then soft handover: did the active set update? Apply the same qualification in b05 and the published terminology.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "Clauses 8.3.4, 8.3.5 and 8.4.0",
+          "source_quote": "In FDD, the cells in the active set are involved in soft handover.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote ties the active set to soft handover in FDD, so the generic word 'handover' was too broad. Changed to 'soft handover' in b04, b05, and the published text, with the quote added as c10. 'Next,' was removed from b04 to stay within the word limit. The b04 and b05 picture labels should also say 'Soft handover'."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "T313 starts after N313 consecutive out-of-sync indications from Layer 1.",
+          "problem": "The technical explanation omits the physical-channel condition. In UMTS FDD, these indications concern the established dedicated physical control channel (DPCCH).",
+          "correction": "T313 starts after N313 consecutive Layer 1 out-of-sync indications for the established DPCCH.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "Clause 8.5.6, printed page 217, PDF page 218",
+          "source_quote": "for the established DPCCH physical channel in FDD",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote confirms that the indications concern the established DPCCH in FDD. The YouTube description now says so, supported by c11. The narration keeps the short form 'losing sync', which remains accurate."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Are coverage, interference, neighbours and soft handover a fair first set of radio-side hypotheses for 3G drops, and is this order reasonable for teaching?",
+    "Is 'losing sync can start timer T313' an acceptable short form for N313 consecutive out-of-sync indications for the established DPCCH in CELL_DCH?",
+    "Is it acceptable to use only uplink total wideband power for the interference check, without mentioning downlink quality such as Ec/No?",
+    "Is a detected-set cell missing from CELL_INFO_LIST a fair way to introduce a missing neighbour check?",
+    "Is it acceptable to limit the handover check to soft handover and leave hard handover out of the narration?",
+    "Is 'a reset from the core can release radio resources' clear enough for RANAP Reset Resource, given that the RNC performs the release for the listed connections?"
+  ]
+}

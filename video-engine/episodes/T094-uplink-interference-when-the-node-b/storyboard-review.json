@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "T094",
+  "inputs_hash": "sha256:38c5937c0929144e40a9fe8762e3a7454518e4536a84ab4499c6e66fd5afc635",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: b04: use power-stack with one bar, parts Thermal and Interf., total \"Total\", and no limit line. A 6 dB rise means the total is four times the thermal noise, so use Thermal 0.2 throughout and Interf. growing from 0.1 to 0.6. Step text: \"Total is 4 x thermal: 6 dB\", then \"Load: 75% of pole capacity\". No small bar labels. Keep every other beat and the narration as they are.",
+          "fix": "This is a picture-only change to b04, so the storyboard step applies it and the story text is unchanged. The arithmetic is right: 6 dB is a power ratio of about 4, so with Thermal at 0.2 and Interf. ending at 0.6 the total is 0.8, four times thermal. The interference share is then 0.6/0.8 = 75%, which matches c04 (6 dB noise rise is equivalent to 75% of pole capacity). Storyboard: use power-stack with one bar, parts Thermal and Interf., total label \"Total\", no limit line and no small bar labels. Keep Thermal at 0.2 throughout and grow Interf. from 0.1 to 0.6. Step texts are \"Total is 4 x thermal: 6 dB\", shown once the bar has reached its final size, then \"Load: 75% of pole capacity\". Keep all other beats and the narration as they are.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The narration, on-screen text and published scale note present this as an unconditional conversion from measured noise rise to cell capacity. The cited 3GPP figure is a planning-model relationship. External interference can raise noise rise while reducing the number of users supported at the same 6 dB threshold, so a measured 6 dB rise does not by itself establish that the cell is carrying 75% of its pole capacity.",
+          "fix": "In a simplified CDMA loading model, a 6 dB uplink noise rise corresponds to about 75% of pole capacity. External interference and actual operating conditions affect the capacity supported.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "At 5s there are two question marks by the phone: a small amber box sitting on the link line and a round badge on the phone's corner. The box breaks the line and looks like a stray element.",
+          "fix": "Remove the small box on the link and keep only the round badge.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The explanatory sublines inside the three cards, such as 'Estimate: total vs reference', are very small for a phone screen. The 'Not to scale' note in b04 and the 'Edge phone' label in b01 are similarly tiny.",
+          "fix": "Increase these small labels to at least the size of the other diagram labels; the cards have room.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The 'Rest' segment is filled almost as strongly as the 75% segment, so the whole bar reads as occupied and the 6 dB operating point is not obvious. 'Not to scale' is also confusing, since the split looks like 75/25.",
+          "fix": "Draw 'Rest' as an empty or outlined segment, add a marker labelled '6 dB' at the 75% boundary, and drop 'Not to scale' if the bar is proportional.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

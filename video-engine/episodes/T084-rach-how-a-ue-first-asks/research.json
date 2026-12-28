@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "topic_id": "T084",
+  "inputs_hash": "sha256:8bdfd015e844a19143758cca7a5d2c4aa73d512572a3fc2a1880647beacffc76",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In 3G (UMTS FDD), the RACH is an uplink channel received from the whole cell. It carries a risk of collision and uses open loop power control.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 4.1.2.4, PDF page 9",
+        "excerpt": "the random access channel (rach) is an uplink transport channel. the rach is always received from the entire cell. the rach is characterized by a collision risk and by being transmitted using open loop power control.",
+        "version": "3.12.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The UE starts with a short preamble of 4096 chips: a 16-chip signature repeated 256 times. There are at most 16 signatures.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.2.2.1.2, PDF page 14",
+        "excerpt": "each preamble is of length 4096 chips and consists of 256 repetitions of a signature of length 16 chips. there are a maximum of 16 available signatures",
+        "version": "3.12.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "cross_checks": [
+        {
+          "title": "Performance Analysis of the Random Access Procedure in WCDMA",
+          "publication": "Helsinki University of Technology, Networking Laboratory, course S-38.149 report",
+          "type": "paper",
+          "url": "http://www.netlab.tkk.fi/opetus/s38149/s02/reports/RACH_jn.pdf",
+          "locator": "section 2, PDF page 3",
+          "excerpt": "the preamble part is 4096 chips (roughly 1ms) long, is transmitted with the spreading factor (sf) 256, uses one of 16 access signatures, and fits into one access slot.",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The UE calculates the power of its first preamble itself: CPICH transmit power minus measured CPICH RSCP, plus uplink interference, plus a constant.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.5.7 (open loop power control, FDD), PDF page 219",
+        "excerpt": "calculate the power for the first preamble as: preamble_initial_power = primary cpich tx power – cpich_rscp + ul interference + constant value",
+        "version": "3.21.0 (2004-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS/WCDMA Handbook: Time Domain Power",
+          "publication": "ShareTechnote",
+          "type": "other",
+          "url": "https://www.sharetechnote.com/html/Handbook_UMTS_WCDMA_TimeDomainPower.html",
+          "locator": "RACH procedure section, 'preamble power'",
+          "excerpt": "the first preamble uses preamble_initial_power = primary cpich tx power - cpich_rscp + ul interference + constant value.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "If no positive or negative acquisition indicator for its signature appears in the matching downlink slot, the UE moves to the next available access slot.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 6.1, steps 6 and 6.1, PDF page 30",
+        "excerpt": "if no positive or negative acquisition indicator (ai ≠ +1 nor –1) corresponding to the selected signature is detected in the downlink access slot corresponding to the selected uplink access slot: 6.1 select the next available access slot",
+        "version": "3.12.0 (2003-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS/WCDMA Handbook: Time Domain Power",
+          "publication": "ShareTechnote",
+          "type": "other",
+          "url": "https://www.sharetechnote.com/html/Handbook_UMTS_WCDMA_TimeDomainPower.html",
+          "locator": "RACH procedure section, 'rach preamble'",
+          "excerpt": "the ue sends the next preamble only when it detects no acquisition indicator on the aich, so the first preamble here was not acknowledged.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "For the retry, the UE raises the preamble power by one configured step (Power Ramp Step).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 6.1, step 6.3, PDF page 30",
+        "excerpt": "6.3 increase the commanded preamble power by ∆p0 = power ramp step [db].",
+        "version": "3.12.0 (2003-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "Performance Analysis of the Random Access Procedure in WCDMA",
+          "publication": "Helsinki University of Technology, Networking Laboratory, course S-38.149 report",
+          "type": "paper",
+          "url": "http://www.netlab.tkk.fi/opetus/s38149/s02/reports/RACH_jn.pdf",
+          "locator": "section on PRACH transmission procedure, PDF page 4",
+          "excerpt": "if the maximum number of preambles that can be sent during a physical layer prach transmission procedure is not exceeded, the terminal sends another preamble with increased power",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Only once the preamble is acknowledged on the AICH does the UE go on to send its data, as the PRACH message part.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.321: Medium Access Control (MAC) protocol specification",
+        "publication": "ETSI TS 125 321",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125321/03.17.00_60/ts_125321v031700p.pdf",
+        "locator": "clause 11.2 (RACH transmission control), PDF page 31",
+        "excerpt": "when the preamble has been acknowledged on aich, l1 access information with parameter value \"ready for data transmission\" is indicated to mac with phy-access-cnf primitive. then data transmission is requested",
+        "version": "3.17.0 (2004-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:8d508f493bcc3e811f577f3b970a468089198f1b428843a4ee09e817b04d8dfa"
+      },
+      "cross_checks": [
+        {
+          "title": "Performance Analysis of the Random Access Procedure in WCDMA",
+          "publication": "Helsinki University of Technology, Networking Laboratory, course S-38.149 report",
+          "type": "paper",
+          "url": "http://www.netlab.tkk.fi/opetus/s38149/s02/reports/RACH_jn.pdf",
+          "locator": "section on PRACH transmission procedure, PDF page 4",
+          "excerpt": "if the acquisition indication (ai) for the relevant signature signals a positive acknowledgement (+1), the terminal sends the message after a predefined amount of time",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "To start a connection, the UE uses the RACH and submits an RRC Connection Request on the uplink common control channel (CCCH).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.1.3 (RRC connection establishment, initiation), PDF page 67",
+        "excerpt": "apply the given access service class when accessing the rach; 1> submit the rrc connection request message for transmission on the uplink ccch;",
+        "version": "3.21.0 (2004-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS/WCDMA Handbook: Time Domain Power",
+          "publication": "ShareTechnote",
+          "type": "other",
+          "url": "https://www.sharetechnote.com/html/Handbook_UMTS_WCDMA_TimeDomainPower.html",
+          "locator": "RACH procedure section",
+          "excerpt": "that is the preamble ramping of the prach, and at power on its message usually carries the rrc connection request for the registration.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'The UE sends its connection request straight away.' It first sends preambles, and the message follows only after an acknowledgement on the AICH (c06).",
+    "'The preamble contains the UE's identity or the request.' In 3G it is a 16-chip signature repeated 256 times (c02).",
+    "'No answer and a No answer are the same.' With no indicator the UE ramps and retries. A negative indicator (-1) makes the physical layer exit, and MAC starts a backoff timer (25.214 clause 6.1 step 7; 25.321 clause 11.2).",
+    "'The retry reuses the same signature.' Rel-99 25.214 step 6.2 says to randomly select a new signature, possibly the same one again since all choices are equally likely. Do not draw it as always the same, or always different.",
+    "Do not borrow the LTE/5G Msg1 to Msg4 picture (random access response with grant and timing advance) for 3G. The 3G AICH carries only an acquisition indicator per signature. The LTE/5G side of this contrast was not checked here.",
+    "This is UMTS FDD, Rel-99 behaviour. It should not be presented as true for TDD, LTE or 5G, so the video should label it '3G (WCDMA FDD)'."
+  ],
+  "surprising_facts": [
+    "The network's reply can be a No: the acquisition indicator takes the values +1, -1 or 0 (25.211 clause 5.3.3.7, PDF page 32: 'where ais, taking the values +1, -1, and 0, is the acquisition indicator corresponding to signature s').",
+    "On each retry the UE draws a signature at random again (25.214 step 6.2: 'randomly select a new signature from the set of available signatures within the given asc.').",
+    "The message starts a fixed time after the last preamble: 'transmit the random access message three or four uplink access slots after the uplink access slot of the last transmitted preamble' (25.214 clause 6.1 step 8, PDF page 30).",
+    "The message is sent stronger than the preamble by a set offset: 'transmission power of the control part of the random access message should be p p-m [db] higher than the power of the last transmitted preamble' (same step)."
+  ],
+  "visual_opportunities": [
+    "A staircase of short preamble bars, each one power step taller, with silence on the AICH until the last one gets an acknowledgement. Then a longer message block at a higher power. Do not put dB values on the steps.",
+    "A timeline of access slots: 'there are 15 access slots per two frames and they are spaced 5120 chips apart' (25.211 clause 5.2.2.1.1, PDF page 13). Preambles and message snap to slot boundaries. Not every slot is open to every UE, as available slots come from higher layers.",
+    "Slotted ALOHA idea: 'the random-access transmission is based on a slotted aloha approach with fast acquisition indication' (25.211, PDF page 13). Show two UEs picking the same slot and signature to illustrate collision risk.",
+    "A signature picker showing 16 tiles, one chosen at random.",
+    "A formula card for the first preamble power, with the downlink measurement (CPICH RSCP) feeding it: a weaker received signal gives a higher starting power."
+  ]
+}

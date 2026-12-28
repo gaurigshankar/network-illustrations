@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T080",
+  "inputs_hash": "sha256:4bc5f40823ebec1e9ba48d6af0ddb1aafc83a0c4693a8470794464ec655cc8ad",
+  "titles": [
+    "RAKE Receiver Explained: Using Multipath in 3G",
+    "How a RAKE Receiver Combines Multipath Echoes",
+    "RAKE Fingers and Maximum Ratio Combining in UMTS"
+  ],
+  "descriptions": {
+    "youtube": "How a RAKE receiver in classic 3G (UMTS) can use delayed copies of a signal: fingers are set to strong path timings, then maximum ratio combining brings the paths together.\n\nSimplified or left out: \"echoes\" means multipath copies of the same signal. The four-path example is a 3GPP test model (Case 3, 120 km/h), not a measurement of a real street, and its delays and mean power levels are relative values. In the evaluation mentioned in the video, the four strongest of eight candidate path timings were set to fingers. That is one ETSI-reported evaluation, derived from testbed results and using two antenna branches; it is not a fixed rule for receivers. The narration skips channel estimation, despreading, the combining weights and the limits on resolving closely spaced paths. RAKE is not the only UMTS receiver: for HSDPA, type 0 is based on a basic RAKE, and the type 2 performance requirements are based on a chip level equaliser.\n\nSources:\n- 3GPP TS 25.101 (Rel-99), Annex B, Table B.1: multipath test conditions\n- 3GPP TS 25.101 (Rel-9), Section 9.2.1.7: type 2 performance requirements\n- ETSI UMTS 30.06 (TR 101 146), concept evaluation: multipath diversity and searcher performance\n- 3GPP TR 37.901 (Rel-14): HSDPA receiver types\n- NXP AN2253, Channel Estimation for a WCDMA Rake Receiver: despreading each path\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "One signal, several delayed copies. In classic 3G, a RAKE receiver sets its fingers to strong path timings, then combines them. That makes multipath a form of diversity. The four-path example is a 3GPP test model, not a real street. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#telecom",
+    "#UMTS",
+    "#WCDMA",
+    "#3G",
+    "#RAKEreceiver",
+    "#multipath",
+    "#wireless",
+    "#networkengineer"
+  ],
+  "pinned_comment": "The four paths come from 3GPP TS 25.101, Case 3: relative delays of 0, 260, 521 and 781 ns, at relative mean powers of 0, -3, -6 and -9 dB. It is a test model. In the finger evaluation, the four strongest of eight candidate path timings were set to fingers. That is one ETSI-reported evaluation, derived from testbed results with two antenna branches, so real receivers may differ.",
+  "engagement_question": "How would you explain RAKE fingers in an interview, in one sentence?",
+  "references": [
+    "3GPP TS 25.101: UE Radio transmission and reception (FDD), Annex B, Table B.1, PDF page 53: https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.13.00_60/ts_125101v031300p.pdf",
+    "TELCOM 2720 Slides 9: IS-95 (on what causes multipath only, not these values), PDF page 6: https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+    "Concept evaluation for UMTS Terrestrial Radio Access (UMTS 30.06), Concept evaluation answers on diversity, PDF page 86: https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+    "Fundamentals of Wireless Communication, chapter 3, Section 3.4.2, PDF page 46: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter3.pdf",
+    "Concept evaluation for UMTS Terrestrial Radio Access (UMTS 30.06), Searcher performance, PDF page 63: https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+    "Fundamentals of Wireless Communication, chapter 3, Section 3.4.2, PDF page 45: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter3.pdf",
+    "TELCOM 2720 Slides 9: IS-95, PDF page 6: https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+    "3GPP TR 37.901: UE application layer data throughput performance, HSDPA modem performance in conformance tests, PDF page 30: https://www.etsi.org/deliver/etsi_tr/137900_137999/137901/14.00.00_60/tr_137901v140000p.pdf",
+    "Concept evaluation for UMTS Terrestrial Radio Access (UMTS 30.06), Section 3.1.1.2, printed pp. 62-63: https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+    "User Equipment (UE) radio transmission and reception (FDD), Section 9.2.1.7: https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/09.06.00_60/ts_125101v090600p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T080-rake-receiver-using-echoes-instead-of/20261228T051950Z-817e1e/cover.png"
+}

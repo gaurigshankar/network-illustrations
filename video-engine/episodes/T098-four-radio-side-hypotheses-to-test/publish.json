@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "topic_id": "T098",
+  "inputs_hash": "sha256:8b98cad4e6deb9748e31f3ffcda878e8680bf4810ff24a2e75a392bc75602f52",
+  "titles": [
+    "3G Call Drops: Four Radio Checks to Try First",
+    "Why Do 3G Calls Drop? Four Radio Checks",
+    "3G Drop Call Troubleshooting: Where to Start"
+  ],
+  "descriptions": {
+    "youtube": "A 3G call drops. Four radio-side hypotheses to test: coverage, interference, neighbours and soft handover. Then look beyond radio.\n\nWhat is simplified or left out:\n- This covers classic 3G (UMTS FDD, Release 99) with the phone in CELL_DCH. Other technologies use different procedures.\n- T313 starts after N313 consecutive Layer 1 out-of-sync indications for the established DPCCH. Enough successive in-sync indications (N315) stop it. If it expires, the phone declares a radio link failure.\n- \"How strong is the pilot\" means CPICH RSCP, the received power on one code of the primary pilot channel.\n- \"Total wideband power\" is measured by the base station and includes its own receiver noise. This is an uplink check only.\n- \"The phone's list\" is CELL_INFO_LIST. Cells detected by the phone that are in neither that list nor the active set belong to the detected set.\n- The handover check is about soft handover, where the Active Set Update procedure changes the active set. Other handover types are not covered.\n- \"A reset from the core\" means the RANAP Reset Resource message. The RNC releases the resources of the connections it lists.\n- The order of the checks is a teaching choice, not a 3GPP procedure. No thresholds are given.\n- Transport faults, parameter settings and the phone itself can also be involved, and are not covered in the narration.\n\nSources:\n- 3GPP TS 25.331 (RRC), Release 99, clauses 8.3.4.1, 8.4.0 and 8.5.6\n- 3GPP TS 25.215 (Physical layer measurements, FDD), Release 99, clauses 5.1 and 5.2.1\n- 3GPP TS 25.413 (RANAP), Release 99, clause 8.29.2\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "A 3G call drops. Where do you look first?\n\nFour radio checks: coverage, interference, neighbours, soft handover. Then look wider, because a reset from the core can release radio resources too.\n\nBased on classic 3G (Release 99). The order is a teaching choice, not a standard procedure. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#UMTS",
+    "#WCDMA",
+    "#RAN",
+    "#RFoptimization",
+    "#networkengineer",
+    "#telecominterview"
+  ],
+  "pinned_comment": "The four checks, with the 3G terms to look up: coverage (CPICH RSCP), uplink interference (Received Total Wideband Power), neighbours (monitored set or detected set), soft handover (Active Set Update). The order is a teaching choice, not a 3GPP rule. On the core side, look up RANAP Reset Resource.",
+  "engagement_question": "When a 3G call drops, which of these four do you check first, and why?",
+  "references": [
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 8.5.6, PDF page 218: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1 (CPICH RSCP), PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "A New Methodology for RF Failure Detection in UMTS Networks (UPC), section A.1, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.2.1 (UTRAN measurement: received total wide band power), PDF page 12: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "A New Methodology for RF Failure Detection in UMTS Networks (UPC), section A.2 (downlink interference), PDF page 3: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+    "Impact of Soft Handover and Pilot Pollution on Video Telephony in a Commercial Network (UTS), section I, PDF page 2: https://opus.lib.uts.edu.au/bitstream/10453/16521/1/2010001156.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 8.4.0, PDF page 194: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "A New Methodology for RF Failure Detection in UMTS Networks (UPC), Figure 3 (cause detection, type A causes), PDF page 4: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 8.3.4.1, PDF page 173: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "3GPP TS 25.413: UTRAN Iu interface RANAP signalling, clause 8.29.2 (reset resource initiated from the CN), PDF page 56: https://www.etsi.org/deliver/etsi_ts/125400_125499/125413/03.14.00_60/ts_125413v031400p.pdf",
+    "Radio Resource Control (RRC) protocol specification, Clause 8.5.6, PDF page 218: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Radio Resource Control (RRC) protocol specification, Clause 8.4.0, PDF page 194: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Radio Resource Control (RRC) protocol specification, Clause 8.4.0: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T098-four-radio-side-hypotheses-to-test/20261227T185121Z-da6322/cover.png"
+}

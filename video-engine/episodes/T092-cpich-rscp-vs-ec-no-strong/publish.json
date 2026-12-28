@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T092",
+  "inputs_hash": "sha256:d8d29fdf081e2387ed8e8494bbeeac72daacd4a93ec89311dfc258ca58b1bd39",
+  "titles": [
+    "CPICH RSCP vs Ec/No: Strong Pilot, Poor Quality",
+    "RSCP vs Ec/No in 3G WCDMA Explained",
+    "Why a Strong 3G Pilot Can Still Fail Cell Selection"
+  ],
+  "descriptions": {
+    "youtube": "A strong 3G pilot does not guarantee good quality. CPICH RSCP is the power received on the pilot's code. CPICH Ec/No compares that power with the total wideband power received on the carrier. In UMTS FDD cell selection, the phone tests both.\n\nSimplified or left out: this covers UMTS FDD, based on Release 99. Later releases state that Ec/No equals RSCP divided by RSSI if the phone is not using receiver diversity; the receiver diversity case is not covered. The pass thresholds, offsets and measurement averaging are not shown. \"Total power\" means the received wideband power within the receiver's filter bandwidth, including thermal noise and receiver noise. The video does not cover how a phone draws its signal bars, and passing these two tests is not presented as the full set of conditions for camping on a cell.\n\nSources:\n3GPP TS 25.215 (ETSI TS 125 215, Release 99), clauses 5.1.1, 5.1.3 and 5.1.5\n3GPP TS 25.215 (ETSI TS 125 215, Releases 18 and 19), clause 5.1.5\n3GPP TS 25.304 (ETSI TS 125 304, Release 99), clause 5.2.3.1.2\n3GPP TS 25.211 (ETSI TS 125 211, Release 99), clause 5.3.3.1.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Strong pilot, poor quality: both can be true in 3G. RSCP is the power received on the pilot's code. Without receiver diversity, CPICH Ec/No is RSCP divided by UTRA carrier RSSI, the total received on the carrier. If the total rises and the pilot stays the same, Ec/No drops. UMTS FDD cell selection tests both. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#WCDMA",
+    "#UMTS",
+    "#RSCP",
+    "#EcNo",
+    "#RFengineering",
+    "#networkengineer"
+  ],
+  "pinned_comment": "Quick way to remember it: without receiver diversity, CPICH Ec/No = CPICH RSCP / UTRA carrier RSSI. In dB terms, Ec/No (dB) = RSCP (dBm) - RSSI (dBm). Example with made-up values: RSCP -70 dBm and RSSI -54 dBm gives Ec/No of -16 dB. Scope: UMTS FDD.",
+  "engagement_question": "If RSCP is steady but Ec/No is falling, what would you check first?",
+  "references": [
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), ETSI TS 125 215, clause 5.1.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "WCDMA for UMTS (Holma, Toskala), PDF page 170: https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+    "Some GSM, UMTS and LTE Measurement Units (WirelessMoves), web page, RSCP entry: https://blog.wirelessmoves.com/2010/02/some-gsm-umts-and-lte-measurement-units.html",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), ETSI TS 125 215, clause 5.1.3 (UTRA carrier RSSI), PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "Some GSM, UMTS and LTE Measurement Units (WirelessMoves), web page, RSSI entry: https://blog.wirelessmoves.com/2010/02/some-gsm-umts-and-lte-measurement-units.html",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), ETSI TS 125 215, clause 5.1.5, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario (UPC), PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "US patent 7970399 (inter-RAT handover), text on Google Patents, description, discussion of Fig. 2: https://patents.google.com/patent/US7970399",
+    "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode, ETSI TS 125 304, clause 5.2.3.1.2, PDF page 18: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), ETSI TS 125 211, clause 5.3.3.1.1, PDF page 26: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.5, PDF page 11: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/19.00.00_60/ts_125215v190000p.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.5, PDF page 11: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/18.00.00_60/ts_125215v180000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T092-cpich-rscp-vs-ec-no-strong/20261227T230238Z-98fba8/cover.png"
+}

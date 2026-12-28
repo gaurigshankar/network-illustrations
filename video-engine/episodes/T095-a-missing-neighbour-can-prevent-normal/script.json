@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "topic_id": "T095",
+  "inputs_hash": "sha256:024b809edbaaea60f5af121f40677ee77b30e70c31a713273566f11be72c66bc",
+  "learning_outcome": "The viewer can explain why a cell missing from the phone's measurement list may still be reported, and why the LTE base station may still need to identify it.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A cell is missing from the phone's measurement list. Can the phone still report it?",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In LTE, it can. On frequencies it is told to measure, it can report detected cells that are not listed.",
+      "claim_ids": [
+        "c04",
+        "c07"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In automatic neighbour relation, the first report carries a physical cell identity, not the global one. The base station can then follow up to identify it.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "In UMTS Release 99, detected-set reporting applies only to same-frequency measurements in CELL_DCH.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "CELL_DCH",
+          "say": "cell D C H"
+        },
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So unlisted does not automatically mean invisible to the phone.",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    }
+  ]
+}

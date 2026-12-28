@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "topic_id": "T088",
+  "content_hash": "sha256:d4b60578b5dbf1c44487b621640c404701b8bf29f415affa88db26bb715aaaac",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [
+    {
+      "where": "b03",
+      "severity": "minor",
+      "quote": "HARQ ACK",
+      "problem": "The generic feedback diagram shows only a positive acknowledgement. HARQ feedback includes both ACK and NACK.",
+      "correction": "HARQ ACK/NACK — positive or negative acknowledgement",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+      "locator": "Clause 7.1.1, PDF page 19",
+      "source_quote": "either ACK (positive acknowledgement) or NACK (negative acknowledgement).",
+      "quote_verified": true
+    }
+  ],
+  "history": [],
+  "no_independent_cross_check": [
+    "c07"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'downlink scheduler' clear enough for HS-DSCH scheduling, given that other downlink channels are not scheduled by MAC-hs?",
+    "Is 'Hybrid ARQ combines transmissions' an acceptable short form of soft combining based on incremental redundancy?",
+    "Is it fair to give the most recent channel information as the main reason for Node B scheduling, without mentioning faster retransmissions?"
+  ]
+}

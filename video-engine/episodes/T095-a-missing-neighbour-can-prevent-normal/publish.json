@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "topic_id": "T095",
+  "inputs_hash": "sha256:99bb19232f446e284ac12747ab0db2d60dc5ce789ae60fe4a3f8fb4d9dcbdbfb",
+  "titles": [
+    "Missing Neighbour Cell: Can the Phone Still Report It?",
+    "LTE Neighbour List: What Happens to Unlisted Cells?",
+    "Unlisted Neighbour Cells in LTE and 3G Explained"
+  ],
+  "descriptions": {
+    "youtube": "Can a phone report a cell that is missing from its measurement list? In LTE, the phone can report both listed cells and unlisted detected cells on the frequencies it is configured to measure, subject to the reporting configuration. In automatic neighbour relation (ANR), the first measurement report carries the physical cell identity (PCI) but not the global identity (ECGI), so the base station can follow up to identify the cell. In UMTS Release 99, detected-set reporting applies only to same-frequency measurements by phones in CELL_DCH.\n\nSimplified or left out: this describes LTE Release 8 and UMTS Release 99; later releases are not covered. \"List\" here means the cells listed for the phone's measurements; the base station's own neighbour relations are not covered. In UMTS, a detected cell that is in neither the CELL_INFO_LIST nor the active set belongs to the detected set, and measurement control can indicate that such cells may trigger an intra-frequency reporting event. Blacklists, blind handover, the detailed ANR sequence and vendor behaviour are not covered.\n\nSources:\n3GPP TS 25.331 (Rel-99), clauses 8.4.0 and 10.3.7.39\n3GPP TS 36.331 (Rel-8), clause 5.5.1\n3GPP TS 36.300 (Rel-8), clause 22.3.3\n\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "A cell is missing from the phone's measurement list. Can the phone still report it? In LTE, it can report unlisted detected cells on the frequencies it is configured to measure, subject to the reporting configuration. In automatic neighbour relation, the first report has the physical cell identity but not the global one, so the base station can follow up. In UMTS Release 99, detected-set reporting applies only to same-frequency measurements in CELL_DCH. The LTE part is based on Release 8. Narration is synthetic."
+  },
+  "hashtags": [
+    "#LTE",
+    "#UMTS",
+    "#Telecom",
+    "#RAN",
+    "#Handover",
+    "#NeighbourList",
+    "#ANR",
+    "#NetworkEngineer"
+  ],
+  "pinned_comment": "Scope: LTE Release 8 and UMTS Release 99. \"List\" means the cells listed for the phone's measurements. Reporting an unlisted cell is not the same as completing a handover to it. Sources are in the description.",
+  "engagement_question": "When you suspect a missing neighbour, what do you check first?",
+  "references": [
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 8.4.0, PDF page 194: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Patent application EP2009932A1 (missing adjacent cell determination), paragraph [0013], PDF page 2: https://data.epo.org/publication-server/rest/v1.2/patents/EP2009932NWA1/document.pdf",
+    "3GPP TS 36.331: E-UTRA Radio Resource Control (RRC); Protocol specification, clause 5.5.1, PDF page 59: https://www.etsi.org/deliver/etsi_ts/136300_136399/136331/08.20.00_60/ts_136331v082000p.pdf",
+    "3GPP TS 36.300: E-UTRA and E-UTRAN; Overall description; Stage 2, clause 22.3.3, PDF page 123: https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/08.12.00_60/ts_136300v081200p.pdf",
+    "LTE Handbook: ANR, intra-frequency ANR sequence, figure 1: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html",
+    "TS 36.331: E-UTRA Radio Resource Control (RRC); Protocol specification, clause 5.5.1, printed pages 57-58: https://www.etsi.org/deliver/etsi_ts/136300_136399/136331/08.20.00_60/ts_136331v082000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T095-a-missing-neighbour-can-prevent-normal/20261227T231440Z-4df730/cover.png"
+}

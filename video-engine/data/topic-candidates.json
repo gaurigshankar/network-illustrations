@@ -2262,6 +2262,566 @@
     "complexity": 2,
     "monetization": 3
    }
+  },
+  {
+   "id": "T079",
+   "bucket": "explore",
+   "title": "Frequency reuse of 1: why neighbouring cells share a carrier",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Reuse of 1 depends on despreading plus strict power control and interference management; scrambling does not remove inter-cell interference.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T080",
+   "bucket": "explore",
+   "title": "RAKE receiver: using echoes instead of fighting them",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Multipath combined in the receiver.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T081",
+   "bucket": "explore",
+   "title": "Soft handover: one or more active-set cells",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "UTRA FDD: a UE can have several cells in its active set; softer handover is between sectors of one Node B.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T082",
+   "bucket": "explore",
+   "title": "CPICH: the pilot a UE measures",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "The common pilot channel and why phones use it for cell measurements.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T083",
+   "bucket": "explore",
+   "title": "RRC states: Idle, Cell_FACH and Cell_DCH",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "What each state means for the radio connection.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T084",
+   "bucket": "explore",
+   "title": "RACH: how a UE first asks for uplink access",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Random access to start a connection.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T085",
+   "bucket": "explore",
+   "title": "Cell breathing: why coverage shrinks as load grows",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Interference-limited uplink; only if the source supports it.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T086",
+   "bucket": "explore",
+   "title": "3G spectrum: Band I, Band VIII and refarming",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Band I is common but not universal; UMTS also used Bands II, V and VIII; cite exact ranges.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T087",
+   "bucket": "explore",
+   "title": "FDD and TDD in UMTS: what is different",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "UTRA-FDD (WCDMA) is the one most networks used.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T088",
+   "bucket": "explore",
+   "title": "HSDPA in one picture: the Node B schedules",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "MAC-hs in the Node B, 2 ms TTI, HARQ and adaptive modulation and coding. Purpose: the mechanism (04-10 is user impact, 06-09 is HSPA+).",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T089",
+   "bucket": "explore",
+   "title": "HSUPA: what changed on the uplink",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch3",
+   "hook_seed": "Enhanced uplink in Release 6, kept to sourced features.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T090",
+   "bucket": "explore",
+   "title": "What CPICH RSCP means: pilot signal strength",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Received signal code power of the common pilot.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T091",
+   "bucket": "explore",
+   "title": "What CPICH Ec/No means: pilot quality against total received power",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Pilot chip energy relative to total received power density, including interference and noise.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T092",
+   "bucket": "explore",
+   "title": "CPICH RSCP vs Ec/No: strong pilot, poor quality",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Why signal bars can mislead.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T093",
+   "bucket": "explore",
+   "title": "Pilot pollution: too many strong cells",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Operational definition: several comparable CPICHs, an oversized active set and extra handovers and interference; not an automatic explanation for bad Ec/No.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T094",
+   "bucket": "explore",
+   "title": "Uplink interference: when the Node B hears too much noise",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Rise over thermal; what it does to coverage.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T095",
+   "bucket": "explore",
+   "title": "A missing neighbour can prevent normal measurement-based handover",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Directed and blind procedures and implementations differ, so do not say the phone cannot use it.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T096",
+   "bucket": "explore",
+   "title": "Active set and soft-handover failure",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "What the active set is and how a failure looks.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T097",
+   "bucket": "explore",
+   "title": "Call setup failure vs dropped call",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Failed to start versus failed midway; different causes.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T098",
+   "bucket": "explore",
+   "title": "Four radio-side hypotheses to test first when calls drop",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch5",
+   "hook_seed": "Coverage, interference, neighbours, handover; transport, core, parameters and the phone also cause drops.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
   }
  ]
 }

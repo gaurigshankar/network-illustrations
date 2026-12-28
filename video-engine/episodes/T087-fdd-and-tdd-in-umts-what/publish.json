@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T087",
+  "inputs_hash": "sha256:8e8ab0fb27486817e776d20e041c7705f68b669f748595f61d6c787b686ef807",
+  "titles": [
+    "FDD vs TDD in UMTS: What Is Different?",
+    "UMTS FDD and TDD Explained for 3G Engineers",
+    "3G Uplink and Downlink: FDD vs TDD"
+  ],
+  "descriptions": {
+    "youtube": "UMTS radio access has two modes. FDD works with paired bands and gives uplink and downlink separate frequencies. TDD works with unpaired bands, where both directions share one frequency and take turns in time slots.\n\nSimplified or left out: the slot figures describe Release 99 TDD at 3.84 Mcps. Later TDD options are not covered. In TDD, at least one slot is kept for each direction. The normal spacing is 190 MHz for the band with uplink at 1920-1980 MHz and downlink at 2110-2170 MHz, and 80 MHz for the Release 99 Region 2 band. FDD can also support variable spacing, which the video does not cover. Codes, guard periods, power control and how widely each mode was deployed are left out.\n\nSources (3GPP Release 99, published by ETSI):\n- TS 25.201, Physical layer - general description, clause 4.2\n- TS 25.221, Physical channels and mapping of transport channels onto physical channels (TDD), clause 5\n- TS 25.101, UE radio transmission and reception (FDD), clauses 5.2 and 5.3\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Two ways UMTS keeps uplink and downlink apart. FDD: paired bands, two frequencies. TDD: unpaired bands, one frequency, with the directions taking turns in time slots. Slot figures are for Release 99 TDD. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#3G",
+    "#FDD",
+    "#TDD",
+    "#WCDMA",
+    "#Telecom",
+    "#TelecomEngineer",
+    "#RAN"
+  ],
+  "pinned_comment": "Something the two modes share: in Release 99 at 3.84 Mcps, both use a 10 ms radio frame of 15 slots, with 2560 chips per slot. In TDD, the time slots are also part of what defines a physical channel. Source: 3GPP TS 25.201, clause 4.2.",
+  "engagement_question": "If you worked on 3G, did you ever work with UTRA TDD, or just FDD?",
+  "references": [
+    "3GPP TS 25.201: Physical layer - general description, clause 4.2, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "TELCOM 2720 slides 12: UMTS, PDF page 6: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.201: Physical layer - general description, clause 4.2, PDF page 9 (TDD definition; the FDD definition directly precedes it): https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "TD WCDMA: 3G UMTS TDD, web page, duplex schemes section: https://www.electronics-notes.com/articles/connectivity/3g-umts/td-cdma-umts-tdd.php",
+    "3GPP TS 25.221: Physical channels and mapping of transport channels onto physical channels (TDD), clause 5 (Physical channels), PDF page 10: https://www.etsi.org/deliver/etsi_ts/125200_125299/125221/03.11.00_60/ts_125221v031100p.pdf",
+    "TD WCDMA: 3G UMTS TDD, web page, utilisation of unpaired bands: https://www.electronics-notes.com/articles/connectivity/3g-umts/td-cdma-umts-tdd.php",
+    "3GPP TS 25.101: UE radio transmission and reception (FDD), clause 5.3 table 5.0, PDF page 13 (band ranges (a) and (b) are in clause 5.2 on the same page): https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+    "3GPP TS 25.101: UE radio transmission and reception (FDD), band list (same document, not independent), clause 5.2, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+    "What is 3G UMTS: WCDMA Tutorial, web page: https://electronics-notes.com/articles/connectivity/3g-umts/what-is-umts-wcdma-tutorial.php",
+    "TS 25.101: UE radio transmission and reception (FDD), Clause 5.3 paragraph (b), PDF page 13: https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T087-fdd-and-tdd-in-umts-what/20261227T203515Z-9afb3e/cover.png"
+}

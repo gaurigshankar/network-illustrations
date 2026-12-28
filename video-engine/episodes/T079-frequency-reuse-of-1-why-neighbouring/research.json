@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "topic_id": "T079",
+  "inputs_hash": "sha256:176bb061ca339b982bc92fd4f48eee42769b38be18b6d2600a36dbec6082abf2",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In UMTS (WCDMA), adjacent cells can be given the same carrier frequency, and soft handover, where the phone holds radio links to several cells, is used in such CDMA systems.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+        "locator": "clause 5.1.4.1, PDF page 17",
+        "excerpt": "for its nature soft handover is used in cdma systems where the same frequency is assigned to adjacent cells.",
+        "version": "6.3.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:30cf3f4217d1d54277c66988e6f1a9e13a7625740c12a0fa5570898d992da34d"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath)",
+          "publication": "Stanford author copy",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "chapter 4 introduction, PDF page 3",
+          "excerpt": "the key feature of these systems is universal frequency reuse: the same spectrum is used in every cell. however, simultaneous transmissions can now interfere with each other and links typically operate at low sinrs.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In UMTS FDD, cells are told apart by scrambling codes (Gold codes repeating every 10 ms), not by different frequencies.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.3, PDF page 9",
+        "excerpt": "for separating different cells the following solutions are supported. - fdd mode: gold codes with 10 ms period (38400 chips at 3.84 mcps) used",
+        "version": "3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath)",
+          "publication": "Stanford author copy",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3 (IS-95 example), PDF page 16",
+          "excerpt": "short pseudonoise sequences are used in the is-95 downlink to uniquely identify the individual sector or cell.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Interference from outside the serving cell ('other-cell' interference) still arrives at the UMTS receiver; 3GPP studied special receivers that attempt to cancel it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.963: Feasibility study on interference cancellation for UTRA FDD UE",
+        "publication": "ETSI TR 125 963",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125963/09.00.00_60/tr_125963v090000p.pdf",
+        "locator": "introductory clause, PDF page 6",
+        "excerpt": "these receivers attempt to cancel the interference that arises from users operating outside the serving cell. this type of interference is also referred to as 'other-cell' interference.",
+        "version": "9.0.0",
+        "release": "Rel-9",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6c7a53dd8d5adaf5e76851bc8cdc8aecd8a489e22dfacc5f6e6c76694bb3163c"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath)",
+          "publication": "Stanford author copy",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3.1, PDF page 16 (IS-95 uplink)",
+          "excerpt": "in is-95, a typical level of out-of-cell interference is 0.6 of the interference from within the cell.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A UMTS link's signal-to-interference ratio is modelled as signal over interference, including that from other cells, multiplied by the processing gain from despreading.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.04.00_60/tr_125942v060400p.pdf",
+        "locator": "clause 5.1.6.2.2, PDF page 30",
+        "excerpt": "local-mean sir is calculated by dividing the received signal by the interference, and multiplying by the processing gain. signals from the other users are summed together and seen as interference.",
+        "version": "6.4.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:3eeaba01f0b3ad86ebea1fe47bd006139f7866f376e5bc0fe1cfc19ea5b08c66"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath)",
+          "publication": "Stanford author copy",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3.1, PDF page 16",
+          "excerpt": "recall that this parameter is called the processing gain of the system, and we see its role here as increasing the effective sinr against a large amount of interference that the user faces.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "UMTS uplink fast (inner-loop) power control adjusts each phone's transmit power to hold the received signal-to-interference ratio at a target.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.2.1, PDF page 13",
+        "excerpt": "the uplink inner-loop power control adjusts the ue transmit power in order to keep the received uplink signal-to-interference ratio (sir) at a given sir target, sirtarget.",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath)",
+          "publication": "Stanford author copy",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3, PDF page 10",
+          "excerpt": "tight power control among users within the same cell to ensure that the received power of each user is no more than the minimum level needed for demodulation.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Capacity is 'soft': every new call raises the interference seen by the other ongoing calls and affects their quality, so the network must control admission.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+        "locator": "clause 6.1, PDF page 39",
+        "excerpt": "each new call increases the interference level of all other ongoing calls, affecting their quality. therefore it is very important to control the access to the network in a suitable way.",
+        "version": "6.3.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:30cf3f4217d1d54277c66988e6f1a9e13a7625740c12a0fa5570898d992da34d"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse, Viswanath)",
+          "publication": "Stanford author copy",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3.1, PDF page 23",
+          "excerpt": "rference between users, there is a limit on the number of users admissible in the cell.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Scrambling codes remove interference from neighbouring cells.' They identify and separate cells, but other-cell signals still arrive as interference (c02, c03, c04).",
+    "'Reuse of 1 means there is no inter-cell interference to manage.' The cost moves into interference level, power control and admission control (c05, c06).",
+    "'OVSF orthogonality also protects against the neighbour cell.' Channelisation codes separate channels from the same source, while scrambling codes separate cells (TS 25.201 clause 4.2.3). Do not draw neighbour-cell signals as orthogonal.",
+    "'Despreading deletes the interferer.' It boosts the wanted signal relative to the interference by the processing gain; the interference is suppressed, not eliminated.",
+    "'Power control alone solves neighbour interference.' The textbook's tight power control is described for users within the same cell; out-of-cell interference remains."
+  ],
+  "surprising_facts": [
+    "In the textbook's IS-95 uplink example, out-of-cell interference is typically 0.6 times the in-cell interference. This is not a UMTS figure, so label it IS-95 if shown.",
+    "In the same textbook's example of 31 perfectly power-controlled users, the per-chip SINR is about -15 dB even before counting other cells, and about -17 dB with them (IS-95, PDF page 16).",
+    "3GPP's interference-cancellation study notes that other-cell interference had previously been modelled in link-level evaluations as white noise, which cannot be cancelled (TR 25.963, PDF page 6)."
+  ],
+  "visual_opportunities": [
+    "Side by side: a classic reuse cluster with different colours per cell, then every hexagon the same colour.",
+    "A receiver at a cell edge gets two overlapping same-frequency waves. Despreading with the serving cell's code raises the wanted signal into a tall peak, while the neighbour stays as a lowered but non-zero noise floor.",
+    "Power control as a dial on each phone, holding received SIR at a target line.",
+    "A rising interference 'water level' as calls are added, with an admission gate that closes near the limit.",
+    "A phone at a cell boundary linked to two cells at once (soft handover) on one carrier."
+  ]
+}

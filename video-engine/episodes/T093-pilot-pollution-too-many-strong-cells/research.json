@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "topic_id": "T093",
+  "inputs_hash": "sha256:3ff65a42bc0baed2f72f1a66cf89b6f4b1ef1cc4f1887ba8577a392d22017959",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3GPP uses the name \"pilot pollution\" for areas where the coverage of different cells overlaps a lot: interference, power levels and energy use are high, and cell performance may be low.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 37.320: Radio measurement collection for Minimization of Drive Tests (MDT); Overall description; Stage 2",
+        "publication": "ETSI TS 137 320",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/16.01.00_60/ts_137320v160100p.pdf",
+        "locator": "Annex A (informative), PDF page 29",
+        "excerpt": "in areas where coverage of different cells overlap a lot, interference levels are high, power levels are high, energy consumption is high and cell performance may be low. this problem phenomenon has been called \"pilot pollution\"",
+        "version": "16.1.0",
+        "release": "Rel-16",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:518b1fa2100bd098aabbc774d916c0c683c705ec50b2c31ab793f48546f91245"
+      },
+      "cross_checks": [
+        {
+          "title": "Self-Diagnosing Low Coverage and High Interference in 3G/4G Radio Access Networks",
+          "publication": "SciTePress (conference paper)",
+          "type": "paper",
+          "url": "https://www.scitepress.org/Papers/2016/59583/59583.pdf",
+          "locator": "Section 4.1.3, PDF page 5",
+          "excerpt": "pilot pollution remarks a scenario where too many pilots (or reference signals in the case of lte) are received in one area. besides the excess of pilots, it lacks a dominant one.",
+          "version": "2016",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In a pilot-polluted spot the phone typically sees a high signal-to-noise ratio from more than one cell, together with high interference.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 37.320: MDT; Overall description; Stage 2",
+        "publication": "ETSI TS 137 320",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/16.01.00_60/ts_137320v160100p.pdf",
+        "locator": "Annex A (informative), PDF page 29",
+        "excerpt": "typically in this situation ues may experience high snr to more than one cell and high interference levels.",
+        "version": "16.1.0",
+        "release": "Rel-16",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:518b1fa2100bd098aabbc774d916c0c683c705ec50b2c31ab793f48546f91245"
+      },
+      "cross_checks": [
+        {
+          "title": "Impact of Soft Handover and Pilot Pollution on Video Telephony in a Commercial Network",
+          "publication": "University of Technology Sydney (OPUS repository)",
+          "type": "paper",
+          "url": "https://opus.lib.uts.edu.au/bitstream/10453/16521/1/2010001156.pdf",
+          "locator": "Section I, PDF page 2",
+          "excerpt": "the polluting situation arises due to the severe interference among multiple cpich's in cell overlapping area.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "When another cell's pilot (CPICH) enters the reporting range (event 1A), the phone sends a measurement report, and typically the network may then update the active set.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 14.1.4.1 (informative), PDF page 794",
+        "excerpt": "when a cell enters the reporting range and triggers event 1a, the ue shall transmit a measurement report to the utran and typically this may result in an update of the active set.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "Universitat Politècnica de Catalunya",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "Section on soft handover, PDF page 2",
+          "excerpt": "the network orders the ue to add (remove) a bs to (from) its as according to quality measurements made by the ue on the cpich signal.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A strong cell is not guaranteed a place in the active set: the network may be unable to add it, for example because of a capacity shortage.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 14.1.4.1 (informative), PDF page 794",
+        "excerpt": "however, in some situations the utran may be unable to add a strong cell to the active set typically due to capacity shortage for example.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "When a cell outside the active set enters the replacement range (event 1C), the phone reports it, and typically this may result in it replacing the weakest active cell.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 14.1.4.1 (informative), PDF page 795",
+        "excerpt": "when a cell enters the replacement range and triggers event 1c, the ue shall transmit a measurement report to the utran and typically this may result in the replacement of the weakest active cell.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "CPICH Ec/No is a ratio: the pilot's received power (CPICH RSCP) divided by the UTRA carrier RSSI.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "Clause 5.1 (CPICH Ec/No), PDF page 9",
+        "excerpt": "the received energy per chip divided by the power density in the band. the cpich ec/no is identical to cpich rscp/utra carrier rssi.",
+        "version": "3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "Universitat Politècnica de Catalunya",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the quality of the cpich signal is evaluated in terms of ec/io, i.e., the ratio of the received energy per chip for the cpich to the total received power spectral density at the ue antenna connector",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The denominator, UTRA carrier RSSI, is all the received wideband power in the carrier, including thermal noise and the receiver's own noise, not only other cells' pilots.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "Clause 5.1 (UTRA carrier RSSI), PDF page 8",
+        "excerpt": "the received wide band power, including thermal noise and noise generated in the receiver, within the bandwidth defined by the receiver pulse shaping filter.",
+        "version": "3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In WCDMA, the event 1A conditions must stay fulfilled for the configured time to trigger before the event is reported.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 14.1.2.1, printed pages 777-779",
+        "excerpt": "if the equations have been fulfilled for a time period indicated by \"Time to trigger\"",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "CPICH Ec/No equals CPICH RSCP divided by UTRA carrier RSSI when the UE is not using receiver diversity.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/19.00.00_60/ts_125215v190000p.pdf",
+        "locator": "Clause 5.1.5, printed page 10",
+        "excerpt": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+        "version": "19.0.0",
+        "release": "Rel-19",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:9d20b93730e1fc6656e174f097360b4f545b3c2861d5055c0a8aa89cd33c6550"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+          "publication": "3GPP / ETSI",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/18.00.00_60/ts_125215v180000p.pdf",
+          "locator": "Clause 5.1.5, printed page 10",
+          "excerpt": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+          "version": "18.0.0",
+          "release": "Rel-18",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"Bad Ec/No means pilot pollution.\" Ec/No is RSCP divided by total carrier RSSI, so a weak pilot or a high total received power from any cause can also lower it. This is an inference from c06 and c07, not a sentence in a spec.",
+    "\"Many cells visible means pollution.\" The problem is several strong, comparable pilots with heavy overlap and interference. Overlap itself is needed for soft handover.",
+    "\"3GPP sets a number, such as more than 3 pilots within X dB.\" No threshold was found in the 3GPP texts opened. Counts and dB windows are operator or vendor criteria.",
+    "\"The active set is always 3.\" 3 was the setting in the UTS measurement. The maximum is configured by the network.",
+    "\"Every strong pilot joins the active set.\" The network may be unable to add a strong cell."
+  ],
+  "surprising_facts": [
+    "The 3GPP wording found for the term sits in an informative annex of the drive-test minimisation spec (TS 37.320 Annex A), not in the RRC spec. The remedy it names is to reduce the coverage of cells, not to add power.",
+    "In a live Sydney CBD 3G network with a maximum active set of 3, UTS reported: \"the cpich ec/no has dropped approximately 3.5db when 2 polluting pilots are detected in comparison with the condition that no polluting pilot has been detected.\" (PDF page 7, https://opus.lib.uts.edu.au/bitstream/10453/16521/1/2010001156.pdf). This is one Tier 2 study with its own definition of a polluting pilot, so it is not a general figure.",
+    "The same study lists possible consequences: \"degradation of performance of sho algorithm [6]; increase of call drop rate; capacity loss [9], etc.\" These are possible effects, not measured results (it recorded no call drops)."
+  ],
+  "visual_opportunities": [
+    "Map view: three or four cell footprints overlap on one spot, with CPICH bars of nearly equal height and no clear winner.",
+    "Active set drawn as a box with limited slots. A strong extra pilot waits outside, labelled \"not in active set\". Do not fix the slot count as a standard; if 3 is shown, label it \"example\".",
+    "Swap animation: an outside cell overtakes the weakest active cell (event 1C), and the report, then replacement, repeats as the bars jitter. Label it \"may replace\".",
+    "Ec/No fraction: the pilot's RSCP on top, and a stacked RSSI bar below (own cell, other cells, noise). The same low result can come from a small top or a large bottom.",
+    "End card: \"Low Ec/No is a symptom, not a diagnosis. Check RSCP and the pilot list.\""
+  ]
+}

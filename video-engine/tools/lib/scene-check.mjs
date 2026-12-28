@@ -1,8 +1,8 @@
 // Draws every storyboard picture at several moments and reports mistakes in words: wrong parameters, text outside the phone-safe area, text on top of other text.
-import { chromium } from 'playwright'; import { sceneSource } from './scene-source.mjs';
+import { chromium } from 'playwright'; import { sceneSource, browserArgs } from './scene-source.mjs';
 /** pictures: [{where, scene, params, seconds?}] -> list of problems (empty when all is well). Text checks apply to scenes built on scene-lib. */
 export async function sceneProblems(pictures) {
-  const b = await chromium.launch(), out = [];
+  const b = await chromium.launch(browserArgs([...new Set(pictures.map((p) => p.scene))].filter((s) => /^[a-z0-9-]+$/.test(s)))), out = [];
   try {
     const page = await b.newPage({ viewport: { width: 1080, height: 1920 } });
     for (const { where, scene, params, seconds } of pictures) {
