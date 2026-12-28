@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T074",
+  "inputs_hash": "sha256:15913826ace9d0ac10a586329e3002366cf2c56366510eb0a71cf983590b0c76",
+  "learning_outcome": "Explain how spreading factor sets the symbol rate in classic 3G, what processing gain does to C/I in 3GPP's simulation model, and why neither replaces channel coding.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Spreading factor 256 sounds like strong protection. So why can a nearby transmitter still break reception?",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "256",
+          "say": "two fifty-six"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In classic 3G FDD, spreading factor is the number of chips per data symbol.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The chip rate is 3.84 megachips per second. On the uplink data channel, factor 4 gives 960 kilosymbols per second; factor 256 gives 15.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "3.84",
+          "say": "three point eight four"
+        },
+        {
+          "term": "960",
+          "say": "nine hundred sixty"
+        },
+        {
+          "term": "256",
+          "say": "two fifty-six"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In 3GPP's simulation model, processing gain multiplies the carrier-to-interference ratio to give Eb/N0.",
+      "claim_ids": [
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "3GPP's",
+          "say": "three G P P's"
+        },
+        {
+          "term": "Eb/N0",
+          "say": "E B over N zero"
+        },
+        {
+          "term": "Eb",
+          "say": "E B"
+        },
+        {
+          "term": "N0",
+          "say": "N zero"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "But a much stronger interferer can overcome that gain. Error correction is a separate job: channel coding.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

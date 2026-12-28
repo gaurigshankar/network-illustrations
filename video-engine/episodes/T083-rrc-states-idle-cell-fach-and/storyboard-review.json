@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "topic_id": "T083",
+  "inputs_hash": "sha256:2d87112f167ebb2c40376d383a54dd24f1a863e2b362639379600daca9a4d43a",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The sequence diagram depicts a single network-originated RNTI message establishing the connection. RRC connection establishment is UE-initiated and involves a request, setup and setup complete exchange. The U-RNTI is carried within the setup message.",
+          "fix": "Show UE → UTRAN: RRC CONNECTION REQUEST, UTRAN → UE: RRC CONNECTION SETUP (includes U-RNTI), UE → UTRAN: RRC CONNECTION SETUP COMPLETE.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The isolated phone could imply that an idle UE has no radio reception. A camped idle UE continues to monitor system information and usually paging information.",
+          "fix": "Label the gap 'No RRC connection' and indicate reception of broadcast and paging information.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The absence of a dedicated channel applies specifically to physical channels. Dedicated logical channels can operate over common transport channels.",
+          "fix": "3G: connected on shared radio channels?",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The caption omits the physical-channel qualification from the technically correct narration. Dedicated logical channels remain possible.",
+          "fix": "No dedicated physical channel. How?",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The closing statement drops the distinction between dedicated physical channels and dedicated logical channels.",
+          "fix": "Connected mode can use shared physical channels.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "FACH and DCH are transport-channel names. The corresponding RRC state names are CELL_FACH and CELL_DCH.",
+          "fix": "UMTS RRC States Explained: Idle, CELL_FACH, CELL_DCH",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The diagram shows the UE entering connected mode after sending RRC CONNECTION SETUP COMPLETE. The UE enters connected mode before transmitting that message.",
+          "fix": "Show the UE entering connected mode after successfully applying the Setup configuration and before sending Setup Complete.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "This implies an idle UE cannot transmit. An idle UE can initiate radio access to establish an RRC connection, including in response to paging.",
+          "fix": "Show a dashed downlink representing reception of system information and paging. Avoid depicting the radio interface as receive-only.",
+          "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "This conflates system information broadcasting with paging. The UE monitors system information and, in most cases, also paging information.",
+          "fix": "System information + paging",
+          "status": "fixed"
+        },
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The tower is labelled as the entire UTRAN. UTRAN encompasses both Node Bs and RNCs.",
+          "fix": "Label the tower Node B (UTRAN).",
+          "status": "fixed"
+        },
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The tower representing the dedicated physical-channel endpoint is a Node B within UTRAN.",
+          "fix": "Label the tower Node B (UTRAN).",
+          "status": "fixed"
+        },
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The tower again conflates Node B with the wider radio access network.",
+          "fix": "Label the tower Node B (UTRAN).",
+          "status": "fixed"
+        },
+        {
+          "id": "f13",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Continuous FACH monitoring has a TDD exception when shared channel resources are assigned, depending on UE capability.",
+          "fix": "it monitors a FACH in the downlink",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f14",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The card subtitles for CELL_DCH and CELL_FACH are much smaller than the Idle subtitle and hard to read on a phone. They also stop at 'dedicated physical' and 'common or shared' without the noun 'channels'.",
+          "fix": "Wrap each subtitle onto two lines at the Idle subtitle's size, for example 'Connected: dedicated physical channels' and 'Connected: common or shared channels'.",
+          "status": "open"
+        },
+        {
+          "id": "f15",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The dotted lifelines run into the ends of the small 'RRC CONNECTION REQUEST' label, which spans the full width between them and looks crowded.",
+          "fix": "Shrink or wrap the label, or widen the gap between the lifelines while keeping within the side margins.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f16",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "Vertical connector lines join Idle, CELL_DCH and CELL_FACH in a chain. This suggests a fixed order (Idle to DCH to FACH) that the narration never states.",
+          "fix": "Remove the connectors so the three cards read as separate situations.",
+          "status": "open"
+        },
+        {
+          "id": "f17",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "While the voice says the radio connection is closed, a bright dotted link with an envelope joins the idle phone to Node B. It can look like a live connection, even with the 'Paging / system info' label below.",
+          "fix": "Draw paging and system info as a faint one-way broadcast from Node B toward the phone, with an arrowhead or ripples instead of a continuous link.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

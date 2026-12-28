@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T090",
+  "inputs_hash": "sha256:6dd6ef3934f31c64ca5f68a9d93907e11ac8f6aa6ff25fc82aac8eb2652a0f0c",
+  "learning_outcome": "The viewer can say what CPICH RSCP measures in WCDMA FDD, how it gives path loss, and how it differs from Ec/No.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In classic 3G FDD, how does a phone know how strongly a cell reaches it?",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Each cell broadcasts one primary pilot, the CPICH, carrying a pre-defined bit sequence.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "CPICH",
+          "say": "see pitch"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The phone measures the received power on the pilot's code, referenced to its antenna connector. That's RSCP.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "Take the pilot's transmit power, subtract RSCP in dBm, and you get path loss in dB.",
+      "claim_ids": [
+        "c06",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        },
+        {
+          "term": "dBm",
+          "say": "D B M"
+        },
+        {
+          "term": "dB",
+          "say": "D B"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "Without receiver diversity, Ec/No is RSCP divided by carrier RSSI, in linear units.",
+      "claim_ids": [
+        "c04",
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        },
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        },
+        {
+          "term": "RSSI",
+          "say": "R S S I"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So pilot RSCP is the receive level used for cell selection.",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        }
+      ]
+    }
+  ]
+}

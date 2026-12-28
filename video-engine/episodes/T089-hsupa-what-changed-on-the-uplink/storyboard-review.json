@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "topic_id": "T089",
+  "inputs_hash": "sha256:f7a93bcbd945dc0cb93ac3b83553011b2a7cadb352b0678f53afd51debacfd82",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Accept the point on b05. The serving grant is kept inside the phone; it is not a message, and the happy bit is not an answer to a grant. b05: a core-map with phone and Node B and exactly one route, from phone to Node B, text \"Happy bit: sent with data\". Before it, show the phone's own state only as a mark on the phone, with no packet and no arrow from the Node B. Keep every other beat and the narration as they are.",
+          "fix": "Picture problem in b05, for the storyboard step to correct; the story is unchanged. The c06 excerpt says one E-DPCCH bit indicates whether the UE is satisfied with its current serving grant. That is a status report about a grant the UE currently has, so drawing 'Current serving grant' as a Node B message that the bit replies to is not supported. b05 should be a core-map with phone and Node B and exactly one route, phone to Node B, with the text 'Happy bit: sent with data'. Before that route, show the phone's own state only as a mark on the phone, with no packet or arrow from the Node B. All other beats stay as they are. The b05 narration already says only that the phone isn't satisfied with its current serving grant, which matches the excerpt. The 'sent with data' label comes from the fix note, not from a claim excerpt, so it is added to the expert questions.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "While the voice says the Node B controls how much phones may send within RNC limits, the picture shows only dots moving on the links. Nothing shows control going from Node B to phones, or a limit coming from the RNC.",
+          "fix": "Send a downward grant marker from each Node B to its phone, then a 'limit' marker from the RNC to the Node Bs as 'within RNC limits' is spoken.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The ending answers 'unhappy about what?' with 'the serving grant', but no grant appears in the picture. It shows only a phone with a '?', an envelope near the Node B and the card 'Happy bit: sent with data'. The '?' also reads as confusion rather than 'unhappy'.",
+          "fix": "Show the current serving grant as a visible limit, such as a capped bar beside the phone, with the phone's waiting data exceeding it. Label the upward envelope 'unhappy' and replace the '?' with that state.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "At 'Unhappy about what?' the picture is nested text boxes (E-DPCCH: control, then Happy bit: 'unhappy'). The phone and Node B are gone.",
+          "fix": "Keep the phone and Node B on screen and show a single highlighted bit travelling up the E-DPCCH pipe, tagged 'unhappy?'.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

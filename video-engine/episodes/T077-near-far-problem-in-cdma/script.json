@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "topic_id": "T077",
+  "inputs_hash": "sha256:275acb9f1f80dbaa13ae3c64754934f125df969851d2d37fbb21c55b9b82c44f",
+  "learning_outcome": "Explain how a phone far from its own base station can cause interference at another one nearby, and what uplink power control adjusts in UMTS FDD.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Can a phone disturb a base station it isn't even using?",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Picture a phone far from its own base station, transmitting at high power.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "This spot is close to another base station's receiver. Interference can occur.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In 3G's UMTS FDD mode, uplink power control adjusts the phone's power, aiming to hold signal-to-interference at a set target.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "There, a ten-millisecond dedicated uplink frame has fifteen slots, each one power-control period.",
+      "claim_ids": [
+        "c05",
+        "c08"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So yes, it can: far from its own station, close to another.",
+      "claim_ids": [
+        "c02"
+      ]
+    }
+  ]
+}

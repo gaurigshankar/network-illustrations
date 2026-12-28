@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "topic_id": "T085",
+  "inputs_hash": "sha256:a9e5ceb8cb7db22df2be84d6d40ec35217c044eda9a3bf3840dd41d13d58aa0e",
+  "learning_outcome": "Explain why the range of a coverage-limited CDMA cell can shrink as load grows: calls add interference, total noise rises, and less path loss is left in the link budget.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Nobody touched the antenna. So why can a busy 3G cell cover less ground?",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In CDMA networks, each new call raises interference for the other ongoing calls.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "CDMA",
+          "say": "C D M A"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "That interference adds to thermal noise, so total noise climbs.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "In one ITU uplink example, about eleven voice users match a half-decibel noise rise. About thirty-seven match two.",
+      "claim_ids": [
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "ITU",
+          "say": "I T U"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "In a coverage-limited cell, like a rural one, that leaves less path loss in the link budget.",
+      "claim_ids": [
+        "c03",
+        "c05"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So range can shrink as load grows. That is called cell breathing.",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

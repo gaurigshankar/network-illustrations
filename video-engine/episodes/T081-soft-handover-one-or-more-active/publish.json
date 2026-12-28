@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "topic_id": "T081",
+  "inputs_hash": "sha256:b8e476e0f30b68a88856a64a86069022464e9b0147149fc2f9f5aa6ea0c7b3d4",
+  "titles": [
+    "3G Soft Handover and the Active Set Explained",
+    "Soft vs Softer Handover in UMTS",
+    "What Is the Active Set in WCDMA?"
+  ],
+  "descriptions": {
+    "youtube": "How a phone in classic 3G (UTRA FDD) changes cells while keeping at least one radio link: the active set, soft handover and softer handover.\n\nSimplified: the active set is the set of radio links simultaneously involved in communication between the UE and UTRAN. In conventional downlink DPCH operation, these correspond to the cells currently assigning a downlink DPCH to the UE. Softer handover is a special case of soft handover, where the links added and removed belong to the same Node B.\n\nLeft out: F-DPCH operation, measurement events and thresholds, RRC signalling, uplink and downlink combining, HSDPA, and hard handover.\n\nSources:\n- 3GPP TR 25.922, Radio resource management strategies (informative report, Rel-6), clause 5.1.4.1\n- 3GPP TS 25.331, Radio Resource Control (RRC) protocol specification (Rel-6, V6.11.0), clause 8.3.4.2, for the DPCH or F-DPCH scope\n- ETSI TR 102 806, User Group; Analysis of current End-to-End QoS standardization state, softer handover definition\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In classic 3G, a phone can talk to several cells at once. Those radio links form its active set. Soft handover adds and removes links on the same carrier frequency while keeping at least one up. If those links belong to the same Node B, it's softer handover.\n\nNarration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#WCDMA",
+    "#3G",
+    "#SoftHandover",
+    "#Telecom",
+    "#RAN",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Quick recap for UTRA FDD: the active set is the set of radio links simultaneously involved in communication between the UE and UTRAN. In conventional DPCH operation, that means the cells currently assigning a downlink DPCH to the UE. Soft handover adds and removes links while keeping at least one. It's softer when those links belong to the same Node B. Sources: 3GPP TR 25.922 clause 5.1.4.1, 3GPP TS 25.331 clause 8.3.4.2 and ETSI TR 102 806.",
+  "engagement_question": "How would you explain soft versus softer handover in one sentence in an interview?",
+  "references": [
+    "3GPP TR 25.922: Radio resource management strategies (informative report), clause 5.1.4.1, PDF page 17: https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+    "UMTS XX.15 (RAN handover report, early draft), definitions, PDF page 8: https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_02/Docs/pdfs/RP-99038.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "Handover principle and concepts, web page, softer handover section: https://3g4g.co.uk/Tutorial/ZG/zg_handover.html",
+    "User Group; Analysis of current End-to-End QoS standardization state, softer handover item c), PDF pages 16-17: https://www.etsi.org/deliver/etsi_tr/102800_102899/102806/01.01.01_60/tr_102806v010101p.pdf",
+    "UTRA concept evaluation (UMTS 30.06), pre-Release 99, clause 2.6.5.1.2, PDF page 48: https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4 (describes IS-95, not UMTS), PDF page 21: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T081-soft-handover-one-or-more-active/20261227T125708Z-1094a5/cover.png"
+}

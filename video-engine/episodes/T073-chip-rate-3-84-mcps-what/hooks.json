@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T073",
+  "inputs_hash": "sha256:71d417ed7e4276bac48499b678f0350cdc1360dc5bdbccd7c683e31d1a00a0e4",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Classic 3G sends 3.84 million chips per second. So why isn't that the data rate?",
+      "framework": "real question",
+      "payoff_beat": "The number counts chips, not data; the spreading factor sets the symbol rate.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In classic 3G, what does 3.84 million per second actually count?",
+      "framework": "direct question",
+      "payoff_beat": "It counts chips, and each data symbol becomes several of them.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Same 3G chip rate, very different symbol rates. What changes?",
+      "framework": "contrast",
+      "payoff_beat": "The spreading factor changes, while the chip rate stays the same.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "An interviewer asks: is 3.84 Mcps a bit rate? What do you say?",
+      "framework": "interview scenario",
+      "payoff_beat": "No, it is a chip rate; the symbol rate follows from the spreading factor.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Why is classic 3G called wideband CDMA?",
+      "framework": "name origin",
+      "payoff_beat": "Its information is spread over approximately 5 MHz.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The script follows one idea: 3.84 million counts chips, not data. The hook raises the common mix-up, two worked divisions show the effect of the spreading factor, and the last beat answers the hook. The 5 MHz carrier appears as a result of spreading, without claiming an exact formula. Filter roll-off, occupied bandwidth and adjustable carrier spacing are left out of the narration to keep it short."
+}

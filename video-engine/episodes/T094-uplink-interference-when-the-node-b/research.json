@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "topic_id": "T094",
+  "inputs_hash": "sha256:434e92d1f02ae0cee230455b6e2ebe8a8c0360533464f5a4e0b869bbdc12126d",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The Node B's received total wideband power (RTWP) measurement covers the power in the receive filter's bandwidth, including noise generated in its own receiver.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.2.1, PDF page 12",
+        "excerpt": "the received wide band power, including noise generated in the receiver, within the bandwidth defined by the pulse shaping filter.",
+        "version": "3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "A reference RTWP value represents the cell's received noise power level, and the Node B scheduler can use it when estimating noise rise.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "clause 14 (Node B scheduler), PDF page 32",
+        "excerpt": "this value represents the received noise power level in a particular cell and can be used e.g. when making noise rise estimates in the node b scheduler.",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA network planning (lecture 8)",
+          "publication": "Helsinki University of Technology lecture slides",
+          "type": "other",
+          "url": "http://www.comlab.hut.fi/opetus/238/lecture8_Planning.pdf",
+          "locator": "PDF page 15",
+          "excerpt": "can be calculated as the noise rise: the ratio of the total received power to the noise power:",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In CDMA networks, each new call raises the interference seen by all other ongoing calls and affects their quality.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+        "locator": "clause 6.1, PDF page 39 (informative report)",
+        "excerpt": "each new call increases the interference level of all other ongoing calls, affecting their quality.",
+        "version": "6.3.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:30cf3f4217d1d54277c66988e6f1a9e13a7625740c12a0fa5570898d992da34d"
+      },
+      "cross_checks": [
+        {
+          "title": "A New Methodology for RF Failure Detection in UMTS Networks",
+          "publication": "UPC (Universitat Politecnica de Catalunya) conference paper",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+          "locator": "PDF page 1",
+          "excerpt": "wcdma networks are intrinsically interference limited, with many coupling effects between cells of the network,",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A 6 dB rise over thermal noise in the uplink is equivalent to 75% of a CDMA cell's pole (theoretical maximum) capacity.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: Radio Frequency (RF) system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.04.00_60/tr_125942v060400p.pdf",
+        "locator": "clause 5.1.7.1.1, PDF page 32",
+        "excerpt": "it is evaluated according to a 6 db noise rise over the thermal noise in the ul (6 db noise rise is equivalent to 75 % of the pole capacity of a cdma system)",
+        "version": "6.4.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:3eeaba01f0b3ad86ebea1fe47bd006139f7866f376e5bc0fe1cfc19ea5b08c66"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA network planning (lecture 8), load-factor formula: noise rise = 1/(1 - load)",
+          "publication": "Helsinki University of Technology lecture slides",
+          "type": "other",
+          "url": "http://www.comlab.hut.fi/opetus/238/lecture8_Planning.pdf",
+          "locator": "PDF page 15",
+          "excerpt": "i 1 where ηul is load factor. noise _ rise = total = 1 − ηul pn e",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In planning, an uplink load factor of 0.3 to 0.6 is typically assumed, which is about 1.5 to 4 dB of noise rise.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.889: Feasibility study considering the viable deployment of UTRA in additional and diverse spectrum arrangements",
+        "publication": "3GPP TSG RAN document RP-030343",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/tsg_ran/tsg_ran/tsgr_20/docs/pdf/RP-030343.pdf",
+        "locator": "PDF page 18 (clause 7)",
+        "excerpt": "typically an ul load factor of 0.3 … 0.6 is assumed resulting in an equivalent noise rise of some 1.5 … 4 db.",
+        "version": "2.0.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:3f4dcbad9ecbe1c5d3c456d5e5c4b35d26561ae6eb3007591f2d111d96eb1a69"
+      },
+      "cross_checks": [
+        {
+          "title": "Coverage and Capacity (WCDMA training deck, 2005-09-27)",
+          "publication": "Ericsson slides hosted on SlideShare",
+          "type": "vendor",
+          "url": "https://www.slideshare.net/slideshow/11-wcdma-coverage-and-capacity-rev-appt/252206969",
+          "locator": "slide 5 (about cell size versus load, not the 1.5 to 4 dB figures)",
+          "excerpt": "each new user decreases the cell size – cell \"breathes\" with load",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "Under uplink inner-loop power control, when a cell measures a UE's SIR below the target, it sends a power command of 1, which requests more transmit power.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "ETSI TS 125 214",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.2 (uplink inner-loop power control), PDF page 13; the meaning 1 = increase is spelled out on PDF page 49",
+        "excerpt": "the serving cells should then generate tpc commands and transmit the commands once per slot according to the following rule: if sirest > sirtarget then the tpc command to transmit is \"0\", while if sirest < sirtarget then the tpc command to transmit is \"1\".",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "A UE cannot raise its power without limit: its power class defines a nominal maximum output power.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: User Equipment (UE) radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/06.18.00_60/ts_125101v061800p.pdf",
+        "locator": "clause 6.2.1, PDF page 16",
+        "excerpt": "the following power classes define the nominal maximum output power. the nominal power defined is the broadband transmit power of the ue,",
+        "version": "6.18.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:0a6c098cbbb6924c231a5c400ad197c761f16c3b64aa3a5eec1ee43e22a5fb0c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The UE's maximum allowed uplink power is the lower of its power class maximum output power and a value that higher layer signalling may set.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214: Physical layer procedures (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+        "locator": "clause 5.1.2.1, PDF page 13",
+        "excerpt": "the lower out of the maximum output power of the terminal power class and a value which may be set by higher layer signalling.",
+        "version": "V3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:24c506ad713e82e435036b2c873c4ab643ec5a58c659e3b8b72e3ec6c0c39c2e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "The 3GPP study that gives the 0.3 to 0.6 uplink load factor discusses urban UMTS cells as deployed at the time of the study.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.889: Feasibility study considering the viable deployment of UTRA in additional and diverse spectrum arrangements",
+        "publication": "3GPP",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/tsg_ran/tsg_ran/tsgr_20/docs/pdf/RP-030343.pdf",
+        "locator": "clause 7.1.1.2, PDF page 18",
+        "excerpt": "Currently deployed urban UMTS cells are frequently co-sited with existing GSM cells",
+        "version": "V2.0.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:3f4dcbad9ecbe1c5d3c456d5e5c4b35d26561ae6eb3007591f2d111d96eb1a69"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "\"Noise rise grows in proportion to load.\" It does not: noise rise = 1/(1 - load), so it climbs steeply near full load (about 3 dB at 50%, 6 dB at 75%). The Ericsson deck cited here says \"directly proportional to loading\", so do not copy that line.",
+    "\"6 dB is the official limit for a live network.\" In TR 25.942 it is the loading point chosen for coexistence simulations. TR 25.889 gives 1.5 to 4 dB as typical planning values.",
+    "\"75% load means 75% of users or of throughput in use.\" It is 75% of pole capacity, a theoretical ceiling at which noise rise becomes infinite.",
+    "\"High RTWP always means heavy traffic.\" RTWP also includes receiver noise and external interference (TS 25.319 mentions external interferers), so a high value with little traffic points elsewhere. This diagnostic reading is engineering inference, not a quoted claim.",
+    "\"Noise rise means thermal noise itself went up.\" The thermal and receiver floor stays roughly put; the total received power rises above it."
+  ],
+  "surprising_facts": [
+    "6 dB of noise rise means the Node B receives about four times the power of its noise floor (arithmetic from the dB scale).",
+    "The scheduler for enhanced uplink aims to keep total RTWP under a maximum value, so noise rise is something the network budgets and spends on data rates (TS 25.309 / 25.319, clause 14).",
+    "TR 25.889 says that under typical conditions the UTRA uplink is the coverage-limited direction and the downlink the capacity-limited one. Excerpt, PDF page 18: \"under these (typical) conditions the utra ul becomes coverage and the dl capacity (or interference) limited\"."
+  ],
+  "visual_opportunities": [
+    "A noise-floor line with a water level (total RTWP) rising above it as users are added; the gap is labelled rise over thermal.",
+    "Example numbers from 3GPP RP-010672 (TR 25.885 draft, PDF page 30), assuming a 5 dB noise figure: thermal -108 dBm, floor -103 dBm, -100 dBm at 3 dB rise, -97 dBm at 6 dB rise. Label them as an example, not a standard.",
+    "A curve of noise rise against load: 50% = 3 dB, 75% = 6 dB, 90% = 10 dB, then shooting upward. These follow from 1/(1 - load).",
+    "A far UE whose power bar climbs on each 'up' command until it hits its maximum and drops out, while the cell edge ring shrinks inward. The shrink is the inference flagged in not_found.",
+    "A party-room analogy: everyone talks louder as the room fills, and the person farthest away can no longer be heard."
+  ]
+}

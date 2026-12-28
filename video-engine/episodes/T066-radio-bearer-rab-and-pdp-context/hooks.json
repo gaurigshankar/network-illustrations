@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T066",
+  "inputs_hash": "sha256:7e12287361940790117b48c3b3c6d68c0fe565eee2c87d97b2885d88529cd9a4",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone's RAB is released. How can its PDP context stay active?",
+      "framework": "Visible consequence plus question",
+      "payoff_beat": "The core can preserve the PDP context, and the RAB can be re-established later.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Radio bearer, RAB, PDP context: how far does each one reach?",
+      "framework": "Direct question",
+      "payoff_beat": "Each layer is placed by its end points, from the radio to the GGSN.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Does a RAB start at the RNC, or at the phone?",
+      "framework": "Misconception check",
+      "payoff_beat": "It runs from the mobile terminal to the core network's Iu edge node.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: is a RAB the same thing as a radio bearer?",
+      "framework": "Interview prompt",
+      "payoff_beat": "No: the RAB is realised by a radio bearer service and an Iu bearer service.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "One 3G bearer is released, yet the packet session survives. Why?",
+      "framework": "Puzzle",
+      "payoff_beat": "The RAB and the PDP context are separate, so the core can preserve the context.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The chosen hook poses a real situation that only makes sense once the layers are separated, and the last beat answers it. The middle beats extend one path outward: radio, core edge, GGSN. The idea line describes the RAB as RNC to core, but c03 places it from the mobile terminal to the core network's Iu edge node, so the script follows the claim. The narration says the context can be preserved, not that it always is or that it is unchanged, because c08 excludes releases caused by PDP context deactivation, c09 shows that GPRS detach deactivates all contexts, and c06 limits the bit rate for streaming and conversational classes."
+}

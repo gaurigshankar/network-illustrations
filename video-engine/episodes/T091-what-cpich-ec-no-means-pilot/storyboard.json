@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "topic_id": "T091",
+  "inputs_hash": "sha256:6ef7bc3836cb45a20990c5fdb745b684f6b0390bb56603ceccfcb758d99fe436",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Same pilot strength, worse Ec/No. Why?",
+    "scene_module": "power-stack",
+    "params": {
+      "title": "Why did Ec/No drop?",
+      "parts": [
+        "RSCP",
+        "Rest"
+      ],
+      "total": "RSSI",
+      "bars": [
+        {
+          "label": "Before"
+        },
+        {
+          "label": "After"
+        }
+      ],
+      "stages": [
+        {
+          "t": 0,
+          "values": [
+            [
+              0.2,
+              0.25
+            ],
+            [
+              0.2,
+              0.7
+            ]
+          ],
+          "text": "Same pilot, bigger total"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.6,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "A 3G pilot puzzle",
+        "labels": [
+          "Strength",
+          "Ec/No",
+          "Cause"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2.6,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 4.2,
+                "color": "amber",
+                "blink": true
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Pilot strength: unchanged"
+          },
+          {
+            "t": 2.6,
+            "text": "Ec/No: worse"
+          },
+          {
+            "t": 4.2,
+            "text": "What happened?"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Same strength, worse Ec/No",
+      "visual": "Three lamps: Strength stays green, Ec/No turns red, then an unknown Cause lamp blinks amber.",
+      "animation": "Ec/No lamp flips at 2.6 s; Cause lamp starts blinking at 4.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Ec/No is a ratio",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Ec/No",
+            "detail": "top ÷ bottom"
+          },
+          {
+            "t": 1.6,
+            "label": "No receive diversity",
+            "detail": "Assumed from here on"
+          },
+          {
+            "t": 3.1,
+            "label": "Top: RSCP",
+            "detail": "Pilot: power on one code"
+          },
+          {
+            "t": 5.4,
+            "label": "Bottom: ?",
+            "detail": "Next"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Without receive diversity: top is RSCP",
+      "visual": "Stacked cards build the fraction: the ratio, the no receive diversity condition, its top (RSCP), and a bottom still to be named.",
+      "animation": "Cards light in turn at 0.3, 1.6, 3.1 and 5.4 s; the condition appears before the top is named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.2,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "Bottom: RSSI",
+        "parts": [
+          "RSCP",
+          "Rest"
+        ],
+        "total": "RSSI",
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.2,
+                0.5
+              ]
+            ],
+            "text": "Everything in the bandwidth"
+          },
+          {
+            "t": 3.2,
+            "values": [
+              [
+                0.2,
+                0.5
+              ]
+            ],
+            "text": "Rest includes noise too"
+          }
+        ],
+        "duration": 5.2
+      },
+      "on_screen_text": "RSSI: all the wideband power",
+      "visual": "One stack for all received wideband power: the pilot's RSCP is only the bottom part, with the rest, noise included, on top. The bracket around both is RSSI.",
+      "animation": "Stack appears at 0.3 s; the caption turns to noise at 3.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.8,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "Interference rises",
+        "parts": [
+          "RSCP",
+          "Rest"
+        ],
+        "total": "RSSI",
+        "line": {
+          "at": 0.7,
+          "label": "RSSI before"
+        },
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.2,
+                0.5
+              ]
+            ],
+            "text": "Before"
+          },
+          {
+            "t": 2,
+            "values": [
+              [
+                0.2,
+                0.75
+              ]
+            ],
+            "text": "After: RSSI up, RSCP same"
+          },
+          {
+            "t": 4.2,
+            "values": [
+              [
+                0.2,
+                0.75
+              ]
+            ],
+            "text": "So Ec/No falls"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Bigger bottom, smaller ratio",
+      "visual": "The same stack: interference makes the Rest grow and lifts RSSI above its starting line, while the pilot's RSCP block stays exactly the same size.",
+      "animation": "Starting stack at 0.3 s; Rest grows at 2 s; the caption gives the falling ratio at 4.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c05",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.2,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "Range: -24 to 0 dB",
+        "parts": [
+          "RSCP",
+          "Rest"
+        ],
+        "total": "RSSI",
+        "bars": [
+          {
+            "label": "Lower"
+          },
+          {
+            "label": "Nearer 0"
+          }
+        ],
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.15,
+                0.75
+              ],
+              [
+                0.15,
+                0.15
+              ]
+            ],
+            "text": "Release 99 Ec/No reports"
+          },
+          {
+            "t": 3.8,
+            "values": [
+              [
+                0.15,
+                0.75
+              ],
+              [
+                0.15,
+                0.15
+              ]
+            ],
+            "text": "Nearer 0 dB: bigger share"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Nearer 0 dB: bigger pilot share",
+      "visual": "Two stacks with the same RSCP block: where the rest is smaller, the pilot is a bigger share of RSSI and the report is nearer 0 dB.",
+      "animation": "Both stacks appear at 0.3 s; the caption points to the bigger share at 3.8 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Puzzle solved",
+        "labels": [
+          "Strength",
+          "Ec/No",
+          "Cause"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1.6,
+                "color": "amber"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Pilot didn't fade"
+          },
+          {
+            "t": 1.6,
+            "text": "Cause: more interference"
+          },
+          {
+            "t": 3.3,
+            "text": "Pilot: a smaller share"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Cause: more interference, smaller pilot share",
+      "visual": "The opening panel returns: Strength green, Ec/No red, and the Cause lamp now lit steadily, with the readout naming more interference.",
+      "animation": "Strength and Ec/No are lit from the start; Cause lights at 1.6 s; the readout ends on the smaller share at 3.3 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ]
+    }
+  ]
+}

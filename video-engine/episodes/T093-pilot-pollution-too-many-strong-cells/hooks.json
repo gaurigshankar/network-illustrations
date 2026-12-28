@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T093",
+  "inputs_hash": "sha256:2e8ffd6e2ffc573b91da7e3cbbbef51e7d6e9c728d5a4df5e5150b3e4f8abd0d",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone hears multiple strong cells, yet performance may be low. Why?",
+      "framework": "Paradox",
+      "payoff_beat": "The last beat names the two signs to look for together: multiple strong cells and high interference.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Can too much cell overlap hurt a mobile network?",
+      "framework": "Direct question",
+      "payoff_beat": "Heavy overlap comes with high interference, and cell performance may be low.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Low Ec/No on a drive test. Is it pilot pollution?",
+      "framework": "Diagnostic question",
+      "payoff_beat": "The ratio alone is not proof: without receiver diversity, its denominator is total received carrier power, including noise.",
+      "supporting_claim_ids": [
+        "c06",
+        "c07",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A cell can be strong and still be left out of the active set.",
+      "framework": "Surprising fact",
+      "payoff_beat": "The network may be unable to add it, for example when capacity is short.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: what is pilot pollution, and what doesn't prove it?",
+      "framework": "Interview prompt",
+      "payoff_beat": "It is heavy overlap with high interference; low Ec/No alone does not prove it.",
+      "supporting_claim_ids": [
+        "c01",
+        "c06",
+        "c07",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook sets up a visible contradiction that the last beat resolves with two signs to check together. The middle shows what the phone and network do in classic 3G, then corrects the common shortcut of blaming low Ec/No on pilot pollution. The brief's oversized active set and extra handovers are left out because no supplied claim supports them."
+}

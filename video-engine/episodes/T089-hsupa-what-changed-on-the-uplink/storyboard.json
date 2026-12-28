@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "topic_id": "T089",
+  "inputs_hash": "sha256:a2e40a57454fc1db2a537c097700121c2cc0e889377b8ccf63f29370a54b3f75",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "HSUPA's one-bit 'unhappy' signal",
+    "scene_module": "core-map",
+    "params": {
+      "title": "One unhappy bit",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "HSUPA phone",
+          "at": [
+            0,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            2,
+            1.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "b"
+        }
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "route": [
+            "p",
+            "b"
+          ],
+          "text": "E-DCH uplink + unhappy bit",
+          "kind": "packet"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "tunnel-view",
+      "params": {
+        "title": "HSUPA: one bit",
+        "top": {
+          "kind": "tower",
+          "label": "Node B"
+        },
+        "bottom": {
+          "kind": "phone",
+          "label": "3G phone"
+        },
+        "tunnels": [
+          {
+            "label": "E-DPDCH"
+          },
+          {
+            "label": "E-DPCCH"
+          }
+        ],
+        "direction": "up",
+        "layers": [
+          "E-DPCCH: control",
+          "Happy bit: 'unhappy'"
+        ],
+        "stages": [
+          {
+            "t": 0.3,
+            "view": "flow",
+            "text": "Data and control in parallel"
+          },
+          {
+            "t": 3.2,
+            "view": "inside",
+            "text": "Inside E-DPCCH: one bit"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Unhappy about what?",
+      "visual": "Two parallel uplink physical channels run from a 3G phone to Node B: E-DPDCH for the E-DCH data and E-DPCCH for control. The view then zooms into E-DPCCH alone to highlight the happy bit, set to 'unhappy'.",
+      "animation": "From 0.3 s both channels carry their own colour of traffic upward, side by side. At 3.2 s only the E-DPCCH contents open up to show the happy bit.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.5,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Release 6 uplink",
+        "labels": {
+          "towers": "Node B",
+          "rnc": "RNC"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0.4,
+          "towers": 0.4,
+          "iub": 3.8,
+          "rnc": 3.8
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers"
+            ]
+          },
+          {
+            "t": 3.8,
+            "ids": [
+              "towers",
+              "iub",
+              "rnc"
+            ]
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Node B controls, RNC sets limits",
+      "visual": "The 3G access network: phones, Node B towers and the RNC. The phone-to-Node B part lights first, then the RNC that sets the limits.",
+      "animation": "Phones, radio links and towers appear first. At 3.8 s the Iub link and RNC appear and take the focus.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Scheduled data only",
+        "nodes": [
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.8,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Absolute grant: uplink limit",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.2,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "A power-ratio ceiling for scheduled data",
+      "visual": "Node B above, phone below. An absolute grant travels down the radio link, setting the limit for scheduled uplink data.",
+      "animation": "Both nodes appear by 0.3 s. The absolute grant travels downlink at 0.8 s, and a tick shows the phone has it at 3.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c08",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.2,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Hybrid ARQ",
+        "actors": [
+          "Phone",
+          "Node B"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Data packet",
+            "sub": "uplink"
+          },
+          {
+            "t": 2.4,
+            "from": 1,
+            "to": 0,
+            "label": "NACK",
+            "sub": "received with errors"
+          },
+          {
+            "t": 4,
+            "from": 0,
+            "to": 1,
+            "label": "HARQ retransmission",
+            "sub": "rapid resend"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Errors? A rapid resend",
+      "visual": "Two lifelines, Phone and Node B. Data goes up, Node B answers with a NACK, and the phone retransmits.",
+      "animation": "The data packet travels up at 0.4 s, the NACK comes down at 2.4 s, and the retransmission travels up at 4 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "The happy bit",
+        "nodes": [
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b"
+          }
+        ],
+        "steps": [
+          {
+            "t": 2.4,
+            "route": [
+              "p",
+              "b"
+            ],
+            "text": "Happy bit: sent with data",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.5,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Unhappy with the serving grant",
+      "visual": "Node B above, phone below. A mark on the phone alone shows its own state about the serving grant it holds. The happy bit then travels up from the phone to Node B with the data.",
+      "animation": "Both nodes appear at once. At 0.5 s a question mark appears on the phone, with nothing travelling. At 2.4 s the happy bit travels uplink to Node B.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    }
+  ]
+}

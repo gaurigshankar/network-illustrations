@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T078",
+  "inputs_hash": "sha256:77b71f5e7b0553d14a415b866f9ca67b78d085ebf1fafef2dcc001181f60e727",
+  "titles": [
+    "3G Fast Power Control Explained: 1500 Times a Second",
+    "UMTS Closed-Loop Power Control: Node B and Phone",
+    "WCDMA Inner Loop Power Control in 30 Seconds"
+  ],
+  "descriptions": {
+    "youtube": "How the Node B in classic 3G (UMTS FDD, Release 99) keeps correcting a phone's uplink power. It compares the estimated signal-to-interference ratio (SIR) with a target set by the outer loop in the serving RNC, then sends a transmit power control (TPC) command.\n\nWhat is simplified or left out:\n- This is the FDD mode of UMTS. The TDD mode is not covered.\n- The video follows the uplink. Control also runs the other way: the phone generates TPC commands to control the network's downlink transmit power.\n- The meaning of zero and one is shown for algorithm 1, for a phone not in soft handover. Algorithm 2 and combining commands in soft handover are not covered.\n- With algorithm 1, the network configures the power step as 1 dB or 2 dB.\n- 1500 a second is worked out from 15 slots in each 10 ms frame, with one power-control period per slot.\n\nSources (3GPP Release 99, published by ETSI):\n- 3GPP TS 25.401, clauses 7.2.4.8 and 7.2.4.8.1\n- 3GPP TS 25.214, clauses 5.1.2.2.1, 5.1.2.2.2 and 5.2.1.2.1\n- 3GPP TS 25.211, clause 5.2.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In classic 3G FDD, why can a phone's power change 1500 times a second? The Node B compares the estimated signal-to-interference ratio with a target from the RNC, then sends a zero or a one. With algorithm 1, outside soft handover, zero means step down and one means step up. Fifteen slots in each 10 ms frame give 1500 control periods a second. Based on 3GPP Release 99, FDD. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#WCDMA",
+    "#3G",
+    "#PowerControl",
+    "#Telecom",
+    "#RAN",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Scope note: this is the uplink inner loop in Release 99 UMTS FDD, using algorithm 1 outside soft handover. The step is configured as 1 dB or 2 dB. The phone also sends TPC commands the other way, to control the network's downlink transmit power. Sources: 3GPP TS 25.401, TS 25.214 and TS 25.211.",
+  "engagement_question": "In 3G uplink power control, which node sets the quality target, and which node sends the fast commands?",
+  "references": [
+    "3GPP TS 25.401: UTRAN overall description, clause 7.2.4.8, PDF page 24: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse and Viswanath), chapter 4 summary, PDF page 29 (teaches IS-95 CDMA): https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TS 25.401: UTRAN overall description, clause 7.2.4.8.1, PDF page 24: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "TELCOM 2720 slides 12: UMTS (D. Tipper), PDF page 23: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 5.1.2.2.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "TELCOM 2720 slides 12: UMTS (D. Tipper), PDF page 24: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 5.1.2.2.2 (algorithm 1), PDF page 14: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems (Tse and Viswanath), PDF page 19 (IS-95, not UMTS: same principle, different rate): https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), clause 5.2.1 (uplink DPCH frame structure), PDF page 11: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T078-power-control-why-the-phone-and/20261227T033615Z-afd0ad/cover.png"
+}

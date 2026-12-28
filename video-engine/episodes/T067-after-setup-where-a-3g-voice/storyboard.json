@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "topic_id": "T067",
+  "inputs_hash": "sha256:b20c93fc9af4039a9ff11c44242406817f41edf9c54fd2294ad1b065cc634417",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Where does your 3G voice go?",
+    "scene_module": "path-spans",
+    "params": {
+      "title": "3G voice call",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone"
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B"
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "RNC"
+        },
+        {
+          "id": "c",
+          "kind": "msc",
+          "label": "Core"
+        }
+      ],
+      "spans": [
+        {
+          "t": 0,
+          "from": "p",
+          "to": "c",
+          "label": "Radio access bearer"
+        }
+      ],
+      "traffic": true,
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Where does speech go?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "Core",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "c",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 2.6,
+            "route": [
+              "p",
+              "c"
+            ],
+            "text": "Which way does speech go?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.4,
+            "node": "c",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Call connected. What's in between?",
+      "visual": "A phone at the bottom and the core at the top, joined only by a dashed line that leaves the middle unexplained.",
+      "animation": "The phone appears, then the core. A question message travels up the dashed line and a question mark settles on the core.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 4.2,
+      "scene_module": "net-map",
+      "params": {
+        "title": "First: the radio side",
+        "labels": {
+          "iub": "Iub",
+          "rnc": "RNC",
+          "towers": "Node B"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0.4,
+          "towers": 0.9,
+          "iub": 2.2,
+          "rnc": 2.9
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers"
+            ]
+          },
+          {
+            "t": 2.2,
+            "ids": [
+              "towers",
+              "iub",
+              "rnc"
+            ]
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Radio, then Iub",
+      "visual": "The 3G access map builds from the phone over the radio link to the Node B, then over Iub to the RNC.",
+      "animation": "Each part is revealed in the order the speech meets it. Focus moves from the radio leg to Iub and the RNC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7.7,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Iu-CS: AAL2 over ATM",
+        "labels": {
+          "iub": "Iub",
+          "rnc": "RNC",
+          "towers": "Node B",
+          "iucs": "Iu-CS",
+          "cs": "CS core"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0,
+          "towers": 0,
+          "iub": 0,
+          "rnc": 0,
+          "iucs": 1.8,
+          "cs": 2.4
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "rnc"
+            ]
+          },
+          {
+            "t": 1.8,
+            "ids": [
+              "rnc",
+              "iucs",
+              "cs"
+            ]
+          },
+          {
+            "t": 4.6,
+            "ids": [
+              "iucs"
+            ]
+          }
+        ],
+        "duration": 7.7
+      },
+      "on_screen_text": "Release 99: AAL2 over ATM",
+      "visual": "The same map extends from the RNC to the circuit-switched core over Iu-CS, then singles out that interface.",
+      "animation": "Iu-CS draws out from the RNC and the CS core appears. At the Release 99 line, everything but Iu-CS dims.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.3,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Speech on Iu",
+        "actors": [
+          "RNC",
+          "Transcoder"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "AMR speech",
+            "sub": "still coded, across Iu"
+          }
+        ],
+        "states": [
+          {
+            "t": 4.8,
+            "actor": 0,
+            "label": "No transcoding"
+          },
+          {
+            "t": 4.8,
+            "actor": 1,
+            "label": "Transcodes"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "Still AMR: the RNC isn't transcoding",
+      "visual": "Coded speech passes from the RNC to a transcoder, with tags showing which end does the transcoding.",
+      "animation": "The AMR message travels from the RNC to the transcoder. The state tags appear under each end as the conclusion is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.9,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "The whole voice path",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B"
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC"
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "Core"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "b",
+            "label": "Radio"
+          },
+          {
+            "t": 1.1,
+            "from": "b",
+            "to": "r",
+            "label": "Iub"
+          },
+          {
+            "t": 1.8,
+            "from": "r",
+            "to": "c",
+            "label": "Iu-CS"
+          },
+          {
+            "t": 3.2,
+            "from": "p",
+            "to": "c",
+            "label": "Radio access bearer",
+            "text": "Ends at core's Iu edge"
+          }
+        ],
+        "traffic": true,
+        "duration": 6.9
+      },
+      "on_screen_text": "One bearer: phone to core's edge",
+      "visual": "Phone, Node B, RNC and core in a row, with a bar for each leg and one long bar for the radio access bearer across all of them.",
+      "animation": "The three leg bars appear in order, then the radio access bearer bar stretches from the phone to the core while traffic flows.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c05"
+      ]
+    }
+  ]
+}

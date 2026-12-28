@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "topic_id": "T083",
+  "inputs_hash": "sha256:926479f1c6fa1a22168a9aa9108dfa80fc32f2b397f543bba72348c4f16f1e0b",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "An RRC connection is a two-way, point-to-point link between the RRC layers in the UE and in UTRAN. A UE has either none or one.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 3.1, PDF page 8",
+        "excerpt": "rrc connection: point-to-point bi-directional connection between rrc peer entities on the ue and the utran sides, respectively. an ue has either zero or one rrc connection",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In Idle mode, the UE's connection is closed on all layers of the Access Stratum (the radio access protocols).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Annex B.1, PDF page 854",
+        "excerpt": "in idle mode the connection of the ue is closed on all layers of the access stratum.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "Characterizing Radio Resource Allocation for 3G Networks (Qian et al.)",
+          "publication": "ACM IMC 2010",
+          "type": "paper",
+          "url": "https://www-users.cse.umn.edu/~fengqian/paper/3g_imc10.pdf",
+          "locator": "section 2, PDF page 2",
+          "excerpt": "the ue has not yet established an rrc connection with the rnc, thus no radio resource is allocated, and the ue cannot transfer any user data",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "UTRAN holds no information of its own about an individual Idle UE. It can only address groups, such as all UEs in a cell or all UEs listening on a paging occasion.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Annex B.1, PDF page 854",
+        "excerpt": "the utran has no own information about the individual idle mode ues, and it can only address e.g. all ues in a cell or all ues monitoring a paging occasion.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Connected mode begins when the RRC connection is established. The UE then gets a temporary radio identity (RNTI) for use on common transport channels.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Annex B.1, PDF page 854",
+        "excerpt": "the utra rrc connected mode is entered when the rrc connection is established. the ue is assigned a radio network temporary identity (rnti) to be used as ue identity on common transport channels.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In CELL_DCH, the UE is allocated a dedicated physical channel in both uplink and downlink.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Annex B.3.1, PDF page 854",
+        "excerpt": "a dedicated physical channel is allocated to the ue in uplink and downlink.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "O'Reilly (hpbn.co)",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "section HSPA and HSPA+ (UMTS) RRC State Machine (web page)",
+          "excerpt": "the device is in a high-power state, and network resources are assigned both for upstream and downstream data transfer.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Characterizing Radio Resource Allocation for 3G Networks (Qian et al.)",
+          "publication": "ACM IMC 2010",
+          "type": "paper",
+          "url": "https://www-users.cse.umn.edu/~fengqian/paper/3g_imc10.pdf",
+          "locator": "section 2, PDF page 2",
+          "excerpt": "the rrc connection is established and a ue is usually allocated dedicated transport channels in both downlink (dl, rnc to ue) and uplink (ul, ue to rnc) direction.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "In CELL_FACH, the UE has no dedicated physical channel. It continuously monitors a FACH in the downlink.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Annex B.3.2, PDF page 856",
+        "excerpt": "no dedicated physical channel is allocated to the ue. - the ue continuously monitors a fach in the downlink.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "Characterizing Radio Resource Allocation for 3G Networks (Qian et al.)",
+          "publication": "ACM IMC 2010",
+          "type": "paper",
+          "url": "https://www-users.cse.umn.edu/~fengqian/paper/3g_imc10.pdf",
+          "locator": "section 2, PDF page 3",
+          "excerpt": "the rrc connection is established but there is no dedicated channel allocated to a ue. instead, the ue can only transmit user data through shared low-speed channels",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "O'Reilly (hpbn.co)",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "section HSPA and HSPA+ (UMTS) RRC State Machine (web page)",
+          "excerpt": "the device does not have dedicated network resources but is nonetheless able to transmit small amounts of user data through a shared low-speed channel",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In CELL_FACH, the UE has a default common or shared uplink channel, for example RACH, that it can use at any time by following that channel's access procedure.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Annex B.3.2, PDF page 856",
+        "excerpt": "the ue is assigned a default common or shared transport channel in the uplink (e.g. rach) that it can use anytime according to the access procedure for that transport channel.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS notes",
+          "publication": "tronche.com wiki",
+          "type": "blog",
+          "url": "https://tronche.com/wiki/UMTS_notes",
+          "locator": "RRC states list (web page)",
+          "excerpt": "cell_fach uses (common) fach channel for transmission and rach for reception.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The RRC connection establishment procedure uses the messages RRC CONNECTION REQUEST, RRC CONNECTION SETUP and RRC CONNECTION SETUP COMPLETE.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.1.3, Figure 8.1.3-1, PDF page 66",
+        "excerpt": "RRC CONNECTION REQUEST\nRRC CONNECTION SETUP\nRRC CONNECTION SETUP COMPLETE",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "A UE camped on a cell monitors system information and, in most cases, paging information.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.11.00_60/ts_125304v031100p.pdf",
+        "locator": "clause 3.1, definition of Camped on a cell, PDF page 8",
+        "excerpt": "The UE monitors system information and (in most cases) paging information.",
+        "version": "V3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:792649440c69a82e8c61da14d822265c37b9a8801d45d040baba8fcf0cc49349"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "There are not just three states. UTRA RRC connected mode also has CELL_PCH and URA_PCH (TS 25.331 Annex B.3). Say the video shows three of them, or 'simplified'.",
+    "Idle, CELL_FACH and CELL_DCH are not peers. Idle is a mode with no RRC connection. CELL_FACH and CELL_DCH are two states inside connected mode.",
+    "CELL_FACH is not 'disconnected' or 'half connected': the RRC connection exists, only the dedicated physical channel is missing.",
+    "CELL_FACH is not receive-only. The UE also sends on a common or shared uplink channel such as RACH.",
+    "CELL_DCH does not mean only dedicated channels. Annex B.3.1 says shared transport channels can also be used in this state.",
+    "Idle does not mean the phone is off or unreachable. It can still be paged, and the core network identifies it by IMSI, TMSI or P-TMSI.",
+    "The tronche.com cross-check for c07 words the direction backwards: it says FACH is used 'for transmission' and RACH 'for reception', which is the network's view. From the UE's side, FACH is downlink and RACH is uplink. Use the 3GPP wording, and consider dropping that cross-check."
+  ],
+  "surprising_facts": [
+    "To UTRAN, an individual Idle phone is essentially unknown: it can only address groups, such as everyone in a cell or everyone on a paging occasion.",
+    "In CELL_DCH the network knows the UE at cell level by its active set, which is the set of cells it is connected to. In CELL_FACH it knows the cell from the last cell update (Annex B.3.1 and B.3.2).",
+    "CELL_DCH can be entered straight from Idle by setting up an RRC connection, or from CELL_FACH when a dedicated physical channel is established (Annex B.3.1, PDF page 855: 'the cell_dch-state is entered from the idle mode through the setup of an rrc connection, or by establishing a dedicated physical channel from the cell_fach state')."
+  ],
+  "visual_opportunities": [
+    "Idle: phone with no line to the network, while a paging message is broadcast across the whole cell.",
+    "CELL_FACH: several phones sharing one downlink pipe (FACH) and taking turns knocking on a common uplink (RACH).",
+    "CELL_DCH: a private two-way lane (uplink and downlink) reserved for one phone.",
+    "Mode boundary: a box labelled 'RRC connected' around CELL_FACH and CELL_DCH, with Idle outside it. A small note can show that CELL_PCH and URA_PCH also live inside the box.",
+    "Arrows: Idle to CELL_DCH (connection setup) and CELL_FACH to CELL_DCH (dedicated channel established)."
+  ]
+}

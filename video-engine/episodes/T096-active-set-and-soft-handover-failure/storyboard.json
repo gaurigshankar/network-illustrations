@@ -1,0 +1,622 @@
+{
+  "schema_version": 1,
+  "topic_id": "T096",
+  "inputs_hash": "sha256:62027628c4e2c5ffb8893d7d633264a9adf905ec29aad15d4f5f6132a3f86585",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Phone can't obey. Now what?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Order not supported",
+      "nodes": [
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "Network",
+          "at": [
+            1,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "a",
+          "kind": "tower",
+          "label": "Cell A",
+          "at": [
+            0,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Cell B",
+          "at": [
+            2,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "3G phone",
+          "at": [
+            1,
+            3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "r",
+          "to": "a"
+        },
+        {
+          "from": "r",
+          "to": "b"
+        },
+        {
+          "from": "a",
+          "to": "p"
+        },
+        {
+          "from": "b",
+          "to": "p"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "An order it can't follow",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "Network",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Cell A",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Cell B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "a"
+          },
+          {
+            "from": "r",
+            "to": "b"
+          },
+          {
+            "from": "a",
+            "to": "p"
+          },
+          {
+            "from": "b",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "Two cells serve the phone",
+            "kind": "packet"
+          },
+          {
+            "t": 0.6,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Two cells serve the phone",
+            "kind": "packet"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "r",
+              "a",
+              "p"
+            ],
+            "text": "Order: change these cells",
+            "kind": "ask"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "r",
+              "b",
+              "p"
+            ],
+            "text": "Order: change these cells",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.3,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Ordered to change cells. Unsupported. Then what?",
+      "visual": "A phone served by two cells, with the network above; the same order travels down through both cells to the phone, which then shows a question mark.",
+      "animation": "Signal flows from both cells to the phone, copies of the order travel down through Cell A and Cell B together, then a question mark appears on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "FDD active set",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Cell A",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Cell B",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell C",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "p",
+            "label": "Same data"
+          },
+          {
+            "from": "b",
+            "to": "p",
+            "label": "Same data"
+          },
+          {
+            "from": "c",
+            "to": "p",
+            "label": "Same data"
+          }
+        ],
+        "zone": {
+          "label": "Active set",
+          "ids": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "marks": [
+          {
+            "t": 4.6,
+            "node": "a",
+            "kind": "ok"
+          },
+          {
+            "t": 4.6,
+            "node": "b",
+            "kind": "ok"
+          },
+          {
+            "t": 4.6,
+            "node": "c",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "DCH without SSDT: same data from each cell",
+      "visual": "Three cells grouped as the active set, all at full brightness, each with a radio link to one phone labelled 'Same data'.",
+      "animation": "All three cells and links stay lit together; as 'from all of them' is spoken, a tick appears on all three cells at the same moment. No travelling steps, so no member is ever dimmed.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 3.5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Phone's radio links",
+        "note": "Green lamp = link to that cell",
+        "labels": [
+          "Cell A",
+          "Cell B",
+          "Cell C"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2.5,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 1.5,
+                "color": "off"
+              },
+              {
+                "t": 2.5,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.6,
+                "color": "green"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0,
+            "text": "Start: links to A and B"
+          },
+          {
+            "t": 0.6,
+            "text": "+ Add: Cell C"
+          },
+          {
+            "t": 1.5,
+            "text": "− Remove: Cell B"
+          },
+          {
+            "t": 2.5,
+            "text": "Both: + Cell B, − Cell A"
+          }
+        ],
+        "duration": 3.5
+      },
+      "on_screen_text": "Links added, removed, or both",
+      "visual": "One lamp per cell shows whether the phone has a radio link to it: Cell A and Cell B start on, Cell C off. The readout marks each change with + or −.",
+      "animation": "Cell C's lamp switches on (+), then Cell B's switches off (−), then Cell B comes on and Cell A goes off at the same moment (both). At least one lamp is always on.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Unsupported order",
+        "actors": [
+          "Phone",
+          "UTRAN"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "Active Set Update",
+            "sub": "unsupported configuration"
+          },
+          {
+            "t": 3.8,
+            "from": 0,
+            "to": 1,
+            "label": "Active Set Update Failure",
+            "sub": "order refused",
+            "kind": "reset"
+          }
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "Active set"
+          },
+          {
+            "t": 2.2,
+            "actor": 0,
+            "label": "Keeps old set"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Old set stays. Failure goes back.",
+      "visual": "Phone and UTRAN lifelines: the update comes down to the phone, the failure message goes back.",
+      "animation": "The order travels to the phone, the phone's tag changes to keeping the old set, then the failure message travels back.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7.5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Phone timer T313",
+        "note": "Enough 'in sync' stops T313",
+        "labels": [
+          "DPCCH",
+          "T313",
+          "Failure"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 1.8,
+                "color": "amber"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 3.9,
+                "color": "amber",
+                "blink": true
+              },
+              {
+                "t": 5.7,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 6.1,
+                "color": "red"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "A separate event: CELL_DCH"
+          },
+          {
+            "t": 1.8,
+            "text": "N313 'out of sync' in a row"
+          },
+          {
+            "t": 3.9,
+            "text": "The phone starts T313"
+          },
+          {
+            "t": 5.7,
+            "text": "If it expires: link failure"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "N313 in a row starts T313. Expiry: link failure",
+      "visual": "One phone-level status panel: lamps for the phone's dedicated physical channel (DPCCH), timer T313 and failure, with a readout line and a standing note that enough 'in sync' indications stop T313. No cells or individual links are shown.",
+      "animation": "The DPCCH lamp turns amber as the readout shows N313 consecutive 'out of sync' indications, then T313 blinks amber while running; the readout then shows the expiry case, and the failure lamp turns red for that case.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c10",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Old set kept",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "Network",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Cell A",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Cell B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "a"
+          },
+          {
+            "from": "r",
+            "to": "b"
+          },
+          {
+            "from": "a",
+            "to": "p"
+          },
+          {
+            "from": "b",
+            "to": "p"
+          }
+        ],
+        "zone": {
+          "label": "Old set",
+          "ids": [
+            "a",
+            "b"
+          ]
+        },
+        "steps": [],
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "a",
+            "kind": "ok"
+          },
+          {
+            "t": 1.8,
+            "node": "b",
+            "kind": "ok"
+          }
+        ],
+        "duration": 4
+      },
+      "on_screen_text": "Unsupported order: not applied",
+      "visual": "The network, two cells and the phone, fully lit for the whole beat, with Cell A and Cell B grouped as the old set.",
+      "animation": "All nodes and links stay lit; green ticks appear on Cell A and Cell B together. Nothing travels, so neither kept cell is ever dimmed.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c07"
+      ]
+    }
+  ]
+}

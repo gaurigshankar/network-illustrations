@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "topic_id": "T094",
+  "content_hash": "sha256:a316e6c2cb097100b4232e9892806aa3d689fc2ef2ec9d1d250e72c3c71eef16",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: b04: use power-stack with one bar, parts Thermal and Interf., total \"Total\", and no limit line. A 6 dB rise means the total is four times the thermal noise, so use Thermal 0.2 throughout and Interf. growing from 0.1 to 0.6. Step text: \"Total is 4 x thermal: 6 dB\", then \"Load: 75% of pole capacity\". No small bar labels. Keep every other beat and the narration as they are.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture-only change to b04, so the storyboard step applies it and the story text is unchanged. The arithmetic is right: 6 dB is a power ratio of about 4, so with Thermal at 0.2 and Interf. ending at 0.6 the total is 0.8, four times thermal. The interference share is then 0.6/0.8 = 75%, which matches c04 (6 dB noise rise is equivalent to 75% of pole capacity). Storyboard: use power-stack with one bar, parts Thermal and Interf., total label \"Total\", no limit line and no small bar labels. Keep Thermal at 0.2 throughout and grow Interf. from 0.1 to 0.6. Step texts are \"Total is 4 x thermal: 6 dB\", shown once the bar has reached its final size, then \"Load: 75% of pole capacity\". Keep all other beats and the narration as they are."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04, publish",
+          "severity": "major",
+          "quote": "A six decibel rise over thermal noise equals 75 percent of pole capacity, the theoretical limit.",
+          "problem": "The narration, on-screen text and published scale note present this as an unconditional conversion from measured noise rise to cell capacity. The cited 3GPP figure is a planning-model relationship. External interference can raise noise rise while reducing the number of users supported at the same 6 dB threshold, so a measured 6 dB rise does not by itself establish that the cell is carrying 75% of its pole capacity.",
+          "correction": "In a simplified CDMA loading model, a 6 dB uplink noise rise corresponds to about 75% of pole capacity. External interference and actual operating conditions affect the capacity supported.",
+          "source_url": "https://www.3gpp.org/ftp/tsg_ran/tsg_ran/TSGR_25/Docs/PDF/RP-040361.pdf#page=161",
+          "locator": "3GPP TR 25.895 V2.0.0, PDF page 161, FDD uplink coexistence simulation",
+          "source_quote": "The capacity loss for the FDD system is then evaluated by comparing the number of users obtained for the 6dB noise rise",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c04 excerpt gives 6 dB = 75% as the basis on which a 3GPP RF scenarios report evaluates capacity, and the verified TR 25.895 quote likewise uses 6 dB noise rise as a simulation criterion. Neither supports a general conversion from a measured rise to cell load. The narration now says 'In simulations' and 'represents' instead of 'equals', and the fourth hook, description, pinned comment and expert questions are narrowed to match. The suggested sentence on external interference is not added to the narration, because the quote does not state it directly. The storyboard step should mark the beat 4 on-screen text and caption as a simulation figure, for example 'In simulations: 6 dB = 75% of pole'."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to say that near the phone's nominal maximum power, more uplink noise can shrink coverage? This is inferred from the power control and power class claims, not quoted from a source.",
+    "Is 'In simulations, a six decibel noise rise represents 75 percent of pole capacity' a fair way to limit the TR 25.942 figure to its modelling context?",
+    "Is 'the theoretical limit' an acceptable plain description of pole capacity?",
+    "Is 'a noise reference helps estimate the rise' accurate for the reference RTWP value, given that the source describes its use in the Rel-6 Node B scheduler?",
+    "Is 'told to send louder' a fair plain description of a TPC command of 1 in the serving cell, with soft handover command combining left out?",
+    "Is 'nominal maximum' acceptable in the narration, given that higher layer signalling may set a lower allowed uplink power, as noted in the description?"
+  ]
+}

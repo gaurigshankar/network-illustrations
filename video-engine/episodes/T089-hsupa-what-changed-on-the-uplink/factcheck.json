@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T089",
+  "content_hash": "sha256:726f2268652ab836a93bd655c79441c8a8a2d4fbb794e4f44daed9f4ef023f55",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Accept the point on b05. The serving grant is kept inside the phone; it is not a message, and the happy bit is not an answer to a grant. b05: a core-map with phone and Node B and exactly one route, from phone to Node B, text \"Happy bit: sent with data\". Before it, show the phone's own state only as a mark on the phone, with no packet and no arrow from the Node B. Keep every other beat and the narration as they are.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture problem in b05, for the storyboard step to correct; the story is unchanged. The c06 excerpt says one E-DPCCH bit indicates whether the UE is satisfied with its current serving grant. That is a status report about a grant the UE currently has, so drawing 'Current serving grant' as a Node B message that the bit replies to is not supported. b05 should be a core-map with phone and Node B and exactly one route, phone to Node B, with the text 'Happy bit: sent with data'. Before that route, show the phone's own state only as a mark on the phone, with no packet or arrow from the Node B. All other beats stay as they are. The b05 narration already says only that the phone isn't satisfied with its current serving grant, which matches the excerpt. The 'sent with data' label comes from the fix note, not from a claim excerpt, so it is added to the expert questions."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'control how much phones may send' a fair plain-language version of the Node B controlling the set of TFCs the UE may choose from, within RNC limits?",
+    "Is 'maximum uplink resources for scheduled data' a fair plain-language version of a scheduling grant controlling the maximum allowed E-DPDCH/DPCCH power ratio?",
+    "Is it acceptable to call the 'not satisfied' value of the happy bit the 'unhappy bit' in the closing line?",
+    "Is it fine to use HSUPA as the everyday name for the Release 6 FDD enhanced uplink, given that TS 25.309 uses the term enhanced uplink?",
+    "Does 'the Node B is part of hybrid ARQ too' correctly describe retransmissions between the UE and Node B, without implying that the Node B resends uplink data?",
+    "Is the picture label 'Happy bit: sent with data' accurate for the happy bit on the E-DPCCH alongside E-DCH data?"
+  ]
+}

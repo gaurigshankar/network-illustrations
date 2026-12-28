@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "topic_id": "T082",
+  "inputs_hash": "sha256:5539a9c1bbeba9cecce241ffa0e6e75967874762bef92936f46815a740857548",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "How does UMTS FDD compare two cells?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Which cell is better?",
+      "nodes": [
+        {
+          "id": "a",
+          "kind": "tower",
+          "label": "Cell A",
+          "at": [
+            0,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Cell B",
+          "at": [
+            2,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "a",
+          "to": "p",
+          "dashed": true
+        },
+        {
+          "from": "b",
+          "to": "p",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "UMTS FDD: which cell?",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Cell A",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Cell B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell C",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "p",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "p",
+            "dashed": true
+          },
+          {
+            "from": "c",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "UMTS FDD: how are cells compared?",
+      "visual": "Three cells stacked on the left and the phone on the right, so the dashed links leave the cell icons sideways and stay clear of the labels. No winner is chosen.",
+      "animation": "The three cells and the phone are present from the start; a question mark then appears on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "sector-map",
+      "params": {
+        "title": "One Primary CPICH per cell",
+        "stages": [
+          {
+            "t": 0,
+            "view": "omni"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "One Primary CPICH, sent over the entire cell",
+      "visual": "Top-down view of one tower with a single coverage area all around it: the common pilot is broadcast over the whole cell, not sent to one phone at a time.",
+      "animation": "The coverage around the tower appears from the start as one whole area, lit all at once.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 4.4,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "A known signal",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Fixed rate",
+            "detail": "30 kbps, spreading factor 256"
+          },
+          {
+            "t": 2,
+            "label": "Pre-defined bits",
+            "detail": "a set bit sequence"
+          }
+        ],
+        "duration": 4.4
+      },
+      "on_screen_text": "Fixed rate, pre-defined bits",
+      "visual": "Two large cards giving the pilot's two fixed properties.",
+      "animation": "The rate card lights first, then the bit sequence card, with the first staying visible.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.5,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "Pilot against the total",
+        "view": "share",
+        "total": "Carrier RSSI",
+        "names": [
+          "Pilot",
+          "Rest"
+        ],
+        "stages": [
+          {
+            "t": 0.4,
+            "shares": [
+              0.2,
+              0.8
+            ],
+            "text": "Pilot's code power: RSCP"
+          },
+          {
+            "t": 3.6,
+            "shares": [
+              0.2,
+              0.8
+            ],
+            "text": "Whole bar: carrier RSSI"
+          },
+          {
+            "t": 5.4,
+            "shares": [
+              0.2,
+              0.8
+            ],
+            "text": "Ec/No = RSCP / RSSI"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "Release 99: Ec/No = RSCP ÷ carrier RSSI",
+      "visual": "One bar for everything received on the carrier, with the pilot's code as a slice of it.",
+      "animation": "The pilot slice is named first, then the whole bar, then the ratio of slice to whole.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Two separate uses",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "states": [
+          {
+            "t": 0.3,
+            "actor": 0,
+            "label": "Averages pilot"
+          },
+          {
+            "t": 1.6,
+            "actor": 0,
+            "label": "Reselection"
+          },
+          {
+            "t": 3.2,
+            "actor": 0,
+            "label": "Pilot in range"
+          }
+        ],
+        "messages": [
+          {
+            "t": 4.4,
+            "from": 0,
+            "to": 1,
+            "label": "1A report",
+            "sub": "CELL_DCH: if configured"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Reselection; separately, CELL_DCH event 1A",
+      "visual": "Reselection is shown as something the phone does by itself, with no message. Separately, a pilot enters the reporting range and a labelled 1A report goes from the phone to the network.",
+      "animation": "The phone's tag shows it averaging the pilot, then reselection. The tag changes to a pilot in range, and only then does the 1A report travel from phone to network.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 3.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Compare the pilots",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Cell A",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Cell B",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "p",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "Measure A's pilot",
+            "kind": "packet"
+          },
+          {
+            "t": 1.4,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Measure B's pilot",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.5,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 3.5
+      },
+      "on_screen_text": "Compare cells by measuring their pilots",
+      "visual": "The opening question answered: the phone takes a pilot from each cell and can compare them.",
+      "animation": "Pilot A then pilot B travel down to the phone, then a tick appears on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

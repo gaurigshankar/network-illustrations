@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T076",
+  "inputs_hash": "sha256:5aa013cd8a4a43629819e5ac7dbc9c875b24c20c56a780e79a086cfd94be87d8",
+  "titles": [
+    "3G Scrambling Codes: Cell or UE?",
+    "WCDMA Scrambling Codes: Downlink vs Uplink",
+    "Scrambling vs Channelisation Codes in 3G"
+  ],
+  "descriptions": {
+    "youtube": "In classic 3G (UMTS FDD), what a scrambling code relates to depends on the direction. On the downlink, each cell is allocated one primary scrambling code. On uplink dedicated channels, scrambling codes separate the transmissions of different UEs. Channelisation is a different job: on the uplink, its OVSF codes keep one user's own channels orthogonal.\n\nSimplified or left out: this covers FDD only, and the rule should not be applied to TDD. Some downlink channels must use the primary scrambling code, while others may use it or a secondary code from the set associated with it. \"Normally the UE\" refers to uplink dedicated channels; random access (PRACH) preamble scrambling codes are grouped per cell and correspond to the cell's downlink primary scrambling code. Downlink channelisation, code generation, code numbering and code planning are not covered.\n\nSources:\n3GPP TS 25.213, Spreading and modulation (FDD), Release 99, clauses 4.1, 4.3.1.1, 4.3.3.2 and 5.2.2\n3GPP TR 25.922, Radio resource management strategies, Release 7, clause 8.1.2\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Is a 3G FDD scrambling code for the cell or the phone? Check the direction.\n\nDownlink: each cell has one primary scrambling code.\nUplink dedicated channels: scrambling codes separate the UEs.\nUplink channelisation: a different job, keeping one UE's own channels orthogonal.\n\nOne case to remember: random access preamble codes are tied to the cell.\n\nClassic 3G FDD, simplified. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#WCDMA",
+    "#ScramblingCode",
+    "#Telecom",
+    "#RAN",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Why \"normally the UE\"? In 3G FDD, random access is different: each cell's group of PRACH preamble scrambling codes maps one-to-one to that cell's downlink primary scrambling code. Source: 3GPP TS 25.213 (Release 99), clause 4.3.3.2.",
+  "engagement_question": "How would you explain scrambling versus channelisation in one sentence in an interview?",
+  "references": [
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 4.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "TELCOM 2720 slides 12: UMTS, PDF page 7: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 5.2.2, PDF page 21: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "3GPP TR 25.922: Radio resource management strategies, clause 8.1.2, PDF page 51: https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/07.01.00_60/tr_125922v070100p.pdf",
+    "ShareTechNote: UMTS Scrambling Code, uplink DPCH section (web page): https://www.sharetechnote.com/html/Handbook_UMTS_ScramblingCode.html",
+    "3GPP RAN plenary document RP-040379 (meeting input, not a specification), PDF page 11: https://www.3gpp.org/ftp/tsg_ran/tsg_ran/TSGR_25/Docs/PDF/RP-040379.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 4.3.1.1, PDF page 11: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 4.3.3.2, PDF page 17: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "ShareTechNote: UMTS Scrambling Code, PRACH scrambling code section (web page): https://www.sharetechnote.com/html/Handbook_UMTS_ScramblingCode.html"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T076-scrambling-codes-cells-in-the-downlink/20261227T031441Z-a8d1ad/cover.png"
+}

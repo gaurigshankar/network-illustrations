@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "topic_id": "T091",
+  "inputs_hash": "sha256:b7e007340ff3e7b9b5342e1177734a4c415ff754cec3c0a5e288416b2a337de1",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "CPICH Ec/No is the received energy per chip divided by the power density in the band. It is a ratio, not an absolute signal strength.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.5, PDF page 9",
+        "excerpt": "the received energy per chip divided by the power density in the band.",
+        "version": "V3.13.0 (2005-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "UPC GRCM conference paper",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the quality of the cpich signal is evaluated in terms of ec/io, i.e., the ratio of the received energy per chip for the cpich to the total received power spectral density at the ue antenna connector",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "CPICH Ec/No is identical to CPICH RSCP divided by UTRA Carrier RSSI: the pilot's power over the wideband received power.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.5, PDF page 9",
+        "excerpt": "the cpich ec/no is identical to cpich rscp/utra carrier rssi. measurement shall be performed on the primary cpich.",
+        "version": "V3.13.0 (2005-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS CPICH Ec/Io",
+          "publication": "ShareTechnote",
+          "type": "blog",
+          "url": "https://www.sharetechnote.com/html/Handbook_UMTS_CPICH_EcIo.html",
+          "locator": "web page, definition section",
+          "excerpt": "without receiver diversity, it is identical to cpich rscp divided by utra carrier rssi.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The top of the ratio, CPICH RSCP, is the received power on one code, measured on the primary CPICH.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.1, PDF page 8",
+        "excerpt": "received signal code power, the received power on one code measured on the primary cpich.",
+        "version": "V3.13.0 (2005-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "RSCP vs. Ec/No vs. RSSI: Signal Strength and Quality in WCDMA",
+          "publication": "RF Wireless World",
+          "type": "blog",
+          "url": "https://www.rfwireless-world.com/terminology/rscp-vs-ec-no-vs-rssi",
+          "locator": "web page, key metrics section",
+          "excerpt": "specifically refers to the power received from the cpich (common pilot channel) in a wcdma system.",
+          "version": "last updated August 25, 2026",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The bottom of the ratio, UTRA Carrier RSSI, is the received wideband power in the receive filter bandwidth, including thermal noise and noise generated in the receiver.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "UTRA carrier RSSI definition table, PDF page 8",
+        "excerpt": "received wide band power, including thermal noise and noise generated in the receiver, within the bandwidth defined by the receiver pulse shaping filter.",
+        "version": "V3.13.0 (2005-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "RSCP vs. Ec/No vs. RSSI: Signal Strength and Quality in WCDMA",
+          "publication": "RF Wireless World",
+          "type": "blog",
+          "url": "https://www.rfwireless-world.com/terminology/rscp-vs-ec-no-vs-rssi",
+          "locator": "web page, key metrics section",
+          "excerpt": "rssi is a general measure of the total power received by a device.",
+          "version": "last updated August 25, 2026",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The total received power density (Io) includes both signal and interference, as measured at the phone's antenna connector.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.133: Requirements for support of radio resource management (FDD)",
+        "publication": "ETSI TS 125 133",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/03.22.00_60/ts_125133v032200p.pdf",
+        "locator": "clause 3.2 (symbols, entry Io), PDF page 11",
+        "excerpt": "the total received power density, including signal and interference, as measured at the ue antenna connector.",
+        "version": "V3.22.0 (2005-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6c593f15df4f512d66ad7233554cdf6c438547066a6f13374a2b4cbcf162ccf1"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS CPICH Ec/Io",
+          "publication": "ShareTechnote",
+          "type": "blog",
+          "url": "https://www.sharetechnote.com/html/Handbook_UMTS_CPICH_EcIo.html",
+          "locator": "web page, explanation of behaviour under load",
+          "excerpt": "rssi includes the whole received band, so it rises when the serving cell or a neighbour cell carries more traffic.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "3GPP uses both names for this one measurement: the report values are called CPICH_Ec/No, while the quantity they map is written CPICH Ec/Io.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.133: Requirements for support of radio resource management (FDD)",
+        "publication": "ETSI TS 125 133",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/03.22.00_60/ts_125133v032200p.pdf",
+        "locator": "clause 9.1.2.3, table 9.9, PDF page 56",
+        "excerpt": "reported value cpich_ec/no _00 cpich_ec/no _01 cpich_ec/no _02 … cpich_ec/no _47 cpich_ec/no _48 cpich_ec/no _49 measured quantity value cpich ec/io < -24",
+        "version": "V3.22.0 (2005-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6c593f15df4f512d66ad7233554cdf6c438547066a6f13374a2b4cbcf162ccf1"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS CPICH Ec/Io",
+          "publication": "ShareTechnote",
+          "type": "blog",
+          "url": "https://www.sharetechnote.com/html/Handbook_UMTS_CPICH_EcIo.html",
+          "locator": "web page, table 9.9 explanation",
+          "excerpt": "25.133 table 9.9. cpich ec/io measurement report mapping. each reported value covers a 0.5 db range, with open ranges at both ends.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The reporting range for CPICH Ec/Io is -24 to 0 dB.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.133: Requirements for support of radio resource management (FDD)",
+        "publication": "ETSI TS 125 133",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/03.22.00_60/ts_125133v032200p.pdf",
+        "locator": "clause 9.1.2.3, PDF page 56",
+        "excerpt": "the reporting range is for cpich ec/io is from -24 ...0 db. in table 9.9 the mapping of measured quantity is defined.",
+        "version": "V3.22.0 (2005-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6c593f15df4f512d66ad7233554cdf6c438547066a6f13374a2b4cbcf162ccf1"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS CPICH Ec/Io",
+          "publication": "ShareTechnote",
+          "type": "blog",
+          "url": "https://www.sharetechnote.com/html/Handbook_UMTS_CPICH_EcIo.html",
+          "locator": "web page, conversion section",
+          "excerpt": "the reporting range is -24 to 0 db in steps of 0.5 db.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In later releases, CPICH Ec/No is stated to be identical to CPICH RSCP divided by UTRA Carrier RSSI if the UE is not using receiver diversity.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/07.04.00_60/ts_125215v070400p.pdf",
+        "locator": "clause 5.1.5",
+        "excerpt": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+        "version": "7.4.0",
+        "release": "Release 7",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:32a14253bb848dc9fc04d9f82c3f3639445bc0ccc38823d2b5698b4994ed7540"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+          "publication": "3GPP / ETSI",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/19.00.00_60/ts_125215v190000p.pdf",
+          "locator": "clause 5.1.5",
+          "excerpt": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+          "version": "19.0.0",
+          "release": "Release 19",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "Ec/No is not signal strength. RSCP measures the pilot's power; Ec/No compares that power with everything received in the band (c02-c04).",
+    "Ec/No and Ec/Io are not two different phone readings here: TS 25.133 table 9.9 uses both names for the same report (c06).",
+    "The denominator is not only noise or only interference from other cells. It is the total received power, so it includes the wanted cell's own signal, the pilot itself, other cells, thermal noise and receiver noise (c04, c05).",
+    "A low Ec/No does not by itself mean weak coverage. The pilot can be strong while the total power is also high.",
+    "Do not confuse the received CPICH Ec/Io at the phone with CPICH_Ec/Ior, which TS 25.133 defines as a transmit-side ratio at the Node B antenna connector."
+  ],
+  "surprising_facts": [
+    "Ec/No can fall while the phone does not move and RSCP does not change, because more traffic in the serving or a neighbour cell raises the total received power. This follows from the ratio (c02, c05), but the explicit statement was found only in non-Tier-1 sources (ShareTechnote).",
+    "Illustrative arithmetic, not from a Tier 1 source: if the pilot is 10% of one cell's transmit power and the phone hears only that cell with no noise, Ec/No is about -10 dB even though the signal is clean. ShareTechnote gives the same example.",
+    "The report has open ends: the lowest value means below -24 dB and the highest means 0 dB or more (table 9.9)."
+  ],
+  "visual_opportunities": [
+    "A fraction bar: a thin pilot slice (RSCP) on top, and a stacked column underneath of pilot, own-cell traffic, neighbour cells and noise (RSSI). The pilot slice stays inside the bottom stack.",
+    "Phone stands still: traffic blocks pile onto the bottom stack, the RSCP gauge does not move, and the Ec/No needle drops.",
+    "Two locations or moments with the same RSCP but different Ec/No, to separate coverage from quality.",
+    "A dB scale from -24 to 0 with open ends as the reporting ruler.",
+    "A small label showing 'Ec/No = Ec/Io (same reading)'.",
+    "Show the subtraction in dB: Ec/No (dB) = RSCP (dBm) - RSSI (dBm). Any numbers used must be marked as an example."
+  ]
+}

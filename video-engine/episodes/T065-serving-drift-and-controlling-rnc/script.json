@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "topic_id": "T065",
+  "inputs_hash": "sha256:83cc4cde282c5e383d44a7044ec37e766d5d75e9f8aad1d64ee1fbc62f68f2d0",
+  "learning_outcome": "Tell serving, drift and controlling RNC apart: serving and drift are roles in a phone's connection, controlling is a role toward a Node B, and Iur links the serving and drift sides.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "One phone, two RNCs. In 3G, which one is in charge?",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "RNCs",
+          "say": "R N sees"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In classic 3G, each connected phone has one serving RNC. It runs the radio connection and terminates Iu.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "When the phone needs another RNC's cell, that RNC becomes drift, lending radio resources.",
+      "claim_ids": [
+        "c03",
+        "c05"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "Iur carries the phone's dedicated channel frames between serving RNC and far Node B, through the drift RNC.",
+      "claim_ids": [
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node bee"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "Controlling is different: each Node B has one controlling RNC.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node bee"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So the serving RNC is in charge, and that role is per connection.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    }
+  ]
+}

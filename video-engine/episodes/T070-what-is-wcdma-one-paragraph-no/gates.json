@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T070",
+  "slug": "what-is-wcdma-one-paragraph-no",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:3bd6e623111b92dbeb2f753df0d79f4a6ab40f3927ed99d6c403dc62061fcf95",
+      "approved_at": "2026-12-27T07:11:38Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:aa4fadf769e3124548700d40df0c90c8755d09ffd80aa3ae4a3ac22ba5d6601b",
+      "approved_at": "2026-12-27T07:11:42Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:aa4fadf769e3124548700d40df0c90c8755d09ffd80aa3ae4a3ac22ba5d6601b",
+      "approved_at": "2026-12-27T07:11:46Z",
+      "by": "author",
+      "approved_run": "20261227T035943Z-c99188",
+      "approved_video_sha256": "sha256:94fb70824710366f2c7d127f749abe3f1449f41fd6a9641a82a072b09a09a8e8"
+    }
+  }
+}

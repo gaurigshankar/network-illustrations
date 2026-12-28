@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T096",
+  "inputs_hash": "sha256:b3afc03507a2d86397ce71bea069c1e12bcea71212bb6e7dd4aa6a9b9835a6d6",
+  "titles": [
+    "3G Active Set Update Failure Explained",
+    "Active Set and Soft Handover Failure in UMTS",
+    "Active Set Update Failure vs Radio Link Failure"
+  ],
+  "descriptions": {
+    "youtube": "What is the active set in 3G soft handover, and what does the phone do when it can't support an ordered change? It keeps the active set it had before and sends ACTIVE SET UPDATE FAILURE.\n\nSimplified or left out: this covers classic 3G (UMTS) in FDD mode, using Release 99 text. The video shows the normal case, where user information comes from all active set cells. Two cases left out are SSDT, where a non-primary cell can switch off its DPDCH output, and the shared channel PDSCH, which the UE can be configured to receive from a specified radio link within the active set. The video shows one cause of the failure message, an unsupported configuration, and does not cover other causes. For radio link failure, the UE in CELL_DCH starts timer T313 after N313 consecutive \"out of sync\" indications from layer 1 for the established dedicated physical channel (the DPCCH in FDD). N315 successive \"in sync\" indications stop and reset the timer. If T313 expires, the UE considers it a radio link failure. What the UE does after that is not covered, nor are measurement events or the detected set.\n\nSources:\n3GPP TS 25.331, Radio Resource Control (RRC) protocol specification, Release 99, clauses 8.3.4.2, 8.3.4.4, 8.4, 8.5.6 and 8.6.6.9\nhttps://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf\n3GPP TS 25.214, Physical layer procedures (FDD), Release 99, clause 5.2.1.4.5\nhttps://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "The network orders a soft-handover change that a 3G phone can't support. The phone keeps its previous active set and sends Active Set Update Failure. Radio link failure is a different case: in CELL_DCH, N313 consecutive out-of-sync indications from layer 1 for the established dedicated physical channel (the DPCCH in FDD) start timer T313, and if it expires, the phone considers it a radio link failure. Based on 3GPP TS 25.331, Release 99, FDD. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#WCDMA",
+    "#3G",
+    "#SoftHandover",
+    "#RRC",
+    "#Telecom",
+    "#RANEngineering"
+  ],
+  "pinned_comment": "The timer detail behind the contrast: in CELL_DCH, N313 consecutive \"out of sync\" indications for the established dedicated physical channel (the DPCCH in FDD) start T313. N315 successive \"in sync\" indications stop and reset it. If T313 expires, the UE considers it a radio link failure. Source: 3GPP TS 25.331 Release 99, clause 8.5.6.",
+  "engagement_question": "When you see Active Set Update Failure in a trace, what do you check first?",
+  "references": [
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, Clause 8.4 (measurement cell categories), PDF page 194: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems, PDF page 11: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, Clause 8.3.4.2, PDF page 173: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, Clause 8.5.6, PDF page 218: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "UE WCDMA/UMTS Timers Explained, Timer table, T313 row: https://www.rfwireless-world.com/Terminology/UE-WCDMA-UMTS-timers.html",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, Clause 8.3.4.4, PDF page 174: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), Clause 5.2.1.4.5, printed page 26: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T096-active-set-and-soft-handover-failure/20261227T233716Z-e0be13/cover.png"
+}

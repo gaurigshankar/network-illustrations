@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T077",
+  "inputs_hash": "sha256:34d9d724af7ff9f17db98ee177bb4bd68bacef6a191f38f258f26da84f3ce845",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Can a phone disturb a base station it isn't even using?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers yes and names the condition: far from its own station, close to another.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Why can a phone far from its own base station cause trouble at another?",
+      "framework": "Why question",
+      "payoff_beat": "It may be transmitting at high power, and interference can occur when it is close to a receiving station.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A base station picks up interference. The source can be a phone far from its own station.",
+      "framework": "Visible symptom",
+      "payoff_beat": "High transmit power and closeness to the receiver explain the symptom.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "What does a UMTS FDD network adjust to hold a phone's signal quality on target?",
+      "framework": "Interview question",
+      "payoff_beat": "Uplink inner-loop power control adjusts the phone's transmit power.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Why does a dedicated UMTS FDD uplink frame have fifteen power-control periods?",
+      "framework": "Surprising number",
+      "payoff_beat": "Each slot is one period, and power control aims to keep signal-to-interference at its target.",
+      "supporting_claim_ids": [
+        "c03",
+        "c05",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 3,
+        "relevance": 3,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The idea was a close phone drowning a far one in the same cell, but no supplied excerpt or verified quote states that. The script tells the case the source does describe: a phone far from its own base station and close to another receiving one. It no longer calls that case the near-far problem, because the source does not. The phone stays in one spot throughout, so the narration describes where it is instead of saying it moves. Power control is presented as what the UMTS FDD uplink does, not as a cure for this case."
+}

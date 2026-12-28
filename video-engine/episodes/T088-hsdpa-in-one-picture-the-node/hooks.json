@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T088",
+  "inputs_hash": "sha256:8bd0141cbe6f63e1ba23139c799c74a158186c1e929950ba34e0cddea5e6c6c3",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Why does HSDPA put its downlink scheduler in the Node B?",
+      "framework": "Direct question",
+      "payoff_beat": "The last beat answers it: to use the most recent channel information.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "HSDPA added a new entity to the Node B. What is it there to do?",
+      "framework": "New part, unknown job",
+      "payoff_beat": "MAC-hs handles scheduling and hybrid ARQ in the Node B.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "In FDD, HSDPA works in two millisecond intervals. Where does its scheduler sit?",
+      "framework": "Number then question",
+      "payoff_beat": "The scheduler sits in the Node B, inside MAC-hs.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: what does MAC-hs do, and where does it live?",
+      "framework": "Interview prompt",
+      "payoff_beat": "It handles scheduling and hybrid ARQ, and it lives in the Node B.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "An HSDPA phone reports its channel quality. What can the network do with recent channel information?",
+      "framework": "Follow the signal",
+      "payoff_beat": "The scheduler can match modulation to current channel conditions.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One question carries the story: why the scheduler is in the Node B. The beats name the new entity, show the feedback, show the modulation choice, add the timing and combining, then answer the question. Rel-5 and FDD limits are spoken. The unchanged RLC layer, Chase combining and multi-user diversity are left out of the narration to keep one idea."
+}

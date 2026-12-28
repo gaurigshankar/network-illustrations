@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "topic_id": "T075",
+  "content_hash": "sha256:2672568a9ae6ce0f1cbf921c2c422393cbae23f7b371e3be3c76fa28e27165e9",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 4,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Classic WCDMA FDD: downlink stays orthogonal",
+          "problem": "Downlink orthogonality is preserved between appropriately allocated channels sharing a scrambling code. Channels using different scrambling codes can interfere even within the same cell and without multipath. Release 99 supports secondary scrambling codes.",
+          "correction": "Narration: On the downlink, channelisation codes preserve orthogonality within the same scrambling code, even at different rates. Visual label: Orthogonal within one scrambling code.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+          "locator": "ETSI TR 102 277 V1.2.1, clause B.3.1, Downlink code allocation",
+          "source_quote": "but there is no orthogonality with the channelization codes tree under the primary scrambling code",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified ETSI TR 102 277 quote says there is no orthogonality with the code tree under the primary scrambling code, so the downlink statement needs the shared scrambling code condition. Beat 2 now says 'under one scrambling code'. 'Even at different rates' is dropped to stay within the word limit. Storyboard: change the b02 on-screen text to 'Orthogonal within one scrambling code'."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "On the downlink they preserve orthogonality between downlink channels.",
+          "problem": "The YouTube and Instagram descriptions omit the shared scrambling code condition. Release 99 permits multiple downlink scrambling codes within a cell.",
+          "correction": "On the downlink, they preserve orthogonality between appropriately allocated physical channels sharing the same scrambling code before radio propagation.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+          "locator": "3GPP TS 25.213 V3.9.0, clause 5.2.2, printed page 20",
+          "source_quote": "The other downlink physical channels can be transmitted with either the primary scrambling code or a secondary scrambling code",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.213 clause 5.2.2 quote confirms that downlink channels can use the primary or a secondary scrambling code. The YouTube and Instagram texts now state the shared scrambling code condition. The suggested 'appropriately allocated' and 'before radio propagation' wording was not used, because the description already says that code allocation is not covered and that multipath partly breaks orthogonality."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "3GPP TR 25.942, RF system scenarios, Release 99, clauses 5.1.6.3 and 5.1.6.3.2",
+          "problem": "The uplink interference calculation supporting c04 appears in clause 5.1.6.2.2. Clause 5.1.6.3 concerns downlink power control.",
+          "correction": "3GPP TR 25.942, RF system scenarios, Release 99, clauses 5.1.6.2.2 and 5.1.6.3.2",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+          "locator": "3GPP TR 25.942 V3.3.0, printed page 28",
+          "source_quote": "5.1.6.2.2 SIR calculation in Uplink",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified heading places the uplink SIR calculation in clause 5.1.6.2.2. The source list in the description now cites clauses 5.1.6.2.2 and 5.1.6.3.2. The locator stored with claim c04 has the same clause error and should be corrected in the claim record."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Each has its own code",
+          "problem": "Distinct OVSF codes sharing a scrambling code are not automatically mutually orthogonal. An ancestor and descendant in the OVSF tree cannot be allocated simultaneously while preserving orthogonality. The transition to “All three: orthogonal” implies that distinct codes alone are sufficient.",
+          "correction": "Each has a mutually orthogonal code.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/03.06.00_60/tr_125922v030600p.pdf",
+          "locator": "3GPP TR 25.922 V3.6.0, Release 99, clause 8.1.1, printed page 32",
+          "source_quote": "no other code on the path from the specific code to the root of the tree or in the sub-tree below the specific code",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TR 25.922 quote shows a code depends on no other code being in use on its path to the root or in its sub-tree, so 'own code' alone does not give orthogonality. This is an on-screen label in b02, so the storyboard step should change it, for example to 'Codes picked not to clash' or 'Mutually orthogonal codes'. The narration says 'normally' and does not claim that any distinct codes are orthogonal, so it is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "On the downlink they preserve orthogonality between physical channels that share the same scrambling code.",
+          "problem": "The shared scrambling code is a necessary condition for the stated code-tree orthogonality. The channelisation codes must also be appropriately allocated. Apply the same qualification to the Instagram description and quick recap.",
+          "correction": "On the downlink, appropriately allocated OVSF codes preserve orthogonality at transmission between physical channels sharing the same scrambling code.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+          "locator": "ETSI TR 102 277 V1.2.1, clause 5.3.7.3",
+          "source_quote": "All codes within the code tree cannot be used simultaneously within one spot/cell.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Both verified quotes support an allocation condition. The YouTube description, Instagram caption and pinned comment now say the codes must be suitably allocated, backed by new claim c09. The proposed words 'at transmission' were left out because no quoted excerpt states them; the multipath loss is already described separately."
+        },
+        {
+          "finding": "F3",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "clause 5.1.6.3 (uplink SIR calculation), PDF page 29",
+          "problem": "The c04 evidence locator identifies the downlink power-control section. The quoted uplink interference statement appears in clause 5.1.6.2.2. The YouTube source list already gives the correct clause.",
+          "correction": "3GPP TR 25.942 V3.3.0, clause 5.1.6.2.2, PDF page 29.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+          "locator": "Clause 5.1.6.2.2, SIR calculation in Uplink, printed page 28",
+          "source_quote": "Signals from the other users are summed together and seen as interference.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote places the uplink interference statement in TR 25.942 clause 5.1.6.2.2. The locator stored in claim c04 should be corrected to that clause. The story needs no change because the YouTube source list already cites 5.1.6.2.2."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Beat b06 needs a plain title such as \"Orthogonal within one user\" and a picture that names what is and is not kept in order: one user's own channels are orthogonal to each other; signals of different users are not, and they add up as interference at the Node B. No ticks on the phones. Keep the narration unless a claim requires a change.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note says it was written by the assistant, not the author, so it was judged on evidence rather than as an owner instruction. The evidence supports it: c01 limits the stated orthogonality to one user's own physical channels, and c04/c10 say other users' signals are summed and seen as interference. For the storyboard step: title b06 'Orthogonal within one user', show one user's own channels as orthogonal to each other, show different users' signals adding up as interference at the Node B, and put no ticks on the phones. The narration is unchanged because no claim requires a change. c10 is now also cited on b06 to support the interference part of the picture."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "Orthogonal to each other",
+          "problem": "The label spans the radio path to Node B and may imply that same-user channel orthogonality is preserved at reception. Uplink multipath can also degrade orthogonality.",
+          "correction": "Orthogonal as transmitted",
+          "source_url": "https://sps.ewi.tudelft.nl/pubs/lang03.pdf",
+          "locator": "IEEE Transactions on Signal Processing, June 2003, p. 1642, Section I.A",
+          "source_quote": "For high-rate CDMA under frequency selective fading, however, code orthogonality can not be guaranteed",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "Accepted as a label change only. The c01 excerpt comes from the spreading specification, which describes how the signal is built for sending and does not promise orthogonality at the receiver. For the storyboard step: change the b03 label to 'Orthogonal as transmitted' or 'Orthogonal as sent', matching b02. The checker's quote about frequency selective fading was not verified, so no uplink multipath statement is added. The narration only says the codes separate one user's own channels, so it stays."
+        },
+        {
+          "finding": "F3",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "clause 5.1.6.3 (uplink SIR calculation)",
+          "problem": "The evidence citation for c04 points to the downlink section. The publication copy already lists the correct uplink clause.",
+          "correction": "Clause 5.1.6.2.2, printed page 28, PDF page 29.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+          "locator": "Clause 5.1.6.2.2",
+          "source_quote": "Signals from the other users are summed together and seen as interference.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote places the uplink interference statement in TR 25.942 clause 5.1.6.2.2, not 5.1.6.3. Claim c10 is added with the correct locator and replaces c04 wherever the story cited it. The YouTube description already lists clause 5.1.6.2.2, so no wording changes."
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Beat b06: keep the core-map picture, but remove the label from both links (no text on any line), because the red X packet stops on top of the 'B: orthogonal' pill and hides it. Say 'Own channels: orthogonal' and 'A vs B: not orthogonal' only in the step captions. Change nothing else.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture-only fix for the storyboard step: in beat b06 keep the core-map picture, remove the label from both links so no line carries text, and state 'Own channels: orthogonal' and 'A vs B: not orthogonal' only in the step captions. The red X packet currently stops on the 'B: orthogonal' pill and hides it. Change nothing else. The story text is unaffected and stays unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c03",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'normally' enough in the narration to cover the SCH exception and the code allocation condition, with the detail left to the description?",
+    "Is 'under one scrambling code' a clear short form of the downlink condition, with secondary scrambling codes left to the description?",
+    "Is it clear that scrambling codes distinguish UEs without making them orthogonal, given the line 'There, scrambling codes separate different phones. But other users' signals still add up as interference'?",
+    "Is 'Multipath partly breaks its orthogonality' a fair short form of the TR 25.942 orthogonality factor description?"
+  ]
+}

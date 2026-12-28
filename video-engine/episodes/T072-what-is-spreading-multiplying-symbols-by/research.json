@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "topic_id": "T072",
+  "inputs_hash": "sha256:588942292ecd154b8e7dfb23ea5f11234ffe7dd9e7b32f6b859e82fbc2cda8c1",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In WCDMA (UTRA FDD), channelisation turns every data symbol into a number of chips, which increases the signal bandwidth.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.1, PDF page 8",
+        "excerpt": "the first is the channelization operation, which transforms every data symbol into a number of chips, thus increasing the bandwidth of the signal.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "Microwave and RF Design I: Radio Systems (Steer), 5.16 3G CDMA",
+          "publication": "LibreTexts",
+          "type": "book",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.16%3A_3G_Third_Generation-_Code_Division_Multiple_Access_(CDMA)",
+          "locator": "section 5.16, spread-spectrum introduction (web page)",
+          "excerpt": "a very fast code is superimposed on a slower data sequence and the combined code is used to modulate a carrier.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The spreading factor (SF) is the number of chips per data symbol.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.1, PDF page 8",
+        "excerpt": "the number of chips per data symbol is called the spreading factor (sf).",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication (Tse and Viswanath), chapter 4: Cellular systems",
+          "publication": "Stanford author copy",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3, PDF page 16",
+          "excerpt": "each information bit is modulated onto a pseudonoise sequence of length g chips.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Channelisation is a multiplication: the data symbols on the I and Q branches are each multiplied by an OVSF (orthogonal variable spreading factor) code.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.1, PDF page 8",
+        "excerpt": "with the channelization, data symbols on so-called i- and q-branches are independently multiplied with an ovsf code.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "comm.OVSFCode: Generate OVSF code",
+          "publication": "MathWorks documentation",
+          "type": "vendor",
+          "url": "https://www.mathworks.com/help/comm/ref/comm.ovsfcode-system-object.html",
+          "locator": "Description",
+          "excerpt": "use ovsf codes to preserve orthogonality between different channels in a spread spectrum communications system.",
+          "version": "R2026b",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "On the WCDMA downlink, a modulation mapper comes first and channelisation follows it, then I/Q combining and scrambling. So spreading acts on modulation symbols.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/17.00.00_60/ts_125213v170000p.pdf",
+        "locator": "clause 5.1, PDF page 38",
+        "excerpt": "the spreading operation includes a modulation mapper stage successively followed by a channelisation stage, an iq combining stage and a scrambling stage.",
+        "version": "V17.0.0",
+        "release": "Rel-17",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:61cbb45f1f8b67297065e91ccc71426150ac7fc174371d70af4d1b304dfe2701"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Channel coding is a separate process, defined in TS 25.212: it turns K information bits into more coded bits, for example 3K+12 with rate-1/3 turbo coding. Spreading is in TS 25.213.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.212: Multiplexing and channel coding (FDD)",
+        "publication": "ETSI TS 125 212",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125212/03.11.00_60/ts_125212v031100p.pdf",
+        "locator": "clause 4.2.3, PDF page 15",
+        "excerpt": "convolutional coding with rate 1/2: yi = 2*ki + 16; rate 1/3: yi = 3*ki + 24; - turbo coding with rate 1/3: yi = 3*ki + 12.",
+        "version": "V3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b4d7f2a8ce2dce33f03e2501fab8a60061fd3d1aa3403092c60f8bd860c515d1"
+      },
+      "cross_checks": [
+        {
+          "title": "Microwave and RF Design I: Radio Systems (Steer), 5.16 3G CDMA (cdmaOne/IS-95 example, not WCDMA)",
+          "publication": "LibreTexts",
+          "type": "book",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.16%3A_3G_Third_Generation-_Code_Division_Multiple_Access_(CDMA)",
+          "locator": "section 5.16, cdmaOne description (web page)",
+          "excerpt": "with error correction coding becomes a \\(12.5\\text{ kbit/s}\\) baseband bitstream that is mixed with a much faster code that is unique to a particular user.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The WCDMA FDD chip rate is 3.84 Mcps and the symbol rate follows from the spreading factor. In Rel-99, SF runs from 4 to 256 on the uplink and 4 to 512 on the downlink.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - General description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.1, PDF page 9",
+        "excerpt": "the symbol rate being derived from the 3.84 mcps chip rate and the spreading factor. spreading factors are from 256 to 4 with fdd uplink, from 512 to 4 with fdd downlink,",
+        "version": "V3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Spreading has a second step after channelisation: scrambling, where a scrambling code is applied to the already spread signal.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.1, PDF page 8",
+        "excerpt": "the second operation is the scrambling operation, where a scrambling code is applied to the spread signal.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The downlink spreading sequence in TS 25.213 clause 5.1 is described for all downlink physical channels except the Synchronisation Channel (SCH).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/17.00.00_60/ts_125213v170000p.pdf",
+        "locator": "Clause 5.1, Figure 8, PDF page 38",
+        "excerpt": "Spreading for all downlink physical channels except SCH",
+        "version": "17.0.0",
+        "release": "Rel-17",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:61cbb45f1f8b67297065e91ccc71426150ac7fc174371d70af4d1b304dfe2701"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Spreading is error-correction coding.' It is not the same step: channel coding (TS 25.212) adds coded bits, while spreading (TS 25.213) turns each symbol into chips. Don't draw parity bits being created by the spreading code.",
+    "'Scrambling spreads the signal further.' In the 3GPP description, channelisation sets the chips per symbol, and scrambling is then applied to the already spread signal. Don't show the chip count growing at the scrambling step.",
+    "'3.84 M is a symbol rate.' It is the chip rate (Mcps). The Steer textbook's WCDMA table labels it '3.84 Msymbols/s', so don't copy that term.",
+    "'Every WCDMA link maps to QPSK and then spreads.' In Rel-99 uplink, binary DPCCH/DPDCH values are mapped to +1/-1 real sequences on I or Q branches and then spread. The explicit 'modulation mapper' wording quoted in c04 is for the downlink in the Rel-17 text, which says the downlink spreading operation is unchanged from the previous release.",
+    "The spreading factor limits are release-specific. Quote 4 to 256 (uplink) and 4 to 512 (downlink) only as Rel-99. Later releases added other values; this was not checked here."
+  ],
+  "surprising_facts": [
+    "The spreading factor is variable: the chip rate stays at 3.84 Mcps, so a smaller SF means a higher symbol rate (at 3.84 Mcps, SF 4 gives 960 ksymbol/s and SF 256 gives 15 ksymbol/s).",
+    "The channelisation codes form a tree: SF 1, 2 and 4 codes branch from one another (TS 25.213 figure 4).",
+    "Textbook view (Tse and Viswanath, BPSK with a pseudonoise sequence): spreading amounts to repeating each symbol G times with a code pattern, so SINR per chip is low while SINR per bit is raised by the factor G. That is an IS-95-style analysis, not WCDMA."
+  ],
+  "visual_opportunities": [
+    "One symbol times a 4-chip code: +1 x (1,-1,1,-1) gives 1,-1,1,-1, and -1 gives the inverted pattern. The code is c_ch,4,2 in TS 25.213 figure 4, and one symbol becomes four chips (SF = 4).",
+    "Pipeline strip: bits -> channel coding (25.212) -> modulation mapper -> channelisation (x OVSF code) -> I/Q combine -> scrambling. Highlight only the channelisation box as where the rate jumps (downlink view; interleaving, rate matching and other steps omitted).",
+    "Timeline with one slow symbol above four fast chips, all of the same total duration, then a spectrum that widens.",
+    "A small OVSF code tree (SF 1, 2, 4) as a brief inset."
+  ]
+}

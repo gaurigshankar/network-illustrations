@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "topic_id": "T074",
+  "inputs_hash": "sha256:bdc05eecba465f35651e09fb0419a80485fdda286e0654701c324134205511cd",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "SF 256, yet reception can still fail",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Near beats far",
+      "nodes": [
+        {
+          "id": "rx",
+          "kind": "tower",
+          "label": "Receiver",
+          "at": [
+            1,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "w",
+          "kind": "phone",
+          "label": "Wanted, far",
+          "at": [
+            0,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "i",
+          "kind": "phone",
+          "label": "Nearby",
+          "at": [
+            2,
+            1
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "w",
+          "to": "rx",
+          "dashed": true
+        },
+        {
+          "from": "i",
+          "to": "rx",
+          "dashed": true
+        }
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "route": [
+            "i",
+            "rx"
+          ],
+          "text": "Much stronger signal",
+          "kind": "reject"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "rx",
+          "kind": "bad"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "SF 256: safe enough?",
+        "nodes": [
+          {
+            "id": "rx",
+            "kind": "tower",
+            "label": "Receiver",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "w",
+            "kind": "phone",
+            "label": "Wanted, far",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "i",
+            "kind": "phone",
+            "label": "Nearby",
+            "at": [
+              2,
+              1
+            ],
+            "t": 2.8
+          }
+        ],
+        "links": [
+          {
+            "from": "w",
+            "to": "rx",
+            "dashed": true
+          },
+          {
+            "from": "i",
+            "to": "rx",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.8,
+            "route": [
+              "w",
+              "rx"
+            ],
+            "text": "Wanted signal, SF 256",
+            "kind": "packet"
+          },
+          {
+            "t": 3.4,
+            "route": [
+              "i",
+              "rx"
+            ],
+            "text": "A nearby sender, much louder",
+            "kind": "reject"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.8,
+            "node": "rx",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "High spreading factor. Why can it still fail?",
+      "visual": "A receiver with a wanted transmitter far away and a second transmitter close to it.",
+      "animation": "The far signal travels in first; the nearby sender appears and its louder signal arrives; a question mark lands on the receiver.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.7,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "One symbol, many chips",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "1 data symbol",
+            "detail": "goes into channelization"
+          },
+          {
+            "t": 1.6,
+            "label": "At SF 4: 4 chips",
+            "detail": "for that one symbol"
+          },
+          {
+            "t": 2.9,
+            "label": "At SF 256: 256 chips",
+            "detail": "for that one symbol"
+          },
+          {
+            "t": 4.2,
+            "label": "Wider bandwidth",
+            "detail": "the effect of using chips"
+          }
+        ],
+        "duration": 5.7
+      },
+      "on_screen_text": "SF = chips per data symbol",
+      "visual": "Stacked cards follow one data symbol into 4 chips or 256 chips, then show the wider bandwidth.",
+      "animation": "Cards light one after another, and earlier ones stay for comparison.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 9.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Uplink DPDCH rates",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "3.84 Mcps",
+            "detail": "the chip rate"
+          },
+          {
+            "t": 3.6,
+            "label": "SF 4: 960 ksps",
+            "detail": "3.84 M chips ÷ 4"
+          },
+          {
+            "t": 6.8,
+            "label": "SF 256: 15 ksps",
+            "detail": "3.84 M chips ÷ 256"
+          }
+        ],
+        "duration": 9.5
+      },
+      "on_screen_text": "More chips per symbol, fewer symbols per second",
+      "visual": "The chip rate card sits above the two uplink cases, each with its division.",
+      "animation": "The chip rate lights first, then SF 4, then SF 256, with all three left visible.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Eb/N0 = C/I × gain",
+        "nodes": [
+          {
+            "id": "rx",
+            "kind": "tower",
+            "label": "Receiver",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "w",
+            "kind": "phone",
+            "label": "Wanted, far",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "phone",
+            "label": "Interferer",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "w",
+            "to": "rx",
+            "dashed": true
+          },
+          {
+            "from": "i",
+            "to": "rx",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "w",
+              "rx"
+            ],
+            "text": "C: wanted carrier",
+            "kind": "packet"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "i",
+              "rx"
+            ],
+            "text": "I: interference",
+            "kind": "packet"
+          }
+        ],
+        "zone": {
+          "label": "Eb/N0",
+          "ids": [
+            "rx"
+          ]
+        },
+        "duration": 5
+      },
+      "on_screen_text": "3GPP simulation model: Eb/N0 = C/I × processing gain",
+      "visual": "The wanted carrier (C) and interference (I) reach the receiver. The title states Eb/N0 = C/I × gain, and the receiver is tagged Eb/N0.",
+      "animation": "The wanted signal arrives labelled C, then the interfering signal labelled I, while the formula stays in the title.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Gain has a limit",
+        "nodes": [
+          {
+            "id": "rx",
+            "kind": "tower",
+            "label": "Receiver",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "w",
+            "kind": "phone",
+            "label": "Wanted, far",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "phone",
+            "label": "Nearby",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "ec",
+            "kind": "server",
+            "label": "Error coding",
+            "at": [
+              0,
+              0
+            ],
+            "t": 3.8
+          }
+        ],
+        "links": [
+          {
+            "from": "w",
+            "to": "rx",
+            "dashed": true
+          },
+          {
+            "from": "i",
+            "to": "rx",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "i",
+              "rx"
+            ],
+            "text": "Nearby sender can beat gain",
+            "kind": "reject"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.2,
+            "node": "rx",
+            "kind": "bad"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Strong interferer can beat gain. Coding: separate job.",
+      "visual": "The much stronger nearby sender's lit path ends at the crossed receiver. Error coding appears later as its own unlinked block beside the receiver.",
+      "animation": "The nearby sender's signal arrives and a cross marks the receiver; its path stays the only one used. Then the separate error coding block appears, with no signal or mark of its own.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

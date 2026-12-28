@@ -1,0 +1,671 @@
+{
+  "schema_version": 1,
+  "topic_id": "T087",
+  "inputs_hash": "sha256:d1d07549e429b59092c8a9262dc8afc20103ecdae66e08fd94eca9c15e3e8813",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "3G uplink and downlink: kept apart how?",
+    "scene_module": "freq-time",
+    "params": {
+      "title": "FDD or TDD?",
+      "rows": [
+        {
+          "label": "Freq 1",
+          "group": "FDD: by frequency"
+        },
+        {
+          "label": "Freq 2"
+        },
+        {
+          "label": "Freq",
+          "group": "TDD: by time"
+        }
+      ],
+      "blocks": [
+        {
+          "row": 0,
+          "from": 0,
+          "to": 1,
+          "kind": "down",
+          "t": 0
+        },
+        {
+          "row": 1,
+          "from": 0,
+          "to": 1,
+          "kind": "up",
+          "t": 0
+        },
+        {
+          "row": 2,
+          "from": 0,
+          "to": 0.25,
+          "kind": "up",
+          "t": 0
+        },
+        {
+          "row": 2,
+          "from": 0.25,
+          "to": 0.5,
+          "kind": "down",
+          "t": 0
+        },
+        {
+          "row": 2,
+          "from": 0.5,
+          "to": 0.75,
+          "kind": "up",
+          "t": 0
+        },
+        {
+          "row": 2,
+          "from": 0.75,
+          "to": 1,
+          "kind": "down",
+          "t": 0
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Two directions, one phone",
+        "labels": {
+          "uu": "Up + down"
+        },
+        "reveal": {
+          "phones": 0,
+          "towers": 0.3,
+          "uu": 0.9,
+          "rnc": 1.4,
+          "iub": 1.6
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "towers",
+              "uu",
+              "rnc",
+              "iub"
+            ]
+          },
+          {
+            "t": 2.2,
+            "ids": [
+              "phones",
+              "uu",
+              "towers"
+            ]
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Uplink and downlink: two answers",
+      "visual": "3G access map: phones and towers appear, then the radio link between them is singled out as the place where both directions must be kept apart.",
+      "animation": "Phones and towers appear, the radio link draws in, then everything else dims at 2.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "FDD: two frequencies",
+        "rows": [
+          {
+            "label": "Freq 1",
+            "group": "Paired bands"
+          },
+          {
+            "label": "Freq 2"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 1,
+            "from": 0,
+            "to": 1,
+            "kind": "up",
+            "t": 1.8
+          },
+          {
+            "row": 0,
+            "from": 0,
+            "to": 1,
+            "kind": "down",
+            "t": 3.2
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Paired spectrum bands"
+          },
+          {
+            "t": 1.8,
+            "text": "Uplink: its own frequency"
+          },
+          {
+            "t": 3.2,
+            "text": "Downlink: another one"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Paired bands: FDD",
+      "visual": "Two frequency rows along a time axis. Uplink fills one row and downlink fills the other over the same time.",
+      "animation": "Empty rows at 0 s, the uplink block appears at 1.8 s, the downlink block at 3.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 4.3,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "How far apart?",
+        "rows": [
+          {
+            "label": "DL",
+            "group": "2110–2170 MHz"
+          },
+          {
+            "label": "UL",
+            "group": "1920–1980 MHz"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 1,
+            "kind": "down",
+            "t": 0.3
+          },
+          {
+            "row": 1,
+            "from": 0,
+            "to": 1,
+            "kind": "up",
+            "t": 0.3
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "One Release 99 FDD band"
+          },
+          {
+            "t": 2,
+            "text": "Standard spacing: 190 MHz"
+          }
+        ],
+        "duration": 4.3
+      },
+      "on_screen_text": "Standard pair spacing: 190 MHz",
+      "visual": "The same two rows, marked DL and UL at the same size and headed with the real band ranges, downlink higher than uplink. The step line gives the standard transmit-receive spacing of a pair.",
+      "animation": "Both band rows fill at 0.3 s, the standard 190 MHz spacing line appears at 2.0 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 4.6,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "TDD: take turns",
+        "rows": [
+          {
+            "label": "One freq",
+            "group": "Unpaired bands"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.25,
+            "kind": "up",
+            "t": 0.4
+          },
+          {
+            "row": 0,
+            "from": 0.25,
+            "to": 0.5,
+            "kind": "down",
+            "t": 1.5
+          },
+          {
+            "row": 0,
+            "from": 0.5,
+            "to": 0.75,
+            "kind": "up",
+            "t": 2.6
+          },
+          {
+            "row": 0,
+            "from": 0.75,
+            "to": 1,
+            "kind": "down",
+            "t": 3.6
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Unpaired spectrum bands"
+          },
+          {
+            "t": 2,
+            "text": "Same frequency, in turns"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "Unpaired bands: TDD",
+      "visual": "A single frequency row where uplink and downlink blocks alternate in time, never overlapping.",
+      "animation": "Blocks appear one after another, uplink then downlink, twice.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 9.6,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "15 slots in 10 ms",
+        "rows": [
+          {
+            "label": "1–8",
+            "group": "One frame: 7 UL, 8 DL"
+          },
+          {
+            "label": "9–15"
+          },
+          {
+            "label": "1–8",
+            "group": "Uneven: 3 UL, 12 DL"
+          },
+          {
+            "label": "9–15"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.125,
+            "kind": "down",
+            "label": "DL",
+            "t": 0.3
+          },
+          {
+            "row": 0,
+            "from": 0.125,
+            "to": 0.25,
+            "kind": "up",
+            "label": "UL",
+            "t": 0.45
+          },
+          {
+            "row": 0,
+            "from": 0.25,
+            "to": 0.375,
+            "kind": "down",
+            "label": "DL",
+            "t": 0.6
+          },
+          {
+            "row": 0,
+            "from": 0.375,
+            "to": 0.5,
+            "kind": "up",
+            "label": "UL",
+            "t": 0.75
+          },
+          {
+            "row": 0,
+            "from": 0.5,
+            "to": 0.625,
+            "kind": "down",
+            "label": "DL",
+            "t": 0.9
+          },
+          {
+            "row": 0,
+            "from": 0.625,
+            "to": 0.75,
+            "kind": "up",
+            "label": "UL",
+            "t": 1.05
+          },
+          {
+            "row": 0,
+            "from": 0.75,
+            "to": 0.875,
+            "kind": "down",
+            "label": "DL",
+            "t": 1.2
+          },
+          {
+            "row": 0,
+            "from": 0.875,
+            "to": 1,
+            "kind": "up",
+            "label": "UL",
+            "t": 1.35
+          },
+          {
+            "row": 1,
+            "from": 0,
+            "to": 0.125,
+            "kind": "down",
+            "label": "DL",
+            "t": 1.5
+          },
+          {
+            "row": 1,
+            "from": 0.125,
+            "to": 0.25,
+            "kind": "up",
+            "label": "UL",
+            "t": 1.65
+          },
+          {
+            "row": 1,
+            "from": 0.25,
+            "to": 0.375,
+            "kind": "down",
+            "label": "DL",
+            "t": 1.8
+          },
+          {
+            "row": 1,
+            "from": 0.375,
+            "to": 0.5,
+            "kind": "up",
+            "label": "UL",
+            "t": 1.95
+          },
+          {
+            "row": 1,
+            "from": 0.5,
+            "to": 0.625,
+            "kind": "down",
+            "label": "DL",
+            "t": 2.1
+          },
+          {
+            "row": 1,
+            "from": 0.625,
+            "to": 0.75,
+            "kind": "up",
+            "label": "UL",
+            "t": 2.25
+          },
+          {
+            "row": 1,
+            "from": 0.75,
+            "to": 0.875,
+            "kind": "down",
+            "label": "DL",
+            "t": 2.4
+          },
+          {
+            "row": 2,
+            "from": 0,
+            "to": 0.125,
+            "kind": "down",
+            "label": "DL",
+            "t": 5.8
+          },
+          {
+            "row": 2,
+            "from": 0.125,
+            "to": 0.25,
+            "kind": "down",
+            "label": "DL",
+            "t": 5.9
+          },
+          {
+            "row": 2,
+            "from": 0.25,
+            "to": 0.375,
+            "kind": "down",
+            "label": "DL",
+            "t": 6
+          },
+          {
+            "row": 2,
+            "from": 0.375,
+            "to": 0.5,
+            "kind": "up",
+            "label": "UL",
+            "t": 6.1
+          },
+          {
+            "row": 2,
+            "from": 0.5,
+            "to": 0.625,
+            "kind": "down",
+            "label": "DL",
+            "t": 6.2
+          },
+          {
+            "row": 2,
+            "from": 0.625,
+            "to": 0.75,
+            "kind": "down",
+            "label": "DL",
+            "t": 6.3
+          },
+          {
+            "row": 2,
+            "from": 0.75,
+            "to": 0.875,
+            "kind": "down",
+            "label": "DL",
+            "t": 6.4
+          },
+          {
+            "row": 2,
+            "from": 0.875,
+            "to": 1,
+            "kind": "down",
+            "label": "DL",
+            "t": 6.5
+          },
+          {
+            "row": 3,
+            "from": 0,
+            "to": 0.125,
+            "kind": "up",
+            "label": "UL",
+            "t": 6.6
+          },
+          {
+            "row": 3,
+            "from": 0.125,
+            "to": 0.25,
+            "kind": "down",
+            "label": "DL",
+            "t": 6.7
+          },
+          {
+            "row": 3,
+            "from": 0.25,
+            "to": 0.375,
+            "kind": "down",
+            "label": "DL",
+            "t": 6.8
+          },
+          {
+            "row": 3,
+            "from": 0.375,
+            "to": 0.5,
+            "kind": "down",
+            "label": "DL",
+            "t": 6.9
+          },
+          {
+            "row": 3,
+            "from": 0.5,
+            "to": 0.625,
+            "kind": "down",
+            "label": "DL",
+            "t": 7
+          },
+          {
+            "row": 3,
+            "from": 0.625,
+            "to": 0.75,
+            "kind": "up",
+            "label": "UL",
+            "t": 7.1
+          },
+          {
+            "row": 3,
+            "from": 0.75,
+            "to": 0.875,
+            "kind": "down",
+            "label": "DL",
+            "t": 7.2
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Example frame: 15 slots"
+          },
+          {
+            "t": 3.6,
+            "text": "Each slot: UL or DL"
+          },
+          {
+            "t": 5.8,
+            "text": "Another split: uneven"
+          }
+        ],
+        "duration": 9.6
+      },
+      "on_screen_text": "Release 99 TDD: the split can be uneven",
+      "visual": "Fifteen separate slot cells, each marked UL or DL, wrapped over two rows (slots 1 to 8, then 9 to 15). This first example frame has 7 UL and 8 DL. Below it, a second set of fifteen cells shows an uneven example with 3 UL and 12 DL, so the two splits can be compared cell by cell.",
+      "animation": "The first fifteen cells appear one by one from 0.3 to 2.4 s. From 5.8 to 7.2 s the uneven frame fills in cell by cell underneath, with the first frame still visible.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.2,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Frequency or time",
+        "rows": [
+          {
+            "label": "DL",
+            "group": "FDD: two frequencies"
+          },
+          {
+            "label": "UL"
+          },
+          {
+            "label": "One freq",
+            "group": "TDD: one frequency"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 1,
+            "kind": "down",
+            "label": "DL",
+            "t": 0.3
+          },
+          {
+            "row": 1,
+            "from": 0,
+            "to": 1,
+            "kind": "up",
+            "label": "UL",
+            "t": 0.3
+          },
+          {
+            "row": 2,
+            "from": 0,
+            "to": 0.25,
+            "kind": "up",
+            "label": "UL",
+            "t": 2.3
+          },
+          {
+            "row": 2,
+            "from": 0.25,
+            "to": 0.5,
+            "kind": "down",
+            "label": "DL",
+            "t": 2.6
+          },
+          {
+            "row": 2,
+            "from": 0.5,
+            "to": 0.75,
+            "kind": "up",
+            "label": "UL",
+            "t": 2.9
+          },
+          {
+            "row": 2,
+            "from": 0.75,
+            "to": 1,
+            "kind": "down",
+            "label": "DL",
+            "t": 3.2
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "FDD splits by frequency"
+          },
+          {
+            "t": 2.3,
+            "text": "TDD splits by time"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "FDD: frequency. TDD: time.",
+      "visual": "Both answers on one chart, in the same order as before. Under FDD, downlink fills the upper row and uplink the lower row for the whole time. Under TDD, uplink and downlink blocks follow one another on a single frequency row.",
+      "animation": "Both FDD rows appear at 0.3 s, then TDD blocks step in one after another from 2.3 s while FDD stays visible.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    }
+  ]
+}

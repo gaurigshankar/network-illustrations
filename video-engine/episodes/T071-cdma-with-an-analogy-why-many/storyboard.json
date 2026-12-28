@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "topic_id": "T071",
+  "inputs_hash": "sha256:87e7c2ad7f39ca86775887d8cd2ae65f0dd54a057744196afff590d0cd2a15eb",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Many 3G calls, one channel. The cost?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "One channel, many calls",
+      "nodes": [
+        {
+          "id": "nb",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "a",
+          "kind": "phone",
+          "label": "Call A",
+          "at": [
+            0,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "phone",
+          "label": "Call B",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "c",
+          "kind": "phone",
+          "label": "New call",
+          "at": [
+            2,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "nb",
+          "to": "a"
+        },
+        {
+          "from": "nb",
+          "to": "b"
+        },
+        {
+          "from": "nb",
+          "to": "c"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "c",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Many calls, one channel",
+        "nodes": [
+          {
+            "id": "nb",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Call A",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Call B",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.9
+          },
+          {
+            "id": "c",
+            "kind": "phone",
+            "label": "New call",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 3.8
+          }
+        ],
+        "links": [
+          {
+            "from": "nb",
+            "to": "a"
+          },
+          {
+            "from": "nb",
+            "to": "b"
+          },
+          {
+            "from": "nb",
+            "to": "c"
+          }
+        ],
+        "zone": {
+          "label": "One channel",
+          "ids": [
+            "nb",
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "marks": [
+          {
+            "t": 4.8,
+            "node": "c",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "What does one more call cost?",
+      "visual": "One Node B linked to all the phones, everything enclosed in a single area labelled as one channel. No RNC or core network.",
+      "animation": "Node B and two calls appear inside the shared area with both links lit; a new call joins the same area and gets a question mark.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "A crowded room",
+        "nodes": [
+          {
+            "id": "a1",
+            "kind": "phone",
+            "label": "Pair 1",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "a2",
+            "kind": "phone",
+            "label": "Pair 1",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b1",
+            "kind": "phone",
+            "label": "Pair 2",
+            "at": [
+              0,
+              1.75
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "b2",
+            "kind": "phone",
+            "label": "Pair 2",
+            "at": [
+              2,
+              1.75
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "y",
+            "kind": "phone",
+            "label": "You",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "f",
+            "kind": "phone",
+            "label": "Your partner",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "a1",
+            "to": "a2",
+            "label": "French"
+          },
+          {
+            "from": "b1",
+            "to": "b2",
+            "label": "Tamil"
+          },
+          {
+            "from": "f",
+            "to": "y",
+            "label": "Hindi"
+          }
+        ],
+        "zone": {
+          "label": "One room",
+          "ids": [
+            "a1",
+            "a2",
+            "b1",
+            "b2",
+            "y",
+            "f"
+          ]
+        },
+        "steps": [
+          {
+            "t": 0.9,
+            "route": [
+              "a1",
+              "a2"
+            ],
+            "text": "Everyone talks at once",
+            "kind": "packet"
+          },
+          {
+            "t": 1.1,
+            "route": [
+              "b2",
+              "b1"
+            ],
+            "text": "Everyone talks at once",
+            "kind": "packet"
+          },
+          {
+            "t": 1.3,
+            "route": [
+              "f",
+              "y"
+            ],
+            "text": "Everyone talks at once",
+            "kind": "packet"
+          },
+          {
+            "t": 3.5,
+            "route": [
+              "f",
+              "y"
+            ],
+            "text": "You follow your language",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.4,
+            "node": "y",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "One room, many conversations",
+      "visual": "One enclosed room holding three talking pairs, each conversation tagged with its own language; the viewer is one end of the bottom pair. Phone figures stand in for the people.",
+      "animation": "All three conversations start almost together; then only your pair's path stays lit while the other two fade into the background, and you get a tick.",
+      "caption_style": "default",
+      "claim_ids": []
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8.1,
+      "scene_module": "waterfall",
+      "params": {
+        "title": "WCDMA: codes make chips",
+        "labels": [
+          "Symbol",
+          "Chips"
+        ],
+        "steps": [
+          {
+            "t0": 0.3,
+            "t1": 4.4
+          },
+          {
+            "t0": 0.3,
+            "t1": 4.4
+          }
+        ],
+        "segmented": 1,
+        "doneAt": 6.3,
+        "doneText": "WCDMA: ~5 MHz",
+        "duration": 8.1
+      },
+      "on_screen_text": "WCDMA: faster chips, wider signal",
+      "visual": "One solid bar for a data symbol, with a short unclipped label, above an equally long bar cut into small chips.",
+      "animation": "Both bars grow together, showing several chips fitting into one symbol's span; the WCDMA 5 MHz label arrives at the end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.3,
+      "scene_module": "core-map",
+      "params": {
+        "title": "One cell's downlink",
+        "nodes": [
+          {
+            "id": "nb",
+            "kind": "tower",
+            "label": "One cell",
+            "at": [
+              0,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "w",
+            "kind": "server",
+            "label": "Building",
+            "at": [
+              1,
+              0
+            ],
+            "t": 3
+          }
+        ],
+        "links": [
+          {
+            "from": "nb",
+            "to": "p",
+            "label": "Direct"
+          },
+          {
+            "from": "nb",
+            "to": "w"
+          },
+          {
+            "from": "w",
+            "to": "p",
+            "label": "Echo"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1,
+            "route": [
+              "nb",
+              "p"
+            ],
+            "text": "Codes normally orthogonal",
+            "kind": "ok"
+          },
+          {
+            "t": 3.8,
+            "route": [
+              "nb",
+              "p"
+            ],
+            "text": "Direct copy arrives",
+            "kind": "packet"
+          },
+          {
+            "t": 4.3,
+            "route": [
+              "nb",
+              "w",
+              "p"
+            ],
+            "text": "Late echo: some code leak",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 6.2,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "Within one cell, echoes spoil perfect separation",
+      "visual": "One cell and one phone joined by a clearly labelled direct path that carries the signal, plus a longer echo path off a building to the same phone. A warning-style question mark, not a failure cross, shows partial leakage.",
+      "animation": "The signal travels straight to the phone; it is sent again along the direct path, and a second copy follows the longer bounce and arrives visibly later, with the direct path kept readable. The phone then gets the warning mark.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c05",
+        "c08",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Each new call costs",
+        "note": "Quality can be affected",
+        "labels": [
+          "Call A",
+          "Call B",
+          "New call"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2.8,
+                "color": "amber"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2.8,
+                "color": "amber"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1.4,
+                "color": "green"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Two calls under way"
+          },
+          {
+            "t": 1.4,
+            "text": "A new call joins"
+          },
+          {
+            "t": 2.8,
+            "text": "More interference on A and B"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "More interference can affect quality",
+      "visual": "Status lights for two ongoing calls and a new one, all active together; both ongoing calls turn amber, not off or red, after the new call joins.",
+      "animation": "Call A and Call B are lit green; the new call lights up, then both earlier lights change to amber at the same moment as the readout names the added interference.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c10"
+      ]
+    }
+  ]
+}

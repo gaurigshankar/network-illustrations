@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "topic_id": "T073",
+  "inputs_hash": "sha256:b67c80c8ae2e9fa8947b84cadda6576d66c2eb77776f152b73d55be38a6b2ee9",
+  "learning_outcome": "The viewer can explain why 3.84 Mcps is a chip rate rather than a data rate, and work out a symbol rate from the spreading factor.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Classic 3G sends 3.84 million chips per second. So why isn't that the data rate?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Chips aren't data. Spreading turns each data symbol into several chips.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Chips per symbol is the spreading factor. Chip rate divided by that gives the symbol rate.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "At a spreading factor of 256, that's 15,000 symbols per second. At 4, it's 960,000.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "Spreading also widens the signal to about 5 megahertz: hence wideband CDMA.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "CDMA",
+          "say": "C D M A"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So 3.84 million counts chips, not data. The spreading factor sets the symbol rate.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    }
+  ]
+}

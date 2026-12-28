@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T078",
+  "slug": "power-control-why-the-phone-and",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:0cb398839e3591f32f0007d33ecd7d8b2787fe6a6515691b49a53a74cf522923",
+      "approved_at": "2026-12-27T07:12:56Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:77b71f5e7b0553d14a415b866f9ca67b78d085ebf1fafef2dcc001181f60e727",
+      "approved_at": "2026-12-27T07:12:59Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:77b71f5e7b0553d14a415b866f9ca67b78d085ebf1fafef2dcc001181f60e727",
+      "approved_at": "2026-12-27T07:13:02Z",
+      "by": "author",
+      "approved_run": "20261227T033615Z-afd0ad",
+      "approved_video_sha256": "sha256:cdd3526a025534521f8c8d81edf8b65485ef07af781d0e8ff65486647c20564a"
+    }
+  }
+}

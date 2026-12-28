@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "topic_id": "T084",
+  "content_hash": "sha256:5d592c77d7b7681207b9346973d948282e9a621f9e5a4d2e74a346c3f926efbb",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "b04",
+      "severity": "minor",
+      "quote": "It normally tries the next available slot, one power step higher.",
+      "problem": "The configured increment applies to commanded preamble power. Actual transmit power is subject to limits. The on-screen text correctly uses target power.",
+      "correction": "It normally tries the next available slot, with its target power one step higher.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+      "locator": "Clause 6.1, steps 5 and 6.3, PDF pages 29–30",
+      "source_quote": "Increase the Commanded Preamble Power by ∆P0 = Power Ramp Step [dB].",
+      "quote_verified": true
+    },
+    {
+      "where": "b05",
+      "severity": "minor",
+      "quote": "Knock first, then ask",
+      "problem": "The separate uplink packet animation at t=4.8 implies another transmission after the RRC Connection Request. The next message in successful RRC connection establishment is the downlink RRC Connection Setup.",
+      "correction": "Display the closing phrase as static text, with the RRC Connection Request remaining the final animated transmission.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+      "locator": "Clause 8.1.3, Figure 8.1.3-1, PDF page 66",
+      "source_quote": "RRC CONNECTION SETUP",
+      "quote_verified": true
+    },
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "If it detects no answer, it normally tries the next available slot, one power step higher.",
+      "problem": "The Instagram caption omits the distinction between commanded power and actual transmit power, which can be capped. The YouTube description already acknowledges this distinction.",
+      "correction": "If it detects no answer, it normally tries the next available slot, increasing its target power by one configured step.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+      "locator": "Clause 6.1, steps 5 and 6.3, PDF pages 29–30",
+      "source_quote": "set the preamble transmission power to the maximum allowed power.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b01",
+          "severity": "major",
+          "quote": "In classic 3G, how does a phone ask for a connection on a channel where requests can collide?",
+          "problem": "The opening frames the subsequent procedure as generally applicable to 3G. The preamble and AICH sequence specifically describes UMTS FDD. UMTS TDD uses a different random-access procedure.",
+          "correction": "In UMTS FDD, how does a phone ask for a connection on a channel where requests can collide?",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125224/03.05.00_60/ts_125224v030500p.pdf",
+          "locator": "TS 25.224 V3.5.0, clause 4.7.1, step 5, PDF page 18",
+          "source_quote": "Transmit the random access message with no timing advance.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The preamble, AICH and open loop power claims (c01 to c06) come from FDD specifications or FDD clauses, and the verified TS 25.224 quote shows TDD follows its own procedure. 'Classic 3G' was too broad. The hook now says 'In UMTS FDD', and the alternative hooks, titles, description and caption are scoped the same way."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "In classic 3G, the UE sends a short preamble on the RACH.",
+          "problem": "This conflates the RACH transport channel with the PRACH physical channel. The preamble is a physical-layer signal associated with PRACH. RACH is mapped onto the PRACH message part. This distinction matters in telecom interviews.",
+          "correction": "In UMTS FDD, the UE sends a short preamble on the PRACH (Physical Random Access Channel).",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+          "locator": "TS 25.211 V3.12.0, clauses 6.1–6.2, PDF page 40, Figure 28",
+          "source_quote": "the coded and interleaved bits are sequentially mapped to the physical channel, in this case the message part of the PRACH.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote maps the RACH transport channel to the message part of the PRACH, so 'a short preamble on the RACH' was imprecise. I narrowed the caption to 'starts random access with a short preamble' instead of adding a PRACH statement, and fixed the same wording in the learning outcome. The narration never says the preamble is on the RACH, so b02 and b03 are unchanged in this respect."
+        },
+        {
+          "finding": "F3",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "No answer: next available slot, one step higher",
+          "problem": "The configured power increment applies to commanded preamble power. Actual transmitted power is subject to power limits, and retransmission is conditional on the attempt remaining eligible to continue. The narration's use of 'normally' appropriately qualifies the illustrated example.",
+          "correction": "If retrying, use the next available slot and raise target power one step.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+          "locator": "TS 25.214 V3.12.0, clause 6.1, steps 5 and 6.3–6.5, PDF pages 29–30",
+          "source_quote": "set the preamble transmission power to the maximum allowed power.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is an on-screen label problem for the storyboard step: the b04 label should be conditional and refer to the commanded or target preamble power, as c05 says 'commanded preamble power'. The narration already says 'normally', which the finding accepts, so the b04 narration is unchanged."
+        },
+        {
+          "finding": "F4",
+          "where": "cover",
+          "severity": "minor",
+          "quote": "3G random access: knock, then ask",
+          "problem": "The title leaves the duplex-mode scope unspecified. The depicted procedure is specific to UMTS FDD.",
+          "correction": "UMTS FDD random access: knock, then ask",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125221/03.11.00_60/ts_125221v031100p.pdf",
+          "locator": "TS 25.221 V3.11.0, clause 5.3.3.2, PDF page 21",
+          "source_quote": "The UEs send uplink access bursts of type 3 randomly in the PRACH.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The procedure shown is specific to UMTS FDD. The cover title is for the storyboard step to correct, for example 'UMTS FDD random access: knock, then ask'. The publishing titles in the story now also state FDD."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c05",
+    "c06"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is \"normally tries the next available slot, one power step higher\" a fair summary, given that retry limits, power limits and a negative acquisition indicator are left out?",
+    "Is \"requests can collide\" an acceptable plain wording of the collision risk stated for the RACH?",
+    "Is \"rack\" the right spoken form of RACH for this audience, or is \"ratch\" preferred?"
+  ]
+}

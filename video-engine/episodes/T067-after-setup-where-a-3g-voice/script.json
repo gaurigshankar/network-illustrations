@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "topic_id": "T067",
+  "inputs_hash": "sha256:3b363896a36b4c11e0d0dc6eb6d5a446c1ec5eda209b46fb9df6fd503501b2ec",
+  "learning_outcome": "Trace a connected 3G circuit-switched voice call from the phone through the Node B and RNC to the core edge, naming Iub and Iu-CS and the span of the radio access bearer.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A 3G voice call is connected. Where does your speech go between phone and core network?",
+      "claim_ids": [
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "First, radio to the Node B, then Iub to the RNC.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node B"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "For circuit-switched voice, the RNC reaches the core over Iu-CS. In Release 99, that runs on AAL2 over ATM.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "AAL2",
+          "say": "A A L two"
+        },
+        {
+          "term": "ATM",
+          "say": "A T M"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "On Iu, the speech is still AMR-coded, heading for a transcoder. So the RNC isn't transcoding here.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "AMR",
+          "say": "A M R"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So: phone, Node B, RNC, core. The radio access bearer spans that path, to the core's edge.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node B",
+          "say": "node B"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T090",
+  "inputs_hash": "sha256:7924907855621e5043ea39fee282e72e1588f6a8ee477b140ccb95bf20296cdd",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In classic 3G FDD, how does a phone know how strongly a cell reaches it?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers it: pilot RSCP is the receive level used for cell selection.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "A 3G phone reports CPICH RSCP. What power did it actually measure?",
+      "framework": "Interview question",
+      "payoff_beat": "The received power on the primary pilot's code, referenced to the antenna connector.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "RSCP and Ec/No both come from the 3G FDD pilot. What is the difference?",
+      "framework": "Comparison",
+      "payoff_beat": "RSCP is a received power; without receiver diversity, Ec/No is that power divided by carrier RSSI, in linear units.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "How can one pilot reading help you find the path loss in 3G FDD?",
+      "framework": "Practical question",
+      "payoff_beat": "Subtract RSCP in dBm from the pilot's transmit power to get path loss in dB.",
+      "supporting_claim_ids": [
+        "c06",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Before a 3G FDD phone selects a cell, which signal level does it check?",
+      "framework": "Process question",
+      "payoff_beat": "For FDD cells, the measured receive level is CPICH RSCP in dBm.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One question runs through the story: how strongly does the cell reach the phone? The hook sets the scope to 3G FDD. The pilot is introduced, its received power is measured, that reading is used for path loss, and it is separated from Ec/No. The last beat answers the hook with the level used in cell selection. Reporting range and pilot bit rate are left out to keep one idea."
+}

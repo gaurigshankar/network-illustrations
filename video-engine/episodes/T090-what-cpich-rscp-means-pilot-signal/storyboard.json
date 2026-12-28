@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "topic_id": "T090",
+  "inputs_hash": "sha256:cbb40c9ff459baaece22b905bed8b11a7203434a42f9b6d1355f4c6862913ccb",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "WCDMA FDD: what is RSCP?",
+    "scene_module": "power-stack",
+    "params": {
+      "title": "What is RSCP?",
+      "parts": [
+        "RSCP",
+        "Rest"
+      ],
+      "total": "All received",
+      "stages": [
+        {
+          "t": 0,
+          "values": [
+            [
+              0.25,
+              0.6
+            ]
+          ],
+          "text": "RSCP: the pilot code's part"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "WCDMA FDD cell strength",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "c",
+              "p"
+            ],
+            "text": "The cell's signal arrives",
+            "kind": "packet"
+          },
+          {
+            "t": 3,
+            "route": [
+              "c",
+              "p"
+            ],
+            "text": "How strong is it here?",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "WCDMA FDD: how strongly does a cell reach you?",
+      "visual": "One cell and one phone side by side, joined by a level dashed radio line that stays clear of both labels, under a title that sets the scope as WCDMA FDD.",
+      "animation": "The cell's signal travels down to the phone, then a question mark appears on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "One primary pilot per cell",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "One cell",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Phone A",
+            "at": [
+              0,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Phone B",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "a",
+            "dashed": true
+          },
+          {
+            "from": "c",
+            "to": "b",
+            "dashed": true
+          }
+        ],
+        "zone": {
+          "label": "Whole cell",
+          "ids": [
+            "c",
+            "a",
+            "b"
+          ]
+        },
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "a",
+            "kind": "ok"
+          },
+          {
+            "t": 1.8,
+            "node": "b",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "One Primary CPICH: known bits, broadcast to the whole cell",
+      "visual": "One cell tower at the top with equally lit dashed radio branches to Phone A and Phone B, all inside a zone marked as the whole cell. Neither phone or link is dimmed.",
+      "animation": "The cell, both links and both phones are lit together from the start, then a tick appears on Phone A and Phone B at the same moment: both get the same broadcast pilot.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.5,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "RSCP: one code only",
+        "parts": [
+          "RSCP",
+          "Rest"
+        ],
+        "total": "All received",
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.25,
+                0.6
+              ]
+            ],
+            "text": "Many signals arrive together"
+          },
+          {
+            "t": 2.2,
+            "values": [
+              [
+                0.25,
+                0.6
+              ]
+            ],
+            "text": "Measure the pilot's code"
+          },
+          {
+            "t": 4.3,
+            "values": [
+              [
+                0.25,
+                0.6
+              ]
+            ],
+            "text": "Ref: antenna connector"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "RSCP = Received Signal Code Power",
+      "visual": "The phone's received power as one stack, with the pilot code's RSCP as only the bottom part of it and everything else on top.",
+      "animation": "The stack appears, the text points to the pilot code's part, then names the antenna connector as the reference point.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.2,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "From RSCP to path loss",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "c",
+            "to": "p",
+            "label": "Path loss (dB)",
+            "text": "Tx power dBm − RSCP dBm"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Path loss (dB) = pilot Tx (dBm) − RSCP (dBm)",
+      "visual": "Cell and phone in a row, with one bar covering the stretch between them as the downlink path loss, both power values marked in dBm.",
+      "animation": "The cell and phone appear, then the path loss bar stretches from cell to phone with the dBm subtraction written under it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.4,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "Ec/No: linear units",
+        "parts": [
+          "RSCP",
+          "Rest"
+        ],
+        "total": "RSSI",
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.2,
+                0.35
+              ]
+            ],
+            "text": "Linear: Ec/No = RSCP ÷ RSSI"
+          },
+          {
+            "t": 3,
+            "values": [
+              [
+                0.2,
+                0.75
+              ]
+            ],
+            "text": "Same RSCP, more RSSI: Ec/No↓"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "No Rx diversity, linear units: Ec/No = RSCP ÷ RSSI",
+      "visual": "RSCP sits at the bottom of the carrier RSSI stack; its height stays the same while the rest grows, so RSSI rises and RSCP becomes a smaller fraction of it.",
+      "animation": "The stack and the linear-units equation show first, then only the Rest part grows and the RSSI bracket rises while the text says that with the same RSCP and more RSSI, Ec/No goes down.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "FDD cell selection",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "e.g. −85 dBm",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "c",
+              "p"
+            ],
+            "text": "Receive level: pilot RSCP",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.6,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Receive level for cell selection: pilot RSCP. Ec/No checked separately",
+      "visual": "The opening cell-and-phone picture returns. The phone's label now carries an example RSCP level in dBm where the question was, and the step text names it as the receive level.",
+      "animation": "The cell's pilot travels to the phone, which shows an example level in dBm; a tick then appears where the question mark was in the opening.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "topic_id": "T093",
+  "content_hash": "sha256:1c267e1c631c23d6b5d0f3f637611e136c5cb947037437f623bb69ac6070440f",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "In classic 3G, a new pilot entering reporting range triggers a report.",
+          "problem": "Event 1A is specific to WCDMA FDD in CELL_DCH. Reporting must be configured, and the triggering conditions must remain satisfied for the configured time-to-trigger. Simply entering the reporting range is insufficient.",
+          "correction": "In WCDMA, when a primary pilot meets the configured event 1A conditions, the phone sends a measurement report.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "Clause 14.1.2.1, printed pages 777–779",
+          "source_quote": "if the equations have been fulfilled for a time period indicated by \"Time to trigger\"",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.331 quote shows that event 1A needs the condition to hold for the time to trigger. Beat 3 now says 'in range long enough normally triggers a report'. New claim c08 supports it. The CELL_DCH, FDD and configuration limits go in the description to keep the narration short."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "Phone and network lifelines with the pilot arriving, the report going up and a possible update coming back.",
+          "problem": "The sequence diagram depicts CPICH arrival as a discrete network message. The primary CPICH is a broadcast physical channel, and event 1A arises from measurements performed by the UE.",
+          "correction": "Show the phone measuring the broadcast primary CPICH and detecting event 1A locally, followed by the measurement report and possible active set update.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/04.00.00_60/ts_125211v040000p.pdf",
+          "locator": "Clause 5.3.3.1.1, printed page 25",
+          "source_quote": "The P-CPICH is broadcast over the entire cell.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says the P-CPICH is broadcast over the entire cell, so it should not be drawn as a message sent by the network. This is a picture fix for the storyboard step: show the phone measuring the pilot, then the report, then the possible active set update. No story text changes for this finding."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "It's pilot power over total received power, noise included.",
+          "problem": "The unconditional equality also shown as \"Ec/No = pilot ÷ total\" follows Release 99. Later specifications qualify this equality for UEs operating without receiver diversity. The denominator must also refer to the relevant carrier bandwidth.",
+          "correction": "Without receiver diversity, it's primary pilot power divided by total received carrier power, including noise. Label the diagram as a single-receiver example.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/19.00.00_60/ts_125215v190000p.pdf",
+          "locator": "Clause 5.1.5, printed page 10",
+          "source_quote": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified Rel-19 quote limits the equality to UEs not using receiver diversity. Beat 5 now says 'Without receiver diversity' and 'total received carrier power', supported by new claim c09. The storyboard step should qualify the diagram label in the same way."
+        },
+        {
+          "finding": "F4",
+          "where": "b06",
+          "severity": "minor",
+          "quote": "Multiple strong cells + high interference",
+          "problem": "The diagnostic checklist omits the same-carrier condition. Strong pilots on separate carriers can coexist without producing the co-channel pilot interference illustrated in this video.",
+          "correction": "Multiple strong pilots on the same carrier + high interference. Establish the same-carrier condition in b02 as well.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+          "locator": "Clause 5.1.3, UTRA carrier RSSI, printed page 7",
+          "source_quote": "within the bandwidth defined by the receiver pulse shaping filter.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted narrowly. The quote shows that carrier RSSI is measured within one receiver bandwidth, but neither it nor the TS 37.320 excerpt makes 'same carrier' part of the pilot pollution description. The narration therefore stays within its claims. The description now states that the example assumes all cells share one carrier, and the storyboard step can label the pictures 'same carrier'."
+        },
+        {
+          "finding": "F5",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Ec/No is the pilot's received power (CPICH RSCP) divided by the total received wideband power in the carrier (UTRA carrier RSSI), which includes noise.",
+          "problem": "The recap and Instagram description repeat the unconditional Release 99 formula. Later WCDMA specifications qualify it when receiver diversity is used.",
+          "correction": "Without receiver diversity, CPICH Ec/No equals CPICH RSCP divided by UTRA carrier RSSI, including noise. Low Ec/No alone cannot establish pilot pollution. Apply this qualification to the Instagram description and cite the updated specification.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/18.00.00_60/ts_125215v180000p.pdf",
+          "locator": "Clause 5.1.5, printed page 10",
+          "source_quote": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is the same verified qualification as F3. The pinned comment, Instagram caption and YouTube description now say 'without receiver diversity', and the later TS 25.215 release is cited."
+        },
+        {
+          "finding": "F6",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "3GPP TS 25.331, Rel-99, Clause 14.1.4.1",
+          "problem": "The cited clause supports event 1A and the capacity-shortage example. The event 1C replacement example in the published description appears in the following clause. Claim c05 also has this incorrect locator.",
+          "correction": "3GPP TS 25.331, Rel-99, Clauses 14.1.4.1 and 14.1.4.2.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "Clause 14.1.4.2, printed page 794",
+          "source_quote": "Cell replacement failure (FDD only)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified heading places cell replacement in Clause 14.1.4.2. The source list now cites Clauses 14.1.2.1, 14.1.4.1 and 14.1.4.2. The locator of claim c05 should also read 14.1.4.2; no beat uses that claim."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "\"route\":[\"c\",\"p\"],\"text\":\"Capacity is short\",\"kind\":\"packet\"",
+          "problem": "The packet animation implies that the non-active cell directly informs the phone of a capacity shortage or rejection. Active-set management is controlled by UTRAN. The excluded cell continues broadcasting its pilot.",
+          "correction": "Show the third cell's pilot reaching the phone over the dashed link. Display 'Network capacity shortage' as a stationary annotation and leave the existing active set unchanged. Remove both capacity-related packet animations.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "TS 25.331 V3.21.0, clause 14.1.4.1, printed page 793",
+          "source_quote": "the UTRAN may be unable to add a strong cell to the active set typically due to capacity shortage for example.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.331 quote says it is the UTRAN that may be unable to add a strong cell, typically due to capacity shortage. The non-active cell does not send the phone a capacity message or a rejection. In b04, remove both capacity-related packet animations. Show only the third cell's pilot reaching the phone over the dashed link, show 'Network capacity shortage' as a stationary annotation, and leave the two active-set cells unchanged. This is a picture problem for the storyboard step. The narration 'if capacity is short, a strong cell may stay out' already matches c04, so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Wherever radio-band share shows the pilot against received power, use power-stack with one bar, parts Pilot, Other and Noise, instead. When the noise or interference grows, Pilot keeps the same number in every stage and the total grows; at present the pilot block shrinks, which wrongly suggests a weaker pilot. Keep every other beat and the narration as they are.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture-only change for beat b05; story and narration stay unchanged. Claims c06, c07 and c09 define Ec/No (no receiver diversity) as pilot power divided by total received carrier power including noise, so more noise or interference raises the total and lowers the ratio without weakening the pilot. The shrinking pilot block in radio-band share wrongly suggests a weaker pilot. Storyboard step: in b05 replace radio-band share with power-stack, one bar with parts Pilot, Other and Noise; keep Pilot at the same number in every stage and let the total grow when noise or interference grows. Update b05's visual and animation text to match. Keep every other beat as it is."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c04",
+    "c05",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to describe pilot pollution as multiple strong cells plus high interference, without giving a cell count or a dB window relative to the best pilot?",
+    "TS 37.320 describes high SNR to more than one cell. Is 'multiple strong cells' an acceptable plain wording of that in a 3G context?",
+    "Is 'Low Ec/No alone doesn't prove pollution' a sound conclusion from the CPICH Ec/No and UTRA carrier RSSI definitions?",
+    "Is 'a new pilot in range long enough normally triggers a report' a fair plain wording of event 1A with time to trigger?",
+    "Is it enough to state the same-carrier assumption in the description and pictures, or should the narration say it too?",
+    "Is it acceptable to combine the Rel-16 informative description of pilot pollution with Rel-99 event 1A behaviour in one story?",
+    "Is 'E C over N O' the preferred spoken form of Ec/No, or should it be 'E C over N zero'?",
+    "The brief mentions an oversized active set and extra handovers, but no supplied claim supports them. Should a source be added, or is leaving them out acceptable?"
+  ]
+}

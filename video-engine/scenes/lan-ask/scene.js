@@ -19,7 +19,7 @@ export function mount(root, params = {}) {
   const rings = [0, 1, 2].map(() => el('circle', { cx: HX[0], cy: BUS, fill: 'none', stroke: '#fbbf24', 'stroke-width': 8 }, ringG));
   const q = el('text', { x: W / 2, y: 560, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 48, 'font-weight': 700 }, svg);
   const reply = el('circle', { r: 24, fill: '#2dd4bf', stroke: '#0f172a', 'stroke-width': 6 }, svg), rt = el('text', { x: W / 2, y: 1160, 'text-anchor': 'middle', fill: '#2dd4bf', 'font-size': 46, 'font-weight': 700 }, svg);
-  const card = el('g', {}, svg); el('rect', { x: 120, y: 1230, width: 840, height: 120, rx: 22, fill: '#0b1220', stroke: '#2dd4bf', 'stroke-width': 6 }, card);
+  const card = el('g', {}, svg); el('rect', { x: 120, y: 1230, width: 840, height: 120, rx: 22, fill: '#0f172a', stroke: '#2dd4bf', 'stroke-width': 6 }, card);
   el('text', { x: W / 2, y: 1303, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 34, 'font-weight': 700 }, card).textContent = 'cache: 192.168.0.55 → MAC of Host B';
   function seek(t) {
     let i = 0; for (let k = 0; k < stages.length; k++) if (t >= stages[k].t) i = k; const v = stages[i].view, ts = t - stages[i].t;

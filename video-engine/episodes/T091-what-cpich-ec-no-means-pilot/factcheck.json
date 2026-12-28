@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "topic_id": "T091",
+  "content_hash": "sha256:7ffd4305ad0a1becfced0bee2a39caca74a8ba5d7f4ab46bbfbbe6bebb45e91d",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "b05",
+      "severity": "minor",
+      "quote": "Release 99 reports run from minus 24 to 0 dB.",
+      "problem": "The specification calls −24 to 0 dB the reporting range, but the report mapping also has endpoint codes for measured values below −24 dB and at or above 0 dB. The narration can imply that measurements outside those limits cannot be reported.",
+      "correction": "Release 99 uses a minus 24 to 0 dB reporting range, with endpoint codes for values outside it.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/03.22.00_60/ts_125133v032200p.pdf",
+      "locator": "Clause 9.1.2.3, Table 9.9, PDF page 56",
+      "source_quote": "CPICH_Ec/No _00 CPICH Ec/Io < -24 dB",
+      "quote_verified": false
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: b03 and b04: use power-stack with one bar, parts RSCP and Rest, total \"RSSI\". In b04 RSCP keeps the same number in every stage and only Rest grows, so the pilot never looks weaker. b05: if it compares two pilot shares, use power-stack with two bars. No radio-band share in this video. Keep every other beat and the narration as they are.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture correction, so the storyboard step should apply it and the story stays unchanged. The evidence supports it: c02 and c04 make RSSI the wideband total and RSCP one part of it, and the narration in b04 says the top stays put while the bottom grows. A share bar that shrinks the pilot slice wrongly suggests a weaker pilot. For the storyboard: b03 and b04 use power-stack with one bar, parts RSCP and Rest, total RSSI. In b04, RSCP keeps the same number in every stage and only Rest grows. b05 compares two pilot shares, so it uses power-stack with two bars. The cover also uses the radio-band share view, so it must change too under 'No radio-band share in this video'. Keep b01, b02 and b06 as they are. Any numbers drawn should be marked as illustrative, because no claim supplies example power values."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03",
+    "c04",
+    "c08"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to say that, with RSCP held constant and no receive diversity, rising interference raises UTRA Carrier RSSI and so lowers CPICH Ec/No?",
+    "Is 'the pilot's received code power' an acceptable spoken description of CPICH RSCP?",
+    "Is 'bigger pilot share' a fair plain-language reading of an Ec/No value nearer 0 dB?",
+    "Is stating 'without receive diversity' once, in the second beat, enough to cover the rest of the explanation?",
+    "Is 'E C over N O' the preferred spoken form, or would engineers expect 'E C over N naught'?"
+  ]
+}

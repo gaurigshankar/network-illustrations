@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "topic_id": "T066",
+  "content_hash": "sha256:a704905a33adc0c87ae24204665da261b8bbe81800f3560d5cea5dc478d83e2a",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "major",
+          "quote": "For streaming or conversational traffic classes, the PDP context is preserved when the RAB is released, but the SGSN lowers its maximum bit rate to 0 kbit/s.",
+          "problem": "This omits the condition that RAB release occurs independently of PDP context deactivation. A PDP context deactivation procedure can itself trigger RAB release, in which case the context is deleted. The pinned comment and claim c06 contain the same overgeneralization.",
+          "correction": "When the UTRAN requests RAB or Iu release without PDP context deactivation, streaming or conversational PDP contexts are preserved, but the SGSN sets their maximum bit rate to 0 kbit/s in both directions.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 V3.17.0, clauses 9.2.3.4–9.2.3.5 and 9.2.4.1",
+          "source_quote": "the RAB release was not initiated due to a PDP Context Deactivation Procedure",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 quote makes preservation conditional on the RAB release not being initiated by a PDP Context Deactivation Procedure. The description and pinned comment stated it without that condition, so both are narrowed, and c08 is added to carry the condition alongside c06. The suggested wording about UTRAN-requested release and 'in both directions' is left out because the supplied quotes do not show it. The narration is unchanged: it says the core 'can preserve' the context, which does not claim that every RAB release preserves it."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "major",
+          "quote": "this applies when the RAB release was not initiated by a PDP context deactivation procedure.",
+          "problem": "This condition is presented too broadly in the pinned comment and YouTube description. GPRS detach can also trigger bearer release while implicitly deactivating all PDP contexts. The cited preservation rule applies within the specified preservation and modification procedures.",
+          "correction": "During RNC-triggered RAB release with PDP context preservation, streaming or conversational contexts are retained with their maximum bit rates reduced to 0 kbit/s in both directions.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "TS 23.060 V3.17.0, clauses 9.2.3.5, 9.2.4.1 and 12.7.3",
+          "source_quote": "At GPRS detach, all PDP contexts for the MS are implicitly deactivated.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows that GPRS detach implicitly deactivates all PDP contexts, so 'not initiated by a PDP context deactivation procedure' is not a sufficient condition for preservation. The pinned comment and YouTube description now say that preservation does not cover every RAB release, give both exceptions, and tie the 0 kbit/s limit to contexts that are preserved. The suggested 'RNC-triggered' and 'in both directions' wording was left out because no supplied excerpt or verified quote supports it. The narration already says 'can preserve', so it is unchanged. For the storyboard: the b05 label 'Kept if not deactivating it' and the on-screen text 'Not PDP deactivation' imply the same over-broad condition and should be softened to 'Can be preserved'."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it acceptable to say 'phone' for both the mobile terminal (MT) in the RAB definition and the UE in the PDP context definition?",
+    "Is 'the service radio layer 2 provides is called a radio bearer' precise enough for Release 99, given that the control plane also uses signalling radio bearers?",
+    "Is it enough to keep the caveats in the description and pinned comment (no preservation on PDP context deactivation or GPRS detach, and 0 kbit/s for streaming and conversational classes), since the narration says 'can preserve'?",
+    "Does 'core network's edge' clearly mean the Iu edge node (the SGSN for packet-switched traffic), or could viewers take it to mean the GGSN?"
+  ]
+}

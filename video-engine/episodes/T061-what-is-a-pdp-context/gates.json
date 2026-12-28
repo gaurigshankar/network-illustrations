@@ -4,16 +4,27 @@
   "slug": "what-is-a-pdp-context",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:735c60a89fd5eee405bf8360b66158fef9eb61a7e3718ff411e181024d323baf",
+      "approved_at": "2026-12-26T21:21:29Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:66d67b5990279457c225a7903e4b17015807f8015f599179f083442ad691cbf2",
+      "approved_at": "2026-12-27T06:49:40Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:66d67b5990279457c225a7903e4b17015807f8015f599179f083442ad691cbf2",
+      "approved_at": "2026-12-27T06:50:33Z",
+      "by": "author",
+      "approved_run": "20261226T064432Z-7bc297",
+      "approved_video_sha256": "sha256:20b4cb94345e7d9b42a78bb794b429a5150bb81e6a98c3d51c25627f3ec4a19e"
     }
   }
 }

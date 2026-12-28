@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "topic_id": "T090",
+  "inputs_hash": "sha256:b422e92598c39de80a5efae1097ff2ed49ec46e34b353e5327f0310e34770b83",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: b05: use power-stack with one bar, parts RSCP and Rest, total \"RSSI\": RSCP keeps the same number in every stage and only Rest grows, so RSSI visibly grows. b03 may use power-stack too; do not use radio-band share anywhere in this video. Keep every other beat and the narration as they are.",
+          "fix": "Picture-only fix, judged on its merits because the note says the assistant wrote it, not the channel owner. In b05 the share view narrows the RSCP slice while the text says 'Same RSCP', which can look like RSCP itself fell. Storyboard step: in b05 use power-stack with one bar, parts RSCP and Rest, total 'RSSI'; keep the RSCP number the same in every stage and grow only Rest, so RSSI visibly grows. This fits c04 and c09 (Ec/No = RSCP / carrier RSSI). Keep the linear-units and no-receiver-diversity labels. Do not use radio-band share anywhere in the video: b03 can move to power-stack, and the cover, which also uses the share view, needs changing too. Any numbers shown should be marked as illustrative, since no claim supplies them. Narration and all other beats stay unchanged.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The path-loss graphic is an unexplained capsule with two yellow dots under the cell and phone. It doesn't show transmit power, RSCP or a loss between them, so only the formula box carries the idea. The two sampled frames look identical.",
+          "fix": "Show a Tx power level at the cell and a lower RSCP level at the phone, with the gap between them bracketed as 'Path loss (dB)' and revealed as the words are spoken.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The 'e.g. −85 dBm' value under the phone is very small and hard to read on a phone screen. It also lacks an 'RSCP' label beside it.",
+          "fix": "Enlarge it to at least the size of the 'Cell' label and write it as 'RSCP e.g. −85 dBm'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The narration names the primary pilot 'the CPICH', but the term appears in neither sampled frame. The title says only 'primary pilot', and the links to Phone A and Phone B are faint grey with no visible pilot signal on them.",
+          "fix": "Add a 'CPICH (primary pilot)' label on the cell or its links, and light the links or send the same marker to both phones as 'broadcasts' is spoken.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

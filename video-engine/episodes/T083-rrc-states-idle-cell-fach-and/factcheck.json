@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "topic_id": "T083",
+  "content_hash": "sha256:99ebc980a05caa80711f40ea14261a511f58b7af064f9ab2aced3450961b4086",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "it continuously monitors a FACH in the downlink",
+      "problem": "Continuous FACH monitoring has a TDD exception when shared channel resources are assigned, depending on UE capability.",
+      "correction": "it monitors a FACH in the downlink",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+      "locator": "Annex B.3.2.5, printed page 856, PDF page 857",
+      "source_quote": "When USCH / DSCH resources are assigned, the UE will continue to monitor FACHs, depending on the UE capability.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "RRC connection set up",
+          "problem": "The sequence diagram depicts a single network-originated RNTI message establishing the connection. RRC connection establishment is UE-initiated and involves a request, setup and setup complete exchange. The U-RNTI is carried within the setup message.",
+          "correction": "Show UE → UTRAN: RRC CONNECTION REQUEST, UTRAN → UE: RRC CONNECTION SETUP (includes U-RNTI), UE → UTRAN: RRC CONNECTION SETUP COMPLETE.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "TS 25.331 V3.21.0, clause 8.1.3, Figure 8.1.3-1, PDF page 66",
+          "source_quote": "RRC CONNECTION REQUEST\nRRC CONNECTION SETUP\nRRC CONNECTION SETUP COMPLETE",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture fix for the storyboard step. The verified quote shows a three-message exchange (request, setup, setup complete), so one RNTI message must not stand for the whole setup. Show the three messages. Label the identity simply 'RNTI', as in c04: the quote does not itself show that the U-RNTI is in the setup message. Narration is unchanged because it matches c04. Message names added as c08."
+        },
+        {
+          "finding": "F2",
+          "where": "b02",
+          "severity": "minor",
+          "quote": "The phone stands apart with no radio link to the UTRAN group of Node B and RNC.",
+          "problem": "The isolated phone could imply that an idle UE has no radio reception. A camped idle UE continues to monitor system information and usually paging information.",
+          "correction": "Label the gap 'No RRC connection' and indicate reception of broadcast and paging information.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.11.00_60/ts_125304v031100p.pdf",
+          "locator": "TS 25.304 V3.11.0, clause 3.1, definition of Camped on a cell, PDF page 8",
+          "source_quote": "The UE monitors system information and (in most cases) paging information.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture fix for the storyboard step. The verified quote says a camped UE monitors system information and, in most cases, paging information. Label the gap 'No RRC connection'; if reception is drawn, show it as system information and paging for a camped phone. Narration is unchanged because it speaks of the connection being closed, not of reception stopping. Added as c09."
+        },
+        {
+          "finding": "F3",
+          "where": "cover",
+          "severity": "minor",
+          "quote": "3G: connected, no own channel?",
+          "problem": "The absence of a dedicated channel applies specifically to physical channels. Dedicated logical channels can operate over common transport channels.",
+          "correction": "3G: connected on shared radio channels?",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.10.00_60/ts_125301v031000p.pdf",
+          "locator": "TS 25.301 V3.10.0, clause 5.3.1.1.2.2, PDF page 16",
+          "source_quote": "DCCH can be mapped to FACH;",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture text fix for the storyboard step. c06 rules out a dedicated physical channel only, and the verified quote shows DCCH can be mapped to FACH. The cover needs the word 'physical', for example '3G: no dedicated physical channel?', or 'common or shared' wording. 'Shared' alone is narrower than c07."
+        },
+        {
+          "finding": "F4",
+          "where": "b01",
+          "severity": "minor",
+          "quote": "No dedicated channel. So what?",
+          "problem": "The caption omits the physical-channel qualification from the technically correct narration. Dedicated logical channels remain possible.",
+          "correction": "No dedicated physical channel. How?",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.10.00_60/ts_125301v031000p.pdf",
+          "locator": "TS 25.301 V3.10.0, clause 5.3.1.1.2.1, PDF page 16",
+          "source_quote": "DCCH can be mapped to RACH;",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Caption fix for the storyboard step. Use 'No dedicated physical channel', matching the narration and c06. The narration already has the qualifier, so the story is unchanged."
+        },
+        {
+          "finding": "F5",
+          "where": "b06",
+          "severity": "minor",
+          "quote": "Connected does not require a dedicated channel",
+          "problem": "The closing statement drops the distinction between dedicated physical channels and dedicated logical channels.",
+          "correction": "Connected mode can use shared physical channels.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.10.00_60/ts_125301v031000p.pdf",
+          "locator": "TS 25.301 V3.10.0, clause 5.3.1.1.2.2, PDF page 16",
+          "source_quote": "DTCH can be mapped to FACH;",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Caption fix for the storyboard step, with different wording from the checker's. Use 'Connected does not require a dedicated physical channel', which c04 and c06 support. The proposed 'can use shared physical channels' goes beyond the claims, which describe common or shared transport channels."
+        },
+        {
+          "finding": "F6",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "UMTS RRC States Explained: Idle, FACH, DCH",
+          "problem": "FACH and DCH are transport-channel names. The corresponding RRC state names are CELL_FACH and CELL_DCH.",
+          "correction": "UMTS RRC States Explained: Idle, CELL_FACH, CELL_DCH",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "TS 25.331 V3.21.0, Annex B, clause B.2, PDF page 854",
+          "source_quote": "CELL_FACH or CELL_DCH state",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and claims c05 to c07 use CELL_FACH and CELL_DCH as the state names. The third title now uses them and stays under 60 characters."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "{\"t\":4,\"actor\":0,\"label\":\"Connected\"}",
+          "problem": "The diagram shows the UE entering connected mode after sending RRC CONNECTION SETUP COMPLETE. The UE enters connected mode before transmitting that message.",
+          "correction": "Show the UE entering connected mode after successfully applying the Setup configuration and before sending Setup Complete.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "Clause 8.1.3.6, PDF page 69",
+          "source_quote": "on the uplink DCCH after successful state transition",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 25.331 clause 8.1.3.6 puts Setup Complete on the uplink DCCH after successful state transition, so the Connected tag must appear after Setup arrives and before Setup Complete is sent. This is a picture timing fix for the storyboard step; the narration states no order and stays unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b02",
+          "severity": "major",
+          "quote": "only a dashed, listen-only path from Node B",
+          "problem": "This implies an idle UE cannot transmit. An idle UE can initiate radio access to establish an RRC connection, including in response to paging.",
+          "correction": "Show a dashed downlink representing reception of system information and paging. Avoid depicting the radio interface as receive-only.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.11.00_60/ts_125304v031100p.pdf",
+          "locator": "Clause 4.1, PDF page 10",
+          "source_quote": "the UE can respond on that control channel.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 25.304 clause 4.1 says the UE can respond on the control channel, so 'listen-only path' overstates it. The storyboard step should describe the dashed line as downlink reception of system information and paging, without implying the phone cannot transmit. The narration does not say listen-only."
+        },
+        {
+          "finding": "F3",
+          "where": "b02",
+          "severity": "minor",
+          "quote": "Broadcast, usually paging",
+          "problem": "This conflates system information broadcasting with paging. The UE monitors system information and, in most cases, also paging information.",
+          "correction": "System information + paging",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.11.00_60/ts_125304v031100p.pdf",
+          "locator": "Clause 3.1, definition of Camped on a cell, PDF page 8",
+          "source_quote": "The UE monitors system information and (in most cases) paging information.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Claim c09 and the verified quote list system information and paging information as separate things. The storyboard step should name both, keeping the 'in most cases' limit on paging, for example 'System info, usually paging'. No narration change is needed."
+        },
+        {
+          "finding": "F4",
+          "where": "cover",
+          "severity": "minor",
+          "quote": "UTRAN",
+          "problem": "The tower is labelled as the entire UTRAN. UTRAN encompasses both Node Bs and RNCs.",
+          "correction": "Label the tower Node B (UTRAN).",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+          "locator": "Clause 3.1, PDF page 8",
+          "source_quote": "consists of RNCs and Node Bs",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says UTRAN consists of RNCs and Node Bs, so a single tower should not stand for all of it. The storyboard step should label the cover tower 'Node B (UTRAN)'. The story is unaffected."
+        },
+        {
+          "finding": "F5",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "UTRAN",
+          "problem": "The tower representing the dedicated physical-channel endpoint is a Node B within UTRAN.",
+          "correction": "Label the tower Node B (UTRAN).",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+          "locator": "Clause 3.1, definition of Node B, PDF page 8",
+          "source_quote": "responsible for radio transmission / reception",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified definition makes Node B responsible for radio transmission and reception, so the tower at the end of the dedicated physical channel should be labelled 'Node B (UTRAN)'. This is a label fix only."
+        },
+        {
+          "finding": "F6",
+          "where": "b05",
+          "severity": "minor",
+          "quote": "UTRAN",
+          "problem": "The tower again conflates Node B with the wider radio access network.",
+          "correction": "Label the tower Node B (UTRAN).",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+          "locator": "Clause 3.1, PDF page 8",
+          "source_quote": "consists of RNCs and Node Bs",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same label problem as F4, backed by the same verified quote. The storyboard step should label the tower 'Node B (UTRAN)'. The narration for this beat does not name the network end and stays unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "The supplied excerpts do not state outright that CELL_FACH and CELL_DCH are states within UTRA RRC connected mode. Please confirm this, since the hook and takeaway rely on it.",
+    "Is 'the radio connection is closed' a fair short form of 'closed on all layers of the Access Stratum' for Idle mode, given that a camped phone still monitors system information and usually paging?",
+    "Is it fair to call the CELL_FACH channels 'common or shared', given that the UE monitors a FACH in the downlink and has a default common or shared uplink channel such as RACH?",
+    "Is leaving out CELL_PCH and URA_PCH acceptable when the omission is stated in the description and pinned comment but not in the narration?",
+    "Is 'fatch' an acceptable spoken form of FACH for this audience, or should it be 'fack' or spelled out?"
+  ]
+}

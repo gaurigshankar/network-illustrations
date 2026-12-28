@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T093",
+  "inputs_hash": "sha256:7089d80b7feb151b458509ee665a6e72addb565aed1ac794e528b8d9603961f4",
+  "titles": [
+    "Pilot Pollution in 3G: Too Many Strong Cells",
+    "What Is Pilot Pollution? WCDMA Explained",
+    "Pilot Pollution vs Low Ec/No in UMTS"
+  ],
+  "descriptions": {
+    "youtube": "Pilot pollution is a name for areas where the coverage of different cells overlaps a lot. Interference and power levels are high, and cell performance may be low. This short looks at the classic 3G (UMTS/WCDMA) case and why low Ec/No is not proof on its own.\n\nSimplified or left out:\n- The example assumes all the cells shown are on the same carrier.\n- The pilot is the primary CPICH, which the phone measures. \"In range long enough\" refers to event 1A: its conditions must hold for the configured time to trigger. This is WCDMA FDD behaviour in CELL_DCH, with the measurement configured by the network.\n- Event 1C, where a reported cell may replace the weakest active cell, is not covered.\n- The active set update is a typical result of the report, not a guaranteed one.\n- \"Total received carrier power\" means UTRA carrier RSSI: the received wideband power in the carrier, including thermal noise and receiver noise.\n- Ec/No equals CPICH RSCP divided by UTRA carrier RSSI when the phone is not using receiver diversity. The receiver diversity case is not covered.\n- No thresholds, cell counts or tuning steps are given.\n- The pilot pollution description comes from an informative annex on drive-test minimisation.\n\nSources:\n- 3GPP TS 37.320, Rel-16, Annex A (informative)\n- 3GPP TS 25.331, Rel-99, Clauses 14.1.2.1, 14.1.4.1 and 14.1.4.2\n- 3GPP TS 25.215, Rel-99, Clause 5.1\n- 3GPP TS 25.215, Rel-19, Clause 5.1.5 (receiver diversity condition)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Multiple strong cells, yet performance may be low. That is the puzzle behind pilot pollution: heavy overlap between cells, with high interference. In classic 3G, low Ec/No alone doesn't prove it. Without receiver diversity, the ratio divides pilot power by total received carrier power, noise included. Look for both signs together. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#PilotPollution",
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#RFOptimization",
+    "#Telecom",
+    "#DriveTest",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Quick recap: without receiver diversity, CPICH Ec/No equals the pilot's received power (CPICH RSCP) divided by the total received wideband power in the carrier (UTRA carrier RSSI), which includes noise. So a low value alone does not tell you that pilot pollution is the cause. Sources are in the description.",
+  "engagement_question": "When you see low Ec/No on a drive test, what do you check first before calling it pilot pollution?",
+  "references": [
+    "3GPP TS 37.320: Radio measurement collection for Minimization of Drive Tests (MDT); Overall description; Stage 2, Annex A (informative), PDF page 29: https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/16.01.00_60/ts_137320v160100p.pdf",
+    "Self-Diagnosing Low Coverage and High Interference in 3G/4G Radio Access Networks, Section 4.1.3, PDF page 5: https://www.scitepress.org/Papers/2016/59583/59583.pdf",
+    "3GPP TS 37.320: MDT; Overall description; Stage 2, Annex A (informative), PDF page 29: https://www.etsi.org/deliver/etsi_ts/137300_137399/137320/16.01.00_60/ts_137320v160100p.pdf",
+    "Impact of Soft Handover and Pilot Pollution on Video Telephony in a Commercial Network, Section I, PDF page 2: https://opus.lib.uts.edu.au/bitstream/10453/16521/1/2010001156.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, Clause 14.1.4.1 (informative), PDF page 794: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, Section on soft handover, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), Clause 5.1 (CPICH Ec/No), PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), Clause 5.1 (UTRA carrier RSSI), PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, Clause 14.1.2.1, printed pages 777-779: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), Clause 5.1.5, printed page 10: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/19.00.00_60/ts_125215v190000p.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), Clause 5.1.5, printed page 10: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/18.00.00_60/ts_125215v180000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T093-pilot-pollution-too-many-strong-cells/20261227T204927Z-53b2bc/cover.png"
+}

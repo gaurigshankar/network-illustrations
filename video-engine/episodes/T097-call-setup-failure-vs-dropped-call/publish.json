@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T097",
+  "inputs_hash": "sha256:7bb9f74810c93166806619554b4964ccf0e5c81c42d4852f776930d9964cabe2",
+  "titles": [
+    "Call Setup Failure vs Dropped Call in 3G",
+    "3G Accessibility vs Retainability Explained",
+    "Why 3G Calls Fail to Start or Drop Midway"
+  ],
+  "descriptions": {
+    "youtube": "A call that fails to start and a call that dies midway are different problems in classic 3G, and they are measured separately: accessibility for getting set up, retainability for staying connected.\n\nWhat is simplified or left out:\n- Each score is a family of measurements, not one number. One accessibility example is the RAB establishment success rate: successful RAB establishments over attempts. RRC connection setup has its own, separate success rate.\n- The setup failure in the video happens at the RRC connection step, before a RAB is set up.\n- The retainability formula takes normal release causes into account, so a release request on its own is not a dropped call.\n- These KPIs count RRC connections and RABs, not whole calls as a user sees them.\n- The retry limit: N300 is the maximum number of retransmissions of the RRC connection request. The check is made when timer T300 expires or the phone reselects a cell. If the counter V300 is greater than N300 at that point, the phone enters idle mode and the procedure is unsuccessful.\n- The RRC rejection cause is either congestion or unspecified. A rejection alone does not mean the call failed: the phone may have to wait for a stated time, then may retry. The exact conditions for a retry are not covered.\n- The sync example is for CELL_DCH in FDD: N313 consecutive \"out of sync\" indications start timer T313. If it expires, the phone declares radio link failure.\n- The cell update applies when no ongoing procedure specifies something else. An attempt does not mean the call survives; the conditions for recovery and the outcome are not covered.\n- Other causes of setup failures and drops are left out, as are 4G and 5G.\n\nSources:\n- 3GPP TS 32.410, KPIs for UMTS and GSM, Release 9, clauses 7.1 to 7.3 and 8.1\n- 3GPP TS 25.331, RRC protocol specification, Release 99, clauses 8.1.3, 8.5.6 and 13.3, and the RejectionCause type\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "One call fails to start. Another dies midway. In classic 3G, those are two different problems with two different scores.\n\nGetting set up: accessibility.\nStaying connected: retainability.\n\nAnd radio link failure isn't automatically a dropped call: the phone may attempt a cell update.\n\nSimplified from 3GPP TS 32.410 and TS 25.331. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#UMTS",
+    "#RAN",
+    "#KPI",
+    "#networkengineer",
+    "#telecominterview"
+  ],
+  "pinned_comment": "Detail behind the video: RRC connection setup and RAB establishment have separate success rates in 3G. The setup failure shown here is at the RRC step, where the retry limit is N300. A rejection alone does not mean the call failed, since the phone may wait and retry. The retainability formula takes normal release causes into account, so a release request on its own is not a dropped call. In CELL_DCH, N313 consecutive out of sync indications start timer T313. Sources: 3GPP TS 32.410 and TS 25.331.",
+  "engagement_question": "When you troubleshoot a bad cell, which do you check first: accessibility or retainability?",
+  "references": [
+    "3GPP TS 32.410: Key Performance Indicators (KPI) for UMTS and GSM, clause 7.1, PDF page 11: https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+    "Call Set-up Success Rate (Circuit Switch), CSSRC glossary entry (3G), web page: https://ncc.gov.ng/node/2948",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 8.1.3 (RRC connection establishment), PDF page 68: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, ASN.1 type RejectionCause, PDF page 635 (PDF page 422 ties rejection cause to the RRC connection establishment request): https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "UMTS access KPI troubleshooting guide (RRC), page description, document summary, web page: https://es.slideshare.net/PrashantGaurav18/umts-access-kpi-troubleshooting-guide-rrc",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 8.5.6, PDF page 218: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "UMTS call drop analysis, Reasons of call drop, web page: https://telecom-knowledge.blogspot.com/2014/12/umts-call-drop-analysis.html",
+    "A New Methodology for RF Failure Detection in UMTS Networks, PDF page 3: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+    "Radio Resource Control (RRC) protocol specification, clause 8.1.3.5, PDF page 68: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Radio Resource Control (RRC) protocol specification, clauses 8.1.3.2, 8.1.3.5 and 13.3: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Radio Resource Control (RRC) protocol specification, clause 8.1.3.9, PDF pages 72-73: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "Key Performance Indicators (KPI) for UMTS and GSM, clause 8.1, PDF page 16: https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T097-call-setup-failure-vs-dropped-call/20261227T233426Z-ded41c/cover.png"
+}

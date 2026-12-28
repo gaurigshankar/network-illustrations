@@ -4,16 +4,27 @@
   "slug": "gtp-c-and-gtp-u",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:95a9702fd2864f026aac9d054ef9a7e7fa002c6e1d1c35d96e387097297cf46a",
+      "approved_at": "2026-12-26T21:22:50Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:79b15c7d2c3c3ed3d2ee7afc100089421034941eb87d0da654a1abed553fa4b2",
+      "approved_at": "2026-12-27T06:50:57Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:79b15c7d2c3c3ed3d2ee7afc100089421034941eb87d0da654a1abed553fa4b2",
+      "approved_at": "2026-12-27T06:51:02Z",
+      "by": "author",
+      "approved_run": "20261226T054617Z-cfdda0",
+      "approved_video_sha256": "sha256:b2e6f783281bb82669b7c5f688cd5a222ec23c5360a63a9b37ef530aaec26d74"
     }
   }
 }

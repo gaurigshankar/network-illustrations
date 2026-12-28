@@ -22,12 +22,12 @@ export function mount(root, params = {}) {
   el('rect', { x: 330, y: CAB_TOP, width: 420, height: 150, rx: 18, fill: '#1e293b', stroke: '#64748b', 'stroke-width': 6 }, svg);
   el('text', { x: 780, y: CAB_TOP + 100, 'text-anchor': 'start', fill: '#e2e8f0', 'font-size': 44, 'font-weight': 700 }, svg).textContent = 'Cabinet';
   // cables, radio
-  const coax = el('line', { x1: CX, x2: CX, stroke: '#fb923c', 'stroke-width': 16, 'stroke-linecap': 'round' }, svg);
+  const coax = el('line', { x1: CX, x2: CX, stroke: '#f472b6', 'stroke-width': 16, 'stroke-linecap': 'round' }, svg);
   const fibre = el('line', { x1: CX, x2: CX, stroke: '#2dd4bf', 'stroke-width': params.highlight === 'fibre' ? 14 : 6, 'stroke-linecap': 'round' }, svg);
-  const radio = el('rect', { x: CX - 120, width: 240, height: RH, rx: 16, fill: '#0b3b4f', stroke: '#fbbf24', 'stroke-width': 7 }, svg);
+  const radio = el('rect', { x: CX - 120, width: 240, height: RH, rx: 16, fill: '#1e293b', stroke: '#fbbf24', 'stroke-width': 7 }, svg);
   const radioTxt = el('text', { x: CX, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 48, 'font-weight': 700 }, svg); radioTxt.textContent = 'Radio';
-  const cLab = el('text', { x: 700, fill: '#fb923c', 'font-size': 40, 'font-weight': 700, 'text-anchor': 'start' }, svg), fLab = el('text', { x: 700, fill: '#2dd4bf', 'font-size': 40, 'font-weight': 700, 'text-anchor': 'start' }, svg);
-  const dotsC = Array.from({ length: N }, () => el('circle', { r: 14, fill: '#fed7aa', cx: CX }, svg)), dotsF = Array.from({ length: N }, () => el('circle', { r: 9, fill: '#99f6e4', cx: CX }, svg));
+  const cLab = el('text', { x: 700, fill: '#f472b6', 'font-size': 40, 'font-weight': 700, 'text-anchor': 'start' }, svg), fLab = el('text', { x: 700, fill: '#2dd4bf', 'font-size': 40, 'font-weight': 700, 'text-anchor': 'start' }, svg);
+  const dotsC = Array.from({ length: N }, () => el('circle', { r: 14, fill: '#e2e8f0', cx: CX }, svg)), dotsF = Array.from({ length: N }, () => el('circle', { r: 9, fill: '#e2e8f0', cx: CX }, svg));
   // meter
   const mg = el('g', {}, svg);
   el('text', { x: 140, y: 405, fill: '#e2e8f0', 'font-size': 40, 'font-weight': 700 }, mg).textContent = 'Signal reaching the antenna';

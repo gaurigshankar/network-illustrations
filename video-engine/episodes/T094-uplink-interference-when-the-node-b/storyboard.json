@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "topic_id": "T094",
+  "inputs_hash": "sha256:0d92ffbfec2a12433a97be465c511eb2ffbb7bbee5ac16b7bd8bb7b5378b7389",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "3G cell edge: no louder left?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "No louder left?",
+      "nodes": [
+        {
+          "id": "n",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            1,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Edge phone",
+          "at": [
+            1,
+            3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "n",
+          "to": "p"
+        }
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "route": [
+            "n",
+            "p"
+          ],
+          "text": "Command: send louder",
+          "kind": "ask"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7.3,
+      "scene_module": "core-map",
+      "params": {
+        "title": "At the cell edge",
+        "nodes": [
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Edge phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "n",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.2,
+            "route": [
+              "n",
+              "p"
+            ],
+            "text": "Command: send louder",
+            "kind": "ask"
+          },
+          {
+            "t": 4.3,
+            "route": [
+              "n",
+              "p"
+            ],
+            "text": "Louder again. But can it?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 5.6,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "No louder left?",
+      "visual": "A Node B at the top and a phone far below it at the cell edge, joined by a radio link.",
+      "animation": "Power commands travel down from the Node B to the phone twice; a question mark then lands on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 4.6,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "One more call",
+        "note": "Amber = more interference",
+        "labels": [
+          "New call",
+          "Call 1",
+          "Call 2"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1,
+                "color": "green",
+                "blink": true
+              },
+              {
+                "t": 2.2,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2.2,
+                "color": "amber"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2.2,
+                "color": "amber"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Two calls ongoing"
+          },
+          {
+            "t": 1,
+            "text": "A new call starts"
+          },
+          {
+            "t": 2.2,
+            "text": "Others get more interference"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "Every new call adds interference",
+      "visual": "Three lamps, all visible: the new call and the two ongoing calls, with amber meaning more interference.",
+      "animation": "The new call's lamp comes on, then both ongoing calls turn from green to amber together while the readout says they get more interference.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Estimating the rise",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Total received",
+            "detail": "Includes own receiver noise"
+          },
+          {
+            "t": 2.6,
+            "label": "Noise reference",
+            "detail": "The cell's noise power level"
+          },
+          {
+            "t": 4.1,
+            "label": "Noise rise",
+            "detail": "Estimate: total vs reference"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Total power versus a noise reference",
+      "visual": "Three stacked cards: the measured total, the reference level, and the estimate made from them.",
+      "animation": "Cards light one after another, the earlier two staying visible for comparison.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "6 dB noise rise",
+        "view": "share",
+        "total": "Pole capacity (limit)",
+        "names": [
+          "75%",
+          "Rest"
+        ],
+        "stages": [
+          {
+            "t": 0.3,
+            "shares": [
+              0.75,
+              0.25
+            ],
+            "text": "In simulations: 6 dB rise"
+          },
+          {
+            "t": 3.2,
+            "shares": [
+              0.75,
+              0.25
+            ],
+            "text": "6 dB = 75% of pole capacity"
+          },
+          {
+            "t": 5.2,
+            "shares": [
+              0.75,
+              0.25
+            ],
+            "text": "Pole: theoretical maximum"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "In simulations: 6 dB rise = 75% of pole capacity",
+      "visual": "A capacity gauge: one whole bar labelled as pole capacity, the theoretical limit, with 75% of it filled and the rest left over. The title keeps the 6 dB noise rise in view.",
+      "animation": "The bar appears with its 75% portion under the 6 dB title; as '75 percent' is spoken the caption states that 6 dB equals 75% of pole capacity, then says pole means the theoretical maximum.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 4.5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Uplink power control",
+        "actors": [
+          "Phone",
+          "Cell"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Uplink signal",
+            "sub": "cell measures its SIR"
+          },
+          {
+            "t": 2.6,
+            "from": 1,
+            "to": 0,
+            "label": "TPC = 1",
+            "sub": "send more power"
+          }
+        ],
+        "states": [
+          {
+            "t": 1.5,
+            "actor": 1,
+            "label": "SIR < target"
+          }
+        ],
+        "duration": 4.5
+      },
+      "on_screen_text": "Below target? Ask for more",
+      "visual": "Phone and cell lifelines: the signal goes up, the cell compares it with its target, and a command comes down.",
+      "animation": "The uplink arrow travels to the cell, a tag shows SIR below target, then the command travels back to the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.8,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Louder has a limit",
+        "nodes": [
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Node B"
+          },
+          {
+            "id": "o",
+            "kind": "phone",
+            "label": "Nearer"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Edge"
+          }
+        ],
+        "links": false,
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "n",
+            "to": "p",
+            "label": "Coverage before",
+            "text": "Phone power has a maximum"
+          },
+          {
+            "t": 3.3,
+            "from": "n",
+            "to": "o",
+            "label": "With more noise",
+            "text": "Coverage can shrink"
+          }
+        ],
+        "traffic": false,
+        "duration": 5.8
+      },
+      "on_screen_text": "Near max power, coverage can shrink",
+      "visual": "Node B, a nearer phone and the edge phone in a row. A long coverage bar reaches the edge phone; a shorter one below it stops at the nearer phone.",
+      "animation": "The long 'Coverage before' bar appears first, while the narration gives the phone's maximum. On 'more noise', the shorter bar appears beneath it, ending before the edge phone, with the long bar left for comparison.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c06",
+        "c07",
+        "c08"
+      ]
+    }
+  ]
+}

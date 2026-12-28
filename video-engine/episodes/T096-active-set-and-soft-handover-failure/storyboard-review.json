@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T096",
+  "inputs_hash": "sha256:b3afc03507a2d86397ce71bea069c1e12bcea71212bb6e7dd4aa6a9b9835a6d6",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "10/10"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Accept the point. Reword supporting claim c04 so it follows its source: T313 starts after consecutive out-of-sync indications for the established dedicated physical channel as a whole, not because one link in the active set gets worse. If the published text mentions T313, use the same wording. In b05 show one phone-level state, not one failing link.",
+          "fix": "The note is marked as written by the assistant, so I judged it on evidence. The c04 excerpt supports it: N313 consecutive \"out of sync\" indications are counted \"for the established dpcch physical channel in fdd\", and it does not mention one failing link. This output cannot edit c04, so new claim c10 restates it from the same excerpt and replaces it in beat 5. The T313 wording in beat 5, the description, the Instagram caption, the pinned comment and the expert question now names the dedicated physical channel. Beats 3, 5 and 6 were tightened to stay at 85 words. For the storyboard step: b05 should show one phone-level state for the dedicated physical channel, not one failing link or cell. Beat 5's last sentence is now \"Expiry means radio link failure\", and beat 6 now opens \"Update failure:\".",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The narration and Instagram text omit the N313 threshold, implying that any consecutive indications start T313. The b05 visual and longer published text give the threshold correctly.",
+          "fix": "In CELL_DCH, N313 consecutive out-of-sync indications from layer 1 for the established DPCCH start T313.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The closing wording generalizes the unsupported-configuration result to every Active Set Update Failure. For example, a failure caused by an incompatible simultaneous reconfiguration leaves other ongoing procedures running; those procedures can affect the configuration independently.",
+          "fix": "For this unsupported configuration: the order is not applied, and the previous active set is kept.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Pictures only; do not change the narration. b06: a core-map step dims every node that is not on its route, so one kept cell looks dropped. Use core-map with NO steps at all (steps: []), so both cells and all links stay fully lit for the whole beat. Title 'Old set kept'. Keep the zone 'Old set' around Cell A and Cell B, the phone and the network, and put green ok marks on Cell A and Cell B together at about 1.8 s. No mark on the phone or the network. Put 'Unsupported order: not applied' in on_screen_text only. Keep b01 to b05 exactly as they are.",
+          "fix": "Picture-only fix for b06, consistent with c07 (the UE keeps the active set as it was). For the storyboard step: use core-map with steps: [], title 'Old set kept', zone 'Old set' around Cell A and Cell B, all nodes and links fully lit for the whole beat, and green ok marks on Cell A and Cell B together at about 1.8 s. No mark on the phone or the network. Put 'Unsupported order: not applied' in on_screen_text only. Keep b01 to b05 exactly as they are. The story and narration are unchanged.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "At the 'What happens?' frame, two question-mark badges (a square one and a round one) are stacked on the phone's top-right corner and crowd each other. It looks like an accidental duplicate.",
+          "fix": "Keep a single question-mark badge, clear of the phone icon.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The 'Active Set Update Failure' label is wider than its arrow, so the dotted lifelines run through the text near both ends.",
+          "fix": "Give the label a background that masks the lifelines, or widen the gap between the lifelines so the label fits inside.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The closing picture repeats the opening network diagram with an 'Old set' box added. It does not show that the order was refused or that a failure message goes back, so the answer to 'What happens?' looks only partly paid off.",
+          "fix": "Add a small crossed-out 'Order' tag, or a phone-to-network arrow labelled 'Update Failure', to the final diagram.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "topic_id": "T097",
+  "inputs_hash": "sha256:629ca17d706ee3c12834d891b71fb8fabeea062eabc13c4bd73edcbf169434a9",
+  "learning_outcome": "Tell a call setup failure from a dropped call in classic 3G, and match each to its KPI family: accessibility or retainability.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "One call fails to start. Another dies midway. Why does 3G measure them separately?",
+      "claim_ids": [
+        "c01",
+        "c13"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In classic 3G, the phone requests a connection. If its retries run out, it returns to idle.",
+      "claim_ids": [
+        "c04",
+        "c10",
+        "c11"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Congestion may bring a rejection, but the phone may wait and retry.",
+      "claim_ids": [
+        "c05",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Midway, trouble looks different. After repeated out of sync indications, the phone starts a timer.",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "curiosity",
+      "narration": "Even radio link failure isn't automatically a drop. The phone may attempt a cell update.",
+      "claim_ids": [
+        "c07"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So, two scores: accessibility for getting set up, retainability for staying connected.",
+      "claim_ids": [
+        "c01",
+        "c13"
+      ]
+    }
+  ]
+}

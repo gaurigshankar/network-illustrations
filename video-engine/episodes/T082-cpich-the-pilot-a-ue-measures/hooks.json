@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T082",
+  "inputs_hash": "sha256:2cc2585b5a4dd92109924b76f94410c4b60caf93b0ab25000c99a8bbc437fd31",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In UMTS FDD, how does a phone compare one cell with another?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers it: by measuring the cells' pilots.",
+      "supporting_claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "What does a UMTS FDD phone measure when it reports CPICH RSCP?",
+      "framework": "Interview question",
+      "payoff_beat": "The received power on one code of the Primary CPICH.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "RSCP and Ec/No are two measurements of the same UMTS FDD pilot. What separates them?",
+      "framework": "Comparison",
+      "payoff_beat": "In Release 99, Ec/No is RSCP divided by carrier RSSI.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A UMTS FDD phone reports event 1A. What just entered the reporting range?",
+      "framework": "Visible consequence",
+      "payoff_beat": "A Primary CPICH, the cell's common pilot.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Each UMTS FDD cell broadcasts one Primary CPICH. What does the phone do with it?",
+      "framework": "Fact then question",
+      "payoff_beat": "The phone measures it, and the results feed reselection and, separately, event reporting.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The chosen hook asks a practical question that the last beat answers directly. The story follows one signal: the cell broadcasts it, the phone measures it, and the measurements serve two separate uses, reselection and event reporting. Phase reference, spreading factor and events 1B and 1C are left out of the narration to keep one idea."
+}

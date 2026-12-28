@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "topic_id": "T084",
+  "inputs_hash": "sha256:8b001070500c7cb300b0c93462c51e9ad1c1af3ef58d388895dc8dec8323ee18",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "UMTS FDD random access: knock, then ask",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Knock first",
+      "nodes": [
+        {
+          "id": "c",
+          "kind": "tower",
+          "label": "Cell",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "a",
+          "kind": "phone",
+          "label": "UE A",
+          "at": [
+            0,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "phone",
+          "label": "UE B",
+          "at": [
+            2,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "a",
+          "to": "c",
+          "dashed": true
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "c",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Who else is asking?",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Your phone",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Another",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 2.6
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "c",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "a",
+              "c"
+            ],
+            "text": "A phone wants a connection",
+            "kind": "ask"
+          },
+          {
+            "t": 3,
+            "route": [
+              "b",
+              "c"
+            ],
+            "text": "Another may try too",
+            "kind": "ask"
+          },
+          {
+            "t": 4.9,
+            "route": [
+              "a",
+              "c"
+            ],
+            "text": "Requests can collide",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 5.2,
+            "node": "c",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "UMTS FDD: how to ask when requests can collide?",
+      "visual": "Two phones send uplink requests toward the same cell over dashed radio links; a question mark appears on the cell.",
+      "animation": "Your phone sends first, a second phone appears and sends, then a question mark lands on the cell.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 4.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "RACH: transport channel",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "d",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              0.5,
+              3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "c",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "dashed": true
+          },
+          {
+            "from": "d",
+            "to": "c",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "a",
+              "c"
+            ],
+            "text": "Uplink: phone to cell",
+            "kind": "packet"
+          },
+          {
+            "t": 1.9,
+            "route": [
+              "b",
+              "c"
+            ],
+            "text": "Heard from the whole cell",
+            "kind": "packet"
+          },
+          {
+            "t": 3.2,
+            "route": [
+              "d",
+              "c"
+            ],
+            "text": "Heard from the whole cell",
+            "kind": "packet"
+          }
+        ],
+        "zone": {
+          "label": "One cell",
+          "ids": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "duration": 4.6
+      },
+      "on_screen_text": "RACH: uplink, received from the entire cell",
+      "visual": "Phones at different spots inside one cell zone, each able to send uplink to the same cell.",
+      "animation": "Uplink packets travel in turn from three different places in the cell to the tower.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.9,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "First, a preamble",
+        "actors": [
+          "UE",
+          "Cell"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 1,
+            "to": 0,
+            "label": "Pilot (CPICH)",
+            "sub": "UE measures its strength"
+          },
+          {
+            "t": 3.6,
+            "from": 0,
+            "to": 1,
+            "label": "Short preamble",
+            "sub": "on the physical PRACH"
+          }
+        ],
+        "states": [
+          {
+            "t": 2,
+            "actor": 0,
+            "label": "Calculates power"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "Preamble power: worked out partly from the pilot",
+      "visual": "The pilot comes down from the cell, the UE calculates a power, then sends a short preamble up on the PRACH.",
+      "animation": "Downlink pilot arrow, then a state tag on the UE, then the uplink preamble arrow marked as on the PRACH.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.3,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "No answer? Step up",
+        "actors": [
+          "UE",
+          "Cell"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Preamble",
+            "sub": "first try"
+          },
+          {
+            "t": 4,
+            "from": 0,
+            "to": 1,
+            "label": "Preamble again",
+            "sub": "next slot, target +1 step"
+          }
+        ],
+        "states": [
+          {
+            "t": 1.9,
+            "actor": 0,
+            "label": "No answer heard"
+          },
+          {
+            "t": 4,
+            "actor": 0,
+            "label": "Target raised"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "If retrying: next slot, target power one step up",
+      "visual": "A first preamble goes up, nothing comes back in the matching slot, and a retry goes up with its target power one step higher.",
+      "animation": "First uplink arrow, a no-answer tag on the UE, then the second uplink arrow with the raised target power.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Knock first, then ask",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "u",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "u",
+            "to": "c",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "c",
+              "u"
+            ],
+            "text": "AICH: preamble acknowledged",
+            "kind": "ok"
+          },
+          {
+            "t": 2.6,
+            "route": [
+              "u",
+              "c"
+            ],
+            "text": "RRC Connection Request",
+            "kind": "ask"
+          },
+          {
+            "t": 4.8,
+            "route": [
+              "u",
+              "c"
+            ],
+            "text": "Knock first, then ask",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.6,
+            "node": "u",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Acknowledged? Now send the RRC Connection Request",
+      "visual": "The cell's acknowledgement comes down to the UE, then the UE sends its RRC Connection Request up.",
+      "animation": "Downlink acknowledgement, a tick on the UE, then the uplink request travels to the cell.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

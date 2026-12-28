@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "topic_id": "T071",
+  "inputs_hash": "sha256:4ee3a910c26392a93ea70c5d93eb25271d789887c4d4d3fd59586edcddceba6f",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "UMTS radio (UTRA) uses direct-sequence CDMA: the information is spread over a wide band of about 5 MHz, hence the name wideband CDMA.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_TS/125200_125299/125201/03.00.01_60/ts_125201v030001p.pdf",
+        "locator": "clause 4.2.1, PDF page 9",
+        "excerpt": "the access scheme is direct-sequence code division multiple access (ds-cdma) with information spread over approximately 5 mhz bandwidth",
+        "version": "V3.0.1",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:796f858a876561901316a89ce7c7bccc42a2d272f941159bdc5250de6b373a05"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 9: IS-95 (cdmaOne); teaches IS-95 (1.25 MHz), not UMTS",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "all users, each with own codeword approximately orthogonal to all other codewords, can transmit simultaneously with same carrier frequency",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Spreading turns every data symbol into several faster 'chips', which widens the signal. The number of chips per symbol is the spreading factor.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.1 (uplink overview), PDF page 8",
+        "excerpt": "the first is the channelization operation, which transforms every data symbol into a number of chips, thus increasing the bandwidth of the signal. the number of chips per data symbol is called the spreading factor (sf).",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4 (IS-95 based)",
+          "publication": "Tse and Viswanath, Stanford-hosted chapter",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3, PDF page 16",
+          "excerpt": "each information bit is modulated onto a pseudonoise sequence of length g chips.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "On the downlink, channelisation codes (OVSF) preserve orthogonality between downlink channels, even ones with different data rates and spreading factors.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 5.2.1, PDF page 20",
+        "excerpt": "orthogonal variable spreading factor (ovsf) codes that preserve the orthogonality between downlink channels of different rates and spreading factors.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 9: IS-95 (cdmaOne); Walsh codes, not OVSF",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+          "locator": "PDF page 20",
+          "excerpt": "orthogonal spreading provides identity and orthogonality to the forward channels by spreading them with a unique walsh code.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A second family of codes tells different phones (UEs) apart: in FDD these are Gold codes, or alternatively short S(2) codes. The short tree codes of c03 are for separating channels from one source.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_TS/125200_125299/125201/03.00.01_60/ts_125201v030001p.pdf",
+        "locator": "clause 4.2.3, PDF page 10 (the 'same source' sentence for channelisation codes is on PDF page 9)",
+        "excerpt": "for separating different ues the following code families are defined: - fdd mode: gold codes with 10 ms period, or alternatively s(2) codes 256 chip period;",
+        "version": "V3.0.1",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:796f858a876561901316a89ce7c7bccc42a2d272f941159bdc5250de6b373a05"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Orthogonality is not perfect in the real world: multipath (echoes) means the downlink codes leak into one another.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_TR/125900_125999/125942/16.00.00_60/tr_125942v160000p.pdf",
+        "locator": "clause 5.1.6.3.2 (SIR calculation in downlink), PDF page 31",
+        "excerpt": "the orthogonality factor takes into account the fact that the downlink is not perfectly orthogonal due to multipath propagation",
+        "version": "V16.0.0",
+        "release": "Rel-16",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:fd44dce4cbe111489fa5395558a517a8431ca24c20869ea13d2486397df51cf0"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Capacity is soft: each new call raises the interference seen by all other ongoing calls and affects their quality.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/07.01.00_60/tr_125922v070100p.pdf",
+        "locator": "clause 6.1, PDF page 43",
+        "excerpt": "in cdma networks the 'soft capacity' concept applies: each new call increases the interference level of all other ongoing calls, affecting their quality.",
+        "version": "V7.1.0",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:d6f0a67a47c129bf91f21b00ecbeda52ecb5370ccbe45e15fb62329a5d29b154"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 9: IS-95 (cdmaOne)",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+          "locator": "PDF page 32",
+          "excerpt": "no hard limit on number of users (soft capacity) – as number of users on a frequency increase the interference level increases and ber increases for all users",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Power control is needed partly because of the near-far problem (and also interference-dependent capacity, limited UE power and fading).",
+      "kind": "fact",
+      "source": {
+        "title": "ETSI TR 101 865 (a satellite UMTS report discussing WCDMA power control)",
+        "publication": "ETSI TR 101 865",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101800_101899/101865/01.02.01_60/tr_101865v010201p.pdf",
+        "locator": "PDF page 48",
+        "excerpt": "the main reasons for implementing power control are the near-far problem, interference dependent capacity of the wcdma system, the limited power source of the ue and the presence of fading channels.",
+        "version": "V1.2.1",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:2ccb0c10033ca335af5e430cf28f3ecefcd1c02db265ce51c6c178b942151187"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4",
+          "publication": "Tse and Viswanath, Stanford-hosted chapter",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "section 4.3, PDF page 10",
+          "excerpt": "this is so that the interference from users closer to the base-station will not overwhelm users further away (the so-called near–far problem).",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "Channelisation codes used under different scrambling codes are not orthogonal to each other.",
+      "kind": "fact",
+      "source": {
+        "title": "ETSI TR 102 277",
+        "publication": "ETSI",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+        "locator": "section 7.1, page 51",
+        "excerpt": "sets of channelization codes under different scrambling codes are not orthogonal against each other.",
+        "version": "V1.2.1",
+        "release": "not stated",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b26c06d8b2f9bccc88b01835517b6c0dc78cce59a6717389533da3497887fbd2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "On the FDD downlink, each cell is allocated one primary scrambling code.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 5.2.2, PDF page 21",
+        "excerpt": "Each cell is allocated one and only one primary scrambling code.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "Downlink inner-loop power control adjusts the network's transmit power to keep the received signal-to-interference ratio at a target.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.214",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.01.01_60/ts_125214v030101p.pdf",
+        "locator": "clause 5.2.1.2.1",
+        "excerpt": "The downlink inner-loop power control adjusts the network transmit power in order to keep the received downlink SIR at a given SIR target",
+        "version": "V3.1.1",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:afd8a7bb7e78ff914779f613942fea031cfcc04662d3cb39c751ae152e7a2c59"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "Analogy to use with care: a room where many pairs talk at once, each pair in its own language. You pick out your language, and the others sound like background noise. This analogy is our own teaching device, not from any source.",
+    "Where the analogy breaks (1): the other talkers are not free. Each one raises the noise for everyone, so quality drops as users are added (c06).",
+    "Where it breaks (2): loudness matters enormously. A nearby phone can drown a distant one unless power is controlled (c07). A language alone does not save you.",
+    "Where it breaks (3): the receiver does not 'understand' meaning. It correlates the incoming signal with a code it already knows.",
+    "Where it breaks (4): 'every user has a perfectly separate code' is wrong. Orthogonal tree codes separate channels from one source (mainly the downlink picture), UEs are separated by a different code family (c04), and even the downlink is not perfectly orthogonal with multipath (c05).",
+    "Do not present the codes as encryption or privacy. Nothing gathered here says they provide security.",
+    "Do not say users are separated only by 'orthogonal codes' on the uplink. The sources do not support that.",
+    "Do not say there is no limit on users. 'Soft capacity' means no sharp ceiling, but interference still limits the number."
+  ],
+  "surprising_facts": [
+    "Adding one more call slightly worsens every other ongoing call: capacity is a quality trade-off rather than a fixed number of slots (c06).",
+    "The same UMTS carrier is about 5 MHz wide, and all users spread across the whole of it instead of each taking a slice (c01).",
+    "Even the carefully designed orthogonal downlink codes are spoiled by echoes: 3GPP simulations put a number on the leak (orthogonality factor 0.4 for macrocells and 0.06 for microcells, where 0 is perfect; TR 25.942 PDF page 31). These are assumed simulation values, not measurements."
+  ],
+  "visual_opportunities": [
+    "One wide 5 MHz block with several coloured users stacked on top of each other across the whole width, contrasted with FDMA slices.",
+    "One data symbol splitting into a row of small chips, labelled 'spreading factor = chips per symbol'.",
+    "Receiver applies the matching code: the wanted signal rises as a tall narrow peak while the others stay as a low noise floor.",
+    "A noise-floor bar that creeps up each time a new user joins, until it nears the wanted signal (soft capacity).",
+    "Near-far: a phone close to the mast swamps a distant one, then power control turns it down until both arrive at similar strength.",
+    "Echo paths bouncing off a building, making two neat orthogonal colours bleed into each other."
+  ]
+}

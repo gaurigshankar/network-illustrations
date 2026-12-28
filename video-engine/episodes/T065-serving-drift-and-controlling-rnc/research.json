@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "topic_id": "T065",
+  "inputs_hash": "sha256:c9904170d202610c137ec1a383d27eb93708bd7fa8574aac67e2775b8b2b1ce4",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Controlling RNC is a role an RNC takes for a specific set of Node Bs. Any Node B has only one Controlling RNC.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401 UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 3.1, PDF page 8",
+        "excerpt": "role an rnc can take with respect to a specific set of node b's there is only one controlling rnc for any node b. the controlling rnc has the overall control of the logical resources of its node b's.",
+        "version": "V3.10.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Each UE connected to UTRAN has one Serving RNS. It is in charge of the radio connection and terminates the Iu (the core network interface) for that UE.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401 UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 3.1, PDF page 8",
+        "excerpt": "one serving rns for each ue that has a connection to utran. the serving rns is in charge of the radio connection between a ue and the utran. the serving rns terminates the iu for this ue.",
+        "version": "V3.10.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "3G & 4G Mobile Communication Systems, Chapter III",
+          "publication": "University of Bremen, lecture slides",
+          "type": "other",
+          "url": "https://www.ant.uni-bremen.de/sixcms/media.php/102/10571/3G%20&%204G%20Mobile%20Communication%20Systems%20-%20Chapter%20III.pdf",
+          "locator": "slide 12, PDF page 12",
+          "excerpt": "the serving rnc maintains the iu connection of the ue to the core network and performs frame selection and outer loop power control functions",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "A Drift RNS supports the Serving RNS with radio resources when the UE's connection needs to use cells that the Drift RNS controls.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401 UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 3.1, PDF page 8",
+        "excerpt": "an rns that supports the serving rns with radio resources when the connection between the utran and the ue need to use cell(s) controlled by this rns is referred to as drift rns.",
+        "version": "V3.10.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "3G & 4G Mobile Communication Systems, Chapter III",
+          "publication": "University of Bremen, lecture slides",
+          "type": "other",
+          "url": "https://www.ant.uni-bremen.de/sixcms/media.php/102/10571/3G%20&%204G%20Mobile%20Communication%20Systems%20-%20Chapter%20III.pdf",
+          "locator": "slide 12, PDF page 12",
+          "excerpt": "the drift rnc transfers the frames exchanged over the iur interface to the ue via one or more node bs",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Serving and Drift are not fixed types of equipment. The role is assigned per connection between a UE and UTRAN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401 UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 6 (UTRAN architecture), PDF page 13",
+        "excerpt": "the role of an rns (serving or drift) is on a per connection basis between a ue and the utran.",
+        "version": "V3.10.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Every UE connection has a Serving RNS, but Drift RNSs join only when required. A connection can therefore have no drift role at all.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401 UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 6 (UTRAN architecture), PDF page 13",
+        "excerpt": "for each connection between user equipment and the utran, one rns is the serving rns. when required, drift rnss support the serving rns by providing radio resources",
+        "version": "V3.10.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "For a given user, the Controlling RNC and the Serving RNC can be separate RNCs (they do not have to be).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.301 Radio Interface Protocol Architecture",
+        "publication": "ETSI TS 125 301",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+        "locator": "clause 5.6 (protocol termination for RACH/FACH), PDF page 30",
+        "excerpt": "they depend on the same controlling rnc. therefore, for a given user, the controlling rnc and the serving rnc can be separate rncs.",
+        "version": "V3.11.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:3247df1e1c1b4f38753f7e58e77c5b27c985c40c6a51a90d6a778fce4ff7978f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Iur carries a UE's uplink and downlink dedicated channel (DCH) frames between the Serving RNC and the drift-side Node B, passing through the Drift RNC.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.420 UTRAN Iur Interface General Aspects and Principles",
+        "publication": "ETSI TS 125 420",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125420/03.05.00_60/ts_125420v030500p.pdf",
+        "locator": "clause 4.4.2, PDF page 10",
+        "excerpt": "the iur interface provides the means for transport of uplink and downlink iub/iur dch frames carrying user data and control information between srnc and node b (drns), via the drnc.",
+        "version": "V3.5.0 (2002-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-26",
+        "content_hash": "sha256:e36de50678a3a8f6ff2ed8fd7b0bc87ff2ba1d1e3d7f85114fa043c7fb57125e"
+      },
+      "cross_checks": [
+        {
+          "title": "3G & 4G Mobile Communication Systems, Chapter III",
+          "publication": "University of Bremen, lecture slides",
+          "type": "other",
+          "url": "https://www.ant.uni-bremen.de/sixcms/media.php/102/10571/3G%20&%204G%20Mobile%20Communication%20Systems%20-%20Chapter%20III.pdf",
+          "locator": "slide 12, PDF page 12",
+          "excerpt": "the drift rnc transfers the frames exchanged over the iur interface to the ue via one or more node bs",
+          "tier": 3,
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'SRNC, DRNC and CRNC are three different boxes.' They are roles. Serving and drift are per connection (c04). Controlling is per Node B (c01).",
+    "'Every connection has a Drift RNC.' Drift RNSs are involved only when required (c05).",
+    "'The UE has a Controlling RNC the way it has a Serving RNC.' CRNC is defined with respect to a set of Node Bs, not a UE (c01).",
+    "'The Drift RNC talks to the core network for that UE.' The Serving RNS terminates the Iu for the UE (c02). Do not draw an Iu path from the drift side for this connection.",
+    "'SRNC and CRNC are always the same RNC.' TS 25.301 says they can be separate for a given user (c06).",
+    "'All combining in soft handover happens in the SRNC.' TS 25.401 clause 7.2.4.3 says combining/splitting may be at SRNC, DRNC or Node B level.",
+    "Wording: TS 25.401 defines Serving and Drift as roles of an RNS (an RNC plus its cells). SRNC and DRNC are the usual names for the RNC in those roles."
+  ],
+  "surprising_facts": [
+    "Iur is a logical interface and need not be a physical point-to-point link. TS 25.401 clause 3.1, PDF page 7: 'iur: logical interface between two rncs whilst logically representing a point to point link between rncs, the physical realisation need not be a point to point link.'",
+    "The Serving role can move to another RNS (SRNS relocation). TS 25.401 PDF page 21 says the S-RNTI is reallocated when the serving RNC for the RRC connection changes, and figure 7 on page 22 shows before and after relocation.",
+    "One RNC can be Controlling and Drift for the same UE: TS 25.401 PDF page 16 says 'controlling rnc shall know the d-rnti associated to the c-rnti within the same logical rnc (if any).'"
+  ],
+  "visual_opportunities": [
+    "Two RNCs joined by Iur, each with its own Node Bs. Put a permanent 'CRNC' tag on each RNC, attached to its own Node Bs.",
+    "The UE starts under RNC A, which gets an 'SRNC' tag for that connection. No DRNC tag appears yet, which shows the roles are not always all distinct.",
+    "The UE moves into overlap with a cell of RNC B. RNC B gains a 'DRNC' tag and data flows Node B, Iub, RNC B, Iur, RNC A, Iu, core network. RNC B keeps its CRNC tag, so it now holds two roles at once.",
+    "Add a second UE whose SRNC is RNC B. The same two boxes then hold swapped serving and drift roles, showing that the role belongs to the connection.",
+    "Keep the Iu line for the first UE on RNC A only. Do not draw a direct SRNC-to-Node-B link on the drift side."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "topic_id": "T091",
+  "inputs_hash": "sha256:08974e488da14bccb28216750d3169f5cb47fb9f7dc8183fea5c8c5001cb3ddb",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: b03 and b04: use power-stack with one bar, parts RSCP and Rest, total \"RSSI\". In b04 RSCP keeps the same number in every stage and only Rest grows, so the pilot never looks weaker. b05: if it compares two pilot shares, use power-stack with two bars. No radio-band share in this video. Keep every other beat and the narration as they are.",
+          "fix": "This is a picture correction, so the storyboard step should apply it and the story stays unchanged. The evidence supports it: c02 and c04 make RSSI the wideband total and RSCP one part of it, and the narration in b04 says the top stays put while the bottom grows. A share bar that shrinks the pilot slice wrongly suggests a weaker pilot. For the storyboard: b03 and b04 use power-stack with one bar, parts RSCP and Rest, total RSSI. In b04, RSCP keeps the same number in every stage and only Rest grows. b05 compares two pilot shares, so it uses power-stack with two bars. The cover also uses the radio-band share view, so it must change too under 'No radio-band share in this video'. Keep b01, b02 and b06 as they are. Any numbers drawn should be marked as illustrative, because no claim supplies example power values.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The specification calls −24 to 0 dB the reporting range, but the report mapping also has endpoint codes for measured values below −24 dB and at or above 0 dB. The narration can imply that measurements outside those limits cannot be reported.",
+          "fix": "Release 99 uses a minus 24 to 0 dB reporting range, with endpoint codes for values outside it.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The subtitle 'Pilot: power on one code' on the 'Top: RSCP' card is noticeably smaller than the other card subtitles and hard to read on a phone.",
+          "fix": "Set it at the same size as the other subtitles. The card has room, or the wording can be shortened to 'Pilot code power'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The opening leaves a dark 'Cause' lamp, but at the end it only turns amber. The panel never names the cause; the text below says 'Pilot: a smaller share', which is the effect. A muted viewer does not see that interference rose.",
+          "fix": "When the Cause lamp lights, label it 'Interference ↑', or show 'Cause: interference raised RSSI' under the panel, then keep 'Pilot: a smaller share' as the takeaway.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The Strength and Ec/No lamps show good versus worse only by green versus red. When Ec/No turns red, no word or symbol on the lamp says it got worse, and the caption under the panel reads only 'What happened?'. The same lamps return in b06.",
+          "fix": "Add a state word or arrow under each lamp, such as 'same' under Strength and 'worse ↓' under Ec/No, in both b01 and b06.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

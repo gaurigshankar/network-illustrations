@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T094",
+  "inputs_hash": "sha256:38c5937c0929144e40a9fe8762e3a7454518e4536a84ab4499c6e66fd5afc635",
+  "titles": [
+    "Uplink Noise Rise in 3G: Why Coverage Can Shrink",
+    "Rise Over Thermal Explained for WCDMA Engineers",
+    "RTWP and Noise Rise: What Happens at the Cell Edge"
+  ],
+  "descriptions": {
+    "youtube": "What happens to a 3G cell when the Node B hears more uplink noise? This short follows noise rise from new calls to a cell-edge phone near its power limit.\n\nTerms: the measurement is received total wideband power (RTWP), which includes noise generated in the receiver. Noise rise is also called rise over thermal.\n\nSimplified or left out: this covers classic 3G WCDMA (FDD). The link from the phone's power limit to reduced coverage is our reasoning from the power control and power class specifications, not a quoted statement. The phone's nominal maximum comes from its power class; higher layer signalling may set a lower limit. We leave out soft handover, power control step sizes, compressed mode, admission control, scheduler behaviour and external interference sources. The 6 dB and 75 percent figure comes from a 3GPP RF system scenarios report, where it is used to evaluate capacity. Do not read it as a direct conversion from a measured noise rise to the load on a live cell. Pole capacity is a theoretical maximum, not a practical operating target. For planning context, a 2003 3GPP study discussing urban UMTS cells of that time describes a typical uplink load factor of 0.3 to 0.6, or some 1.5 to 4 dB of noise rise.\n\nSources: 3GPP TS 25.215 (Rel-99), TS 25.309 (Rel-6), TR 25.922 (Rel-6), TR 25.942 (Rel-6), TR 25.889 (V2.0.0, the version submitted for approval), TS 25.214 (Rel-99), TS 25.101 (Rel-6).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "More calls, more uplink interference. In classic 3G, the cell asks for more power when a phone's signal-to-interference ratio falls below target. But the phone has a nominal maximum, so near that limit, more noise can shrink coverage. Simplified for WCDMA FDD. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#RTWP",
+    "#NoiseRise",
+    "#TelecomEngineering",
+    "#RFEngineering"
+  ],
+  "pinned_comment": "For scale: a 2003 3GPP study discussing urban UMTS cells of that time describes a typical planning assumption of 0.3 to 0.6 uplink load factor, which is some 1.5 to 4 dB of noise rise. A 3GPP RF system scenarios report evaluates capacity at a 6 dB noise rise, which it equates to 75% of pole capacity, a theoretical maximum. That is a modelling figure, not a direct reading of load on a live cell. Sources are in the description.",
+  "engagement_question": "When you see high RTWP on a 3G cell, what do you check first?",
+  "references": [
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.2.1, PDF page 12: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2, clause 14 (Node B scheduler), PDF page 32: https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+    "WCDMA network planning (lecture 8), PDF page 15: http://www.comlab.hut.fi/opetus/238/lecture8_Planning.pdf",
+    "3GPP TR 25.922: Radio resource management strategies, clause 6.1, PDF page 39 (informative report): https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+    "A New Methodology for RF Failure Detection in UMTS Networks, PDF page 1: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+    "3GPP TR 25.942: Radio Frequency (RF) system scenarios, clause 5.1.7.1.1, PDF page 32: https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.04.00_60/tr_125942v060400p.pdf",
+    "WCDMA network planning (lecture 8), load-factor formula: noise rise = 1/(1 - load), PDF page 15: http://www.comlab.hut.fi/opetus/238/lecture8_Planning.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 5.1.2.2 (uplink inner-loop power control), PDF page 13; the meaning 1 = increase is spelled out on PDF page 49: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "3GPP TS 25.101: User Equipment (UE) radio transmission and reception (FDD), clause 6.2.1, PDF page 16: https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/06.18.00_60/ts_125101v061800p.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 5.1.2.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T094-uplink-interference-when-the-node-b/20261227T230926Z-508abc/cover.png"
+}

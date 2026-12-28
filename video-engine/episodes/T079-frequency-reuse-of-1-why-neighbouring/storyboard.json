@@ -1,0 +1,528 @@
+{
+  "schema_version": 1,
+  "topic_id": "T079",
+  "inputs_hash": "sha256:322d04b49d5a389ef28e7f04b818f451068a8589cb48719da1990b17a5786df3",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Same frequency. How does 3G cope?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "One frequency, two cells",
+      "nodes": [
+        {
+          "id": "a",
+          "kind": "tower",
+          "label": "Cell A: f1",
+          "at": [
+            0,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Cell B: f1",
+          "at": [
+            2,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "a",
+          "to": "p"
+        },
+        {
+          "from": "b",
+          "to": "p",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "One frequency, two cells",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Cell A: f1",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Cell B: f1",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 1.4
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "p"
+          },
+          {
+            "from": "b",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 1,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "Cell A sends on f1",
+            "kind": "packet"
+          },
+          {
+            "t": 2.6,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Neighbour also uses f1",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.4,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Same carrier next door. What keeps it usable?",
+      "visual": "A phone between two towers, both marked with the same carrier f1. Solid link to Cell A, dashed link to Cell B.",
+      "animation": "Cell A sends down to the phone, then Cell B appears and its signal reaches the same phone. A question mark lands on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Codes tell cells apart",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "A: code 1",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "B: code 2",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "p"
+          },
+          {
+            "from": "b",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.7,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "Own cell: scrambling code 1",
+            "kind": "packet"
+          },
+          {
+            "t": 3.3,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Code 2 still interferes",
+            "kind": "reject"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.4,
+            "node": "p",
+            "kind": "bad"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "FDD: different codes, interference remains",
+      "visual": "The same two towers, now tagged with different scrambling codes. The neighbour stays on a dashed link.",
+      "animation": "The serving cell's signal travels down first. The neighbour's signal then arrives as interference and a bad mark appears on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 4.2,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "After despreading",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Signal",
+            "detail": "the wanted link"
+          },
+          {
+            "t": 1,
+            "label": "÷ Interference",
+            "detail": "includes other cells"
+          },
+          {
+            "t": 1.9,
+            "label": "× Processing gain",
+            "detail": "comes from despreading"
+          },
+          {
+            "t": 3,
+            "label": "= SIR",
+            "detail": "signal-to-interference ratio"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Processing gain lifts the ratio",
+      "visual": "The SIR model built as four stacked cards: signal, divided by interference, times processing gain, equals SIR.",
+      "animation": "Cards light one after another, with the processing gain card arriving as the narration names it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Uplink power control",
+        "actors": [
+          "Phone",
+          "Node B"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Uplink signal",
+            "sub": "arrives below SIR target"
+          },
+          {
+            "t": 2.1,
+            "from": 1,
+            "to": 0,
+            "label": "Power up",
+            "sub": "fast power command"
+          },
+          {
+            "t": 3.9,
+            "from": 0,
+            "to": 1,
+            "label": "Stronger signal",
+            "sub": "SIR back at target"
+          }
+        ],
+        "states": [
+          {
+            "t": 1.2,
+            "actor": 1,
+            "label": "Checks SIR"
+          },
+          {
+            "t": 3,
+            "actor": 0,
+            "label": "Adjusts power"
+          },
+          {
+            "t": 5,
+            "actor": 1,
+            "label": "On target"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "Each phone's power steered to a SIR target",
+      "visual": "Phone and Node B lifelines showing one correction loop, using an example where the ratio is too low.",
+      "animation": "Uplink goes phone to Node B, the Node B checks the ratio, a command comes down, and the stronger uplink follows.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Each new call costs",
+        "note": "Quality can be affected",
+        "labels": [
+          "Call A",
+          "Call B",
+          "New call"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2,
+                "color": "amber"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2,
+                "color": "amber"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1,
+                "color": "green"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Two calls under way"
+          },
+          {
+            "t": 1,
+            "text": "A new call joins"
+          },
+          {
+            "t": 2,
+            "text": "More interference on A and B"
+          },
+          {
+            "t": 3.5,
+            "text": "So control who gets in"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "More calls, more interference",
+      "visual": "Status lamps for two ongoing calls and one new call.",
+      "animation": "The new call lamp turns on, then the two existing calls turn amber, and the readout moves to admission control.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Who does what",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Cell A",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Cell B",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "phone",
+            "label": "New call",
+            "at": [
+              0,
+              3
+            ],
+            "t": 4
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "p"
+          },
+          {
+            "from": "b",
+            "to": "p",
+            "dashed": true
+          },
+          {
+            "from": "n",
+            "to": "a",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "Codes identify the cell",
+            "kind": "packet"
+          },
+          {
+            "t": 1.8,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "Despreading adds gain",
+            "kind": "ok"
+          },
+          {
+            "t": 3,
+            "route": [
+              "p",
+              "a"
+            ],
+            "text": "Power control holds SIR",
+            "kind": "packet"
+          },
+          {
+            "t": 4.3,
+            "route": [
+              "n",
+              "a"
+            ],
+            "text": "New calls: admission control",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Codes identify. Three tools manage interference.",
+      "visual": "The two-cell picture returns, with a new caller added at the end.",
+      "animation": "Downlink shows codes and despreading, uplink shows power control, then a new phone asks to get in.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04",
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

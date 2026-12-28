@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T065",
+  "inputs_hash": "sha256:7bc95d27f28ed6be233b84f4f075430abc13f89e98942c91da9f19b77496c335",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "One phone, two RNCs. In 3G, which one is in charge?",
+      "framework": "real question",
+      "payoff_beat": "The last beat answers it: the serving RNC, a role set per connection.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your 3G phone needs a cell its serving RNC doesn't control. What happens?",
+      "framework": "situation and consequence",
+      "payoff_beat": "A drift RNC supplies radio resources, and Iur carries the frames.",
+      "supporting_claim_ids": [
+        "c03",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Is a drift RNC a different kind of box?",
+      "framework": "misconception check",
+      "payoff_beat": "No. Serving or drift is a role set per connection.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Can one user's controlling RNC and serving RNC be different?",
+      "framework": "interview question",
+      "payoff_beat": "Yes, they can be separate, because one role concerns the Node B and the other the connection.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Why would one RNC need a link to another RNC?",
+      "framework": "why question",
+      "payoff_beat": "Iur carries a phone's dedicated channel frames by way of the drift RNC.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One phone reaching a cell under a second RNC gives each role a job in a single story. The hook asks who is in charge and the last beat answers it. Controlling comes after Iur so that it contrasts with the connection roles."
+}

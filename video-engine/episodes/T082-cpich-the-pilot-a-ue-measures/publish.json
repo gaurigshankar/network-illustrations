@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T082",
+  "inputs_hash": "sha256:4fa8a0ea681583c127a7168c757085cbb05803e7c7a98b400a70b6a09d62e2e0",
+  "titles": [
+    "CPICH Explained: The Pilot a 3G Phone Measures",
+    "CPICH RSCP and Ec/No in 3G WCDMA",
+    "How a 3G Phone Compares Cells Using CPICH"
+  ],
+  "descriptions": {
+    "youtube": "How does a UMTS FDD (3G WCDMA) phone compare one cell with another? It measures the Primary CPICH, the common pilot broadcast across each cell. This short follows that pilot from broadcast, to RSCP and Ec/No, to two separate uses: cell reselection and event 1A reporting.\n\nSimplified or left out: this covers UMTS FDD (WCDMA) as described in Release 99. UMTS TDD measures a different channel. RSCP is referenced to the UE antenna connector. In Release 99, Ec/No equals RSCP divided by UTRA carrier RSSI as linear quantities; in dB you subtract. Later releases qualify that ratio when the UE uses receiver diversity. We leave out the Secondary CPICH, the pilot's role as a phase reference, scrambling codes, events 1B and 1C, and the offsets, thresholds and timers used in reselection and reporting.\n\nSources:\n3GPP TS 25.211 (physical channels, FDD)\n3GPP TS 25.215 (physical layer measurements, FDD)\n3GPP TS 25.304 (idle mode and cell reselection procedures)\n3GPP TS 25.331 (RRC protocol)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "How does a UMTS FDD phone compare cells? It measures each cell's common pilot, the Primary CPICH. RSCP is the pilot's received code power. In Release 99, divide it by carrier RSSI and you get Ec/No. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#CPICH",
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#RSCP",
+    "#EcNo",
+    "#Telecom",
+    "#RFEngineering"
+  ],
+  "pinned_comment": "Quick recap for Release 99 UMTS FDD: RSCP is the received power on one code, measured on the Primary CPICH. Ec/No is RSCP divided by UTRA carrier RSSI. In dB, that division becomes a subtraction: Ec/No (dB) = RSCP (dBm) - RSSI (dBm).",
+  "engagement_question": "When you check a 3G cell, do you look at RSCP or Ec/No first, and why?",
+  "references": [
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), clause 5.3.3.1, PDF page 25: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+    "WCDMA and cdma2000: the radio interfaces for future mobile multimedia communications, PDF page 9: https://people.ece.ubc.ca/~emrey/academic_html/comp_wcdma_cdma2000_part2.pdf",
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), clause 5.3.3.1.1, PDF page 26: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+    "WCDMA and cdma2000: the radio interfaces for future mobile multimedia communications, PDF page 17: https://people.ece.ubc.ca/~emrey/academic_html/comp_wcdma_cdma2000_part2.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), CPICH Ec/No definition (clause 5.1), PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "Adelantado et al., WCDMA base station selection letter, PDF page 2: https://openaccess.uoc.edu/bitstream/10609/149724/3/Adelantado_IEEE_WCDMA.pdf",
+    "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode, cell reselection criteria (clause 5.2), PDF page 22: https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+    "WCDMA Physical Layer (Chapter 6), S-72.238 lecture, PDF page 33: http://www.comlab.hut.fi/opetus/238/lecture6_ch6.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, intra-frequency measurement reporting criteria, PDF page 519 (see also clause 14.1.2): https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "WCDMA Physical Layer (Chapter 6), S-72.238 lecture, PDF page 47: http://www.comlab.hut.fi/opetus/238/lecture6_ch6.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T082-cpich-the-pilot-a-ue-measures/20261227T130910Z-be7fbc/cover.png"
+}

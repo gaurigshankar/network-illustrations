@@ -19,7 +19,7 @@ export function mount(root, params) {
   const segs = pos.slice(1).map((p, i) => el('line', { x1: pos[i][0], y1: pos[i][1], x2: p[0], y2: p[1], stroke: '#334155', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg));
   const lit = pos.slice(1).map((p, i) => el('line', { x1: pos[i][0], y1: pos[i][1], x2: pos[i][0], y2: pos[i][1], stroke: '#38bdf8', 'stroke-width': 10, 'stroke-linecap': 'round' }, svg));
   const circles = nodes.map((n, i) => { const g = el('g', {}, svg); const c = el('circle', { cx: pos[i][0], cy: pos[i][1], r: 54, fill: '#1e293b', stroke: '#475569', 'stroke-width': 6 }, g);
-    el('text', { x: lx, y: pos[i][1] + 20, fill: '#f1f5f9', 'font-size': Math.min(60, room / (0.68 * Math.max(1, String(n.label).length))), 'font-weight': 700 }, g).textContent = n.label; return c; });
+    el('text', { x: lx, y: pos[i][1] + 20, fill: '#e2e8f0', 'font-size': Math.min(60, room / (0.68 * Math.max(1, String(n.label).length))), 'font-weight': 700 }, g).textContent = n.label; return c; });
   const pkt = el('circle', { r: 22, fill: '#fbbf24' }, svg);
   const hop = el('text', { x: W / 2, y: 1390, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 56, 'font-weight': 700 }, svg);
 
@@ -33,7 +33,7 @@ export function mount(root, params) {
     pkt.setAttribute('cx', started ? x : pos[0][0]); pkt.setAttribute('cy', started ? y : pos[0][1]);
     pkt.setAttribute('r', 22 + 4 * Math.sin(t * 6));
     lit.forEach((l, i) => { const g = i < seg ? 1 : i === seg ? (started ? f : 0) : 0; l.setAttribute('x2', pos[i][0] + (pos[i + 1][0] - pos[i][0]) * g); l.setAttribute('y2', pos[i][1] + (pos[i + 1][1] - pos[i][1]) * g); });
-    circles.forEach((c, i) => { const on = t >= hopTimes[i]; c.setAttribute('fill', on ? '#0369a1' : '#1e293b'); c.setAttribute('stroke', on ? '#38bdf8' : '#475569'); });
+    circles.forEach((c, i) => { const on = t >= hopTimes[i]; c.setAttribute('fill', on ? '#334155' : '#1e293b'); c.setAttribute('stroke', on ? '#38bdf8' : '#475569'); });
     const reached = hopTimes.filter((h) => t >= h).length;
     hop.textContent = reached && params.showHop !== false ? `Hop ${Math.max(0, reached - 1)} of ${nodes.length - 1}` : '';
   }

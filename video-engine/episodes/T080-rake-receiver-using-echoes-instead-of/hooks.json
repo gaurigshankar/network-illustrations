@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T080",
+  "inputs_hash": "sha256:94fcf3ec8c79f2ea0e730bb294252862139b931cbcdb1489985740255989aad4",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "One signal can reach a phone as several delayed echoes. Can the receiver use them?",
+      "framework": "real question",
+      "payoff_beat": "Yes: a RAKE sets fingers to strong paths and combines them.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In one 3GPP test, the same signal arrives four times. What should the phone do with the copies?",
+      "framework": "concrete situation",
+      "payoff_beat": "A RAKE can combine paths instead of treating them as a problem.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Why would a 3G receiver have fingers?",
+      "framework": "odd term question",
+      "payoff_beat": "Fingers are set to the strongest path timings.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Eight candidate path timings, four fingers. Which paths does the receiver pick?",
+      "framework": "choice puzzle",
+      "payoff_beat": "In the reported evaluation, the four strongest.",
+      "supporting_claim_ids": [
+        "c03",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "How can multipath count as diversity in a 3G receiver?",
+      "framework": "interview question",
+      "payoff_beat": "A RAKE with maximum ratio combining brings the paths together.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook asks a plain question that the last beat answers. The story follows one signal: delayed paths, finger assignment, combining, result. Chip rate, pilot-based estimation and the four-of-eight finger count are left out of the narration to keep one idea; the count is given in the description. The equaliser line, limited to HSDPA performance requirements as the sources support, stops viewers from assuming that RAKE is the only UMTS receiver."
+}

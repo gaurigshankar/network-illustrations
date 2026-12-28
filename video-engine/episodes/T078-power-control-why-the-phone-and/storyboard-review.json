@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "topic_id": "T078",
+  "inputs_hash": "sha256:77b71f5e7b0553d14a415b866f9ca67b78d085ebf1fafef2dcc001181f60e727",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The video itself does not establish the UMTS FDD scope. Release 99 UMTS TDD uses a different uplink power-control mechanism. The published description specifies FDD, but viewers watching the video alone could generalise the procedure incorrectly.",
+          "fix": "Establish UMTS FDD in b01. Here, say: “Each 10 ms dedicated-channel frame has 15 power-control periods.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The specified span runs from Node B towards the RNC. Any directional rendering would reverse the actual SIR target transfer. The accompanying explanatory text correctly identifies the serving RNC as the source.",
+          "fix": "Show the SIR target flowing from the serving RNC to Node B. Reverse the span endpoints.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The power-control procedure limits interference caused by radio transmissions. Describing its purpose as limiting noise obscures the distinction between interference and receiver noise.",
+          "fix": "Limit interference, keep quality",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The TPC command has a binary value, but the downlink physical TPC field carries multiple bits. Table 11 specifies 2, 4 or 8 TPC bits per slot in normal mode.",
+          "fix": "Binary TPC commands",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The scope omits the ordinary power-control assumption. Compressed mode introduces transmission gaps and adjustments to the SIR target. The nominal rate of 1500 power-control periods per second remains correct.",
+          "fix": "Scope note: this is ordinary uplink inner-loop power control in Release 99 UMTS FDD, using algorithm 1 outside soft handover and without compressed mode.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "In the first tile most of the network diagram is so faint it is barely visible. The picture reads as three small phones above a large empty box.",
+          "fix": "Show the phones, Node B towers and links at readable brightness from the first frame, and drop or further simplify the dimmed core-network parts.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The pill with two dots, joined to the phone and Node B by dotted lines, does not clearly show a control loop or 1500 repeated commands. The picture also looks the same in both sampled tiles.",
+          "fix": "Replace the pill with a visible loop: command arrows cycling from Node B to phone, or 15 slot ticks filling repeatedly, with a counter reaching 1500 per second.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "While the voice says the network wants minimum interference, the panel lights 'Strong' with 'Extra interference', which is the opposite of the words being spoken.",
+          "fix": "Time the 'Strong' state as an explicit rejected case (for example, add a cross mark and 'Too strong'), or start on 'Right' with 'Low interference'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T073",
+  "slug": "chip-rate-3-84-mcps-what",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:9298098438730afa75bcb9770bf9577de8ec893b873828e9047cc74a06d1632b",
+      "approved_at": "2026-12-27T07:12:19Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:cfdd3df3cf50d1d84667d354f250db29154ae0884528de5b271364564b4fac20",
+      "approved_at": "2026-12-27T07:12:22Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:cfdd3df3cf50d1d84667d354f250db29154ae0884528de5b271364564b4fac20",
+      "approved_at": "2026-12-27T07:12:25Z",
+      "by": "author",
+      "approved_run": "20261227T041600Z-b8b564",
+      "approved_video_sha256": "sha256:5f96d47b15cfce67d8661d968911c48552110c64da64832fa3ad8e20c38c292d"
+    }
+  }
+}

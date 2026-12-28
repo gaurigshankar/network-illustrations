@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "T086",
+  "inputs_hash": "sha256:d47ee2e038885127f11a071abe37d51e043663b826a53dc82c3f7c3f68293ffc",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "4/4"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: b02: keep the vertical Node B to Phone downlink used in b01 (core-map, tower above phone, one route from tower to phone) and give 2110-2170 MHz in the step text. No path-spans in b02 and no line from a device to the end of a frequency bar. Keep every other beat and the narration as they are.",
+          "fix": "Picture-only change for the storyboard step. The note says it was written by the assistant rather than the channel owner, so it was judged on its merits: b02 should keep the vertical Node B to phone downlink from b01 (core-map, tower above phone, one route from tower to phone) and give 2110-2170 MHz in the step text, which c01 supports. No path-spans, and no line from a device to the end of a frequency bar. Other beats and all narration stay as they are.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The operating band identifies a frequency range. The actual carrier frequency depends on the assigned radio channel.",
+          "fix": "Then check the frequency range",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The subtitle on the highlighted card, 'Band II · Region 2, below 2100', is much smaller than the 'Band I · above 2100' line above it and is hard to read on a phone. The 'Band VIII · far below 2100' line in b04 shrinks in the same way.",
+          "fix": "Keep all card subtitles at the Band I size. Shorten the text or wrap it to two lines, for example 'Band II · Region 2' with 'below 2100' on the second line.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The 'Base station' label is very small, noticeably smaller than '3G phone'. This also shows in the diagrams in b02 and b05.",
+          "fix": "Set the 'Base station' label to the same size as the '3G phone' label.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The title 'Highest frequency on top' describes how the chart is laid out, not what is being said, which is that the same release listed a second downlink for Region 2.",
+          "fix": "Use a title that matches the narration, such as 'Release 99: two downlinks'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

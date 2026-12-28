@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "topic_id": "T095",
+  "content_hash": "sha256:0efd527c59b267f50efb72e5f6917cbaf8ce51a98429d51d5db94998099005a4",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [
+    {
+      "where": "b04",
+      "severity": "minor",
+      "quote": "Detected set: same frequency, CELL_DCH.",
+      "problem": "The label can imply that membership in the detected set is restricted to same-frequency cells and CELL_DCH. Those restrictions apply to reporting detected-set measurements; the specification defines the set separately.",
+      "correction": "Detected-set reporting: same frequency, CELL_DCH.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+      "locator": "3GPP TS 25.331 Release 1999, clause 8.4.0, printed page 193",
+      "source_quote": "Reporting of measurements of the detected set is only applicable to intra-frequency measurements made by UEs in CELL_DCH state.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Accept the point. Remove reportStrongestCellsForSON, and any statement that it is an exception to the LTE neighbour blacklist, from the description, captions and pinned comment. Keep the published text to 3G and to the claims used in the narration.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note says it was written by the assistant, not the channel owner, so it was also judged on merit. The SON reporting rule (c11) is never narrated and is a side detail, so removing it loses nothing the story needs. The SON sentence and its clause 5.5.4.1 source are gone from the description; the Instagram caption and pinned comment never mentioned SON. To keep published text to the narrated claims, the statements about blacklisted cells (c08) and blind handover (c06, clause 10.2.3) were also removed; the description now names both only as topics not covered. 'Keep to 3G and to the claims used in the narration' was read as keeping the 3G scope text plus the narrated LTE claims, because the narration itself covers LTE. Narration, hooks and titles are unchanged. For the storyboard step: the beat 2 on-screen line 'Normal mobility reporting: blacklist applies' is supported by c08 and does not claim a SON exception, but it now shows a point that neither the narration nor the published text covers, so consider replacing it with a line on the configured frequencies."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Classic 3G limits this to same-frequency measurements, in a state called CELL_DCH. / Same frequency: yes. Other frequency: no.",
+          "problem": "The narration and graphic present the Release 99 restriction as a general 3G rule. Later UMTS releases support inter-frequency detected-set measurement and reporting for capable phones under applicable configuration. The graphic's unqualified “yes” also suggests same-frequency reporting is automatic.",
+          "correction": "Narration: “In UMTS Release 99, detected-set reports are limited to same-frequency measurements in CELL_DCH.” Graphic: “Release 99: same frequency may be reported; other frequency is not reported as a detected-set cell.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/10.10.00_60/ts_125133v101000p.pdf#page=64",
+          "locator": "3GPP TS 25.133 Release 10, inter-frequency measurement reporting delay",
+          "source_quote": "a cell belonging to a detected set has been detectable",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Claim c02 is a Release 99 rule, and 'Classic 3G' reads wider than that, so beat 4 now names UMTS Release 99. Its wording is kept short and plain to stay within the word limit. For the storyboard: label the picture as Release 99 and change the bare 'yes' to 'may be reported', because c10 shows that same-frequency reporting depends on configuration. The behaviour of later releases is not added, because the quoted TS 25.133 fragment does not itself state inter-frequency support."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Classic 3G is narrower: detected-set reporting applies to same-frequency measurements by phones in CELL_DCH. / Classic 3G is narrower: same-frequency measurements, in CELL_DCH.",
+          "problem": "Both descriptions state the restriction as a general 3G fact. The later mention of Release 99 does not make clear that later UMTS releases can support inter-frequency detected-set reporting.",
+          "correction": "Replace both passages with: “In UMTS Release 99, detected-set reporting applies only to same-frequency measurements in CELL_DCH.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf#page=194",
+          "locator": "3GPP TS 25.331 Release 99, clause 8.4.0",
+          "source_quote": "Reporting of measurements of the detected set is only applicable to intra-frequency measurements made by UEs in CELL_DCH state.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.331 Release 99 quote supports the restriction for that release. The YouTube description and Instagram caption now both say 'In UMTS Release 99' in the sentence that states the limit, in place of 'Classic 3G is narrower'."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "In UMTS Release 99, unlisted-cell reports cover only same-frequency measurements, in the CELL_DCH state. / Release 99: same frequency may be reported, other not",
+          "problem": "The cited restriction applies specifically to reporting measurements of detected-set cells. It does not establish a general rule for every cell absent from a particular measurement selection. In Release 99, detected-set membership is defined by absence from both CELL_INFO_LIST and the active set; the separately configured Cells for measurement can select a subset of monitored-set cells.",
+          "correction": "Narration: “In UMTS Release 99, detected-set measurement reporting applies only to same-frequency measurements in CELL_DCH.” On-screen: “Detected set: same frequency, CELL_DCH.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+          "locator": "Clause 8.4.0, printed page 193, detected-set definition and following paragraph",
+          "source_quote": "Reporting of measurements of the detected set is only applicable to intra-frequency measurements made by UEs in CELL_DCH state.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified clause 8.4.0 quote and c02 limit reporting of the detected set, not of every unlisted cell. Beat 4 now names detected-set reporting. The payoff of hook 5, the rationale and the related expert question are narrowed the same way. The description and caption already used the correct term. The on-screen text for b04 should be changed at the storyboard step, for example to 'Detected set: same frequency, CELL_DCH'."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c06",
+    "c11",
+    "c07",
+    "c08",
+    "c10"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'the phone's measurement list' a clear short name for the cells listed in the LTE measurement object and the UMTS CELL_INFO_LIST?",
+    "Is beat 2 fair when the description says only 'subject to the reporting configuration' and names blacklists as not covered?",
+    "Is 'detected-set reporting' clear enough when spoken in beat 4, given that the term is defined only in the description and that reporting must also be configured?",
+    "From which UMTS release, and under what phone capability and configuration, can detected-set cells be reported on other frequencies? The story leaves this out.",
+    "Does the ANR beat make clear that the base station's follow-up is a possible sequence, not a guaranteed one?",
+    "Should a sourced claim be added on how a missing neighbour affects measurement-based handover? The supplied claims do not state it directly, so the narration leaves it out."
+  ]
+}

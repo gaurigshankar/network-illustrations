@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "topic_id": "T087",
+  "inputs_hash": "sha256:44285b61fb83097b3754c6299388a51b4cbfe05891b425947b044259adc8f276",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "UTRA (the UMTS radio access) has two modes: FDD for paired spectrum bands and TDD for unpaired bands.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2, PDF page 9",
+        "excerpt": "utra has two modes, fdd (frequency division duplex) & tdd (time division duplex), for operating with paired and unpaired bands respectively.",
+        "version": "V3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "fdd: separate uplink/downlink frequency bands with constant frequency offset between them – tdd: uplink/downlink in same band but time-shares transmissions in each direction",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In FDD, uplink and downlink use two separate radio frequencies. In TDD, both use the same radio frequency and take turns in synchronised time intervals.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2, PDF page 9 (TDD definition; the FDD definition directly precedes it)",
+        "excerpt": "tdd: a duplex method whereby uplink and downlink transmissions are carried over same radio frequency by using synchronised time intervals.",
+        "version": "V3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "TD WCDMA: 3G UMTS TDD",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/td-cdma-umts-tdd.php",
+          "locator": "web page, duplex schemes section",
+          "excerpt": "one known as fdd or frequency division duplex uses two channels, one for transmit and the other for receiver. another scheme known as tdd, time division duplex uses one frequency, but allocates different time slots for transmission and reception.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In UTRA TDD, each of the 15 time slots in a 10 ms frame is allocated to either uplink or downlink, with at least one slot for each direction. So the split can be uneven.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.221: Physical channels and mapping of transport channels onto physical channels (TDD)",
+        "publication": "ETSI TS 125 221",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125221/03.11.00_60/ts_125221v031100p.pdf",
+        "locator": "clause 5 (Physical channels), PDF page 10",
+        "excerpt": "each 10 ms frame consists of 15 time slots, each allocated to either the uplink or the downlink (figure 2). with such a flexibility, the tdd mode can be adapted to different environments and deployment scenarios.",
+        "version": "V3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7685d25bb478284fd3754be9fe4ef70f584e8e072d6d401bd06494d8f848d5e6"
+      },
+      "cross_checks": [
+        {
+          "title": "TD WCDMA: 3G UMTS TDD",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/td-cdma-umts-tdd.php",
+          "locator": "web page, utilisation of unpaired bands",
+          "excerpt": "accordingly the operator is able to allocate more time to the downlink transmission than the uplink. this is not possible with the paired spectrum required for fdd systems",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "FDD and TDD (3.84 Mcps) share the same basic timing: a 10 ms radio frame of 15 slots, with 2560 chips per slot.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2, PDF page 9",
+        "excerpt": "a 10 ms radio frame is divided into 15 slots (2560 chip/slot at the chip rate 3.84 mcps). a physical channel is therefore defined as a code (or number of codes) and additionally in tdd mode the sequence of time slots",
+        "version": "V3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "TD WCDMA: 3G UMTS TDD",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/td-cdma-umts-tdd.php",
+          "locator": "web page, UMTS TDD / FDD comparison table",
+          "excerpt": "carrier chip rate 3.84 mcps 3.84 mcps time slot structure 15 / 14 slots / frame 15 slots / frame frame length (ms) 10 10",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In the main FDD band (1920-1980 MHz uplink, 2110-2170 MHz downlink) the transmit-receive spacing is 190 MHz. The Rel-99 Region 2 band (1850-1910 / 1930-1990 MHz) uses 80 MHz.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+        "locator": "clause 5.3 table 5.0, PDF page 13 (band ranges (a) and (b) are in clause 5.2 on the same page)",
+        "excerpt": "for operation in frequency band as defined in subclause 5.2 (a) for operation in frequency band as defined in subclause 5.2 (b) tx-rx frequency separation 190 mhz 80 mhz.",
+        "version": "V3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:96a9a512d64b8cebd6ec7280c13b2bdfc08c08732afc87fc1b0ac5a63951a9a9"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 25.101: UE radio transmission and reception (FDD), band list (same document, not independent)",
+          "publication": "ETSI TS 125 101",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+          "locator": "clause 5.2, PDF page 13",
+          "excerpt": "(a) 1920 - 1980 mhz: 2110 - 2170 mhz: up-link (ue transmit, node b receive) down-link (node b transmit, ue receive)",
+          "version": "V3.19.0",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "What is 3G UMTS: WCDMA Tutorial",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://electronics-notes.com/articles/connectivity/3g-umts/what-is-umts-wcdma-tutorial.php",
+          "locator": "web page",
+          "excerpt": "the first modes to be employed are fdd modes where the uplink and downlink are on different frequencies. the spacing between them is 190 mhz for band 1 networks",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Rel-99 UTRA TDD bands include 1900-1920 MHz and 2010-2025 MHz, each carrying both uplink and downlink.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.102: UE radio transmission and reception (TDD)",
+        "publication": "ETSI TS 125 102",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125102/03.13.00_60/ts_125102v031300p.pdf",
+        "locator": "clause 5.2, PDF page 10",
+        "excerpt": "a) 1900 – 1920 mhz: uplink and downlink transmission 2010 – 2025 mhz uplink and downlink transmission",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:fe8dc355ddfbdf2a87e3cfddcdd174f59765b69621056406dbe61fd9d523765a"
+      },
+      "cross_checks": [
+        {
+          "title": "TD WCDMA: 3G UMTS TDD",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/td-cdma-umts-tdd.php",
+          "locator": "web page, spectrum allocations",
+          "excerpt": "for umts tdd spectrum is primarily located between 1900mhz and 1920mhz and between 2010mhz and 2025mhz.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "UTRA FDD can support both fixed and variable transmit-to-receive frequency separation, so the table values are not the sole possible spacing.",
+      "kind": "fact",
+      "source": {
+        "title": "TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+        "locator": "Clause 5.3 paragraph (b), PDF page 13",
+        "excerpt": "UTRA/FDD can support both fixed and variable transmit to receive frequency separation.",
+        "version": "3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:96a9a512d64b8cebd6ec7280c13b2bdfc08c08732afc87fc1b0ac5a63951a9a9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'WCDMA' and 'UMTS' are not the same as 'FDD only': UTRA also has a TDD mode, which likewise uses CDMA (TS 25.201 calls it TDMA/CDMA) with a time-slot component.",
+    "TDD is not just 'FDD on one frequency'. In TDD a physical channel is also defined by its time slots, and every slot is assigned to a direction.",
+    "'190 MHz duplex spacing' is not universal for UMTS. It applies to the 2100 MHz band; the Rel-99 1900 MHz Region 2 band uses 80 MHz.",
+    "'TDD never got used anywhere' is too strong. CEPT says the market materialised in a few countries, and China's TD-SCDMA is a UTRA TDD variant (1.28 Mcps). The China point was not proven with a Tier 1 quote here, so do not state it on screen without a source."
+  ],
+  "surprising_facts": [
+    "Many European operators' countries licensed the 1900-1920 MHz TDD band, yet it remained largely unused (CEPT Report 52).",
+    "In November 2012 CEPT withdrew the harmonisation of the 1900-1920 MHz unpaired band from its UMTS decision (ECC Report 314).",
+    "FDD and TDD (3.84 Mcps) use the same 10 ms frame, 15 slots and chip rate. In the frame structure, the big difference is what a slot is used for."
+  ],
+  "visual_opportunities": [
+    "Split screen: FDD shows two lanes (1920-1980 MHz up, 2110-2170 MHz down) flowing at once with a 190 MHz bracket; TDD shows one lane where direction flips slot by slot.",
+    "A 10 ms bar of 15 slots. In TDD, colour slots up or down and slide the boundary to give downlink more, keeping at least one slot each way. The bar is illustrative and not a specific spec configuration.",
+    "Spectrum strip: the 1900-1920 MHz TDD block greyed out as 'licensed, largely unused (Europe)' next to the busy FDD pair."
+  ]
+}

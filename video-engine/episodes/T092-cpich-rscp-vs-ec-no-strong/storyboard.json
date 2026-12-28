@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "topic_id": "T092",
+  "inputs_hash": "sha256:7321a3d8933a5729c4868011d2c7e2422b5b3db6e58f963f56409ac4f3c4949c",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Strong 3G pilot, yet the test fails?",
+    "scene_module": "led-panel",
+    "params": {
+      "title": "Strong pilot, still fails",
+      "note": "Example case",
+      "labels": [
+        "Level ✓",
+        "Quality✗",
+        "Select ✗"
+      ],
+      "leds": [
+        {
+          "steps": [
+            {
+              "t": 0,
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "steps": [
+            {
+              "t": 0,
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "steps": [
+            {
+              "t": 0,
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "readout": [
+        {
+          "t": 0,
+          "text": "Why?"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Strong pilot, yet...",
+        "note": "Example case",
+        "labels": [
+          "Level ✓",
+          "Quality?",
+          "Select ✗"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.4,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 2,
+                "color": "amber",
+                "blink": true
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 3,
+                "color": "red"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.4,
+            "text": "3G pilot level: PASS ✓"
+          },
+          {
+            "t": 3,
+            "text": "Selection test: FAIL ✗"
+          },
+          {
+            "t": 4.4,
+            "text": "Why?"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Strong pilot, failed cell. Why?",
+      "visual": "Three lamps labelled with symbols as well as colour: Level with a tick lights green, Quality with a question mark blinks amber, Select with a cross turns red. The readout says PASS and FAIL in words. Marked as an example case.",
+      "animation": "Level on at 0.4 s with PASS in the readout, Quality starts blinking at 2 s, Select goes red with FAIL at 3 s, readout asks why at 4.4 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Primary pilot, whole cell",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "P-CPICH",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Phone 1",
+            "at": [
+              0,
+              2
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Phone 2",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "a"
+          },
+          {
+            "from": "c",
+            "to": "b"
+          }
+        ],
+        "zone": {
+          "label": "One cell",
+          "ids": [
+            "c",
+            "a",
+            "b"
+          ]
+        },
+        "marks": [
+          {
+            "t": 1.4,
+            "node": "a",
+            "kind": "ok"
+          },
+          {
+            "t": 1.4,
+            "node": "b",
+            "kind": "ok"
+          }
+        ],
+        "steps": [
+          {
+            "t": 3.7,
+            "route": [
+              "c",
+              "a"
+            ],
+            "text": "RSCP: power on pilot's code",
+            "kind": "packet"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "One primary pilot. RSCP: its power at a phone.",
+      "visual": "One cell holds a single primary CPICH (P-CPICH) source and two phones, both receiving the broadcast. When RSCP is spoken, the downlink path to Phone 1 lights up and the step text names what is received there.",
+      "animation": "Both phones and their links appear together at 0.4 s and are ticked at the same instant at 1.4 s. At 3.7 s the pilot travels down to Phone 1 with 'RSCP: power on pilot's code', while the rest dims.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 4.4,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "RSSI: all that arrives",
+        "parts": [
+          "Pilot",
+          "Other",
+          "Noise"
+        ],
+        "total": "RSSI",
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.3,
+                0.1,
+                0.1
+              ]
+            ],
+            "text": "Total power on the carrier"
+          },
+          {
+            "t": 2.4,
+            "values": [
+              [
+                0.3,
+                0.1,
+                0.1
+              ]
+            ],
+            "text": "Noise is counted too"
+          }
+        ],
+        "duration": 4.4
+      },
+      "on_screen_text": "RSSI = everything received, noise included",
+      "visual": "One stack of received carrier power: Pilot, other signals and noise piled up, with a bracket marking the whole filled stack as RSSI. Empty headroom above is not coloured. Sizes are illustrative.",
+      "animation": "The stack and its RSSI bracket appear at 0.3 s; the text turns to noise at 2.4 s while the values hold.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.9,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "Without RX diversity",
+        "parts": [
+          "Pilot",
+          "Other",
+          "Noise"
+        ],
+        "total": "RSSI",
+        "bars": [
+          {
+            "label": "A"
+          },
+          {
+            "label": "B"
+          }
+        ],
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.3,
+                0.1,
+                0.1
+              ],
+              [
+                0.3,
+                0.1,
+                0.1
+              ]
+            ],
+            "text": "Ec/No = RSCP ÷ RSSI"
+          },
+          {
+            "t": 3.8,
+            "values": [
+              [
+                0.3,
+                0.1,
+                0.1
+              ],
+              [
+                0.3,
+                0.4,
+                0.1
+              ]
+            ],
+            "text": "B: 3÷8, below A: 3÷5"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "Same pilot, larger RSSI, lower Ec/No",
+      "visual": "Two stacks, A and B, with the same parts and colours as the previous beat. Pilot (RSCP) and Noise are identical in both. Only Other grows in B, so B's RSSI total is taller and the ratio drops from 3 ÷ 5 to 3 ÷ 8. Empty headroom is not coloured. Units are illustrative.",
+      "animation": "A and B appear identical at 0.3 s with 'Ec/No = RSCP ÷ RSSI'. At 3.8 s only Other in B grows, raising B's total, and the text changes to 'B: 3÷8, below A: 3÷5'. It holds to the end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8.5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "UMTS FDD: both must pass",
+        "note": "Example: strong level, poor quality",
+        "labels": [
+          "Level ✓",
+          "Quality✗",
+          "Select ✗"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1.6,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 3.4,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 5.4,
+                "color": "red"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "UMTS FDD cell selection"
+          },
+          {
+            "t": 1.6,
+            "text": "Level (RSCP): PASS ✓"
+          },
+          {
+            "t": 3.4,
+            "text": "Quality (Ec/No): FAIL ✗"
+          },
+          {
+            "t": 5.4,
+            "text": "Both must pass: FAIL ✗"
+          },
+          {
+            "t": 7,
+            "text": "Strong pilot isn't enough"
+          }
+        ],
+        "duration": 8.5
+      },
+      "on_screen_text": "UMTS FDD: level and quality must both pass",
+      "visual": "The opening lamps resolved for UMTS FDD, each with a tick or cross in its label: Level (RSCP) passes, Quality (Ec/No) fails, so Select fails. The readout spells out PASS and FAIL.",
+      "animation": "Level turns green at 1.6 s, Quality red at 3.4 s, Select red at 5.4 s, each with PASS or FAIL in the readout; closing line at 7 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

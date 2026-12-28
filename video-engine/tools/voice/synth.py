@@ -63,11 +63,18 @@ af = f"loudnorm=I={I}:TP={TP}:LRA=11:measured_I={m['input_i']}:measured_TP={m['i
 subprocess.run([FF,'-v','error','-y','-i',f'{out}/voice-raw.wav','-af',af,'-ar','48000',f'{out}/voice.wav'], check=True)
 c = lj(subprocess.run([FF,'-hide_banner','-i',f'{out}/voice.wav','-af',f'loudnorm=I={I}:TP={TP}:print_format=json','-f','null','-'],capture_output=True,text=True).stderr)
 
-# captions: <=5 words, break at beat edges and after punctuation
+# captions: <=5 words and at most two lines on screen (a third line covers the scene's banner), break at beat edges and after punctuation
+LINE = 26   # characters that surely fit on one caption line
+def lines(ws):
+    n, width = 1, 0
+    for w in ws:
+        if width and width + 1 + len(w['w']) > LINE: n, width = n + 1, len(w['w'])
+        else: width += len(w['w']) + (1 if width else 0)
+    return n
 words_flat = [dict(w, beat=b['beat_id']) for b in beats_out for w in b['words']]
 cues, cur = [], []
 for w in words_flat:
-    if cur and (len(cur) >= 5 or w['beat'] != cur[0]['beat'] or cur[-1]['w'][-1] in '.,:;?!'): cues.append(cur); cur = []
+    if cur and (len(cur) >= 5 or lines(cur + [w]) > 2 or w['beat'] != cur[0]['beat'] or cur[-1]['w'][-1] in '.,:;?!'): cues.append(cur); cur = []
     cur.append(w)
 if cur: cues.append(cur)
 def ass_t(t): h=int(t//3600); mi=int(t%3600//60); s=t%60; return f'{h}:{mi:02}:{s:05.2f}'

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T069",
+  "inputs_hash": "sha256:c2c2ec45a95c2f732ff66887fde0b9b032c6e04bb583649f5cb7edcd74fc8e23",
+  "titles": [
+    "Early 3G UTRAN Transport: ATM, Then an IP Option",
+    "UTRAN Transport: From ATM to the IP Option",
+    "ATM vs IP Transport in 3G UTRAN Explained"
+  ],
+  "descriptions": {
+    "youtube": "Release 99 UTRAN specified ATM transport. Release 5 introduced IP transport as an option. This short follows that change and the reasons given in the 3GPP study.\n\nWhat is simplified or left out:\n- IP itself was not new in Release 5. Release 99 already specified IP carried over ATM on Iu-PS (UDP over IP over AAL5 over ATM). The change described here is IP transport as an alternative to ATM.\n- The base station to RNC example covers dedicated-channel (DCH) data on Iub. The same specification covers Iur, between RNCs. In Release 5 it defines UDP over IP for this data. Common channels are not covered.\n- The Iu interface to the core network also used ATM in Release 99, but its details are not narrated.\n- AAL2's efficiency is described as a property of AAL2. The sources used here do not state it as the reason 3GPP chose ATM.\n- The mix of ATM, IP and both is what the study expected, not a record of deployments. No migration dates are given.\n- Full protocol stacks, signalling transport, quality of service and synchronization are left out.\n\nSources:\n- 3GPP TS 25.414 (Release 99), clauses 4.1 and 6.1.1\n- 3GPP TS 25.426 (Release 99), clause 5.2\n- 3GPP TS 25.426 (Release 5), clause 5.3\n- ITU-T Recommendation I.363.2, summary\n- 3GPP TR 25.933 (Release 5), clauses 1, 4.2 and 5.5\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Early 3G radio specs called for ATM transport. How did IP become an alternative?\n\nIn Release 99, dedicated-channel data between base station and RNC used ATM with AAL2. IP was already there on Iu-PS, but carried over ATM. Release 5 then introduced IP transport as an option. The 3GPP study expected some operators to use ATM, some IP, and some both.\n\nThat mix was an expectation, not a deployment record. Sources: 3GPP TS 25.414, TS 25.426, TR 25.933 and ITU-T I.363.2.\n\nNarration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#telecom",
+    "#3G",
+    "#UMTS",
+    "#UTRAN",
+    "#ATM",
+    "#IPtransport",
+    "#3GPP",
+    "#networkengineering"
+  ],
+  "pinned_comment": "Scope note: the base station to RNC example is dedicated-channel data on Iub in Release 99. IP was already specified over ATM on Iu-PS in Release 99; what Release 5 added is IP transport as an alternative to ATM. The ATM, IP or both mix comes from 3GPP TR 25.933 and is what the study expected, not a record of what operators deployed. Corrections with a source are welcome.",
+  "engagement_question": "If you worked on 3G transport, did your Iub links use ATM, IP, or both?",
+  "references": [
+    "3GPP TS 25.414: UTRAN Iu interface data transport and transport signalling, clause 4.1, PDF page 7: https://www.etsi.org/deliver/etsi_ts/125400_125499/125414/03.13.00_60/ts_125414v031300p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards (protocol stack diagram showing ATM under UTRAN), figure 2, PDF page 8: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 25.426: UTRAN Iur and Iub interface data transport and transport signalling for DCH data streams, clause 5.2, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125400_125499/125426/03.09.00_60/ts_125426v030900p.pdf",
+    "Performance evaluation of AAL2 over IP in the UMTS access network Iub interface (B. R. Chabalala, MSc dissertation), abstract, PDF page 5: https://open.uct.ac.za/bitstreams/b229615d-7090-45ac-b816-34f2b707a660/download",
+    "ITU-T Recommendation I.363.2: B-ISDN ATM Adaptation Layer specification: Type 2 AAL (summary), Summary (web page): https://itu.int/dms_pubrec/itu-t/rec/i/T-REC-I.363.2-200011-I!!SUM-HTM-E.htm",
+    "RFC 3336: PPP Over Asynchronous Transfer Mode Adaptation Layer 2 (AAL2), section 5.1, PDF page 4: https://www.rfc-editor.org/rfc/rfc3336.txt",
+    "3GPP TR 25.933: IP transport in UTRAN, clause 1 Scope, PDF page 12: https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf",
+    "3GPP TR 25.933: IP transport in UTRAN, clause 4.2 Rationale for IP transport, PDF page 16: https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf",
+    "3GPP TR 25.933: IP transport in UTRAN, clause 4.2, PDF page 17: https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf",
+    "3GPP TR 25.933: IP transport in UTRAN, clause 5.5 Coexistence of the two transport options, PDF page 18: https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T069-early-utran-commonly-used-atm-and/20261227T001652Z-bda2bf/cover.png"
+}

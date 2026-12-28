@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "topic_id": "T085",
+  "inputs_hash": "sha256:c94283d81f6077ef56d0a626ffb42722895a1e1c91ad1227a926b89334f57eee",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Why can a busy 3G cell shrink?",
+    "scene_module": "path-spans",
+    "params": {
+      "title": "Busy cell, less reach",
+      "nodes": [
+        {
+          "id": "c",
+          "kind": "tower",
+          "label": "Cell"
+        },
+        {
+          "id": "n",
+          "kind": "phone",
+          "label": "Near"
+        },
+        {
+          "id": "f",
+          "kind": "phone",
+          "label": "Far"
+        }
+      ],
+      "links": false,
+      "spans": [
+        {
+          "t": 0,
+          "from": "c",
+          "to": "f",
+          "label": "Light load"
+        },
+        {
+          "t": 0,
+          "from": "c",
+          "to": "n",
+          "label": "Heavy load"
+        }
+      ],
+      "traffic": false,
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Same antenna, less reach?",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "3G cell",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "f",
+            "kind": "phone",
+            "label": "Far phone",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Caller",
+            "at": [
+              1,
+              0
+            ],
+            "t": 1.6
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Caller",
+            "at": [
+              2,
+              1
+            ],
+            "t": 2.4
+          }
+        ],
+        "links": [
+          {
+            "from": "f",
+            "to": "c",
+            "dashed": true
+          },
+          {
+            "from": "a",
+            "to": "c"
+          },
+          {
+            "from": "b",
+            "to": "c"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "f",
+              "c"
+            ],
+            "text": "Antenna unchanged",
+            "kind": "packet"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "a",
+              "c"
+            ],
+            "text": "The cell gets busy",
+            "kind": "packet"
+          },
+          {
+            "t": 3.8,
+            "route": [
+              "b",
+              "c"
+            ],
+            "text": "The cell gets busy",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.6,
+            "node": "f",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Antenna untouched. Why less ground?",
+      "visual": "A cell tower with a distant phone; more callers appear, then a question mark lands on the far phone.",
+      "animation": "Far phone sends uplink to the tower; two callers pop in and send; question mark on the far phone at 4.6 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "A new call joins",
+        "parts": [
+          "Own signal",
+          "Others"
+        ],
+        "total": "Received",
+        "bars": [
+          {
+            "label": "Call A"
+          },
+          {
+            "label": "Call B"
+          }
+        ],
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.25,
+                0.2
+              ],
+              [
+                0.25,
+                0.2
+              ]
+            ],
+            "text": "Calls A and B are ongoing"
+          },
+          {
+            "t": 1.8,
+            "values": [
+              [
+                0.25,
+                0.45
+              ],
+              [
+                0.25,
+                0.45
+              ]
+            ],
+            "text": "New call: more interference"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "A new call adds interference for A and B",
+      "visual": "Two stacks, one for Call A and one for Call B, both fully lit. Each has its own signal with interference from others on top; when the new call joins, the interference part grows in both.",
+      "animation": "Both stacks appear by 0.3 s; at 1.8 s the 'Others' block grows in both at once while each call's own signal stays the same, held to the end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 3.8,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "Total noise climbs",
+        "parts": [
+          "Thermal",
+          "Own cell",
+          "Other cell"
+        ],
+        "total": "Total noise",
+        "bars": [
+          {
+            "label": "Before"
+          },
+          {
+            "label": "More calls"
+          }
+        ],
+        "stages": [
+          {
+            "t": 0.2,
+            "values": [
+              [
+                0.3,
+                0.1,
+                0.1
+              ],
+              [
+                0.3,
+                0.1,
+                0.1
+              ]
+            ],
+            "text": "Thermal plus interference"
+          },
+          {
+            "t": 1.5,
+            "values": [
+              [
+                0.3,
+                0.1,
+                0.1
+              ],
+              [
+                0.3,
+                0.25,
+                0.1
+              ]
+            ],
+            "text": "More calls, more on top"
+          },
+          {
+            "t": 2.6,
+            "values": [
+              [
+                0.3,
+                0.1,
+                0.1
+              ],
+              [
+                0.3,
+                0.45,
+                0.1
+              ]
+            ],
+            "text": "Total rises"
+          }
+        ],
+        "duration": 3.8
+      },
+      "on_screen_text": "Thermal noise stays. Interference piles on.",
+      "visual": "Two noise stacks side by side, before and with more calls, each with the same thermal base and interference from own and other cells on top.",
+      "animation": "Both stacks start equal; the own-cell block in the 'More calls' stack grows in two steps, so its total rises above the 'Before' stack while thermal stays the same.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "ITU uplink model",
+        "parts": [
+          "Thermal",
+          "Noise rise"
+        ],
+        "total": "Total noise",
+        "line": {
+          "at": 0.73,
+          "label": "At 11 users"
+        },
+        "stages": [
+          {
+            "t": 0.3,
+            "values": [
+              [
+                0.63,
+                0.1
+              ]
+            ],
+            "text": "11 voice users: 0.5 dB rise"
+          },
+          {
+            "t": 4.3,
+            "values": [
+              [
+                0.63,
+                0.37
+              ]
+            ],
+            "text": "37 voice users: 2 dB rise"
+          },
+          {
+            "t": 5.7,
+            "values": [
+              [
+                0.63,
+                0.37
+              ]
+            ],
+            "text": "Rise includes other cells"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "About 11 users: 0.5 dB. 37: 2 dB. Other cells included",
+      "visual": "A noise bar from the ITU uplink model: an unchanged thermal baseline with the noise rise on top, small at about 11 voice users and much taller at about 37. A dashed line keeps the 11-user level for comparison. The text states that the modelled rise also includes interference from other cells, not only from the counted users. Block sizes are approximate.",
+      "animation": "Thermal base and the small rise appear at 0.3 s; at 4.3 s the rise grows well above the dashed 11-user line while thermal stays fixed; at 5.7 s the step text notes that the rise includes other cells, with the bar unchanged.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7.3,
+      "scene_module": "power-stack",
+      "params": {
+        "title": "Rural cell link budget",
+        "parts": [
+          "Other",
+          "Load",
+          "Path loss"
+        ],
+        "total": "Budget",
+        "stages": [
+          {
+            "t": 0.4,
+            "values": [
+              [
+                0.2,
+                0.17,
+                0.63
+              ]
+            ],
+            "text": "Coverage-limited, e.g. rural"
+          },
+          {
+            "t": 3,
+            "values": [
+              [
+                0.2,
+                0.37,
+                0.43
+              ]
+            ],
+            "text": "Interference takes more"
+          },
+          {
+            "t": 4.8,
+            "values": [
+              [
+                0.2,
+                0.37,
+                0.43
+              ]
+            ],
+            "text": "Less path loss allowed"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "Interference eats into allowed path loss",
+      "visual": "One link budget stack of fixed height for a rural, coverage-limited cell: the load part grows and the path loss part above it shrinks by the same amount, while the other items stay the same. Sizes are illustrative.",
+      "animation": "The stack appears at 0.4 s; at 3 s the load part grows and the path loss part shrinks by exactly as much, with the total height unchanged, then holds while the step text names the loss of path loss.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.4,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Cell breathing",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell"
+          },
+          {
+            "id": "n",
+            "kind": "phone",
+            "label": "Near"
+          },
+          {
+            "id": "f",
+            "kind": "phone",
+            "label": "Far"
+          }
+        ],
+        "links": false,
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "c",
+            "to": "f",
+            "label": "Light load",
+            "text": "Reaches farther"
+          },
+          {
+            "t": 1.8,
+            "from": "c",
+            "to": "n",
+            "label": "Heavy load",
+            "text": "Range can shrink"
+          }
+        ],
+        "traffic": false,
+        "duration": 5.4
+      },
+      "on_screen_text": "Load up, range can shrink",
+      "visual": "Two plain reach bars from the same cell, with no traffic dots: a long one at light load, a shorter one at heavy load.",
+      "animation": "The long bar draws first, then the shorter heavy-load bar beneath it; the title names the effect.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

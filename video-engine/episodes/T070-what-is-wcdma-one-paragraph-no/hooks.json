@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T070",
+  "inputs_hash": "sha256:a7d2729b6fde321fce074e530c0b5fe10f70d59b1abad3c92258c27e9b9f4102",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In WCDMA, many phones use one frequency at the same time. How are they told apart?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers it: codes tell the phones apart.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Same frequency, same time, many phones. What separates them in WCDMA?",
+      "framework": "Apparent contradiction",
+      "payoff_beat": "Codes separate them.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "An interviewer asks: what is WCDMA? Start with this: users share the same frequency at the same time.",
+      "framework": "Interview prompt",
+      "payoff_beat": "The viewer gets a one-line answer at the end.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "In WCDMA, neighbouring cells can use the same frequency. So what keeps users separate?",
+      "framework": "Visible consequence",
+      "payoff_beat": "Codes, not separate frequencies, tell users apart.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What does the W in WCDMA stand for, and why does it matter?",
+      "framework": "Name origin",
+      "payoff_beat": "Wideband: information is spread over about 5 MHz.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook states the sourced situation and asks the question a learner would ask. The story moves from the shared wide band to the two code jobs, then to downlink power as a shared resource, and closes by answering the hook. The scrambling code line is limited to dedicated FDD uplink channels, because random access is handled differently, and the power line is limited to the downlink. Chip rate and frequency reuse are left out of the narration to keep one idea."
+}

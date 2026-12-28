@@ -10,7 +10,7 @@ export function mount(root, params = {}) {
   el('text', { x: W / 2, y: 250, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 60, 'font-weight': 700 }, svg).textContent = params.title ?? '';
   el('text', { x: W / 2, y: 325, 'text-anchor': 'middle', fill: '#94a3b8', 'font-size': 44 }, svg).textContent = params.note ?? '';
   el('rect', { x: 100, y: 600, width: 880, height: 400, rx: 36, fill: '#1e293b', stroke: '#64748b', 'stroke-width': 8 }, svg);
-  el('rect', { x: 140, y: 640, width: 800, height: 320, rx: 24, fill: '#0b1220', stroke: '#334155', 'stroke-width': 6 }, svg);
+  el('rect', { x: 140, y: 640, width: 800, height: 320, rx: 24, fill: '#0f172a', stroke: '#334155', 'stroke-width': 6 }, svg);
   const X = [300, 540, 780];
   const lamps = leds.map((l, i) => { const halo = el('circle', { cx: X[i], cy: 760, r: 78, fill: 'none', 'stroke-width': 10 }, svg), c = el('circle', { cx: X[i], cy: 760, r: 56, stroke: '#0f172a', 'stroke-width': 6 }, svg); el('text', { x: X[i], y: 890, 'text-anchor': 'middle', fill: '#e2e8f0', 'font-size': 46, 'font-weight': 700 }, svg).textContent = labels[i]; return { l, c, halo }; });
   const rt = el('text', { x: W / 2, y: 1130, 'text-anchor': 'middle', fill: '#fbbf24', 'font-size': 52, 'font-weight': 700 }, svg);

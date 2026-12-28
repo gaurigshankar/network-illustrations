@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T098",
+  "inputs_hash": "sha256:8b98cad4e6deb9748e31f3ffcda878e8680bf4810ff24a2e75a392bc75602f52",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "10/10"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "blocker",
+          "beat_id": "b01",
+          "issue": "The UE must actually detect the cell for it to belong to the detected set. Claim c05 repeats this incorrect definition.",
+          "fix": "Cells detected by the phone that belong to neither CELL_INFO_LIST nor the active set belong to the detected set.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The diagram omits Node B and implies a direct radio link between the RNC and the phone.",
+          "fix": "Show Core → RNC → Node B → Phone. Keep the Reset Resource message travelling from Core to RNC.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The timer start criterion requires N313 consecutive out-of-sync indications. Nonconsecutive indications do not satisfy that criterion.",
+          "fix": "T313 starts after N313 consecutive out-of-sync indications from Layer 1.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "Received Total Wideband Power includes noise generated internally by the base station receiver as well as incoming power. The published explanation correctly includes this contribution.",
+          "fix": "How much total wideband power does the base station measure?",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The animation places this label on a packet travelling from the other phone to the base station. RTWP is an aggregate measurement made inside the base station receiver, including locally generated receiver noise and received power within the measurement bandwidth.",
+          "fix": "Label the travelling signal 'Other uplink signal'. Display 'Total received power + receiver noise' at the base station itself.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Active Set Update concerns soft and softer handover. UMTS FDD also supports hard handover through separate procedures. The generic handover label obscures this distinction.",
+          "fix": "Then soft handover: did the active set update? Apply the same qualification in b05 and the published terminology.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The technical explanation omits the physical-channel condition. In UMTS FDD, these indications concern the established dedicated physical control channel (DPCCH).",
+          "fix": "T313 starts after N313 consecutive Layer 1 out-of-sync indications for the established DPCCH.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "Supporting claim c05 omits the requirement that the UE has actually detected the cell. The narration and published definition already include this qualification.",
+          "fix": "Cells detected by the UE that belong to neither the active set nor CELL_INFO_LIST belong to the detected set.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The 'Base station' and 'Call dropped' labels are very small and would be hard to read on a phone. The tower and phone icons are also small, leaving much of the frame empty.",
+          "fix": "Enlarge the icons and labels, to at least the label size used in b04 ('Phone', 'Detected').",
+          "status": "open"
+        },
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The sub-lines under 'Interference' and 'Then look wider' shrink to a much smaller size than the other cards and are hard to read on a phone. The core-reset line carries the closing point.",
+          "fix": "Use one sub-line size on all cards. Wrap to two lines or shorten the text, for example 'Core reset frees radio'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "While the voice asks about total wideband power at the base station, the picture dims 'Your phone' and its link and labels the box 'Other uplink signal'. A viewer may think only the other phone's signal is measured.",
+          "fix": "Keep both uplinks lit into the base station and label the box 'Total uplink power at base station?'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

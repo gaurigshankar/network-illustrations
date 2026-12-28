@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "topic_id": "T090",
+  "inputs_hash": "sha256:7a12e15eec531224b77cb0932e79ebf83b9b53c6b6dceef75bbc38760fe80852",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "CPICH RSCP (Received Signal Code Power) is the power the phone receives on one code, measured on the Primary CPICH, with the phone's antenna connector as the reference point.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1.1 (CPICH RSCP), PDF page 8",
+        "excerpt": "received signal code power, the received power on one code measured on the primary cpich. the reference point for the rscp shall be the antenna connector of the ue.",
+        "version": "V3.13.0 (2005-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "ECC Report 103",
+          "publication": "CEPT Electronic Communications Committee",
+          "type": "other",
+          "url": "https://docdb.cept.org/download/444",
+          "locator": "RSCP section, PDF page 9",
+          "excerpt": "is the collected rf energy after the correlation / descrambling process, usually given in dbm.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "RSCP vs. Ec/No vs. RSSI: Signal Strength and Quality in WCDMA",
+          "publication": "RF Wireless World",
+          "type": "blog",
+          "url": "https://www.rfwireless-world.com/terminology/rscp-vs-ec-no-vs-rssi",
+          "locator": "web page, 'Understanding the key metrics'",
+          "excerpt": "rscp, also measured in dbm, specifically refers to the power received from the cpich (common pilot channel) in a wcdma system.",
+          "version": "last updated August 25, 2026",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The pilot (CPICH) is a fixed-rate downlink channel (30 kbps, spreading factor 256) that carries a pre-defined bit sequence, not user data.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.3.3.1, PDF page 25",
+        "excerpt": "the cpich is a fixed rate (30 kbps, sf=256) downlink physical channel that carries a pre-defined bit sequence.",
+        "version": "V3.12.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Each cell has exactly one Primary CPICH, scrambled by the cell's primary scrambling code and broadcast over the entire cell.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.3.3.1.1, PDF page 26",
+        "excerpt": "the p-cpich is scrambled by the primary scrambling code, see [4]; - there is one and only one p-cpich per cell; - the p-cpich is broadcast over the entire cell.",
+        "version": "V3.12.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "RSCP is not the quality figure: CPICH Ec/No is the CPICH RSCP divided by the UTRA carrier RSSI.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "ETSI TS 125 215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1 (CPICH Ec/No), PDF page 9",
+        "excerpt": "the received energy per chip divided by the power density in the band. the cpich ec/no is identical to cpich rscp/utra carrier rssi.",
+        "version": "V3.13.0 (2005-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "ECC Report 103",
+          "publication": "CEPT Electronic Communications Committee",
+          "type": "other",
+          "url": "https://docdb.cept.org/download/444",
+          "locator": "RSSI section, equation (1), PDF page 9",
+          "excerpt": "rssi [dbm] = rscp [dbm] - ec/i0 [db]",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "Universitat Politècnica de Catalunya / Telefónica Móviles España",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "the quality of the cpich signal is evaluated in terms of ec/io, i.e., the ratio of the received energy per chip for the cpich to the total received power spectral density at the ue antenna connector",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "For FDD cell selection and reselection, the phone's measured cell receive level is the CPICH RSCP in dBm (quality, CPICH Ec/No, is checked separately).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.304: UE procedures in idle mode and procedures for cell reselection in connected mode",
+        "publication": "ETSI TS 125 304",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125304/03.14.00_60/ts_125304v031400p.pdf",
+        "locator": "clause 5.2.3.1.2 (cell selection criterion S), PDF page 18",
+        "excerpt": "measured cell rx level value. this is received signal, cpich rscp for fdd cells (dbm) and p-ccpch rscp for tdd cells (dbm).",
+        "version": "V3.14.0 (2004-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7df3cfb62241254ee258b993a00ab39effe604d6b789df05ea6a66fd2d910512"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Comparing the pilot's transmit power with the received CPICH RSCP gives the downlink path loss: path loss (dB) = Primary CPICH Tx power - CPICH RSCP.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 14.1.1, PDF page 777",
+        "excerpt": "for fdd: pathloss in db = primary cpich tx power - cpich rscp. for primary cpich tx power the ie \"primary cpich tx power\" shall be used.",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "CPICH RSCP is reported in 1 dB steps, from a bottom value meaning below -115 dBm to a top value meaning -25 dBm or higher.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.133: Requirements for support of radio resource management (FDD)",
+        "publication": "ETSI TS 125 133",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/03.22.00_60/ts_125133v032200p.pdf",
+        "locator": "clause 9.1.1.3, Table 9.4, PDF page 54",
+        "excerpt": "cpich rscp <-115 -115 ≤ cpich rscp < -114 -114 ≤ cpich rscp < -113 … -27 ≤ cpich rscp < -26 -26 ≤ cpich rscp < -25 -25 ≤ cpich rscp unit dbm",
+        "version": "V3.22.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6c593f15df4f512d66ad7233554cdf6c438547066a6f13374a2b4cbcf162ccf1"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In the FDD path loss calculation, the CPICH RSCP value is expressed in dBm.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP TS 25.331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 14.1.1, PDF page 777",
+        "excerpt": "CPICH RSCP is the result of the CPICH RSCP measurement. The unit is dBm.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "When the phone is not using receiver diversity, CPICH Ec/No is identical to CPICH RSCP divided by UTRA carrier RSSI.",
+      "kind": "fact",
+      "source": {
+        "title": "Physical layer; Measurements (FDD)",
+        "publication": "3GPP TS 25.215",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/19.00.00_60/ts_125215v190000p.pdf",
+        "locator": "clause 5.1.5",
+        "excerpt": "If receiver diversity is not in use by the UE, the CPICH Ec/No is identical to CPICH RSCP/UTRA Carrier RSSI.",
+        "version": "19.0.0",
+        "release": "Rel-19",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:9d20b93730e1fc6656e174f097360b4f545b3c2861d5055c0a8aa89cd33c6550"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "RSCP is not the total power the phone hears on the carrier. That is UTRA carrier RSSI. RSCP counts only the power on the pilot's code (c01, c04).",
+    "RSCP is strength, not quality. Quality is Ec/No = RSCP / RSSI, so a strong RSCP can still come with poor Ec/No when there is much other signal or interference (c04).",
+    "A high RSCP does not guarantee service. ECC Report 103 (PDF page 9) says that near a base station with high RSCP, access can still be impossible because of interference from a second nearby site (pilot pollution).",
+    "Do not call RSCP a signal-to-noise ratio or give it in dB. It is an absolute power in dBm.",
+    "Do not use LTE's RSRP as a synonym. This topic is 3G (UMTS FDD) CPICH RSCP."
+  ],
+  "surprising_facts": [
+    "The pilot carries no user information, only a pre-defined bit sequence, yet the phone uses its received power as the cell's receive level for cell selection (c02, c05).",
+    "If the Primary CPICH uses transmit diversity, the phone measures the code power from each antenna separately and adds the values in watts (TS 25.215 clause 5.1.1, PDF page 8).",
+    "RSCP cannot be read off an ordinary spectrum analyzer as a slice of total power. A correlation receiver has to pick out the specific code (ECC Report 103, PDF page 9).",
+    "Subtracting RSCP from the announced pilot transmit power gives the path loss (c06)."
+  ],
+  "visual_opportunities": [
+    "One wide 3G carrier drawn as a stack of many coded signals. A 'key' (the pilot's code) lifts out just the pilot layer, and a meter reads only that layer: RSCP in dBm.",
+    "Two meters side by side: the whole stack (RSSI) and the pilot layer (RSCP), with their ratio shown as Ec/No. Add traffic to the stack so that RSSI rises and Ec/No falls while the pilot layer stays the same. Treat this as an illustration that assumes constant pilot power and no change in path; that assumption is not quoted in a source here.",
+    "One tower, one pilot beacon covering the whole cell. A phone walks away and the dBm reading drops.",
+    "Path-loss subtraction: pilot Tx power minus RSCP equals path loss. Any numbers shown should be labelled as examples.",
+    "A reporting scale running from below -115 dBm to -25 dBm and above. Do not colour it good or bad, as no sourced thresholds were found."
+  ]
+}

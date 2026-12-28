@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "topic_id": "T065",
+  "inputs_hash": "sha256:52b20df38a8a5a2b283d1c6166ea543d51aea433d669fa152fdedb196932cfad",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The 'CS core' and 'PS core' labels sit off-centre to the right inside their clouds and run into the cloud outline.",
+          "fix": "Centre each label in its cloud, or enlarge the clouds or place the labels below them.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The first frame has the title 'One phone, two RNCs' but no RNC on screen. It shows only the phone and one very faint Node B and link, so the opening looks mostly empty.",
+          "fix": "Show both RNCs and both Node Bs at full or near-full brightness from the first frame, then add the question marks on 'which one'.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The ending does not visibly answer 'which one is in charge?'. RNC A and RNC B look identical, no phone is drawn, and the serving role appears only in the bottom banner text.",
+          "fix": "Put a 'Serving' or 'In charge' tag on the serving RNC, with 'Drift' on the other, and move the tags when the view switches from Phone 1 to Phone 2. A small phone icon beside each connection bar would tie it back to the opening.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

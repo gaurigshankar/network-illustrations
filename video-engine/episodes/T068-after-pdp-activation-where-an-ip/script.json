@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "topic_id": "T068",
+  "inputs_hash": "sha256:a5c4d59f529ae7ecce6f95a8b8d13ff52535d429e2e35aed556004297fe43db7",
+  "learning_outcome": "Trace an uplink IP packet through Release 99 UMTS after PDP activation: Node B, RNC, SGSN, GGSN, and say where the radio protocols stop and GTP-U tunnelling begins.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your PDP context is active. Which boxes does your IP packet cross to reach the internet?",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c06"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 UMTS, the phone, SGSN and GGSN each hold PDP context information.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "On a dedicated channel without macrodiversity, the physical layer ends at Node B. Higher radio protocols reach the serving RNC.",
+      "claim_ids": [
+        "c02",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "macrodiversity",
+          "say": "macro diversity"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "There, GTP-U takes over. Your packet rides inside one tunnel to the SGSN, then another to the GGSN.",
+      "claim_ids": [
+        "c03",
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So: Node B, RNC, SGSN, GGSN. The internet sees that last box as a normal IP router.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T091",
+  "inputs_hash": "sha256:68ee0647d559e83a6b6cbe23349f9a6abfd70a996626ed168789c215ea354c1b",
+  "learning_outcome": "Explain why CPICH Ec/No can fall while CPICH RSCP stays the same: without receive diversity, it is the pilot's power divided by the wideband received power.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In 3G, the pilot's strength hasn't changed, yet its Ec/No got worse. What happened?",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Ec/No is a ratio. Without receive diversity, the top is RSCP, the pilot's received code power.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        },
+        {
+          "term": "RSCP",
+          "say": "R S C P"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The bottom is RSSI: wideband power in the receiver's bandwidth, including noise.",
+      "claim_ids": [
+        "c02",
+        "c04",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "RSSI",
+          "say": "R S S I"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "When interference rises, the bottom grows. The top stays put, so the ratio falls.",
+      "claim_ids": [
+        "c02",
+        "c05",
+        "c08"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "Release 99 reports run from minus 24 to 0 dB. Nearer zero, bigger pilot share.",
+      "claim_ids": [
+        "c02",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "dB",
+          "say": "decibels"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "The pilot didn't fade. It became a smaller share of the received power.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c08"
+      ]
+    }
+  ]
+}

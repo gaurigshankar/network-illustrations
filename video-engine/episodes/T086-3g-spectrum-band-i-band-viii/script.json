@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "topic_id": "T086",
+  "inputs_hash": "sha256:a8da7e44b76bad6aef5a1ace4f0afe8698dc3cfd45f66d1222455ef9f79e51bd",
+  "learning_outcome": "After watching, the viewer can explain that 3G was not limited to Band I, and can give the downlink ranges of Bands I, II and VIII.",
+  "approx_duration_s": 29,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Does a 3G downlink have to sit near 2100 megahertz?",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "2100",
+          "say": "twenty-one hundred"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Release 99 listed a downlink at 2110 to 2170 megahertz. That became Band I.",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        },
+        {
+          "term": "2110",
+          "say": "twenty-one ten"
+        },
+        {
+          "term": "2170",
+          "say": "twenty-one seventy"
+        },
+        {
+          "term": "Band I",
+          "say": "band one"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "curiosity",
+      "narration": "The same release listed another for Region 2: 1930 to 1990. That became Band II.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "Region 2",
+          "say": "region two"
+        },
+        {
+          "term": "1930",
+          "say": "nineteen thirty"
+        },
+        {
+          "term": "1990",
+          "say": "nineteen ninety"
+        },
+        {
+          "term": "Band II",
+          "say": "band two"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "By Release 7, the table had ten bands. Band VIII put the downlink at 925 to 960.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 7",
+          "say": "release seven"
+        },
+        {
+          "term": "VIII",
+          "say": "eight"
+        },
+        {
+          "term": "925",
+          "say": "nine twenty-five"
+        },
+        {
+          "term": "960",
+          "say": "nine sixty"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So, no. It can sit well below 2100. Check the band before assuming the frequency.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "2100",
+          "say": "twenty-one hundred"
+        }
+      ]
+    }
+  ]
+}

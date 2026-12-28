@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T079",
+  "content_hash": "sha256:a6a792cdfb15dca9fe61478923405fd6694cc8b2b660dcb5b25dcdca3ba150a5",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [
+    {
+      "where": "b03",
+      "severity": "minor",
+      "quote": "÷ Interference",
+      "problem": "The displayed equation omits thermal noise, which the cited 3GPP simulation model explicitly includes in its denominator.",
+      "correction": "÷ (Interference + noise)",
+      "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.04.00_60/tr_125942v060400p.pdf",
+      "locator": "Clause 5.1.6.2.2, printed page 29",
+      "source_quote": "Iother is interference from other cells, No is thermal noise",
+      "quote_verified": true
+    },
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "In UMTS (WCDMA), adjacent cells can use the same carrier frequency, often called a frequency reuse of 1.",
+      "problem": "Frequency reuse of 1 describes full frequency reuse across cells. Two adjacent cells sharing a carrier is an example of this arrangement, but is insufficient as its definition.",
+      "correction": "UMTS (WCDMA) supports frequency reuse of 1, where every cell can use the same carrier frequencies.",
+      "source_url": "https://www.etsi.org/deliver/etsi_tr/103500_103599/10355402/01.01.01_60/tr_10355402v010101p.pdf",
+      "locator": "Clause 4.6.2.3.3, page 30, general frequency-reuse definition",
+      "source_quote": "By default, all cells use the same frequency bandwidth (reuse factor = 1).",
+      "quote_verified": true
+    }
+  ],
+  "history": [],
+  "no_independent_cross_check": [],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to say processing gain multiplies the signal-to-interference ratio, given that TR 25.942 describes a simulation model and treats uplink and downlink interference differently?",
+    "The narration covers uplink inner-loop power control only. Is leaving out downlink power control and soft handover acceptable in a short explanation of reuse of 1?",
+    "Is 'codes identify the cell' clear enough for UMTS FDD, where the downlink scrambling code distinguishes cells and uplink scrambling codes distinguish phones?",
+    "Does 'manage the interference' avoid implying that power control and admission control remove other-cell interference?"
+  ]
+}

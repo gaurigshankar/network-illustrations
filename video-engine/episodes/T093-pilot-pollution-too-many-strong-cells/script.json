@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "topic_id": "T093",
+  "inputs_hash": "sha256:22e23fe0f55f62599c9e26895c43acc7c25776f5fc67b7ffe2f632d9fe63c544",
+  "learning_outcome": "Recognise pilot pollution as heavy cell overlap with multiple strong cells and high interference, and know why low Ec/No alone does not prove it.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your phone hears multiple strong cells, yet performance may be low. Why?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Where cells overlap a lot, interference is high. 3GPP calls this pilot pollution.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In classic 3G, a new pilot in range long enough normally triggers a report. The active set may then change.",
+      "claim_ids": [
+        "c03",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "But if capacity is short, a strong cell may stay out.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "Low Ec/No alone doesn't prove pollution. Without receiver diversity, it's pilot power over total received carrier power, noise included.",
+      "claim_ids": [
+        "c06",
+        "c07",
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "Ec/No",
+          "say": "E C over N O"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Look for both: multiple strong cells and high interference.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

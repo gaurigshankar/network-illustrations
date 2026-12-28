@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "topic_id": "T097",
+  "inputs_hash": "sha256:162937deb953a3a72ac2b167f06da56684feee5594bec41ae8fc3f8e0d1d403e",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In 3G KPI terms, getting set up is measured as accessibility. For example, RAB establishment success rate is successful RAB setups divided by attempted setups.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 32.410: Key Performance Indicators (KPI) for UMTS and GSM",
+        "publication": "ETSI TS 132 410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+        "locator": "clause 7.1, PDF page 11",
+        "excerpt": "this kpi describes the ratio of all successful rab establishments to rab establishment attempts for utran network and is used to evaluate service accessibility across utran.",
+        "version": "V9.0.0",
+        "release": "Rel-9",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:202a11a1757114bc5b7fd1d9a72e524f7c125e55d271fd8ba559e9d8edc54e43"
+      },
+      "cross_checks": [
+        {
+          "title": "Call Set-up Success Rate (Circuit Switch)",
+          "publication": "Nigerian Communications Commission",
+          "type": "other",
+          "url": "https://ncc.gov.ng/node/2948",
+          "locator": "CSSRC glossary entry (3G), web page",
+          "excerpt": "refers to the percentage of successfully established circuit-switched voice calls out of the total attempted voice call setups.",
+          "version": "last updated 2 December 2024",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Losing a connection after setup is measured separately, as retainability: RAB release requests compared with successfully established RABs.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 32.410: Key Performance Indicators (KPI) for UMTS and GSM",
+        "publication": "ETSI TS 132 410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+        "locator": "clause 8.1, PDF page 16",
+        "excerpt": "this kpi describes the ratio of number of rab release requests to number of the successful rab establishments. this kpi reflects service retainability across utran.",
+        "version": "V9.0.0",
+        "release": "Rel-9",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:202a11a1757114bc5b7fd1d9a72e524f7c125e55d271fd8ba559e9d8edc54e43"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 32.410, GERAN service abnormal release rate (same spec, GSM side, not an independent site)",
+          "publication": "ETSI TS 132 410",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+          "locator": "clause 8.2, PDF page 17",
+          "excerpt": "mobiles which having successfully accessed the tch, subsequently suffer an abnormal release, caused by loss of the radio link.",
+          "version": "V9.0.0",
+          "release": "Rel-9",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A 3G setup can fail at the very first step. If the phone's RRC connection request retries exceed the limit N300, it returns to idle and the procedure is unsuccessful.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.1.3 (RRC connection establishment), PDF page 68",
+        "excerpt": "2> if v300 is greater than n300: 3> enter idle mode. 3> consider the procedure to be unsuccessful;",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The network can also refuse a setup: the RRC connection rejection cause is either congestion or unspecified.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "ASN.1 type RejectionCause, PDF page 635 (PDF page 422 ties rejection cause to the RRC connection establishment request)",
+        "excerpt": "rejectioncause ::= enumerated { congestion, unspecified }",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS access KPI troubleshooting guide (RRC), page description",
+          "publication": "SlideShare upload of a troubleshooting guide",
+          "type": "other",
+          "url": "https://es.slideshare.net/PrashantGaurav18/umts-access-kpi-troubleshooting-guide-rrc",
+          "locator": "document summary, web page",
+          "excerpt": "a classification of rrc access failure root causes such as resource congestion, rf problems, and equipment alarms.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "Midway, a classic trigger is radio link failure. In CELL_DCH, N313 consecutive 'out of sync' indications start timer T313, and if it expires the phone declares radio link failure.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.5.6, PDF page 218",
+        "excerpt": "in cell_dch state, after receiving n313 consecutive \"out of sync\" indications from layer 1 for the established dpcch physical channel in fdd, and the dpch associated with mapped dcchs in tdd, the ue shall: 1> start timer t313;",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS call drop analysis",
+          "publication": "Telecom Knowledge and Experience Sharing (blog)",
+          "type": "blog",
+          "url": "https://telecom-knowledge.blogspot.com/2014/12/umts-call-drop-analysis.html",
+          "locator": "Reasons of call drop, web page",
+          "excerpt": "call drop reasons poor coverage un-configured neighbor cell handover interference psc confliction engineering error",
+          "version": "2014",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "A New Methodology for RF Failure Detection in UMTS Networks",
+          "publication": "UPC (GRCM) conference paper",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "similarly, droppings will occur in instants of time with high uplink ber.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Radio link failure is not automatically a dropped call. If no ongoing procedure says otherwise, the phone attempts a cell update with the cause 'radio link failure'.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.5.6, PDF page 218",
+        "excerpt": "if no procedure is ongoing or no actions are specified for the ongoing procedure: 2> perform a cell update procedure according to subclause 8.3.1 using the cause \"radio link failure\".",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "The phone's check of V300 against N300 during RRC connection establishment is made when timer T300 expires or cell re-selection occurs.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP TS 25.331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.1.3.5, PDF page 68",
+        "excerpt": "if cell re-selection or expiry of timer T300 occurs:",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c11",
+      "text": "N300 is the maximum number of retransmissions of the RRC CONNECTION REQUEST message.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP TS 25.331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clauses 8.1.3.2, 8.1.3.5 and 13.3",
+        "excerpt": "Maximum number of retransmissions of the RRC CONNECTION REQUEST message",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The RAB-based retainability formula in TS 32.410 takes normal release causes into account.",
+      "kind": "fact",
+      "source": {
+        "title": "Key Performance Indicators (KPI) for UMTS and GSM",
+        "publication": "3GPP TS 32.410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+        "locator": "Clause 8.1(d-e), PDF pages 16-17",
+        "excerpt": "sum of possible normal causes",
+        "version": "9.0.0",
+        "release": "Rel-9",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:202a11a1757114bc5b7fd1d9a72e524f7c125e55d271fd8ba559e9d8edc54e43"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c09",
+      "text": "TS 32.410 also defines an RRC Connection Establishment Success Rate, separate from the RAB establishment success rate.",
+      "kind": "fact",
+      "source": {
+        "title": "Key Performance Indicators (KPI) for UMTS and GSM",
+        "publication": "3GPP TS 32.410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+        "locator": "Clauses 7.2 and 7.3, PDF pages 13-14",
+        "excerpt": "RRC Connection Establishment Success Rate",
+        "version": "9.0.0",
+        "release": "Rel-9",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:202a11a1757114bc5b7fd1d9a72e524f7c125e55d271fd8ba559e9d8edc54e43"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c12",
+      "text": "After an RRC connection rejection, the phone can be required to wait at least a stated wait time, so a rejection alone does not show that the setup attempt has ended.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP TS 25.331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.1.3.9, PDF pages 72-73",
+        "excerpt": "wait at least the time stated in the IE \"wait time\"",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c13",
+      "text": "In 3G KPI terms, staying connected after setup is measured separately, as retainability.",
+      "kind": "fact",
+      "source": {
+        "title": "Key Performance Indicators (KPI) for UMTS and GSM",
+        "publication": "3GPP TS 32.410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/132400_132499/132410/09.00.00_60/ts_132410v090000p.pdf",
+        "locator": "clause 8.1, PDF page 16",
+        "excerpt": "this kpi reflects service retainability across utran.",
+        "version": "9.0.0",
+        "release": "Rel-9",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:202a11a1757114bc5b7fd1d9a72e524f7c125e55d271fd8ba559e9d8edc54e43"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Every radio link failure is a dropped call.' The phone first attempts a cell update (c07).",
+    "'T313 expiry ends the call.' It declares radio link failure, and what follows depends on the ongoing procedure and recovery.",
+    "'RRC connection setup is the whole call setup.' It is only the first stage; RAB establishment and core-network signalling follow, and failures there are setup failures too.",
+    "'Setup failures are all congestion and drops are all coverage.' Both can stem from radio conditions; the clear difference is when the failure happens. Do not draw an exclusive cause split.",
+    "'CSSR and drop rate share one denominator.' In TS 32.410, setup success is over attempts, while the release rate is over successful establishments. The NCC DCR glossary divides by total call attempts, so definitions vary.",
+    "'Every RAB release request is a drop.' Do not say the TS 32.410 numerator counts only drops without checking the release causes it includes."
+  ],
+  "surprising_facts": [
+    "Losing the radio link does not immediately end the call: the 3G phone tries to get back with a cell update saying 'radio link failure'.",
+    "A Rel-99 RRC connection rejection has only two possible causes: congestion or unspecified.",
+    "Declaring radio link failure takes two stages: N313 consecutive 'out of sync' indications, then timer T313 running out."
+  ],
+  "visual_opportunities": [
+    "A call timeline split at 'connected': failures on the left are 'setup failure' (accessibility), failures on the right are 'dropped' (retainability).",
+    "Left side: the phone knocks, retries N300 times, then returns to idle. Alternative branch: the network answers 'reject: congestion'.",
+    "Right side: a signal meter flickers 'out of sync', the T313 countdown runs, 'radio link failure' appears, then a cell update lifeline is thrown (recovered or lost).",
+    "Two KPI gauges with different denominators: successful / attempted setups, and release requests / successful setups."
+  ]
+}

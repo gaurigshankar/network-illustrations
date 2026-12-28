@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T064",
+  "inputs_hash": "sha256:0a822663e937731854ecca640c4625f58d7648b0718d815c87487f53d6601bf4",
+  "titles": [
+    "3G Authentication: Why the Network Proves Itself Too",
+    "UMTS AKA Explained: Mutual Authentication in 3G",
+    "GSM vs UMTS Authentication: What 3G Changed"
+  ],
+  "descriptions": {
+    "youtube": "With a USIM in 3G, UMTS AKA provides mutual authentication. The USIM checks a code from the network before it sends its own response.\n\nWhat is simplified or left out:\n- The \"check code\" is the MAC inside the AUTN token. The USIM computes its own version, XMAC, and compares the two.\n- The secret key K is shared between the USIM and the AuC in the user's home environment.\n- The USIM also checks that the sequence number (SQN) is in the correct range. If it is not, the USIM reports a synchronisation failure and abandons the procedure.\n- The USIM's response is RES. The VLR/SGSN compares it with the expected value, XRES.\n- The USIM also computes the keys CK and IK, which the video does not cover.\n- GSM subscribers (a SIM rather than a USIM) use GSM AKA, so being on a 3G network does not by itself give mutual authentication.\n- The video does not claim that 3G stops every false base station attack.\n\nSources:\n- 3GPP TS 33.102, 3G security; Security architecture (Release 99), clauses 6.3.1, 6.3.3 and 6.8.2.1\n- 3GPP TS 33.120, 3G security; Security principles and objectives (Release 99), clause 4.2\n- RFC 4186, EAP-SIM, Section 1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Your phone proves itself to the network. In 3G with a USIM, the network proves itself too.\n\nThe network's AUTN token carries a check code. The USIM computes its own and compares. If they differ, it rejects the authentication. If AUTN is accepted, it sends its response.\n\nA GSM SIM still uses GSM authentication, even on a 3G network.\n\nSources: 3GPP TS 33.102, TS 33.120, RFC 4186. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#GSM",
+    "#Telecom",
+    "#NetworkSecurity",
+    "#Authentication",
+    "#USIM",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "One check we left out: the USIM also looks at the sequence number (SQN). If it is not in the correct range, the USIM reports a synchronisation failure and abandons the procedure. Source: 3GPP TS 33.102 Release 99, clause 6.3.3.",
+  "engagement_question": "In an interview, how would you explain the difference between a MAC failure and a synchronisation failure in UMTS AKA?",
+  "references": [
+    "3GPP TS 33.102: 3G security; Security architecture, clause 6.3.1, PDF page 18: https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+    "RFC 4186: EAP-SIM, Section 1, PDF page 5: https://www.rfc-editor.org/rfc/rfc4186.txt",
+    "TELCOM 2720 slides 12: UMTS, UMTS Security slide, PDF page 28: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "RFC 4186: Extensible Authentication Protocol Method for GSM Subscriber Identity Modules (EAP-SIM), Section 1, PDF page 4: https://www.rfc-editor.org/rfc/rfc4186.txt",
+    "3GPP TS 43.020: Security related network functions, clause 3.2, PDF page 19: https://www.etsi.org/deliver/etsi_ts/143000_143099/143020/04.00.00_60/ts_143020v040000p.pdf",
+    "Retrofitting mutual authentication to GSM using RAND hijacking (Khan and Mitchell), section 2.3: https://ar5iv.arxiv.org/html/1607.00729",
+    "3GPP TS 33.120: 3G security; Security principles and objectives, clause 4.2, PDF page 7: https://www.etsi.org/deliver/etsi_ts/133100_133199/133120/03.00.00_60/ts_133120v030000p.pdf",
+    "3GPP TS 33.102: 3G security; Security architecture, clause 6.3.3, PDF page 23: https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+    "RFC 4187: EAP-AKA, Section 1, PDF page 5: https://www.rfc-editor.org/rfc/rfc4187.txt",
+    "3GPP TS 33.102: 3G security; Security architecture, clause 6.3.1, PDF page 19: https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+    "3GPP TS 33.102: 3G security; Security architecture, clause 6.8.2.1, PDF page 44: https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/03.13.00_60/ts_133102v031300p.pdf",
+    "3G TR 33.900: A Guide to 3rd Generation Security (same organisation, not independent), PDF page 7: https://3gpp.org/FTP/tsg_sa/WG3_Security/_Specs/33900-120.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T064-3g-authentication-why-the-network-proves/20261226T232326Z-4cfc36/cover.png"
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T067",
+  "inputs_hash": "sha256:5e099d30b44b8e6a7c12735c15dec3cb9c51eef4c5ef75159e8b3037df1cfe76",
+  "titles": [
+    "3G Voice Call Path: Node B, RNC and Iu-CS",
+    "Where a 3G Voice Bearer Runs After Call Setup",
+    "3G Voice User Plane: From Phone to Core Network"
+  ],
+  "descriptions": {
+    "youtube": "Follow the speech in a connected 3G circuit-switched voice call: phone, Node B, RNC, then the core network over Iu-CS.\n\nWhat is simplified or left out: registration, RRC and RAB setup and call control are assumed complete. Only the user plane is shown, and it is described in the direction from the phone to the core. The path uses a single Node B and a single RNC, so soft handover and Iur are not covered. The AAL2 over ATM transport described here is the Release 99 case. On the core side, the MSC handles circuit-switched services and joins the radio system to the fixed networks; the internal core path is not shown.\n\nSources (3GPP Release 99):\n- TS 25.401, UTRAN Overall Description\n- TS 25.410, UTRAN Iu Interface: General Aspects and Principles\n- TS 25.414, UTRAN Iu interface data transport and transport signalling\n- TS 26.102, AMR speech codec; Interface to Iu and Uu\n- TS 23.107, QoS concept and architecture\n- TS 23.002, Network Architecture\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Your 3G voice call is connected. Where does the speech go? Phone to Node B by radio, Iub to the RNC, then Iu-CS to the core. The radio access bearer spans that path to the core's edge. Shown for Release 99, user plane only, with call setup already done."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#UTRAN",
+    "#RNC",
+    "#Telecom",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Scope note: this is the user plane of a circuit-switched 3G voice call, after setup is done. AAL2 over ATM on Iu-CS is the Release 99 transport. Soft handover and Iur are left out.",
+  "engagement_question": "If you have worked on 3G, what transport did your Iu-CS links use?",
+  "references": [
+    "3GPP TS 25.401: UTRAN Overall Description, Definitions (clause 3), PDF page 8: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "Warming Up (UTRAN training slides, M. Wimmer), Slide 9: https://www.slideshare.net/slideshow/chap-1-22257577/22257577",
+    "3GPP TS 25.410: UTRAN Iu Interface: General Aspects and Principles, Clause 4.1.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+    "3GPP TS 26.102: AMR speech codec; Interface to Iu and Uu, General clause, PDF page 7: https://www.etsi.org/deliver/etsi_ts/126100_126199/126102/03.04.00_60/ts_126102v030400p.pdf",
+    "US patent 6990340: Communication system, communication method and switching node, Description: https://patents.google.com/patent/US6990340B2/en",
+    "3GPP TS 25.414: UTRAN Iu interface data transport and transport signalling, Clause 5.1.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125400_125499/125414/03.11.00_60/ts_125414v031100p.pdf",
+    "Warming Up (UTRAN training slides, M. Wimmer), Slide 9 (supports ATM only, not AAL2): https://www.slideshare.net/slideshow/chap-1-22257577/22257577",
+    "3GPP TS 23.107: QoS concept and architecture, Clause 6, PDF page 12: https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T067-after-setup-where-a-3g-voice/20261226T234734Z-87e441/cover.png"
+}

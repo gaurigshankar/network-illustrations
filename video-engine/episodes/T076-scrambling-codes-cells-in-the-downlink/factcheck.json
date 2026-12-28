@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T076",
+  "content_hash": "sha256:eb04c6748d0d5022be827f8a94aa6df844a045a0cc6d52c4839f3bb8aa8ab8f5",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "b01",
+      "severity": "minor",
+      "quote": "In 3G FDD, a scrambling code can point to a cell or to a phone.",
+      "problem": "3G FDD also encompasses other radio technologies, including cdma2000. The specific scrambling-code rules discussed here belong to UMTS FDD.",
+      "correction": "In WCDMA, a scrambling code can point to a cell or to a phone. Use WCDMA or UMTS FDD consistently in the cover and published text.",
+      "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-9-201005-S%21%21PDF-E.pdf",
+      "locator": "ITU-R M.1457-9, clauses 5.1.1.1 and 5.2.1.1.1",
+      "source_quote": "This radio interface is called cdma2000.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b01",
+          "severity": "major",
+          "quote": "In 3G, a scrambling code can point to a cell or to a phone. What decides which?",
+          "problem": "The narration never explicitly establishes the FDD scope. UMTS TDD uses cell-specific scrambling codes and user-specific channelisation codes, including in the uplink. The concluding rule in b06 therefore cannot be generalised to all 3G systems.",
+          "correction": "In 3G WCDMA FDD, a scrambling code can relate to a cell or a phone. What decides which?",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125223/18.00.00_60/ts_125223v180000p.pdf",
+          "locator": "3GPP TS 25.223, Release 18, clauses 6.5 and 6.6.1",
+          "source_quote": "user specific channelisation and cell specific scrambling codes",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.223 quote describes user specific channelisation and cell specific scrambling codes in TDD, so the direction rule holds for FDD, not all 3G. The claims come from the FDD specification. FDD is now spoken in the hook and the takeaway, and beat 2 no longer says the broader 'In classic 3G'. The simpler 'In 3G FDD' is used instead of 'In 3G WCDMA FDD' to keep the hook easy to say."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "each cell shows its own ID, standing for its own primary code.",
+          "problem": "The primary scrambling code and UTRAN Cell Identifier are distinct parameters. Using an ID label for a scrambling code risks conflating them.",
+          "correction": "Each cell displays its illustrative primary scrambling code number, labelled PSC.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125423/03.00.00_60/ts_125423v030000p.pdf",
+          "locator": "3GPP TS 25.423, Release 99, clause 8.3.2.2, page 22",
+          "source_quote": "the UTRAN Cell Identifier (UC-Id), the Frequency Number, the Primary Scrambling Code",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote lists the cell identifier and the primary scrambling code as separate parameters. This is a picture problem: the storyboard should label the values as illustrative primary scrambling codes (PSC), not IDs. The narration already says 'primary scrambling code', so it is unchanged."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "minor",
+          "quote": "the UE's preamble using a code group tied to that primary code.",
+          "problem": "An individual PRACH preamble uses one scrambling code from the associated group.",
+          "correction": "The UE transmits a preamble using one scrambling code from the group associated with the cell's primary scrambling code.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/19.00.00_60/ts_125213v190000p.pdf",
+          "locator": "3GPP TS 25.213, Release 19, clauses 4.3.3.1–4.3.3.2, page 35",
+          "source_quote": "It is built from a preamble scrambling code",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says a preamble is built from a preamble scrambling code, meaning one code and not the group. This is a picture and label problem: the storyboard should show one code from the group tied to the cell. The narration speaks of preamble codes in general being tied to the cell, which c07 supports, so it is unchanged."
+        },
+        {
+          "finding": "F4",
+          "where": "publish",
+          "severity": "major",
+          "quote": "and keep downlink channels orthogonal to each other.",
+          "problem": "Downlink OVSF orthogonality applies to appropriately allocated, time-aligned channels sharing a scrambling code. Channels using different primary or secondary scrambling codes lack guaranteed mutual orthogonality, even within one cell. This condition also matters for claim c06.",
+          "correction": "On the downlink, OVSF codes preserve orthogonality between appropriately allocated, time-aligned channels sharing the same scrambling code.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+          "locator": "ETSI TR 102 277 V1.2.1, Annex B, clause B.3.1, Downlink code allocation",
+          "source_quote": "there is no orthogonality with the channelization codes tree under the primary scrambling code",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows that orthogonality does not hold between code trees under different scrambling codes, so the unconditional downlink statement was too broad. It is deleted from the YouTube description instead of being expanded with conditions, along with the clause 5.2.1 reference that supported it. The Instagram line is narrowed to one UE's own uplink channels, matching c05."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is \"Uplink: normally the UE\" a fair summary for FDD dedicated channels, given that PRACH preamble scrambling codes are tied to the cell?",
+    "Is \"Some channels may use a secondary\" clear enough, given that certain downlink channels must use the primary scrambling code?",
+    "Is it acceptable to describe channelisation as turning each symbol into chips, with scrambling as the second step, without explaining what scrambling does to the chips?"
+  ]
+}

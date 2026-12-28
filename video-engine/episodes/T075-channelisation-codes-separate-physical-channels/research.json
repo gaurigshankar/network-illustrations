@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "topic_id": "T075",
+  "inputs_hash": "sha256:a8c4b3abbb686aaf61e26c6cf0ff9f71eb2464c1d1fb06c3b5777efbcdd7ac47",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In the WCDMA FDD uplink, the OVSF channelisation codes keep one user's own physical channels orthogonal to each other. The stated orthogonality is within a user, not between users.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.3.1.1, PDF page 11",
+        "excerpt": "the channelization codes of figure 1 are orthogonal variable spreading factor (ovsf) codes that preserve the orthogonality between a user's different physical channels.",
+        "version": "V3.9.0 (2003-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 12: UMTS",
+          "publication": "University of Pittsburgh course slides",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "channelization codes are orthogonal codes – separates transmissions from the same source – uplink: used to separate different physical channels from the same ue",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In the WCDMA FDD downlink, the same OVSF code family keeps the downlink channels orthogonal, even when they have different rates and spreading factors.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 5.2.1, PDF page 20",
+        "excerpt": "the channelization codes of figure 8 are the same codes as used in the uplink, namely orthogonal variable spreading factor (ovsf) codes that preserve the orthogonality between downlink channels of different rates and spreading factors.",
+        "version": "V3.9.0 (2003-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "Introduction to WCDMA (lecture slides)",
+          "publication": "Helsinki University of Technology, Communications Laboratory",
+          "type": "other",
+          "url": "http://www.comlab.hut.fi/opetus/238/lecture4_Intro_to_WCDMA.pdf",
+          "locator": "PDF page 27",
+          "excerpt": "in downlink all the signals are emitted from the same source and propagate along the same path. the spreading codes that are synchronised are orthogonal.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Downlink orthogonality is not perfect over a real radio path: multipath propagation partly breaks it, so users in the same cell can interfere with each other.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+        "locator": "clause 5.1.6.3.2, PDF page 30",
+        "excerpt": "the orthogonality factor takes into account the fact that the downlink is not perfectly orthogonal due to multipath propagation; an orthogonality factor of 0 corresponds to perfectly orthogonal intra-cell users",
+        "version": "V3.3.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7f039f6519427375f6146246c23d1e972c8e76d6174b245f0cb248dbcb91f119"
+      },
+      "cross_checks": [
+        {
+          "title": "Orthogonality Factor in WCDMA Downlinks in Urban Macrocellular Environments (Mehta, Molisch, Greenstein)",
+          "publication": "Mitsubishi Electric Research Laboratories TR2005-100",
+          "type": "paper",
+          "url": "https://www.merl.com/publications/docs/TR2005-100.pdf",
+          "locator": "abstract, PDF page 1",
+          "excerpt": "multipath dispersion leads to the loss of orthogonality between signals transmitted simultaneously on a wideband code division multiple access (wcdma) downlink.",
+          "version": "November 2005",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Introduction to WCDMA (lecture slides)",
+          "publication": "Helsinki University of Technology, Communications Laboratory",
+          "type": "other",
+          "url": "http://www.comlab.hut.fi/opetus/238/lecture4_Intro_to_WCDMA.pdf",
+          "locator": "PDF page 25",
+          "excerpt": "in downlink all the codes from one bs synchronous - codes orthogonal - no interference. – multipath channel ruins orthogonality.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In the uplink, signals from the other users add up and appear as interference to the user being received. 3GPP's system model counts this own-cell interference in full unless the receiver uses something like multi-user detection.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+        "locator": "clause 5.1.6.3 (uplink SIR calculation), PDF page 29",
+        "excerpt": "signals from the other users are summed together and seen as interference.",
+        "version": "V3.3.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7f039f6519427375f6146246c23d1e972c8e76d6174b245f0cb248dbcb91f119"
+      },
+      "cross_checks": [
+        {
+          "title": "Uplink Interference Cancellation in HSPA: Principles and Practice",
+          "publication": "Qualcomm white paper",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/media/documents/files/uplink-interference-cancellation-in-hspa-principles-and-practice.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "in general these waveforms are non-orthogonal to each other due to the fact that the users' transmissions are offset with respect to each other and the fact that a non-zero cross-correlation exists between each user's scrambling code.",
+          "release": "HSPA",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Different UEs are told apart by a separate code family (in FDD, long Gold codes or short S(2) codes, used for scrambling), not by the channelisation code tree.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.3, PDF page 10",
+        "excerpt": "for separating different ues the following code families are defined. - fdd mode: gold codes with 10 ms period, or alternatively s(2) codes 256 chip period.",
+        "version": "V3.4.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 12: UMTS",
+          "publication": "University of Pittsburgh course slides",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "separates transmissions from different sources – uplink effect: separate mobiles from each other – downlink effect: separate base stations from each other",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "One downlink exception: the Synchronisation Channel (SCH) does not go through the normal spreading operation with channelisation codes that the other downlink physical channels use.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 5.1, PDF page 19",
+        "excerpt": "figure 8 illustrates the spreading operation for all downlink physical channels except sch, i.e. for p-ccpch, sccpch, cpich,",
+        "version": "V3.9.0 (2003-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Downlink channelisation code orthogonality applies within the code tree under one scrambling code. Codes used under a different scrambling code are not orthogonal to the tree under the primary scrambling code.",
+      "kind": "fact",
+      "source": {
+        "title": "ETSI TR 102 277",
+        "publication": "ETSI",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+        "locator": "clause B.3.1, Downlink code allocation",
+        "excerpt": "but there is no orthogonality with the channelization codes tree under the primary scrambling code",
+        "version": "V1.2.1",
+        "release": "Not stated",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b26c06d8b2f9bccc88b01835517b6c0dc78cce59a6717389533da3497887fbd2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 99 WCDMA FDD, downlink physical channels other than those tied to the primary scrambling code can be sent with either the primary scrambling code or a secondary scrambling code.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 5.2.2, printed page 20",
+        "excerpt": "The other downlink physical channels can be transmitted with either the primary scrambling code or a secondary scrambling code",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "Downlink OVSF codes must be suitably allocated: a code's use depends on no other code being in use on its path to the root of the code tree or in the sub-tree below it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/03.06.00_60/tr_125922v030600p.pdf",
+        "locator": "clause 8.1.1, printed page 32",
+        "excerpt": "no other code on the path from the specific code to the root of the tree or in the sub-tree below the specific code",
+        "version": "3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:64d193b2dc335c90913a21c33e5bcacdc709fe2beaa7042a579713c39c2715e5"
+      },
+      "cross_checks": [
+        {
+          "title": "ETSI TR 102 277",
+          "publication": "ETSI",
+          "type": "standard",
+          "url": "https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+          "locator": "clause 5.3.7.3",
+          "excerpt": "All codes within the code tree cannot be used simultaneously within one spot/cell.",
+          "version": "1.2.1",
+          "release": "Not stated",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "In 3GPP's uplink system model, signals from the other users are summed together and seen as interference.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+        "locator": "Clause 5.1.6.2.2, printed page 28, PDF page 29",
+        "excerpt": "Signals from the other users are summed together and seen as interference.",
+        "version": "3.3.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:7f039f6519427375f6146246c23d1e972c8e76d6174b245f0cb248dbcb91f119"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Downlink channels are perfectly orthogonal.' The codes are orthogonal as sent, but multipath partly breaks this at the receiver (c03). Draw it as orthogonal at the transmitter, leaking after echoes.",
+    "'Every downlink channel is orthogonal.' The SCH is not spread like the others (c06). Do not show it as a branch of the code tree.",
+    "'Channelisation codes separate users in both directions.' In the uplink they separate one UE's own channels; UEs are told apart by scrambling codes (c01, c05).",
+    "'Scrambling codes make uplink users orthogonal.' They identify the users, but other users still show up as interference (c04).",
+    "The orthogonality factor has two opposite conventions. In TR 25.942, 0 means perfectly orthogonal. Many textbooks use 1 for perfectly orthogonal. Avoid showing a number without saying which.",
+    "This is WCDMA FDD (Rel-99). Do not carry 'uplink users are not orthogonal' over to LTE or to TDD."
+  ],
+  "surprising_facts": [
+    "3GPP's Rel-99 simulation assumptions use a downlink orthogonality factor of 0.4 for macrocells but 0.06 for microcells (0 = perfect), in TR 25.942, PDF page 30. These are assumed values, not measurements.",
+    "The downlink reuses the same OVSF code tree as the uplink (TS 25.213 clause 5.2.1), but it keeps different things apart.",
+    "The primary pilot channel (P-CPICH) has a fixed channelisation code, Cch,256,0, and the Primary CCPCH has Cch,256,1 (TS 25.213 PDF page 20)."
+  ],
+  "visual_opportunities": [
+    "Split screen. Downlink: one tower, one clock, several coloured channels leaving in step, shown as separate lanes. Uplink: several phones whose signals arrive offset in time and overlap.",
+    "An OVSF code tree (SF 1, 2, 4) with branches lighting up as channels are assigned. Use the codes from TS 25.213 Figure 4: (1,1,1,1), (1,1,-1,-1), (1,-1,1,-1), (1,-1,-1,1).",
+    "Downlink echo: a delayed copy bounces off a building and arrives shifted, so colours that were cleanly separate start to bleed.",
+    "Uplink noise floor bar that rises as each extra phone joins.",
+    "SCH drawn as a separate pulse outside the code tree."
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "topic_id": "T079",
+  "inputs_hash": "sha256:c99e5c0108be545ed594a2843d8160a58b66a7de3fbc05310a36e4ea01a7a841",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "6/6"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The displayed equation omits thermal noise, which the cited 3GPP simulation model explicitly includes in its denominator.",
+          "fix": "÷ (Interference + noise)",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Frequency reuse of 1 describes full frequency reuse across cells. Two adjacent cells sharing a carrier is an example of this arrangement, but is insufficient as its definition.",
+          "fix": "UMTS (WCDMA) supports frequency reuse of 1, where every cell can use the same carrier frequencies.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "At 0.58s the title says 'two cells', but only Cell A is shown. The phone and link are so faint that the opening frame looks mostly empty.",
+          "fix": "Show both cells, both sharing f1, and the phone at readable brightness from the first frame. Animate only the links and messages afterwards.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The effect of the new call on Calls A and B is shown only by their dots turning from green to amber. The shapes and labels do not change.",
+          "fix": "Add a non-colour cue on Calls A and B when the new call joins, such as a warning icon, falling quality bars or a 'more interference' label.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

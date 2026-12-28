@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T068",
+  "slug": "after-pdp-activation-where-an-ip",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:cd62348e2a7a3bd38ae011be760481599a3b1eea1ac44047313c233d1ee91fac",
+      "approved_at": "2026-12-27T07:11:00Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:5b4c5bf0e4446006dea7425180fc20aad49b76ddebd7a46a04f068956aa2dc0f",
+      "approved_at": "2026-12-27T07:11:04Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:5b4c5bf0e4446006dea7425180fc20aad49b76ddebd7a46a04f068956aa2dc0f",
+      "approved_at": "2026-12-27T07:11:08Z",
+      "by": "author",
+      "approved_run": "20261227T034700Z-795c95",
+      "approved_video_sha256": "sha256:3ed27819bc5da6c3e1e7ced5ff1df4d41b412d2ae5982090cacd2ea964afc124"
+    }
+  }
+}

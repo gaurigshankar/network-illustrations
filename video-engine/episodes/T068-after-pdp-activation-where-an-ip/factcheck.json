@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "topic_id": "T068",
+  "content_hash": "sha256:a85546e5037b7e1df37a1b6929cee4b3dd2ba3bea42e5d8b0badf4a9751d4898",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Beat b03 must show the flow. Use core-map with a phone, Node B and an RNC labelled \"Serving RNC\" (the rnc drawing, the same one as in b04 and b05), and send a packet from the phone through Node B to the Serving RNC while the narration says higher radio protocols reach it. Keep the narration unless a claim requires a change.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture change for the storyboard step: b03 should use core-map with phone, Node B and an RNC labelled \"Serving RNC\", and send a packet from the phone through Node B to the Serving RNC. c02 supports that flow. The second b03 sentence is unchanged; the first changes only because of F4."
+        },
+        {
+          "finding": "F2",
+          "where": "cover",
+          "severity": "major",
+          "quote": "Where your 3G packet really goes",
+          "problem": "The cover and standalone narration present the SGSN as an unavoidable user-plane hop. Release 7 introduced optional Direct Tunnel functionality that bypasses it. The published description supplies this qualification, but the video itself lacks an explicit release boundary.",
+          "correction": "Use «Where your Rel-99 UMTS packet goes» and establish the Release 99 scope in the narration.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/07.11.00_60/ts_123060v071100p.pdf",
+          "locator": "Clause 15.6, PDF page 198",
+          "source_quote": "Direct Tunnel is an optional function in Iu mode that allows the SGSN to establish a direct user plane tunnel between RAN and GGSN",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "c07 and the verified quote show that Direct Tunnel can bypass the SGSN from Rel-7. \"Classic 3G\" gives no release boundary, so beat 2 now says \"In Release 99 UMTS\". The storyboard step should change the cover title to \"Where your Rel-99 UMTS packet goes\"."
+        },
+        {
+          "finding": "F3",
+          "where": "b02",
+          "severity": "minor",
+          "quote": "Three holders, one IP address",
+          "problem": "With IPv6 stateless address autoconfiguration, the SGSN and GGSN need only the prefix. The phone can generate different IPv6 addresses without updating either node's PDP context.",
+          "correction": "On-screen: «Three PDP context holders». Narration: «The phone, SGSN and GGSN each hold PDP context information.»",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "Clause 9.2.1.1, PDF page 121",
+          "source_quote": "the SGSN and the GGSN are not updated with the actual address used by the MS, as the prefix alone identifies the PDP context.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows that with IPv6 stateless autoconfiguration the SGSN and GGSN are not updated with the actual address. Beat 2 now says only that each holds PDP context information, which c01 supports. The storyboard step should change the on-screen text to \"Three PDP context holders\"."
+        },
+        {
+          "finding": "F4",
+          "where": "b03",
+          "severity": "major",
+          "quote": "A short bar stops at Node B and a longer one runs to the RNC.",
+          "problem": "The picture implies that the entire physical layer always terminates at Node B. With FDD macrodiversity, a physical-layer combining and splitting function terminates in the serving RNC.",
+          "correction": "Scope the diagram and narration to a Release 99 dedicated channel without macrodiversity. Label the scene «DCH without macrodiversity».",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+          "locator": "Clause 5.6.1, PDF pages 29–30",
+          "source_quote": "If no macrodiversity applies, the physical layer is terminated in Node B.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote makes physical layer termination in Node B conditional on no macrodiversity. Beat 3 now states that condition, supported by new claim c08. The storyboard step should label the scene \"DCH without macrodiversity\", using the core-map layout from F1."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c04",
+    "c08"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is \"Higher radio protocols reach the serving RNC\" clear enough for PDCP, RLC and MAC terminating there on a Rel-99 DCH?",
+    "Is \"without macrodiversity\" the right condition for saying the physical layer ends at Node B on a Rel-99 DCH?",
+    "Is it acceptable to call the RNC to SGSN and SGSN to GGSN legs \"one tunnel, then another\" for a single PDP context?"
+  ]
+}

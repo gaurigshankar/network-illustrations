@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T072",
+  "inputs_hash": "sha256:46605a4fbf1a3f48777f515f195fa702090342db950fb9fb3d35ee1f41324188",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This implies that both branches always use the same channelisation code. That applies to the channelised downlink. Uplink data and control channels can use different OVSF codes.",
+          "fix": "On the downlink, the I and Q branches of a channelised physical channel use the same OVSF code. Uplink data and control channels can use different codes.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The specified processing sequence explicitly excludes the Synchronisation Channel (SCH).",
+          "fix": "On downlink data channels, modulation mapping comes first, then channelisation.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The equal-share representation risks implying that each chip contains one quarter of the symbol value. The quarter fractions apply to duration. Each chip value is the product of the symbol and the corresponding code element.",
+          "fix": "Label the bar 'One symbol duration' and divide it into four equal chip intervals. Each interval carries the corresponding symbol × code value.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The words say one symbol leaves as several chips, but the picture labelled \"Several chips\" shows one flat, undivided wide block. Nothing countable appears, so a cold viewer may not see where the chips are.",
+          "fix": "Show the symbol splitting into a few visible chip segments in time, or add chip divisions before or alongside the wider-band view.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The narration says spreading works on symbols, but the path shows only \"Mod mapper\" and \"Channelisation\". Neither \"symbols\" nor \"spreading\" appears, so the point of the beat is not visible.",
+          "fix": "Label the moving dot or the connecting line \"symbols\", and tag the Channelisation node as part of spreading.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "In the opening tile the \"One data symbol\" label and its bar are very dim against the dark background, which weakens the first frame on a phone.",
+          "fix": "Show the symbol bar and label at full brightness from the first frame.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

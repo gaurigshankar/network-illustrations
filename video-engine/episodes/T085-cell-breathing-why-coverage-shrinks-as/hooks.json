@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T085",
+  "inputs_hash": "sha256:cddf8963e8a59c09bb26faae0eb00e26dacbc84033c1320e38f145c57e088111",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Nobody touched the antenna. So why can a busy 3G cell cover less ground?",
+      "framework": "Visible consequence plus question",
+      "payoff_beat": "The last beat answers it: range can shrink as load grows, which is called cell breathing.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "How can one more phone call affect a cell's coverage?",
+      "framework": "Direct question",
+      "payoff_beat": "Each call adds interference, and interference reduces the range of a coverage-limited cell.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Interview question: why can a CDMA cell shrink when it gets busy?",
+      "framework": "Interview prompt",
+      "payoff_beat": "The viewer gets a short chain from load to noise to range.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "In CDMA networks, your call is interference to the other calls.",
+      "framework": "Surprising fact",
+      "payoff_beat": "That interference raises total noise and can reduce range.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What does half a decibel of extra noise say about a cell's load?",
+      "framework": "Number puzzle",
+      "payoff_beat": "In the ITU uplink example it matches about eleven voice users.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one causal chain: calls add interference, total noise rises, link budget headroom falls, range can shrink. No single claim states the whole chain, so the conclusion combines c01, c03 and c05 and is worded with 'can' and limited to coverage-limited cells. The first hook shows a consequence without implying it happens in every cell. The ITU user counts are said to match a noise rise, not to cause all of it, because the model also includes other-cell interference. The 75% pole capacity figure is left out because it would add a second idea."
+}

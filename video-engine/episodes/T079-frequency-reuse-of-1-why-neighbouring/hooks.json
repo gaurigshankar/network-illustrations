@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T079",
+  "inputs_hash": "sha256:dd6abb63f0bc6ed05d2d1a324e010f250a6a6e0bbd707645ceba1bf8a96dbdda",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In 3G UMTS, neighbouring cells can share one carrier frequency. What keeps the signals usable?",
+      "framework": "Real question",
+      "payoff_beat": "Codes identify the cell; processing gain, power control and admission control manage the interference.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Scrambling codes tell UMTS cells apart. So why does the neighbour still cause interference?",
+      "framework": "Misconception",
+      "payoff_beat": "Codes identify cells, but other-cell interference still reaches the receiver and has to be managed.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Two neighbouring UMTS cells, one carrier frequency. How does a phone's link cope?",
+      "framework": "Visible situation",
+      "payoff_beat": "Processing gain raises the signal-to-interference ratio, and power control holds the uplink at a target.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "In UMTS, each new call raises interference for the calls already running. What does the network do?",
+      "framework": "Visible consequence",
+      "payoff_beat": "The network controls admission, alongside power control on each uplink.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: if adjacent UMTS cells use the same frequency, what tells them apart?",
+      "framework": "Interview question",
+      "payoff_beat": "In FDD mode it is the scrambling code, but that does not stop other-cell interference arriving.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook states a sourced fact and asks the question the last beat answers. The story separates two jobs that are often merged: identifying a cell and coping with its interference. Soft handover is left out of the narration to keep one idea."
+}

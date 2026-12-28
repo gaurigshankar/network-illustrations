@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "topic_id": "T069",
+  "inputs_hash": "sha256:c2c2ec45a95c2f732ff66887fde0b9b032c6e04bb583649f5cb7edcd74fc8e23",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This implies IP was absent from early UMTS networks. Release 99 already specified IP over ATM on Iu-PS.",
+          "fix": "Early UTRAN used ATM. How did IP-based transport become an alternative?",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The accompanying Iu-PS diagram reinforces the impression that Release 99 contained no IP. IP was already part of the specified Iu-PS protocol stack.",
+          "fix": "Release 99: ATM-based transport. How did IP-based transport become an option? Label Iu-PS as IP over ATM.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "A physical link and an ATM virtual channel connection are distinct. Sharing one ATM virtual connection is the specific AAL2 multiplexing capability being explained.",
+          "fix": "1 shared ATM VC",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The study describes demand for an IP alternative. This label suggests operators required ATM to be excluded, which the cited passage does not establish.",
+          "fix": "Some required an IP alternative",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The wording should identify the newly standardized transport option for the dedicated-channel traffic illustrated. The normative Release 5 specification explicitly defines UDP/IP for this purpose.",
+          "fix": "Release 5 added UDP/IP transport as an option for these channels.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The Instagram introduction repeats the misleading implication that IP itself arrived in Release 5.",
+          "fix": "Release 99 specified ATM-based UTRAN transport, with IP already carried over ATM on Iu-PS. Release 5 introduced an alternative IP-based transport option.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The Iu-PS label, repeated in b01, generalizes the user-plane stack to the entire interface. Release 99 also permitted a signalling stack without IP.",
+          "fix": "Label this link 'IP over ATM (user plane)' in both pictures.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The protocol order is correct, but the nested packet illustration can suggest that each ATM cell encapsulates one complete AAL2 packet. AAL2 packets can span ATM cell boundaries.",
+          "fix": "Present these as protocol layers rather than the contents of an individual ATM cell.",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "Showing one packet travelling along a combined ATM + IP link risks implying a third transport option. The study describes operators deploying both transport options across their networks.",
+          "fix": "Show the mixed deployment with separate ATM-based and IP-based transport paths.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "In the layered-Iub pipe view, the 'Iub' label sits on top of the middle data envelope and hides most of it, which looks like a collision.",
+          "fix": "Move the 'Iub' label beside the pipe, or space the envelopes so none passes under it.",
+          "status": "open"
+        },
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The dimmed 'ATM' and 'ATM + IP' pills, and their links, are very faint on the dark background and hard to read on a phone. The three-way choice the narration describes depends on them.",
+          "fix": "Raise the opacity of the unselected columns, and bring each one to full brightness as 'ATM', 'IP' and 'both' are spoken.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The narration says several user streams share one ATM connection, but the sampled frames light only one user at a time, with one identical envelope on the link. It can read as users taking turns, not streams carried together.",
+          "fix": "On the sharing line, light all three users and show three distinguishable, numbered packets together on the single RNC to Node B link.",
+          "status": "open"
+        },
+        {
+          "id": "f13",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The banner reads 'Short packets, low rate' while the voice says 'short, delay-sensitive packets'. 'Low rate' is not spoken, and the delay-sensitive point is missing from the picture.",
+          "fix": "Change the banner to 'Short, delay-sensitive packets'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f14",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "In the opening frame the Node B towers and labels are almost invisible and there is no RNC, ATM or IP. Only three phones and a title read clearly, while the voice is talking about ATM transport.",
+          "fix": "Show the towers, RNC and ATM links at full strength from the first frame, so the subject of the question is visible at once.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f15",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The whole beat is three stacked text cards. It breaks from the network pictures around it and shows nothing of operators, the Internet or LANs, or equipment price.",
+          "fix": "Add a simple icon to each card (operator, globe or LAN, price tag), or show these forces acting on the RNC to Node B link.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

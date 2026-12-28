@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T091",
+  "inputs_hash": "sha256:08974e488da14bccb28216750d3169f5cb47fb9f7dc8183fea5c8c5001cb3ddb",
+  "titles": [
+    "CPICH Ec/No Explained: Pilot Quality in 3G",
+    "Why Ec/No Drops When RSCP Stays the Same",
+    "RSCP vs RSSI vs Ec/No in WCDMA"
+  ],
+  "descriptions": {
+    "youtube": "Why can CPICH Ec/No get worse when the 3G pilot's received power has not changed? Because it is a ratio: without receive diversity, it equals CPICH RSCP divided by UTRA Carrier RSSI (in linear units).\n\nWhat is simplified or left out:\n- The whole explanation assumes the phone is not using receive diversity. Later versions of TS 25.215, such as V7.4.0, state that condition for the RSCP / RSSI equality. Measurement with receive diversity is not covered.\n- The example holds pilot power (RSCP) constant and lets only interference rise. In a real network both can change together.\n- RSSI is the received wideband power within the bandwidth of the receiver pulse shaping filter, including thermal noise and noise generated in the receiver.\n- The specifications use two names: report values are called CPICH_Ec/No, while the measured quantity in the mapping table is written CPICH Ec/Io.\n- The -24 to 0 dB reporting range is from the Release 99 text. Reporting ranges in later releases, measurement accuracy, filtering and handover thresholds are not covered.\n\nSources:\n- 3GPP TS 25.215, Physical layer; Measurements (FDD), Release 99, clauses 5.1.1 and 5.1.5, and the UTRA carrier RSSI definition\n- 3GPP TS 25.215 V7.4.0 (Release 7) and V19.0.0 (Release 19), clause 5.1.5, for the receiver diversity condition\n- 3GPP TS 25.133, Requirements for support of radio resource management (FDD), Release 99, clauses 3.2 and 9.1.2.3\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Same 3G pilot power, worse Ec/No. The reason is in the ratio: without receive diversity, it is RSCP on top, RSSI on the bottom. If interference lifts the bottom while the top stays put, Ec/No falls. Simplified: pilot power is held constant here. Source: 3GPP TS 25.215 (Releases 99, 7 and 19) and TS 25.133 (Release 99). Narration is synthetic."
+  },
+  "hashtags": [
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#EcNo",
+    "#RSCP",
+    "#RSSI",
+    "#RFEngineering",
+    "#Telecom"
+  ],
+  "pinned_comment": "Quick reference: without receive diversity, CPICH Ec/No = CPICH RSCP / UTRA Carrier RSSI in linear units. In dB, subtract RSSI (dBm) from RSCP (dBm). You will also see Ec/Io: Release 99 TS 25.133 names the report values CPICH_Ec/No and writes the measured quantity as CPICH Ec/Io.",
+  "engagement_question": "If RSCP is steady but Ec/No drops, what would you check first?",
+  "references": [
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.5, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario, PDF page 2: https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+    "UMTS CPICH Ec/Io, web page, definition section: https://www.sharetechnote.com/html/Handbook_UMTS_CPICH_EcIo.html",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "RSCP vs. Ec/No vs. RSSI: Signal Strength and Quality in WCDMA, web page, key metrics section: https://www.rfwireless-world.com/terminology/rscp-vs-ec-no-vs-rssi",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), UTRA carrier RSSI definition table, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+    "3GPP TS 25.133: Requirements for support of radio resource management (FDD), clause 3.2 (symbols, entry Io), PDF page 11: https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/03.22.00_60/ts_125133v032200p.pdf",
+    "UMTS CPICH Ec/Io, web page, explanation of behaviour under load: https://www.sharetechnote.com/html/Handbook_UMTS_CPICH_EcIo.html",
+    "3GPP TS 25.133: Requirements for support of radio resource management (FDD), clause 9.1.2.3, PDF page 56: https://www.etsi.org/deliver/etsi_ts/125100_125199/125133/03.22.00_60/ts_125133v032200p.pdf",
+    "UMTS CPICH Ec/Io, web page, conversion section: https://www.sharetechnote.com/html/Handbook_UMTS_CPICH_EcIo.html",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.5: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/07.04.00_60/ts_125215v070400p.pdf",
+    "3GPP TS 25.215: Physical layer; Measurements (FDD), clause 5.1.5: https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/19.00.00_60/ts_125215v190000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T091-what-cpich-ec-no-means-pilot/20261227T204431Z-cb7aa4/cover.png"
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T085",
+  "inputs_hash": "sha256:856e7fc2aefcac074a76052a859ace5b0de402327477c6c8a12bc06a59f53d76",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "10/10"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: b02: core-map, but the new call must be the one that lights up. At any moment only one route is bright, so use exactly two steps: first Call A to Node B, text \"Calls already running\"; then New call to Node B, kind packet, text \"New call adds interference\", held to the end of the beat. After it, one bad mark on Node B, where the interference is received. No later step for Call A or Call B. Keep every other beat and the narration as they are.",
+          "fix": "This is a picture fix for b02 only, so the story and narration stay unchanged. It fits c01: the new call is what raises interference for the ongoing calls, so it should be the lit route. Storyboard step: use exactly two steps in the b02 core-map. First Call A to Node B, text \"Calls already running\"; then New call to Node B, kind packet, text \"New call adds interference\", held to the end of the beat. After that, put one bad mark on Node B, where the uplink interference is received. No later step for Call A or Call B, and keep every other beat as it is. The mark should read as added interference, not as a failed Node B or dropped calls, because c01 says only that interference rises and quality is affected.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: b05 only: use power-stack instead of radio-band share, because its labels are large. One bar, three parts from the bottom up named 'Other', 'Load margin' shortened to at most 10 characters if needed (for example 'Interf.' is not allowed: use the word the narration uses, or 'Load'), and 'Path loss'. Total 'Budget'. The stack height stays the same in every stage: the interference part grows by exactly what the path loss part gives up, and 'Other' never changes. Keep every other scene as it is and do not change the narration.",
+          "fix": "This is a picture-only change, so the story and narration stay exactly as they are. For the storyboard step, b05 only: replace radio-band share with power-stack, one bar, total 'Budget', parts from the bottom up 'Other', 'Load' and 'Path loss'. 'Load' fits the 10-character limit and avoids 'Interf.'. Keep the stack height the same in every stage, never change 'Other', and grow 'Load' by exactly what 'Path loss' gives up. This matches c05, which says interference cuts into the propagation loss available in the link budget. Keep every other scene as it is.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The model includes interference from other cells, assumed to be 55% of own-cell interference. The wording attributes the entire rise to the stated users alone.",
+          "fix": "In one ITU uplink model, about eleven voice users per cell correspond to a half-decibel noise rise; about thirty-seven correspond to two decibels, including assumed interference from other cells.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "In the opening frames the far phone, its label and the dotted path are very faint on the dark background. On a phone, the \"less reach\" question has little visible target.",
+          "fix": "Draw the far phone and dotted path at higher brightness in b01. Keep the dimmed state for the payoff in b06, where the phone drops out of range.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "In the frame at 22.36s the narration says about thirty-seven users match a two dB rise, but neither number is on screen. The only user count shown is \"At 11 users\", and the chip reads \"Rise includes other cells\". The taller bar is unlabelled.",
+          "fix": "When the bar grows, label it \"37 users: 2 dB rise\" in the chip or beside the bar. Show the other-cells note afterwards or as small secondary text.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The title says \"A new call joins\", but no new call appears. Only Call A and Call B are drawn, and their \"Others\" blocks simply grow, so the cause of the growth is visible only in the text.",
+          "fix": "Show a third phone or bar labelled \"New call\" arriving, with its contribution moving into the \"Others\" block of A and B.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

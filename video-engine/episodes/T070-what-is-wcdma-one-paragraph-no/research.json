@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "topic_id": "T070",
+  "inputs_hash": "sha256:90b717a4e89d0e6563302573ab484fd61dcda11f3c4307b0a8955e3490f620d2",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "WCDMA is direct-sequence CDMA with the information spread over about 5 MHz, which is where the name 'wideband' comes from.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.1, PDF page 9",
+        "excerpt": "the access scheme is direct-sequence code division multiple access (ds-cdma) with information spread over approximately 5 mhz bandwidth, thus also often denoted as wideband cdma (wcdma) due that nature.",
+        "version": "V3.4.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "wideband code division multiple access (wcdma) – the air radio interface standard for umts – wideband direct sequence spread spectrum",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The spreading runs at a chip rate of 3.84 Mchip/s, across about 5 MHz.",
+      "kind": "fact",
+      "source": {
+        "title": "Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "Recommendation ITU-R M.1457",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "clause 5.1.1.1, PDF page 8",
+        "excerpt": "the radio-access scheme is direct-sequence cdma (ds-cdma) with information spread over approximately 5 mhz bandwidth using a chip rate of 3.84 mchip/s.",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 12",
+          "excerpt": "wcdma parameters channel bandwidth 5.mhz downlink rf channel structure direct spread spectrum qpsk modulation chip rate 3.84 mcps",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In WCDMA all users share the same frequency at the same time.",
+      "kind": "fact",
+      "source": {
+        "title": "UMTS Terrestrial Radio Access (UTRA); Concept evaluation (UMTS 30.06)",
+        "publication": "ETSI TR 101 146",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+        "locator": "WCDMA concept description, PDF page 16",
+        "excerpt": "all users share the same frequency simultaneously and a packet user can instantly be placed on short hold if a higher priority user urgently needs the resource.",
+        "version": "V3.0.0 (1997-12)",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b1a51afd4edabcc05a93d138d076aa7f5db6da0eadfb2564a42ee52758248dc8"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "each service provider can deploy multiple 5mhz carriers at same cell site – each 5 mhz shared by multiple subscribers using cdma",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Different phones (UEs) are separated by codes; in FDD these are scrambling codes drawn from defined code families.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.3, PDF page 10",
+        "excerpt": "for separating different ues the following code families are defined. - fdd mode: gold codes with 10 ms period, or alternatively s(2) codes 256 chip period.",
+        "version": "V3.4.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "separates transmissions from different sources – uplink effect: separate mobiles from each other – downlink effect: separate base stations from each other",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Channels sent by one source are separated by a second kind of code, the channelisation code. On the downlink this is how users within one cell are told apart (shown by the cross-check).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.3, PDF page 9",
+        "excerpt": "for separating channels from same source, channelisation codes derived with the code tree structure as given in ts 25.213 and 25.223 are used.",
+        "version": "V3.4.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 9",
+          "excerpt": "uplink: separation of terminals downlink: separation of downlink connections of different users within one cell",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "WCDMA operates with a frequency reuse of one: neighbouring cells can use the same frequency.",
+      "kind": "fact",
+      "source": {
+        "title": "UMTS Terrestrial Radio Access (UTRA); Concept evaluation (UMTS 30.06)",
+        "publication": "ETSI TR 101 146",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+        "locator": "WCDMA concept description, PDF page 12",
+        "excerpt": "the wcdma system operates with a frequency re-use of one. soft handover enables this, and gives capacity and coverage gains compared to hard handover.",
+        "version": "V3.0.0 (1997-12)",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b1a51afd4edabcc05a93d138d076aa7f5db6da0eadfb2564a42ee52758248dc8"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4",
+          "publication": "Tse and Viswanath (Cambridge University Press)",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "clause 4.1, PDF page 3",
+          "excerpt": "the key feature of these systems is universal frequency reuse: the same spectrum is used in every cell. however, simultaneous transmissions can now interfere with each other",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The resource that WCDMA users share is transmit power: a user who takes more power takes more of the resource.",
+      "kind": "fact",
+      "source": {
+        "title": "UMTS Terrestrial Radio Access (UTRA); Concept evaluation (UMTS 30.06)",
+        "publication": "ETSI TR 101 146",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+        "locator": "WCDMA concept description, PDF page 16",
+        "excerpt": "in wcdma the resource is total transmitted power. the more power the more resource a user takes.",
+        "version": "V3.0.0 (1997-12)",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b1a51afd4edabcc05a93d138d076aa7f5db6da0eadfb2564a42ee52758248dc8"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "Each cell has one primary scrambling code, so on the downlink the primary scrambling code belongs to the cell and not to an individual phone.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI / 3GPP",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/18.00.00_60/ts_125213v180000p.pdf",
+        "locator": "clause 5.2.2",
+        "excerpt": "Each cell is allocated one and only one primary scrambling code.",
+        "version": "V18.0.0",
+        "release": "Release 18",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:1793577198559a264f4e1aaf32e58b9047cb8ff227b9ee5f18d12ff8cb5bc6d9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "Admission control looks at interference on the uplink and at power on the downlink.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.430: UTRAN Iub interface: general aspects and principles",
+        "publication": "ETSI / 3GPP",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125430/15.00.00_60/ts_125430v150000p.pdf",
+        "locator": "clause 5.2.6.6",
+        "excerpt": "The Admission Control function based on uplink interference and downlink power is located in the CRNC.",
+        "version": "V15.0.0",
+        "release": "Release 15",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:61e67f4d8933b5e3fe1f152f38c805c78b8b016ae445123bf466579da2bb2539"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Each user gets their own frequency.' In WCDMA users share one carrier of about 5 MHz at the same time (c03).",
+    "'Each user gets one unique code that does everything.' There are two layers: channelisation codes separate channels from one source, and scrambling codes separate sources. On the downlink, users in one cell are told apart by channelisation codes, not by separate scrambling codes (c04, c05).",
+    "'3.84 Mchip/s is the user's data rate.' It is the chip rate of the spreading code. User bit rates vary with the spreading factor (TS 25.201 clause 4.2.1).",
+    "'WCDMA is never time-divided.' The TDD mode also uses time slots (TS 25.201 clause 4.2.1). The explainer should be read as describing FDD, or say 'codes' without claiming codes are the only separator.",
+    "'Codes are all perfectly orthogonal, so users never interfere.' Users on a shared frequency do interfere (Tse and Viswanath, chapter 4). Do not draw them as perfectly isolated.",
+    "'Orthogonal codes separate all the phones on the uplink.' Orthogonal channelisation codes separate channels from the same source. Phones are separated from each other by scrambling codes."
+  ],
+  "surprising_facts": [
+    "Neighbouring cells can use the very same frequency: WCDMA runs with a frequency reuse of one.",
+    "The shared resource is not a time slot or a frequency slice but transmit power (from the 1997 concept evaluation).",
+    "The name 'wideband' comes from the roughly 5 MHz spread. The earlier cdmaOne system used about 1.23 MHz (Steer, Microwave and RF Design I, section 5.16)."
+  ],
+  "visual_opportunities": [
+    "One 5 MHz block with several users' signals stacked on top of each other, all active at once, each in its own colour or pattern that stands for its code.",
+    "A room where many conversations happen at once in different languages: a listener tuned to one code picks it out and hears the others as background noise. Label it as an analogy.",
+    "A side-by-side of a narrow 1.23 MHz bar and a wide 5 MHz bar to explain 'wideband'.",
+    "A narrow data signal being multiplied by a fast code and spreading out to fill 5 MHz, then the same code collapsing it back at the receiver.",
+    "Neighbouring hexagonal cells all shaded the same colour to show reuse of one.",
+    "A shared power 'budget' bar that each user takes a slice of."
+  ]
+}

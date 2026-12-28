@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T089",
+  "inputs_hash": "sha256:ae9373c9f21e627a7416ed487e973bdcc9822fe5baaeb57479253ce6bffebc1b",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "With HSUPA, a 3G phone can tell the network it's unhappy using one bit. Unhappy about what?",
+      "framework": "Odd fact plus open question",
+      "payoff_beat": "The last beat answers it: the phone is not satisfied with its current serving grant.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In 3G enhanced uplink, what tells a phone the most uplink resources it may use for scheduled data?",
+      "framework": "Direct question",
+      "payoff_beat": "A scheduling grant sent on the downlink.",
+      "supporting_claim_ids": [
+        "c05",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A 3G uplink packet arrives with errors. What does HSUPA do next?",
+      "framework": "Problem scenario",
+      "payoff_beat": "Hybrid ARQ rapidly retransmits it between the phone and the Node B.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: what can the Node B control in HSUPA, and who sets its limits?",
+      "framework": "Interview prompt",
+      "payoff_beat": "The set of transport format combinations the phone may choose from, within limits set by the RNC.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Release 99 uplink used intervals of 10 milliseconds or more. What did enhanced uplink add?",
+      "framework": "Before and after",
+      "payoff_beat": "A 2 ms transmission time interval, mandatory only for certain UE categories.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one idea: the Node B gains a direct role in uplink sending. The happy bit opens a real question that the serving grant answers at the end. The grant line is limited to scheduled data because non-scheduled transmissions do not need a scheduling command. TTI lengths and peak rates are left out of the narration because they depend on UE category and would turn the story into a feature list."
+}

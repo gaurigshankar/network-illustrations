@@ -27,7 +27,7 @@ export function mount(root, params = {}) {
     let k = -1; stages.forEach((s, i) => { if (t >= s.t) k = i; });
     const s = k >= 0 ? stages[k] : { label: '', mains: true, rect: true, batt: 'charge', load: true };
     const on = { m: s.mains, r: s.rect && true, l: s.load, b: s.batt !== 'idle' };
-    const col = (ok, alarm) => (ok ? '#38bdf8' : alarm ? '#7f1d1d' : '#334155');
+    const col = (ok, alarm) => (ok ? '#38bdf8' : alarm ? '#ef4444' : '#334155');
     L.m.base.setAttribute('stroke', col(on.m)); L.r.base.setAttribute('stroke', col(on.r)); L.l.base.setAttribute('stroke', col(on.l)); L.b.base.setAttribute('stroke', col(on.b));
     boxes.mains.setAttribute('stroke', s.mains ? '#38bdf8' : '#ef4444'); boxes.rect.setAttribute('stroke', s.rect ? '#38bdf8' : '#ef4444');
     boxes.bus.setAttribute('stroke', '#38bdf8'); boxes.load.setAttribute('stroke', s.load ? '#38bdf8' : '#ef4444'); boxes.batt.setAttribute('stroke', s.batt === 'discharge' ? '#fbbf24' : '#38bdf8');

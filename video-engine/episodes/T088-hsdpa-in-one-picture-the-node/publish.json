@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T088",
+  "inputs_hash": "sha256:0e6a195d47215581509cc5cb72200a4a21989928e79ad31b55bacb45c0f19457",
+  "titles": [
+    "HSDPA Explained: Why the Node B Schedules",
+    "MAC-hs in HSDPA: Scheduling in the Node B",
+    "HSDPA Scheduling, HARQ and the 2 ms TTI"
+  ],
+  "descriptions": {
+    "youtube": "Why does HSDPA schedule in the Node B? This short follows the mechanism: MAC-hs, channel quality feedback, modulation choice, the 2 ms interval and hybrid ARQ.\n\nWhat is simplified or left out:\n- This describes Release 5 HSDPA. The fixed 2 ms interval is stated for FDD.\n- \"Phone\" means the UE. QPSK support is mandatory in the UE, while 16QAM depends on UE capability.\n- The combining scheme is based on incremental redundancy, with Chase combining treated as a particular case of it.\n- PDCP, RLC and MAC-d are unchanged from the Release 99 and Release 4 architecture. The video does not show this.\n- Channel coding adaptation, scheduling algorithms, control channels, user speeds and HSPA+ are not covered.\n\nSources:\n- 3GPP TS 25.308, UTRA HSDPA; Overall description; Stage 2 (Rel-5), clauses 5.1, 5.2, 5.3 and 7\n- 3GPP TR 25.950, UTRA high speed downlink packet access (Rel-4), clause 6.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Why does HSDPA schedule in the Node B? So the scheduler can work with the most recent channel information. MAC-hs handles scheduling and hybrid ARQ there, and in FDD the transmission interval is 2 ms. Release 5 view, simplified. Sources: 3GPP TS 25.308 and TR 25.950. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#HSDPA",
+    "#3G",
+    "#UMTS",
+    "#WCDMA",
+    "#NodeB",
+    "#HARQ",
+    "#Telecom",
+    "#RAN",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "One detail the video skips: RLC did not move to the Node B. In Release 5, PDCP, RLC and MAC-d are unchanged from the Release 99 and Release 4 architecture. MAC-hs is the new entity. Source: 3GPP TS 25.308, clause 5.1.",
+  "engagement_question": "In an interview, how would you explain why HSDPA scheduling sits in the Node B?",
+  "references": [
+    "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2, clause 5.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+    "HSDPA Test and Measurement Requirements (1MA82), PDF page 4: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+    "3GPP TR 25.950: UTRA high speed downlink packet access, clause 6.1, PDF page 9: https://www.etsi.org/deliver/etsi_tr/125900_125999/125950/04.00.00_60/tr_125950v040000p.pdf",
+    "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2, clause 5.3, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+    "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2, clause 5.2 (uplink signalling), PDF page 13: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+    "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2, clause 7, PDF page 19: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T088-hsdpa-in-one-picture-the-node/20261227T142136Z-d71bd2/cover.png"
+}

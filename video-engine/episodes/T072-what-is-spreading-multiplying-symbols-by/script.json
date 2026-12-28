@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "topic_id": "T072",
+  "inputs_hash": "sha256:9894e57760355e151c1ab15303c8f833dff9143879e27208747edac923413754",
+  "learning_outcome": "The viewer can explain that WCDMA spreading multiplies modulation symbols by a faster code to make chips, and that channel coding is a separate process that turns bits into more bits.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In WCDMA, one data symbol leaves the spreader as several chips. Is that channel coding?",
+      "claim_ids": [
+        "c01",
+        "c06"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Channel coding works on bits. Rate one-third turbo coding turns one hundred bits into three hundred twelve.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "curiosity",
+      "narration": "Spreading works on symbols. On downlink data channels, the modulation mapper comes first, then channelisation.",
+      "claim_ids": [
+        "c04",
+        "c08"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Channelisation multiplies the symbols by a faster code, called an OVSF code.",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "OVSF",
+          "say": "O V S F"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "At spreading factor four, each symbol becomes four chips, and the signal's bandwidth grows.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c06"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So, no. Coding makes more bits. Spreading turns symbols into chips.",
+      "claim_ids": [
+        "c01",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

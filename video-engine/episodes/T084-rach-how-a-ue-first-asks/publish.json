@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T084",
+  "inputs_hash": "sha256:9fda069eca2bdadd5e154ea6a3e5954bfcb3570300aaf61b176ab8934449119d",
+  "titles": [
+    "3G RACH in UMTS FDD: How a UE Asks for Access",
+    "RACH Preamble and Power Ramping in UMTS FDD",
+    "UMTS FDD Random Access: Preamble Before RRC Request"
+  ],
+  "descriptions": {
+    "youtube": "How does a phone ask a 3G UMTS FDD network for a connection on a channel that carries a collision risk? This short follows one random access attempt: the preamble, the retry at higher power, the acknowledgement, and the RRC Connection Request.\n\nSimplified or left out:\n- This covers UMTS FDD as described in Release 99 specifications. It does not describe UMTS TDD, LTE or 5G random access.\n- The first preamble power is calculated from primary CPICH transmit power, measured CPICH RSCP, uplink interference and a constant. The narration mentions the pilot part.\n- The narration covers the case where no acquisition indicator is detected. Negative indicators and the conditions for ending the attempt are left out.\n- The power step applies to the commanded preamble power.\n- Signatures (at most 16), access service classes and the details of the PRACH message part are not narrated.\n\nSources (3GPP, Release 99):\n- TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)\n- TS 25.214: Physical layer procedures (FDD)\n- TS 25.321: Medium Access Control (MAC) protocol specification\n- TS 25.331: Radio Resource Control (RRC) protocol specification\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Knock first, then ask. In UMTS FDD, the UE starts random access with a short preamble. If it detects no answer, it normally tries the next available slot, one power step higher. Once the preamble is acknowledged, the RRC Connection Request goes out.\n\nScope: UMTS FDD, Release 99. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#RACH",
+    "#UMTS",
+    "#3G",
+    "#WCDMA",
+    "#Telecom",
+    "#RandomAccess",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Scope note: this is UMTS FDD, based on Release 99 specs. The first preamble power is primary CPICH transmit power minus measured CPICH RSCP, plus uplink interference, plus a constant. The narration mentions the pilot part and leaves out negative acquisition indicators.",
+  "engagement_question": "Which step of UMTS FDD random access do you find hardest to explain in an interview: initial power, ramping, or the acknowledgement?",
+  "references": [
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), clause 4.1.2.4, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), clause 5.2.2.1.2, PDF page 14: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+    "Performance Analysis of the Random Access Procedure in WCDMA, section 2, PDF page 3: http://www.netlab.tkk.fi/opetus/s38149/s02/reports/RACH_jn.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 8.5.7 (open loop power control, FDD), PDF page 219: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "UMTS/WCDMA Handbook: Time Domain Power, RACH procedure section, 'preamble power': https://www.sharetechnote.com/html/Handbook_UMTS_WCDMA_TimeDomainPower.html",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 6.1, steps 6 and 6.1, PDF page 30: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "UMTS/WCDMA Handbook: Time Domain Power, RACH procedure section, 'rach preamble': https://www.sharetechnote.com/html/Handbook_UMTS_WCDMA_TimeDomainPower.html",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 6.1, step 6.3, PDF page 30: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "Performance Analysis of the Random Access Procedure in WCDMA, section on PRACH transmission procedure, PDF page 4: http://www.netlab.tkk.fi/opetus/s38149/s02/reports/RACH_jn.pdf",
+    "3GPP TS 25.321: Medium Access Control (MAC) protocol specification, clause 11.2 (RACH transmission control), PDF page 31: https://www.etsi.org/deliver/etsi_ts/125300_125399/125321/03.17.00_60/ts_125321v031700p.pdf",
+    "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification, clause 8.1.3 (RRC connection establishment, initiation), PDF page 67: https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+    "UMTS/WCDMA Handbook: Time Domain Power, RACH procedure section: https://www.sharetechnote.com/html/Handbook_UMTS_WCDMA_TimeDomainPower.html"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T084-rach-how-a-ue-first-asks/20261227T133149Z-8d05d4/cover.png"
+}

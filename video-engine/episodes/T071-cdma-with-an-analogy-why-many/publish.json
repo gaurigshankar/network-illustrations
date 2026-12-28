@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T071",
+  "inputs_hash": "sha256:286b9f3502c04fea527847a8dfd81294969b9990b28c919aa4921eb194c16d8e",
+  "titles": [
+    "CDMA Explained: How Many Calls Share One Channel",
+    "CDMA Analogy: Where the Crowded Room Breaks Down",
+    "WCDMA Spreading Codes and Soft Capacity Explained"
+  ],
+  "descriptions": {
+    "youtube": "How do many calls share one 3G radio channel? This short uses the crowded-room analogy for CDMA, then shows where it breaks down.\n\nWhat is simplified or left out:\n- The languages analogy is only a picture. Downlink channelisation codes are orthogonal by design when they share a scrambling code, and multipath makes that orthogonality imperfect. Codes used under different scrambling codes are not orthogonal to each other.\n- The video describes classic 3G (UMTS FDD, wideband CDMA), not other CDMA systems.\n- Two code families are treated as one idea. Channelisation codes separate channels from the same source. Scrambling codes do a different job: on the FDD uplink, Gold codes, or alternatively short S(2) codes, separate different phones; on the downlink, each cell has its own allocated primary scrambling code.\n- Power control is not covered. It is needed partly because of the near-far problem, and on the downlink it adjusts transmit power to hold a target signal-to-interference ratio. That is why the video says a new call can affect quality, not that it must.\n\nSources:\n- 3GPP TS 25.201, Physical layer - general description (Rel-99)\n- 3GPP TS 25.213, Spreading and modulation (FDD) (Rel-99)\n- 3GPP TS 25.214, V3.1.1 (downlink power control)\n- 3GPP TR 25.942, RF system scenarios (Rel-16)\n- 3GPP TR 25.922, Radio resource management strategies (Rel-7)\n- ETSI TR 102 277, V1.2.1 (orthogonality under different scrambling codes)\n- ETSI TR 101 865, satellite UMTS report (background on power control)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Many calls, one 3G channel. Think of a crowded room where each pair speaks its own language. Then see where that picture breaks: one cell's downlink codes are normally orthogonal, radio echoes make that imperfect, and each new call raises interference for the others. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#CDMA",
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#Telecom",
+    "#RFEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Where the analogy stops: languages are not orthogonal, but downlink channelisation codes under the same scrambling code are designed to be. Scrambling codes do a separate job. On the FDD uplink they tell phones apart (Gold codes, or alternatively short S(2) codes, 3GPP TS 25.201). On the downlink, each cell is allocated one primary scrambling code (3GPP TS 25.213).",
+  "engagement_question": "How would you explain soft capacity to someone in an interview?",
+  "references": [
+    "3GPP TS 25.201: Physical layer - general description, clause 4.2.1, PDF page 9: https://www.etsi.org/deliver/etsi_TS/125200_125299/125201/03.00.01_60/ts_125201v030001p.pdf",
+    "TELCOM 2720 slides 9: IS-95 (cdmaOne); teaches IS-95 (1.25 MHz), not UMTS, PDF page 6: https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 4.1 (uplink overview), PDF page 8: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "Fundamentals of Wireless Communication, chapter 4 (IS-95 based), section 4.3, PDF page 16: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 5.2.1, PDF page 20: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "TELCOM 2720 slides 9: IS-95 (cdmaOne); Walsh codes, not OVSF, PDF page 20: https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+    "3GPP TR 25.942: RF system scenarios, clause 5.1.6.3.2 (SIR calculation in downlink), PDF page 31: https://www.etsi.org/deliver/etsi_TR/125900_125999/125942/16.00.00_60/tr_125942v160000p.pdf",
+    "3GPP TR 25.922: Radio resource management strategies, clause 6.1, PDF page 43: https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/07.01.00_60/tr_125922v070100p.pdf",
+    "TELCOM 2720 slides 9: IS-95 (cdmaOne), PDF page 32: https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+    "ETSI TR 102 277, section 7.1, page 51: https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+    "3GPP TS 25.213: Spreading and modulation (FDD), clause 5.2.2, PDF page 21: https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+    "3GPP TS 25.214, clause 5.2.1.2.1: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.01.01_60/ts_125214v030101p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T071-cdma-with-an-analogy-why-many/20261227T015936Z-80024a/cover.png"
+}

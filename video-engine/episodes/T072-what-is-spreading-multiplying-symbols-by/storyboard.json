@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "topic_id": "T072",
+  "inputs_hash": "sha256:436ceffc500f7fc9174a4da9b309d6111295b121a133ace0ce4e63210abe771b",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Is WCDMA spreading channel coding?",
+    "scene_module": "radio-band",
+    "params": {
+      "title": "Coding or spreading?",
+      "view": "spread",
+      "before": {
+        "t": 0,
+        "label": "Data symbols"
+      },
+      "after": {
+        "t": 0.1,
+        "label": "Chips"
+      },
+      "width": "wider band",
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.2,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "Is this channel coding?",
+        "view": "spread",
+        "before": {
+          "t": 0.3,
+          "label": "One data symbol"
+        },
+        "after": {
+          "t": 2.6,
+          "label": "Several chips"
+        },
+        "width": "wider band",
+        "duration": 6.2
+      },
+      "on_screen_text": "One symbol, several chips. Channel coding?",
+      "visual": "A narrow, tall signal block for the data symbol becomes a low, wide band of chips on a frequency axis. The picture is marked not to scale.",
+      "animation": "The block appears at 0.3 s and widens at 2.6 s. The question in the on-screen text holds to the end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.9,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Channel coding: bits",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "100 bits",
+            "detail": "information bits, K = 100"
+          },
+          {
+            "t": 2.4,
+            "label": "Turbo coder",
+            "detail": "rate 1/3: 3K + 12"
+          },
+          {
+            "t": 4.8,
+            "label": "312 bits",
+            "detail": "coded bits"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "Bits in, more bits out",
+      "visual": "Three stacked cards: 100 information bits, the rate-1/3 turbo coder with its 3K+12 rule, and 312 coded bits.",
+      "animation": "Cards light in turn at 0.3 s, 2.4 s and 4.8 s. Earlier cards stay visible so 100 and 312 can be compared.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.4,
+      "scene_module": "hop-path",
+      "params": {
+        "title": "Downlink data channels",
+        "nodes": [
+          {
+            "id": "map",
+            "label": "Mod mapper"
+          },
+          {
+            "id": "ch",
+            "label": "Channelisation"
+          }
+        ],
+        "hopTimes": [
+          0.4,
+          4.4
+        ],
+        "showHop": false,
+        "duration": 5.4
+      },
+      "on_screen_text": "Downlink data: mapper, then channelisation",
+      "visual": "A two-step flow titled for downlink data channels: the modulation mapper, then channelisation. Later downlink stages are left out.",
+      "animation": "The modulation mapper lights at 0.4 s. The marker travels on and reaches channelisation at 4.4 s, as the narration names it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 4.8,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "Channelisation",
+        "view": "spread",
+        "before": {
+          "t": 0.3,
+          "label": "Data symbols"
+        },
+        "after": {
+          "t": 2.4,
+          "label": "Chips: × OVSF code",
+          "text": "a multiplication"
+        },
+        "width": "wider band",
+        "duration": 4.8
+      },
+      "on_screen_text": "OVSF: orthogonal variable spreading factor",
+      "visual": "The data-symbol signal block is multiplied by an OVSF code and becomes a wider, lower band of chips, marked not to scale. No I or Q branch is drawn, so nothing suggests which codes the branches use.",
+      "animation": "The symbol block appears at 0.3 s. At 2.4 s, as the faster code is named, it widens into chips labelled with the OVSF multiplication.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.8,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "1 symbol = 4 chips",
+        "view": "share",
+        "total": "One symbol duration",
+        "names": [
+          "Chip 1",
+          "Chip 2",
+          "Chip 3",
+          "Chip 4"
+        ],
+        "stages": [
+          {
+            "t": 0.5,
+            "shares": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "text": "SF 4: four chip intervals"
+          },
+          {
+            "t": 2.6,
+            "shares": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "text": "Each: symbol × code value"
+          },
+          {
+            "t": 4.3,
+            "shares": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "text": "Signal bandwidth grows"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "SF = chips per data symbol",
+      "visual": "A bar labelled as one symbol duration is divided into four equal chip intervals, Chip 1 to Chip 4. The quarters are time, not parts of the symbol's value: each interval carries the symbol times its code value.",
+      "animation": "The symbol-duration bar with four chip intervals appears at 0.5 s. The line under it changes to symbol × code value at 2.6 s, then to signal bandwidth grows at 4.3 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.2,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "No: two different jobs",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Coding: more bits",
+            "detail": "100 bits → 312 bits"
+          },
+          {
+            "t": 2.2,
+            "label": "Spreading: chips",
+            "detail": "symbols → chips"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Coding: more bits. Spreading: symbols to chips.",
+      "visual": "Two cards answer the opening question side by side in order: coding turns 100 bits into 312 bits, and spreading turns symbols into chips.",
+      "animation": "The coding card, with the b02 result, lights at 0.3 s. The spreading card lights at 2.2 s as the second sentence starts, with the first still visible.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

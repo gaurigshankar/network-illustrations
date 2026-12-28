@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T068",
+  "inputs_hash": "sha256:5b4c5bf0e4446006dea7425180fc20aad49b76ddebd7a46a04f068956aa2dc0f",
+  "titles": [
+    "3G Packet Path After PDP Activation",
+    "How an IP Packet Crosses a 3G Network",
+    "RNC, SGSN, GGSN: The 3G User Plane Path"
+  ],
+  "descriptions": {
+    "youtube": "Follow one IP packet from a 3G phone to the internet after PDP context activation in Release 99 UMTS: Node B, RNC, SGSN, GGSN.\n\nWhat is simplified or left out:\n- Attach and PDP context activation are assumed to be complete.\n- The radio part describes a Rel-99 dedicated channel (DCH) without macrodiversity. There, the physical layer ends at the Node B, while PDCP, RLC and MAC run between the phone and the serving RNC. Macrodiversity and other channel types are not covered.\n- The path shown has user data passing through the SGSN. From Rel-7, an optional Direct Tunnel lets the SGSN set up the user-plane tunnel directly between the RAN and the GGSN.\n- GTP-U tunnels are defined per PDP context in the SGSN and GGSN, and per radio access bearer in the RNC. The video does not go into that detail.\n\nSources:\n- 3GPP TS 23.060 (Rel-99, clauses 5.6.2.1 and 9.1; Rel-7, clause 15.6)\n- 3GPP TS 25.301 (Rel-99, clause 5.6.1, including Figure 12)\n- 3GPP TS 29.060 (Rel-99, clause 3.1)\n- 3GPP TS 29.061 (Rel-99, clause 11)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "PDP context active. Now where does the IP packet go?\n\nIn Release 99 UMTS: Node B, RNC, SGSN, GGSN, then the internet. On a dedicated channel, PDCP, RLC and MAC run between the phone and the serving RNC. From there, GTP-U tunnels carry the packet across the core.\n\nSimplified: Rel-99 dedicated channel without macrodiversity, with user data passing through the SGSN. An optional Direct Tunnel from Rel-7 can change that."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#GPRS",
+    "#GTP",
+    "#Telecom",
+    "#PacketCore",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Release note: this is the Release 99 path, with user data passing through the SGSN. From Rel-7, an optional Direct Tunnel lets the SGSN set up the user-plane tunnel straight between the RNC and the GGSN. Source: 3GPP TS 23.060, Rel-7, clause 15.6.",
+  "engagement_question": "With Direct Tunnel in use, which box drops out of the user data path?",
+  "references": [
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 9.1, PDF page 118: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, section 1.3.1, PDF page 5: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 25.301: Radio Interface Protocol Architecture, clause 5.6.1, Figure 12, PDF page 30: https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+    "High-speed downlink packet access (book chapter, WCDMA textbook excerpt), section 11.3, PDF page 4: https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 5.6.2.1, PDF page 29: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, section 1.5.1, PDF page 10: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 29.060: GPRS Tunnelling Protocol (GTP) across the Gn and Gp interface, clause 3.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/03.19.00_60/ts_129060v031900p.pdf",
+    "GGSN Administration Guide, StarOS 21.28: GGSN overview, Supported Interfaces, Gn: https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/ggsn-admin/21-28-ggsn-admin/m_ggsnoview.html",
+    "3GPP TS 29.061: Interworking between the PLMN supporting packet based services and Packet Data Networks, clause 11 (IP / Gi reference point), PDF page 14: https://www.etsi.org/deliver/etsi_ts/129000_129099/129061/03.14.01_60/ts_129061v031401p.pdf",
+    "3GPP TS 25.301: Radio Interface Protocol Architecture, Clause 5.6.1, PDF pages 29–30: https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T068-after-pdp-activation-where-an-ip/20261227T034700Z-795c95/cover.png"
+}

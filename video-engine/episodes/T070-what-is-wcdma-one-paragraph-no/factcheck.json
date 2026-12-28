@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "topic_id": "T070",
+  "content_hash": "sha256:f146764bedc480a2f30515579a4f3e0b7b1ab57fd4513d10ada0a035c4403be3",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "On the FDD downlink, channelisation codes separate dedicated channels sent at the same time under the same scrambling code.",
+      "problem": "This generalisation has exceptions. E-RGCH and E-HICH assigned to the same UE share both the channelisation code and scrambling code, and use signature sequences for separation. This wording occurs in both the YouTube description and the short version.",
+      "correction": "On the FDD downlink, distinct channelisation codes can separate simultaneous dedicated physical channels under the same scrambling code, such as DPCHs for different UEs.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/18.00.00_60/ts_125213v180000p.pdf",
+      "locator": "3GPP TS 25.213 Release 18, clauses 5.2.1 and 5.2.2, printed page 41",
+      "source_quote": "the E-RGCH and E-HICH assigned to a UE shall be configured with the same channelisation code.",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "In its FDD mode, scrambling codes separate one phone from another.",
+          "problem": "This omits the transmission direction. UE-specific scrambling codes distinguish dedicated uplink transmissions. On the downlink, scrambling codes primarily distinguish cells, while channelisation codes distinguish simultaneous physical channels within a cell. The on-screen label 'Each phone: its own scrambling code' reinforces the overgeneralisation.",
+          "correction": "In the FDD uplink, scrambling codes distinguish signals from different phones. Label the illustration 'Uplink scrambling codes'.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/18.00.00_60/ts_125213v180000p.pdf",
+          "locator": "3GPP TS 25.213 V18.0.0, clauses 4.3.2 and 5.2.2",
+          "source_quote": "Each cell is allocated one and only one primary scrambling code.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.213 quote ties the primary scrambling code to the cell, so scrambling codes that separate phones are an uplink matter. The narration now says 'In the FDD uplink'. The storyboard step should relabel the picture 'Uplink scrambling codes'."
+        },
+        {
+          "finding": "F2",
+          "where": "b05",
+          "severity": "major",
+          "quote": "The shared resource is transmit power. A user who takes more power takes more of it.",
+          "problem": "The narration and fixed power bar imply that phones share one fixed transmit-power budget. That model applies to downlink transmission from a base station. On the uplink, phones have individual transmit-power limits and contribute to the interference experienced at the receiver. The preceding uplink illustrations make this distinction particularly important.",
+          "correction": "Downlink users share the base station's transmit-power budget. Uplink capacity is limited by interference. Relabel the bar 'Downlink power budget' and illustrate allocation of that budget.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125430/15.00.00_60/ts_125430v150000p.pdf",
+          "locator": "3GPP TS 25.430 V15.0.0, clause 5.2.6.6",
+          "source_quote": "The Admission Control function based on uplink interference and downlink power is located in the CRNC.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.430 quote pairs uplink with interference and downlink with power, so the shared-power line is limited to the downlink. The proposed sentence that uplink capacity is limited by interference is not added, because the quote does not state it directly. The storyboard step should relabel the bar 'Downlink transmit power'."
+        },
+        {
+          "finding": "F3",
+          "where": "b06",
+          "severity": "blocker",
+          "quote": "all at once, no turns",
+          "problem": "WCDMA permits simultaneous transmissions, but does not prohibit time sharing. HSDPA schedules shared downlink channels among users over successive transmission intervals. Even the cited 1997 concept report allows packet users to be temporarily placed on hold.",
+          "correction": "Multiple users can transmit simultaneously.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125950/04.00.00_60/tr_125950v040000p.pdf",
+          "locator": "3GPP TR 25.950 V4.0.0, clause 6.3, page 10. Standardised scheduling is also specified in TS 25.308, clauses 6.2.3 and 8.1.1.",
+          "source_quote": "shared by users at least in the time domain and possibly also in the code domain.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "'No turns' is not supported by any claim, and the verified TR 25.950 quote shows sharing in the time domain on HSDPA. The label is for the storyboard step to correct, for example 'many phones at once'. The closing narration also said 'shared time', which could be heard as taking turns, so it now says many phones can use one frequency at once."
+        },
+        {
+          "finding": "F4",
+          "where": "publish",
+          "severity": "major",
+          "quote": "In FDD mode, scrambling codes separate the phones",
+          "problem": "Both the Instagram caption and short version repeat the unqualified scrambling-code claim. FDD downlink physical channels can share a cell's scrambling code.",
+          "correction": "In the FDD uplink, scrambling codes distinguish different phones. Channelisation codes distinguish physical channels from the same transmitter.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/12.00.00_60/ts_125213v120000p.pdf",
+          "locator": "3GPP TS 25.213 V12.0.0, clause 5.2.2",
+          "source_quote": "Each cell is allocated one and only one primary scrambling code.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same evidence as F1. The Instagram caption and pinned comment now limit the scrambling-code statement to the FDD uplink."
+        },
+        {
+          "finding": "F5",
+          "where": "publish",
+          "severity": "major",
+          "quote": "The shared resource is transmit power.",
+          "problem": "The Instagram caption repeats the power-budget generalisation without distinguishing uplink interference from downlink transmit power.",
+          "correction": "Downlink users share base-station transmit power, while uplink capacity is limited by interference.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125430/05.03.00_60/ts_125430v050300p.pdf",
+          "locator": "3GPP TS 25.430 V5.3.0, clause 5.2.6.6",
+          "source_quote": "Node B shall report uplink interference measurements and downlink power information over the Iub.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same evidence as F2. The caption now limits shared transmit power to the downlink. The uplink capacity statement is left out because the quote mentions interference measurements, not a capacity limit."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "In the FDD uplink, scrambling codes separate one phone from another.",
+          "problem": "This describes dedicated uplink transmissions. Random-access transmissions can use shared, cell-associated scrambling codes, so the statement is too broad.",
+          "correction": "On the dedicated FDD uplink, scrambling codes separate one phone from another. Apply the same qualification to the on-screen and published text.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/18.00.00_60/ts_125213v180000p.pdf",
+          "locator": "3GPP TS 25.213 Release 18, clauses 4.3.2.4 and 4.3.3.2",
+          "source_quote": "The 8192 PRACH preamble scrambling codes are divided into 512 groups with 16 codes in each group.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.213 quote shows PRACH preamble scrambling codes are organised in groups of 16, separately from the per-phone codes the line describes, so 'the FDD uplink' was too broad. Narrowed to dedicated FDD uplink channels in the narration, description, caption and pinned comment. The storyboard should apply the same qualifier to the b03 on-screen text and step labels."
+        },
+        {
+          "finding": "F2",
+          "where": "b05",
+          "severity": "minor",
+          "quote": "One fixed bar, the base station's downlink power budget, split between three users. User A's slice grows and the others shrink.",
+          "problem": "The illustration allocates the entire base-station power budget to individual users, overlooking common-channel transmissions. Increasing one user's power requires reducing other allocations only when the available budget is exhausted.",
+          "correction": "Label the bar 'Available user power' and identify it as a fully allocated example.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125433/18.00.00_60/ts_125433v180000p.pdf",
+          "locator": "3GPP TS 25.433 Release 18, clause 8.2.12.2, Cell Setup",
+          "source_quote": "the total maximum output power in the cell shall not be above this value.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture problem: the bar should be labelled 'Available user power' and shown as a fully allocated example, because a cell's power budget also covers more than individual users. The narration only says users share transmit power and that more power takes more of the resource, which c07 supports, so the story text is unchanged. The storyboard step should correct the bar label, on-screen text and visual description."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "major",
+          "quote": "channelisation codes tell users within a cell apart.",
+          "problem": "This generalisation overlooks secondary scrambling codes. Within one FDD cell, physical channels can use different scrambling codes. Channelisation codes alone therefore do not universally distinguish users throughout that cell. The same problem occurs in the short version.",
+          "correction": "On the FDD downlink, channelisation codes distinguish simultaneously transmitted dedicated physical channels using the same scrambling code.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/18.00.00_60/ts_125211v180000p.pdf",
+          "locator": "3GPP TS 25.211 Release 18, clause 5, Physical channels and physical signals",
+          "source_quote": "Physical channels are defined by a specific carrier frequency, scrambling code, channelization code (optional)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.211 quote defines a physical channel by carrier, scrambling code and channelisation code together, so channelisation codes alone do not separate every user in a cell. The description and pinned comment now limit the statement to channels under the same scrambling code, and the description lists secondary scrambling codes as left out. The narration already says only that these codes separate channels from the same source, as c05 states, so that beat is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Beat b02 must show widening: use the new radio-band scene, view spread, width \"about 5 MHz\". Beat b05 must show one fixed total split between users: use radio-band, view share, where user A takes more and the others get less while the total stays the same. No squares or symbols in text. Keep the narration unless a claim requires a change.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture instruction, and its text says it was written by the assistant, not the author. The current storyboard already follows it: b02 uses radio-band spread with width 'about 5 MHz', and b05 uses radio-band share with one fixed total where User A takes more and the others get less. No claim requires a narration change, so the story stays as it is."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "3GPP TS 25.213, Spreading and modulation (FDD), clauses 4.3.3.2 and 5.2.2",
+          "problem": "Clause 4.3.3.2 covers random-access preamble scrambling. The relevant clause for dedicated uplink scrambling codes is 4.3.2.4. Clause 5.2.1 supports downlink channelisation.",
+          "correction": "3GPP TS 25.213, Spreading and modulation (FDD), clauses 4.3.1.1, 4.3.2.4, 5.2.1 and 5.2.2.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/19.00.00_60/ts_125213v190000p.pdf",
+          "locator": "Release 19, clause 4.3.3.2, page 35",
+          "source_quote": "The scrambling code for the PRACH preamble part is constructed from the long scrambling sequences.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted in part. The verified quote shows clause 4.3.3.2 covers the PRACH preamble scrambling code, which the video leaves out, so that clause is removed from the source list. Clause 5.2.2 stays, supported by claim c08. The proposed clauses 4.3.1.1, 4.3.2.4 and 5.2.1 are not added because no verified quote or claim excerpt shows what they contain."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is the closing line 'codes tell them apart' general enough to cover both directions: scrambling codes on dedicated FDD uplink channels, and channelisation codes under the same scrambling code on the downlink?",
+    "Is it fair to say that downlink users share transmit power without also describing uplink interference in the narration?",
+    "Is 'many phones use one frequency at the same time' clear enough for FDD, where uplink and downlink use separate carriers?",
+    "Which TS 25.213 clauses should be cited for dedicated uplink scrambling codes and downlink channelisation codes? A reviewer suggested 4.3.1.1, 4.3.2.4 and 5.2.1, but no quote from them was supplied."
+  ]
+}

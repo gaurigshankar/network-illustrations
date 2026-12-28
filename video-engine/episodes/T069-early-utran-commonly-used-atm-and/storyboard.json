@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "topic_id": "T069",
+  "inputs_hash": "sha256:ae8c321cdb4f56b8cbf021f106386e7efb2985e22561c2fe06ba19de46234f12",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Early UTRAN used ATM. Why an IP option?",
+    "scene_module": "net-map",
+    "params": {
+      "title": "Release 99 transport",
+      "labels": {
+        "iub": "ATM",
+        "iucs": "ATM",
+        "iups": "IP over ATM"
+      },
+      "reveal": {
+        "phones": 0,
+        "uu": 0,
+        "towers": 0,
+        "iub": 0,
+        "rnc": 0,
+        "iucs": 0,
+        "cs": 0,
+        "iups": 0,
+        "ps": 0
+      },
+      "focus": [
+        {
+          "t": 0,
+          "ids": [
+            "towers",
+            "iub",
+            "rnc",
+            "iucs",
+            "iups",
+            "cs",
+            "ps"
+          ]
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Release 99 transport",
+        "labels": {
+          "iub": "ATM",
+          "iucs": "ATM",
+          "iups": "IP over ATM"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0.2,
+          "towers": 0.3,
+          "rnc": 0.6,
+          "iub": 0.9,
+          "cs": 1.3,
+          "ps": 1.3,
+          "iucs": 1.7,
+          "iups": 1.7
+        },
+        "focus": [
+          {
+            "t": 0,
+            "ids": [
+              "phones",
+              "uu",
+              "towers",
+              "rnc"
+            ]
+          },
+          {
+            "t": 1.7,
+            "ids": [
+              "iub",
+              "iucs",
+              "iups"
+            ]
+          },
+          {
+            "t": 3.4,
+            "ids": [
+              "towers",
+              "iub",
+              "rnc",
+              "iucs",
+              "iups",
+              "cs",
+              "ps"
+            ]
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Release 99: ATM-based. How did IP-based transport become an option?",
+      "visual": "The 3G access network and both cores appear. Iub and Iu-CS are tagged ATM, and Iu-PS is tagged IP over ATM.",
+      "animation": "The network builds in time with the first sentence, then the transport tags light up as the question is asked.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.9,
+      "scene_module": "tunnel-view",
+      "params": {
+        "title": "One Iub, layered",
+        "top": {
+          "kind": "rnc",
+          "label": "RNC"
+        },
+        "bottom": {
+          "kind": "tower",
+          "label": "Node B"
+        },
+        "tunnels": [
+          {
+            "label": "Iub"
+          }
+        ],
+        "direction": "up",
+        "layers": [
+          "ATM",
+          "AAL2",
+          "DCH data"
+        ],
+        "stages": [
+          {
+            "t": 0.4,
+            "view": "flow",
+            "text": "Dedicated-channel data"
+          },
+          {
+            "t": 3.3,
+            "view": "inside",
+            "text": "DCH data on AAL2 over ATM"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "Release 99 Iub: AAL2 over ATM",
+      "visual": "A single Iub pipe joins Node B and RNC. One packet is then opened to show its layers: ATM outermost, AAL2 inside it, and dedicated-channel data in the middle.",
+      "animation": "Packets flow along the one pipe, then a packet opens into its nested layers as ATM and AAL2 are spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "One shared ATM connection",
+        "nodes": [
+          {
+            "id": "p1",
+            "kind": "phone",
+            "label": "User 1",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "p2",
+            "kind": "phone",
+            "label": "User 2",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "p3",
+            "kind": "phone",
+            "label": "User 3",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p1",
+            "to": "b",
+            "dashed": true
+          },
+          {
+            "from": "p2",
+            "to": "b",
+            "dashed": true
+          },
+          {
+            "from": "p3",
+            "to": "b",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "r"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.7,
+            "route": [
+              "p1",
+              "b",
+              "r"
+            ],
+            "text": "Short packets, low rate",
+            "kind": "packet"
+          },
+          {
+            "t": 2.1,
+            "route": [
+              "p2",
+              "b",
+              "r"
+            ],
+            "text": "Delay-sensitive traffic",
+            "kind": "packet"
+          },
+          {
+            "t": 3.5,
+            "route": [
+              "p3",
+              "b",
+              "r"
+            ],
+            "text": "Several streams share it",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "AAL2: several streams, one ATM connection",
+      "visual": "Three users' short packets pass through Node B and all travel over the same single link to the RNC, named by the title as one shared ATM connection.",
+      "animation": "Packets from each user travel in turn and merge onto the one link, with nothing covering any label on it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Why look at IP?",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "An IP alternative",
+            "detail": "Some operators required it"
+          },
+          {
+            "t": 3,
+            "label": "Popular networks",
+            "detail": "Internet and corporate LANs"
+          },
+          {
+            "t": 4.6,
+            "label": "Price pressure",
+            "detail": "On IP equipment"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Some required an IP alternative. Plus price pressure.",
+      "visual": "Cards give the requirement from some operators for an IP alternative, then the popularity of the Internet and LANs, then the price pressure on IP equipment.",
+      "animation": "Cards light one after another, and earlier cards stay visible.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8.1,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 5: IP option",
+        "nodes": [
+          {
+            "id": "r1",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "r2",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "r3",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b1",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b2",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b3",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "b1",
+            "to": "r1",
+            "label": "ATM"
+          },
+          {
+            "from": "b2",
+            "to": "r2",
+            "label": "IP"
+          },
+          {
+            "from": "b3",
+            "to": "r3",
+            "label": "ATM + IP"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "route": [
+              "b1",
+              "r1"
+            ],
+            "text": "ATM transport",
+            "kind": "packet"
+          },
+          {
+            "t": 1.1,
+            "route": [
+              "b2",
+              "r2"
+            ],
+            "text": "Added: IP, as an option",
+            "kind": "ok"
+          },
+          {
+            "t": 4.4,
+            "route": [
+              "b1",
+              "r1"
+            ],
+            "text": "Expected: some use ATM",
+            "kind": "packet"
+          },
+          {
+            "t": 5.7,
+            "route": [
+              "b2",
+              "r2"
+            ],
+            "text": "Expected: some use IP",
+            "kind": "packet"
+          },
+          {
+            "t": 6.9,
+            "route": [
+              "b3",
+              "r3"
+            ],
+            "text": "Expected: some use both",
+            "kind": "packet"
+          }
+        ],
+        "duration": 8.1
+      },
+      "on_screen_text": "Release 5 added IP. Expected: ATM, IP or both.",
+      "visual": "Three complete Node B to RNC columns are on screen from the start, with links marked ATM, IP and ATM + IP. The IP link lights beside the dimmed ATM one as the option is added, and the captions mark the three choices as expectations.",
+      "animation": "ATM lights first, then IP lights as \"added IP transport\" is spoken. ATM, IP and both then light in turn while the other columns stay dimmed.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c07"
+      ]
+    }
+  ]
+}

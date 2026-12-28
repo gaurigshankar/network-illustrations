@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T077",
+  "inputs_hash": "sha256:13669d8d111dc0c8b2a9d381fc2605e7dc3c2ea55af316b87bdb862bc6b3689e",
+  "titles": [
+    "Can a Phone Interfere With Another Base Station?",
+    "Uplink Interference and UMTS FDD Power Control",
+    "3G Uplink: When a Distant Phone Interferes"
+  ],
+  "descriptions": {
+    "youtube": "A phone far from its own base station can be transmitting at high power. If it is also close to another receiving base station, interference can occur. This short shows that situation and what uplink power control adjusts in UMTS FDD, a 3G mode.\n\nSimplified or left out: this is not the same-cell near-far problem, which is often taught with two phones in one cell, where the close one can drown out the far one. The case shown is between stations, and the cited report describes it in the context of coexisting FDD and TDD systems. Transmit power does not depend on distance alone. Power control is shown as part of the UMTS FDD uplink, not as a cure for interference at another station. The fifteen-slot frame is that of the dedicated uplink channels. UMTS TDD, random access, soft handover, outer-loop control, the power command bits and phone power classes are not covered.\n\nSources (3GPP Release 99):\n- TR 25.942, RF system scenarios, clause 4.3\n- TS 25.214, Physical layer procedures (FDD), clause 5.1.2.2.1\n- TS 25.211, Physical channels (FDD), clause 5.2.1\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Can a phone disturb a base station it isn't even using? Yes, it can. Far from its own station, it may be transmitting at high power. Close to another receiving station, interference can occur. In UMTS FDD, uplink power control adjusts the phone's power toward a signal-to-interference target. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#CDMA",
+    "#WCDMA",
+    "#UMTS",
+    "#3G",
+    "#Telecom",
+    "#RFEngineering",
+    "#PowerControl",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Scope note: this is the between-stations case, described in 3GPP TR 25.942 for coexisting FDD and TDD systems. The near-far problem is often taught with two phones in one cell, the close one drowning out the far one; that case is not shown here. The power-control details are for UMTS FDD, Release 99, dedicated uplink channels.",
+  "engagement_question": "How would you explain the near-far problem in an interview?",
+  "references": [
+    "3GPP TR 25.942: RF system scenarios, clause 4.3 (mobile station to base station), PDF page 16: https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/03.03.00_60/tr_125942v030300p.pdf",
+    "TELCOM 2720 slides 9: IS-95 (cdmaOne), PDF page 31: https://sites.pitt.edu/~dtipper/2720/2720_Slides9.pdf",
+    "Fundamentals of Wireless Communication, chapter 4: Cellular systems, section 4.3, PDF page 10: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+    "3GPP TS 25.214: Physical layer procedures (FDD), clause 5.1.2.2.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.12.00_60/ts_125214v031200p.pdf",
+    "UMTS WCDMA / HSPA (course slides), PDF page 25: https://www.cs.nccu.edu.tw/~jang/teaching/IntroWirelessComm_files/UMTS%20WCDMA%20HSPA.pdf",
+    "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD), clause 5.2.1, PDF page 11: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+    "UMTS WCDMA / HSPA (course slides), PDF page 30: https://www.cs.nccu.edu.tw/~jang/teaching/IntroWirelessComm_files/UMTS%20WCDMA%20HSPA.pdf",
+    "Physical channels and mapping of transport channels onto physical channels (FDD), clause 5.2.1: https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T077-near-far-problem-in-cdma/20261227T211109Z-8d5285/cover.png"
+}

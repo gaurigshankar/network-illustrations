@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "topic_id": "T084",
+  "inputs_hash": "sha256:632a31f411e17cb45d579e3904386f5c92365338eba90db71e2be4e058c21998",
+  "learning_outcome": "Explain how a UE in UMTS FDD starts random access with a power-ramped preamble, and waits for an acknowledgement, before sending its RRC Connection Request.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In UMTS FDD, how does a phone ask for a connection on a channel where requests can collide?",
+      "claim_ids": [
+        "c01",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "It's called the RACH, an uplink channel received from the entire cell.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "RACH",
+          "say": "rack"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "First, the UE sends a short preamble, at a power it calculates partly from the received pilot.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "No answer in the matching downlink slot? It normally tries the next available slot, one power step higher.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Once the preamble is acknowledged, the UE sends its RRC Connection Request. Knock first, then ask.",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

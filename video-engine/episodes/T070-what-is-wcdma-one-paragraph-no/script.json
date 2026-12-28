@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "topic_id": "T070",
+  "inputs_hash": "sha256:4f42291413d3b1b7eef59afcecb1b8ce372df61e17e57968a0044746b29b2919",
+  "learning_outcome": "Explain in one short paragraph that many WCDMA users can share the same roughly 5 MHz frequency at the same time and are told apart by codes, with transmit power as the shared resource on the downlink.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In WCDMA, many phones use one frequency at the same time. How are they told apart?",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "The W means wideband: information is spread over about five megahertz.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "W",
+          "say": "double-you"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "On dedicated FDD uplink channels, scrambling codes separate one phone from another.",
+      "claim_ids": [
+        "c04",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Channelisation codes do a second job: they separate channels sent by the same source.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "On the downlink, users share transmit power. Taking more power means taking more of the resource.",
+      "claim_ids": [
+        "c07",
+        "c09"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So in WCDMA, many phones can use one frequency at once, and codes tell them apart.",
+      "claim_ids": [
+        "c03",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

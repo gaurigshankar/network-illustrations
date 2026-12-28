@@ -4,16 +4,27 @@
   "slug": "what-is-an-apn",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:37b4a82d39a8ccedc1d8fd59f11c73d75b4e685bf4f34c738ea5f795f97efb73",
+      "approved_at": "2026-12-26T21:22:15Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7f14f4efcae9e028f2d9916e8eea7732411c29072e5d9c62fce98c61a47d2fb0",
+      "approved_at": "2026-12-27T06:49:47Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7f14f4efcae9e028f2d9916e8eea7732411c29072e5d9c62fce98c61a47d2fb0",
+      "approved_at": "2026-12-27T06:50:01Z",
+      "by": "author",
+      "approved_run": "20261226T070854Z-bf908e",
+      "approved_video_sha256": "sha256:52858a67c6b1021384ae411925e1162b92a7ee2e5545844a00b8a764d41915bc"
     }
   }
 }

@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "topic_id": "T098",
+  "inputs_hash": "sha256:b6ace81630f6ee7d716e092e908c63757638ea204266a6101501ba92bbbbc73f",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In 3G dedicated mode (CELL_DCH), once out-of-sync indications have started timer T313, enough successive in-sync indications (N315) stop it. If T313 expires, the phone declares a radio link failure.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.5.6, PDF page 218",
+        "excerpt": "start timer t313; 1> upon receiving n315 successive \"in sync\" indications from layer 1 and upon change of ue state: 2> stop and reset timer t313. 1> if t313 expires: 2> consider it as a \"radio link failure\".",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Coverage check: CPICH RSCP is the received power of one code on the primary pilot channel, measured at the phone's antenna connector.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "2005-03",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.1 (CPICH RSCP), PDF page 8",
+        "excerpt": "received signal code power, the received power on one code measured on the primary cpich. the reference point for the rscp shall be the antenna connector of the ue.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "A New Methodology for RF Failure Detection in UMTS Networks (UPC)",
+          "publication": "",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+          "locator": "section A.1, PDF page 2",
+          "excerpt": "a cpich rscp below a certain threshold th_rscp may indicate coverage problems.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Uplink interference check: the base station can measure Received Total Wideband Power, which is the wideband power in the receive filter's bandwidth, including its own receiver noise.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.215: Physical layer; Measurements (FDD)",
+        "publication": "2005-03",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/03.13.00_60/ts_125215v031300p.pdf",
+        "locator": "clause 5.2.1 (UTRAN measurement: received total wide band power), PDF page 12",
+        "excerpt": "the received wide band power, including noise generated in the receiver, within the bandwidth defined by the pulse shaping filter.",
+        "version": "V3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:59a3a981d68ecfae77949de7dfd8a912deaf6b543c9b485198727279f635c90c"
+      },
+      "cross_checks": [
+        {
+          "title": "A New Methodology for RF Failure Detection in UMTS Networks (UPC)",
+          "publication": "",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+          "locator": "section A.2 (downlink interference), PDF page 3",
+          "excerpt": "a cpich ec/no lower than a certain threshold th_ecno may indicate dl interference problems.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Impact of Soft Handover and Pilot Pollution on Video Telephony in a Commercial Network (UTS)",
+          "publication": "",
+          "type": "paper",
+          "url": "https://opus.lib.uts.edu.au/bitstream/10453/16521/1/2010001156.pdf",
+          "locator": "section I, PDF page 2",
+          "excerpt": "the polluting situation arises due to the severe interference among multiple cpich's in cell overlapping area.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Neighbour check: a cell that is not in the active set but is in the phone's CELL_INFO_LIST belongs to the monitored set. Cells in neither are only 'detected'.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.4.0, PDF page 194",
+        "excerpt": "cells, which are not included in the active set, but are included in the cell_info_list belong to the monitored set. 3. cells detected by the ue, which are neither in the cell_info_list nor in the active set belong to the detected set.",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "A New Methodology for RF Failure Detection in UMTS Networks (UPC)",
+          "publication": "",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/a_new_methodology_for_rf_failure_detection_in_umts.pdf",
+          "locator": "Figure 3 (cause detection, type A causes), PDF page 4",
+          "excerpt": "high external interference - bad definition of neighbour cell list - inadequate configuration of sho thresholds",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Handover check: in 3G FDD, the Active Set Update procedure changes the set of radio links serving a connected (CELL_DCH) phone.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.3.4.1, PDF page 173",
+        "excerpt": "the purpose of the active set update procedure is to update the active set of the connection between the ue and utran. this procedure shall be used in cell_dch state.",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The core side can release radio resources too: when the core network sends RANAP Reset Resource (for example after a signalling transport failure), the RNC releases the radio resources of the listed connections.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.413: UTRAN Iu interface RANAP signalling",
+        "publication": "2003-09",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125413/03.14.00_60/ts_125413v031400p.pdf",
+        "locator": "clause 8.29.2 (reset resource initiated from the CN), PDF page 56",
+        "excerpt": "on reception of this message the rnc shall release locally the resources and references (i.e. radio resources and iu signalling connection identifiers) associated to the iu signalling connection identifiers indicated in the received message.",
+        "version": "V3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:1cab45b70c39e9f702b8ecdbdcde536e20d24fe8dff56f6bc618f7bcd7098371"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "In 3G dedicated mode (CELL_DCH), timer T313 starts after N313 consecutive out-of-sync indications from Layer 1.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP TS 25.331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.5.6, PDF page 218",
+        "excerpt": "N313 consecutive \"out of sync\" indications",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "Cells detected by the phone that are neither in its CELL_INFO_LIST nor in the active set belong to the detected set.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP TS 25.331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.4.0, PDF page 194",
+        "excerpt": "Cells detected by the UE, which are neither in the CELL_INFO_LIST nor in the active set",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "In 3G FDD, the cells in the active set are involved in soft handover.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP TS 25.331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.4.0",
+        "excerpt": "In FDD, the cells in the active set are involved in soft handover.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c11",
+      "text": "In 3G FDD, the out-of-sync indications that start timer T313 concern the established DPCCH physical channel.",
+      "kind": "fact",
+      "source": {
+        "title": "Radio Resource Control (RRC) protocol specification",
+        "publication": "3GPP TS 25.331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.5.6, PDF page 218",
+        "excerpt": "for the established DPCCH physical channel in FDD",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Every dropped call is a radio problem.' TRAI lists equipment and transmission alongside interference and handover, and RANAP lets a core-side reset release radio resources.",
+    "'These four hypotheses are the standard or ranked top four.' No source found ranks them. Present them as a working checklist.",
+    "'One out-of-sync indication drops the call.' The phone needs consecutive out-of-sync indications (N313) to start T313, and in-sync indications can stop the timer.",
+    "'Radio link failure is the same as the call ending.' In Rel-99 CELL_DCH, the phone can respond with a Cell Update giving the cause 'radio link failure' (TS 25.331 clause 8.3.1, PDF page 142), so recovery may be attempted.",
+    "'CPICH RSCP alone separates coverage from interference.' The UPC method reads RSCP for coverage and Ec/No for downlink interference, and uses thresholds that depend on the network."
+  ],
+  "surprising_facts": [
+    "In a UPC method for diagnosing RF problems, one outcome of the decision tree is 'problem not related with RF'.",
+    "3GPP separates neighbour cells into monitored (listed) and detected (heard by the phone but not listed). A detected-set cell is a good visual for a missing neighbour.",
+    "TRAI's 2009 definition of call drop counts only early terminations whose cause is within the operator's network (same PDF, page 34).",
+    "An operator's submission to TRAI (Reliance Communications, 2015) lists a drained battery on either party's handset as a cause of call drop."
+  ],
+  "visual_opportunities": [
+    "A dropped call splits into four lanes: coverage (pilot fading, RSCP gauge), interference (noise floor rising, RTWP and Ec/No), neighbours (a strong cell outside the list), handover (active set failing to update).",
+    "A T313 countdown: out-of-sync ticks start the timer, in-sync ticks cancel it, and expiry shows 'radio link failure'.",
+    "Three rings around the phone: active set, monitored set, detected set. A strong 'detected' cell glows as the suspected missing neighbour.",
+    "After the four lanes, a zoom-out reveals transmission or core and the handset as further suspects, labelled as a working method and not a ranking."
+  ]
+}

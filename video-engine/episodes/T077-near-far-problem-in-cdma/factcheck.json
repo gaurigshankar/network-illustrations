@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "topic_id": "T077",
+  "content_hash": "sha256:938560c57e55f82d055bdbccab15a1c06e4b94e4c43d347860ed4c14707ee911",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: The phone must stand visibly far from its own station and right beside the other one, in the same place throughout. In b01, b02, b03 and b06 use core-map with these exact positions: tower 'Own station' at [0,0], phone 'Our phone' at [1,3], tower 'Another one' at [2,3]. Our phone to Own station is a solid link; Our phone to Another one is dashed. In b02 leave out Another one. In b03 add phone 'Its own user' at [2,0] with a solid link to Another one; first step from Its own user to Another one, text 'Weak: far away'; second step from Our phone to Another one, kind reject, text 'Strong: right beside it', held to the end; one bad mark on Another one. No link labels. The phone does not move, so if the b03 narration says it 'comes close', change it to say that this spot is close to another base station's receiver. Keep all other beats.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note says it was written by the assistant, not the channel owner, so I judged it on merit. The phone stays in one place in the pictures, so 'Now it comes close' would contradict them. Beat 3 now says 'This spot is close to another base station's receiver.' The c02 excerpt supports this: high power far from its own station, with interference possible close to a receiving one. The YouTube description now matches. All other beats are unchanged. The layout, positions, links, step texts and bad mark are for the storyboard step. The storyboard step should note that c02 does not mention the other station's own user, so 'Weak: far away' is illustrative only. On-screen text should not call this case near-far, because the narration and scope note do not."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c12",
+    "c11",
+    "c10",
+    "c09"
+  ],
+  "risk": "high",
+  "expert_questions": [
+    "The narration no longer names the near-far problem, because the cited source does not use that term for this case. Is the between-stations case still useful as a lead-in to it?",
+    "TR 25.942 describes this for coexisting FDD/TDD systems. Is the general narration fair, or should it mention that context aloud?",
+    "Does placing uplink power control after the between-stations case wrongly imply that it fixes interference at the other station?",
+    "Should the episode wait for a citable source on the same-cell case, so it can show a close phone drowning a far one before 03-09?",
+    "Is it correct to describe each of the 15 slots in a 10 ms dedicated uplink frame as one power-control period for normal UMTS FDD operation?"
+  ]
+}

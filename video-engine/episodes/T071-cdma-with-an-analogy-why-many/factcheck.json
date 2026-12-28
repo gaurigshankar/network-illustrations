@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "topic_id": "T071",
+  "content_hash": "sha256:b4dce23224f0a8b8d2333102639e004bf85a03b2a7eeb286ff7e756b908bece0",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-27",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "b03",
+      "severity": "minor",
+      "quote": "UMTS radio (UTRA) uses direct-sequence CDMA: the information is spread over a wide band of about 5 MHz",
+      "problem": "Supporting claim c01 generalises across UTRA. Later releases include TDD options with different bandwidths. The narration itself correctly describes classic WCDMA.",
+      "correction": "UMTS FDD uses direct-sequence CDMA, spreading information over approximately 5 MHz.",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/19.00.00_60/ts_125201v190000p.pdf",
+      "locator": "3GPP TS 25.201 V19.0.0, clause 4.2.1",
+      "source_quote": "10MHz (7.68 Mcps TDD) bandwidth, or 1.6MHz (1.28Mcps TDD)",
+      "quote_verified": true
+    },
+    {
+      "where": "publish",
+      "severity": "minor",
+      "quote": "Downlink channelisation codes are orthogonal by design when they share a scrambling code",
+      "problem": "Sharing a scrambling code alone is insufficient. OVSF codes must also be allocated according to the code-tree restrictions to preserve orthogonality.",
+      "correction": "Properly allocated downlink channelisation codes sharing a scrambling code are orthogonal at transmission.",
+      "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/07.01.00_60/tr_125922v070100p.pdf",
+      "locator": "3GPP TR 25.922 V7.1.0, clause 8.1.1, PDF page 51",
+      "source_quote": "no other code on the path from the specific code to the root of the tree",
+      "quote_verified": true
+    },
+    {
+      "where": "b05",
+      "severity": "minor",
+      "quote": "each new call raises interference for other ongoing calls, which can affect quality.",
+      "problem": "The cited soft-capacity principle is valid in practical CDMA networks. However, perfectly orthogonal same-cell downlink channels contribute zero mutual interference. The unconditional wording obscures this limiting case. The Instagram caption repeats the assertion.",
+      "correction": "Each new call adds radio load and can increase interference for other ongoing calls, affecting quality.",
+      "source_url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/16.00.00_60/tr_125942v160000p.pdf",
+      "locator": "3GPP TR 25.942 V16.0.0, clause 5.1.6.3.2, PDF page 31, downlink SIR equation",
+      "source_quote": "an orthogonality factor of 0 corresponds to perfectly orthogonal intra-cell users",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "In classic 3G, codes play that role. Each data symbol becomes several chips, spread over about five megahertz.",
+          "problem": "The 5 MHz bandwidth is specific to particular radio interfaces. CDMA2000 and other UTRA operating modes use different bandwidths. The narration never explicitly identifies WCDMA.",
+          "correction": "In WCDMA, codes play that role. Each data symbol becomes several chips, spreading the signal over about five megahertz.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/19.00.00_60/ts_125201v190000p.pdf",
+          "locator": "3GPP TS 25.201 V19.0.0, clause 4.2.1, PDF page 9",
+          "source_quote": "approximately 5 MHz (FDD and 3.84 Mcps TDD) bandwidth",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "c01 ties the 5 MHz figure to UTRA wideband CDMA, and the verified quote limits it to FDD and 3.84 Mcps TDD. Beat 3 now names WCDMA and says the signal is spread, not the chips."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Unlike languages, downlink codes are orthogonal by design. Radio echoes make that imperfect.",
+          "problem": "Orthogonality applies to appropriately allocated channelisation codes under a common scrambling code. Channels using different scrambling codes can interfere even without multipath. The unrestricted wording also appears in the Instagram caption.",
+          "correction": "Downlink channels using orthogonal channelisation codes and a common scrambling code separate ideally. Radio echoes can spoil that separation. Apply the same qualification to the published text.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/102200_102299/102277/01.02.01_60/tr_102277v010201p.pdf",
+          "locator": "ETSI TR 102 277 V1.2.1, section 7.1, page 51",
+          "source_quote": "sets of channelization codes under different scrambling codes are not orthogonal against each other.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows codes under different scrambling codes are not orthogonal to each other. Beat 4 now says one cell's downlink codes are normally orthogonal. The scrambling-code condition is stated in the description and pinned comment, and the Instagram caption is qualified the same way. The finding's longer narration was not used because it adds a second concept to a short beat."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "each new call raises interference for other ongoing calls, affecting their quality.",
+          "problem": "The cited soft-capacity description supports the general interference principle. However, the narration combined with the bad-status markers implies that an admitted call necessarily degrades existing calls. Power control can compensate for increased interference and maintain the required signal-to-interference ratio.",
+          "correction": "Each additional call can increase interference, making it harder to maintain call quality. Show increased interference at the existing phones rather than marking their calls as failed. Apply the conditional wording to the Instagram caption.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/03.01.01_60/ts_125214v030101p.pdf",
+          "locator": "3GPP TS 25.214 V3.1.1, clause 5.2.1.2.1",
+          "source_quote": "The downlink inner-loop power control adjusts the network transmit power in order to keep the received downlink SIR at a given SIR target",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted in part. The c06 excerpt directly says each new call increases interference for all other ongoing calls, so 'raises interference' stays. The verified power control quote supports softening the quality effect, so beat 5 and the second hook now say 'can affect'. The Instagram caption claims only added interference, which c06 supports, so that wording stays. Storyboard: replace the 'bad' marks on the existing calls in beat 5 with a sign of more interference, not failure."
+        },
+        {
+          "finding": "F4",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Gold codes, or alternatively short S(2) codes, separate different phones in FDD.\nDifferent phones are told apart by a second code family, Gold codes or alternatively short S(2) codes in FDD (3GPP TS 25.201).",
+          "problem": "Both the YouTube description and pinned comment omit the uplink qualification. In this downlink-focused explainer, readers could infer that each phone receives a distinct UE-specific scrambling code on the downlink. Downlink scrambling codes primarily distinguish cells, while channelisation codes separate channels transmitted by the cell.",
+          "correction": "On the FDD uplink, UE-specific scrambling codes distinguish phones. On the downlink, scrambling codes distinguish cells and channelisation codes separate their channels.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+          "locator": "3GPP TS 25.213 V3.9.0, clauses 4.3.2.1 and 5.2.2, PDF pages 13 and 21",
+          "source_quote": "Each cell is allocated one and only one primary scrambling code.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows a downlink primary scrambling code belongs to a cell, not a phone. The description and pinned comment now limit phone-separating codes to the FDD uplink and state the downlink role separately."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c04",
+    "c05",
+    "c08",
+    "c09",
+    "c10"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it acceptable to say 'codes play that role' without separating channelisation codes from scrambling codes in the narration, given that the description explains it?",
+    "Is 'one cell's downlink codes are normally orthogonal' a fair short form of 'channelisation codes under a common scrambling code', given that a cell may also use secondary scrambling codes?",
+    "Does the line 'Radio echoes make that imperfect' fairly describe the loss of downlink orthogonality due to multipath?",
+    "Is the move from downlink orthogonality in beat four to general soft capacity in beat five clear, without implying that code leakage is the sole source of interference?"
+  ]
+}

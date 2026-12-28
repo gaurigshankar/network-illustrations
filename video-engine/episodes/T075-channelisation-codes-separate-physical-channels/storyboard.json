@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "topic_id": "T075",
+  "inputs_hash": "sha256:efd18887a3cf63be362b24aecb805ffdb0ef08c2dc96a53cfb3cdfa5e687fd2b",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "Why 3G uplink users still interfere",
+    "scene_module": "core-map",
+    "params": {
+      "title": "3G uplink",
+      "nodes": [
+        {
+          "id": "a",
+          "kind": "phone",
+          "label": "Phone A",
+          "at": [
+            0,
+            0.5
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "phone",
+          "label": "Phone B",
+          "at": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "id": "n",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            2,
+            1.5
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "a",
+          "to": "n",
+          "dashed": true
+        },
+        {
+          "from": "b",
+          "to": "n",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "n",
+          "kind": "ask"
+        }
+      ]
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Same codes. So why?",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Phone A",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Phone B",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "n",
+            "label": "OVSF codes",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "n",
+            "label": "OVSF codes",
+            "dashed": true
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.4,
+            "node": "n",
+            "kind": "ask"
+          },
+          {
+            "t": 4.2,
+            "node": "n",
+            "kind": "bad"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "One code family, yet uplink interference?",
+      "visual": "Two phones and one Node B, with both phones and both uplink paths lit equally for the whole beat. Both uplinks are marked with OVSF codes. A question mark on the Node B turns into a clash mark as the narration reaches the interference between users.",
+      "animation": "Phones, Node B and both uplinks are on screen and lit from 0 s; a question mark appears on the Node B at 0.4 s; it becomes a clash mark at 4.2 s. No step dims either phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c10"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.8,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Downlink codes",
+        "note": "SCH not spread this way",
+        "labels": [
+          "Ch 1",
+          "Ch 2",
+          "Ch 3"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.4,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 1.2,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 2,
+                "color": "green"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "One scrambling code"
+          },
+          {
+            "t": 2.4,
+            "text": "Mutually orthogonal codes"
+          },
+          {
+            "t": 3.8,
+            "text": "Orthogonal as sent"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "One scrambling code, properly allocated codes: orthogonal as sent",
+      "visual": "Three downlink channels share one scrambling code, each given a mutually orthogonal channelisation code, so they are orthogonal as transmitted. A small note sets the SCH apart as the exception.",
+      "animation": "The three lamps light green at 0.4, 1.2 and 2 s; the readout names the single scrambling code, then the mutually orthogonal codes at 2.4 s, then orthogonality at transmission at 3.8 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c06",
+        "c07",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Uplink: a narrower job",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "One UE"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "b",
+            "label": "Its channel 1",
+            "text": "One code"
+          },
+          {
+            "t": 1.8,
+            "from": "p",
+            "to": "b",
+            "label": "Its channel 2",
+            "text": "Another code"
+          },
+          {
+            "t": 3.4,
+            "from": "p",
+            "to": "b",
+            "label": "Same user only",
+            "text": "Orthogonal as transmitted"
+          }
+        ],
+        "traffic": true,
+        "duration": 5.8
+      },
+      "on_screen_text": "Separates one phone's own channels",
+      "visual": "A single phone sends to the Node B; two bars show two of its own physical channels, then a bar marks that they are orthogonal as transmitted, within this one user only.",
+      "animation": "Bars appear at 0.4, 1.8 and 3.4 s with traffic moving along the path.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Told apart, not silent",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Phone A",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Phone B",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "n",
+            "label": "Scrambling A",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "n",
+            "label": "Scrambling B",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.8,
+            "route": [
+              "a",
+              "n"
+            ],
+            "text": "Receiving Phone A",
+            "kind": "packet"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "b",
+              "n"
+            ],
+            "text": "B adds interference to A",
+            "kind": "reject"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.2,
+            "node": "n",
+            "kind": "bad"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Different scrambling codes, signals still add up",
+      "visual": "Two phones with different scrambling codes send to one Node B; while Phone A is being received, Phone B's signal arrives as interference.",
+      "animation": "Phone A's signal travels at 0.8 s, Phone B's in red at 2.8 s; a bad mark appears on the Node B at 4.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c10"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 4.2,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Orthogonality partly lost",
+        "actors": [
+          "Node B",
+          "Phone"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "Direct copy",
+            "sub": "arrives first"
+          },
+          {
+            "t": 1.5,
+            "from": 0,
+            "to": 1,
+            "label": "Echo, delayed",
+            "sub": "off a building, late",
+            "kind": "old"
+          }
+        ],
+        "states": [
+          {
+            "t": 2.6,
+            "actor": 1,
+            "label": "Partial overlap"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Multipath: orthogonality partly lost",
+      "visual": "The Node B sends to a phone. The direct copy arrives first, then a delayed echo off a building arrives late, below it. The phone is tagged with a partial overlap of the two copies, under a title saying orthogonality is partly lost.",
+      "animation": "The direct copy travels at 0.3 s; the delayed echo follows at 1.5 s in a different style; the partial-overlap tag appears under the phone at 2.6 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Orthogonal within one user",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Phone A",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Phone B",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "n",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "n",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.2,
+            "route": [
+              "a",
+              "n"
+            ],
+            "text": "Own channels: orthogonal",
+            "kind": "packet"
+          },
+          {
+            "t": 1.8,
+            "route": [
+              "b",
+              "n"
+            ],
+            "text": "A vs B: not orthogonal",
+            "kind": "reject"
+          },
+          {
+            "t": 3.2,
+            "route": [
+              "b",
+              "n"
+            ],
+            "text": "Adds up as interference",
+            "kind": "reject"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.4,
+            "node": "n",
+            "kind": "bad"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "Own channels orthogonal; other users add up as interference",
+      "visual": "Two phones send to one Node B over unlabelled links. The step captions say each phone's own channels are orthogonal, then that A's and B's signals are not orthogonal to each other and add up as interference at the Node B. No marks on the phones.",
+      "animation": "Phones, Node B and links are on screen from 0 s; A's signal travels at 0.2 s, B's arrives in red at 1.8 s, the interference caption appears at 3.2 s and a clash mark on the Node B at 3.4 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c10"
+      ]
+    }
+  ]
+}

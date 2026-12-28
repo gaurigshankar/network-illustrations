@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "topic_id": "T081",
+  "inputs_hash": "sha256:997ec9790ab14de094eaf6e2e486e349f025c194c4f1e4f4a1f9037874813eef",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In UTRA soft handover, the active set is the set of radio links simultaneously involved in communication between the UE and UTRAN: the cells currently assigning a downlink DPCH to the UE.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies (informative report)",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+        "locator": "clause 5.1.4.1, PDF page 17",
+        "excerpt": "the \"active set\" is defined as the set of radio links simultaneously involved in the communication between the ue and utran (i.e., the utra cells currently assigning a downlink dpch to the ue constitute the active set).",
+        "version": "6.3.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:30cf3f4217d1d54277c66988e6f1a9e13a7625740c12a0fa5570898d992da34d"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS XX.15 (RAN handover report, early draft)",
+          "publication": "3GPP TSG RAN RP-99038",
+          "type": "3gpp",
+          "url": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_02/Docs/pdfs/RP-99038.pdf",
+          "locator": "definitions, PDF page 8",
+          "excerpt": "active set: the utra cells currently assigning a downlink dpch to the mobile station",
+          "version": "1.0.0",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "A UE in soft handover can communicate simultaneously over several radio links towards different cells.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies (informative report)",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+        "locator": "clause 5.1.4.1, PDF page 17",
+        "excerpt": "there are areas of the ue operation in which the ue is simultaneously communicating via a number of radio links towards different cells.",
+        "version": "6.3.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:30cf3f4217d1d54277c66988e6f1a9e13a7625740c12a0fa5570898d992da34d"
+      },
+      "cross_checks": [
+        {
+          "title": "Analysing UTRA-FDD Pilot Power and Active Set Configuration in a Real Urban Scenario",
+          "publication": "Universitat Politècnica de Catalunya",
+          "type": "paper",
+          "url": "https://grcm.tsc.upc.edu/en/research-activities/publications/conferences_files/analysing_utrafdd_pilot_power.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "as a result, there are areas of operation in which the user equipment (ue) is connected to more than one bs.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In soft handover, radio links are added and removed so that the UE always keeps at least one link to UTRAN, and this works only on the same carrier frequency.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.922: Radio resource management strategies (informative report)",
+        "publication": "ETSI TR 125 922",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125922/06.03.00_60/tr_125922v060300p.pdf",
+        "locator": "clause 5.1.4.1, PDF page 17",
+        "excerpt": "soft handover is a handover in which the mobile station adds and removes radio links in such a manner that the ue always keeps at least one radio link to utran. this can be performed on the same carrier frequency only.",
+        "version": "6.3.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:30cf3f4217d1d54277c66988e6f1a9e13a7625740c12a0fa5570898d992da34d"
+      },
+      "cross_checks": [
+        {
+          "title": "Handover principle and concepts",
+          "publication": "3g4g.co.uk tutorial",
+          "type": "other",
+          "url": "https://3g4g.co.uk/Tutorial/ZG/zg_handover.html",
+          "locator": "web page, softer handover section",
+          "excerpt": "the only requirement is that from the start till the end of this active set update procedure, one radio link should remain common.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Softer handover is a special case of soft handover in which the radio links added and removed belong to the same Node B.",
+      "kind": "fact",
+      "source": {
+        "title": "User Group; Analysis of current End-to-End QoS standardization state",
+        "publication": "ETSI TR 102 806",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/102800_102899/102806/01.01.01_60/tr_102806v010101p.pdf",
+        "locator": "softer handover item c), PDF pages 16-17",
+        "excerpt": "softer handover is a special case of soft handover where the radio links that are added and removed belong to the same node b.",
+        "version": "1.1.1 (2009-11)",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:944317814ed57fc831f0926c5487d5b0289f424029643db9afa189645616e2c6"
+      },
+      "cross_checks": [
+        {
+          "title": "UTRA concept evaluation (UMTS 30.06), pre-Release 99",
+          "publication": "ETSI TR 101 146",
+          "type": "standard",
+          "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101146/03.00.00_60/tr_101146v030000p.pdf",
+          "locator": "clause 2.6.5.1.2, PDF page 48",
+          "excerpt": "softer handover is the special case of a soft handover between sectors/cells belonging to the same base station site.",
+          "version": "3.0.0",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4 (describes IS-95, not UMTS)",
+          "publication": "Tse and Viswanath, Stanford-hosted chapter",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "PDF page 21",
+          "excerpt": "in is-95, there is another form of handoff, called softer handoff, which takes place between sectors of the same cell.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "A Node B is a logical node that handles radio transmission and reception in one or more cells.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN overall description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "definitions clause, PDF page 8",
+        "excerpt": "node b: logical node in the rns responsible for radio transmission / reception in one or more cells to/from the ue",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "In softer handover, uplink maximum-ratio combining is more feasible than selection combining, because the combining is done in the Node B rather than in the RNC.",
+      "kind": "fact",
+      "source": {
+        "title": "UMTS XX.15 (RAN handover report, early 1999 draft)",
+        "publication": "3GPP TSG RAN RP-99038",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_02/Docs/pdfs/RP-99038.pdf",
+        "locator": "clause 4.2.1.1, PDF page 7",
+        "excerpt": "for softer handover, it is e.g. more feasible to do uplink maximum-ratio combining instead of selection combining as the combining is done on the node b level rather than on the rnc level.",
+        "version": "1.0.0",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:19a7caeca8ec024ba339a837a6014f40f3e79361b2cba007d98ad62085bdaacb"
+      },
+      "cross_checks": [
+        {
+          "title": "Fundamentals of Wireless Communication, chapter 4 (describes IS-95, not UMTS)",
+          "publication": "Tse and Viswanath, Stanford-hosted chapter",
+          "type": "book",
+          "url": "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter4.pdf",
+          "locator": "PDF page 21",
+          "excerpt": "since the signal from the mobile is received at the sectored antennas which are co-located at the same base-station, maximalratio combining can be performed.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Handover principle and concepts",
+          "publication": "3g4g.co.uk tutorial",
+          "type": "other",
+          "url": "https://3g4g.co.uk/Tutorial/ZG/zg_handover.html",
+          "locator": "web page, soft handover section",
+          "excerpt": "soft handover is the same as softer handover but in this case the cells belong to more than one node b. in this case the combining is done in the rnc.",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "During an active set update, the UE keeps using the old radio link sets while it configures the new ones; the procedure is used only in FDD.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "clause 8.3.4.1, PDF page 173",
+        "excerpt": "the ue should keep on using the old rls while configuring the new rls. also the ue should keep the transmitter turned on during the procedure. this procedure is only used in fdd mode.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 6 RRC, active-set radio links can involve a DPCH or an F-DPCH, so a definition based on downlink DPCH alone needs a scope qualifier.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI / 3GPP",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/06.11.00_60/ts_125331v061100p.pdf",
+        "locator": "clause 8.3.4.2, page 196",
+        "excerpt": "create active sets that contain at least one common radio link across a DPCH or F-DPCH frame boundary",
+        "version": "V6.11.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:4e337ce4dbcfc07233e23801d165a95e6c8087c6f088e3e50262e082898c34ba"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "'A sector is not a cell' or 'a sector is a cell' depends on the vocabulary. 3GPP TR 21.905 (PDF page 29) says: \"a 'sector' is a sub-area of a cell. all sectors within one cell are served by the same base station.\" Engineers usually treat each sector of a UMTS site as its own cell. On screen, draw and label each sector as a cell of one Node B, and avoid 'sectors of one cell'.",
+    "Tse and Viswanath's 'softer handoff takes place between sectors of the same cell' is IS-95 wording. For UTRA, say 'cells (sectors) of the same Node B'.",
+    "ETSI TR 102 806 adds that soft handover on the downlink generally uses selected combination. To my engineering knowledge, not verified here, a UTRA FDD UE combines the downlink DPCH from active-set cells in its rake receiver for both soft and softer handover. Do not animate downlink selection at the UE or RNC.",
+    "Soft handover is not a brief switch from one cell to another. The UE can stay on several links for as long as radio conditions warrant.",
+    "The active set is not the monitored set: cells the UE only measures are not carrying its dedicated channel.",
+    "Soft/softer handover is same-frequency only. A change of carrier is a hard handover.",
+    "Do not present a fixed active-set size such as 3 as a UTRA rule. In TR 25.922 the maximum size (AS_Max_Size) is an algorithm parameter."
+  ],
+  "surprising_facts": [
+    "The active set can hold just one cell. It is simply the set of cells currently giving the UE a downlink dedicated channel, so 'having an active set' does not by itself mean the UE is in soft handover. This follows from the c01 definition; it is an inference, not a quoted sentence.",
+    "Softer handover is not handled like a separate procedure: ETSI TR 101 146 says it is initiated and executed in the same way as ordinary soft handover, with the differences mainly in implementation inside the network.",
+    "3GPP's own vocabulary defines a sector as part of a cell, which is the reverse of how many engineers talk about three-sector sites.",
+    "The UE keeps its transmitter on and keeps using the old links while the new ones are being set up."
+  ],
+  "visual_opportunities": [
+    "One Node B with three petal-shaped cells and a UE in the overlap of two of them: two links glow and merge inside the Node B (label: softer).",
+    "The same UE walks into another Node B's coverage: the uplink paths now meet higher up at the RNC (label: soft).",
+    "An 'Active set' tray beside the UE that fills from one cell chip to two or three and empties again as the UE moves.",
+    "Make-before-break: a new link lights up before the old one fades, with a counter that never drops below 1.",
+    "A 'same carrier f1' tag on all links; a different-colour f2 cell that cannot join the tray."
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T092",
+  "inputs_hash": "sha256:89faeddde8ab15173b2d2678e0bc5263769397fff36378a08665dfc96c6f8c9d",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Strong 3G pilot, yet the cell can still fail the phone's selection test. Why?",
+      "framework": "Contradiction question",
+      "payoff_beat": "The last beat shows that level and quality are separate tests and both must pass.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The pilot's strength hasn't changed, but its quality just dropped. What moved?",
+      "framework": "Mystery change",
+      "payoff_beat": "The total received power rose, so the ratio fell.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "RSCP looks good and Ec/No looks bad. How can both be true?",
+      "framework": "Interview question",
+      "payoff_beat": "One is pilot power; the other compares the pilot with everything received.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "One 3G pilot, two measurements. Why does the phone need both?",
+      "framework": "Purpose question",
+      "payoff_beat": "In UMTS FDD, one feeds the level test and the other feeds the quality test.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Is a strong 3G pilot enough for a phone to select the cell?",
+      "framework": "Yes or no question",
+      "payoff_beat": "Not in UMTS FDD, where the quality test must pass as well.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 5
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one contradiction: a strong pilot in a cell that still fails selection. It introduces pilot power, then total power, then the ratio, and resolves with the two separate tests. The ratio is stated for a phone without receiver diversity, because later releases attach that condition. The signal bars idea is left out of the narration because no supplied claim says how phones calculate bars. The falling ratio in beat 4 is arithmetic from the definition in c03 and c07, not a separate sourced statement."
+}

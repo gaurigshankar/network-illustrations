@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "topic_id": "T065",
+  "content_hash": "sha256:86cd5cf56ca389060132604e444e62a65156a530e4b6c2f1a357c44ff60b606d",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-26",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [],
+  "history": [],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "TS 25.401 defines the serving and drift roles for the RNS. Is saying serving RNC and drift RNC acceptable here, with the note in the description?",
+    "Is 'the serving RNC is in charge' fair for the phone's connection, given that the controlling RNC has overall control of its Node Bs' logical resources?",
+    "Does 'Iur carries dedicated channel frames between serving RNC and far Node B, through the drift RNC' make it clear enough that Iub covers the last leg from drift RNC to Node B?"
+  ]
+}

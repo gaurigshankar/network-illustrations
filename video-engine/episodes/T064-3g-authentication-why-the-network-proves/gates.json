@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "topic_id": "T064",
+  "slug": "3g-authentication-why-the-network-proves",
+  "gates": {
+    "script": {
+      "status": "approved",
+      "approved_hash": "sha256:649acf48775c765556c5f053af57bffdbf3154ee24f7f2475ade0342bd122d74",
+      "approved_at": "2026-12-27T07:10:10Z",
+      "by": "author"
+    },
+    "storyboard": {
+      "status": "approved",
+      "approved_hash": "sha256:0a822663e937731854ecca640c4625f58d7648b0718d815c87487f53d6601bf4",
+      "approved_at": "2026-12-27T07:10:16Z",
+      "by": "author"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "approved",
+      "approved_hash": "sha256:0a822663e937731854ecca640c4625f58d7648b0718d815c87487f53d6601bf4",
+      "approved_at": "2026-12-27T07:10:22Z",
+      "by": "author",
+      "approved_run": "20261226T232326Z-4cfc36",
+      "approved_video_sha256": "sha256:32bb293986c1bd304c471af58a08e734232c0cdee493deb8fd24050d7743bc64"
+    }
+  }
+}

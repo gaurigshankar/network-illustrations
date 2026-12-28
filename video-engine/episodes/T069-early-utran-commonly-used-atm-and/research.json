@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "topic_id": "T069",
+  "inputs_hash": "sha256:8691db1571d37ba1d3a0f1c9c4facbfd5dc47d013c5a57c8f0c06fcba247d525",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In Release 99, the Iu interface (radio network to core network) had to use ATM in its transport network, for both the user plane and the transport control plane.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.414: UTRAN Iu interface data transport and transport signalling",
+        "publication": "ETSI TS 125 414",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125414/03.13.00_60/ts_125414v031300p.pdf",
+        "locator": "clause 4.1, PDF page 7",
+        "excerpt": "atm shall be used in the transport network user plane and the transport network control plane according to itu-t recommendation i.361",
+        "version": "V3.13.0 (2003-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:04fef4c35aefe156dc2745953d83f131e7b280b2a4fcffaff73a4c6865ca0450"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards (protocol stack diagram showing ATM under UTRAN)",
+          "publication": "IETF RFC 3314",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "figure 2, PDF page 8",
+          "excerpt": "| atm |- - -| atm | l1 |- - -| l1 | l1 | ------ ------------- ------------- ------------- ue utran sgsn ggsn (handset) figure 2: gprs protocol stacks",
+          "version": "September 2002",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In Release 99, dedicated-channel data on the Iub (base station to RNC) and Iur (RNC to RNC) interfaces was carried over ATM with the AAL2 adaptation layer.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.426: UTRAN Iur and Iub interface data transport and transport signalling for DCH data streams",
+        "publication": "ETSI TS 125 426",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125426/03.09.00_60/ts_125426v030900p.pdf",
+        "locator": "clause 5.2, PDF page 8",
+        "excerpt": "asynchronous transfer mode (atm) [2] and atm adaptation layer type 2 (aal2) [3, 4] are used as a transport layer for dch data streams on iur and iub interfaces.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:2cb420703a7a92c3b00806957bbe269e8d02d073099d5dcffb178906b9da811c"
+      },
+      "cross_checks": [
+        {
+          "title": "Performance evaluation of AAL2 over IP in the UMTS access network Iub interface (B. R. Chabalala, MSc dissertation)",
+          "publication": "University of Cape Town",
+          "type": "paper",
+          "url": "https://open.uct.ac.za/bitstreams/b229615d-7090-45ac-b816-34f2b707a660/download",
+          "locator": "abstract, PDF page 5",
+          "excerpt": "atm was adopted with aal2 to transport low bit-rate traffic",
+          "version": "31 January 2005",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "AAL2 is designed to carry small, variable-length, low-rate packets of delay-sensitive services using bandwidth efficiently, and several such streams can share one ATM connection.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU-T Recommendation I.363.2: B-ISDN ATM Adaptation Layer specification: Type 2 AAL (summary)",
+        "publication": "ITU-T I.363.2",
+        "type": "standard",
+        "url": "https://itu.int/dms_pubrec/itu-t/rec/i/T-REC-I.363.2-200011-I!!SUM-HTM-E.htm",
+        "locator": "Summary (web page)",
+        "excerpt": "provides for the bandwidth-efficient transmission of low-rate, short, and variable length packets in delay sensitive applications. more than one aal type 2 user information stream can be supported on a single atm connection.",
+        "version": "11/2000",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:08d15c9afdbaf3c2bb0257da62cacf27d7b112ce31c97e88307ba8818e670bac"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3336: PPP Over Asynchronous Transfer Mode Adaptation Layer 2 (AAL2)",
+          "publication": "IETF RFC 3336",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3336.txt",
+          "locator": "section 5.1, PDF page 4",
+          "excerpt": "multiplexing multiple ppp frames into one or more atm cells using the aal2 cps function. this removes the pad overhead of aal5 when used to transport short frames.",
+          "version": "December 2002",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Release 5 introduced IP transport as an option in UTRAN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.933: IP transport in UTRAN",
+        "publication": "ETSI TR 125 933",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf",
+        "locator": "clause 1 Scope, PDF page 12",
+        "excerpt": "needed for the introduction of \"ip transport\" option in the utran for release 5.",
+        "version": "V5.4.0 (2003-12)",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:4bc5afd98bbd693d3a4b88b2ec5e62d6d72550ced239a9eb347d9f3d5e8916c9"
+      },
+      "cross_checks": [
+        {
+          "title": "Performance evaluation of AAL2 over IP in the UMTS access network Iub interface (B. R. Chabalala, MSc dissertation)",
+          "publication": "University of Cape Town",
+          "type": "paper",
+          "url": "https://open.uct.ac.za/bitstreams/b229615d-7090-45ac-b816-34f2b707a660/download",
+          "locator": "abstract, PDF page 5",
+          "excerpt": "the 3gpp specified ip as an alternative transport layer in the iub interface.",
+          "version": "31 January 2005",
+          "tier": 3,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The stated driver for the work included that some mobile operators required an IP transport solution in UTRAN as an alternative to ATM.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.933: IP transport in UTRAN",
+        "publication": "ETSI TR 125 933",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf",
+        "locator": "clause 4.2 Rationale for IP transport, PDF page 16",
+        "excerpt": "some mobile operators require a utran transport solution for ip as an alternative to atm.",
+        "version": "V5.4.0 (2003-12)",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:4bc5afd98bbd693d3a4b88b2ec5e62d6d72550ced239a9eb347d9f3d5e8916c9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Among the report's reasons for IP: the popularity of the Internet and corporate LANs put price pressure on IP equipment, and most applications were expected to be IP-based.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.933: IP transport in UTRAN",
+        "publication": "ETSI TR 125 933",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf",
+        "locator": "clause 4.2, PDF page 17",
+        "excerpt": "the popularity of the internet/world wide web and corporate lans puts price pressure on ip networking equipment. 3) ip is the technology to the \"desktop\" (terminals) so most applications will be based on ip.",
+        "version": "V5.4.0 (2003-12)",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:4bc5afd98bbd693d3a4b88b2ec5e62d6d72550ced239a9eb347d9f3d5e8916c9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The IP work expected operators to differ: some would use AAL2/ATM, some IP, and some both. This was a forward-looking statement, not a record of what was deployed.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.933: IP transport in UTRAN",
+        "publication": "ETSI TR 125 933",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125933/05.04.00_60/tr_125933v050400p.pdf",
+        "locator": "clause 5.5 Coexistence of the two transport options, PDF page 18",
+        "excerpt": "the transport technology choices of an umts operator will vary. some will use aal2/atm. others will use ip and others will use both aal2/atm and ip.",
+        "version": "V5.4.0 (2003-12)",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:4bc5afd98bbd693d3a4b88b2ec5e62d6d72550ced239a9eb347d9f3d5e8916c9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "Release 99 already specified IP carried over ATM in the Iu user plane towards the packet-switched domain (Iu-PS), using UDP over IP over AAL5 over ATM.",
+      "kind": "fact",
+      "source": {
+        "title": "TS 25.414: UTRAN Iu interface data transport and transport signalling",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125414/03.13.00_60/ts_125414v031300p.pdf",
+        "locator": "clause 6.1.1, Figure 3",
+        "excerpt": "UDP over IP over AAL5 over ATM",
+        "version": "3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:04fef4c35aefe156dc2745953d83f131e7b280b2a4fcffaff73a4c6865ca0450"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "The Release 5 specification defines UDP over IP as a transport for dedicated-channel (DCH) data streams on the Iub and Iur interfaces.",
+      "kind": "fact",
+      "source": {
+        "title": "TS 25.426: UTRAN Iur and Iub interface data transport and transport signalling for DCH data streams",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125426/05.04.00_60/ts_125426v050400p.pdf",
+        "locator": "clause 5.3",
+        "excerpt": "UDP [17] over IP shall be supported as the transport for DCH data streams on Iub and Iur interfaces.",
+        "version": "5.4.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:a07e4b235b6f5984058299f8d8c8c9622af1f5875fc76511c07db2f81928bb0c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'3G always ran on IP.' In Release 99 the Iu transport had to use ATM. IP transport in UTRAN arrived as an option in Release 5.",
+    "'Release 5 replaced ATM with IP.' IP was added as an option. TR 25.933 requires that parts of a UTRAN using ATM and parts using IP can coexist.",
+    "'ATM was just a common operator choice.' For the Rel-99 Iu, the spec says 'shall', so it was mandatory. 'Commonly used' understates this.",
+    "'All operators moved to IP with Release 5.' A release date is when the option was specified, not when anyone deployed it.",
+    "'Release 99 never used IP.' The packet-switched Iu user plane already carried IP packets, over AAL5 on ATM (TS 25.414 Rel-99, clause 6.1). This is about IP as a transport layer versus ATM underneath."
+  ],
+  "surprising_facts": [
+    "In Release 99, even the IP packets on the packet-switched side of Iu travelled inside ATM, using AAL5 virtual circuits (TS 25.414 V3.13.0 clause 6.1.4, PDF page 10).",
+    "The IP study argued that IP, like ATM, is packet-switched and can use transport resources efficiently (TR 25.933 clause 4.2, PDF page 17).",
+    "The report said it should be a matter of operator choice whether IP or ATM carries the traffic (TR 25.933 clause 4.2, PDF page 17)."
+  ],
+  "visual_opportunities": [
+    "Release 99 map: Node B to RNC (Iub), RNC to RNC (Iur) and RNC to core (Iu), all labelled ATM. Label the voice-type path AAL2 and the packet-core Iu path AAL5.",
+    "AAL2 idea: several small voice-sized packets from different users packed into shared ATM cells on one connection.",
+    "Release 5: an IP lane appears beside the ATM lane. ATM stays in place, so do not show it being removed.",
+    "Three operator networks: one ATM, one IP, one mixed, captioned as the report's expectation and not as measured deployment.",
+    "Avoid a dated timeline of 'the industry moved to IP'. No source here supports deployment dates."
+  ]
+}

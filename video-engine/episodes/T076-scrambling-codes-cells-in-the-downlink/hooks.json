@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T076",
+  "inputs_hash": "sha256:c6b5e4586dd7c2ed113a94639fc8ac4791caa7ffcf605a56de03e5c7e0a96653",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In 3G FDD, a scrambling code can point to a cell or to a phone. What decides which?",
+      "framework": "Real question",
+      "payoff_beat": "The link direction decides: downlink means cell, uplink normally means UE.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Two phones send to the same 3G FDD cell. What separates their dedicated channels?",
+      "framework": "Situation and question",
+      "payoff_beat": "Their uplink scrambling codes separate them.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "3G FDD uses two kinds of code on one signal. Why isn't one enough?",
+      "framework": "Why question",
+      "payoff_beat": "Channelisation and scrambling do different jobs.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: is a 3G FDD scrambling code for the cell or the UE?",
+      "framework": "Interview question",
+      "payoff_beat": "It depends on the direction, with random access preambles as a cell-linked case.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Each 3G FDD cell has one primary scrambling code. So what do the phones use?",
+      "framework": "Known fact to open question",
+      "payoff_beat": "On uplink dedicated channels, scrambling codes separate the UEs.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The chosen hook asks a question that engineers and candidates often need to answer, and the last beat answers it in the same terms. Both name FDD, because the direction rule does not carry over to TDD. The story follows one contrast by direction, with channelisation shown as a separate job. The secondary code and random access lines stop the simple rule from being overstated."
+}

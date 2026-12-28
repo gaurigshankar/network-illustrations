@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "topic_id": "T074",
+  "inputs_hash": "sha256:228ba4fec4162410b9f6137463a7e136ef9436b7576491162bd60dfb4d94a9f3",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In UMTS FDD, channelization turns every data symbol into a number of chips, which widens the signal's bandwidth. That number of chips per data symbol is the spreading factor (SF).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.1, PDF page 8",
+        "excerpt": "the first is the channelization operation, which transforms every data symbol into a number of chips, thus increasing the bandwidth of the signal. the number of chips per data symbol is called the spreading factor (sf).",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS (says chips per bit, which is looser than the spec's chips per symbol)",
+          "publication": "University of Pittsburgh, D. Tipper",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 8",
+          "excerpt": "the number of chips per bits is called the spreading factor (sf) and define the data service required for the user",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The chip rate is 3.84 Mcps, and the symbol rate is derived from it and the spreading factor. So a higher SF means a lower symbol rate.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer - general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4 (multiple access), PDF page 9",
+        "excerpt": "the information rate of the channel varies with the symbol rate being derived from the 3.84 mcps chip rate and the spreading factor.",
+        "version": "V3.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh, D. Tipper",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 8",
+          "excerpt": "for umts: bit rate x sf = 3.84 mchips/s (chip rate) sf can change in every 10 msec frame",
+          "release": "Rel-99/Rel-5 era",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "On the uplink data channel (DPDCH), symbol rates of 15, 30, 60, 120, 240, 480 and 960 ksps correspond to SF 256, 128, 64, 32, 16, 8 and 4. These are the rates immediately before spreading.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/03.12.00_60/ts_125211v031200p.pdf",
+        "locator": "clause 5.2.1, Table 1 (DPDCH fields), PDF page 12",
+        "excerpt": "channel symbol rate (ksps) 15 30 60 120 240 480 960 sf bits/ frame 150 300 600 1200 2400 4800 9600 256 128 64 32 16 8 4",
+        "version": "V3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:288cbc46c158c6d2a7023e8ae7c8578114ce6417bff50140d025deb59731903d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Processing gain is the factor that takes the received carrier-to-interference ratio (C/I) up to the Eb/N0 obtained for the data: Eb/N0 = C/I × processing gain.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "ETSI TR 125 942",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_TR/125900_125999/125942/06.01.00_60/tr_125942v060100p.pdf",
+        "locator": "system simulation description, PDF page 22",
+        "excerpt": "the measured eb/n0 is obtained by the measured c/i multiplied by the processing gain",
+        "version": "V6.1.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:9b1a5539f5e451be27f6dfa2d10c24647afb0f557031f83264479d2c765307ad"
+      },
+      "cross_checks": [
+        {
+          "title": "Microwave and RF Design I: Radio Systems, section 5.6: Processing Gain",
+          "publication": "LibreTexts, M. Steer",
+          "type": "book",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.06%3A_Processing_Gain",
+          "locator": "section 5.6.1",
+          "excerpt": "is the ratio of the sir of the processed signal to the sir of the unprocessed signal",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Recommendation ITU-R SM.1055: The use of spread spectrum techniques",
+          "publication": "ITU-R SM.1055",
+          "type": "standard",
+          "url": "https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1055-0-199407-I!!PDF-E.pdf",
+          "locator": "Annex 1, PDF page 2",
+          "excerpt": "the output wanted signal-to-interference signal ratio (s/i)out is increased over the input wanted signal-to-interference ratio (s/i)in and is defined as the processing gain (pg) of the system.",
+          "version": "SM.1055-0 (1994)",
+          "tier": 1,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Error-correcting channel coding is a separate function from spreading. Rel-99 transport channels use convolutional or turbo coding, with coding scheme and rate set out by transport channel type.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.212: Multiplexing and channel coding (FDD)",
+        "publication": "ETSI TS 125 212",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125212/03.11.00_60/ts_125212v031100p.pdf",
+        "locator": "clause 4.2.3, PDF page 15",
+        "excerpt": "the following channel coding schemes can be applied to trchs: - convolutional coding; - turbo coding. usage of coding scheme and coding rate for the different types of trch is shown in table 1.",
+        "version": "V3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b4d7f2a8ce2dce33f03e2501fab8a60061fd3d1aa3403092c60f8bd860c515d1"
+      },
+      "cross_checks": [
+        {
+          "title": "Microwave and RF Design I: Radio Systems, section 5.6: Processing Gain (here 'processing gain' means spreading gain times coding gain)",
+          "publication": "LibreTexts, M. Steer",
+          "type": "book",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.06%3A_Processing_Gain",
+          "locator": "section 5.6, introduction",
+          "excerpt": "the gain from despreading is called spreading gain and the gain from error correction coding is called coding gain. the processing gain is now the product of spreading gain and coding gain.",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Processing gain is finite, not a guarantee. In direct-sequence systems, an interferer much stronger than the wanted signal can overcome it and stop the receiver working properly (the near-far problem).",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R SM.1055: The use of spread spectrum techniques (general direct-sequence systems, not UMTS-specific)",
+        "publication": "ITU-R SM.1055",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1055-0-199407-I!!PDF-E.pdf",
+        "locator": "Annex 1, clause 4, PDF page 4",
+        "excerpt": "if one or more of these interferers is much stronger than the desired signal (possibly because of a near-by interfering transmitter and a far-away desired transmitter), it can overcome the processing gain for the ds signal and prevent proper operation",
+        "version": "SM.1055-0 (1994)",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:def77048937e01bce2808ebd427ef9e8867f2c222a4370f26ec3be2ef7e5ff0c"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The uplink signal-to-interference equation in 3GPP TR 25.942's simulation description includes thermal noise as well as interference from other cells.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.942: RF system scenarios",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125942/06.01.00_60/tr_125942v060100p.pdf",
+        "locator": "clause 5.1.6.2.2, uplink SIR equation, PDF page 29",
+        "excerpt": "Iother is interference from other cells, No is thermal noise",
+        "version": "6.1.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:9b1a5539f5e451be27f6dfa2d10c24647afb0f557031f83264479d2c765307ad"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Higher SF adds error protection bits.' It does not. Chips from spreading are not error-correcting redundancy; channel coding (TS 25.212) is a separate step.",
+    "'Processing gain and coding gain are the same thing.' Usage varies. Steer defines processing gain as spreading gain times coding gain, while the common W/R formula is computed from a bit rate. The video should say which one it means.",
+    "'SF = 3.84 Mcps divided by the user bit rate.' SF is chips per channel symbol. The user bit rate is lower than the channel rate because of coding and rate matching, so chip rate over user bit rate is not the SF.",
+    "'Spreading beats any noise.' Against white thermal noise, bandwidth spreading alone is widely taught to give no gain over an unspread link at the same Eb/N0 (see not_found). The gain is against interference. A lower data rate at the same transmit power does give more energy per bit, but that comes from the lower rate.",
+    "'Spreading factor ranges are the same both ways.' In Rel-99 FDD the range is 256 to 4 uplink and 512 to 4 downlink (TS 25.201)."
+  ],
+  "surprising_facts": [
+    "At a fixed 3.84 Mcps chip rate, the uplink data channel runs from 960 ksps at SF 4 down to 15 ksps at SF 256, a 64-fold range (TS 25.211 Table 1).",
+    "An interferer that is much stronger than the wanted signal can swamp the processing gain (ITU-R SM.1055).",
+    "In later HSDPA (Rel-5), the SF stays fixed at 16 and the rate is changed with code rate, modulation and number of codes. This is from the Pitt slides only (PDF page 34), not checked against a Tier 1 source. Do not apply the Rel-99 variable-SF picture to HSDPA."
+  ],
+  "visual_opportunities": [
+    "A fixed-width chip ribbon (3.84 Mcps) cut into groups: 4 chips per symbol gives many symbols, 256 chips per symbol gives few. Use the 960 ksps and 15 ksps endpoints.",
+    "Two separate blocks in a pipeline: 'channel coding' (adds redundancy) then 'spreading' (turns symbols into chips), so the viewer sees they are different steps.",
+    "Despreading view: the wanted signal collapses into a narrow tall peak while interference stays spread and low. Then a much louder interferer drowns it anyway (near-far).",
+    "A meter showing C/I multiplied by processing gain to give Eb/N0."
+  ]
+}

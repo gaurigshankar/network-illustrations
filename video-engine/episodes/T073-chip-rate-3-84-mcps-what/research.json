@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "topic_id": "T073",
+  "inputs_hash": "sha256:772b279a21ed840397f60791d4b298da817088f6e3ebdb2042ced8952008a767",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In 3G WCDMA (FDD), the chip rate is 3.84 Mcps, meaning 3.84 million chips per second.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.4.1, PDF page 19",
+        "excerpt": "the modulating chip rate is 3.84 mcps.",
+        "version": "V3.9.0 (2003-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "Rohde & Schwarz application note 1GP39 (WCDMA signal generator solutions)",
+          "publication": "Rohde & Schwarz",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1gp39/1GP39_1E.pdf",
+          "locator": "PDF page 11",
+          "excerpt": "the chip rate of the system shall be 3.84 mcps.",
+          "version": "1GP39_1E",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Chips are not data: spreading turns every data symbol into several chips, which widens the signal's bandwidth. The number of chips per symbol is called the spreading factor (SF).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.213: Spreading and modulation (FDD)",
+        "publication": "ETSI TS 125 213",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/03.09.00_60/ts_125213v030900p.pdf",
+        "locator": "clause 4.1, PDF page 8",
+        "excerpt": "transforms every data symbol into a number of chips, thus increasing the bandwidth of the signal. the number of chips per data symbol is called the spreading factor (sf).",
+        "version": "V3.9.0 (2003-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:6b363a65f2297b35dc1c3d539baddb83dfcd1bb19d1a33e44977ade2b8cdf22c"
+      },
+      "cross_checks": [
+        {
+          "title": "Rohde & Schwarz application note 1GP39",
+          "publication": "Rohde & Schwarz",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1gp39/1GP39_1E.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "if the code length is n bits, the single symbol is transformed to n socalled chips. the resulting chip rate is n times the original symbol rate.",
+          "version": "1GP39_1E",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The chip rate stays at 3.84 Mcps, and the symbol rate follows from it and the spreading factor. In FDD the SF runs from 4 to 256 on the uplink and 4 to 512 on the downlink.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer, general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2, PDF page 9",
+        "excerpt": "the symbol rate being derived from the 3.84 mcps chip rate and the spreading factor. spreading factors are from 256 to 4 with fdd uplink, from 512 to 4 with fdd downlink,",
+        "version": "V3.4.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "Rohde & Schwarz application note 1GP39",
+          "publication": "Rohde & Schwarz",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1gp39/1GP39_1E.pdf",
+          "locator": "PDF page 11",
+          "excerpt": "higher symbol rates need smaller spreading factors for the chip rate (the rate after spreading) is fixed.",
+          "version": "1GP39_1E",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The information is spread over approximately 5 MHz of bandwidth, which is why the system is called wideband CDMA (WCDMA).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.201: Physical layer, general description",
+        "publication": "ETSI TS 125 201",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+        "locator": "clause 4.2.1, PDF page 9",
+        "excerpt": "with information spread over approximately 5 mhz bandwidth, thus also often denoted as wideband cdma (wcdma) due that nature.",
+        "version": "V3.4.0 (2002-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:88a250a785c2b2a87336ede55778020ca6d98e63d76e283af36d0be52568bd8e"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "wcdma • 5-mhz channel (25 gsm channels) – each service provider can deploy multiple 5mhz carriers at same cell site",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The nominal spacing between WCDMA carriers is 5 MHz, but it can be adjusted to suit a particular deployment.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.104: BS radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 104",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125104/03.12.00_60/ts_125104v031200p.pdf",
+        "locator": "clause 5.4.1, PDF page 12",
+        "excerpt": "the nominal channel spacing is 5 mhz, but this can be adjusted to optimise performance in a particular deployment scenario.",
+        "version": "V3.12.0 (2003-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:ddd7c0a5300be063e2728d3f0546f352dd1000c581d60c47e7b9cc6260fef060"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The base station's occupied bandwidth (containing 99% of transmitted power) must be less than 5 MHz at the 3.84 Mcps chip rate.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.104: BS radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 104",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125104/03.12.00_60/ts_125104v031200p.pdf",
+        "locator": "clause 6.6.1, PDF page 16",
+        "excerpt": "occupied bandwidth is a measure of the bandwidth containing 99% of the total integrated power for transmitted spectrum and is centered on the assigned channel frequency. the occupied channel bandwidth shall be less than 5 mhz based on a chip rate of 3.84 mcps.",
+        "version": "V3.12.0 (2003-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:ddd7c0a5300be063e2728d3f0546f352dd1000c581d60c47e7b9cc6260fef060"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The base station shapes its transmitted chips with a root-raised cosine filter with roll-off 0.22.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.104: BS radio transmission and reception (FDD)",
+        "publication": "ETSI TS 125 104",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125104/03.12.00_60/ts_125104v031200p.pdf",
+        "locator": "clause 6.8.1, PDF page 23",
+        "excerpt": "the transmit pulse-shaping filter is a root-raised cosine (rrc) with roll-off α =0.22 in the frequency domain.",
+        "version": "V3.12.0 (2003-03)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:ddd7c0a5300be063e2728d3f0546f352dd1000c581d60c47e7b9cc6260fef060"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'3.84 Mcps = 3.84 Mbit/s of user data.' It is the rate of chips after spreading. User symbol rate is the chip rate divided by the spreading factor (c02, c03).",
+    "A symbol is not always one bit. The Pitt slides write 'bit rate x SF = 3.84 Mchips/s', which is loose. The spec speaks of symbols, so the video should say 'symbols'. On the downlink, QPSK carries 2 bits per symbol (general knowledge, not quoted here).",
+    "'A higher data rate means a faster chip rate.' In this system the chip rate is fixed and a higher symbol rate uses a smaller spreading factor (c03).",
+    "'The 3.84 MHz chip rate is the carrier width.' The nominal carrier spacing is 5 MHz (c05).",
+    "'WCDMA carriers must sit exactly 5 MHz apart.' The spec calls 5 MHz nominal and adjustable (c05).",
+    "'All 3G or UMTS uses 3.84 Mcps.' Other TDD chip-rate options (1.28 and 7.68 Mcps) were added in other releases. This is from background knowledge and was not verified here, so say 'WCDMA FDD'."
+  ],
+  "surprising_facts": [
+    "One 10 ms radio frame is 38,400 chips in 15 slots of 2,560 chips. TS 25.201 V3.4.0 clause 4.2 (PDF page 9) reads: 'a 10 ms radio frame is divided into 15 slots (2560 chip/slot at the chip rate 3.84 mcps)'. 38,400 chips per 10 ms works out to exactly 3.84 million per second.",
+    "One chip lasts about 0.26 microseconds (TS 25.104 clause 6.8.1, PDF page 23: 'chip duration ... ≈ 0.26042µs').",
+    "Our arithmetic, not a quoted figure: 3.84 MHz x (1 + 0.22) = about 4.68 MHz, which fits inside the 5 MHz spacing. Present it as a calculation, not as the spec's occupied bandwidth, which is a 99% power limit of under 5 MHz.",
+    "The carrier's centre frequency sits on a 200 kHz raster: 'the channel raster is 200 khz' (TS 25.104 clause 5.4.2, PDF page 13). This is why spacing can be adjusted in steps."
+  ],
+  "visual_opportunities": [
+    "One data symbol splitting into a row of small chips, with a counter labelled SF. Use SF 4 so the chips can be counted.",
+    "A fixed conveyor running at 3.84 million chips per second. Wide groups of chips per symbol (high SF) give a slow symbol rate, and narrow groups (low SF) give a fast one.",
+    "Worked example from the Rohde & Schwarz note (PDF page 11): 30 ksps x SF 128 = 3.84 Mcps.",
+    "A spectrum view: a narrow data signal widening into a rounded block about 4.68 MHz wide (calculated) inside a 5 MHz slot.",
+    "A 10 ms frame bar cut into 15 slots, each marked 2,560 chips, totalling 38,400."
+  ]
+}

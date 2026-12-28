@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T089",
+  "inputs_hash": "sha256:f7a93bcbd945dc0cb93ac3b83553011b2a7cadb352b0678f53afd51debacfd82",
+  "titles": [
+    "HSUPA Explained: What Changed on the 3G Uplink",
+    "HSUPA Happy Bit and Scheduling Grant Explained",
+    "3G Enhanced Uplink: Node B Scheduling Explained"
+  ],
+  "descriptions": {
+    "youtube": "HSUPA is the common name for the enhanced uplink in 3GPP Release 6. This short follows one idea: the Node B can control uplink sending within limits set by the RNC, a scheduling grant tells the phone the maximum uplink resources it may use for scheduled data, and one happy bit reports whether the phone is satisfied with its current serving grant.\n\nSimplified or left out:\n- \"How much phones may send\" stands for the set of transport format combinations (TFCs) from which the UE may choose.\n- \"Maximum uplink resources\" stands for the maximum allowed E-DPDCH/DPCCH power ratio, which scheduling grants control.\n- Non-scheduled transmissions, which can be sent without a scheduling command, are not covered.\n- The happy bit is carried on the E-DPCCH. The rules for setting it are not covered.\n- The E-DCH supports 2 ms and 10 ms TTIs. Support for 10 ms is mandatory for all UEs, and 2 ms only for certain UE categories. Release 99 FDD transport channels used 10, 20, 40 or 80 ms.\n- Grant types, soft handover and peak rates are not covered.\n\nSources:\n- 3GPP TS 25.309, FDD enhanced uplink, Overall description, Stage 2, Release 6 (clauses 4, 6, 9.1, 9.3.1.2 and 10)\n- 3GPP TS 25.212, Multiplexing and channel coding (FDD), Release 99 (clause 4.2)\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In HSUPA, one bit tells the network whether a 3G phone is happy with its current serving grant.\n\nThe Release 6 enhanced uplink lets the Node B control how much a phone may send, within limits set by the RNC. Hybrid ARQ adds rapid retransmission of packets received with errors.\n\nSimplified from 3GPP TS 25.309. Narration is synthetic (text-to-speech)."
+  },
+  "hashtags": [
+    "#HSUPA",
+    "#3G",
+    "#UMTS",
+    "#WCDMA",
+    "#Telecom",
+    "#RAN",
+    "#3GPP",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Detail behind the wording: the Node B controls the set of transport format combinations the UE may choose from, within limits set by the RNC. The happy bit is one bit of the E-DPCCH. Source: 3GPP TS 25.309, Release 6.",
+  "engagement_question": "In an interview, how would you explain the difference between the scheduling grant and the happy bit?",
+  "references": [
+    "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2, Clause 4, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+    "R&S 1MA94: High Speed Uplink Packet Access (HSUPA), Section 2, PDF page 3: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+    "R&S 1MA94: High Speed Uplink Packet Access (HSUPA), Section 2, PDF page 4: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+    "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2, Clause 9.1, PDF page 22: https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+    "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2, Clause 9.3.1.2, PDF page 27: https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+    "R&S 1MA94: High Speed Uplink Packet Access (HSUPA), Section 4, PDF page 24: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+    "FDD enhanced uplink; Overall description; Stage 2, Clauses 9.1 and 10, PDF pages 22-23 and 27: https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T089-hsupa-what-changed-on-the-uplink/20261227T205355Z-e55382/cover.png"
+}

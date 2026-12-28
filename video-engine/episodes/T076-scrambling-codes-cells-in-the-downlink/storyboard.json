@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "topic_id": "T076",
+  "inputs_hash": "sha256:2b5a4883ef212dceeb0b465f279f5c11cfa7edd2af03da332c4574190a781ce9",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cover": {
+    "title_text": "3G FDD scrambling code: cell or phone?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "FDD: cell or phone?",
+      "nodes": [
+        {
+          "id": "c",
+          "kind": "tower",
+          "label": "Cell",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "u",
+          "kind": "phone",
+          "label": "UE",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "c",
+          "to": "u",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "c",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "u",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "3G FDD: whose code?",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "u",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "u",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.8,
+            "route": [
+              "c",
+              "u"
+            ],
+            "text": "A code for a cell?",
+            "kind": "ask"
+          },
+          {
+            "t": 3,
+            "route": [
+              "u",
+              "c"
+            ],
+            "text": "Or a code for a phone?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "c",
+            "kind": "ask"
+          },
+          {
+            "t": 4,
+            "node": "u",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "3G FDD: what decides which?",
+      "visual": "Under a 3G FDD title, a cell tower and a phone joined by a dashed radio link, each getting a question mark in turn.",
+      "animation": "Tower appears, then phone; a message runs down, then one runs up; question marks land on each.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 4.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Spreading: two steps",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Data symbol",
+            "detail": "what goes in"
+          },
+          {
+            "t": 1.4,
+            "label": "1. Channelisation",
+            "detail": "each symbol becomes chips"
+          },
+          {
+            "t": 3.3,
+            "label": "2. Scrambling",
+            "detail": "applied after that"
+          }
+        ],
+        "duration": 4.8
+      },
+      "on_screen_text": "Chips first, then scrambling",
+      "visual": "Three stacked cards showing the order: symbol, channelisation into chips, scrambling.",
+      "animation": "Cards light one after another; earlier cards keep their detail.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Downlink: one PSC per cell",
+        "nodes": [
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "PSC 8",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "PSC 24",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "PSC 40",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "u",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "u",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "u",
+            "dashed": true
+          },
+          {
+            "from": "c",
+            "to": "u",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "a",
+              "u"
+            ],
+            "text": "PSC: primary scrambling code",
+            "kind": "packet"
+          },
+          {
+            "t": 2.2,
+            "route": [
+              "c",
+              "u"
+            ],
+            "text": "PSC numbers are examples",
+            "kind": "packet"
+          },
+          {
+            "t": 3.9,
+            "route": [
+              "b",
+              "u"
+            ],
+            "text": "Some channels: secondary too",
+            "kind": "packet"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "One primary code per cell; some channels may use secondary",
+      "visual": "Three cells, each labelled with its own illustrative primary scrambling code number (PSC), send downlink to one phone.",
+      "animation": "Towers appear with PSC labels; each downlink lights in turn, ending with the note on secondary codes.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Uplink dedicated channels",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "UE A",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "UE B",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "a",
+            "to": "c",
+            "dashed": true
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "a",
+              "c"
+            ],
+            "text": "UE A: one scrambling code",
+            "kind": "packet"
+          },
+          {
+            "t": 2,
+            "route": [
+              "b",
+              "c"
+            ],
+            "text": "UE B: a different one",
+            "kind": "packet"
+          },
+          {
+            "t": 3.7,
+            "route": [
+              "a",
+              "c"
+            ],
+            "text": "A's channels: orthogonal",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Scrambling separates UEs; channelisation separates one UE's channels",
+      "visual": "Two phones send up to one cell, first told apart by scrambling code, then UE A's own channels are highlighted as orthogonal.",
+      "animation": "UE A's uplink lights, then UE B's, then UE A's again while the rest dims.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 3.8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Random access",
+        "actors": [
+          "UE",
+          "Cell"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 1,
+            "to": 0,
+            "label": "Downlink",
+            "sub": "cell's primary code"
+          },
+          {
+            "t": 1.6,
+            "from": 0,
+            "to": 1,
+            "label": "PRACH preamble",
+            "sub": "1 code from the tied group"
+          }
+        ],
+        "duration": 3.8
+      },
+      "on_screen_text": "Preamble code: from the cell's group",
+      "visual": "The cell's downlink primary code, then the UE's preamble using one scrambling code from the group tied to that primary code.",
+      "animation": "A downlink arrow travels to the UE, then the preamble arrow travels back to the cell.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 3.8,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "FDD: direction decides",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "UE"
+          },
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "c",
+            "label": "Downlink: cell",
+            "text": "Code points to the cell"
+          },
+          {
+            "t": 1.7,
+            "from": "p",
+            "to": "c",
+            "label": "Uplink: UE",
+            "text": "Normally; preambles differ"
+          }
+        ],
+        "duration": 3.8
+      },
+      "on_screen_text": "Downlink: cell. Uplink: normally the UE.",
+      "visual": "The same radio stretch between UE and cell, with one bar for each direction and what its code identifies, under an FDD title.",
+      "animation": "The downlink bar draws first, then the uplink bar beneath it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04",
+        "c07"
+      ]
+    }
+  ]
+}

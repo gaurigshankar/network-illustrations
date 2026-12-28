@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T088",
+  "inputs_hash": "sha256:7a8eb4f37085f00299ed79058a4bea507885db64b42d824121d18a695d7636fc",
+  "learning_outcome": "Explain why HSDPA scheduling sits in the Node B, and how MAC-hs, channel reports, modulation choice, the 2 ms interval and hybrid ARQ fit together.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Why does HSDPA put its downlink scheduler in the Node B?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 5, a new entity there, MAC-hs, handles scheduling and hybrid ARQ.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "MAC-hs",
+          "say": "mack H S"
+        },
+        {
+          "term": "ARQ",
+          "say": "A R Q"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The phone sends back a channel quality indicator and a hybrid ARQ acknowledgement.",
+      "claim_ids": [
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "ARQ",
+          "say": "A R Q"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "With recent channel information, the scheduler can match modulation to current conditions: QPSK, or 16QAM if the phone supports it.",
+      "claim_ids": [
+        "c02",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "QPSK",
+          "say": "Q P S K"
+        },
+        {
+          "term": "16QAM",
+          "say": "sixteen kwahm"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "In FDD, the transmission interval is two milliseconds. Hybrid ARQ combines transmissions.",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "ARQ",
+          "say": "A R Q"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So scheduling sits in the Node B to use the most recent channel information.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

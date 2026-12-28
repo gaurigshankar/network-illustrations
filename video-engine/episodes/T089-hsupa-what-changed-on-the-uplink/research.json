@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "topic_id": "T089",
+  "inputs_hash": "sha256:ea303e0587c82dfaa9f0c7e52e4b8c4976601a96d76dd18c83082a7337ab7844",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In Release 6 enhanced uplink, the Node B can control, within limits set by the RNC, which set of transport format combinations (in effect, how much to send) the UE may choose from.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309 (2006-03)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "Clause 4, PDF page 8",
+        "excerpt": "node b controlled scheduling: possibility for the node b to control, within the limits set by the rnc, the set of tfcs from which the ue may choose a suitable tfc,",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA94: High Speed Uplink Packet Access (HSUPA)",
+          "publication": "Rohde & Schwarz application note (01.2006)",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+          "locator": "Section 2, PDF page 3",
+          "excerpt": "the uplink scheduler is located in the node b close to the air interface",
+          "version": "1MA94",
+          "release": "Rel-6",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Enhanced uplink adds hybrid ARQ: erroneously received data packets are rapidly retransmitted between the UE and the Node B.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309 (2006-03)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "Clause 4, PDF page 8",
+        "excerpt": "hybrid arq: rapid retransmissions of erroneously received data packets between ue and node b,",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA94: High Speed Uplink Packet Access (HSUPA)",
+          "publication": "Rohde & Schwarz application note (01.2006)",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+          "locator": "Section 2, PDF page 4",
+          "excerpt": "the node b can request retransmissions of erroneously received data packets and will send for each packet either an acknowledgement (ack) or a negative acknowledgement (nack) to the ue.",
+          "version": "1MA94",
+          "release": "Rel-6",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Before enhanced uplink (Release 99 FDD), a transport channel's transmission time interval was 10, 20, 40 or 80 ms.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.212: Multiplexing and channel coding (FDD)",
+        "publication": "ETSI TS 125 212",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125212/03.11.00_60/ts_125212v031100p.pdf",
+        "locator": "Clause 4.2, PDF page 9",
+        "excerpt": "the transmission time interval is transport-channel specific from the set {10 ms, 20 ms, 40 ms, 80 ms}.",
+        "version": "3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b4d7f2a8ce2dce33f03e2501fab8a60061fd3d1aa3403092c60f8bd860c515d1"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The E-DCH supports 2 ms and 10 ms TTIs. 10 ms is mandatory for all UEs, while 2 ms is mandatory only for certain UE categories.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309 (2006-03)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "Clause 6, PDF page 10",
+        "excerpt": "both 2 ms tti and 10 ms tti are supported by the e-dch. the support of 10 ms tti is mandatory for all ues. the support of the 2 ms tti by the ue is only mandatory for certain ue categories.",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA94: High Speed Uplink Packet Access (HSUPA)",
+          "publication": "Rohde & Schwarz application note (01.2006)",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+          "locator": "Section 2, PDF page 4",
+          "excerpt": "unlike hsdpa, however, the support of this 2 ms tti in the ue is not mandatory. instead, it is a ue capability.",
+          "version": "1MA94",
+          "release": "Rel-6",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The Node B sends the UE a scheduling grant on the downlink, telling it the maximum amount of uplink resources it may use.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309 (2006-03)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "Clause 9.1, PDF page 22",
+        "excerpt": "in the downlink, a resource indication (scheduling grant) is required to indicate to the ue the maximum amount of uplink resources it may use.",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA94: High Speed Uplink Packet Access (HSUPA)",
+          "publication": "Rohde & Schwarz application note (01.2006)",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+          "locator": "Section 2, PDF page 3",
+          "excerpt": "task of the uplink scheduler is to control the uplink resources the ues in the cell are using.",
+          "version": "1MA94",
+          "release": "Rel-6",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The UE answers back with a single 'happy' bit on the E-DPCCH that says whether it is satisfied with its current serving grant.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309 (2006-03)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "Clause 9.3.1.2, PDF page 27",
+        "excerpt": "one bit of the e-dpcch is used to indicate whether or not the ue is satisfied ('happy') with the current serving grant.",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA94: High Speed Uplink Packet Access (HSUPA)",
+          "publication": "Rohde & Schwarz application note (01.2006)",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+          "locator": "Section 4, PDF page 24",
+          "excerpt": "the ue can use the \"happy bit\" on e-dpcch to indicate that more uplink resources are needed.",
+          "version": "1MA94",
+          "release": "Rel-6",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In Release 6, the top E-DCH category (category 6, up to 4 codes) can carry a transport block of up to 20000 bits in a 10 ms TTI or 11484 bits in a 2 ms TTI. 11484 bits per 2 ms works out to about 5.74 Mbit/s.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.306: UE Radio Access capabilities definition",
+        "publication": "ETSI TS 125 306 (2005-09)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125306/06.06.00_60/ts_125306v060600p.pdf",
+        "locator": "Table 5.1g (columns: category, codes, min SF, TTI support, max bits per 10 ms TTI, max bits per 2 ms TTI), PDF page 28",
+        "excerpt": "category 6 4 sf2 10 ms and 20000 11484 2 ms tti",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:0f88ee09c3013412a6bccd3ddab7e4040d83c5969255f3a7b53f7e9c81f3f2ff"
+      },
+      "cross_checks": [
+        {
+          "title": "R&S 1MA94: High Speed Uplink Packet Access (HSUPA)",
+          "publication": "Rohde & Schwarz application note (01.2006)",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+          "locator": "Section 1, PDF page 3",
+          "excerpt": "objective of hsupa is to enhance uplink packet data transmission by achieving data rates of up to 5.76 mbps.",
+          "version": "1MA94",
+          "release": "Rel-6",
+          "tier": 2,
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 6 enhanced uplink, scheduling grants control the maximum allowed E-DPDCH/DPCCH power ratio.",
+      "kind": "fact",
+      "source": {
+        "title": "FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "3GPP TS 25.309",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "Clauses 9.1 and 10, PDF pages 22-23 and 27",
+        "excerpt": "Scheduling Grants control the maximum allowed E-DPDCH/DPCCH power ratio",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "Non-scheduled E-DCH transmissions can be sent without the UE receiving a scheduling command, so the scheduling grant limit applies to scheduled data.",
+      "kind": "fact",
+      "source": {
+        "title": "FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "3GPP TS 25.309",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "Clauses 9.1 and 10, PDF pages 22-23 and 27",
+        "excerpt": "without receiving any scheduling command",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-27",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "'The Node B took over everything from the RNC.' No: the Node B schedules within limits set by the RNC (c01). The serving RNC also has a new MAC-es entity for reordering and soft handover combining (TS 25.309 clause 6.1).",
+    "'HSUPA always uses a 2 ms TTI.' No: 10 ms is the mandatory one and 2 ms depends on UE category (c04).",
+    "'HSUPA is a shared channel like HSDPA's HS-DSCH.' E-DCH is defined as a dedicated transport channel type (TS 25.309 definitions: 'enhanced dch, a new dedicated transport channel type or enhancements to an existing dedicated transport channel type').",
+    "'5.76 Mbit/s is what users get.' It is a peak figure. In the Rel-6 table the category 6 block size of 11484 bits per 2 ms gives about 5.74 Mbit/s, and vendor material rounds to 5.76 (the channel-level figure).",
+    "'Release 99 uplink TTI was always 10 ms.' Release 99 allows 10, 20, 40 or 80 ms per transport channel (c03). Show '10 to 80 ms' and not a single number.",
+    "3GPP's own name is 'enhanced uplink' with channel E-DCH; 'HSUPA' is the popular and vendor name."
+  ],
+  "surprising_facts": [
+    "The UE's feedback to the scheduler includes a one-bit mood flag: 'happy' or 'unhappy' (TS 25.309 clause 9.3.1.2).",
+    "The grant is not expressed in bits per second. It caps a power ratio: TS 25.309 page 23 says 'scheduling grants control the maximum allowed e-dpdch/dpcch power ratio of the active processes'.",
+    "When E-DCH is configured, the ordinary uplink DCH is limited to 64 kbps: 'for all ue categories, the uplink dch capability is limited to 64kbps when e-dch is configured for the radio link' (TS 25.309 page 10).",
+    "A terminal supporting enhanced uplink must also support HSDPA (TS 25.309, PDF page 9: 'terminal supporting the enhanced uplink feature must support hsdpa').",
+    "HARQ uses 8 processes with the 2 ms TTI and 4 with the 10 ms TTI (TS 25.309 page 21)."
+  ],
+  "visual_opportunities": [
+    "Before and after TTI ruler: a long Release 99 block (10 to 80 ms) against a short 2 ms tick (also 10 ms in Rel-6).",
+    "A scheduler icon moving down from the RNC to the Node B, with the RNC still drawing the outer limit box around it.",
+    "A grant dial at the Node B raising or lowering the UE's power ceiling (absolute grant sets it, relative grant steps it up or down).",
+    "A UE with a happy or unhappy face sending one bit up to the Node B.",
+    "A packet failing at the Node B, a NACK coming back and a quick retransmission, with the RNC not involved in that loop.",
+    "A 2 ms bucket holding 11484 bits, labelled as a peak for category 6."
+  ]
+}

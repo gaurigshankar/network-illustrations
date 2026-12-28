@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "topic_id": "T071",
+  "inputs_hash": "sha256:6b6cd9ea260460a8f635634c0b1a266611cf9cb0205ed9fa4e1f4a7fd7b1dccd",
+  "learning_outcome": "Explain how spreading codes let many calls share one 3G channel, where the languages-in-a-room analogy fails, and why each new call matters to the others.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "How can many calls share one 3G radio channel, and what does each new call cost?",
+      "claim_ids": [
+        "c01",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Picture a crowded room. Each pair speaks its own language, so you can follow yours.",
+      "claim_ids": []
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In 3G WCDMA, codes play that role. Each data symbol becomes several chips, spreading the signal over about five megahertz.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "Here the analogy breaks. Unlike languages, one cell's downlink codes are normally orthogonal. Radio echoes make that imperfect.",
+      "claim_ids": [
+        "c03",
+        "c05",
+        "c08",
+        "c09"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "The cost: each new call raises interference for other ongoing calls, which can affect quality.",
+      "claim_ids": [
+        "c06",
+        "c10"
+      ]
+    }
+  ]
+}

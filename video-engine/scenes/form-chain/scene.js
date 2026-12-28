@@ -38,7 +38,7 @@ export function mount(root, params = {}) {
     dot.setAttribute('fill', FORMS[cur].color);
     for (const kf in G) G[kf].setAttribute('opacity', (kf === cur ? f : 0) + (kf === prev && prev !== cur ? 1 - f : 0));
     name.textContent = FORMS[f > 0.5 ? cur : prev].name; name.setAttribute('fill', FORMS[f > 0.5 ? cur : prev].color);
-    const reached = stops.filter((s) => t >= s.t).map((s) => s.station); nodes.forEach((c, n) => { const on = reached.includes(n); c.setAttribute('fill', on ? '#0369a1' : '#1e293b'); c.setAttribute('stroke', on ? '#38bdf8' : '#475569'); });
+    const reached = stops.filter((s) => t >= s.t).map((s) => s.station); nodes.forEach((c, n) => { const on = reached.includes(n); c.setAttribute('fill', on ? '#334155' : '#1e293b'); c.setAttribute('stroke', on ? '#38bdf8' : '#475569'); });
   }
   seek(0);
   return { seek, duration: natural };

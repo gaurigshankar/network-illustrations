@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "topic_id": "T080",
+  "inputs_hash": "sha256:707219c593f2a6db843fd498fd490299630fc8c409fa32b48215a4f9ad76884b",
+  "learning_outcome": "Explain how a RAKE receiver sets its fingers to strong path timings and combines them, so multipath becomes a form of diversity.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "One signal can reach a phone as several delayed echoes. Can the receiver use them?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "One 3GPP test model has four paths. The last lands 781 nanoseconds late, nine decibels weaker on average.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In classic 3G, a RAKE receiver has fingers. In one evaluation, they were set to the strongest path timings found.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "RAKE",
+          "say": "rake"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Maximum ratio combining then brings those paths together. Multipath becomes a form of diversity.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So yes, a RAKE can use echoes. HSDPA also has equaliser-based performance requirements.",
+      "claim_ids": [
+        "c02",
+        "c06",
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "RAKE",
+          "say": "rake"
+        }
+      ]
+    }
+  ]
+}

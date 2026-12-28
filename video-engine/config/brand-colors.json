@@ -1,0 +1,5 @@
+{
+  "note": "The only colours a video may use. Source: docs/09-brand-and-standards.md section 2, plus the signal colours the 2D scenes already share (scene-lib/net-art.js).",
+  "background": "#0f172a", "surface": "#1e293b", "idle": "#334155", "grey": "#475569", "grey_light": "#64748b", "muted": "#94a3b8", "steel": "#cbd5e1", "ink": "#e2e8f0",
+  "cyan": "#38bdf8", "violet": "#a78bfa", "pink": "#f472b6", "teal": "#2dd4bf", "gold": "#fbbf24", "green": "#34d399", "red": "#f87171", "alarm": "#ef4444"
+}
