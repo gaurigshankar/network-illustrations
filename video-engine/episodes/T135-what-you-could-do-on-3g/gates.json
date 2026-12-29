@@ -4,16 +4,27 @@
   "slug": "what-you-could-do-on-3g",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:af3155688bf03df2a7a467bd614e209bf32116f9d4f62ebacd4e92d30fe32329",
+      "approved_at": "2026-12-29T19:56:03Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:ddcd27a91e2131c374963a655cbefe1eca6b81d12b4c6a39773608d4bf3c65f8",
+      "approved_at": "2026-12-29T19:56:03Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:ddcd27a91e2131c374963a655cbefe1eca6b81d12b4c6a39773608d4bf3c65f8",
+      "approved_at": "2026-12-29T19:56:03Z",
+      "by": "author",
+      "approved_run": "20261229T001003Z-099bf2",
+      "approved_video_sha256": "sha256:05a0d311f92d99f28d25dc9f6cbe4026635a78daee2c270d95a0200fc7cbefe8"
     }
   }
 }

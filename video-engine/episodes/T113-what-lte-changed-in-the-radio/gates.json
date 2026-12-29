@@ -4,16 +4,27 @@
   "slug": "what-lte-changed-in-the-radio",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a2d22b2a1613e77c89109bb8495f30aae4f21c3ccd50b6e3dc9624aa3af83286",
+      "approved_at": "2026-12-29T19:55:38Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:11da8788de72705a5a134d945bef3dc0f5fa6ee719c4e254a0f038779892b8ca",
+      "approved_at": "2026-12-29T19:55:38Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:11da8788de72705a5a134d945bef3dc0f5fa6ee719c4e254a0f038779892b8ca",
+      "approved_at": "2026-12-29T19:55:39Z",
+      "by": "author",
+      "approved_run": "20261228T104248Z-b81204",
+      "approved_video_sha256": "sha256:775c8d24ae66181160c33edf561ea3c581b7657cc538de1c61384950e64c50e3"
     }
   }
 }

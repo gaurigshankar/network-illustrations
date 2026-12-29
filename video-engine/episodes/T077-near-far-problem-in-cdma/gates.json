@@ -4,16 +4,27 @@
   "slug": "near-far-problem-in-cdma",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:0d9e41bd9ababdabbe52828b6de6ca0fa7dca96d6f7a81f4aebdbe5db3dcdd96",
+      "approved_at": "2026-12-29T19:54:58Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:e28b6d6be832d581caedc8d3111c21f4612d86d77d188da6c95ed32708b51950",
+      "approved_at": "2026-12-29T19:54:58Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:e28b6d6be832d581caedc8d3111c21f4612d86d77d188da6c95ed32708b51950",
+      "approved_at": "2026-12-29T19:54:59Z",
+      "by": "author",
+      "approved_run": "20261228T060948Z-3fd794",
+      "approved_video_sha256": "sha256:ecf63795ecf590b72367997e30426a2618f22e5d3d1171303e561a3cc3ee3097"
     }
   }
 }

@@ -4,16 +4,27 @@
   "slug": "3g-qos-classes-four-traffic-classes",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:1cb07ccd545d5fc96ce762f50a479f21116849a994ef4108e2c3e88943833e3f",
+      "approved_at": "2026-12-29T19:56:06Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:bdbccc5ec90d0392d97e72385d84871b0529f32670024b6d7237ae663ba060a8",
+      "approved_at": "2026-12-29T19:56:06Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:bdbccc5ec90d0392d97e72385d84871b0529f32670024b6d7237ae663ba060a8",
+      "approved_at": "2026-12-29T19:56:07Z",
+      "by": "author",
+      "approved_run": "20261229T002933Z-f017cf",
+      "approved_video_sha256": "sha256:acd70b84ffaa5a4fb2268466d4d262ecba4b076b21acfa55524b5405f2496b7a"
     }
   }
 }

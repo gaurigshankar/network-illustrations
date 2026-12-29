@@ -4,16 +4,27 @@
   "slug": "idle-reselection-vs-connected-mode-2g",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:5188e5ca8f05c7dbd7dc0bf788c0d5e4502fa86cced729d9ed9a9a13de5406eb",
+      "approved_at": "2026-12-29T19:55:31Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:1616276b2adfbba845753265080e62c6b2b006bda024afcca53d0ed0596b7dce",
+      "approved_at": "2026-12-29T19:55:31Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:1616276b2adfbba845753265080e62c6b2b006bda024afcca53d0ed0596b7dce",
+      "approved_at": "2026-12-29T19:55:32Z",
+      "by": "author",
+      "approved_run": "20261228T093532Z-253469",
+      "approved_video_sha256": "sha256:9d32fc7bf22f447fe78015e1bdbbde4acfd1fefc780e29ff6863f5c393776a62"
     }
   }
 }

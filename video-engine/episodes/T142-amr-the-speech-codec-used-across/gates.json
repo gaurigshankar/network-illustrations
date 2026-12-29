@@ -4,16 +4,27 @@
   "slug": "amr-the-speech-codec-used-across",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f06df27d9b160eff80f15e881c9d23ce7ce4fb67a9d3e7042baa4eaec549cb74",
+      "approved_at": "2026-12-29T19:56:11Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b961ae2673d567a4129f85cb78d1bc8e3e3cdb55f3b64fb1a7e789246bbc5e2a",
+      "approved_at": "2026-12-29T19:56:11Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b961ae2673d567a4129f85cb78d1bc8e3e3cdb55f3b64fb1a7e789246bbc5e2a",
+      "approved_at": "2026-12-29T19:56:11Z",
+      "by": "author",
+      "approved_run": "20261229T023052Z-71b3d9",
+      "approved_video_sha256": "sha256:0de8f624cad2e747473bf51ab1df4dd7833b1cdbe65912c3b65c7c4a63e7aa43"
     }
   }
 }

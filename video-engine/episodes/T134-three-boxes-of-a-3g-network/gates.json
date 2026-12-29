@@ -4,16 +4,27 @@
   "slug": "three-boxes-of-a-3g-network",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b85d2c9ff5455b711dfd43286a60d08318cbfbb4771aaf9b354cc5f81819a327",
+      "approved_at": "2026-12-29T19:56:02Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b3896a40d167698b8965929a388d331814779da5c516d45743304219b1278936",
+      "approved_at": "2026-12-29T19:56:02Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b3896a40d167698b8965929a388d331814779da5c516d45743304219b1278936",
+      "approved_at": "2026-12-29T19:56:02Z",
+      "by": "author",
+      "approved_run": "20261229T043344Z-d74945",
+      "approved_video_sha256": "sha256:37021acab1d2313ac0f830d8377b5a007bf2678a80bbd075e3cd02d1ef0df126"
     }
   }
 }

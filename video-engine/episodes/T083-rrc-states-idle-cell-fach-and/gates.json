@@ -4,16 +4,27 @@
   "slug": "rrc-states-idle-cell-fach-and",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:272449b3c9bccb359ed1c186f2e047eaf5149b534972d492d22fda348df03239",
+      "approved_at": "2026-12-29T19:55:04Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2d87112f167ebb2c40376d383a54dd24f1a863e2b362639379600daca9a4d43a",
+      "approved_at": "2026-12-29T19:55:04Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2d87112f167ebb2c40376d383a54dd24f1a863e2b362639379600daca9a4d43a",
+      "approved_at": "2026-12-29T19:55:05Z",
+      "by": "author",
+      "approved_run": "20261227T132328Z-7b291e",
+      "approved_video_sha256": "sha256:83e273d2bc88f33e1a7f116f7c3b133c75aafbd94142ec2ca064573be098a0e9"
     }
   }
 }

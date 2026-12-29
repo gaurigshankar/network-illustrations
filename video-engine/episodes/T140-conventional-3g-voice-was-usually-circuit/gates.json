@@ -4,16 +4,27 @@
   "slug": "conventional-3g-voice-was-usually-circuit",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f88c97c8d5358fc82383c86fbc7204ac7abd9c30d371d3da1da5719817dcdf0e",
+      "approved_at": "2026-12-29T19:56:08Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f016f38bf7980a28598d6a77126e54563aab0b50dd4a40e9b0d0d2b02f0170d8",
+      "approved_at": "2026-12-29T19:56:09Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f016f38bf7980a28598d6a77126e54563aab0b50dd4a40e9b0d0d2b02f0170d8",
+      "approved_at": "2026-12-29T19:56:09Z",
+      "by": "author",
+      "approved_run": "20261229T020907Z-c75270",
+      "approved_video_sha256": "sha256:de504f1c394ab8da59b61e1ec00acda10110bfedc6a2f51d4cd4c175f632192a"
     }
   }
 }

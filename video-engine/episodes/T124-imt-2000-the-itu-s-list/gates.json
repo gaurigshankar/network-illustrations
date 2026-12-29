@@ -4,16 +4,27 @@
   "slug": "imt-2000-the-itu-s-list",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:960435255562c755b5210930803ee4dc6535ebd040eb3e07e7bd7513ade732a5",
+      "approved_at": "2026-12-29T19:55:50Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7f9259bf6211c68666be5999c33afa3928c1594b6642e17b368ee7da12211ecb",
+      "approved_at": "2026-12-29T19:55:51Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7f9259bf6211c68666be5999c33afa3928c1594b6642e17b368ee7da12211ecb",
+      "approved_at": "2026-12-29T19:55:51Z",
+      "by": "author",
+      "approved_run": "20261228T214343Z-51e30a",
+      "approved_video_sha256": "sha256:7d0eefcd90dfed21d889e2ba3cdbedc1a321c20ab29eb1dbf643fd0e423ec790"
     }
   }
 }

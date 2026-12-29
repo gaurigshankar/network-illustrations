@@ -4,16 +4,27 @@
   "slug": "streaming-on-3g-what-the-network",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c335621e170740b44159b00fdec2dbdaffd206804b1f611d2449bb46ed6aa007",
+      "approved_at": "2026-12-29T19:56:15Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:4459c937e9518b9e9db1b4cd1b5a74bdb4f4196edbf4988dc7f9d29b21942168",
+      "approved_at": "2026-12-29T19:56:15Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:4459c937e9518b9e9db1b4cd1b5a74bdb4f4196edbf4988dc7f9d29b21942168",
+      "approved_at": "2026-12-29T19:56:16Z",
+      "by": "author",
+      "approved_run": "20261229T030716Z-145e1a",
+      "approved_video_sha256": "sha256:0d5063b1253cb57bda8bcd4ec28f0c9a810ab5684dafe753dce06fb0c07671a3"
     }
   }
 }

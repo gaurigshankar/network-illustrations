@@ -4,16 +4,27 @@
   "slug": "4g-came-the-problems-3g-left",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b01ff41279f830829b950b220932cbeaa056aafd57e1647b555f84d4afaac087",
+      "approved_at": "2026-12-29T19:55:36Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6d080e87dfa1093cd6b30a1b4734155c1723261475d31bcfaa78fbe9822d86ef",
+      "approved_at": "2026-12-29T19:55:36Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6d080e87dfa1093cd6b30a1b4734155c1723261475d31bcfaa78fbe9822d86ef",
+      "approved_at": "2026-12-29T19:55:36Z",
+      "by": "author",
+      "approved_run": "20261228T121341Z-8e24d8",
+      "approved_video_sha256": "sha256:a90a40ac11cdf9ead7c43a648d5b00ab1f9eab7e8bfba7b559a035d719e51dc4"
     }
   }
 }

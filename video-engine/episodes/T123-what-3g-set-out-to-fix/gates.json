@@ -4,16 +4,27 @@
   "slug": "what-3g-set-out-to-fix",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:808598ad6f8b591f428698a850cc248964b09b7b544650730b9a334ad4a1827a",
+      "approved_at": "2026-12-29T19:55:49Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:3e11d7260fd10e0c145d85a2d2af1a2f087b6c5ff7b4a9cda1cc910dbb625965",
+      "approved_at": "2026-12-29T19:55:50Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:3e11d7260fd10e0c145d85a2d2af1a2f087b6c5ff7b4a9cda1cc910dbb625965",
+      "approved_at": "2026-12-29T19:55:50Z",
+      "by": "author",
+      "approved_run": "20261228T213146Z-fbf98e",
+      "approved_video_sha256": "sha256:e1263a78778444959730ac48feabe8257985147fa3f87dbbed5f779548679079"
     }
   }
 }

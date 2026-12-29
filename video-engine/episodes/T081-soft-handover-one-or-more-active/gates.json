@@ -4,16 +4,27 @@
   "slug": "soft-handover-one-or-more-active",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d537ec2e94e1ece37720805dee02e3d094718796a235cf75c255ed657b936d3f",
+      "approved_at": "2026-12-29T19:55:02Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:38d51931f5d8197a013e6165961cbaef1dd68b2e6fe346473174619df9f9d2d5",
+      "approved_at": "2026-12-29T19:55:02Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:38d51931f5d8197a013e6165961cbaef1dd68b2e6fe346473174619df9f9d2d5",
+      "approved_at": "2026-12-29T19:55:02Z",
+      "by": "author",
+      "approved_run": "20261228T060601Z-ffb06e",
+      "approved_video_sha256": "sha256:06cd5b814220b621399b621c76c45403e7d08f8546924f428258e30d934fd7ac"
     }
   }
 }

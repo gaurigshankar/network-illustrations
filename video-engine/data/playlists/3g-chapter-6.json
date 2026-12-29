@@ -4,14 +4,14 @@
  "series": "3G (WCDMA) series, chapter 6",
  "title": "3G to 4G explained: what LTE changed (UMTS to LTE)",
  "description": "What changed between 3G (UMTS) and 4G (LTE), one short at a time: why 4G came, HSPA+, who decides a handover without an RNC, signalling and user data paths, SGSN and GGSN compared with MME, S-GW and P-GW, the radio in both directions, and voice with CSFB, VoLTE and SRVCC. Each video is about 30 seconds. Watch in order.\n\nSimplified for learners; telecom engineers, please correct us. Narration is synthetic (text-to-speech). Sources are listed in each video's description.\n\nHop by Bit: networking and telecom, one hop at a time.",
- "note": "Written 2026-12-28. The author creates the playlist. Leave out any video the author has not approved. Chapters 1 and 4 have no videos yet. Six more shorts are planned for this chapter.",
+ "note": "New playlist: the author creates it on YouTube. All videos approved by the author on 2026-12-29. Six more shorts are planned for this chapter.",
  "videos": [
   {
    "position": 1,
    "id": "T111",
    "folder": "T111-4g-came-the-problems-3g-left",
    "title": "Why 4G Came After 3G: The Design Goals",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -19,7 +19,7 @@
    "id": "T117",
    "folder": "T117-hspa-the-bridge-from-wcdma-to",
    "title": "HSPA+ Explained: The Bridge from WCDMA to LTE",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -27,7 +27,7 @@
    "id": "T112",
    "folder": "T112-3g-vs-4g-in-one-picture",
    "title": "3G vs 4G Architecture: Where It Changed",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -35,7 +35,7 @@
    "id": "T113",
    "folder": "T113-what-lte-changed-in-the-radio",
    "title": "LTE Without an RNC: Who Decides Handover?",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -43,7 +43,7 @@
    "id": "T114",
    "folder": "T114-lte-control-plane-versus-user-plane",
    "title": "LTE Control Plane vs User Plane Explained",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -51,7 +51,7 @@
    "id": "T115",
    "folder": "T115-from-sgsn-and-ggsn-to-mme",
    "title": "SGSN and GGSN to MME, S-GW and P-GW Explained",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -59,7 +59,7 @@
    "id": "T116",
    "folder": "T116-wcdma-vs-lte-radio-downlink-ofdma",
    "title": "WCDMA vs LTE Radio: How Each Shares the Air",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -67,7 +67,7 @@
    "id": "T118",
    "folder": "T118-csfb-volte-and-srvcc-three-different",
    "title": "CSFB vs VoLTE vs SRVCC: What Is the Difference?",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   }
  ]

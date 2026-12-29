@@ -4,16 +4,27 @@
   "slug": "a-radio-problem-or-a-packet",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:e64ac306511002702298552332026f36bf1ffb8e437d9121e236e975d801c370",
+      "approved_at": "2026-12-29T19:55:33Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c25860553e406baa252da385d9a7fd25eb1c1f068aceb26ce7b3cda31bca384b",
+      "approved_at": "2026-12-29T19:55:34Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c25860553e406baa252da385d9a7fd25eb1c1f068aceb26ce7b3cda31bca384b",
+      "approved_at": "2026-12-29T19:55:34Z",
+      "by": "author",
+      "approved_run": "20261228T101957Z-5070d1",
+      "approved_video_sha256": "sha256:469ea9fb35addc4cac99b2cc46dd7beefc7e50d0fa8ff63790f27dbc3aa9fe71"
     }
   }
 }

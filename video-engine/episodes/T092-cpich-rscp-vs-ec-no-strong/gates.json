@@ -4,16 +4,27 @@
   "slug": "cpich-rscp-vs-ec-no-strong",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7321a3d8933a5729c4868011d2c7e2422b5b3db6e58f963f56409ac4f3c4949c",
+      "approved_at": "2026-12-29T19:55:14Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d8d29fdf081e2387ed8e8494bbeeac72daacd4a93ec89311dfc258ca58b1bd39",
+      "approved_at": "2026-12-29T19:55:15Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d8d29fdf081e2387ed8e8494bbeeac72daacd4a93ec89311dfc258ca58b1bd39",
+      "approved_at": "2026-12-29T19:55:15Z",
+      "by": "author",
+      "approved_run": "20261227T230238Z-98fba8",
+      "approved_video_sha256": "sha256:2e08eba222b96757869875f83de19aac9bf4a1e5b41e96bd99dc4bce655f9cbf"
     }
   }
 }

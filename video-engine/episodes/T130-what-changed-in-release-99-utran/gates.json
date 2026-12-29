@@ -4,16 +4,27 @@
   "slug": "what-changed-in-release-99-utran",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6dba11bda9e4ce346608c4216fdd60551616ffce36aee4d59fd3b727f6fd95db",
+      "approved_at": "2026-12-29T19:55:57Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:620e0de14bd0634286a540b5fefa8497dedc766bf32222a6124a9dd2019de400",
+      "approved_at": "2026-12-29T19:55:58Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:620e0de14bd0634286a540b5fefa8497dedc766bf32222a6124a9dd2019de400",
+      "approved_at": "2026-12-29T19:55:58Z",
+      "by": "author",
+      "approved_run": "20261228T225700Z-af9190",
+      "approved_video_sha256": "sha256:d5e70860fdc8a2a650d5d372b67d3467198a313d6bd3e7addf09b5d7dcacb70d"
     }
   }
 }

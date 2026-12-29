@@ -4,16 +4,27 @@
   "slug": "drive-tests-and-kpis-complement-each",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:528fbd8524ea86509cac6518dc5e374e2196e779092f555572c24ea312b43b0c",
+      "approved_at": "2026-12-29T19:55:35Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2a3ad1022a7367459d038e724cf79652939c8a748dfdb6e9ca01fd9deae34dde",
+      "approved_at": "2026-12-29T19:55:35Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2a3ad1022a7367459d038e724cf79652939c8a748dfdb6e9ca01fd9deae34dde",
+      "approved_at": "2026-12-29T19:55:35Z",
+      "by": "author",
+      "approved_run": "20261228T102856Z-5e006e",
+      "approved_video_sha256": "sha256:72ec575af96cc4855b4c90776e78eb334ef0d6cbcffdb3b760cf504c36986f41"
     }
   }
 }

@@ -4,16 +4,27 @@
   "slug": "3g-324m-the-circuit-switched-video",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2ff483bbc591321ca7452db3ba16cac90d2e4b2eaf56d5fd83f8aca2e580943b",
+      "approved_at": "2026-12-29T19:56:12Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:ea832ce1c23dca30f6613752e716525ee2f895c3dc8347ebb67b3f7b7a210962",
+      "approved_at": "2026-12-29T19:56:12Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:ea832ce1c23dca30f6613752e716525ee2f895c3dc8347ebb67b3f7b7a210962",
+      "approved_at": "2026-12-29T19:56:12Z",
+      "by": "author",
+      "approved_run": "20261229T023939Z-109776",
+      "approved_video_sha256": "sha256:42322c1277945a1d04f2d5e5288a8a6e82a2c7c1432011be38ffe90314d3786f"
     }
   }
 }

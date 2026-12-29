@@ -4,16 +4,27 @@
   "slug": "fdd-and-tdd-in-umts-what",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d1d07549e429b59092c8a9262dc8afc20103ecdae66e08fd94eca9c15e3e8813",
+      "approved_at": "2026-12-29T19:55:08Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:8e8ab0fb27486817e776d20e041c7705f68b669f748595f61d6c787b686ef807",
+      "approved_at": "2026-12-29T19:55:09Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:8e8ab0fb27486817e776d20e041c7705f68b669f748595f61d6c787b686ef807",
+      "approved_at": "2026-12-29T19:55:09Z",
+      "by": "author",
+      "approved_run": "20261227T203515Z-9afb3e",
+      "approved_video_sha256": "sha256:8662327cefe9d01181745883457e5132af43ae2b96f5f7bb12760cbb9a9bce9f"
     }
   }
 }

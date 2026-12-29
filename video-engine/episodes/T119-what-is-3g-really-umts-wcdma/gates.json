@@ -4,16 +4,27 @@
   "slug": "what-is-3g-really-umts-wcdma",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a7d69d52310ef7d6753d1e287c1d26104e7b7d8d6bf2319bc2339b561812aa65",
+      "approved_at": "2026-12-29T19:55:45Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2656b1e1b35ef68d17a38c7fbac96af2ff75c29d2dd55e8350ceb9ec39021500",
+      "approved_at": "2026-12-29T19:55:45Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2656b1e1b35ef68d17a38c7fbac96af2ff75c29d2dd55e8350ceb9ec39021500",
+      "approved_at": "2026-12-29T19:55:45Z",
+      "by": "author",
+      "approved_run": "20261228T203838Z-4dc77f",
+      "approved_video_sha256": "sha256:6b3bee8c7dad151bf8266f338e6e5c85fa6d0215a4f3c027db94fb73d3216d1e"
     }
   }
 }

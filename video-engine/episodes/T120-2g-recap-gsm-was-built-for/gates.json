@@ -4,16 +4,27 @@
   "slug": "2g-recap-gsm-was-built-for",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:94123b54effc50e22c70c2a5b81e4755c2a7dd51b28ad7b01998379469628d24",
+      "approved_at": "2026-12-29T19:55:46Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6a0c6592bc58248ed8e587d220c6fdee623489d93192883238580fa8941431ca",
+      "approved_at": "2026-12-29T19:55:46Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6a0c6592bc58248ed8e587d220c6fdee623489d93192883238580fa8941431ca",
+      "approved_at": "2026-12-29T19:55:47Z",
+      "by": "author",
+      "approved_run": "20261228T204836Z-db2614",
+      "approved_video_sha256": "sha256:6812ecced05b1c4ce8c3f57138c8ca8e34a67f436922bb452b88b7c66cbabf0a"
     }
   }
 }

@@ -4,16 +4,27 @@
   "slug": "attach-pdp-context-and-radio-connection",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:91094714e3abaea26c55049a8c3a80707d4fff44df0b638c58fc23b2b349eade",
+      "approved_at": "2026-12-29T19:55:59Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:07db80351f1f6a91d4cb3a22987c77e200cb6249a1fe48331fa4f6c0becd23e2",
+      "approved_at": "2026-12-29T19:56:00Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:07db80351f1f6a91d4cb3a22987c77e200cb6249a1fe48331fa4f6c0becd23e2",
+      "approved_at": "2026-12-29T19:56:00Z",
+      "by": "author",
+      "approved_run": "20261229T013753Z-9cfe1b",
+      "approved_video_sha256": "sha256:17e0ea637197805cdf92574a756fdc9ee862f2af4345974d3d6fd1d9ef1d2a98"
     }
   }
 }

@@ -4,14 +4,14 @@
  "series": "3G (WCDMA) series, chapter 4",
  "title": "3G services explained: browsing, voice, video calls and streaming (UMTS)",
  "description": "What people did on 3G and what the network had to deliver, one short at a time: early mobile internet, traffic classes and radio bearers, voice and the AMR codec, video calls, MMS, push email, streaming, HSPA mobile broadband, laptop dongles, and 3G next to Wi-Fi. Each video is about 30 seconds. Watch in order.\n\nServices and behaviour varied by operator, phone and release. Simplified for learners; telecom engineers, please correct us. Narration is synthetic (text-to-speech). Sources are listed in each video's description.\n\nHop by Bit: networking and telecom, one hop at a time.",
- "note": "Written 2026-12-28. The author creates the playlist. Leave out any video the author has not approved.",
+ "note": "New playlist: the author creates it on YouTube. All videos approved by the author on 2026-12-29.",
  "videos": [
   {
    "position": 1,
    "id": "T135",
    "folder": "T135-what-you-could-do-on-3g",
    "title": "3G Services Explained: Browsing, Email, Video Calls",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -19,7 +19,7 @@
    "id": "T136",
    "folder": "T136-data-bursts-suited-packet-networks",
    "title": "Why Bursty Web Traffic Suits Packet Networks",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -27,7 +27,7 @@
    "id": "T137",
    "folder": "T137-mobile-internet-before-smartphones-wap-to",
    "title": "WAP Explained: Mobile Internet Through a Gateway",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -35,7 +35,7 @@
    "id": "T138",
    "folder": "T138-3g-qos-classes-four-traffic-classes",
    "title": "3G QoS Classes Explained: Why Email Fits Two",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -43,7 +43,7 @@
    "id": "T139",
    "folder": "T139-rab-and-qos-how-a-service",
    "title": "RAB and QoS: From Service Request to Radio Bearer",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -51,7 +51,7 @@
    "id": "T140",
    "folder": "T140-conventional-3g-voice-was-usually-circuit",
    "title": "Circuit vs Packet Voice in Release 99 3G",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -59,7 +59,7 @@
    "id": "T141",
    "folder": "T141-ims-packet-voice-versus-conventional-cs",
    "title": "IMS Voice vs Circuit-Switched Voice in UMTS",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -67,7 +67,7 @@
    "id": "T142",
    "folder": "T142-amr-the-speech-codec-used-across",
    "title": "AMR Codec: Who Picks the Speech Rate in GSM?",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -75,7 +75,7 @@
    "id": "T143",
    "folder": "T143-3g-324m-the-circuit-switched-video",
    "title": "3G-324M Explained: Video Calls over a 3G Circuit",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -83,7 +83,7 @@
    "id": "T144",
    "folder": "T144-mms-typically-used-the-packet-data",
    "title": "How MMS Worked Over WAP: Post, Notify, Fetch",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -91,7 +91,7 @@
    "id": "T145",
    "folder": "T145-push-email-on-a-phone",
    "title": "Push Email vs Polling: How IMAP IDLE Works",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -99,7 +99,7 @@
    "id": "T146",
    "folder": "T146-streaming-on-3g-what-the-network",
    "title": "3G Streaming Class: Why Timing Beats Low Delay",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -107,7 +107,7 @@
    "id": "T147",
    "folder": "T147-mbms-versus-unicast-streaming",
    "title": "MBMS vs Unicast Streaming in 3G UMTS",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -115,7 +115,7 @@
    "id": "T148",
    "folder": "T148-hspa-when-3g-became-mobile-broadband",
    "title": "HSPA Explained: Two Upgrades to 3G Data",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -123,7 +123,7 @@
    "id": "T149",
    "folder": "T149-usb-dongles-and-tethering-3g-for",
    "title": "Why 3G Laptop Modems Dial *99#",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   },
   {
@@ -131,7 +131,7 @@
    "id": "T150",
    "folder": "T150-3g-versus-wi-fi-why-phones",
    "title": "3G vs Wi-Fi: Why Phones Used Both",
-   "gates": "pending author review",
+   "gates": "approved",
    "uploaded": false
   }
  ]

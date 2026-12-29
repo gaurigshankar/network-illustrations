@@ -4,16 +4,27 @@
   "slug": "cell-breathing-why-coverage-shrinks-as",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c94283d81f6077ef56d0a626ffb42722895a1e1c91ad1227a926b89334f57eee",
+      "approved_at": "2026-12-29T19:55:06Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2e83fce95f06fe2ac7ae28842e6971fa72cd1942c2459e130b6fb061f7e80b24",
+      "approved_at": "2026-12-29T19:55:07Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2e83fce95f06fe2ac7ae28842e6971fa72cd1942c2459e130b6fb061f7e80b24",
+      "approved_at": "2026-12-29T19:55:07Z",
+      "by": "author",
+      "approved_run": "20261228T063922Z-be7d94",
+      "approved_video_sha256": "sha256:c246cc60f7ca1678ad2e65d3aa64590a003ee54aab0dbf13dd0ecde6cdf41533"
     }
   }
 }

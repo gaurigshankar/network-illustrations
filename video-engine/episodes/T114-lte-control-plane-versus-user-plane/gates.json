@@ -4,16 +4,27 @@
   "slug": "lte-control-plane-versus-user-plane",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:440e0344dc0596346faa18798495042d686faf8c52f9d2f1fcba653a0d89bf66",
+      "approved_at": "2026-12-29T19:55:39Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:82e4c3cd7749c0c90c43864ade86232e6b0d22fdf68a1610a41bf810780bf2a3",
+      "approved_at": "2026-12-29T19:55:39Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:82e4c3cd7749c0c90c43864ade86232e6b0d22fdf68a1610a41bf810780bf2a3",
+      "approved_at": "2026-12-29T19:55:40Z",
+      "by": "author",
+      "approved_run": "20261228T105454Z-242f5d",
+      "approved_video_sha256": "sha256:df898e38a18db9a63cfc6f3c11db9927741e8a0186913a02be9eec529c7f3a11"
     }
   }
 }

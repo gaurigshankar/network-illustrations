@@ -4,16 +4,27 @@
   "slug": "usb-dongles-and-tethering-3g-for",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:80ceabaa89b3444a04f8b6238e086822bc5a8a4512075118897dd87515caf08b",
+      "approved_at": "2026-12-29T19:56:18Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:76e80148a8236d621df03d26303366bfbf8676846e2248ab7fd4b7f0743ad40d",
+      "approved_at": "2026-12-29T19:56:19Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:76e80148a8236d621df03d26303366bfbf8676846e2248ab7fd4b7f0743ad40d",
+      "approved_at": "2026-12-29T19:56:19Z",
+      "by": "author",
+      "approved_run": "20261229T033848Z-a5913e",
+      "approved_video_sha256": "sha256:7c069575e484c4ca11384459e94b621e5803c22b1d6ff22c2360554acc1f06fc"
     }
   }
 }

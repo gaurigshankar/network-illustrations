@@ -4,16 +4,27 @@
   "slug": "what-cpich-ec-no-means-pilot",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6ef7bc3836cb45a20990c5fdb745b684f6b0390bb56603ceccfcb758d99fe436",
+      "approved_at": "2026-12-29T19:55:13Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:08974e488da14bccb28216750d3169f5cb47fb9f7dc8183fea5c8c5001cb3ddb",
+      "approved_at": "2026-12-29T19:55:13Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:08974e488da14bccb28216750d3169f5cb47fb9f7dc8183fea5c8c5001cb3ddb",
+      "approved_at": "2026-12-29T19:55:14Z",
+      "by": "author",
+      "approved_run": "20261227T204431Z-cb7aa4",
+      "approved_video_sha256": "sha256:5e86eabbd272696654ab3cd464aa8472fc29987dec9d4eb2e68f6d970ecf00ab"
     }
   }
 }
