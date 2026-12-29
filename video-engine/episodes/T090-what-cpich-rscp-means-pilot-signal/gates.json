@@ -4,16 +4,27 @@
   "slug": "what-cpich-rscp-means-pilot-signal",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:cbb40c9ff459baaece22b905bed8b11a7203434a42f9b6d1355f4c6862913ccb",
+      "approved_at": "2026-12-29T19:55:12Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b422e92598c39de80a5efae1097ff2ed49ec46e34b353e5327f0310e34770b83",
+      "approved_at": "2026-12-29T19:55:12Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b422e92598c39de80a5efae1097ff2ed49ec46e34b353e5327f0310e34770b83",
+      "approved_at": "2026-12-29T19:55:13Z",
+      "by": "author",
+      "approved_run": "20261227T204204Z-f9e743",
+      "approved_video_sha256": "sha256:aef2c281273d36c8ea40a341b144d36ef4ad7366839d722b56a2445f9ad2c61c"
     }
   }
 }

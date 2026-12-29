@@ -4,16 +4,27 @@
   "slug": "csfb-volte-and-srvcc-three-different",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7d56edf9ab02242444695b940f06712217cc07218489ce50a6aa05c0136ce1d8",
+      "approved_at": "2026-12-29T19:55:44Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:dfef894b73053d1e11d31876cc2996a97221306610533af85a9e9f48150cbc34",
+      "approved_at": "2026-12-29T19:55:44Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:dfef894b73053d1e11d31876cc2996a97221306610533af85a9e9f48150cbc34",
+      "approved_at": "2026-12-29T19:55:44Z",
+      "by": "author",
+      "approved_run": "20261228T113742Z-1a3658",
+      "approved_video_sha256": "sha256:470fa34b52e8e1b1bacba88c178cc82355c02ae1ef4032c1d3ce73b94f0b0bd0"
     }
   }
 }

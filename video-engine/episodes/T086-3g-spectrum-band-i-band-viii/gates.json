@@ -4,16 +4,27 @@
   "slug": "3g-spectrum-band-i-band-viii",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d715251722f9f6becf23c7f779e79a54a2c5becbfa4fc858066d06a51db645db",
+      "approved_at": "2026-12-29T19:55:07Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d47ee2e038885127f11a071abe37d51e043663b826a53dc82c3f7c3f68293ffc",
+      "approved_at": "2026-12-29T19:55:08Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d47ee2e038885127f11a071abe37d51e043663b826a53dc82c3f7c3f68293ffc",
+      "approved_at": "2026-12-29T19:55:08Z",
+      "by": "author",
+      "approved_run": "20261227T194203Z-9a49a9",
+      "approved_video_sha256": "sha256:bcf8bf4b7921eb605396e3e724d5396699260dbfd1af510fc4cb0aa290f69e86"
     }
   }
 }

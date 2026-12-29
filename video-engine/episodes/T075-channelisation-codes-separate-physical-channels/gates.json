@@ -4,16 +4,27 @@
   "slug": "channelisation-codes-separate-physical-channels",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:efd18887a3cf63be362b24aecb805ffdb0ef08c2dc96a53cfb3cdfa5e687fd2b",
+      "approved_at": "2026-12-29T19:54:57Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:96dc51792033913054f66036edb2cf6067ecb563652e31f19f72db1eb4ad8077",
+      "approved_at": "2026-12-29T19:54:57Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:96dc51792033913054f66036edb2cf6067ecb563652e31f19f72db1eb4ad8077",
+      "approved_at": "2026-12-29T19:54:58Z",
+      "by": "author",
+      "approved_run": "20261227T073302Z-3af655",
+      "approved_video_sha256": "sha256:84c0a1fbabb321d53e83e8cc329deb840ffdbea528f47e42bd94ce53d2594fed"
     }
   }
 }

@@ -4,16 +4,27 @@
   "slug": "hspa-when-3g-became-mobile-broadband",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:41ef975ff155f967fd3760ec1659c7986ce1de3f77a280490dd87373178c6a83",
+      "approved_at": "2026-12-29T19:56:17Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:cf145f772a25ad92c9bc4ed893e055f6d690d9fc0ba54f8b8c760aed357a5d34",
+      "approved_at": "2026-12-29T19:56:17Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:cf145f772a25ad92c9bc4ed893e055f6d690d9fc0ba54f8b8c760aed357a5d34",
+      "approved_at": "2026-12-29T19:56:18Z",
+      "by": "author",
+      "approved_run": "20261229T032642Z-26f5c2",
+      "approved_video_sha256": "sha256:5906947f9669889085a0a32b34473b3debe9f84f52832313bf652bd8db2a462d"
     }
   }
 }

@@ -4,16 +4,27 @@
   "slug": "3g-icon-but-no-data-do",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:02615e339006952223cfd9c5b1ef6258da0c8b51c19abc338182affc89d22dfe",
+      "approved_at": "2026-12-29T19:55:32Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f168fd2a85eaabb37aecc1c662f31657e8eb2acfe4f944e3123f13c2972a1699",
+      "approved_at": "2026-12-29T19:55:33Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f168fd2a85eaabb37aecc1c662f31657e8eb2acfe4f944e3123f13c2972a1699",
+      "approved_at": "2026-12-29T19:55:33Z",
+      "by": "author",
+      "approved_run": "20261228T091520Z-db957b",
+      "approved_video_sha256": "sha256:50d73880e9a49e3a8a4a73cba2d4fa562e878be39b6e910d0b42d1df66487ff7"
     }
   }
 }

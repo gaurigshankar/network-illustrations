@@ -4,16 +4,27 @@
   "slug": "wcdma-needed-a-new-5-mhz",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:ed0728b3d85d59b7df034c5f4887e97833bad7123a22fd4bd63e45e9834ebbdf",
+      "approved_at": "2026-12-29T19:55:55Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f77e7a4a0577b6d9886561b01e38e48ad12e382cd96ff4d3d29e81468eed2777",
+      "approved_at": "2026-12-29T19:55:55Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f77e7a4a0577b6d9886561b01e38e48ad12e382cd96ff4d3d29e81468eed2777",
+      "approved_at": "2026-12-29T19:55:56Z",
+      "by": "author",
+      "approved_run": "20261229T011829Z-666bd1",
+      "approved_video_sha256": "sha256:33d6edcc723190a7a0ff71a32fb2caf29804747c9acaafedaf34eec61063d384"
     }
   }
 }

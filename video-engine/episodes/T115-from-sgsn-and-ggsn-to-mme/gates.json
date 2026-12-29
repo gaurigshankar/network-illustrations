@@ -4,16 +4,27 @@
   "slug": "from-sgsn-and-ggsn-to-mme",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:8e886dd831e9a45905055aaa7590aaea277abccebcf9239ca46769dd7db54514",
+      "approved_at": "2026-12-29T19:55:40Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:151dc31bb7dc49d6c4151e18143443d49e6ee81527920717edb3a5760f7c05dd",
+      "approved_at": "2026-12-29T19:55:41Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:151dc31bb7dc49d6c4151e18143443d49e6ee81527920717edb3a5760f7c05dd",
+      "approved_at": "2026-12-29T19:55:41Z",
+      "by": "author",
+      "approved_run": "20261228T123012Z-c7a512",
+      "approved_video_sha256": "sha256:724ff0234707ba159012805367bfb8e8a284bcffbb14a2683f33235c8396a498"
     }
   }
 }

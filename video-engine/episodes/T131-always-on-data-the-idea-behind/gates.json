@@ -4,16 +4,27 @@
   "slug": "always-on-data-the-idea-behind",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:9396ae0ed4696b15df83604837f3f1a4b611c9adb4804bbf880fb4f79fa76b8d",
+      "approved_at": "2026-12-29T19:55:58Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a77c3a520d01bd6dac41fa18fa096b374993e82e81818c6bc17db8a206568a9b",
+      "approved_at": "2026-12-29T19:55:59Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a77c3a520d01bd6dac41fa18fa096b374993e82e81818c6bc17db8a206568a9b",
+      "approved_at": "2026-12-29T19:55:59Z",
+      "by": "author",
+      "approved_run": "20261228T230235Z-bedeb2",
+      "approved_video_sha256": "sha256:78767fd9dcfac2637fff69efd4d70e5c950b9fd7d8af6393f5792bef7d2c86ba"
     }
   }
 }

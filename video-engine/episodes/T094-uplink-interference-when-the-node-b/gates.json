@@ -4,16 +4,27 @@
   "slug": "uplink-interference-when-the-node-b",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:0d92ffbfec2a12433a97be465c511eb2ffbb7bbee5ac16b7bd8bb7b5378b7389",
+      "approved_at": "2026-12-29T19:55:16Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:38c5937c0929144e40a9fe8762e3a7454518e4536a84ab4499c6e66fd5afc635",
+      "approved_at": "2026-12-29T19:55:17Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:38c5937c0929144e40a9fe8762e3a7454518e4536a84ab4499c6e66fd5afc635",
+      "approved_at": "2026-12-29T19:55:17Z",
+      "by": "author",
+      "approved_run": "20261227T230926Z-508abc",
+      "approved_video_sha256": "sha256:766d1896d2937a40de7886e0b4259984ee3ea847661904c996e96a42734e8757"
     }
   }
 }

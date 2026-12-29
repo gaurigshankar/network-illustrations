@@ -4,16 +4,27 @@
   "slug": "3g-vs-4g-in-one-picture",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:723aec69f8d08f6df34cedf9d857c7c31d5be56cb47a14529601b57e833b9c94",
+      "approved_at": "2026-12-29T19:55:37Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c8e4429bc5be02a22a60d167f0586bb3006f4b35cabaaddd98ecbf4657896963",
+      "approved_at": "2026-12-29T19:55:37Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c8e4429bc5be02a22a60d167f0586bb3006f4b35cabaaddd98ecbf4657896963",
+      "approved_at": "2026-12-29T19:55:37Z",
+      "by": "author",
+      "approved_run": "20261228T100242Z-69e68f",
+      "approved_video_sha256": "sha256:287b11d3d7b124ebe5ced9593736669560472514e77497a8b6d6afeb71dd695f"
     }
   }
 }

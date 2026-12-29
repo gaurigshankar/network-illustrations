@@ -4,16 +4,27 @@
   "slug": "3g-step-one-what-no-service",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:ee62c44bf1c2863e353ec8e6441d49d12efdb53e28ed92703ffb05afe2e8f0ed",
+      "approved_at": "2026-12-29T19:55:23Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f91a139d72829b52dac5cff8852bd19710b4d89419afcfb4ae4b565726966877",
+      "approved_at": "2026-12-29T19:55:24Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f91a139d72829b52dac5cff8852bd19710b4d89419afcfb4ae4b565726966877",
+      "approved_at": "2026-12-29T19:55:24Z",
+      "by": "author",
+      "approved_run": "20261228T075104Z-f0fcfb",
+      "approved_video_sha256": "sha256:a804d983f267609dc73e40134449a33331129d9bed3ddb6519a9b5276ff29b9b"
     }
   }
 }

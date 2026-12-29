@@ -4,16 +4,27 @@
   "slug": "hspa-the-bridge-from-wcdma-to",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:22769b061013198b6fe74b7f87bc5d8e60caf989466f0fa9e78c0b8d48dcf706",
+      "approved_at": "2026-12-29T19:55:43Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:403750f84f454642bd97c327e07842524d3068cd19a838089b8f10f5988152da",
+      "approved_at": "2026-12-29T19:55:43Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:403750f84f454642bd97c327e07842524d3068cd19a838089b8f10f5988152da",
+      "approved_at": "2026-12-29T19:55:43Z",
+      "by": "author",
+      "approved_run": "20261228T112237Z-45386b",
+      "approved_video_sha256": "sha256:ca55162b0472eea493edae9778a111dad874c1e762fbf02c425e1b61668a48b0"
     }
   }
 }

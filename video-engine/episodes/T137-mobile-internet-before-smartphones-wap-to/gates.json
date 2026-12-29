@@ -4,16 +4,27 @@
   "slug": "mobile-internet-before-smartphones-wap-to",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:b65a11696f9748bef72941e5f2da3002127d516cf2e567c9f00aae6c3f526de5",
+      "approved_at": "2026-12-29T19:56:05Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2577c86dc63d5b29a1deca257bb132c64473e8f707b39a680d34b6b9b0add5b2",
+      "approved_at": "2026-12-29T19:56:05Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:2577c86dc63d5b29a1deca257bb132c64473e8f707b39a680d34b6b9b0add5b2",
+      "approved_at": "2026-12-29T19:56:06Z",
+      "by": "author",
+      "approved_run": "20261229T043957Z-dcf965",
+      "approved_video_sha256": "sha256:08f0dc6406dcb75a5f26dd383ad580e00385a06f28a85fde7fe79a79305437df"
     }
   }
 }

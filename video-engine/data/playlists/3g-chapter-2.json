@@ -8,79 +8,159 @@
   "3G network architecture in 30-second videos",
   "UMTS/WCDMA network explained: Node B, RNC, MSC, SGSN"
  ],
- "note": "Draft written 2026-12-25 with 9 of the 12 now-built chapter 2 Shorts approved; add the remaining ones (PDP context, APN, authentication, GTP, bearer and packet paths) and update the description before creating the playlist. Titles carry no part numbers because the final count is not fixed. Author creates the playlist and uploads manually.",
+ "note": "Playlist is live on YouTube. T099 was added on 2026-12-29 and goes right after T057.",
  "videos": [
   {
    "position": 1,
    "id": "T052",
    "folder": "T052-utran-vs-core",
    "title": "Where does the 3G radio network end?",
-   "gates": "script, storyboard, final_video approved 2026-12-24/25",
-   "uploaded": false
+   "gates": "approved",
+   "uploaded": true
   },
   {
    "position": 2,
    "id": "T053",
    "folder": "T053-what-is-a-node-b",
    "title": "What is a Node B? The 3G base station",
-   "gates": "script, storyboard, final_video approved 2026-12-24/25",
-   "uploaded": false
+   "gates": "approved",
+   "uploaded": true
   },
   {
    "position": 3,
    "id": "T054",
    "folder": "T054-what-is-an-rnc",
    "title": "What is an RNC? The 3G controller",
-   "gates": "script, storyboard, final_video approved 2026-12-24/25",
-   "uploaded": false
+   "gates": "approved",
+   "uploaded": true
   },
   {
    "position": 4,
    "id": "T057",
    "folder": "T057-node-b-vs-rnc",
    "title": "Node B vs RNC: who decides what?",
-   "gates": "script, storyboard, final_video approved 2026-12-24/25",
-   "uploaded": false
+   "gates": "approved",
+   "uploaded": true
   },
   {
    "position": 5,
-   "id": "T055",
-   "folder": "T055-why-iur-matters",
-   "title": "Why Iur matters in 3G handover",
-   "gates": "script, storyboard, final_video approved 2026-12-24/25",
+   "id": "T099",
+   "folder": "T099-3g-interfaces-uu-iub-iur-iu",
+   "title": "3G UMTS Interfaces: Uu, Iub, Iur, Iu-CS and Iu-PS",
+   "gates": "approved",
    "uploaded": false
   },
   {
    "position": 6,
-   "id": "T056",
-   "folder": "T056-iu-cs-vs-iu-ps",
-   "title": "Iu-CS vs Iu-PS in 3G",
-   "gates": "script, storyboard, final_video approved 2026-12-24/25",
-   "uploaded": false
+   "id": "T065",
+   "folder": "T065-serving-drift-and-controlling-rnc",
+   "title": "Serving, Drift and Controlling RNC Explained",
+   "gates": "approved",
+   "uploaded": true
   },
   {
    "position": 7,
-   "id": "T058",
-   "folder": "T058-what-is-an-msc",
-   "title": "What is an MSC in 3G?",
-   "gates": "script, storyboard, final_video approved 2026-12-24/25",
-   "uploaded": false
+   "id": "T055",
+   "folder": "T055-why-iur-matters",
+   "title": "Why Iur matters in 3G handover",
+   "gates": "approved",
+   "uploaded": true
   },
   {
    "position": 8,
-   "id": "T059",
-   "folder": "T059-sgsn-and-ggsn",
-   "title": "SGSN vs GGSN in 3G",
-   "gates": "script, storyboard, final_video approved 2026-12-24/25",
-   "uploaded": false
+   "id": "T056",
+   "folder": "T056-iu-cs-vs-iu-ps",
+   "title": "Iu-CS vs Iu-PS in 3G",
+   "gates": "approved",
+   "uploaded": true
   },
   {
    "position": 9,
+   "id": "T058",
+   "folder": "T058-what-is-an-msc",
+   "title": "What Is an MSC? Call Control and Mobility Explained",
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 10,
+   "id": "T059",
+   "folder": "T059-sgsn-and-ggsn",
+   "title": "SGSN vs GGSN in 3G",
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 11,
    "id": "T060",
    "folder": "T060-hlr-auc-eir",
    "title": "HLR, AuC and EIR in 3G",
-   "gates": "script, storyboard, final_video approved 2026-12-24/25",
-   "uploaded": false
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 12,
+   "id": "T064",
+   "folder": "T064-3g-authentication-why-the-network-proves",
+   "title": "3G Authentication: Why the Network Proves Itself Too",
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 13,
+   "id": "T061",
+   "folder": "T061-what-is-a-pdp-context",
+   "title": "PDP Context Explained: How a 3G Phone Gets Data",
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 14,
+   "id": "T062",
+   "folder": "T062-what-is-an-apn",
+   "title": "What Is an APN? How a Phone Asks for Data",
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 15,
+   "id": "T066",
+   "folder": "T066-radio-bearer-rab-and-pdp-context",
+   "title": "Radio Bearer vs RAB vs PDP Context in 3G",
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 16,
+   "id": "T063",
+   "folder": "T063-gtp-c-and-gtp-u",
+   "title": "GTP Tunnel Explained: SGSN to GGSN",
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 17,
+   "id": "T067",
+   "folder": "T067-after-setup-where-a-3g-voice",
+   "title": "3G Voice Call Path: Node B, RNC and Iu-CS",
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 18,
+   "id": "T068",
+   "folder": "T068-after-pdp-activation-where-an-ip",
+   "title": "3G Packet Path After PDP Activation",
+   "gates": "approved",
+   "uploaded": true
+  },
+  {
+   "position": 19,
+   "id": "T069",
+   "folder": "T069-early-utran-commonly-used-atm-and",
+   "title": "Early 3G UTRAN Transport: ATM, Then an IP Option",
+   "gates": "approved",
+   "uploaded": true
   }
  ]
 }

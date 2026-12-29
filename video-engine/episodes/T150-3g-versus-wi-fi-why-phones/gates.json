@@ -4,16 +4,27 @@
   "slug": "3g-versus-wi-fi-why-phones",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:ccf18ab1aa1fdf8a173e90666157fa08fa58890991321bbb5545aa1a849b336a",
+      "approved_at": "2026-12-29T19:56:19Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:39a3a0b6ce1279376866a2459b0e468421c854139738253026d338cccdbb044f",
+      "approved_at": "2026-12-29T19:56:20Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:39a3a0b6ce1279376866a2459b0e468421c854139738253026d338cccdbb044f",
+      "approved_at": "2026-12-29T19:56:20Z",
+      "by": "author",
+      "approved_run": "20261229T035808Z-9b07bc",
+      "approved_video_sha256": "sha256:5de1f9af03912f530fd2a0e880b5bb63dda401513958e50a4f01abc47edd8cad"
     }
   }
 }

@@ -4,16 +4,27 @@
   "slug": "3g-release-timeline-r99-r5-hsdpa",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:4af3ebeef1ae2fb8de18f74a8895a4d239180bea739a1370da02ec1f84392d95",
+      "approved_at": "2026-12-29T19:55:54Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:0ee2a3bbaa52e0a006769b89e98e6e642e5651383942ad0ae749dbf9d131bd03",
+      "approved_at": "2026-12-29T19:55:54Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:0ee2a3bbaa52e0a006769b89e98e6e642e5651383942ad0ae749dbf9d131bd03",
+      "approved_at": "2026-12-29T19:55:54Z",
+      "by": "author",
+      "approved_run": "20261228T221001Z-0def63",
+      "approved_video_sha256": "sha256:4be8890e5727aa3590714ee8da883c83a98b42f5f3a154fa21f87dc3d216e9da"
     }
   }
 }

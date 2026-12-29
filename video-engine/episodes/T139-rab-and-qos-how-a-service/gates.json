@@ -4,16 +4,27 @@
   "slug": "rab-and-qos-how-a-service",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d358ef030b7d81a49ec896ff6b3cb751d21db66039040699c57045315cd63e25",
+      "approved_at": "2026-12-29T19:56:07Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:1a5c4c2bd11aa3124ba045f1fd08ab4a1390f7fb9c2fcd004ce21c07539c6322",
+      "approved_at": "2026-12-29T19:56:08Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:1a5c4c2bd11aa3124ba045f1fd08ab4a1390f7fb9c2fcd004ce21c07539c6322",
+      "approved_at": "2026-12-29T19:56:08Z",
+      "by": "author",
+      "approved_run": "20261229T015745Z-4f75ba",
+      "approved_video_sha256": "sha256:40c0145e84c403da96a250203f4d23fb87cbcaeb6022a2d9f0c7456adc4d681e"
     }
   }
 }

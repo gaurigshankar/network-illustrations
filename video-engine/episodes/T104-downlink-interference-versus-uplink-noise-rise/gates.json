@@ -4,16 +4,27 @@
   "slug": "downlink-interference-versus-uplink-noise-rise",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:350a951b9d29887a2f2558f5ffe8ea8cdafd0f4aa48170ed6f63248d88e44d3c",
+      "approved_at": "2026-12-29T19:55:28Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:354a6ed2a65db2b78970d140c38974fe0a449dd26dbc18e121974556422f7a05",
+      "approved_at": "2026-12-29T19:55:28Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:354a6ed2a65db2b78970d140c38974fe0a449dd26dbc18e121974556422f7a05",
+      "approved_at": "2026-12-29T19:55:28Z",
+      "by": "author",
+      "approved_run": "20261228T081426Z-33bba7",
+      "approved_video_sha256": "sha256:d9d9c9f82b9056a7fae2d1d02d130ee2b84f3f25c548cd9273294cf984f7ac6a"
     }
   }
 }

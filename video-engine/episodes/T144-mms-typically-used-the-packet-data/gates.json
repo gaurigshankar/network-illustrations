@@ -4,16 +4,27 @@
   "slug": "mms-typically-used-the-packet-data",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d5fb33125b1663adb38fd323a2579a1ea33aaddde39bc8c0f109fa541212cd29",
+      "approved_at": "2026-12-29T19:56:13Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7967717785fbbb0f9d57afc9681ffa9920b9afebcd7e782851de14e1dbc0f803",
+      "approved_at": "2026-12-29T19:56:13Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7967717785fbbb0f9d57afc9681ffa9920b9afebcd7e782851de14e1dbc0f803",
+      "approved_at": "2026-12-29T19:56:14Z",
+      "by": "author",
+      "approved_run": "20261229T024805Z-f788a9",
+      "approved_video_sha256": "sha256:7800e04accb9ed4c18efc005db50685e4434592dca463c4c484148be648ec40c"
     }
   }
 }

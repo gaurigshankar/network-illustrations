@@ -4,16 +4,27 @@
   "slug": "mbms-versus-unicast-streaming",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:68be480e905850fb94654f74302c96a4500dbff8f9a985bb65a9f9de9ebae362",
+      "approved_at": "2026-12-29T19:56:16Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:967521a4f8c69eb322b80eb62d92c95d17957f0564dc8450c50469b7b9429d5a",
+      "approved_at": "2026-12-29T19:56:16Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:967521a4f8c69eb322b80eb62d92c95d17957f0564dc8450c50469b7b9429d5a",
+      "approved_at": "2026-12-29T19:56:17Z",
+      "by": "author",
+      "approved_run": "20261229T032053Z-08c46c",
+      "approved_video_sha256": "sha256:b4db41794696f868923c654340031d713b227b869079b783d67eb92b97288ba4"
     }
   }
 }

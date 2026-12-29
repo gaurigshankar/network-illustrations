@@ -4,16 +4,27 @@
   "slug": "frequency-reuse-of-1-why-neighbouring",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:322d04b49d5a389ef28e7f04b818f451068a8589cb48719da1990b17a5786df3",
+      "approved_at": "2026-12-29T19:54:59Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c99e5c0108be545ed594a2843d8160a58b66a7de3fbc05310a36e4ea01a7a841",
+      "approved_at": "2026-12-29T19:55:00Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:c99e5c0108be545ed594a2843d8160a58b66a7de3fbc05310a36e4ea01a7a841",
+      "approved_at": "2026-12-29T19:55:00Z",
+      "by": "author",
+      "approved_run": "20261227T122328Z-20dc4e",
+      "approved_video_sha256": "sha256:f9737dc3590b1fe7d6b03fff24cfbf45f7733de474cf003bac5d9aa269c9eecb"
     }
   }
 }

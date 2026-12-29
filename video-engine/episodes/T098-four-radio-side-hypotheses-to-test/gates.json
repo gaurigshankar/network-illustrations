@@ -4,16 +4,27 @@
   "slug": "four-radio-side-hypotheses-to-test",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:e5b8ff906fc98876f703c1ac95534414d5d99221084bdae20ecbcfe14a1fb39f",
+      "approved_at": "2026-12-29T19:55:21Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:8b98cad4e6deb9748e31f3ffcda878e8680bf4810ff24a2e75a392bc75602f52",
+      "approved_at": "2026-12-29T19:55:21Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:8b98cad4e6deb9748e31f3ffcda878e8680bf4810ff24a2e75a392bc75602f52",
+      "approved_at": "2026-12-29T19:55:22Z",
+      "by": "author",
+      "approved_run": "20261227T185121Z-da6322",
+      "approved_video_sha256": "sha256:1dae1f32e46fbbe8c9d781c65db3a5a21b1f0de05f4663d3307a3b9d7d5693ef"
     }
   }
 }

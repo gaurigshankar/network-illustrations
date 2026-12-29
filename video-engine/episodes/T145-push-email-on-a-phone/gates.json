@@ -4,16 +4,27 @@
   "slug": "push-email-on-a-phone",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:0d9d5d2023c22362b2e91625d2addcc59a41728b67537fc3c222af76f97daeea",
+      "approved_at": "2026-12-29T19:56:14Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:0d44a11e95ceebe5a9982c3257e0f10fe5a003dd584133e9c940a4cb4ef2aa7e",
+      "approved_at": "2026-12-29T19:56:14Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:0d44a11e95ceebe5a9982c3257e0f10fe5a003dd584133e9c940a4cb4ef2aa7e",
+      "approved_at": "2026-12-29T19:56:15Z",
+      "by": "author",
+      "approved_run": "20261229T061702Z-41013f",
+      "approved_video_sha256": "sha256:16198078bbe49ed70866d14716d62fef3cd69804909a61a35db70b2c4927729f"
     }
   }
 }

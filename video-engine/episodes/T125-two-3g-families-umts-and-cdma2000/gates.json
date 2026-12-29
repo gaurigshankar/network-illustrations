@@ -4,16 +4,27 @@
   "slug": "two-3g-families-umts-and-cdma2000",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7cd20a86e35f13f3bca8d3df82e17e7ece0ae0918660ae6695c7954f1bd6f51f",
+      "approved_at": "2026-12-29T19:55:51Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:fafb16422ce978d19c0a2ec085b96b8fbdc567ceebbb200c4fc74c2969d4f04f",
+      "approved_at": "2026-12-29T19:55:52Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:fafb16422ce978d19c0a2ec085b96b8fbdc567ceebbb200c4fc74c2969d4f04f",
+      "approved_at": "2026-12-29T19:55:52Z",
+      "by": "author",
+      "approved_run": "20261229T041142Z-5e204c",
+      "approved_video_sha256": "sha256:d5903c2af6b366f4f8de96373c893a797713df8667fc4a4d5fb50f9afdc6cf41"
     }
   }
 }

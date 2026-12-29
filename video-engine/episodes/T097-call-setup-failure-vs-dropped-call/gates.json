@@ -4,16 +4,27 @@
   "slug": "call-setup-failure-vs-dropped-call",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:6a83e004d9d4be9712de0189e2be57d53302e9a926aa52fcf06ebd12af155fc5",
+      "approved_at": "2026-12-29T19:55:20Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7bb9f74810c93166806619554b4964ccf0e5c81c42d4852f776930d9964cabe2",
+      "approved_at": "2026-12-29T19:55:20Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7bb9f74810c93166806619554b4964ccf0e5c81c42d4852f776930d9964cabe2",
+      "approved_at": "2026-12-29T19:55:21Z",
+      "by": "author",
+      "approved_run": "20261227T233426Z-ded41c",
+      "approved_video_sha256": "sha256:f62f69c4c8a83ecc5cc6468426deba43c5d2a173d846a452f714b02dfb9d53f9"
     }
   }
 }

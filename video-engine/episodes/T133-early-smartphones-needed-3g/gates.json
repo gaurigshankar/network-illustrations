@@ -4,16 +4,27 @@
   "slug": "early-smartphones-needed-3g",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7e5b96979d38fe7fcaff808a1740d4f545d5c58bddc75bd74c8f61d22280eeb0",
+      "approved_at": "2026-12-29T19:56:00Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:fbc93532bd3ffab832f5256a8c2ae9dea0952ebde8372780b6fc722ab021c83c",
+      "approved_at": "2026-12-29T19:56:01Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:fbc93532bd3ffab832f5256a8c2ae9dea0952ebde8372780b6fc722ab021c83c",
+      "approved_at": "2026-12-29T19:56:01Z",
+      "by": "author",
+      "approved_run": "20261229T064249Z-8450a8",
+      "approved_video_sha256": "sha256:25c450731c2b47aa0b4e9445491e6b21b98039e8b1173fe46ac976afb9088334"
     }
   }
 }

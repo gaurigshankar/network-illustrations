@@ -4,16 +4,27 @@
   "slug": "hsupa-what-changed-on-the-uplink",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:a2e40a57454fc1db2a537c097700121c2cc0e889377b8ccf63f29370a54b3f75",
+      "approved_at": "2026-12-29T19:55:11Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f7a93bcbd945dc0cb93ac3b83553011b2a7cadb352b0678f53afd51debacfd82",
+      "approved_at": "2026-12-29T19:55:11Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f7a93bcbd945dc0cb93ac3b83553011b2a7cadb352b0678f53afd51debacfd82",
+      "approved_at": "2026-12-29T19:55:12Z",
+      "by": "author",
+      "approved_run": "20261227T205355Z-e55382",
+      "approved_video_sha256": "sha256:fe1c6b9515ff5b48b410b5ebf4237fe5d7eed782434d5eedfa4b21a806aec46f"
     }
   }
 }

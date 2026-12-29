@@ -4,16 +4,27 @@
   "slug": "3g-interfaces-uu-iub-iur-iu",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:cc3ddeb7d199b69d0e270398d66cda76de8cfd75cf67e561935ff03777bdc7c2",
+      "approved_at": "2026-12-29T19:55:22Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:e9b18813f8afe532580644311dda6bc2c75c94b7c2abe0a37317dae2dca141b6",
+      "approved_at": "2026-12-29T19:55:22Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:e9b18813f8afe532580644311dda6bc2c75c94b7c2abe0a37317dae2dca141b6",
+      "approved_at": "2026-12-29T19:55:23Z",
+      "by": "author",
+      "approved_run": "20261228T074739Z-5c0c4b",
+      "approved_video_sha256": "sha256:67f912e08b592ac9dfeb0a7acb79a7ce1e94009a620a1dcc99d6edf0a0e1c0bb"
     }
   }
 }

@@ -4,16 +4,27 @@
   "slug": "ims-packet-voice-versus-conventional-cs",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:876b913d7795208fff465d18001939d3c44ddc62067ef0cf5aa2bf1d5e5e049d",
+      "approved_at": "2026-12-29T19:56:10Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7ccbb16b462c262c9ceac274f897d392368ce0bc849d8011a9d995b4aa6f4cea",
+      "approved_at": "2026-12-29T19:56:10Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:7ccbb16b462c262c9ceac274f897d392368ce0bc849d8011a9d995b4aa6f4cea",
+      "approved_at": "2026-12-29T19:56:10Z",
+      "by": "author",
+      "approved_run": "20261229T022311Z-2e2e4b",
+      "approved_video_sha256": "sha256:39e02bb6803a2d933754b1014ad98f822f54f8a749d3518efcab8d9f110c8fa5"
     }
   }
 }

@@ -4,16 +4,27 @@
   "slug": "data-bursts-suited-packet-networks",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:e6728162ae31a1bc0725951e47d70106c34cdaa107484291af8b769ace4cea1b",
+      "approved_at": "2026-12-29T19:56:04Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:60d8d37e56c20d20bb71d52a2e9fefbff02426a541e1bd379de8daa94e3baf6c",
+      "approved_at": "2026-12-29T19:56:04Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:60d8d37e56c20d20bb71d52a2e9fefbff02426a541e1bd379de8daa94e3baf6c",
+      "approved_at": "2026-12-29T19:56:05Z",
+      "by": "author",
+      "approved_run": "20261229T001633Z-06e2c7",
+      "approved_video_sha256": "sha256:4745b7caf4280abe1db33e944c9d54524697c956124f32d765a38d3741a24e59"
     }
   }
 }

@@ -4,16 +4,27 @@
   "slug": "indoor-3g-is-weak-building-loss",
   "gates": {
     "script": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:d3a14c431d1716ecd52ccdbf28f06c4b03ea9fe0e93c32c981ee0dec45460e73",
+      "approved_at": "2026-12-29T19:55:27Z",
+      "by": "author"
     },
     "storyboard": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f31acae819b2fa719b064055a21e6fe2e0db33a73992c401341b35fac1a43dbd",
+      "approved_at": "2026-12-29T19:55:27Z",
+      "by": "author"
     },
     "draft_render": {
       "status": "pending"
     },
     "final_video": {
-      "status": "pending"
+      "status": "approved",
+      "approved_hash": "sha256:f31acae819b2fa719b064055a21e6fe2e0db33a73992c401341b35fac1a43dbd",
+      "approved_at": "2026-12-29T19:55:27Z",
+      "by": "author",
+      "approved_run": "20261228T123441Z-46f3cc",
+      "approved_video_sha256": "sha256:3de48611319e3ee99ade617449394c2c8cf68e9d6e6c9f96a684401cdf07f376"
     }
   }
 }
