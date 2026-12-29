@@ -3,13 +3,16 @@
  "models": {
   "research": {"model": "sonnet", "max_usd": 2.0},
   "story": {"model": "opus", "max_usd": 1.0},
+  "storycheck": {"model": "opus", "max_usd": 0.6},
   "storyboard": {"model": "sonnet", "max_usd": 0.8},
   "judge": {"model": "opus", "max_usd": 1.2},
+  "preview": {"model": "sonnet", "max_usd": 0.6},
   "frames": {"model": "sonnet", "max_usd": 0.6}
  },
  "factcheck": {"tool": "codex", "effort": "high", "timeout_min": 20},
  "max_correction_rounds": 4,
  "max_visual_rounds": 3,
+ "max_preview_rounds": 2,
  "max_fix_retries": 2,
  "plain_scenes": ["state-timeline", "sequence-diagram", "hop-path", "led-panel"],
  "max_text_card_beats": 2

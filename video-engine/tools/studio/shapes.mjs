@@ -10,3 +10,4 @@ export const STORYBOARD = o({ look: e('2d', '3d'), look_reason: s, cover: o({ ti
 export const FACTCHECK = o({ summary: s, findings: a(o({ where: s, severity: e('blocker', 'major', 'minor'), quote: s, problem: s, correction: s, source_url: s, locator: s, source_quote: s })) });
 export const JUDGE = o({ decisions: a(o({ finding: s, action: e('accepted', 'rejected'), reason: s })), added_claims: a(claim), story: STORY });
 export const FRAMES = o({ findings: a(o({ lens: e('visual_clarity', 'pedagogy_cold_viewer', 'hook_retention_payoff', 'originality_accessibility'), severity: e('blocker', 'major', 'minor'), beat_id: s, fix_in: e('storyboard', 'script'), issue: s, fix: s })) });
+export const STORYCHECK = o({ findings: a(o({ where: s, severity: e('major', 'minor'), sentence: s, problem: s, correction: s })) });

@@ -3,7 +3,7 @@
 import { sceneSource, is3d } from '../lib/scene-source.mjs'; import { brandProblems } from '../lib/brand.mjs'; import { sceneProblems, storyboardPictures } from '../lib/scene-check.mjs'; import fs from 'node:fs'; import path from 'node:path'; import { spawn, spawnSync } from 'node:child_process';
 import { hashJson, sha256 } from '../lib/hash.mjs'; import { root, readJson, writeJson, latestFinal, episodeRenderDir, ffmpegPath } from '../lib/run.mjs'; import { validate } from '../lib/validate.mjs';
 import { runChecks, contentHash } from '../lib/checks.mjs'; import { checkCitations, loadSource, normalise } from '../lib/citations.mjs'; import { loadPolicy, tierOf, claimProblems, independentCheck } from '../lib/source-policy.mjs';
-import { claude, codex, NeedsAuthor, OutOfAllowance, childEnv } from './ai.mjs'; import * as SHAPE from './shapes.mjs'; import { sourceHints } from './hints.mjs';
+import { claude, codex, NeedsAuthor, OutOfAllowance, childEnv } from './ai.mjs'; import { previewFrames } from '../lib/preview.mjs'; import * as SHAPE from './shapes.mjs'; import { sourceHints } from './hints.mjs';
 const cfg = readJson(path.join(root, 'config/studio.json')), MAKER = 'Hop by Bit studio';
 const promptText = (n) => fs.readFileSync(path.join(root, 'prompts/studio', `${n}.md`), 'utf8').replaceAll('{{ROOT}}', root).replaceAll('{{MAX_CARDS}}', cfg.max_text_card_beats);
 const J = (x) => JSON.stringify(x, null, 1), today = () => new Date().toISOString().slice(0, 10), serious = (f) => f.severity !== 'minor';
@@ -67,17 +67,21 @@ async function build(dir, work, log) {
   const info = JSON.parse(r.out.slice(r.out.indexOf('{'))); if (info.pageErrors.length) return { error: 'scene error: ' + info.pageErrors.join('; ').slice(0, 500) };
   const s = { runId: info.runId, words: rd('words'), manifest: readJson(path.join(dir, 'manifests', `${info.runId}.json`)) }; writeJson(saved, s); return s;
 }
+const ff = (args) => { const r = spawnSync(ffmpegPath(), ['-v', 'error', '-y', ...args]); if (r.status) throw new Error('ffmpeg: ' + r.stderr); };
+/** f00.png, f01.png, ... tiled six to a sheet. */
+const tile = (out, n) => { const sheets = []; for (let k = 0; k < n; k += 6) { const f = path.join(out, `sheet${sheets.length + 1}.png`); ff(['-start_number', String(k), '-framerate', '1', '-i', path.join(out, 'f%02d.png'), '-frames:v', '1', '-vf', `trim=end_frame=${Math.min(6, n - k)},tile=3x2:padding=12:color=white`, f]); sheets.push(f); } return sheets; };
+/** The picture reviewer's question. preview = stills drawn before the voice exists. */
+export const framesAsk = (sheets, list, A, preview) => `IMAGES: ${sheets.map((s) => path.basename(s)).join(', ')} (six tiles per sheet, three per row)\n${preview ? 'These are previews drawn before the voice is recorded: there are no captions yet and times are estimates, so do not report missing captions or small timing differences.\n' : ''}TILES IN ORDER:\n${list.map((l, i) => `${i + 1}. ${l}`).join('\n')}\n\nNARRATION:\n${A.script.beats.map((b) => `${b.id}: ${b.narration}`).join('\n')}\n\nWHAT MOVES IN EACH BEAT (you see only two moments of it):\n${A.storyboard.beats.map((b) => `${b.beat_id}: ${b.animation}`).join('\n')}`;
+export async function previewSheets(sb, out) { const list = await previewFrames(sb, out); return { list, sheets: tile(out, list.length) }; }
 /** Two frames per beat, tiled six to a sheet. */
 function contactSheets(dir, work, runId, sb, words) {
   const out = path.join(work, 'frames', runId), mp4 = path.join(episodeRenderDir(dir, runId), 'final.mp4'), list = []; fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
-  const ff = (args) => { const r = spawnSync(ffmpegPath(), ['-v', 'error', '-y', ...args]); if (r.status) throw new Error('ffmpeg: ' + r.stderr); };
   sb.beats.forEach((b, i) => { const w = words.beats[i], end = words.beats[i + 1]?.start ?? w.end, s = i ? w.start : 0; for (const f of [i ? 0.35 : 0.08, 0.88]) { const t = +(s + (end - s) * f).toFixed(2); ff(['-ss', String(t), '-i', mp4, '-frames:v', '1', '-vf', 'scale=432:768', path.join(out, `f${String(list.length).padStart(2, '0')}.png`)]); list.push(`${b.beat_id} at ${t}s`); } });
-  const sheets = []; for (let k = 0; k < list.length; k += 6) { const f = path.join(out, `sheet${sheets.length + 1}.png`); ff(['-start_number', String(k), '-framerate', '1', '-i', path.join(out, 'f%02d.png'), '-frames:v', '1', '-vf', `trim=end_frame=${Math.min(6, list.length - k)},tile=3x2:padding=12:color=white`, f]); sheets.push(f); }
-  return { sheets, list };
+  return { sheets: tile(out, list.length), list };
 }
 
 export async function make(topic, { slug, log = console.log, remake = false, pictures = false } = {}) {
-  const id = topic.id, old = fs.readdirSync(path.join(root, 'episodes')).find((d) => d.startsWith(id + '-')), dir = path.join(root, 'episodes', old ?? `${id}-${slug}`), work = workDir(id), policy = loadPolicy(), P = Object.fromEntries(['research', 'story', 'storyboard', 'factcheck', 'judge', 'frames'].map((n) => [n, promptText(n)]));
+  const id = topic.id, old = fs.readdirSync(path.join(root, 'episodes')).find((d) => d.startsWith(id + '-')), dir = path.join(root, 'episodes', old ?? `${id}-${slug}`), work = workDir(id), policy = loadPolicy(), P = Object.fromEntries(['research', 'story', 'storyboard', 'factcheck', 'judge', 'frames', 'storycheck'].map((n) => [n, promptText(n)]));
   if (!remake && old && fs.existsSync(path.join(dir, 'gates.json')) && Object.values(readJson(path.join(dir, 'gates.json')).gates).some((g) => g.status === 'approved')) throw new NeedsAuthor('you already approved this episode; remaking it would discard that approval, so nothing was touched. If you want that, add --remake');
   const off = brandProblems(); if (off.length) throw new Error('colours outside config/brand-colors.json: ' + off.join('; '));
   if (topic.author_insight === 'required') throw new NeedsAuthor('this topic needs your own field insight, which cannot be generated');
@@ -106,6 +110,10 @@ export async function make(topic, { slug, log = console.log, remake = false, pic
     const storyAsk = () => `TOPIC: ${topic.title}\nIDEA: ${topic.idea ?? topic.hook_seed ?? ''}\n\nCLAIMS:\n${claimsText()}\n\nTERMS WITH KNOWN PRONUNCIATION: ${lex}`;
     const testStory = (s) => { const a = assemble(topic, slug, research, s); return problems({ research, ...a }, dir); };
     save({ step: 'story' }); if (!seed) say('story (Opus)'); story = await fixLoop(seed?.story ?? null, (x) => claude(work, 'story', { system: P.story, schema: SHAPE.STORY, prompt: storyAsk() + x }), testStory, 'story');
+    if (!seed) {   // the words are checked against their quotes before any picture is drawn; Codex still checks them on the open web later
+      const c = await claude(work, 'storycheck', { system: P.storycheck, schema: SHAPE.STORYCHECK, prompt: `CLAIMS:\n${claimsText()}\n\nSTORY:\n${J(story)}` }), major = c.findings.filter(serious).length; say(`early check of the words: ${major} serious, ${c.findings.length - major} minor`);
+      if (major) { const fix = `\n\nYOUR STORY:\n${J(story)}\n\nA READER COMPARED IT WITH THE EXCERPTS. Correct every major point, and a minor one where a small change of words is enough; change nothing else:\n${c.findings.map((f) => `${f.severity}, ${f.where}: "${f.sentence}" ${f.problem} Suggested: ${f.correction}`).join('\n')}`; story = await fixLoop(null, (x) => claude(work, 'story', { system: P.story, schema: SHAPE.STORY, prompt: storyAsk() + (x || fix) }), testStory, 'story after the early check'); }
+    }
     // other episodes change over time; keep the examples this topic started with, so a resumed run asks the same questions. A scene whose documented parameters change refreshes them; a pure drawing fix only re-renders.
     const cp = path.join(work, 'context.json'), code = sha256(fs.readdirSync(path.join(root, 'scenes')).map((s) => fs.readFileSync(path.join(root, 'scenes', s, 'scene.js'), 'utf8').split('\n').filter((l) => l.startsWith('//')).join('\n')).join('\n')); if (!fs.existsSync(cp) || readJson(cp).code !== code) writeJson(cp, { code, guide: sceneGuide(id), orders: recentOrders(id).join('\n') });
     const { guide, orders } = readJson(cp), history = [...(seed?.history ?? [])]; sb = seed?.sb ?? null; let judged = 0, applied = start ? start.at : '', visual = 0, sbFeedback = '', fc, frames, built, A;
@@ -117,6 +125,17 @@ export async function make(topic, { slug, log = console.log, remake = false, pic
       const sbAsk = `SCRIPT:\n${J(scr.beats)}\n\nCLAIMS:\n${claimsText()}\n\nSCENES:\n${guide}${topic.look ? `\n\nLOOK CHOSEN BY THE AUTHOR: ${topic.look}` : want ? `\n\nLOOK ALREADY CHOSEN FOR THIS VIDEO, KEEP IT: ${want}` : ''}\n\nRECENT SCENE ORDERS TO AVOID:\n${orders}${sb ? `\n\nCURRENT STORYBOARD (change only what the script or the feedback requires):\n${J(sb)}` : ''}${sbFeedback ? `\n\nFEEDBACK TO ACT ON:\n${sbFeedback}` : ''}`;
       sb = await fixLoop(null, (x) => claude(work, 'storyboard', { system: P.storyboard, schema: SHAPE.STORYBOARD, prompt: sbAsk + x }), async (b) => { const x = assemble(topic, slug, research, story, b), bad = [...problems({ research, ...x }, dir), ...lookProblems(x.storyboard, want)]; return bad.length ? bad : sceneProblems(storyboardPictures(x.storyboard)); }, 'storyboard'); say(`look: ${sb.look}, because ${sb.look_reason}`);
     };
+    let previews = 0;
+    /** Draws, then has still pictures reviewed before the paid fact-check, the voice and the render. What is left after the last round is for the final frame review. */
+    const drawAndPreview = async () => {
+      await draw(); const asked = sbFeedback;
+      for (let k = 0; k < cfg.max_preview_rounds && previews < cfg.max_preview_rounds * 2; k++) {
+        previews++; save({ step: 'preview' }); const X = assemble(topic, slug, research, story, sb), p = await previewSheets(X.storyboard, path.join(work, 'frames', 'preview'));
+        const bad = (await claude(work, 'preview', { system: P.frames, tools: 'images', images: p.sheets, schema: SHAPE.FRAMES, prompt: framesAsk(p.sheets, p.list, X, true) })).findings.filter((f) => serious(f) && f.fix_in === 'storyboard');
+        say(`preview of the pictures: ${bad.length ? bad.length + ' to fix: ' + bad.map((f) => `${f.beat_id} ${f.issue.slice(0, 80)}`).join(' | ') : 'clean'}`); if (!bad.length) return;
+        sbFeedback = [asked, bad.map((f) => `${f.beat_id} (${f.lens}, ${f.severity}): ${f.issue} Fix: ${f.fix}`).join('\n')].filter(Boolean).join('\n'); await draw();
+      }
+    };
     /** Writes the episode, builds it and looks at the frames. Returns what is wrong with the pictures, or ''. */
     const look = async () => {
       const H = { schema_version: 1, topic_id: id }; fs.mkdirSync(path.join(dir, 'runs'), { recursive: true }); for (const n of ['words', 'qa', 'storyboard-review', 'factcheck']) fs.rmSync(path.join(dir, `${n}.json`), { force: true });
@@ -126,13 +145,14 @@ export async function make(topic, { slug, log = console.log, remake = false, pic
       if (!feedback) { const c = spawnSync('node', ['tools/check-episode.mjs', dir], { cwd: root, encoding: 'utf8', env: childEnv() }); feedback = c.stdout.split('\n').filter((l) => l.startsWith('FAIL')).join('\n'); }
       if (!feedback) {
         save({ step: 'frame review' }); say('looking at the frames (Sonnet)'); const cs = contactSheets(dir, work, built.runId, A.storyboard, built.words);
-        frames = await claude(work, 'frames', { system: P.frames, tools: 'images', images: cs.sheets, schema: SHAPE.FRAMES, prompt: `IMAGES: ${cs.sheets.map((s) => path.basename(s)).join(', ')} (six tiles per sheet, three per row)\nTILES IN ORDER:\n${cs.list.map((l, i) => `${i + 1}. ${l}`).join('\n')}\n\nNARRATION:\n${A.script.beats.map((b) => `${b.id}: ${b.narration}`).join('\n')}\n\nWHAT MOVES IN EACH BEAT (you see only two moments of it):\n${A.storyboard.beats.map((b) => `${b.beat_id}: ${b.animation}`).join('\n')}` });
+        frames = await claude(work, 'frames', { system: P.frames, tools: 'images', images: cs.sheets, schema: SHAPE.FRAMES, prompt: framesAsk(cs.sheets, cs.list, A) });
         const bad = frames.findings.filter(serious); if (bad.length) feedback = bad.map((f) => `${f.beat_id} (${f.lens}, ${f.severity}): ${f.issue} Fix: ${f.fix}`).join('\n');
       }
       return feedback ?? '';
     };
+    let samePictures = false;   // only the published text was corrected: the pictures stay
     for (let turn = 0; turn < 12; turn++) {
-      const asIs = turn === 0 && start && !(await sceneProblems(storyboardPictures(assemble(topic, slug, research, story, sb).storyboard))).length; if (!asIs) await draw();
+      const asIs = turn === 0 && start && !(await sceneProblems(storyboardPictures(assemble(topic, slug, research, story, sb).storyboard))).length; if (!asIs && !samePictures) await drawAndPreview(); samePictures = false;
       A = { research, ...assemble(topic, slug, research, story, sb) };
       const noteFirst = turn === 0 && start && notesNow().length > 0;   // act on the new notes before asking for a fact-check
       if (!noteFirst && process.env.STUDIO_HOLD_CODEX) {
@@ -153,9 +173,9 @@ export async function make(topic, { slug, log = console.log, remake = false, pic
         const all = [...notes, ...fromFrames, ...fc.findings].map((f, i) => ({ finding: `F${i + 1}`, ...f })); save({ step: 'judge' }); say('judging the findings (Opus)');
         const judgeAsk = `${storyAsk()}\n\nCURRENT STORY:\n${J(story)}\n\nCURRENT PICTURES:\n${J(sb)}\n\nFINDINGS:\n${J(all)}`; let j = await claude(work, 'judge', { system: `${P.judge}\n\nWRITING RULES\n${P.story}`, schema: SHAPE.JUDGE, prompt: judgeAsk });
         if (j.added_claims.length) { const v = await verifyClaims(j.added_claims.filter((c) => !research.claims.some((r) => r.id === c.id)), policy); if (v.good.length) research = { ...research, claims: [...research.claims, ...v.good] }; }
-        story = await fixLoop(j.story, async (x) => { j = await claude(work, 'judge', { system: `${P.judge}\n\nWRITING RULES\n${P.story}`, schema: SHAPE.JUDGE, prompt: judgeAsk + x }); return j.story; }, testStory, 'corrected story');
+        const before = J(story.beats); story = await fixLoop(j.story, async (x) => { j = await claude(work, 'judge', { system: `${P.judge}\n\nWRITING RULES\n${P.story}`, schema: SHAPE.JUDGE, prompt: judgeAsk + x }); return j.story; }, testStory, 'corrected story');
         const dec = all.map((f) => { const d = j.decisions.find((q) => q.finding === f.finding); return { ...f, action: d?.action ?? 'accepted', reason: d?.reason ?? 'no decision returned' }; }); history.push({ round: ++judged, decisions: dec }); save({ judge_rounds: judged });
-        sbFeedback = dec.filter((d) => d.action === 'accepted').map((d) => `${d.where}: ${d.problem} Suggested: ${d.correction}`).join('\n'); continue;
+        sbFeedback = dec.filter((d) => d.action === 'accepted').map((d) => `${d.where}: ${d.problem} Suggested: ${d.correction}`).join('\n'); samePictures = !!sb && !noteFirst && textOnly && J(story.beats) === before; continue;
       }
       let feedback = await look(); if (!feedback) break;
       say(`picture needs work: ${feedback.slice(0, 200)}`); if (visual++ >= cfg.max_visual_rounds) { save({ state: 'needs you', step: 'visuals', open: [{ where: 'pictures', problem: feedback }] }); throw new NeedsAuthor(`the pictures still have problems after ${cfg.max_visual_rounds} tries: ${feedback.slice(0, 600)}`); } sbFeedback = feedback;
