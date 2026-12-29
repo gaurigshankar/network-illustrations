@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "topic_id": "T150",
+  "inputs_hash": "sha256:b872ad15dfd981f6db0b9f72f1062df0b08a55cc3aa81b5cb779c6da43bfe032",
+  "learning_outcome": "Explain why 3G and Wi-Fi suited different jobs on the same phone, comparing reach, selected peak rates and data cost using dated, sourced figures, and noting that Wi-Fi was used to offload mobile traffic.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Why would a mobile operator encourage its own subscribers to use Wi-Fi?",
+      "claim_ids": [
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "Wi-Fi",
+          "say": "why fye"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "One ITU 3G model assumed rural cells with a ten-kilometre radius.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "ITU",
+          "say": "I T U"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "A 2013 FCC report put Wi-Fi's range at 150 to 250 feet.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "FCC",
+          "say": "F C C"
+        },
+        {
+          "term": "Wi-Fi's",
+          "say": "why fyes"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "A 2004 ITU report lists 3G at 2 megabits per second indoors, and up to 10 with HSDPA. Later 3G went higher. 802.11g Wi-Fi peaked at 54.",
+      "claim_ids": [
+        "c01",
+        "c08",
+        "c10",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "ITU",
+          "say": "I T U"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "802.11g",
+          "say": "eight oh two dot eleven G"
+        },
+        {
+          "term": "Wi-Fi",
+          "say": "why fye"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "In 2011, some US operators charged mobile data overage fees.",
+      "claim_ids": [
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "US",
+          "say": "U S"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "3G offered wider reach. Nearby Wi-Fi was increasingly used to offload mobile traffic.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "Wi-Fi",
+          "say": "why fye"
+        }
+      ]
+    }
+  ]
+}

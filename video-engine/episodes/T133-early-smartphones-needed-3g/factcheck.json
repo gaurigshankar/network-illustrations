@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "topic_id": "T133",
+  "content_hash": "sha256:ead3544aac7cd9e72a40df86319d18236a820d672aaf12f9aae10dd55cd1941e",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [
+    {
+      "where": "b02",
+      "severity": "minor",
+      "quote": "In Release 99 3G, browsing is interactive traffic: you request data from a server.",
+      "problem": "The specification gives interactive web browsing as an example suited to the interactive QoS class. The narration and picture’s “Interactive” tag can imply that all browsing traffic is necessarily assigned that class.",
+      "correction": "In Release 99, interactive web browsing is an example of traffic suited to the interactive QoS class. Label the picture “Interactive class example.”",
+      "source_url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+      "locator": "3GPP TS 23.107 v3.9.0, clause 6.3, PDF page 16",
+      "source_quote": "Interactive class is mainly used by interactive applications, e.g. interactive Email or interactive Web browsing",
+      "quote_verified": true
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Why Early Smartphones Needed 3G",
+          "problem": "The title says 3G was necessary, but the cited Release 99 specification also supports simultaneous GPRS and other GSM services in 2G class A mode. The video itself acknowledges that 2G worked.",
+          "correction": "Why 3G Suited Early Smartphones Better Than 2G",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "Clause 5.4.5, PDF page 24",
+          "source_quote": "the MS supports simultaneous operation of GPRS and other GSM services.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows GPRS class A also supports simultaneous services, and the narration itself says 2G worked, so 'Needed' overstates the case. That title is removed. The suggested wording was already the third title, so it moves to first place and a new title based on c06 fills the gap."
+        },
+        {
+          "finding": "F2",
+          "where": "b06",
+          "severity": "major",
+          "quote": "2G: one at a time",
+          "problem": "This on-screen statement generalizes the class B restriction to 2G as a whole. GSM GPRS class A also supports simultaneous services, even though the timeline's group label correctly identifies class B.",
+          "correction": "2G class B: one at a time",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "Clause 5.4.5, PDF page 24",
+          "source_quote": "the MS supports simultaneous operation of GPRS and other GSM services.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The one-at-a-time limit is specific to class B (c07), and the verified quote shows class A supports simultaneous operation. The b06 step text should read '2G class B: one at a time'. This is a picture label for the storyboard step; the narration already says '2G class B phone', so the story is unchanged for this finding."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03",
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'calls or data, one at a time' a fair plain-language version of class B, which the spec words as one set of services at a time?",
+    "Is 'GSM EDGE' a fair spoken label for GPRS over GERAN, for the figure in the order of 384 kbit/s in TS 22.105 clause 10?",
+    "Is the judgement that 3G suited smartphones better fair, given that class A existed in the 2G specification?"
+  ]
+}

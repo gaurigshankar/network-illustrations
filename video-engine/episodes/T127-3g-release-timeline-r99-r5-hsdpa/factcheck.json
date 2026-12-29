@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T127",
+  "content_hash": "sha256:a3440f3484eee230f1e81b0b394186d6a5b96ed5f2686dd9e0e841140e846f13",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "phones, Node Bs and RNC, grouped as UTRAN",
+          "problem": "Phones are user equipment, outside UTRAN. Grouping them inside UTRAN misstates the network boundary.",
+          "correction": "Show Node Bs and the RNC grouped as UTRAN, with phones outside the group connected to Node Bs over the Uu radio interface.",
+          "source_url": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_03/Docs/Pdfs/rp-99193.pdf#page=9",
+          "locator": "Definitions, PDF page 9",
+          "source_quote": "UTRAN is a conceptual term identifying that part of the network which consists of RNCs and Node Bs between Iu an Uu.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified 3GPP quote defines UTRAN as the RNCs and Node Bs between Iu and Uu, so phones are outside it. This is a picture problem for the storyboard step: in b02 the UTRAN outline should enclose only the Node Bs and RNC, with phones outside it, linked over Uu, and the visual description should say so. The narration never places phones in UTRAN, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c05"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'Release 7 introduced HSPA plus' acceptable as a one-line mapping? The supplied source is an ITU forum slide in French, not a 3GPP specification.",
+    "Is it clear enough that HSUPA is the common name and Enhanced Uplink is the 3GPP name, with the Release 6 mapping limited to FDD?",
+    "Is 'its new scheduling and hybrid ARQ sit in the Node B' precise enough for Release 5 HSDPA without naming MAC-hs?"
+  ]
+}

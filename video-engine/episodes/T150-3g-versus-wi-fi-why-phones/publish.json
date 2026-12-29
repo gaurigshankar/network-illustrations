@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T150",
+  "inputs_hash": "sha256:39a3a0b6ce1279376866a2459b0e468421c854139738253026d338cccdbb044f",
+  "titles": [
+    "3G vs Wi-Fi: Why Phones Used Both",
+    "3G and Wi-Fi Compared: Reach, Peak Rate and Cost",
+    "Why Some Mobile Operators Encouraged Wi-Fi"
+  ],
+  "descriptions": {
+    "youtube": "Using selected figures from a 2004 ITU report and a 2013 FCC report, this short compares 3G and Wi-Fi on reach, peak rate and data cost. One ITU 3G model assumed rural cells with a ten-kilometre radius, while the FCC report put Wi-Fi's range at 150 to 250 feet. Wi-Fi was also increasingly used to offload mobile traffic.\n\nSimplified: the rates are selected historical figures on paper, not typical user speeds or general limits, and later 3G went higher.\n\nSources: Reports ITU-R M.2039 and M.2039-2; FCC 16th Mobile Wireless Competition Report (FCC 13-34).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Using selected figures from a 2004 ITU report and a 2013 FCC report: 3G offered wider reach than nearby Wi-Fi. In 2011, some US operators charged mobile data overage fees. Wi-Fi was increasingly used to offload mobile traffic."
+  },
+  "hashtags": [
+    "#3G",
+    "#WiFi",
+    "#Telecom",
+    "#Networking",
+    "#WirelessNetworks",
+    "#NetworkEngineer",
+    "#HopByBit"
+  ],
+  "pinned_comment": "The rates here are selected figures on paper from a 2004 ITU report and a 2013 FCC report, not typical user speeds or general limits. A later edition of the ITU report lists 3G at up to 42 Mbit/s on the downlink. The ten-kilometre radius is an assumption in an ITU model for rural cells, not a measured range.",
+  "engagement_question": "When your phone had both 3G and Wi-Fi, which did you use for video, and why?",
+  "references": [
+    "Report ITU-R M.2039: Characteristics of terrestrial IMT-2000 systems for frequency sharing/interference analyses, Mobile station characteristics table, PDF page 3: https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2039-2004-PDF-E.pdf",
+    "3GPP TS 22.105: Services and service capabilities (ETSI TS 122 105), Peak bit rate requirements, PDF page 14: https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/06.04.00_60/ts_122105v060400p.pdf",
+    "Report ITU-R M.2039: Characteristics of terrestrial IMT-2000 systems for frequency sharing/interference analyses, IMT-2000 assumed traffic model table, PDF page 13: https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2039-2004-PDF-E.pdf",
+    "High Performance Browser Networking: Mobile Networks (I. Grigorik), Heterogeneous networks section (general cellular, not 3G only): https://hpbn.co/mobile-networks/",
+    "FCC 16th Mobile Wireless Competition Report (FCC 13-34), Paragraph 376, PDF page 235: https://docs.fcc.gov/public/attachments/FCC-13-34A1_Rcd.pdf",
+    "Recommendation ITU-R M.1450-3: Characteristics of broadband radio local area networks, Power spectral density and coverage text, PDF page 7: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1450-3-200801-S!!PDF-E.pdf",
+    "FCC 16th Mobile Wireless Competition Report (FCC 13-34), Paragraph 138, PDF page 98: https://docs.fcc.gov/public/attachments/FCC-13-34A1_Rcd.pdf",
+    "FCC 16th Mobile Wireless Competition Report (FCC 13-34), Paragraph 381, PDF page 237: https://docs.fcc.gov/public/attachments/FCC-13-34A1_Rcd.pdf",
+    "High Performance Browser Networking: WiFi (I. Grigorik), WiFi chapter, performance recommendations: https://hpbn.co/wifi/",
+    "Report ITU-R M.2039: Characteristics of terrestrial IMT-2000 systems for frequency sharing/interference analyses, Table 2, PDF page 3: https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2039-2004-PDF-E.pdf",
+    "FCC 16th Mobile Wireless Competition Report (FCC 13-34), Paragraphs 373 and 380, PDF pages 234 and 237: https://docs.fcc.gov/public/attachments/FCC-13-34A1.pdf",
+    "Report ITU-R M.2039-2: Characteristics of terrestrial IMT-2000 systems for frequency sharing/interference analyses, Table 9A, IMT-2000 CDMA Direct Spread, data rates supported, PDF page 20: https://www.itu.int/dms_pub/itu-r/opb/rep/r-rep-m.2039-2-2010-pdf-e.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T150-3g-versus-wi-fi-why-phones/20261229T035808Z-9b07bc/cover.png"
+}

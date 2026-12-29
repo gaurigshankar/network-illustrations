@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T127",
+  "inputs_hash": "sha256:0ee2a3bbaa52e0a006769b89e98e6e642e5651383942ad0ae749dbf9d131bd03",
+  "titles": [
+    "3G Release Timeline: R99, HSDPA, HSUPA, HSPA+",
+    "Which 3GPP Release Added HSDPA, HSUPA and HSPA+?",
+    "3G Releases Explained: R99, R5, R6 and R7"
+  ],
+  "descriptions": {
+    "youtube": "Release 99 was the first 3G release, Release 5 brought HSDPA for the downlink, and Release 6 brought HSUPA, the FDD uplink step that 3GPP calls Enhanced Uplink. In FDD, HSPA means those two together, and Release 7 introduced HSPA+. This is simplified to one headline step per release.\n\nSources: 3GPP Release 1999 web page; 3GPP TS 25.308 (Release 5); 3GPP TS 25.309 (Release 6); 3GPP TR 25.999 (Release 7); ITU regional forum presentation on IMT, Tunis, May 2013.\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Release 99 was the first 3G release, Release 5 brought HSDPA for the downlink, and Release 6 brought HSUPA, the FDD uplink step. In FDD, HSPA means those two together. Release 7 introduced HSPA+."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#HSDPA",
+    "#HSUPA",
+    "#HSPA",
+    "#3GPP",
+    "#Telecom",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Quick recap: Release 99 = first 3G release. Release 5 = HSDPA (downlink). Release 6 = HSUPA (FDD uplink, called Enhanced Uplink by 3GPP). Release 7 = HSPA+.",
+  "engagement_question": "Which of these release numbers do you find hardest to remember: 5, 6 or 7?",
+  "references": [
+    "3GPP Release 1999, web page, Release 1999 description: https://www.3gpp.org/specifications-technologies/releases/release-1999",
+    "3GPP TS 25.308: UTRA High Speed Downlink Packet Access (HSDPA); Overall description; Stage 2, Title page, PDF page 1: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+    "1MA111: UMTS Long Term Evolution (LTE) Technology Introduction, Section 1, PDF page 5: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+    "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2, Title page, PDF page 1: https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+    "1MA94: High Speed Uplink Packet Access (HSUPA), Abstract, PDF page 1: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+    "ITU regional forum presentation on IMT (I. Ben Chaabane), Tunis, May 2013, PDF page 5 (French): https://www.itu.int/en/ITU-D/Technology/Documents/Events2013/RegionalForumIMT_ARB_Tunis_May2013/Presentations/RegForumIMT_2013_ARB_Tunis_May13_Presentation_IBenChaabane.pdf",
+    "Trends in Mobile communications, PDF page 9: https://www.itu.int/en/ITU-R/terrestrial/workshops/assistSeychelles/Documents/Presentations/Trends_in_mobile_communications_NV_for_presentation.pdf",
+    "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD, Clause 3.1, PDF page 7: https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+    "3GPP TS 25.308: HSDPA; Overall description; Stage 2, Clause 5.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+    "1MA82: HSDPA Test and Measurement Requirements, PDF page 9: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T127-3g-release-timeline-r99-r5-hsdpa/20261228T221001Z-0def63/cover.png"
+}

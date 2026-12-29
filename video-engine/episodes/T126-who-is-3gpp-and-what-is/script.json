@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "topic_id": "T126",
+  "inputs_hash": "sha256:df3f7eb84a82c66e2a4b89cafb7aef3eb5e0d0b24a89d81ee6aa0ee282c29bcd",
+  "learning_outcome": "Explain who 3GPP is, what a Release gives developers, and why Release 4 follows Release 99.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Why does 3GPP jump from Release 99 to Release 4?",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "3GPP is a partnership of seven telecom standards organizations. It groups specifications into Releases.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Each gives developers a stable platform. New functions come later.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Release 99 was the first for 3G. It built on GSM and added a new radio network, UTRAN.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "In September 2000, 3GPP dropped yearly Releases. Release 2000 was split into Release 4 and Release 5.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Numbers now follow approved specs' major versions. Release 99's 3G specs used 3, so 4 followed.",
+      "claim_ids": [
+        "c05",
+        "c07",
+        "c08",
+        "c09"
+      ]
+    }
+  ]
+}

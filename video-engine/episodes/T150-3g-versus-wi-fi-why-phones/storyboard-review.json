@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "topic_id": "T150",
+  "inputs_hash": "sha256:39a3a0b6ce1279376866a2459b0e468421c854139738253026d338cccdbb044f",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "10/10"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The comparison presents 2 Mbit/s as the representative 3G peak alongside the 802.11g peak. The same ITU table also lists higher 3G rates with HSDPA enhancements, so the cards and conclusion can leave engineers with the wrong impression that 3G peaked at 2 Mbit/s. The two figures also should not be treated as equivalent measures of delivered user throughput.",
+          "fix": "One 2004 ITU 3G model used 2 Mbit/s indoors; enhanced 3G supported higher rates. The 802.11g radio link peaked at 54 Mbit/s.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This states a universal range limit. Ordinary phone-to-access-point coverage is often local, but specialized 802.11 links can span kilometres. The FCC figure is a general description, not a maximum for every Wi-Fi deployment.",
+          "fix": "The FCC described Wi-Fi access-point range as 150–250 feet; actual range depends on the deployment.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The opening asks why an operator would encourage Wi-Fi, but the payoff gives peak speed and customer overage charges without explaining the operator’s network incentive. This can imply that the peak-rate comparison explains the recommendation, while the cited FCC report identifies offloading traffic from mobile networks as a use of WLANs.",
+          "fix": "3G offered wide-area coverage; Wi-Fi offered local access. Operators could offload data traffic to Wi-Fi, helping reduce congestion on mobile networks.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "Together with the preceding 10 Mbit/s versus 54 Mbit/s comparison, this implies Wi-Fi had a general speed advantage over 3G. The figures compare selected versions from different reporting dates; they do not establish which connection was faster in use. Later 3G HSPA+ supported substantially higher peak rates, and actual performance depended on the network and device.",
+          "fix": "Use: “3G offered wider-area coverage. Nearby Wi-Fi could provide a fast connection and offload mobile traffic.” In the rate comparison, identify the figures as selected historical examples, not general limits for 3G or Wi-Fi.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The Wi-Fi-to-phone link is very short and mostly hidden behind the phone highlight and the packet badge. In the last tile the offload path is barely visible, while the dimmed 3G line is the longest shape on screen.",
+          "fix": "Move the Wi-Fi cloud higher or further from the phone, so a clear length of lit link shows between them.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The '10 km radius' pill is very small for the key number of this beat on a phone screen. The node labels in b05 ('Mobile cell', 'Subscriber') are similarly small.",
+          "fix": "Enlarge the radius pill text and the node labels.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "With a two-line caption, the top of the caption sits very close under the 'Mobile data, sold in tiers' banner and looks crowded.",
+          "fix": "Raise the banner slightly in this beat, or keep the caption to one line.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The red X badge on the subscriber's phone reads as 'blocked' or 'failed'. The words and banner are about overage fees being charged, not data being cut off.",
+          "fix": "Replace the X with a fee mark, such as a '$' or 'Fee' badge, on the phone.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

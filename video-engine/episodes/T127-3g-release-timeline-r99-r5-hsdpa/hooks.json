@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T127",
+  "inputs_hash": "sha256:9764509bdaf4a252b9145a1ecdbd5ce00f8061c68aeecc8ce1f0e19185abe4e8",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "HSDPA, HSUPA, HSPA plus: which 3G release brought each one?",
+      "framework": "Direct question",
+      "payoff_beat": "The last beat gives the mapping: five is downlink, six is uplink, seven is HSPA plus.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Interview question: which release added HSDPA, and which added HSUPA?",
+      "framework": "Interview prompt",
+      "payoff_beat": "Release 5 for HSDPA and Release 6 for HSUPA, repeated in the takeaway.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Did 3G's downlink step and uplink step arrive in the same release?",
+      "framework": "Test an assumption",
+      "payoff_beat": "No: the downlink step is Release 5 and the uplink step is Release 6.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Can you put HSPA plus, HSUPA and HSDPA in release order?",
+      "framework": "Viewer challenge",
+      "payoff_beat": "The order is HSDPA, HSUPA, then HSPA plus: releases 5, 6 and 7.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Release 99, 5, 6, 7: what did each one bring to 3G?",
+      "framework": "Timeline question",
+      "payoff_beat": "Each release number is matched to one headline step.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The hook asks the question that engineers and interview candidates need answered, and the last beat answers it in the same order. The middle beats follow the release order, with one headline step each and no speed claims. FDD is stated where the sources limit the uplink feature and the HSPA name to that mode. MIMO is left out because the slide's wording does not make clear how it relates to HSPA+."
+}

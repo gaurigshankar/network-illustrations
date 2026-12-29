@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T123",
+  "inputs_hash": "sha256:3e11d7260fd10e0c145d85a2d2af1a2f087b6c5ff7b4a9cda1cc910dbb625965",
+  "titles": [
+    "What Was 3G Meant to Fix? IMT-2000 Goals Explained",
+    "Is 3G One Radio Technology? IMT-2000 Explained",
+    "3G Explained: Shared Goals, Several Radio Interfaces"
+  ],
+  "descriptions": {
+    "youtube": "3G, which the ITU called IMT-2000, meant shared goals pursued through several radio interfaces; the internet access and WCDMA FDD points here are from Release 99-era texts. The objectives stressed worldwide roaming and compatibility, and phase one covered services up to about two megabits per second. The ITU framed one terrestrial standard, but it covered CDMA and TDMA groupings, and one member, cdma2000, evolved a 2G family.\n\nThis is simplified: it shows the overall goals and the family idea, not how each radio interface works.\n\nSources: ITU-R M.687-2, ITU-R M.1457-1, 3GPP TS 22.105 (Release 99).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "3G meant shared goals pursued through several radio interfaces, seen here through ITU texts and 3GPP Release 99, including WCDMA FDD. The goals included worldwide roaming, compatibility and optimised internet access. The ITU framed one terrestrial standard, but it covered CDMA and TDMA groupings."
+  },
+  "hashtags": [
+    "#3G",
+    "#IMT2000",
+    "#WCDMA",
+    "#cdma2000",
+    "#UMTS",
+    "#Telecom",
+    "#TelecomEngineer",
+    "#HopByBit"
+  ],
+  "pinned_comment": "Short answer: 3G meant shared goals, pursued through several radio interfaces. The ITU framed one terrestrial standard, but it covered both CDMA and TDMA groupings. The two megabit figure describes services covered in phase one, not a speed users typically saw.",
+  "engagement_question": "Which 3G radio interface did you work with first: WCDMA, cdma2000 or another one?",
+  "references": [
+    "ITU-R M.687-2: International Mobile Telecommunications-2000 (IMT-2000), Summary, PDF page 1: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.687-2-199702-I!!PDF-E.pdf",
+    "From 2G to 3G: The Evolution of International Cellular Standards, Section 3.2, PDF page 25: https://arxiv.org/pdf/cs/0110046",
+    "ITU-R M.687-2: International Mobile Telecommunications-2000 (IMT-2000), Clause 1.1.6, PDF page 2: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.687-2-199702-I!!PDF-E.pdf",
+    "3GPP TS 22.105: Services and service capabilities, Peak bit rate requirements per radio environment, PDF page 14: https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+    "TELCOM 2720 slides 11: Intro to 3G and UMTS, PDF page 4: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TS 22.105: Services and service capabilities, Clause 6.5 Internet access, PDF page 21: https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+    "ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000, Clause 5.1.1.1, PDF page 10: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+    "ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000, Clause 5, PDF page 9: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+    "From 2G to 3G: The Evolution of International Cellular Standards, Figure 3.3 caption, PDF page 27: https://arxiv.org/pdf/cs/0110046",
+    "ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000, Clause 5.2.1.1, PDF page 55: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+    "High Performance Browser Networking: Mobile Networks, Section 'Evolution of 3G Technologies': https://hpbn.co/mobile-networks/"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T123-what-3g-set-out-to-fix/20261228T213146Z-fbf98e/cover.png"
+}

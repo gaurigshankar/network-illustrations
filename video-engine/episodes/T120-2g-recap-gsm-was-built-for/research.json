@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "topic_id": "T120",
+  "inputs_hash": "sha256:eb605bb326c7982d21ff6f2aa1e527b39bddbaee342a5ad0fdb27e190a3f6f06",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In the GSM/UMTS core network, the MSC performs the functions needed to handle circuit-switched services to and from mobile stations.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "Clause 4.1.2.1 (MSC), PDF page 15",
+        "excerpt": "the msc performs all necessary functions in order to handle the circuit switched services to and from the mobile stations.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G and UMTS",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "PDF page 11 (3G MSC/VLR)",
+          "excerpt": "switch and database that serves the ue in its current location for circuit switched (cs) services.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "A circuit-switched connection has dedicated network resources that are allocated when it is set up and released only when it is released.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "Clause 3.3.1 (CS domain), PDF page 11",
+        "excerpt": "a \"cs type of connection\" is a connection for which dedicated network resources are allocated at the connection establishment and released at the connection release.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "On the GSM radio path, traffic channels (TCH) are the logical channels meant to carry encoded speech and user data.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 45.001: Physical layer on the radio path; General description",
+        "publication": "ETSI TS 145 001",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/145000_145099/145001/04.04.00_60/ts_145001v040400p.pdf",
+        "locator": "Logical channels, traffic channels, PDF page 7",
+        "excerpt": "the traffic channels (tch): they are intended to carry two types of user information streams: encoded speech and data.",
+        "version": "V4.4.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:93b5dbab4a44892f4d0a28a43f94dac0218a8bce6f454dac55a4dbd4cddbefd9"
+      },
+      "cross_checks": [
+        {
+          "title": "COE 543 GSM lecture slides",
+          "publication": "King Fahd University of Petroleum and Minerals",
+          "type": "other",
+          "url": "https://faculty.kfupm.edu.sa/coe/ashraf/RichFilesTeaching/COE032_543/COE543_GSM.pdf",
+          "locator": "PDF page 13 (traffic channels)",
+          "excerpt": "tch/f full rate traffic channel (13 kbps speech channel)",
+          "version": "2004",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Circuit-switched SMS in GSM travels on signalling channels, not on a traffic channel: on the SDCCH when no TCH is allocated, and on the SACCH when one is.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 24.011: Point-to-Point SMS support on mobile radio interface",
+        "publication": "ETSI TS 124 011",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124011/03.06.00_60/ts_124011v030600p.pdf",
+        "locator": "Table 2.1 (A/Gb mode, circuit switched), PDF page 12",
+        "excerpt": "channel dependency tch not allocated tch not allocated -> tch allocated tch allocated tch allocated -> tch not allocated channel used sdcch sdcch -> sacch sacch sacch -> sacch opt. sdcch",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:8dfcf01a99281971c026d54e0df9c180c713187041a177bc2a41afed027b08cf"
+      },
+      "cross_checks": [
+        {
+          "title": "COE 543 GSM lecture slides",
+          "publication": "King Fahd University of Petroleum and Minerals",
+          "type": "other",
+          "url": "https://faculty.kfupm.edu.sa/coe/ashraf/RichFilesTeaching/COE032_543/COE543_GSM.pdf",
+          "locator": "PDF page 23 (SMS service)",
+          "excerpt": "other data services in gsm are carried over traffic channels • dll multiplexes sms data into signaling info",
+          "version": "2004",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "An active mobile can receive an SMS at any time, whether or not a speech or data call is in progress.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.040: Technical realization of the Short Message Service (SMS)",
+        "publication": "ETSI TS 123 040",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/03.09.00_60/ts_123040v030900p.pdf",
+        "locator": "SMS basic services (Figures 1 and 2), PDF page 13",
+        "excerpt": "an active ms shall be able to receive a short message tpdu (sms-deliver) at any time, independently of whether or not there is a speech or data call in progress.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:165a836f614659ba581ee5c5befc916509a4b683a3d57d324922debb817aeffd"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "A circuit-switched data call under HSCSD always holds at least one full-rate traffic channel, and HSCSD can co-allocate several of them to go faster.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.034: High Speed Circuit Switched Data (HSCSD); Stage 2",
+        "publication": "ETSI TS 123 034",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123034/03.03.00_60/ts_123034v030300p.pdf",
+        "locator": "Channel configuration, PDF page 8 (co-allocation of multiple TCH/F defined on PDF page 7)",
+        "excerpt": "the call can be established with any number of tch/f from one up to the maximum number of tch/f, i.e. the minimum channel requirement is always one tch/f.",
+        "version": "V3.3.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:1325534f82139ab6751fb26c97f5f86756be5b1d1e87e9558ab08782ad520f03"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2700 slides 8: Second generation cellular systems",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2700/2700_Slides8_2.pdf",
+          "locator": "PDF page 35 (data services in GSM)",
+          "excerpt": "circuit switched data transmission standardized at 9.6 kbit/s advanced coding allows 14.4 kbit/s in a standard tdma slot",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "GPRS was added so data could be sent and received as packets end to end, without using circuit-switched mode network resources.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.060: General Packet Radio Service (GPRS); Service description; Stage 1",
+        "publication": "ETSI TS 122 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122000_122099/122060/03.05.00_60/ts_122060v030500p.pdf",
+        "locator": "Main concepts, PDF page 12",
+        "excerpt": "the gprs allows the service subscriber to send and receive data in an end-to-end packet transfer mode, without utilizing network resources in circuit switched mode.",
+        "version": "V3.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7b2007b316c5a6db26e578b98592536904947f87d24e15a7ce64c57f2fb52e0f"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co (Ilya Grigorik, O'Reilly)",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "Section 'First Data Services with 2G'",
+          "excerpt": "it wasn't until the mid 1990s, when general packet radio service (gprs) was first introduced to the gsm standard that wireless internet access became a practical, albeit still very slow, possibility",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"SMS is circuit-switched data.\" HPBN lists SMS among 'circuit-switched mobile data services', but TS 24.011 shows CS-mode SMS on SDCCH/SACCH signalling channels with no traffic channel needed. Do not use that HPBN sentence for SMS.",
+    "\"SMS always goes over signalling.\" With GPRS, SMS can also go over a packet data channel (PDTCH); TS 24.011 says so. Keep the claim to circuit-switched GSM.",
+    "\"GSM could not do data.\" It could: circuit-switched data on traffic channels, later HSCSD, then GPRS packet data.",
+    "\"GPRS replaced circuit switching in GSM.\" GPRS added a packet mode for data; voice stayed circuit-switched."
+  ],
+  "surprising_facts": [
+    "An SMS can arrive in the middle of a voice call: it rides the slow associated control channel (SACCH) alongside the traffic channel (TS 24.011, TS 23.040).",
+    "With no call up, a text message needs no traffic channel at all; it uses the SDCCH, the same dedicated signalling channel used for location updating.",
+    "HSCSD got faster by giving one user several full-rate traffic channels at once, so one data call could take the room of several voice calls. That last comparison is an inference from c03 and c06, not a quoted statement."
+  ],
+  "visual_opportunities": [
+    "A TDMA frame of 8 timeslots: a voice call lights one slot and keeps it from setup to release, even during silence in the conversation. Keep any silence or DTX detail subtle: with DTX the radio stops transmitting, but the channel stays allocated.",
+    "A text message as a small envelope slipping down a separate thin signalling lane while the wide traffic lanes stay empty (SDCCH).",
+    "The same envelope during a call: it travels beside the voice stream on the SACCH.",
+    "A circuit data session holding a slot while a progress bar sits idle between bursts, then HSCSD grabbing several slots at once.",
+    "End card: packets sharing capacity (GPRS) as the teaser for the next step."
+  ]
+}

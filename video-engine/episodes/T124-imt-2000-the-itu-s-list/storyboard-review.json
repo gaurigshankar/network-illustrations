@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T124",
+  "inputs_hash": "sha256:7f9259bf6211c68666be5999c33afa3928c1594b6642e17b368ee7da12211ecb",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The diagrams show UTRA and UTRA TDD as separate interfaces, but UTRA is the broader name. The direct-spread interface is UTRA FDD; leaving off FDD makes the two labels overlap and obscures the distinction between the listed interfaces.",
+          "fix": "Replace the UTRA node label with “UTRA FDD” in both diagrams. Where the narration names this specific interface, say “UTRA FDD.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The narration and diagrams identify WiMAX as a whole as the sixth interface. The ITU recognized a specific WiMAX-derived technology, IMT-2000 OFDMA TDD WMAN; other WiMAX technologies are not necessarily that IMT-2000 interface.",
+          "fix": "Say “The 2020 list has six, including a WiMAX-derived interface.” Label the corresponding diagram node “WiMAX-derived” or “OFDMA TDD WMAN.”",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The card sub-lines ('Stressed in the objectives', 'Phase 1 goal, not measured') are very small and hard to read on a phone. The card titles are also smaller than those in b02, although there is plenty of free space.",
+          "fix": "Enlarge the b03 cards and text to at least the b02 sizes, especially the 'Phase 1 goal' qualifier.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The 'WiMAX-based' label is clearly smaller than the other five mast labels, in both b04 and b05.",
+          "fix": "Use the same label size for all six masts, wrapping to two lines ('WiMAX-' / 'based') if needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "At 42.89s the caption already reads 'CDMA2000 and DECT.' but DECT has no tick yet. DECT is the payoff to the opening question, so a late or brief tick would weaken the ending.",
+          "fix": "Land the DECT tick as the word starts, add a highlight ring or pulse on the DECT mast, and hold it for at least 1s before the video ends.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "b05 looks almost the same as the end of b04: the same six-mast grid with only the title changed. The answer beat does not feel like a new moment.",
+          "fix": "Visually group the six masts under the family title, for example with an enclosing '3G family' outline or connector lines that draw in at the start of b05.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "topic_id": "T147",
+  "content_hash": "sha256:429ebe3f2cf498173e4fa93952b9896d9cfd96cb48c76ab438819d6ca1de2402",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Over the air, it goes point-to-point or shared across many phones.",
+          "problem": "This presents both radio modes as options for MBMS generally. In Release 6 UTRAN, point-to-point transmission is restricted to MBMS multicast mode and services in the MBMS Selected Services list; point-to-multipoint is used for broadcast or multicast mode.",
+          "correction": "For MBMS multicast, the radio leg can be point-to-point or shared; MBMS broadcast uses point-to-multipoint. Apply the same qualification to the on-screen comparison.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf#page=24",
+          "locator": "3GPP TS 25.346 V6.9.0, sections 6.1–6.2, PDF page 24",
+          "source_quote": "It is used only for the multicast mode of MBMS",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 25.346 clause 6 ties point-to-point transmission to MBMS multicast mode, so beat 4 was too broad. It now says 'In multicast mode'. The storyboard should label the two-mode comparison in b04 as multicast mode. The sentence that broadcast uses point-to-multipoint is not added: the verified quote does not state it, and the finding itself mentions a Selected Services exception."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "The radio leg can be point-to-point or point-to-multipoint",
+          "problem": "The scope text, YouTube description, and Instagram description present point-to-point as an unrestricted MBMS radio option. Release 6 restricts it to multicast mode and selected services.",
+          "correction": "In Release 6 UTRAN, MBMS multicast can use point-to-point or point-to-multipoint radio transmission; MBMS broadcast uses point-to-multipoint.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf#page=24",
+          "locator": "3GPP TS 25.346 V6.9.0, sections 6.1–6.2, PDF page 24",
+          "source_quote": "It is used only for the multicast mode of MBMS",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same verified quote. The YouTube description, Instagram caption, pinned comment, learning outcome and second hook payoff now limit the choice between point-to-point and shared to multicast mode. The Selected Services detail is left out of the public text and passed to the expert, because the verified quote does not cover it."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'one bearer per service, not per user' from core network to RNC a fair plain-language reading of TS 25.346 clause 5.1.3 NOTE 4, for both broadcast and multicast modes?",
+    "Is it fair to say 'the RNC' for the controlling RNC, and 'shared' for point-to-multipoint, in the threshold decision?",
+    "TS 25.346 V6.9.0 clause 6 ties point-to-point to multicast mode: does the MBMS Selected Services list add an exception that the wording 'In multicast mode' should reflect?",
+    "Does the counting and threshold decision in clause 5.1.5 apply to multicast mode as the narration implies?"
+  ]
+}

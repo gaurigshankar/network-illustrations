@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "topic_id": "T130",
+  "inputs_hash": "sha256:6dba11bda9e4ce346608c4216fdd60551616ffce36aee4d59fd3b727f6fd95db",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about how the network's parts, domains and interfaces are organised and which of them were new, not about distance, movement or radio paths."
+  },
+  "cover": {
+    "title_text": "3G Release 99: was it all new?",
+    "scene_module": "net-map",
+    "params": {
+      "title": "Was it all new?",
+      "labels": {
+        "towers": "Node B",
+        "rnc": "RNC",
+        "iub": "Iub",
+        "iucs": "Iu-CS",
+        "iups": "Iu-PS",
+        "cs": "CS",
+        "ps": "PS",
+        "utran": "UTRAN"
+      },
+      "reveal": {
+        "phones": 0,
+        "uu": 0,
+        "towers": 0,
+        "iub": 0,
+        "rnc": 0,
+        "utran": 0,
+        "iucs": 0,
+        "iups": 0,
+        "cs": 0,
+        "ps": 0
+      },
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.5,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Was it all new?",
+        "labels": {
+          "towers": "Node B",
+          "rnc": "RNC",
+          "iub": "Iub",
+          "iucs": "Iu",
+          "iups": "Iu",
+          "cs": "CS",
+          "ps": "PS",
+          "utran": "New"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0.1,
+          "towers": 0.3,
+          "iub": 0.7,
+          "rnc": 1.1,
+          "utran": 1.7,
+          "iucs": 3.1,
+          "iups": 3.1,
+          "cs": 3.4,
+          "ps": 3.4
+        },
+        "focus": [
+          {
+            "t": 0.3,
+            "ids": [
+              "phones",
+              "uu",
+              "towers",
+              "iub",
+              "rnc",
+              "utran"
+            ]
+          },
+          {
+            "t": 3.2,
+            "ids": [
+              "iucs",
+              "iups",
+              "cs",
+              "ps"
+            ]
+          }
+        ],
+        "duration": 5.5
+      },
+      "on_screen_text": "3G's radio network was new. And the rest?",
+      "visual": "The 3G network builds up from the phone side. The new radio network lights first, then attention moves to the core behind it. Short labels sit inside the core clouds and on the outline.",
+      "animation": "Phones, Node Bs and RNC appear in turn under the radio network outline; at 3.2 s the radio side dims and the core lights.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.8,
+      "scene_module": "net-map",
+      "params": {
+        "title": "New radio network: UTRAN",
+        "labels": {
+          "towers": "Node B",
+          "rnc": "RNC",
+          "iub": "Iub",
+          "iucs": "Iu",
+          "iups": "Iu",
+          "cs": "CS",
+          "ps": "PS",
+          "utran": "UTRAN"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0,
+          "utran": 0.4,
+          "rnc": 1.9,
+          "iub": 3.2,
+          "towers": 3.5,
+          "iucs": 0,
+          "iups": 0,
+          "cs": 0,
+          "ps": 0
+        },
+        "focus": [
+          {
+            "t": 0.3,
+            "ids": [
+              "utran",
+              "rnc",
+              "iub",
+              "towers"
+            ]
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "UTRAN: each RNC has one or more Node Bs",
+      "visual": "The new radio access network is built and stays lit to the end of the sentence: the outline, then the RNC, then its Node Bs. The core stays dim.",
+      "animation": "UTRAN outline appears, then the RNC, then the Iub links and Node Bs; all of them remain lit until the beat ends.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.9,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Up to two domains",
+        "labels": {
+          "towers": "Node B",
+          "rnc": "RNC",
+          "iub": "Iub",
+          "iucs": "Iu",
+          "iups": "Iu",
+          "cs": "CS",
+          "ps": "PS",
+          "utran": "UTRAN"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0,
+          "towers": 0,
+          "iub": 0,
+          "rnc": 0,
+          "utran": 0,
+          "iucs": 0,
+          "iups": 0,
+          "cs": 0,
+          "ps": 0
+        },
+        "focus": [
+          {
+            "t": 0.3,
+            "ids": [
+              "utran",
+              "rnc",
+              "iucs",
+              "iups"
+            ]
+          },
+          {
+            "t": 2.5,
+            "ids": [
+              "rnc",
+              "iucs",
+              "iups",
+              "cs",
+              "ps"
+            ]
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "CS: circuit, PS: packet. CS-only networks are allowed",
+      "visual": "The Iu interface lights between UTRAN and the core, then both domains light and stay lit while circuit switched and packet switched are spoken. The on-screen line says that a CS-only network is allowed.",
+      "animation": "Focus moves from the radio network across Iu to both domains; CS and PS stay lit together to the end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Two sides of Iu",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "msc",
+            "label": "CS: MSC",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "PS: SGSN",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "m",
+            "label": "Iu-CS"
+          },
+          {
+            "from": "r",
+            "to": "s",
+            "label": "Iu-PS"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "r",
+              "m"
+            ],
+            "text": "Iu-CS: circuit side",
+            "kind": "packet"
+          },
+          {
+            "t": 2.7,
+            "route": [
+              "r",
+              "s"
+            ],
+            "text": "Iu-PS: packet side",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Iu-CS for circuit, Iu-PS for packet",
+      "visual": "The RNC forks to two core nodes: the MSC on the circuit side and the SGSN on the packet side, each link named.",
+      "animation": "A pulse travels from the RNC along Iu-CS to the MSC, then another along Iu-PS to the SGSN.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "GPRS, Release 1997",
+        "nodes": [
+          {
+            "id": "m",
+            "kind": "msc",
+            "label": "GSM: MSC",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              1.5,
+              0.5
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              1.5,
+              2.5
+            ],
+            "t": 0.8
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "steps": [
+          {
+            "t": 2.1,
+            "route": [
+              "s",
+              "g"
+            ],
+            "text": "GPRS added two to GSM",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.6,
+            "node": "s",
+            "kind": "ok"
+          },
+          {
+            "t": 3.9,
+            "node": "g",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "SGSN and GGSN came with GPRS, before 3G",
+      "visual": "Beside the GSM circuit node, the two packet nodes that GPRS added appear as a linked pair.",
+      "animation": "The MSC is shown first, then the SGSN and GGSN appear; a pulse runs between them and both are ticked.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.5,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Evolved GSM/GPRS core",
+        "labels": {
+          "towers": "Node B",
+          "rnc": "RNC",
+          "iub": "Iub",
+          "iucs": "Iu-CS",
+          "iups": "Iu-PS",
+          "cs": "CS",
+          "ps": "PS",
+          "utran": "New UTRAN"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0,
+          "towers": 0,
+          "iub": 0,
+          "rnc": 0,
+          "utran": 0,
+          "iucs": 0,
+          "iups": 0,
+          "cs": 0,
+          "ps": 0
+        },
+        "focus": [
+          {
+            "t": 0.4,
+            "ids": [
+              "cs",
+              "ps"
+            ]
+          },
+          {
+            "t": 3.4,
+            "ids": [
+              "utran",
+              "towers",
+              "iub",
+              "rnc"
+            ]
+          }
+        ],
+        "duration": 5.5
+      },
+      "on_screen_text": "Rel-99: evolved GSM/GPRS core plus new radio access network",
+      "visual": "The whole network answers the opening question: the CS and PS domains light together under the title naming them as one evolved GSM/GPRS core, then UTRAN lights as the new radio access network.",
+      "animation": "CS and PS light together as the evolved core while GSM specifications are named, then focus moves to UTRAN as the new radio access network.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    }
+  ]
+}

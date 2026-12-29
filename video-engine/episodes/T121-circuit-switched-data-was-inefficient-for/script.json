@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "topic_id": "T121",
+  "inputs_hash": "sha256:61e9f15fe29bafcbdf69fee6260d415f5714d0a8b3a7308423f051bd1e99bc4d",
+  "learning_outcome": "Explain why a circuit-switched data call in Release 99 GSM is a poor fit for bursty web traffic, and how GPRS allocates capacity differently.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "You're reading a web page. Nothing is downloading. Why is your GSM data call still holding a slot?",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 GSM, a basic full-rate circuit-switched data call takes one time slot out of eight.",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "It normally keeps that slot for the whole call, data or no data.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "curiosity",
+      "narration": "But browsing is bursty: a page downloads, then you read.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "GPRS can allocate capacity as packets need it, and phones normally share channels.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "The circuit follows the call, so your slot stays held while you read.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    }
+  ]
+}

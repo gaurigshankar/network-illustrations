@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T120",
+  "inputs_hash": "sha256:9932262eada45609af40b2597611bb167b83fd0eb318b4a03466e0216c868ce0",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "On a GSM voice call, how can a text message still arrive?",
+      "framework": "Real question",
+      "payoff_beat": "The text travels on a signalling channel, not on the traffic channel used for the voice.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your GSM phone is busy on a call. A text arrives anyway. Which channel carried it?",
+      "framework": "Visible consequence",
+      "payoff_beat": "The SACCH, a signalling channel, carried it.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Does a GSM text message use the same channel as your voice?",
+      "framework": "Test your knowledge",
+      "payoff_beat": "No: speech uses a traffic channel and circuit-switched SMS uses signalling channels.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "What does a GSM voice call hold on to until you hang up?",
+      "framework": "Hidden mechanism",
+      "payoff_beat": "Dedicated network resources, allocated at setup and released with the connection.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: which GSM channel carries a text during a voice call?",
+      "framework": "Interview question",
+      "payoff_beat": "In the circuit-switched case, the SACCH.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "A familiar event, a text arriving mid-call, opens one idea: speech and circuit-switched SMS use different logical channels. The last beat answers the hook directly. GPRS and HSCSD are left out of the narration to keep a single thread. The text is described as using a different logical channel, not a different physical path, because the excerpts support only the channel type."
+}

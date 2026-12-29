@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "topic_id": "T135",
+  "inputs_hash": "sha256:af3155688bf03df2a7a467bd614e209bf32116f9d4f62ebacd4e92d30fe32329",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script compares what three services needed in delay and data connection, which is a comparison of requirements rather than a physical layout."
+  },
+  "cover": {
+    "title_text": "Early 3G: what did each service need?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Three services, one 3G",
+      "nodes": [
+        {
+          "id": "t",
+          "kind": "tower",
+          "label": "3G network",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "w",
+          "kind": "phone",
+          "label": "Browsing",
+          "at": [
+            0,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "e",
+          "kind": "phone",
+          "label": "Email",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "v",
+          "kind": "phone",
+          "label": "Video call",
+          "at": [
+            2,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "t",
+          "to": "w"
+        },
+        {
+          "from": "t",
+          "to": "e"
+        },
+        {
+          "from": "t",
+          "to": "v"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "w",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "e",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "v",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "What did each need?",
+        "nodes": [
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "3G network",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "w",
+            "kind": "phone",
+            "label": "Browsing",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "e",
+            "kind": "phone",
+            "label": "Email",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.9
+          },
+          {
+            "id": "v",
+            "kind": "phone",
+            "label": "Video call",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 1.6
+          }
+        ],
+        "links": [
+          {
+            "from": "t",
+            "to": "w"
+          },
+          {
+            "from": "t",
+            "to": "e"
+          },
+          {
+            "from": "t",
+            "to": "v"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.8,
+            "node": "w",
+            "kind": "ask"
+          },
+          {
+            "t": 3.3,
+            "node": "e",
+            "kind": "ask"
+          },
+          {
+            "t": 3.8,
+            "node": "v",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Three services. What did each need?",
+      "visual": "One 3G tower with three phones below it, one each for browsing, email and video call.",
+      "animation": "The phones appear in the spoken order, then a question mark lands on each.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 8.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99: email",
+        "nodes": [
+          {
+            "id": "o",
+            "kind": "server",
+            "label": "Other server",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "server",
+            "label": "Local server",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "e",
+            "kind": "phone",
+            "label": "Email",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0.5
+          }
+        ],
+        "links": [
+          {
+            "from": "o",
+            "to": "s",
+            "dashed": true
+          },
+          {
+            "from": "s",
+            "to": "e",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.8,
+            "route": [
+              "o",
+              "s"
+            ],
+            "text": "Delivery: store and forward",
+            "kind": "packet"
+          },
+          {
+            "t": 3,
+            "route": [
+              "o",
+              "s"
+            ],
+            "text": "In principle: hours is OK",
+            "kind": "packet"
+          },
+          {
+            "t": 5.6,
+            "route": [
+              "e",
+              "s"
+            ],
+            "text": "Mail access: should be quick",
+            "kind": "ask"
+          },
+          {
+            "t": 6.8,
+            "route": [
+              "s",
+              "e"
+            ],
+            "text": "Mail access: should be quick",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.6,
+            "node": "s",
+            "kind": "ok"
+          },
+          {
+            "t": 7.9,
+            "node": "e",
+            "kind": "ok"
+          }
+        ],
+        "duration": 8.6
+      },
+      "on_screen_text": "Delivery could take hours. Mail access should be quick.",
+      "visual": "Two mail servers carry the delayed delivery, and the email phone talks separately to its local server. Dashed links show that the network in between is left out.",
+      "animation": "Mail moves from the other server to the local server first, then the phone asks the local server and gets a quick reply.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.2,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Release 99: page HTML",
+        "actors": [
+          "Phone",
+          "Web server"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Page request",
+            "sub": "the wait starts"
+          },
+          {
+            "t": 2.8,
+            "from": 1,
+            "to": 0,
+            "label": "Page's HTML",
+            "sub": "proposed target: 2–4 s"
+          }
+        ],
+        "states": [
+          {
+            "t": 0.4,
+            "actor": 0,
+            "label": "Waiting"
+          },
+          {
+            "t": 3.9,
+            "actor": 0,
+            "label": "HTML appears"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Proposed: 2 to 4 seconds for a page's HTML",
+      "visual": "A phone requests a page from a web server and its HTML comes back, with the proposed target on the reply.",
+      "animation": "The request travels out, the phone waits, then the HTML returns and appears.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99: video call",
+        "nodes": [
+          {
+            "id": "v",
+            "kind": "phone",
+            "label": "Video call",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Other party",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "v",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "v",
+              "p"
+            ],
+            "text": "A video call is two-way",
+            "kind": "ok"
+          },
+          {
+            "t": 1.8,
+            "route": [
+              "p",
+              "v"
+            ],
+            "text": "A video call is two-way",
+            "kind": "ok"
+          },
+          {
+            "t": 3.2,
+            "route": [
+              "v",
+              "p"
+            ],
+            "text": "Could use one CS data link",
+            "kind": "ok"
+          },
+          {
+            "t": 6.2,
+            "route": [
+              "p",
+              "v"
+            ],
+            "text": "That link: e.g. 64 kbit/s",
+            "kind": "ok"
+          }
+        ],
+        "duration": 9
+      },
+      "on_screen_text": "One circuit-switched connection, for example 64 kbit/s",
+      "visual": "Two phones joined by a single dashed connection, with the network nodes in between left out. Each point about that one connection is named in turn.",
+      "animation": "Pulses travel both ways along the same single link while the text moves from two-way, to circuit-switched, to the example rate.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.6,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Release 99: the answer",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Email delivery",
+            "detail": "Could wait"
+          },
+          {
+            "t": 1.7,
+            "label": "Email: mail access",
+            "detail": "Needed a quick response"
+          },
+          {
+            "t": 3,
+            "label": "Browsing: pages",
+            "detail": "Needed a quick response"
+          },
+          {
+            "t": 4.4,
+            "label": "Video call",
+            "detail": "Ran in real time"
+          }
+        ],
+        "duration": 6.6
+      },
+      "on_screen_text": "Each service, and what it needed",
+      "visual": "Four lasting cards pair each service with its need: email delivery could wait, mail access and web pages needed a quick response, and the video call ran in real time. All stay readable at the end.",
+      "animation": "Each card lights as its need is spoken and keeps its answer on screen, so the final frame shows all the pairs together.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04",
+        "c05",
+        "c08"
+      ]
+    }
+  ]
+}

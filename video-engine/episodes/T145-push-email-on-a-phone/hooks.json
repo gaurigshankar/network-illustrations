@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T145",
+  "inputs_hash": "sha256:f6c478a6ee9338fa7883028eaec7901ad3c534c6f109857212ee33f83c194bee",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "New mail appears, and you didn't tap refresh. What lets the server tell your phone?",
+      "framework": "visible consequence plus question",
+      "payoff_beat": "With IDLE, the phone says it is ready, so the server can send updates without polling.",
+      "supporting_claim_ids": [
+        "c02",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "How can a mail server tell your phone about new mail without being asked each time?",
+      "framework": "how question",
+      "payoff_beat": "The phone uses IDLE to say it is ready for real-time updates.",
+      "supporting_claim_ids": [
+        "c02",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Checking mail and getting it pushed look alike on screen. What changes underneath?",
+      "framework": "hidden difference",
+      "payoff_beat": "Polling asks for changes; IDLE tells the server the phone is ready for them.",
+      "supporting_claim_ids": [
+        "c02",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Can a phone's radio channel go quiet while its mail connection stays in place?",
+      "framework": "surprising question",
+      "payoff_beat": "Some mobile networks can shut down the idle radio channel and keep the TCP state.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: is push email one protocol, or several ways to get the same experience?",
+      "framework": "interview question",
+      "payoff_beat": "Push email is an experience that several techniques can provide.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook starts from something viewers have seen and asks a question the last beat answers. The question is about what lets the server send updates, not who speaks first in the session, because an IMAP session starts with a server greeting. The story stays on one contrast, asking versus saying ready, then shows why it suits a phone. Polling is described as IMAP without the IDLE command, not as 'base IMAP', because the IMAP4rev2 specification defines IDLE itself. The 29-minute IDLE refresh (c03) and WLAN interworking (c07) are left out to keep one idea. The sources do not directly state that IMAP runs over Wi-Fi or 3G; that line is inferred from IMAP assuming only a reliable stream such as TCP, so it is listed for expert review."
+}

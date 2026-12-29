@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "topic_id": "T136",
+  "inputs_hash": "sha256:cefea4869fce33e9a4be24438a491afa10718b9130d754f2f22270f4161db079",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "GPRS was specified to use network resources efficiently for bursty data: intermittent transfers where the gaps between transmissions are much longer than the transfer delay.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.060: GPRS; Service description; Stage 1",
+        "publication": "ETSI TS 122 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122000_122099/122060/03.05.00_60/ts_122060v030500p.pdf",
+        "locator": "clause 4 Main concepts, PDF page 12",
+        "excerpt": "gprs enables the cost effective and efficient use of network resources for packet mode data applications e.g. for applications that exhibit one or more of the following characteristics: - intermittent, non-periodic (i.e., bursty) data transmissions,",
+        "version": "3.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:7b2007b316c5a6db26e578b98592536904947f87d24e15a7ce64c57f2fb52e0f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In ETSI's web browsing traffic model, a web page download is one 'packet call', followed by a 'reading time' while the user studies the page.",
+      "kind": "fact",
+      "source": {
+        "title": "Selection procedures for the choice of radio transmission technologies of the UMTS (UMTS 30.03)",
+        "publication": "ETSI TR 101 112",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101112/03.02.00_60/tr_101112v030200p.pdf",
+        "locator": "Annex B, packet service traffic model, PDF page 33",
+        "excerpt": "a packet call corresponds the downloading of a www document. after the document is entirely arrived to the terminal, the user is consuming certain amount of time for studying the information. this time interval is called reading time.",
+        "version": "3.2.0",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1f858b2ec43aa5c59d216452b229bb0e6aca823534c30294e09f6367f21373bc"
+      },
+      "cross_checks": [
+        {
+          "title": "Self-Similarity in World Wide Web Traffic: Evidence and Possible Causes (Crovella, Bestavros)",
+          "publication": "IEEE/ACM Transactions on Networking",
+          "type": "paper",
+          "url": "https://cs-web.bu.edu/fac/best/res/papers/ton97.pdf",
+          "locator": "Conclusion, PDF page 11",
+          "excerpt": "we have shown that silent times also may be heavy-tailed, primarily due to the influence of user \"think time.\"",
+          "version": "1997",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Even within a single page download, the packets arrive as a bursty sequence rather than a steady stream.",
+      "kind": "fact",
+      "source": {
+        "title": "Selection procedures for the choice of radio transmission technologies of the UMTS (UMTS 30.03)",
+        "publication": "ETSI TR 101 112",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101112/03.02.00_60/tr_101112v030200p.pdf",
+        "locator": "Annex B, packet service traffic model, PDF page 33",
+        "excerpt": "during a packet call several packets may be generated, which means that the packet call constitutes of a bursty sequence of packets",
+        "version": "3.2.0",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1f858b2ec43aa5c59d216452b229bb0e6aca823534c30294e09f6367f21373bc"
+      },
+      "cross_checks": [
+        {
+          "title": "Self-Similarity in World Wide Web Traffic: Evidence and Possible Causes (Crovella, Bestavros)",
+          "publication": "IEEE/ACM Transactions on Networking",
+          "type": "paper",
+          "url": "https://cs-web.bu.edu/fac/best/res/papers/ton97.pdf",
+          "locator": "Introduction, PDF page 1",
+          "excerpt": "measurements of real traffic indicate that significant traffic variance (burstiness) is present on a wide range of time scales.",
+          "version": "1997",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In GPRS, a packet data channel (PDCH) is normally shared by several mobiles; the exception is Dual Transfer Mode, where it may be dedicated to one.",
+      "kind": "fact",
+      "source": {
+        "title": "GSM 03.64: GPRS; Overall description of the GPRS radio interface; Stage 2",
+        "publication": "ETSI TS 101 350",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf",
+        "locator": "clause 6.6.4 Model of operation, PDF page 42",
+        "excerpt": "each pdch is a shared medium between multiple mss and the network except in dual transfer mode, in which a pdch may be dedicated to one ms.",
+        "version": "8.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:75a34bb6a1a21de7fc37ccbfee68ffb17854a87818a3c6c2c70fbd8a08e4176f"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 10: 2G comparison and evolution (D. Tipper)",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+          "locator": "PDF page 11",
+          "excerpt": "as more users request packet data service, they can share the same time slot or more slots added for data.",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "A GPRS mobile's data flow on the radio channel (a Temporary Block Flow) is temporary: it is maintained only while the data transfer lasts.",
+      "kind": "fact",
+      "source": {
+        "title": "GSM 03.64: GPRS; Overall description of the GPRS radio interface; Stage 2",
+        "publication": "ETSI TS 101 350",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf",
+        "locator": "clause 6.6.4.2 Temporary Block Flow, PDF page 45",
+        "excerpt": "a tbf is temporary and is maintained only for the duration of the data transfer.",
+        "version": "8.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:75a34bb6a1a21de7fc37ccbfee68ffb17854a87818a3c6c2c70fbd8a08e4176f"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 10: 2G comparison and evolution (D. Tipper)",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "spectrum efficiency– radio resources used only when actually sending or receiving data",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "3G (UMTS Release 99) also defines a Downlink Shared Channel (DSCH), shared by several UEs, that can carry traffic data.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.301: Radio Interface Protocol Architecture",
+        "publication": "ETSI TS 125 301",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/03.11.00_60/ts_125301v031100p.pdf",
+        "locator": "transport channel list, PDF page 13",
+        "excerpt": "downlink shared channel (dsch) a downlink channel shared by several ues carrying dedicated control or traffic data.",
+        "version": "3.11.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:3247df1e1c1b4f38753f7e58e77c5b27c985c40c6a51a90d6a778fce4ff7978f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Packet switching means nobody ever gets a dedicated channel.' GPRS can dedicate a PDCH to one mobile in Dual Transfer Mode, and 3G also has dedicated channels (DCH). Do not say all 3G data used shared channels.",
+    "'A packet session holds a slice of radio capacity for as long as it lasts.' In GPRS the radio allocation (TBF) lasts only for the data transfer, not the whole session.",
+    "'Sharing makes everyone faster.' Sharing uses idle gaps. A user's rate still depends on how many others are sending at that moment.",
+    "'The DSCH is HSDPA.' The DSCH is in Release 99. HSDPA's HS-DSCH is a different channel introduced in Release 5.",
+    "'Web traffic is bursty only because users pause to read.' Downloads are themselves bursty, and the Crovella study found file sizes likely matter more than think time for self-similarity."
+  ],
+  "surprising_facts": [
+    "The Crovella and Bestavros study found web traffic burstiness across a wide range of time scales, so averaging over longer periods does not simply smooth it out.",
+    "The same study concluded that file sizes, not user think time, are likely the main cause of web traffic self-similarity.",
+    "ETSI's 1998 UMTS evaluation model put 'reading time' into the radio technology tests as an explicit parameter.",
+    "GPRS was also aimed at very small transactions, under 500 octets at up to several per minute (TS 22.060 clause 4, PDF page 12)."
+  ],
+  "visual_opportunities": [
+    "A timeline for one user: a short burst (page download), then a long quiet gap labelled 'reading time', then another burst.",
+    "Circuit versus packet: a dedicated lane sits empty during the reading gap, while on a shared lane other users' packets fill that gap.",
+    "Several phones feeding one timeslot (PDCH), with blocks interleaved in different brand colours, each appearing only while that user has data.",
+    "Zoom into one download burst to show it is itself made of clumps of packets.",
+    "A small closing beat: the same idea in 3G, with one downlink shared channel serving several UEs."
+  ]
+}

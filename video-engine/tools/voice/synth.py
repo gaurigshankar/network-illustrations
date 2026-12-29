@@ -1,10 +1,11 @@
 """Per-beat TTS (cached) -> word timings -> concatenated audio -> loudnorm -> captions (ASS).
 usage: python synth.py <script.json> <voice.json> <lexicon.json> <outdir> <cachedir> <ffmpeg>
 Writes outdir/{voice-raw.wav, voice.wav, captions.ass, words.raw.json, voice-report.json}."""
-import sys, json, hashlib, time, re, os, subprocess, difflib
+import sys, json, hashlib, time, re, os, subprocess
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 from faster_whisper import WhisperModel
+from align import align
 
 script_p, voice_p, lex_p, out, cache, FF = sys.argv[1:7]
 here = os.path.dirname(os.path.abspath(__file__))
@@ -20,7 +21,6 @@ def speak(beat):
 
 tts = Kokoro(f'{here}/models/kokoro-v1.0.onnx', f'{here}/models/voices-v1.0.bin')
 asr = WhisperModel('tiny.en', device='cpu', compute_type='int8')
-norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
 chunks, beats_out, cursor, stats = [], [], 0.0, {'synth_s': 0.0, 'cached_beats': 0, 'synth_beats': 0}
 for b in script['beats']:
     spoken = speak(b)
@@ -34,10 +34,8 @@ for b in script['beats']:
         segs, _ = asr.transcribe(wavp, word_timestamps=True, language='en', beam_size=5)
         asr_words = [{'w': w.word.strip(), 't0': round(w.start, 3), 't1': round(w.end, 3)} for s in segs for w in s.words]
         json.dump(asr_words, open(jp, 'w')); stats['synth_s'] += time.time() - t0; stats['synth_beats'] += 1
-    sw = b['narration'].split(); t0s = [None]*len(sw); t1s = [None]*len(sw); interp = [False]*len(sw)
-    sm = difflib.SequenceMatcher(None, [norm(w) for w in sw], [norm(w['w']) for w in asr_words], autojunk=False)
-    for i, j, n in sm.get_matching_blocks():
-        for k in range(n): t0s[i+k], t1s[i+k] = asr_words[j+k]['t0'], asr_words[j+k]['t1']
+    sw = b['narration'].split(); interp = [False]*len(sw)
+    t0s, t1s = align(sw, asr_words)
     i = 0
     while i < len(sw):
         if t0s[i] is None:

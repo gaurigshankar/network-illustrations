@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T119",
+  "inputs_hash": "sha256:de15c56dbb0a767a5c6aff13f895c7c1c1d88d747b81f7e441b0723056cbb702",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Are 3G, UMTS, WCDMA and HSPA four names for one thing?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers no: a label, a system, a radio, and an upgrade.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03",
+        "c05",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The ITU has no definition of 3G. So what are we naming?",
+      "framework": "Surprising fact",
+      "payoff_beat": "3G is an everyday label, separate from the system, the radio and the upgrade.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "An interviewer asks: is WCDMA the same thing as UMTS?",
+      "framework": "Interview question",
+      "payoff_beat": "WCDMA is the FDD radio interface; UMTS is the system.",
+      "supporting_claim_ids": [
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Which of these is a radio: 3G, UMTS, WCDMA or HSPA?",
+      "framework": "Quick quiz",
+      "payoff_beat": "WCDMA is the radio interface; the others name a label, a system and an upgrade.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "One network, four names. What does each one point to?",
+      "framework": "Open loop",
+      "payoff_beat": "Each name is matched to a label, a system, a radio or an upgrade.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03",
+        "c05",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook asks the confusion directly, and the last beat answers it in the same order. Each middle beat places one name, moving from the label to the system, its radio, and the later upgrade. Release and FDD scope are spoken where they matter."
+}

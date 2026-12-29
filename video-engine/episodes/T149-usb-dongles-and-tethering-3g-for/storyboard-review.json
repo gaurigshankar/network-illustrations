@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T149",
+  "inputs_hash": "sha256:76e80148a8236d621df03d26303366bfbf8676846e2248ab7fd4b7f0743ad40d",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "This implies the laptop does not communicate with the network. The modem handles packet-service attachment and PDP context activation, but the laptop can exchange IP traffic with the network through the modem once the context is active.",
+          "fix": "The modem handles mobile-network setup; the laptop sends data through it.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The modem handles packet-service attach and PDP context activation, but the laptop can exchange IP packets with network destinations through the modem. The wording incorrectly excludes the laptop from communicating with the network.",
+          "fix": "The modem handles attach and PDP context activation with the mobile network.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The timeline presents attach as a step in every connection, although the modem performs it only if it is not already attached. The preceding beat states the condition, but the recap drops it.",
+          "fix": "Attach if needed",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The modem changes colour between beats. It is a blue-outlined box in b01 and b04, but a teal block in b02 and b06, while the laptop stays blue throughout.",
+          "fix": "Give the modem one brand colour in every beat: either teal in the b01 and b04 boxes too, or blue in the b02 and b06 rows.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The modem is drawn as a smartphone with signal bars, but in the other beats it is a labelled 'Modem' box. A viewer may think a phone has joined the story.",
+          "fix": "Use a modem or dongle icon, or reuse the same 'Modem' box as in b01 and b04.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The card sub-lines 'V.250, as for a dial-up call' and 'A mode of the mobile modem' are much smaller than the other text and hard to read on a phone. The V.250 line is the smallest.",
+          "fix": "Set these sub-lines at the same size as 'Towards the computer'. The cards have room for it.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The laptop and modem rows sit on an axis labelled 'Time', but the narration only says how the two work together. The picture suggests a timeline or duration that is never spoken.",
+          "fix": "Remove the Time arrow in b02 and show the TE and MT roles side by side or linked. Keep the time axis for b06, where there is an order.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

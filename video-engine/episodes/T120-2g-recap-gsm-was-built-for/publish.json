@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T120",
+  "inputs_hash": "sha256:6a0c6592bc58248ed8e587d220c6fdee623489d93192883238580fa8941431ca",
+  "titles": [
+    "How a GSM Text Arrives During a Voice Call",
+    "GSM Voice vs SMS: Traffic and Signalling Channels",
+    "2G Recap: Circuit-Switched Voice and SMS in GSM"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 GSM, a voice call is circuit-switched, with network resources dedicated at setup and held until release. A traffic channel carries the encoded speech, while a circuit-switched text during the call uses the SACCH, a signalling channel. That is how the text can arrive mid-call without using the traffic channel for your voice.\n\nThis is simplified to show one text arriving during one voice call.\n\nSources: 3GPP TS 23.002, TS 23.034, TS 23.040 and TS 24.011 (Release 99), and TS 45.001 (Release 4).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 GSM, a voice call is circuit-switched and a traffic channel carries the encoded speech. A circuit-switched text during the call uses the SACCH, a signalling channel. So the text can arrive mid-call without using the traffic channel for your voice."
+  },
+  "hashtags": [
+    "#GSM",
+    "#2G",
+    "#SMS",
+    "#Telecom",
+    "#CircuitSwitched",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Quick recap for Release 99 GSM: during a voice call, encoded speech uses a traffic channel, and a circuit-switched text uses the SACCH, a signalling channel.",
+  "engagement_question": "Before watching, which channel did you think carried a text during a GSM voice call?",
+  "references": [
+    "3GPP TS 23.002: Network architecture, Clause 4.1.2.1 (MSC), PDF page 15: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "TELCOM 2720 slides 11: Intro to 3G and UMTS, PDF page 11 (3G MSC/VLR): https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TS 23.002: Network architecture, Clause 3.3.1 (CS domain), PDF page 11: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "3GPP TS 45.001: Physical layer on the radio path; General description, Logical channels, traffic channels, PDF page 7: https://www.etsi.org/deliver/etsi_ts/145000_145099/145001/04.04.00_60/ts_145001v040400p.pdf",
+    "COE 543 GSM lecture slides, PDF page 13 (traffic channels): https://faculty.kfupm.edu.sa/coe/ashraf/RichFilesTeaching/COE032_543/COE543_GSM.pdf",
+    "3GPP TS 24.011: Point-to-Point SMS support on mobile radio interface, Table 2.1 (A/Gb mode, circuit switched), PDF page 12: https://www.etsi.org/deliver/etsi_ts/124000_124099/124011/03.06.00_60/ts_124011v030600p.pdf",
+    "COE 543 GSM lecture slides, PDF page 23 (SMS service): https://faculty.kfupm.edu.sa/coe/ashraf/RichFilesTeaching/COE032_543/COE543_GSM.pdf",
+    "3GPP TS 23.040: Technical realization of the Short Message Service (SMS), SMS basic services (Figures 1 and 2), PDF page 13: https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/03.09.00_60/ts_123040v030900p.pdf",
+    "3GPP TS 23.034: High Speed Circuit Switched Data (HSCSD); Stage 2, Channel configuration, PDF page 8 (co-allocation of multiple TCH/F defined on PDF page 7): https://www.etsi.org/deliver/etsi_ts/123000_123099/123034/03.03.00_60/ts_123034v030300p.pdf",
+    "TELCOM 2700 slides 8: Second generation cellular systems, PDF page 35 (data services in GSM): https://sites.pitt.edu/~dtipper/2700/2700_Slides8_2.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T120-2g-recap-gsm-was-built-for/20261228T204836Z-db2614/cover.png"
+}

@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "topic_id": "T128",
+  "inputs_hash": "sha256:ed0728b3d85d59b7df034c5f4887e97833bad7123a22fd4bd63e45e9834ebbdf",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The video compares carrier spacing, approximate WCDMA signal bandwidth and symbol rates, not places or radio paths."
+  },
+  "cover": {
+    "title_text": "Why not turn GSM into WCDMA?",
+    "scene_module": "radio-band",
+    "params": {
+      "title": "One carrier, stretched?",
+      "view": "spread",
+      "before": {
+        "t": 0,
+        "label": "One GSM carrier"
+      },
+      "after": {
+        "t": 0.5,
+        "label": "WCDMA carrier?"
+      },
+      "width": "about 5 MHz",
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.8,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "Just widen one carrier?",
+        "view": "spread",
+        "before": {
+          "t": 0.2,
+          "label": "One GSM carrier",
+          "text": "Start with one carrier"
+        },
+        "after": {
+          "t": 2.6,
+          "label": "A WCDMA carrier?",
+          "text": "Can it simply become this?"
+        },
+        "width": "WCDMA width",
+        "duration": 5.8
+      },
+      "on_screen_text": "Could one GSM carrier become WCDMA?",
+      "visual": "A narrow signal block labelled as one GSM carrier, then the wide shape it would have to become, posed as a question.",
+      "animation": "The narrow block appears at 0.2 s and stretches into a wide band at 2.6 s with a question in the label.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "GSM spacing and 8PSK",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "GSM carriers",
+            "detail": "200 kHz apart"
+          },
+          {
+            "t": 3,
+            "label": "Normal GSM",
+            "detail": "About 270.833 ksymbols/s"
+          },
+          {
+            "t": 4.6,
+            "label": "8PSK mode (EDGE)",
+            "detail": "Same: about 270.833 ksym/s"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "GSM 8PSK keeps the normal symbol rate",
+      "visual": "Three cards: the GSM carrier spacing, then the normal GSM symbol rate and the identical 8PSK rate one under the other. No coloured GSM blocks, so GSM does not change colour here.",
+      "animation": "The spacing card lights at 0.3 s. The normal GSM rate follows at 3 s and the matching 8PSK rate at 4.6 s, with both rates staying visible to compare.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "WCDMA spreads wide",
+        "view": "spread",
+        "before": {
+          "t": 0.2,
+          "label": "Information",
+          "text": "Direct-sequence CDMA"
+        },
+        "after": {
+          "t": 1.8,
+          "label": "WCDMA signal",
+          "text": "3.84 Mchip/s"
+        },
+        "width": "about 5 MHz",
+        "duration": 6
+      },
+      "on_screen_text": "Signal bandwidth about 5 MHz, 3.84 Mchip/s",
+      "visual": "Information widens into a low, broad WCDMA signal of about 5 MHz.",
+      "animation": "The narrow tall block flattens and widens at 1.8 s, then the signal bandwidth and chip rate are labelled.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 8.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Release 99, FDD spacing",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "WCDMA carriers",
+            "detail": "5 MHz apart, nominal"
+          },
+          {
+            "t": 3.3,
+            "label": "Can be adjusted",
+            "detail": "Nominal, not fixed"
+          },
+          {
+            "t": 5.4,
+            "label": "25 GSM spacings",
+            "detail": "25 × 200 kHz = 5 MHz"
+          }
+        ],
+        "duration": 8.5
+      },
+      "on_screen_text": "Carrier spacing: 5 MHz = 25 × 200 kHz",
+      "visual": "Three cards: WCDMA carriers 5 MHz apart nominally, the spacing can be adjusted, and it equals twenty-five GSM spacings of 200 kHz.",
+      "animation": "The cards light one after another as each point is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "Why not just convert one?",
+        "view": "spread",
+        "before": {
+          "t": 0.2,
+          "label": "✗ GSM: too narrow",
+          "text": "One GSM carrier"
+        },
+        "after": {
+          "t": 2.4,
+          "label": "✓ Own wide carrier",
+          "text": "Even in reused spectrum"
+        },
+        "width": "about 5 MHz",
+        "duration": 6.5
+      },
+      "on_screen_text": "WCDMA needs its own wide carrier, even in reused spectrum",
+      "visual": "Back to the opening picture, with GSM as the starting block as in the first beat: the narrow GSM carrier is marked too narrow, and the wide WCDMA carrier is ticked, also for reused spectrum.",
+      "animation": "The crossed narrow carrier appears at 0.2 s, timed like the opening. At 2.4 s the wide band forms with a tick and the reused spectrum line.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T128",
+  "inputs_hash": "sha256:6c3dc5298a3ae6901122afb15e057404cd80e6e584d52ecd5d35a646a2d02f32",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Why couldn't an operator simply turn one GSM radio carrier into a WCDMA carrier?",
+      "framework": "Real question",
+      "payoff_beat": "One GSM carrier is too narrow; WCDMA needs its own wide carrier.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "GSM carriers sit 200 kilohertz apart. WCDMA spreads over about 5 megahertz. What does that change?",
+      "framework": "Contrast",
+      "payoff_beat": "The difference means a separate wide carrier is needed.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "How many GSM channel spacings fit in one nominal WCDMA spacing?",
+      "framework": "Number puzzle",
+      "payoff_beat": "Twenty-five, so one GSM carrier is too narrow.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "GSM's 8PSK mode kept the normal symbol rate. Why couldn't WCDMA fit the same carrier?",
+      "framework": "Comparison question",
+      "payoff_beat": "WCDMA spreads information over about 5 MHz.",
+      "supporting_claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "You reuse a GSM band for WCDMA. Can the old carrier plan stay as it is?",
+      "framework": "Planning scenario",
+      "payoff_beat": "WCDMA still needs its own wide carrier in that band.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 3,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one idea: a WCDMA signal needs far more room than one GSM carrier. It moves from the upgrade question to the narrow GSM carrier, the wide WCDMA signal, the spacing comparison and the answer. The claims contain no source for 900 MHz refarming, so the narration names no refarmed band and mentions reused spectrum only as a consequence of the room WCDMA needs. The factor of twenty-five is arithmetic from c02 and c04, and compares carrier spacings, not signal widths."
+}

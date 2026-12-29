@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "topic_id": "T142",
+  "inputs_hash": "sha256:ebecc1bd7d97b7a7a3eaa1cf3444b946a68d2cfa4b29ca050d0815522275730d",
+  "learning_outcome": "Explain that AMR is shared by GSM and UMTS, and that in Release 98 GSM without tandem-free operation the phone requests a downlink mode while the network can override it and commands the uplink mode.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "In Release 98 GSM, the AMR codec can change mode every forty milliseconds. Who decides: phone or network?",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "AMR",
+          "say": "A M R"
+        },
+        {
+          "term": "Release 98",
+          "say": "Release ninety-eight"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "AMR began in GSM. In Release 99 UMTS, it is the mandatory speech codec.",
+      "claim_ids": [
+        "c02",
+        "c10"
+      ],
+      "pronunciation": [
+        {
+          "term": "AMR",
+          "say": "A M R"
+        },
+        {
+          "term": "Release 99",
+          "say": "Release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "context",
+      "narration": "Narrowband AMR has eight speech rates; AMR wideband is separate.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "AMR",
+          "say": "A M R"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In Release 98 GSM without tandem-free operation, the phone requests a downlink mode. The network generally agrees, but may override it.",
+      "claim_ids": [
+        "c05",
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 98",
+          "say": "Release ninety-eight"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "On the uplink, the network picks the mode and commands the phone.",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So both take part here, but the network can overrule.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

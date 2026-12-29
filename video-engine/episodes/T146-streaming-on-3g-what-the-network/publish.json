@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T146",
+  "inputs_hash": "sha256:4459c937e9518b9e9db1b4cd1b5a74bdb4f4196edbf4988dc7f9d29b21942168",
+  "titles": [
+    "3G Streaming Class: Why Timing Beats Low Delay",
+    "How 3G Streamed Video Over Slow Links",
+    "UMTS Streaming QoS Class Explained"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99, the 3G streaming class does not require low delay, but it must preserve the timing between packets. The phone normally realigns the stream, and limited network resources may restrict the bearer it gets. This is a simplified view of one traffic class, and real behaviour varied between networks. Sources: 3GPP TS 23.107 (Release 99), 3GPP TS 26.233 (Release 4) and RFC 3481. Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99, the 3G streaming class does not require low delay, but it must preserve the timing between packets. The phone normally realigns the stream. Limited network resources may still restrict the bearer it gets."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#QoS",
+    "#Telecom",
+    "#NetworkEngineering",
+    "#VideoStreaming"
+  ],
+  "pinned_comment": "Key point: in Release 99, the streaming class is about preserved timing between packets, not low delay. When you look at a stream, check delay variation and the bearer the network provided.",
+  "engagement_question": "When a stream stutters, which do you check first: delay variation or the bearer the network provided?",
+  "references": [
+    "3GPP TS 23.107: QoS concept and architecture, clause 6.3.2, PDF page 16: https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+    "M. Lundan, Packet-switched streaming service in non-bitrate-guaranteed mobile networks (doctoral thesis), section 3.3.4, PDF page 45: https://trepo.tuni.fi/bitstream/10024/114941/1/lundan.pdf",
+    "3GPP TS 26.233: Transparent end-to-end PSS; General description, clause 4, Figure 1a and its note, PDF page 8: https://www.etsi.org/deliver/etsi_ts/126200_126299/126233/04.02.00_60/ts_126233v040200p.pdf",
+    "3GPP TS 23.107: QoS concept and architecture, clause 6.4.2, PDF page 18: https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+    "W. Eklöf, degree project report (KTH), PDF page 43 (author's statement about the streaming class in practice): https://people.kth.se/~maguire/DEGREE-PROJECT-REPORTS/081208-William_Ekloef-with-cover.pdf",
+    "RFC 3481: TCP over Second (2.5G) and Third (3G) Generation Wireless Networks, section 2.1, PDF-style page 4: https://www.rfc-editor.org/rfc/rfc3481.txt"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T146-streaming-on-3g-what-the-network/20261229T030716Z-145e1a/cover.png"
+}

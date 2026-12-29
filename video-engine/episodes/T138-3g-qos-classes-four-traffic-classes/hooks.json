@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T138",
+  "inputs_hash": "sha256:2c207d13e4558634a5603b8f8c945b169741e925bdbfa2d4645278d73f50406b",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Email can fall into two different 3G QoS classes. So what does a class really describe?",
+      "framework": "Familiar example, real question",
+      "payoff_beat": "The class is a bearer attribute stating the type of application the bearer is optimised for, so the app's name alone does not settle it.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Which 3G QoS class does email belong to? The spec gives two examples.",
+      "framework": "Interview question",
+      "payoff_beat": "Interactive email and background email download are examples for different classes.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "3G has four QoS classes. What mainly separates them?",
+      "framework": "Direct question",
+      "payoff_beat": "Delay sensitivity is the main distinguishing factor.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "One streaming service, more than one kind of 3G bearer. Why?",
+      "framework": "Unexpected split",
+      "payoff_beat": "In a 3GPP example, control traffic uses an interactive bearer while media is carried over other bearers.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What does an interactive 3G bearer promise when the system is loaded?",
+      "framework": "Practical consequence",
+      "payoff_beat": "It gives no quality guarantees, and the actual quality depends on system load.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "Email is familiar and the specification itself places it in two classes, so one example carries the whole idea. The story moves from the puzzle to the four classes, the delay factor, the email split and the bearer attribute. Streaming bearers, Telnet, games and interactive guarantees are left out of the narration to keep one idea."
+}

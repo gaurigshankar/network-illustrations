@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "topic_id": "T141",
+  "inputs_hash": "sha256:7ccbb16b462c262c9ceac274f897d392368ce0bc849d8011a9d995b4aa6f4cea",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The question presents resource reservation and packet transport as alternatives. An IMS packet voice session can also reserve QoS resources.",
+          "fix": "Does a 3G voice call use a circuit-switched connection or carry speech in packets?",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The traffic shown ending at a single IMS server can imply that voice media flows through the IMS signalling functions. In a direct IMS-to-IMS call, the media can travel between endpoints outside those functions; other configurations may involve media functions.",
+          "fix": "Show IMS session signalling as a labelled branch to IMS control functions, and show the voice media path continuing through the packet network toward the other endpoint.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The either/or framing implies packet voice cannot also have reserved resources. Release 5 IMS procedures include resource reservation for media.",
+          "fix": "A CS connection has dedicated resources; IMS carries speech in packets and can also reserve resources for quality of service.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The animated packet route ends at an IMS server, implying that the speech media necessarily passes through or terminates at IMS control functions. A direct call can carry media outside those functions.",
+          "fix": "Separate the labelled IMS signalling branch from the media path, and extend the media path toward the other endpoint.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "This says the packets are routed apart, although independent routing does not mean successive packets must take different paths.",
+          "fix": "Speech in packets; routes may differ",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The maps draw a direct phone-to-RNC link, omitting the Node B and implying that the phone connects by radio directly to the RNC. The same shortcut appears in the cover and later maps.",
+          "fix": "Show the path as phone → Node B → RNC before it branches to the MSC or SGSN. Alternatively, replace the RNC node with a clearly labelled UTRAN access-network abstraction that includes both Node B and RNC.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The sequence diagram shows resource reservation after speech packets have already been sent. In the cited Release 5 session-setup example, the UE initiates reservation during setup, before the media flow starts. The diagram could be read as the opposite procedure.",
+          "fix": "Show the phone initiating resource reservation during session setup, followed by the speech packets. Label it as an example procedure rather than a universal sequence.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The quoted sentence in claim c08 is on PDF page 72 under clause 5.6.2, not clause 5.6.1. Clause 5.6.1 describes a related roaming procedure with different wording.",
+          "fix": "Change the c08 locator to “3GPP TS 23.228 Release 5, clause 5.6.2, step 10, PDF page 72.”",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The \"CS call\" row label is much smaller than the other text and hard to read on a phone. The \"IMS control\" label in b03 and b05 is similarly small.",
+          "fix": "Raise both labels to about the size of the node labels such as \"RNC\".",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The words say each packet can be routed independently, but Speech pkt 1 and Speech pkt 2 are identical straight arrows. The different paths appear only in the small captions \"path A\" and \"path B\".",
+          "fix": "Show a small two-path inset, or bend the two packet arrows through visibly different hops labelled A and B.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The opening asks an either/or question and the answer is both, but only the MSC side gets a tick. In the final tile the tick stays on the dimmed MSC while the packet path has none, so it can read as though circuit-switched is the answer.",
+          "fix": "Add a matching tick on the packet path (at the SGSN or GGSN) as the voice packets reach the other end, so the last frame marks both options.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "\"The MSC handles that side\" is spoken over the same time-line picture, and the MSC appears only as text in the banner. The MSC icon from b01 is not shown, and much of the middle of the frame is empty.",
+          "fix": "Bring in the MSC icon under the time line, in the same colour as in b01, when the MSC is named.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

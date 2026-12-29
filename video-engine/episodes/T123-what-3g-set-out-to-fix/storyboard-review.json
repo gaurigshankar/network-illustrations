@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "topic_id": "T123",
+  "inputs_hash": "sha256:3e11d7260fd10e0c145d85a2d2af1a2f087b6c5ff7b4a9cda1cc910dbb625965",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "6/6"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The closing picture presents the five interfaces in the cited 2001 recommendation as the IMT-2000 family without a date or indication that the list is historical. ITU later recognized a WiMAX-derived technology as a sixth terrestrial interface.",
+          "fix": "Label the picture “Initial terrestrial interfaces, 2000” or “Five early terrestrial interfaces,” or add the later OFDMA TDD WMAN interface with an appropriate date.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The sublines 'Given particular attention' on the roaming and compatibility cards are much smaller than the other card sublines and are hard to read on a phone.",
+          "fix": "Set them at the same size as 'Defined by objectives', wrapping or shortening the text if needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The link from 2G IS-95 to cdma2000 carries the same yellow envelope that means a data packet in b04. A viewer may read it as the 2G tower sending a message to cdma2000, not as cdma2000 evolving from IS-95.",
+          "fix": "Replace the envelope with a plain pulse or an arrowhead pointing to cdma2000, labelled 'evolved'.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "While the voice says '3G meant shared goals', the picture shows only the five radios. The goals from b02 and b03 (roaming, compatibility, higher rates) do not return, so only the 'several interfaces' half of the answer is visible.",
+          "fix": "Add a compact strip of shared goals (Roaming, Compatibility, Higher data rates) above or below the IMT-2000 box, lit on 'shared goals' before the ticks start.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "b03 uses the same three-card stack as b02, so the two consecutive beats look nearly identical and the data-rate goal reads as a text slide.",
+          "fix": "Show the rate as a picture, such as a phone with a rate gauge or bar rising to '~2 Mbit/s', with 'target, not typical speed' as its label.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

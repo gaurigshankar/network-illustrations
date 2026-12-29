@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T145",
+  "inputs_hash": "sha256:0d44a11e95ceebe5a9982c3257e0f10fe5a003dd584133e9c940a4cb4ef2aa7e",
+  "titles": [
+    "Push Email vs Polling: How IMAP IDLE Works",
+    "How Push Email Works on Wi-Fi and 3G",
+    "IMAP IDLE Explained: Mail Updates Without Polling"
+  ],
+  "descriptions": {
+    "youtube": "In IMAP, a phone can poll the mail server for changes; with the IDLE command, it says it is ready and the server can send updates live. IMAP assumes a reliable stream like TCP, which Wi-Fi or 3G can carry, and some mobile networks can drop the idle radio channel but keep TCP state. This is simplified: it follows one push method, IDLE, and other methods exist. Sources: RFC 2177, RFC 3501, RFC 5550 and RFC 9051. Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In IMAP, a phone can poll the mail server for changes. With IDLE, it says it's ready and the server can send updates live. Other push methods exist."
+  },
+  "hashtags": [
+    "#PushEmail",
+    "#IMAP",
+    "#Networking",
+    "#Telecom",
+    "#3G",
+    "#WiFi",
+    "#TCP"
+  ],
+  "pinned_comment": "Quick recap: in IMAP, a phone can poll for changes. With IDLE, the phone says it is ready and the server can send updates live. IDLE is one way to get push email, and other methods exist.",
+  "engagement_question": "Does your mail app use push or check on a schedule?",
+  "references": [
+    "RFC 2177: IMAP4 IDLE command, Section 1 Abstract, PDF page 1: https://www.rfc-editor.org/rfc/rfc2177.txt",
+    "Optimizing Background Email Sync on Smartphones, Section 2, PDF page 2: https://www.cs.wm.edu/~liqun/paper/mobisys13.pdf",
+    "What we talk about when we talk about push, Section IDLE (web page): https://fastmail.com/blog/what-we-talk-about-when-we-talk-about-push",
+    "RFC 5550: The Internet Email to Support Diverse Service Environments (Lemonade) Profile, Section 5.4.2, PDF page 11: https://www.rfc-editor.org/rfc/rfc5550.txt",
+    "What we talk about when we talk about push, Introduction (web page): https://fastmail.com/blog/what-we-talk-about-when-we-talk-about-push",
+    "RFC 5550: Lemonade Profile, Section 5.4.2, PDF page 11: https://www.rfc-editor.org/rfc/rfc5550.txt",
+    "RFC 3501: Internet Message Access Protocol, version 4rev1, Section 2.1 Link Level, PDF page 6: https://www.rfc-editor.org/rfc/rfc3501.txt",
+    "RFC 9051: Internet Message Access Protocol (IMAP) - Version 4rev2, Section 6.3.13: https://www.rfc-editor.org/rfc/rfc9051.html#section-6.3.13"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T145-push-email-on-a-phone/20261229T061702Z-41013f/cover.png"
+}

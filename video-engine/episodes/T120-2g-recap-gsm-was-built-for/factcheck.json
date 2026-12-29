@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T120",
+  "content_hash": "sha256:4344d3a7d1dc802445296b81c71db411ac861c5bdb24c368b1fb1052eda6af76",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "cover, b01",
+          "severity": "major",
+          "quote": "MSC, GSM cell and a phone on a call; voice goes up, then a text comes down to the phone.",
+          "problem": "Both diagrams draw a direct MSC-to-tower link, omitting the base station controller or a representation of the base station system. This can teach an incorrect GSM network path.",
+          "correction": "Show MSC → BSC → BTS → phone, or represent and label the intervening access network as the BSS.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf#page=17",
+          "locator": "3GPP TS 23.002 Release 99, clause 4.2.1, PDF page 17",
+          "source_quote": "the BSS consists of one Base Station Controller (BSC) and one or more Base Transceiver Station (BTS)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.002 quote says the BSS consists of a BSC and one or more BTSs, so a direct MSC-to-tower link skips a node. This is a picture fix for the storyboard step, on both the cover and b01: show MSC, BSC, BTS and phone, or label the access network between MSC and phone as the BSS. The b02 row of phone, cell and MSC should be checked for the same gap. The narration does not describe this path, so the story is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b05",
+          "severity": "major",
+          "quote": "{\"from\":0,\"to\":1,\"label\":\"Your voice\",\"sub\":\"on its own TCH\"}",
+          "problem": "The arrow runs from Network to Phone, but the label says it carries the phone user’s own voice. The user’s speech travels in the opposite direction; incoming speech is the other party’s voice.",
+          "correction": "Reverse the arrow for “Your voice”, or keep the arrow and label it “Other caller’s voice”.",
+          "source_url": "https://www.etsi.org/deliver/etsi_TR/121900_121999/121905/18.00.00_60/tr_121905v180000p.pdf#page=34",
+          "locator": "3GPP TR 21.905, definition of Uplink, PDF page 34",
+          "source_quote": "a unidirectional radio link for the transmission of signals from a UE to a base station",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The b05 arrow runs from Network to Phone but is labelled 'Your voice'. The user's own speech goes from phone to network, as the verified uplink definition supports. This is a picture fix for the storyboard step: reverse the arrow so 'Your voice' runs from Phone to Network on the TCH, which matches the narration's 'the traffic channel for your voice'. The story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it clear that 'a different logical channel' does not mean a separate physical channel, since the SACCH is associated with the traffic channel?",
+    "Is 'Circuit-switched data calls also use traffic channels' acceptable wording for both ordinary circuit-switched data and HSCSD?",
+    "Should SACCH be spoken letter by letter, or as engineers commonly say it?"
+  ]
+}

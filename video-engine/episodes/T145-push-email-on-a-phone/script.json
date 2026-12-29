@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T145",
+  "inputs_hash": "sha256:aace489eb4400754594ab4c759c4a2f5130339c2d6c09c729af37eb597f8df75",
+  "learning_outcome": "The viewer can explain how polling an IMAP mailbox differs from using IDLE, and why the idea can work over both Wi-Fi and 3G.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "New mail appears, and you didn't tap refresh. What lets the server tell your phone?",
+      "claim_ids": [
+        "c02",
+        "c08"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In IMAP, a phone can poll: it asks the server for changes, then asks again later.",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "IMAP",
+          "say": "eye map"
+        },
+        {
+          "term": "IDLE",
+          "say": "idle"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "With IDLE, the phone says it's ready, and the server can send updates live.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "IDLE",
+          "say": "idle"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "IMAP assumes a reliable stream, like TCP. Wi-Fi or 3G can carry it.",
+      "claim_ids": [
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "IMAP",
+          "say": "eye map"
+        },
+        {
+          "term": "Wi-Fi",
+          "say": "why fye"
+        },
+        {
+          "term": "3G",
+          "say": "three gee"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "Some mobile networks can drop the idle radio channel but keep TCP state.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So IDLE lets the server send updates without polling. Other push methods exist.",
+      "claim_ids": [
+        "c02",
+        "c08",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "IDLE",
+          "say": "idle"
+        }
+      ]
+    }
+  ]
+}

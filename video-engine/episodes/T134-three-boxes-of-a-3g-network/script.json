@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "topic_id": "T134",
+  "inputs_hash": "sha256:43cfdad99ebc95045c921a656970bae256f0f45d68dc5568d5b98b506c52a4d9",
+  "learning_outcome": "Place the main parts of a Release 99 UMTS network into three boxes (UE, UTRAN and core) and name the interfaces between them, Uu and Iu.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "A 3G network diagram looks crowded. Can you sort it into three boxes?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, first split the phone, or UE, from the infrastructure. The radio interface between them is Uu.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Infrastructure splits again. The radio network, UTRAN, talks directly to the phone. Inside it are RNCs and Node Bs.",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "RNCs",
+          "say": "R N Cs"
+        },
+        {
+          "term": "Node Bs",
+          "say": "node bees"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Across Iu sits the core. It manages user location, controls services, and switches signalling and user data.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Your map: phone, radio network, core. Radio-specific functions sit roughly in the middle.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c07"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "topic_id": "T127",
+  "inputs_hash": "sha256:f7e2769804975c709a3aff342435ae2bb3377393e2b836132f3372664792692c",
+  "learning_outcome": "Match each 3G step to its 3GPP release: Release 99 for the first 3G release, Release 5 for HSDPA, Release 6 for HSUPA in FDD, and Release 7 for HSPA+.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "HSDPA, HSUPA, HSPA plus: which 3G release brought each one?",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "HSUPA",
+          "say": "H S U P A"
+        },
+        {
+          "term": "HSPA",
+          "say": "H S P A"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Release 99 was the first 3G release. It consolidated the GSM specifications and developed a new radio network, UTRAN.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "Release 99",
+          "say": "Release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Release 5 brought HSDPA, the downlink step. Its new scheduling and hybrid ARQ sit in the Node B.",
+      "claim_ids": [
+        "c02",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "ARQ",
+          "say": "A R Q"
+        },
+        {
+          "term": "Node B",
+          "say": "node bee"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Release 6 brought the FDD uplink step, HSUPA. 3GPP calls it Enhanced Uplink.",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "HSUPA",
+          "say": "H S U P A"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "explanation",
+      "narration": "In FDD, HSPA means those two together. Release 7 introduced HSPA plus.",
+      "claim_ids": [
+        "c05",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "HSPA",
+          "say": "H S P A"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So, five is downlink, six is uplink, seven is HSPA plus.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "HSPA",
+          "say": "H S P A"
+        }
+      ]
+    }
+  ]
+}

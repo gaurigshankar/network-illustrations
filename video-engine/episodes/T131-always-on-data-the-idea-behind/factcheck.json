@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "topic_id": "T131",
+  "content_hash": "sha256:c76cb88cd3bdd62da383641bfec210eba6c451c8a66905342e524fb4172c6793",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [],
+  "history": [],
+  "no_independent_cross_check": [
+    "c04"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it acceptable to call the PDP context the phone's data session in a short Release 99 explainer?",
+    "Beat 4 says the core can preserve the context unchanged. Is 'can' enough, given that c05 limits the unchanged case to background and interactive traffic and its excerpt does not show that condition?",
+    "Is it clear enough that the Iu release in beat 3 leads to the release of the radio access bearers in beat 4 and of the radio link in beat 1?"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "topic_id": "T146",
+  "inputs_hash": "sha256:7d0a310b4add1890142599fdbd272a4fa2730807142e2e1d6008a146cdde799c",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3GPP packet-switched streaming (PSS) carries audio and video over RTP/UDP/IP. The Release 4 spec's own examples set these streams up as unicast.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 26.234: Transparent end-to-end PSS; Protocols and codecs",
+        "publication": "ETSI TS 126 234",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/126200_126299/126234/04.05.00_60/ts_126234v040500p.pdf",
+        "locator": "Annex A (SDP example), PDF page 22",
+        "excerpt": "the example below shows an sdp file that could be sent to a pss client to initiate unicast streaming of a h.263 video sequence.",
+        "version": "4.5.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:e5466ee68e606b992a226f07d535a04849e27aceebe10b59a748491947d90f48"
+      },
+      "cross_checks": [
+        {
+          "title": "M. Lundan, Packet-switched streaming service in non-bitrate-guaranteed mobile networks (doctoral thesis)",
+          "publication": "Tampere University of Technology, Publication 969",
+          "type": "paper",
+          "url": "https://trepo.tuni.fi/bitstream/10024/114941/1/lundan.pdf",
+          "locator": "section 2.3.1, PDF page 26 (supports RTP over UDP, not unicast)",
+          "excerpt": "continuous data transmission (i.e. audio and video) is handled with a real-time transport protocol (rtp) [rfc 3550] over a user datagram protocol (udp)",
+          "version": "2011",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In the UMTS QoS model, the streaming class must preserve the timing relationships between samples or packets in a flow, but it does not require low transfer delay.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.3.2, PDF page 16",
+        "excerpt": "it is characterised by that the time relations (variation) between information entities (i.e. samples, packets) within a flow shall be preserved, although it does not have any requirements on low transfer delay.",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The receiving end (the phone) re-aligns the stream in time, so how much delay variation is acceptable depends on the application's time-alignment ability.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.3.2, PDF page 16",
+        "excerpt": "as the stream normally is time aligned at the receiving end (in the user equipment), the highest acceptable delay variation over the transmission media is given by the capability of the time alignment function of the application.",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "M. Lundan, Packet-switched streaming service in non-bitrate-guaranteed mobile networks (doctoral thesis)",
+          "publication": "Tampere University of Technology, Publication 969",
+          "type": "paper",
+          "url": "https://trepo.tuni.fi/bitstream/10024/114941/1/lundan.pdf",
+          "locator": "section 3.3.4, PDF page 45",
+          "excerpt": "a large enough client buffer can handle the delay jitter and reorder the packets.",
+          "version": "2011",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In the 3GPP example session, the phone activates a secondary PDP context asking for QoS = streaming before playback. The spec says other ways of setting up the bearer exist.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 26.233: Transparent end-to-end PSS; General description",
+        "publication": "ETSI TS 126 233",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/126200_126299/126233/04.02.00_60/ts_126233v040200p.pdf",
+        "locator": "clause 4, Figure 1a and its note, PDF page 8",
+        "excerpt": "these messages are one example of how to establish and terminate the bearer with the desired qos. other alternatives exist, e.g., an existing pdp context might be modified.",
+        "version": "4.2.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:a1a6cf58a925a3b145d9fbcd0c99d91ee6dbe830fc6cb92303a07b1f1a590963"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "A guaranteed bit rate has a limit: UMTS guarantees the delay and reliability attributes only for traffic up to that rate, not for traffic above it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.4.3, guaranteed bitrate definition, PDF page 19",
+        "excerpt": "delay and reliability attributes, are guaranteed for traffic up to the guaranteed bitrate. for the traffic exceeding the guaranteed bitrate the umts bearer service attributes are not guaranteed.",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "M. Lundan, Packet-switched streaming service in non-bitrate-guaranteed mobile networks (doctoral thesis)",
+          "publication": "Tampere University of Technology, Publication 969",
+          "type": "paper",
+          "url": "https://trepo.tuni.fi/bitstream/10024/114941/1/lundan.pdf",
+          "locator": "introduction, PDF page 17 (supports which classes are bit-rate guaranteed)",
+          "excerpt": "background and interactive classes are non-bitrate-guaranteed and streaming and conversational classes are bitrate guaranteed.",
+          "version": "2011",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Asking for a QoS did not ensure getting it: the network's resources, capabilities or limits could restrict the bearer it provided.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.4.2, PDF page 18",
+        "excerpt": "a network specific qos profile characterising for example the current resource availability or other network capabilities or limitations may limit the provided umts bearer service or initiate a modification of an established umts bearer service.",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "W. Eklöf, degree project report (KTH)",
+          "publication": "KTH Royal Institute of Technology",
+          "type": "paper",
+          "url": "https://people.kth.se/~maguire/DEGREE-PROJECT-REPORTS/081208-William_Ekloef-with-cover.pdf",
+          "locator": "PDF page 43 (author's statement about the streaming class in practice)",
+          "excerpt": "it is rarely used in practice. all traffic is instead mapped onto a best-effort bearer.",
+          "version": "2008 (date inferred from file name)",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Early 2.5G/3G links were slow to respond: a typical round-trip time was from a few hundred milliseconds to one second.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 3481: TCP over Second (2.5G) and Third (3G) Generation Wireless Networks",
+        "publication": "IETF RFC 3481 (BCP 71)",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc3481.txt",
+        "locator": "section 2.1, PDF-style page 4",
+        "excerpt": "a typical rtt varies between a few hundred milliseconds and one second.",
+        "version": "February 2003",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:8d9e12c698a6ac0da890d21cdbac5d51d5cd8debc82854404289c00b097bbb51"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Streaming class = low delay.' The spec says it has no requirement for low transfer delay; what matters is preserving the timing between packets (c02).",
+    "'3G streaming always ran on the streaming class.' The spec lets the network limit the bearer (c06), and one 2008 KTH report says the class was rarely used and traffic went on best-effort bearers. That is a single author's statement, so do not present it as universal.",
+    "'The traffic class is an app label: video equals streaming class.' The classes are separated mainly by delay sensitivity (TS 23.107 clause 6.3). A PSS session can also use other bearers for control and still content: TR 26.937 (Rel-5) mentions an interactive bearer for RTSP and HTTP.",
+    "'A guaranteed bit rate guarantees everything.' The guarantee covers only traffic up to that rate (c05).",
+    "Do not apply RFC 3481's round-trip figures to HSPA or later 3G."
+  ],
+  "surprising_facts": [
+    "The streaming class, built for live video and audio, has no requirement for low delay: a late stream is fine if its internal timing can be restored in the phone.",
+    "A 2008 KTH report says the streaming class was rarely used in practice and all traffic was mapped onto best-effort bearers (one source, not Tier 1).",
+    "A 2011 Tampere thesis is devoted entirely to PSS over networks with no bit-rate guarantee, and notes that commercial mobile streaming services remained rare at the time."
+  ],
+  "visual_opportunities": [
+    "Packets leave the server evenly spaced, arrive bunched and gapped over the radio link, then the phone's buffer releases them evenly again (c02, c03).",
+    "Phone asks 'QoS = streaming' with a secondary PDP context; the network answers with a smaller or different bearer (c04, c06). Label the fallback as possible, not certain.",
+    "A bit-rate meter with a line at the guaranteed rate: traffic under the line is solid, traffic above it is faded and marked 'not guaranteed' (c05).",
+    "A one-to-one pipe from server to each phone, drawn once per viewer, to show unicast (c01).",
+    "Four lanes for the four traffic classes, ordered by delay sensitivity, with streaming highlighted."
+  ]
+}

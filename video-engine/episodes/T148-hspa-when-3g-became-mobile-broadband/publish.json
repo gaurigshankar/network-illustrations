@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T148",
+  "inputs_hash": "sha256:cf145f772a25ad92c9bc4ed893e055f6d690d9fc0ba54f8b8c760aed357a5d34",
+  "titles": [
+    "HSPA Explained: Two Upgrades to 3G Data",
+    "What Is HSPA? HSDPA and Enhanced Uplink in 3G",
+    "HSPA in 3G: Faster Data Without Upgrading Every Cell"
+  ],
+  "descriptions": {
+    "youtube": "In Release 7 FDD, HSPA names two 3G upgrades: HSDPA for the downlink, and Enhanced Uplink. Both aimed for higher throughput and less delay, and with HSDPA the new scheduling and hybrid ARQ functions sit in the Node B. HSDPA was designed to work alongside cells without it, keeping the Release 99 layer split where possible. This is a simplified overview that describes design goals, not measured results.\n\nSources: 3GPP TR 25.999, TR 25.855, TS 25.309 and TS 25.308.\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 7 FDD, HSPA names two 3G upgrades: HSDPA for the downlink, and Enhanced Uplink. Both aimed for higher throughput and less delay. HSDPA was designed to work alongside cells without it."
+  },
+  "hashtags": [
+    "#HSPA",
+    "#HSDPA",
+    "#3G",
+    "#UMTS",
+    "#Telecom",
+    "#NetworkEngineering"
+  ],
+  "pinned_comment": "Quick recap: in Release 7 FDD, HSPA = HSDPA for the downlink + Enhanced Uplink. With HSDPA, the new scheduling and hybrid ARQ functions sit in the Node B.",
+  "engagement_question": "If you worked on a 3G network, did you see HSDPA cells running next to cells without it?",
+  "references": [
+    "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD, Definitions clause, PDF page 7: https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+    "3GPP TR 25.855: High Speed Downlink Packet Access; Overall UTRAN description, Clause before 5 (introduction/background), PDF page 7: https://www.3gpp.org/ftp/TSG_RAN/TSG_RAN/TSGR_12/Docs/PDFs/RP-010345.pdf",
+    "1MA82: HSDPA Test and Measurement Requirements, PDF page 3: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+    "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2, Clause 4 (Background and introduction), PDF page 8: https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+    "1MA94: High Speed Uplink Packet Access (HSUPA), PDF page 3: https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+    "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2, Clause 5.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+    "WCDMA for UMTS, chapter 11 (HSDPA), eds. H. Holma and A. Toskala, PDF page 4: https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+    "3GPP TR 25.855: High Speed Downlink Packet Access; Overall UTRAN description, Clause 6.2 (Protocol structure), PDF page 8: https://www.3gpp.org/ftp/TSG_RAN/TSG_RAN/TSGR_12/Docs/PDFs/RP-010345.pdf",
+    "HSDPA: Shifting Gears Into 3.5G, article body: https://www.electronicdesign.com/home/article/21201005/hsdpa-shifting-gears-into-35g"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T148-hspa-when-3g-became-mobile-broadband/20261229T032642Z-26f5c2/cover.png"
+}

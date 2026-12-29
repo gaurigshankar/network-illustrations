@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T134",
+  "inputs_hash": "sha256:b3896a40d167698b8965929a388d331814779da5c516d45743304219b1278936",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: The pictures of b03 and b05 were set by hand; keep them exactly: the UTRAN label is clear of the Uu link, and the last highlight is on the radio network. Keep the story and the other pictures.",
+          "fix": "The note asks for no story change. The story is returned unchanged. For the storyboard step: keep the pictures of b03 and b05 exactly as they are (UTRAN label clear of the Uu link, last highlight on the radio network) and keep the other pictures too.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The final diagram uses an RNC picture as the radio network and connects the phone directly to it over Uu. After b03 identifies the RNC as a component of UTRAN, this can teach the wrong radio path: the Node B handles radio transmission and reception to and from the UE.",
+          "fix": "Use a generic UTRAN box for the middle element, or show UE — Uu — Node B — Iub — RNC — Iu — core.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The yellow envelope collides with the Uu pill on the radio link: it is partly hidden behind the label at 7.84s, and again in b03 at 16.02s.",
+          "fix": "Offset the packet path beside the Uu pill, or move the pill to one side of the line.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The explanatory line inside each of the three cards is much smaller than the other text and hard to read on a phone, although the cards have room to spare.",
+          "fix": "Enlarge the card subtitles by about 30%, wrapping to two lines if needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Both b04 tiles show the same static map with a green tick on CS core and on PS core. The spoken jobs (user location, service control, switching signalling and user data) have no visible form, and a tick reads as 'correct' or 'done' rather than as a job.",
+          "fix": "Replace the ticks with a short labelled icon or chip for each job (Location, Services, Switching), appearing in the Core box as each is spoken.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The recap swaps the network picture for three text cards, so the viewer does not see the crowded diagram from the opening being sorted into the three boxes.",
+          "fix": "Put the phone, Node B/RNC and core icons in their matching cards, or draw the three boxes around the original map before turning it into the recap.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

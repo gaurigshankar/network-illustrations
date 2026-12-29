@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "topic_id": "T125",
+  "inputs_hash": "sha256:3af446066b1d77fa795198043919a9a9c79c6cd5758c75eb22ee66739deaee1a",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The UMTS FDD radio interface, called UTRA FDD or WCDMA, is specified within 3GPP (the 3rd Generation Partnership Project).",
+      "kind": "fact",
+      "source": {
+        "title": "Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "Recommendation ITU-R M.1457",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "clause 5.1.1.1, note 1, PDF page 8",
+        "excerpt": "this radio interface is called universal terrestrial radio access (utra) fdd or wideband cdma (wcdma). note 1 – currently, these specifications are developed within the third generation partnership project (3gpp)",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "section Evolution of 3G Technologies",
+          "excerpt": "two dominant and competing standards: umts and cdma-based networks, which are developed by 3gpp and 3gpp2, respectively.",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "CDMA2000 is specified by a different partnership, 3GPP2.",
+      "kind": "fact",
+      "source": {
+        "title": "Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "Recommendation ITU-R M.1457",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "clause 5.2.1.1.1, note 1, PDF page 688",
+        "excerpt": "this radio interface is called cdma2000. note 1 – currently, these specifications are developed within the third generation partnership project 2 (3gpp2), where the participating sdos are arib, ccsa, tia, tta and ttc.",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "section 3GPP and 3GPP2 Partnerships",
+          "excerpt": "3rd generation partnership project 2 (3gpp2) responsible for developing the 3g specifications based on the cdma2000 technology, which is a successor to the is-95 standard",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "UMTS FDD (WCDMA) uses direct-sequence CDMA spread over about 5 MHz at a chip rate of 3.84 Mchip/s.",
+      "kind": "fact",
+      "source": {
+        "title": "Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "Recommendation ITU-R M.1457",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "clause 5.1.1.1, PDF page 8",
+        "excerpt": "the radio-access scheme is direct-sequence cdma (ds-cdma) with information spread over approximately 5 mhz bandwidth using a chip rate of 3.84 mchip/s.",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12 (WCDMA/UMTS)",
+          "publication": "University of Pittsburgh, D. Tipper",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "WCDMA parameters slide, PDF page 12",
+          "excerpt": "wcdma parameters channel bandwidth 5.mhz downlink rf channel structure direct spread spectrum qpsk modulation chip rate 3.84 mcps",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "CDMA2000 is built on a 1.2288 Mchip/s chip rate and 1.25 MHz carriers; its multi-carrier mode places N of these carriers side by side.",
+      "kind": "fact",
+      "source": {
+        "title": "Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "Recommendation ITU-R M.1457",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "clause 5.2.1, downlink spreading and modulation, PDF page 695",
+        "excerpt": "a quadrature pair of pn sequences to a chip rate of 1.2288 mchip/s. then the n quadrature pairs are transmitted on n adjacent 1.25 mhz carriers.",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 13: cdma2000",
+          "publication": "University of Pittsburgh, D. Tipper",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides13.pdf",
+          "locator": "cdma2000 parameters slide, PDF page 22",
+          "excerpt": "cdma2000 parameters channel bandwidth 1.25 mhz or n x 1.25mhz channel structure direct spread spectrum or multicarrier spread spectrum n x 1.2288 mcps",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The UMTS radio specifications are built around a core network evolved from GSM-MAP (they also include capabilities for an evolved ANSI-41 core).",
+      "kind": "fact",
+      "source": {
+        "title": "Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "Recommendation ITU-R M.1457",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "clause 5.1.1.1, PDF page 8",
+        "excerpt": "the core network (cn) specifications are based on an evolved gsm-map. however, the specifications include the necessary capabilities for operation with an evolved ansi-41-based cn.",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "section 3GPP and 3GPP2 Partnerships",
+          "excerpt": "developing the universal mobile telecommunication system (umts), which is the 3g upgrade to gsm networks.",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The CDMA2000 core network specifications are based on an evolved ANSI-41 and IP network (with capabilities for other core networks, including evolved GSM-MAP).",
+      "kind": "fact",
+      "source": {
+        "title": "Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "Recommendation ITU-R M.1457",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "clause 5.2.1.1.1, PDF page 688",
+        "excerpt": "the cn specifications are based on an evolved ansi-41 and ip network, but the specifications include the necessary capabilities for operation with an evolved gsmmap-based cn",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "CDMA2000 is the 3G evolution of the 2G TIA/EIA-95-B family (IS-95, cdmaOne).",
+      "kind": "fact",
+      "source": {
+        "title": "Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "Recommendation ITU-R M.1457",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "clause 5.2.1.1.1, PDF page 688",
+        "excerpt": "utilizes cdma technology in order to meet the needs of the 3g wireless communication systems and to meet the requirements for the 3g evolution of the 2g tia/eia-95-b family of standards.",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 13: cdma2000",
+          "publication": "University of Pittsburgh, D. Tipper",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides13.pdf",
+          "locator": "cdma2000 major characteristics slide, PDF page 2",
+          "excerpt": "evolves to meet imt 2000 data rate requirements for 3g – backward compatibility with is-95b (cdmaone)",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"Both are CDMA, so phones or base stations work across the two.\" They are separate systems with different chip rates, carrier widths and standards bodies. A Tier 2 book (hpbn.co, 2013) says '3gpp and 3gpp2 standards are not device interoperable'. Multi-mode handsets that carry both radios do not make the systems interoperate.",
+    "\"CDMA means CDMA2000.\" UMTS WCDMA is also CDMA. In some markets 'CDMA' was used as shorthand for the CDMA2000/cdmaOne family (general industry knowledge, not proved here).",
+    "\"WCDMA and UMTS are exact synonyms.\" WCDMA (UTRA FDD) is a radio interface of UMTS. UMTS also has TDD modes with other chip rates (M.1457 lists 1.28, 3.84 and 7.68 Mchip/s TDD options), so 3.84 Mchip/s should be attached to WCDMA/FDD.",
+    "\"The two core networks can never mix.\" M.1457 says each radio specification includes capabilities for the other family's core network type. Do not draw a 'physically impossible' barrier, and do not draw a working link either.",
+    "\"CDMA2000 is 3x wider like WCDMA.\" The familiar deployed form is 1x on a single 1.25 MHz carrier. The specification allows N carriers, so do not show CDMA2000 as fixed at 1.25 MHz in all modes."
+  ],
+  "surprising_facts": [
+    "Four standards organisations appear in both partnerships: ARIB, CCSA, TTA and TTC are listed for 3GPP (M.1457 PDF page 8) and for 3GPP2 (PDF page 688). TIA is listed for 3GPP2 and ETSI for 3GPP. So 'different bodies' means different partnership projects, not wholly separate memberships.",
+    "The UMTS specifications include capabilities for an ANSI-41 core, and CDMA2000's include capabilities for a GSM-MAP core (PDF pages 8 and 688).",
+    "ITU-R M.1457 lists both under IMT-2000 as separate radio interfaces: 'CDMA Direct Spread' and 'CDMA Multi-Carrier' (PDF page 8)."
+  ],
+  "visual_opportunities": [
+    "Two parallel lanes under one 'IMT-2000 / 3G' header: 3GPP to UMTS (WCDMA) on one side and 3GPP2 to CDMA2000 on the other, with no arrow or link between them.",
+    "Family lineage: GSM leads to UMTS (core from GSM-MAP); IS-95 / cdmaOne leads to CDMA2000 (core from ANSI-41).",
+    "Carrier widths drawn to scale: one block of about 5 MHz against one block of 1.25 MHz, labelled 3.84 and 1.2288 Mchip/s. The 3x/N-carrier option can appear as a small footnote.",
+    "Shared tag 'CDMA' above both lanes, then the lanes visibly differ in width, chip rate and body."
+  ]
+}

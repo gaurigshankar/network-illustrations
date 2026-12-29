@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T126",
+  "inputs_hash": "sha256:228baaffc80a71feb481bdb9d211bc6e5c390e5f4fdd29e3854d7fb2d5d864c0",
+  "titles": [
+    "What Is a 3GPP Release? Why 4 Follows 99",
+    "Who Is 3GPP, and What Is a Release?",
+    "3GPP Releases Explained: From Release 99 to Release 4"
+  ],
+  "descriptions": {
+    "youtube": "Release 99 was the first 3GPP Release for 3G, and its 3G specifications used major version 3; after 3GPP dropped yearly Releases in September 2000, Release numbers followed the major versions of approved specifications, so Release 4 came next. 3GPP is a partnership of seven telecom standards organizations, and each Release gives developers a stable platform, with new functions coming later. This is a simplified overview of how the Releases are organized and named.\n\nSources: 3GPP web pages \"Introducing 3GPP\", \"Releases\" and \"Release 1999\"; 3GPP TR 21.900; 3GPP PCG#5 documents 08 and 10.\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "Release 99 was the first 3GPP Release for 3G, and its 3G specs used major version 3. In September 2000, 3GPP dropped yearly Releases and split Release 2000 into Release 4 and Release 5. Release numbers now follow the major versions of approved specs, so 4 came after 99."
+  },
+  "hashtags": [
+    "#3GPP",
+    "#Telecom",
+    "#3G",
+    "#UMTS",
+    "#UTRAN",
+    "#GSM",
+    "#NetworkEngineer",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Why Release 4 follows Release 99: in September 2000, 3GPP dropped yearly Releases, and Release 2000 was split into Release 4 and Release 5. The numbers follow the major versions of approved specifications: Release 99's 3G specifications used major version 3, so 4 came next. Sources: 3GPP PCG#5 documents 08 and 10, 3GPP TR 21.900, and the 3GPP Release 1999 page.",
+  "engagement_question": "Which 3GPP Release did you first work with?",
+  "references": [
+    "Introducing 3GPP, web page, opening paragraph: https://www.3gpp.org/about-us/introducing-3gpp",
+    "ATIS 3GPP, web page, opening paragraph: https://atis.org/international-partnerships/3gpp/",
+    "The 3GPP's System of Parallel Releases, web page, introduction: https://www.3gpp.org/specifications-technologies/releases",
+    "3GPP TR 21.900: Technical Specification Group working methods, clause 4.7, PDF page 21 (essential-corrections rule in the same clause; 'frozen' is also defined on PDF page 8): https://www.etsi.org/deliver/etsi_tr/121900_121999/121900/17.01.00_60/tr_121900v170100p.pdf",
+    "Release 1999, web page, Release 1999 description: https://www.3gpp.org/specifications-technologies/releases/release-1999",
+    "3GPP Specification Release Numbers, web page, 3GPP release topics: https://www.electronics-notes.com/articles/connectivity/3gpp/standards-releases.php",
+    "High Performance Browser Networking: Mobile Networks, Table 7-4, 3GPP release history: https://hpbn.co/mobile-networks/",
+    "PCG#5 document 08 (3GPP/PCG#5(00)08) on the release and version numbering scheme, note below the version table, PDF page 3: https://3gpp.org/ftp/pcg/PCG_05/Docs/PCG5_08.pdf",
+    "3GPP Specification Release Numbers, web page, introduction to releases: https://www.electronics-notes.com/articles/connectivity/3gpp/standards-releases.php",
+    "PCG#5 document 10 (3GPP/PCG#5(00)10), section on next Releases, Section 6, Next Releases, page 5: https://www.3gpp.org/ftp/PCG/PCG_05/Docs/PCG5_10.pdf#page=5",
+    "Release 1999, Release 1999 description: https://www.3gpp.org/specifications-technologies/releases/release-1999",
+    "3GPP TR 21.900: Technical Specification Group working methods, Tables 3 and 4, PDF pages 10-11: https://www.etsi.org/deliver/etsi_tr/121900_121999/121900/04.00.00_60/tr_121900v040000p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T126-who-is-3gpp-and-what-is/20261228T220242Z-c1f866/cover.png"
+}

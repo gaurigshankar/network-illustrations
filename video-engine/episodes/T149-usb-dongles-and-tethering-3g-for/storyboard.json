@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "topic_id": "T149",
+  "inputs_hash": "sha256:80ceabaa89b3444a04f8b6238e086822bc5a8a4512075118897dd87515caf08b",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about the order of commands and network procedures between a laptop, its modem and the network, not about places or radio paths."
+  },
+  "cover": {
+    "title_text": "Why does a laptop dial *99# for data?",
+    "scene_module": "sequence-diagram",
+    "params": {
+      "title": "Dial *99# for data?",
+      "actors": [
+        "Laptop",
+        "Modem"
+      ],
+      "messages": [
+        {
+          "t": 0,
+          "from": 0,
+          "to": 1,
+          "label": "*99#",
+          "sub": "For mobile data?"
+        }
+      ],
+      "states": [
+        {
+          "t": 0,
+          "actor": 0,
+          "label": "Why?"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Dial *99# for data?",
+        "actors": [
+          "Laptop",
+          "Modem"
+        ],
+        "messages": [
+          {
+            "t": 0.1,
+            "from": 0,
+            "to": 1,
+            "label": "*99#",
+            "sub": "Dialled for mobile data"
+          }
+        ],
+        "states": [
+          {
+            "t": 0.1,
+            "actor": 0,
+            "label": "Dials *99#"
+          },
+          {
+            "t": 3.4,
+            "actor": 0,
+            "label": "Why dial?"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Why dial *99# for mobile data?",
+      "visual": "Two lifelines, Laptop and Modem. '*99#' is shown large as the dialled message from the first moment, with the question under the laptop.",
+      "animation": "The *99# message travels from laptop to modem at once; the laptop's tag then turns into the question.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.8,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Release 99: packet data",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "TE",
+            "group": "3GPP TS 27.060"
+          },
+          {
+            "label": "MT"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.08,
+            "to": 0.92,
+            "kind": "up",
+            "label": "Laptop",
+            "t": 0.4
+          },
+          {
+            "row": 1,
+            "from": 0.08,
+            "to": 0.92,
+            "kind": "down",
+            "label": "Modem",
+            "t": 2.6
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "text": "Computer: the TE side"
+          },
+          {
+            "t": 2.6,
+            "text": "Mobile modem: the MT side"
+          },
+          {
+            "t": 4.6,
+            "text": "Defined: how they work"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "3GPP defines how computer and modem work together",
+      "visual": "Two rows over the same stretch of time, the laptop (TE) and the modem (MT), under the specification name: two parts that work side by side.",
+      "animation": "The laptop row fills first, then the modem row alongside it; the banner ends on their working together.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "To the laptop: dial-up",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Dial-compatibility",
+            "detail": "A mode of the mobile modem"
+          },
+          {
+            "t": 2.2,
+            "label": "Like a dial-up modem",
+            "detail": "Towards the computer"
+          },
+          {
+            "t": 4.3,
+            "label": "Normal call commands",
+            "detail": "V.250, as for a dial-up call"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "The modem plays an ordinary dial-up modem",
+      "visual": "Three stacked cards: the mode, how the modem behaves, and which commands it accepts.",
+      "animation": "The cards light one after another in step with the narration.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "The dial command",
+        "actors": [
+          "Laptop",
+          "Modem"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "ATD*99#",
+            "sub": "Requests packet service"
+          },
+          {
+            "t": 3.9,
+            "from": 1,
+            "to": 0,
+            "label": "CONNECT",
+            "sub": "The modem's answer"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "ATD*99#, then CONNECT",
+      "visual": "Two lifelines, laptop and modem: the dial command goes to the modem and CONNECT comes back.",
+      "animation": "The ATD*99# arrow travels first; the CONNECT arrow returns when the narration says the modem answers.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "The network side",
+        "nodes": [
+          {
+            "id": "m",
+            "kind": "phone",
+            "label": "Modem",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Network",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "m",
+            "to": "n"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "m",
+              "n"
+            ],
+            "text": "Modem attaches, if needed",
+            "kind": "packet"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "m",
+              "n"
+            ],
+            "text": "Activates IP (PDP) context",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.6,
+            "node": "m",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Modem handles attach and PDP context with the network",
+      "visual": "The modem and the mobile network: the modem carries out the attach, if needed, and then the context activation with the network. No question tags.",
+      "animation": "Two plain setup pulses travel from the modem to the network in the spoken order, then a tick lands on the modem.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.5,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Who does what",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "TE",
+            "group": "Laptop"
+          },
+          {
+            "label": "MT",
+            "group": "Modem"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.02,
+            "to": 0.26,
+            "kind": "up",
+            "label": "*99#",
+            "t": 0.3
+          },
+          {
+            "row": 1,
+            "from": 0.28,
+            "to": 0.63,
+            "kind": "down",
+            "label": "Attach",
+            "t": 1.6
+          },
+          {
+            "row": 1,
+            "from": 0.65,
+            "to": 0.99,
+            "kind": "down",
+            "label": "PDP",
+            "t": 2.4
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "The laptop dials *99#"
+          },
+          {
+            "t": 1.6,
+            "text": "Attach if needed, then PDP"
+          }
+        ],
+        "duration": 4.5
+      },
+      "on_screen_text": "Laptop dials. Modem: attach if needed, then PDP.",
+      "visual": "Two rows over time: the laptop's *99# comes first, then in the modem row two wide, labelled blocks, Attach (marked in the banner as only if needed) and PDP.",
+      "animation": "The *99# block appears in the laptop row; the banner then says 'Attach if needed' as the Attach and PDP blocks appear in order, each with its label, and hold to the end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

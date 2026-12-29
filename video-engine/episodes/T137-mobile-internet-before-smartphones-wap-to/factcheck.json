@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "topic_id": "T137",
+  "content_hash": "sha256:273e3bdf386e15ca723460029bb7a362029cf9986a1c619064ec1bd41cf49289",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: The last correction made b04 cite a source entry c08 that does not exist. Cite only entries that are in the research list; if b04 needs a new fact, add it to the list with its source and literal quote first, otherwise word b04 so that c05 supports it.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Beat 4 now cites c05 and nothing else, and no c08 appears anywhere in the story. The c05 excerpt (RFC 3481) says the WAP Forum revised its specifications to aim at convergence with Internet standards and that version 2.0 adopts TCP as its transport protocol, which supports the beat as worded. No new fact is needed, so the wording stays and no claim is added."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Mobile Internet Before Smartphones: WAP Explained",
+          "problem": "The title places WAP before smartphones, but early smartphones and WAP overlapped. Ericsson’s R380 was a smartphone with a WAP reader.",
+          "correction": "Mobile Internet Before Modern Smartphones: WAP Explained",
+          "source_url": "https://www.ericsson.com/4ac5ed/assets/local/about-ericsson/ericsson-history/contact-kontakten/documents/2000s/ericsson_contact_2000_16.pdf#page=7",
+          "locator": "Contact No. 16, 2000, page 7, “FACTS/R380”",
+          "source_quote": "The R380 is Ericsson’s first smartphone",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "The checker's R380 quote was not verified, so it is not used as evidence. However, no claim supports the title's statement that WAP came before smartphones. The wording is removed from the title rather than replaced with 'modern smartphones', which would also be unsourced."
+        },
+        {
+          "finding": "F2",
+          "where": "b04 (supporting claim c05)",
+          "severity": "minor",
+          "quote": "WAP 2.0 was a thorough revision that moved toward Internet standards and adopted TCP as its transport protocol.",
+          "problem": "“Its transport protocol” implies TCP was the only WAP 2.0 transport. WAP 2.0 also retained support for the legacy WAP stack. The narration’s “added support for TCP” is accurate.",
+          "correction": "WAP 2.0 moved toward Internet standards and added support for TCP alongside the legacy WAP stack.",
+          "source_url": "https://www.wapforum.org/what/WAPWhite_Paper1.pdf#page=7",
+          "locator": "WAP 2.0 Technical White Paper, page 7, “WAP Protocol Stack”",
+          "source_quote": "Both stacks are supported in WAP 2.0",
+          "quote_verified": true,
+          "action": "rejected",
+          "reason": "No story change is needed. The finding itself says the narration's 'added support for TCP' is accurate, and c05 supports it. The verified quote, 'Both stacks are supported in WAP 2.0', is consistent with that wording, which does not say TCP was the only transport. The story does not repeat c05's phrase 'its transport protocol'. The earlier citation of c08 is removed, so b04 and the fourth hook cite only existing claims."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'translator' a fair plain-language name for the WAP 1.x protocol gateway?",
+    "Is it acceptable to describe the gateway and content encoder as one box, given that WAP-210 lists them as separate proxy functions?",
+    "Is 'added support for TCP' clear enough for WAP 2.0, without suggesting that the WAP 1.x stack or its gateways vanished at once?"
+  ]
+}

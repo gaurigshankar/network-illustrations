@@ -1,0 +1,653 @@
+{
+  "schema_version": 1,
+  "topic_id": "T141",
+  "inputs_hash": "sha256:876b913d7795208fff465d18001939d3c44ddc62067ef0cf5aa2bf1d5e5e049d",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script compares a circuit-switched connection with speech carried in packets, which is about connection behaviour and not physical places."
+  },
+  "cover": {
+    "title_text": "3G voice: circuit or packets?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "3G voice: which way?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "t",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "at": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "m",
+          "kind": "msc",
+          "at": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "at": [
+            2,
+            2
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "t"
+        },
+        {
+          "from": "t",
+          "to": "r"
+        },
+        {
+          "from": "r",
+          "to": "m"
+        },
+        {
+          "from": "r",
+          "to": "s"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "m",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "s",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "3G voice: which way?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "msc",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "t"
+          },
+          {
+            "from": "t",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "m"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "m"
+            ],
+            "text": "Circuit-switched?",
+            "kind": "ask"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "s"
+            ],
+            "text": "Or speech in packets?",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2,
+            "node": "m",
+            "kind": "ask"
+          },
+          {
+            "t": 4,
+            "node": "s",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Circuit-switched, or packets?",
+      "visual": "A phone reaches the RNC through the Node B, and the path then branches to the MSC on one side and the SGSN on the other.",
+      "animation": "A request travels the MSC branch, then a packet travels the SGSN branch, each ending in a question mark.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 9.5,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Release 99: CS call",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "CS call",
+            "group": "Dedicated resources"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.15,
+            "to": 0.85,
+            "kind": "up",
+            "label": "Held",
+            "t": 2
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Circuit-switched connection"
+          },
+          {
+            "t": 2,
+            "text": "Allocated at setup"
+          },
+          {
+            "t": 5,
+            "text": "Released when it ends"
+          },
+          {
+            "t": 7.2,
+            "text": "The MSC handles CS service"
+          }
+        ],
+        "duration": 9.5
+      },
+      "on_screen_text": "Held from setup until release",
+      "visual": "A time line for one circuit-switched call with a single block marked Held, starting at setup and stopping at the end.",
+      "animation": "The empty time line appears, the held block arrives at setup, and the banner moves on to release and then the MSC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "From Release 5: IMS",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "server",
+            "label": "IMS control",
+            "at": [
+              1,
+              1
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "o",
+            "kind": "phone",
+            "label": "Other end",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "t"
+          },
+          {
+            "from": "t",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          },
+          {
+            "from": "g",
+            "to": "i"
+          },
+          {
+            "from": "g",
+            "to": "o",
+            "label": "Voice media",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "s",
+              "g",
+              "i"
+            ],
+            "text": "IMS signalling: PS domain",
+            "kind": "packet"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "s",
+              "g",
+              "o"
+            ],
+            "text": "Voice media: to other end",
+            "kind": "packet"
+          },
+          {
+            "t": 4.8,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "s",
+              "g",
+              "o"
+            ],
+            "text": "Like some CS services",
+            "kind": "packet"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "IMS: some CS-like services over packets",
+      "visual": "The packet branch from phone through Node B, RNC, SGSN and GGSN, then splitting: a signalling branch to IMS control and a voice media path on to the other endpoint.",
+      "animation": "Signalling packets travel to IMS control first, then voice packets travel past the split to the other end without entering IMS control.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Example: IMS call setup",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Reserve",
+            "sub": "UE starts it, during setup"
+          },
+          {
+            "t": 2.4,
+            "from": 0,
+            "to": 1,
+            "label": "Speech pkt 1",
+            "sub": "Example: routed via path A"
+          },
+          {
+            "t": 4,
+            "from": 0,
+            "to": 1,
+            "label": "Speech pkt 2",
+            "sub": "Example: may go via path B"
+          }
+        ],
+        "states": [
+          {
+            "t": 0.4,
+            "actor": 0,
+            "label": "Call setup"
+          },
+          {
+            "t": 2.4,
+            "actor": 0,
+            "label": "Media flows"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Example: reserve during setup, then speech packets",
+      "visual": "An example procedure between phone and network: the phone's resource reservation arrow sits first, during call setup, and two speech packets follow below it.",
+      "animation": "The phone starts the reservation during setup, then its state changes to media flowing and two speech packets go out, each noted with a different example path.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04",
+        "c05",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Circuit or packets",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "msc",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "server",
+            "label": "IMS control",
+            "at": [
+              1,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "o",
+            "kind": "phone",
+            "label": "Other end",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "t"
+          },
+          {
+            "from": "t",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "m"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          },
+          {
+            "from": "g",
+            "to": "i"
+          },
+          {
+            "from": "g",
+            "to": "o",
+            "label": "Voice media",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "m"
+            ],
+            "text": "CS: dedicated resources",
+            "kind": "ok"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "s",
+              "g",
+              "o"
+            ],
+            "text": "Packets: routes may differ",
+            "kind": "packet"
+          },
+          {
+            "t": 4.8,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "s",
+              "g",
+              "o"
+            ],
+            "text": "Can reserve for QoS too",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2,
+            "node": "m",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "CS: dedicated resources. IMS packets: can reserve too",
+      "visual": "The opening map with the Node B in place, now with the packet branch running through SGSN and GGSN to the other endpoint, and IMS control on a separate signalling branch.",
+      "animation": "The circuit-switched path to the MSC lights and is ticked, then voice packets travel the media path to the other end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

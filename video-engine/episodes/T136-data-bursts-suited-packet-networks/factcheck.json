@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "topic_id": "T136",
+  "content_hash": "sha256:3008caf49e635462a449f05fa4cef10b7a82ae7ea15a5bad85e96e14d1613e95",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "minor",
+          "quote": "Even the download before it is a bursty sequence of packets.",
+          "problem": "The ETSI model allows a packet call to contain several packets, but does not require every download to be a bursty sequence. It also allows a single-packet case.",
+          "correction": "In the ETSI model, a download can itself contain a bursty sequence of packets.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101112/03.02.00_60/tr_101112v030200p.pdf#page=34",
+          "locator": "Annex B, packet service traffic model, PDF page 34",
+          "source_quote": "An extreme case would be that the packet call contains a single large packet.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows the ETSI model also allows a packet call with a single large packet, and the c03 excerpt says only that several packets 'may' be generated. Beat 2 now says the download 'can be' a bursty sequence of packets. Two alternative hooks were softened in the same way."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Each phone's data flow is temporary, kept only while its transfer lasts.",
+          "problem": "In the context of a page download, this can imply that one temporary block flow (TBF) corresponds exactly to the whole page transfer. A TBF is a unidirectional radio connection carrying one or more LLC PDUs; the cited specification does not establish a one-to-one mapping to a web page or its download.",
+          "correction": "For a radio transfer, GPRS uses a temporary block flow, or TBF, which carries data in one direction.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf#page=45",
+          "locator": "GSM 03.64 Release 1999, clause 6.6.4.2, PDF page 45",
+          "source_quote": "support the unidirectional transfer of LLC PDUs on packet data physical channels.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted in narrowed form. The c05 excerpt supports 'temporary' and 'only for the duration of the data transfer', but not a one-to-one match between a flow and a phone's page download. Beat 4 now says 'Over the radio, each data flow is temporary, kept only while a transfer lasts', which drops 'each phone's' and 'its transfer'. The suggested wording on direction was not added, because the story does not need it and it would drop the point about duration. The picture's TBF label can stay, but it should not suggest that one flow equals one web page."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "Web downloads are bursty and followed by reading time",
+          "problem": "This presents the ETSI traffic model as a rule for every web download. The model describes a reading interval between packet calls and allows packet calls with different packet counts.",
+          "correction": "In the ETSI web traffic model, a download can contain bursts of packets and be followed by reading time.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101112/03.02.00_60/tr_101112v030200p.pdf#page=33",
+          "locator": "Annex B, packet service traffic model, PDF page 33",
+          "source_quote": "During a packet call several packets may be generated",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c02 and c03 excerpts describe a traffic model, not every web download. The description now attributes this to the ETSI web traffic model and says a download 'can be' bursty. The flow wording in both the description and the caption was also aligned with the F2 fix."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c06"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it fair to say the shared channel can carry data for other phones during one user's reading time, given that release of the temporary flow may be delayed in some networks?",
+    "Is 'data flow' a clear enough plain-language name for a Temporary Block Flow, given that a flow applies to one direction and need not match a whole page download?"
+  ]
+}

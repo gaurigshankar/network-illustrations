@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "topic_id": "T126",
+  "inputs_hash": "sha256:228baaffc80a71feb481bdb9d211bc6e5c390e5f4fdd29e3854d7fb2d5d864c0",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The change away from calendar-year names explains why the next release was not called Release 2000, but it does not explain why it was called Release 4. The answer omits the adopted numbering rule: release names would correspond to specification major-version numbers. Release 99’s 3G specifications used version 3; the next release used version 4. The YouTube and final published descriptions make the same incomplete causal explanation.",
+          "fix": "3GPP moved away from year-based names and aligned release numbers with specification major versions: Release 99’s 3G specifications were version 3, so the next release was Release 4.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "A specification version has multiple fields, such as 4.7.1; the Release number corresponds to the major field, not the entire version. The general rule also applies once a specification is under change control. Draft specifications can have major versions 0, 1 or 2.",
+          "fix": "On-screen: “From Release 4: number = spec’s major version”. Narration: “Release 99’s 3G specs used major version 3. The next Release used major version 4, so it was called Release 4.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This YouTube wording, and the similar Instagram wording “Numbers now follow specification versions,” omit the distinction between a specification’s complete version and its major field. The rule applies to specifications under change control.",
+          "fix": "Use: “From Release 4 onward, the Release number matches the major version of specifications under change control.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The statement also appears in equivalent form in the YouTube description and the final published text. It omits the condition shown in b06: the major version identifies the Release once a specification is approved and under change control. Draft specifications use major versions 0, 1 or 2, regardless of their intended Release.",
+          "fix": "For specifications under change control, the major version identifies the Release: the Release 99 3G specifications used major version 3, followed by Release 4 specifications with major version 4.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "In the UTRAN diagram, the \"New: UTRAN\" label runs into the left edge of the RNC box and the link below it, so the label looks crowded and partly collides.",
+          "fix": "Move \"New: UTRAN\" lower or further left inside the dashed frame, or narrow the RNC box, leaving a clear gap.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The timeline row labels (\"Release\" here, \"Planned\" in b05, \"3G specs\" and \"Release\" in b06) are very small and hard to read on a phone, and \"Release\" is visibly smaller than \"Later\" beside it.",
+          "fix": "Set all row labels to one larger size, at least the size of \"Later\", narrowing the bar tracks slightly if needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The narration says Release 99 \"built on GSM\", but the picture shows only two clouds labelled \"CS core\" and \"PS core\". Nothing on screen says GSM, so a new viewer cannot tell these are the reused part.",
+          "fix": "Add a short label such as \"From GSM/GPRS\" by the two cores as \"GSM\" is spoken, to contrast with \"New: UTRAN\".",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "At 39.97s the caption says \"so 4 followed\" and the banner says \"Major 4, so Release 4\", but the Release row under 4.x.y is still empty. The answer to the opening question lands late.",
+          "fix": "Fill in Rel-4 under 4.x.y as \"4\" is spoken, at the latest, and hold the completed picture (Rel-99 to 3.x.y, Rel-4 to 4.x.y) for at least a second before the end.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T122",
+  "inputs_hash": "sha256:ff08f6b6d8fc497ad6f8f1e165602614629595df8f1e9627b899df17aea3dada",
+  "titles": [
+    "GPRS and EDGE Explained: Packet Data on 2G",
+    "How GPRS Carried Packet Data on a 2G Network",
+    "GPRS vs EDGE: From 2G Data to 3G"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99, GPRS lets a 2G phone send and receive data as packets, end to end, and the cell can split its channels dynamically between GPRS and circuit-switched services (described here from Release 4 text). EDGE's 8PSK modulation carries three bits in each symbol. NTT DoCoMo launched commercial 3G in the Tokyo area in October 2001, and the first commercial EDGE network came later, in June 2003. This is a simplified view of how the radio channels are shared.\n\nSources: 3GPP TS 22.060 (Release 99), 3GPP TS 43.064 (Release 4), 3GPP TS 45.004 (Release 4), ITU News issue 2001/10, and the 3GPP partner news article \"More than 500 EDGE Networks Worldwide\".\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99, GPRS lets a 2G phone send and receive data as packets, on channels shared with other GPRS phones. EDGE's 8PSK modulation carries three bits in each symbol. NTT DoCoMo launched commercial 3G in the Tokyo area in October 2001, before the first commercial EDGE network in June 2003."
+  },
+  "hashtags": [
+    "#GPRS",
+    "#EDGE",
+    "#2G",
+    "#3G",
+    "#GSM",
+    "#Telecom",
+    "#HopByBit"
+  ],
+  "pinned_comment": "Launch dates used here: NTT DoCoMo's commercial 3G service in the Tokyo area on 1 October 2001 (ITU News), and the first commercial EDGE network in June 2003 (3GPP partner news).",
+  "engagement_question": "Did you expect the first commercial EDGE network to come after NTT DoCoMo's 3G launch?",
+  "references": [
+    "3GPP TS 22.060: GPRS; Service description; Stage 1, clause 4 (Main concepts), PDF page 12: https://www.etsi.org/deliver/etsi_ts/122000_122099/122060/03.05.00_60/ts_122060v030500p.pdf",
+    "TELCOM 2720 slides 10: 2G comparison and evolution, PDF page 6: https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+    "3GPP TS 43.064: Overall description of the GPRS radio interface; Stage 2, clause 6.1.1, PDF page 16: https://www.etsi.org/deliver/etsi_ts/143000_143099/143064/04.05.00_60/ts_143064v040500p.pdf",
+    "3GPP TS 45.004: Modulation, clause 3.2, PDF page 8: https://www.etsi.org/deliver/etsi_ts/145000_145099/145004/04.02.00_60/ts_145004v040200p.pdf",
+    "TELCOM 2720 slides 10: 2G comparison and evolution, PDF page 19: https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+    "ITU News: IMT-2000 (issue 2001/10), web article, paragraph on the ITU-R meeting: https://www.itu.int/itunews/issue/2001/10/imt2000.html",
+    "More than 500 EDGE Networks Worldwide (partner news), web article body: https://3gpp.org/news-events/partner-news/more-than-500-edge-networks-worldwide",
+    "High Performance Browser Networking: Mobile Networks, section on 2.5G/2.75G: https://hpbn.co/mobile-networks/"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T122-gprs-and-edge-the-bridge-between/20261228T211738Z-92a919/cover.png"
+}

@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "topic_id": "T138",
+  "inputs_hash": "sha256:1cb07ccd545d5fc96ce762f50a479f21116849a994ef4108e2c3e88943833e3f",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about definitions and a comparison of traffic classes, with nothing physical such as place, distance or radio paths."
+  },
+  "cover": {
+    "title_text": "Email in two 3G QoS classes. Why?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "One app, two classes?",
+      "nodes": [
+        {
+          "id": "m",
+          "kind": "server",
+          "label": "Mail server",
+          "at": [
+            1,
+            0.3
+          ],
+          "t": 0
+        },
+        {
+          "id": "a",
+          "kind": "phone",
+          "label": "Email in use",
+          "at": [
+            0,
+            2.3
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "phone",
+          "label": "Bg download",
+          "at": [
+            2,
+            2.3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "m",
+          "to": "a",
+          "dashed": true
+        },
+        {
+          "from": "m",
+          "to": "b",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "a",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "b",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "One app, two classes?",
+        "nodes": [
+          {
+            "id": "m",
+            "kind": "server",
+            "label": "Mail server",
+            "at": [
+              1,
+              0.3
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Email in use",
+            "at": [
+              0,
+              2.3
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Bg download",
+            "at": [
+              2,
+              2.3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "m",
+            "to": "a",
+            "dashed": true
+          },
+          {
+            "from": "m",
+            "to": "b",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "m",
+              "a"
+            ],
+            "text": "Email someone is using",
+            "kind": "packet"
+          },
+          {
+            "t": 2.2,
+            "route": [
+              "m",
+              "b"
+            ],
+            "text": "Email fetched in background",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.2,
+            "node": "a",
+            "kind": "ask"
+          },
+          {
+            "t": 4.5,
+            "node": "b",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Email, two 3G classes. What does a class describe?",
+      "visual": "A mail server with dashed links to two phones, one using email and one downloading it in the background.",
+      "animation": "A packet travels to each phone in turn, then question marks appear on both.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Release 99: four classes",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "UMTS QoS",
+            "detail": "Release 99 traffic classes"
+          },
+          {
+            "t": 2.9,
+            "label": "Conversational",
+            "detail": "Class 1 of 4"
+          },
+          {
+            "t": 3.6,
+            "label": "Streaming",
+            "detail": "Class 2 of 4"
+          },
+          {
+            "t": 4.3,
+            "label": "Interactive",
+            "detail": "Class 3 of 4"
+          },
+          {
+            "t": 5,
+            "label": "Background",
+            "detail": "Class 4 of 4"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "UMTS Release 99: four traffic classes",
+      "visual": "A header card followed by the four traffic class cards.",
+      "animation": "Each class card lights as its name is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.6,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Delay sensitivity",
+        "note": "The main difference between classes",
+        "labels": [
+          "Convers.",
+          "Others",
+          "Backgr."
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 2.4,
+                "color": "red"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 3.9,
+                "color": "green"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.4,
+            "text": "How delay-sensitive?"
+          },
+          {
+            "t": 2.4,
+            "text": "Conversational: very"
+          },
+          {
+            "t": 3.9,
+            "text": "Background: the least"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Main difference: delay sensitivity",
+      "visual": "A lamp panel marking the two ends of delay sensitivity, conversational and background.",
+      "animation": "The conversational lamp lights when named, then the background lamp, each with its readout line.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Email, two classes",
+        "nodes": [
+          {
+            "id": "m",
+            "kind": "server",
+            "label": "Mail server",
+            "at": [
+              1,
+              0.3
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Email in use",
+            "at": [
+              0,
+              2.3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Bg download",
+            "at": [
+              2,
+              2.3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "m",
+            "to": "a",
+            "dashed": true
+          },
+          {
+            "from": "m",
+            "to": "b",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "a",
+              "m"
+            ],
+            "text": "Interactive email",
+            "kind": "ask"
+          },
+          {
+            "t": 1.5,
+            "route": [
+              "m",
+              "a"
+            ],
+            "text": "Fits: Interactive class",
+            "kind": "ok"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "m",
+              "b"
+            ],
+            "text": "Background email download",
+            "kind": "packet"
+          },
+          {
+            "t": 4.5,
+            "route": [
+              "m",
+              "b"
+            ],
+            "text": "Fits: Background class",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.2,
+            "node": "a",
+            "kind": "ok"
+          },
+          {
+            "t": 5.2,
+            "node": "b",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "Interactive use vs background download",
+      "visual": "The same map: an interactive exchange with one phone, a background download to the other.",
+      "animation": "A request and reply run on the first link, then a download runs on the second; each phone gets a tick.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Same email, two classes",
+        "nodes": [
+          {
+            "id": "m",
+            "kind": "server",
+            "label": "Mail server",
+            "at": [
+              1,
+              0.3
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "Interactive",
+            "at": [
+              0,
+              2.3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Background",
+            "at": [
+              2,
+              2.3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "m",
+            "to": "a",
+            "dashed": true
+          },
+          {
+            "from": "m",
+            "to": "b",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "m",
+              "a"
+            ],
+            "text": "Class: a bearer attribute",
+            "kind": "packet"
+          },
+          {
+            "t": 2.5,
+            "route": [
+              "m",
+              "b"
+            ],
+            "text": "App type it is optimised for",
+            "kind": "packet"
+          },
+          {
+            "t": 5.4,
+            "route": [
+              "m",
+              "a"
+            ],
+            "text": "Email in use: Interactive",
+            "kind": "packet"
+          },
+          {
+            "t": 6.9,
+            "route": [
+              "m",
+              "b"
+            ],
+            "text": "Bg download: Background",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 6.3,
+            "node": "a",
+            "kind": "ok"
+          },
+          {
+            "t": 7.8,
+            "node": "b",
+            "kind": "ok"
+          }
+        ],
+        "duration": 8.5
+      },
+      "on_screen_text": "Class = the app type a bearer is optimised for",
+      "visual": "The email map with each phone labelled by its class: Interactive for email in use, Background for the download.",
+      "animation": "Packets travel as the definition is stated, then each phone's use and class are named and it gets a matching tick; the video ends with both labels and ticks visible.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    }
+  ]
+}

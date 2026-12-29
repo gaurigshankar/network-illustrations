@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T133",
+  "inputs_hash": "sha256:fbc93532bd3ffab832f5256a8c2ae9dea0952ebde8372780b6fc722ab021c83c",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The title says 3G was necessary, but the cited Release 99 specification also supports simultaneous GPRS and other GSM services in 2G class A mode. The video itself acknowledges that 2G worked.",
+          "fix": "Why 3G Suited Early Smartphones Better Than 2G",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "This on-screen statement generalizes the class B restriction to 2G as a whole. GSM GPRS class A also supports simultaneous services, even though the timeline's group label correctly identifies class B.",
+          "fix": "2G class B: one at a time",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The specification gives interactive web browsing as an example suited to the interactive QoS class. The narration and picture’s “Interactive” tag can imply that all browsing traffic is necessarily assigned that class.",
+          "fix": "In Release 99, interactive web browsing is an example of traffic suited to the interactive QoS class. Label the picture “Interactive class example.”",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "At 16.68s the travelling envelope and '?' message sit right against the 'MSC: calls' and 'SGSN: data' labels, so the icons and text crowd each other.",
+          "fix": "Start the message paths below the labels, or move the labels above the MSC and SGSN icons.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The 'GPRS: order of 384 kbit/s' line is noticeably smaller than the matching 'Order of 2 Mbit/s' line, so the figure being compared is harder to read on a phone.",
+          "fix": "Set both rate lines at the same size, wrapping or shortening the GSM/EDGE line if needed.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "At 33.76s the two-line caption sits almost against the bottom of the '3G suited smartphones better' box, which repeats the same words.",
+          "fix": "Move the box up to leave a clear gap above the caption, or remove the duplicate box text for this line.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The call is drawn as a mail envelope, which a cold viewer reads as an email or text message rather than a voice call. The same envelope is used for the call in b04.",
+          "fix": "Use a handset icon on the travelling call token in b01 and b04, in the call colour.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

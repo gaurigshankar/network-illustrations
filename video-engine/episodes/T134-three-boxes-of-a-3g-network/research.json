@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "topic_id": "T134",
+  "inputs_hash": "sha256:a33c624e01588852c14651674703a3fdb843402946d491438b9f23e10572b2b2",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The first split in UMTS is between the user equipment (the phone or terminal) and the infrastructure. The radio interface between them is called Uu.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.101: General UMTS Architecture",
+        "publication": "ETSI TS 123 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123101/03.01.00_60/ts_123101v030100p.pdf",
+        "locator": "clause 5.1, PDF page 8",
+        "excerpt": "the reference point between the user equipment domain and the infrastructure domain is termed the \"uu\" reference point (umts radio interface).",
+        "version": "3.1.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b53ad263c89fa7d8b8a192076aec8680955b3da8449ed2a345f9f9c7e4f02204"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.5.1, Figure 1, PDF page 7",
+          "excerpt": "------ uu ----------- iu ----------- gn ----------- gi | mt |--+--| utran |--+--| sgsn |--+--| ggsn",
+          "version": "RFC 3314",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The infrastructure is split again into an access network, which is in direct contact with the user equipment, and a core network. That gives the three boxes: UE, access network (UTRAN) and core.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.101: General UMTS Architecture",
+        "publication": "ETSI TS 123 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123101/03.01.00_60/ts_123101v030100p.pdf",
+        "locator": "clause 5.3, PDF page 9",
+        "excerpt": "the infrastructure domain is further split into the access network domain, which is characterised by being in direct contact with the user equipment and the core network domain.",
+        "version": "3.1.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b53ad263c89fa7d8b8a192076aec8680955b3da8449ed2a345f9f9c7e4f02204"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "ue (user equipment) that interfaces with the user utran (umts terrestrial radio access network) handles all radio related functionality",
+          "version": "Slides 12",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The user equipment box has two parts: the mobile equipment (ME) and the USIM.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.101: General UMTS Architecture",
+        "publication": "ETSI TS 123 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123101/03.01.00_60/ts_123101v030100p.pdf",
+        "locator": "clause 5.2, PDF page 8",
+        "excerpt": "the user equipment is further sub-divided in to the mobile equipment domain (me) and the user services identity module domain (usim).",
+        "version": "3.1.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b53ad263c89fa7d8b8a192076aec8680955b3da8449ed2a345f9f9c7e4f02204"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "is a smart card that holds the subscriber identity, subscribed services, authentication and encryption keys",
+          "version": "Slides 12",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "UTRAN is a set of Radio Network Subsystems (RNS) connected to the core network through the Iu interface. Each RNS is one Radio Network Controller (RNC) plus one or more Node Bs.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 6, PDF page 12",
+        "excerpt": "the utran consists of a set of radio network subsystems connected to the core network through the iu. a rns consists of a radio network controller and one or more node bs.",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.5.1, PDF page 9",
+          "excerpt": "the utran comprises radio access network controllers (rnc) and the utran base stations.",
+          "version": "RFC 3314",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The core network provides the network features and telecom services. This includes managing where users are, controlling services, and switching and transmitting signalling and user data.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.101: General UMTS Architecture",
+        "publication": "ETSI TS 123 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123101/03.01.00_60/ts_123101v030100p.pdf",
+        "locator": "clause 5.3.2, PDF page 10",
+        "excerpt": "the support provided includes functionality such as the management of user location information, control of network features and services, the transfer (switching and transmission) mechanisms for signalling and for user generated information.",
+        "version": "3.1.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b53ad263c89fa7d8b8a192076aec8680955b3da8449ed2a345f9f9c7e4f02204"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 2",
+          "excerpt": "cn (core network) is responsible for transport functions such as switching and routing calls and data, tracking users",
+          "version": "Slides 12",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The UMTS architecture can be divided into two main domains, packet switched (PS) and circuit switched (CS). On a diagram these belong on the core side.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+        "publication": "IETF",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+        "locator": "section 1.5.1, PDF page 7",
+        "excerpt": "the umts architecture can be divided into two main domains -- the packet switched (ps) domain, and the circuit switched (cs) domain.",
+        "version": "RFC 3314 (Informational)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:36121a73f27c7c9963fdf567f12df29923be85ca593b84fac853c57f1ee3eb8b"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "the core network (cn) and the interface iu are separated into two logical domains: • circuit switched domain (csd)",
+          "version": "Slides 12",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "The split is deliberate: it helps separate radio access functions from the rest, so the core's functions may be used with any access technique.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.101: General UMTS Architecture",
+        "publication": "ETSI TS 123 101",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123101/03.01.00_60/ts_123101v030100p.pdf",
+        "locator": "clause 5.3, PDF page 9",
+        "excerpt": "the access network domain comprises roughly the functions specific to the access technique, while the functions in the core network domain may potentially be used with information flows using any access technique.",
+        "version": "3.1.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b53ad263c89fa7d8b8a192076aec8680955b3da8449ed2a345f9f9c7e4f02204"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Node B is the whole radio network.' In UTRAN the radio network is Node Bs plus RNCs, grouped into Radio Network Subsystems (TS 25.401 clause 6).",
+    "'UE means just the handset.' In TS 23.101 the UE is split into the mobile equipment and the USIM.",
+    "'The core is one box for one kind of traffic.' It has circuit-switched and packet-switched domains. Draw MSC and SGSN/GGSN separately if the core is opened up.",
+    "RFC 3314 (PDF page 9) calls the UE, SGSN and GGSN 'GPRS core network elements'. The UE is not part of the core, so do not reuse that sentence.",
+    "The RFC 3314 figure shows only the packet side (UE-UTRAN-SGSN-GGSN). Do not present it as the whole 3G core."
+  ],
+  "surprising_facts": [
+    "The access/core split was designed so the core could potentially serve any access technique, not only UMTS radio (TS 23.101 clause 5.3).",
+    "The names differ between documents. TS 23.101 Rel-99 says 'user services identity module', while RFC 3314 says 'universal subscriber identity module' for USIM. RFC 3314 also expands UTRAN as 'universal terrestrial radio access network', while the Pittsburgh slides say 'UMTS terrestrial radio access network'. Avoid spelling these out on screen, or use UMTS Terrestrial Radio Access Network for UTRAN."
+  ],
+  "visual_opportunities": [
+    "Draw three boxes left to right, UE, UTRAN and CN, with the links labelled Uu and Iu. TS 25.401 Figure 1 (clause 5.1) has this layout.",
+    "Start with two blocks (user equipment and infrastructure), then split the infrastructure into access network and core.",
+    "Zoom into the UE box to show the ME with a removable smart card (USIM).",
+    "Zoom into UTRAN to show two RNSs, each an RNC with several Node Bs, linked to the core by Iu.",
+    "Split the core box into a CS lane and a PS lane as a teaser for later episodes.",
+    "Swap the access box for a different one while the core stays put, to show why the split exists. Keep it generic, because the spec says 'may potentially'."
+  ]
+}

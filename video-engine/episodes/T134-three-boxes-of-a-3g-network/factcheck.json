@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "topic_id": "T134",
+  "content_hash": "sha256:3747f240d469f5cdbbb1e76cbd276c02a588a57028009682517acf181997e9df",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: The pictures of b03 and b05 were set by hand; keep them exactly: the UTRAN label is clear of the Uu link, and the last highlight is on the radio network. Keep the story and the other pictures.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note asks for no story change. The story is returned unchanged. For the storyboard step: keep the pictures of b03 and b05 exactly as they are (UTRAN label clear of the Uu link, last highlight on the radio network) and keep the other pictures too."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "\"kind\":\"rnc\",\"label\":\"Radio net\"; \"from\":\"p\",\"to\":\"u\",\"label\":\"Uu\"",
+          "problem": "The final diagram uses an RNC picture as the radio network and connects the phone directly to it over Uu. After b03 identifies the RNC as a component of UTRAN, this can teach the wrong radio path: the Node B handles radio transmission and reception to and from the UE.",
+          "correction": "Use a generic UTRAN box for the middle element, or show UE — Uu — Node B — Iub — RNC — Iu — core.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+          "locator": "3GPP TS 25.401 Release 99, clause 3.1, PDF page 8",
+          "source_quote": "Node B: logical node in the RNS responsible for radio transmission / reception in one or more cells to/from the UE",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.401 quote says the Node B is the part responsible for radio transmission and reception to and from the UE, so an RNC picture joined to the phone by Uu shows the wrong radio path and conflicts with b03. This is a picture fault only: in b05 the storyboard should draw the middle element as a generic UTRAN box (not an RNC icon), or show UE, Uu, Node B, Iub, RNC, Iu, core with the Node B and RNC inside the UTRAN outline. The narration never says the phone connects to the RNC, so the story text is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c07"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it acceptable to use \"phone\" for the UE here, given that the UE is formally the mobile equipment plus the USIM?",
+    "Is \"Radio-specific functions sit roughly in the middle\" a fair short form of the TS 23.101 clause 5.3 wording on functions specific to the access technique?"
+  ]
+}

@@ -55,18 +55,18 @@
           "title": "What is 3G, really? UMTS, WCDMA and HSPA in plain words",
           "idea": "Separate the marketing label 3G from UMTS (the system), WCDMA (the radio) and HSPA (the speed upgrade).",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T119",
+          "episode_folder": "T119-what-is-3g-really-umts-wcdma"
         },
         {
           "id": "3G-01-02",
           "title": "2G recap: GSM was built for circuit-switched voice",
           "idea": "GSM was optimised for circuit-switched voice; SMS travels over signalling; circuit-switched data reserved a traffic channel.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T120",
+          "episode_folder": "T120-2g-recap-gsm-was-built-for",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -74,9 +74,9 @@
           "title": "Why circuit-switched data was inefficient for bursty traffic",
           "idea": "A circuit-switched data call held a traffic channel (a time slot, not a whole carrier) for the whole session, while web traffic comes in bursts.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T121",
+          "episode_folder": "T121-circuit-switched-data-was-inefficient-for",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -84,18 +84,18 @@
           "title": "GPRS and EDGE: the bridge between 2G and 3G",
           "idea": "Packet data arrived on the 2G network (GPRS) and EDGE sped up the radio before 3G.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T122",
+          "episode_folder": "T122-gprs-and-edge-the-bridge-between"
         },
         {
           "id": "3G-01-05",
           "title": "What 3G set out to fix: common goals, not one radio standard",
           "idea": "Shared goals (packet data, higher rates, internet access) pursued by a family of technologies, not one global air interface.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T123",
+          "episode_folder": "T123-what-3g-set-out-to-fix",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -103,9 +103,9 @@
           "title": "IMT-2000: the ITU's list of what counts as 3G",
           "idea": "IMT-2000 is the ITU's family of requirements; several technologies were accepted. Play this before 01-07.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T124",
+          "episode_folder": "T124-imt-2000-the-itu-s-list",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -113,9 +113,9 @@
           "title": "Two 3G families: UMTS and CDMA2000",
           "idea": "Both families are CDMA-based but they are different systems from different bodies; do not imply they interoperate.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T125",
+          "episode_folder": "T125-two-3g-families-umts-and-cdma2000",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -123,9 +123,9 @@
           "title": "Who is 3GPP, and what is a Release?",
           "idea": "3GPP writes the specs in numbered Releases. Release 99 is the first 3GPP 3G release (the WCDMA/UTRAN baseline); UMTS work predates the release naming.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T126",
+          "episode_folder": "T126-who-is-3gpp-and-what-is",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -133,9 +133,9 @@
           "title": "The 3G Release timeline: R99, R5 HSDPA, R6 HSUPA, R7 HSPA+",
           "idea": "One line each with the exact mapping and no speed hype. Mechanisms are explained in later Shorts (03-16, 04-10, 06-09).",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T127",
+          "episode_folder": "T127-3g-release-timeline-r99-r5-hsdpa",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -143,9 +143,9 @@
           "title": "Why WCDMA needed a new 5 MHz radio carrier, even when operators refarmed spectrum",
           "idea": "New 5 MHz carriers could sit in new paired bands or in refarmed bands such as 900 MHz; GSM radio could not simply be upgraded.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T128",
+          "episode_folder": "T128-wcdma-needed-a-new-5-mhz",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -153,9 +153,9 @@
           "title": "Voice and data on one network: how 3G split them",
           "idea": "Circuit domain for voice, packet domain for data, side by side.",
           "accuracy_risk": "low",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T129",
+          "episode_folder": "T129-voice-and-data-on-one-network",
           "links": "bridge to Chapter 2"
         },
         {
@@ -163,9 +163,9 @@
           "title": "What changed in Release 99: UTRAN plus CS and PS core domains",
           "idea": "The new radio network (UTRAN) joined a circuit-switched and a packet-switched core domain.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T130",
+          "episode_folder": "T130-what-changed-in-release-99-utran",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -174,9 +174,9 @@
           "title": "Always-on data: the idea behind a packet session",
           "idea": "A PDP context is session state in the packet core and can stay active while the phone releases its dedicated radio connection (RRC DCH); always-on does not mean always radio-connected.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T131",
+          "episode_folder": "T131-always-on-data-the-idea-behind",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -184,29 +184,29 @@
           "title": "Attach, PDP context and radio connection: three different things",
           "idea": "Registration, an IP session and a radio link are separate states; set up the vocabulary for Chapter 2.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T132",
+          "episode_folder": "T132-attach-pdp-context-and-radio-connection",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
         {
           "id": "3G-01-13",
           "title": "Why early smartphones needed 3G",
-          "idea": "Apps assumed always-on IP access; connect this to the data design, not to brand history.",
+          "idea": "What early smartphone apps asked of a mobile network and what Release 99 3G was specified to offer beyond GPRS and EDGE. Useful facts to prove: web browsing as interactive traffic and email download as background traffic (TS 23.107); the bit rates 3G was required to support compared with GPRS and EDGE; using a voice call and packet data at the same time (PS/CS mode, TS 23.060). Open with a person using a phone, for example loading a full web page or browsing during a call. Early smartphones also ran on 2G, so say 3G suited them better, never that they could not work without it. No brand history. Quote speeds only as specification requirements, never as typical speeds. Other videos already ask whether a data session survives without a radio link: do not ask, answer or mention PMM-IDLE here.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T133",
+          "episode_folder": "T133-early-smartphones-needed-3g"
         },
         {
           "id": "3G-01-14",
           "title": "The three boxes of a 3G network: phone, radio network, core",
           "idea": "UE, UTRAN and core network: the map for the rest of the series.",
           "accuracy_risk": "low",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T134",
+          "episode_folder": "T134-three-boxes-of-a-3g-network",
           "links": "bridge to Chapter 2"
         }
       ],
@@ -699,36 +699,36 @@
           "title": "What you could do on 3G: browsing, email, video calls",
           "idea": "A sourced list of early 3G services and what each needed.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T135",
+          "episode_folder": "T135-what-you-could-do-on-3g"
         },
         {
           "id": "3G-04-12",
           "title": "Why data bursts suited packet networks",
           "idea": "Web traffic is bursty; packet sessions share capacity.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T136",
+          "episode_folder": "T136-data-bursts-suited-packet-networks"
         },
         {
           "id": "3G-04-04",
           "title": "Mobile internet before smartphones: WAP to full web",
           "idea": "WAP, then HTML browsers; tie to sourced history only.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T137",
+          "episode_folder": "T137-mobile-internet-before-smartphones-wap-to"
         },
         {
           "id": "3G-04-07",
           "title": "3G QoS classes: four traffic classes, not app categories",
           "idea": "Conversational, streaming, interactive, background are abstractions with attributes; apps do not map one to one.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T138",
+          "episode_folder": "T138-3g-qos-classes-four-traffic-classes",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -736,9 +736,9 @@
           "title": "RAB and QoS: how a service request becomes a radio bearer",
           "idea": "Service request, QoS attributes, RAB, radio bearer.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T139",
+          "episode_folder": "T139-rab-and-qos-how-a-service",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -746,9 +746,9 @@
           "title": "Why conventional 3G voice was usually circuit-switched",
           "idea": "R99 telephony commonly used the CS domain; later networks could use IMS packet voice.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T140",
+          "episode_folder": "T140-conventional-3g-voice-was-usually-circuit",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -756,9 +756,9 @@
           "title": "IMS packet voice versus conventional CS voice",
           "idea": "Two ways to carry voice on UMTS.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T141",
+          "episode_folder": "T141-ims-packet-voice-versus-conventional-cs",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -767,9 +767,9 @@
           "title": "AMR: the speech codec used across GSM and UMTS",
           "idea": "Not unique to 3G; AMR-WB is separate; mode adaptation is controlled by the network and terminal.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T142",
+          "episode_folder": "T142-amr-the-speech-codec-used-across",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -777,9 +777,9 @@
           "title": "3G-324M: the circuit-switched video-call model",
           "idea": "3G-324M is a circuit-switched multimedia framework; packet video calls also existed.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T143",
+          "episode_folder": "T143-3g-324m-the-circuit-switched-video",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -787,9 +787,9 @@
           "title": "How MMS typically used the packet-data path to an MMSC",
           "idea": "Typically a WAP/HTTP path over a packet bearer; history varies.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T144",
+          "episode_folder": "T144-mms-typically-used-the-packet-data",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -797,18 +797,18 @@
           "title": "Push email on a phone",
           "idea": "How push email differed from checking manually; mention Wi-Fi and 3G both.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T145",
+          "episode_folder": "T145-push-email-on-a-phone"
         },
         {
           "id": "3G-04-06",
           "title": "Streaming on 3G: what the network had to deliver",
           "idea": "Unicast streaming and the traffic class it maps to loosely; QoS behaviour varied.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T146",
+          "episode_folder": "T146-streaming-on-3g-what-the-network",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -816,9 +816,9 @@
           "title": "MBMS versus unicast streaming",
           "idea": "Broadcast in the radio versus one stream per user.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T147",
+          "episode_folder": "T147-mbms-versus-unicast-streaming",
           "reviewed": "codex-2026-12-22",
           "added_by_review": true
         },
@@ -827,9 +827,9 @@
           "title": "HSPA: when 3G became mobile broadband",
           "idea": "What users noticed: HSPA let the same network feel like mobile broadband. Mechanism is 03-16; avoid marketing speeds.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null,
+          "status": "gates_pending",
+          "topic_id": "T148",
+          "episode_folder": "T148-hspa-when-3g-became-mobile-broadband",
           "reviewed": "codex-2026-12-22"
         },
         {
@@ -837,18 +837,18 @@
           "title": "USB dongles and tethering: 3G for laptops",
           "idea": "Mobile broadband for PCs.",
           "accuracy_risk": "med",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T149",
+          "episode_folder": "T149-usb-dongles-and-tethering-3g-for"
         },
         {
           "id": "3G-04-14",
           "title": "3G versus Wi-Fi: why phones used both",
           "idea": "Different jobs, different coverage and cost; keep neutral and sourced.",
           "accuracy_risk": "high",
-          "status": "not_started",
-          "topic_id": null,
-          "episode_folder": null
+          "status": "gates_pending",
+          "topic_id": "T150",
+          "episode_folder": "T150-3g-versus-wi-fi-why-phones"
         }
       ],
       "short_count": 16

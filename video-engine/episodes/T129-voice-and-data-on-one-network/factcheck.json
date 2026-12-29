@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T129",
+  "content_hash": "sha256:5d593703ff9e8826139867781aefaca8e42dc6bffc17636d32228db1b01e0271",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 5,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Data uses the packet side, where each packet can be routed independently. / Data: the packet side",
+          "problem": "This presents all data as using the packet domain. Release 99 UMTS also specified circuit-switched data services. The statement about packets being independently routable is supported.",
+          "correction": "Narration: “Packet data uses the packet side, where each packet can be routed independently.” On-screen title: “Packet data: the PS side”.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122100/03.06.00_60/ts_122100v030600p.pdf#page=10",
+          "locator": "3G TS 22.100 Release 99, clause 6.3, PDF page 10",
+          "source_quote": "Circuit switched data services and \"real time\" data services shall be provided",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 22.100 quote shows that Release 99 also required circuit switched data services, so \"Data uses the packet side\" is too broad. The narration now says \"Packet data uses the packet side\", and the descriptions, learning outcome and affected hook payoffs are narrowed the same way. The storyboard step should change the b04 title from \"Data: the packet side\" to wording about packet data, such as \"Packet data: the PS side\"."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "major",
+          "quote": "How 3G Split Voice and Data: Iu-CS and Iu-PS",
+          "problem": "This presents the domains as a strict voice-versus-data split. Circuit-switched services can carry data, and voice can also be carried over the packet domain, including as VoIP. The qualified wording in the description does not fully correct the title's implication.",
+          "correction": "How 3G Uses Circuit and Packet Domains: Iu-CS and Iu-PS",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 Release 1999, clause 5.4.6, PDF page 25",
+          "source_quote": "this does not prevent CS-like services to be offered over the PS domain (e.g., VoIP)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 quote says CS-like services such as VoIP can be offered over the PS domain, so a title presenting a strict voice/data split is too strong. The title now uses the proposed domain wording. The narration already says \"normally\" and \"packet data\", so those lines stay."
+        },
+        {
+          "finding": "F2",
+          "where": "b06; publish",
+          "severity": "major",
+          "quote": "The RNC reaches them over Iu-CS and Iu-PS, so a capable phone attached to both can run a call and data together.",
+          "problem": "The separate core interfaces alone do not explain simultaneous operation: the shared UTRAN access must also support multiplexing the CS and PS connections. The narration and diagrams omit this key part of the answer to the opening question.",
+          "correction": "UTRAN can multiplex circuit and packet connections over the shared radio access. The RNC connects them to their core domains over Iu-CS and Iu-PS, allowing a suitably capable, attached phone to use both services simultaneously.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 Release 1999, clause 5.4.6, PDF page 25",
+          "source_quote": "the capabilities of UTRAN to multiplex CS and PS connections",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 quote names the capability of UTRAN to multiplex CS and PS connections, and the draft's \"so\" rested on the core split and attachment alone. The last beat, hook payoff, descriptions and pinned comment now include UTRAN multiplexing, supported by new claim c08. Two spare words were cut elsewhere to stay within 85 words. The storyboard step should show both connections sharing the radio access in b06."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03 (supporting claim c03)",
+          "severity": "major",
+          "quote": "Voice is a CS-domain service: it is provided using the circuit-switched infrastructure.",
+          "problem": "This treats voice as exclusively a circuit-domain service. Release 99 also allows voice over the packet domain, for example using VoIP. The cited CS-fallback excerpt establishes that voice can be provided using CS infrastructure; it does not establish that all voice uses it.",
+          "correction": "Conventional 3G circuit-switched voice uses the CS domain; voice can also be carried over the PS domain, for example as VoIP.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 Release 99, clause 5.4.6, printed page 24",
+          "source_quote": "this does not prevent CS-like services to be offered over the PS domain (e.g., VoIP).",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 clause 5.4.6 quote shows CS-like services such as VoIP may also be offered over the PS domain, so the wording of claim c03 is too broad if read as covering all voice. The narration does not make that error: it says \"Voice normally uses the circuit side\", and both descriptions also say \"normally\". The smallest fix is to add claim c09 with the verified quote and cite it on beat 3 as the basis for \"normally\". The spoken text, on-screen text and pictures stay as they are. VoIP is not added to the narration because it would bring in a second idea."
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06; publish (YouTube, Instagram and closing text)",
+          "severity": "major",
+          "quote": "UTRAN can multiplex both connections, so a capable, attached phone can run a call and data together.",
+          "problem": "Attachment and phone capability alone do not establish the packet-data connection. To send or receive PS data, the phone must also activate a packet data protocol (PDP) context. The published closing text has the same omission.",
+          "correction": "UTRAN can multiplex both connections, so a capable phone attached to both domains can use packet data during a circuit call when a PDP context is active.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 Release 99, clause 4, printed page 16",
+          "source_quote": "In order to send and receive PS data, the MS shall activate the Packet Data Protocol context that it wants to use.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 clause 4 quote says the MS shall activate a PDP context to send and receive PS data. The old line's \"so\" made attachment and capability sound sufficient. The last beat, both descriptions, the pinned comment, the learning outcome and the first hook's payoff now state the active PDP context, supported by new claim c10. Beats 3 and 4 were shortened without changing their meaning, to stay within 85 words. For the storyboard: beat 6 should show or label the active PDP context on the packet side."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: Change only this wording. b06 narration: 'UTRAN can multiplex both. With an active PDP context, a capable phone attached to both sides can run a call and data together.' Use 'a capable phone attached to both sides' instead of 'a capable, attached phone' in the YouTube description and Instagram caption too. The picture of b06 was set by hand; keep it exactly: a light panel, no route between the circuit and packet cores.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Judged on the evidence, because the note says it was written by the assistant and not by the author. The new wording is supported by c07: in PS/CS mode the phone is attached to both the PS and CS domains and can operate both services simultaneously. It is also clearer than 'a capable, attached phone', which did not say what the phone was attached to. Applied word for word in the b06 narration, and the same phrase is used in the YouTube description, the Instagram caption and the matching expert question. One knock-on edit goes beyond the note: the new wording took the narration to 88 words, over the 85-word limit, so the hook now ends 'at once' instead of 'at the same time'. The meaning is the same and the total is 85 words. For the storyboard step: the note asks to keep the b06 picture exactly as it is, a light panel with no route between the circuit and packet cores."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c07",
+    "c08",
+    "c09",
+    "c10"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is \"Voice normally uses the circuit side\" acceptable for Release 99, given that the cited voice wording comes from the Release 8 CS fallback specification and that TS 23.060 clause 5.4.6 does not prevent VoIP over the packet domain?",
+    "Is \"Packet data uses the packet side\" enough to avoid implying that circuit-switched data services did not exist in Release 99?",
+    "Is \"With an active PDP context, a capable phone attached to both sides\" a fair short form for a UMTS phone in PS/CS mode of operation, attached to both domains, that has activated a PDP context?",
+    "Is \"UTRAN can multiplex both\" a fair short form of the TS 23.060 clause 5.4.6 wording on multiplexing CS and PS connections?"
+  ]
+}

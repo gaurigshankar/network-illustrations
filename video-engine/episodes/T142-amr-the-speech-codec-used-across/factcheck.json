@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "topic_id": "T142",
+  "content_hash": "sha256:211186cacd85b96221001bab01689e86c8511235e833934d226e3f72f943b55e",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b01",
+          "severity": "major",
+          "quote": "The AMR speech codec can change bit rate every twenty milliseconds. Who decides: phone or network?",
+          "problem": "The codec can switch on each 20 ms frame, but the subsequent GSM example makes that sound like the GSM link-adaptation rate. Release 98 GSM normally constrains codec-mode changes to every second speech frame, or 40 ms.",
+          "correction": "AMR processes speech in 20 ms frames. In Release 98 GSM, its mode can normally change every 40 ms. Who decides: phone or network?",
+          "source_url": "https://www.etsi.org/deliver/etsi_en/301700_301799/301709/07.02.01_60/en_301709v070201p.pdf",
+          "locator": "Clause 3.2.1.1, PDF page 8",
+          "source_quote": "Codec modes are constrained to change only every second speech frame.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from EN 301 709 clause 3.2.1.1 limits codec mode changes to every second speech frame. With the 20 ms frame in c01, that is 40 ms. The hook leads into a Release 98 GSM example, so it now gives the GSM figure and names the release. The 20 ms figure is removed from the narration; pictures showing 20 ms as the switching interval need the same change."
+        },
+        {
+          "finding": "F2",
+          "where": "b04, b05, b06, publish",
+          "severity": "major",
+          "quote": "In Release 98 GSM, the phone requests a downlink mode. The network generally agrees, but may override it. On the uplink, the network picks the mode and commands the phone.",
+          "problem": "This presents the specification’s procedure for operation without tandem-free operation as the general Release 98 GSM procedure. With tandem-free operation, the mode in one speech direction is coordinated across two radio links, including the receiving phone’s request and both network sides. That can affect the transmitting phone’s commanded uplink mode.",
+          "correction": "In Release 98 GSM without tandem-free operation, the phone requests a downlink mode and the network generally agrees, though it may override it. For the uplink, the network commands the phone’s mode. Apply the same qualification to the illustrations and published recap.",
+          "source_url": "https://www.etsi.org/deliver/etsi_en/301700_301799/301709/07.02.01_60/en_301709v070201p.pdf",
+          "locator": "Clauses 3.1.1–3.1.2, PDF pages 6–7",
+          "source_quote": "BTS1 combines the received CMR2´ with its own derived CMC1 by taking the minimum of both values.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows a base station combining a request from the other side with its own command, so the simple phone-and-network description does not cover tandem-free operation. The explanation, takeaway, descriptions and recap are now limited to Release 98 GSM without tandem-free operation. Pictures for b04 to b06 need the same qualification."
+        },
+        {
+          "finding": "F3",
+          "where": "b02, publish",
+          "severity": "major",
+          "quote": "3GPP made it the mandatory codec for 3G",
+          "problem": "This implies AMR was mandatory across all 3G systems. The 3G family also included systems outside 3GPP’s UMTS specifications. The cited RFC’s broad wording should be narrowed to the system supported by the 3GPP specification.",
+          "correction": "3GPP made narrowband AMR the mandatory speech codec for UMTS. Change the b02 card and both published descriptions to say UMTS.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/126000_126099/126071/03.00.01_60/ts_126071v030001p.pdf",
+          "locator": "Title page, PDF page 1",
+          "source_quote": "Universal Mobile Telecommunications System (UMTS); Mandatory Speech Codec speech processing functions AMR Speech Codec",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified title page of TS 26.071 names AMR as the mandatory speech codec for UMTS, which is narrower than all 3G systems. The story now says Release 99 UMTS, matching that document's release. The b02 card needs to say UMTS instead of 3G."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c05",
+    "c06",
+    "c08",
+    "c09",
+    "c10"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'can change mode every forty milliseconds' a fair spoken form of the EN 301 709 rule that codec modes change only every second speech frame?",
+    "Is 'without tandem-free operation' the right and sufficient scope for the downlink request and uplink command described in EN 301 709 clause 3?",
+    "Is 'the network can overrule' a fair summary of EN 301 709 clause 3 for the downlink mode request?",
+    "Is 'in Release 99 UMTS, it is the mandatory speech codec' acceptable based on the title of TS 26.071?",
+    "Is it acceptable to leave out UMTS rate control by the serving RNC, given that the topic mentions both GSM and UMTS?"
+  ]
+}

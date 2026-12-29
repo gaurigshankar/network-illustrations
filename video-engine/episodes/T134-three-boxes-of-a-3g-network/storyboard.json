@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "topic_id": "T134",
+  "inputs_hash": "sha256:b85d2c9ff5455b711dfd43286a60d08318cbfbb4771aaf9b354cc5f81819a327",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about how the architecture is divided into named domains and interfaces, which is a matter of definitions rather than physical placement."
+  },
+  "cover": {
+    "title_text": "Sort a 3G network into three boxes",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Three boxes?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "UE",
+          "at": [
+            1,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "a",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            0,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            2,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "RNC",
+          "at": [
+            1,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "c",
+          "kind": "msc",
+          "label": "CS core",
+          "at": [
+            0,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "label": "PS core",
+          "at": [
+            2,
+            3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "b",
+          "label": "Uu"
+        },
+        {
+          "from": "a",
+          "to": "r"
+        },
+        {
+          "from": "b",
+          "to": "r"
+        },
+        {
+          "from": "r",
+          "to": "c",
+          "label": "Iu"
+        },
+        {
+          "from": "r",
+          "to": "s",
+          "label": "Iu"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "A crowded 3G map",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.5
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0.9
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "CS core",
+            "at": [
+              0,
+              3
+            ],
+            "t": 1.4
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "PS core",
+            "at": [
+              2,
+              3
+            ],
+            "t": 1.8
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b",
+            "label": "Uu"
+          },
+          {
+            "from": "a",
+            "to": "r"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "c",
+            "label": "Iu"
+          },
+          {
+            "from": "r",
+            "to": "s",
+            "label": "Iu"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Can you sort it into three boxes?",
+      "visual": "The full 3G map: phone at the top, the RNC between two Node Bs, then CS core and PS core at the bottom, with all links and no grouping yet.",
+      "animation": "Parts appear quickly one after another from top to bottom until the diagram looks busy, then it holds.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7.3,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99: first split",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "CS core",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "PS core",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b",
+            "label": "Uu"
+          },
+          {
+            "from": "a",
+            "to": "r"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "c",
+            "label": "Iu"
+          },
+          {
+            "from": "r",
+            "to": "s",
+            "label": "Iu"
+          }
+        ],
+        "zone": {
+          "label": "Infrastructure",
+          "ids": [
+            "a",
+            "b",
+            "r",
+            "c",
+            "s"
+          ]
+        },
+        "steps": [
+          {
+            "t": 2.2,
+            "route": [
+              "p",
+              "b"
+            ],
+            "text": "The phone is the UE",
+            "kind": "packet"
+          },
+          {
+            "t": 3.7,
+            "route": [
+              "b",
+              "r",
+              "s"
+            ],
+            "text": "The rest: infrastructure",
+            "kind": "packet"
+          },
+          {
+            "t": 5.4,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "Between them: Uu",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "UE | Uu | Infrastructure",
+      "visual": "The same map in the same places. The UE stands above and outside an outline marked Infrastructure, which holds the Node Bs, RNC and both cores. The Uu link joins the two.",
+      "animation": "The phone and its link light up as UE is named, the light moves through the infrastructure, then returns to Uu.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "The radio network",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "CS core",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "PS core",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b",
+            "label": "Uu"
+          },
+          {
+            "from": "a",
+            "to": "r"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "c"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          }
+        ],
+        "zone": {
+          "label": "UTRAN",
+          "ids": [
+            "a",
+            "b",
+            "r"
+          ]
+        },
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "b",
+              "r"
+            ],
+            "text": "Infrastructure splits again",
+            "kind": "packet"
+          },
+          {
+            "t": 2,
+            "route": [
+              "b",
+              "p"
+            ],
+            "text": "UTRAN talks to the phone",
+            "kind": "packet"
+          },
+          {
+            "t": 3.6,
+            "route": [
+              "p",
+              "b"
+            ],
+            "text": "Directly, over Uu",
+            "kind": "packet"
+          },
+          {
+            "t": 5.3,
+            "route": [
+              "r",
+              "a"
+            ],
+            "text": "Inside: RNCs and Node Bs",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "UTRAN: RNCs and Node Bs",
+      "visual": "The same map, now with the UTRAN outline around the two Node Bs and the RNC. The phone is above it and the two cores below.",
+      "animation": "A packet moves inside UTRAN, crosses Uu both ways, then travels from the RNC to a Node B.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Across Iu: the core",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "UE",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "CS core",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "PS core",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b",
+            "label": "Uu"
+          },
+          {
+            "from": "a",
+            "to": "r"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "c",
+            "label": "Iu"
+          },
+          {
+            "from": "r",
+            "to": "s",
+            "label": "Iu"
+          }
+        ],
+        "zone": {
+          "label": "Core",
+          "ids": [
+            "c",
+            "s"
+          ]
+        },
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "c",
+            "kind": "ok"
+          },
+          {
+            "t": 1.8,
+            "node": "s",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "Core's jobs: user location, service control, switching signalling and data",
+      "visual": "The same map with one Core outline around both the CS core and PS core. Both cores and both Iu links stay equally lit for the whole beat, and the three jobs are written for the core as a whole.",
+      "animation": "The map holds fully lit, then matching marks appear on CS core and PS core at the same moment as the jobs are spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.6,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Your three boxes",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Phone (UE)",
+            "detail": "Reaches the network over Uu"
+          },
+          {
+            "t": 1.1,
+            "label": "Radio net (UTRAN)",
+            "detail": "Radio functions, roughly"
+          },
+          {
+            "t": 1.9,
+            "label": "Core",
+            "detail": "Reached from UTRAN over Iu"
+          }
+        ],
+        "focus": [
+          {
+            "t": 2.7,
+            "card": 1
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Phone | Radio network | Core: radio functions mostly middle",
+      "visual": "Three boxes stacked: phone, radio network, core. The highlight ends on the radio network box.",
+      "animation": "The boxes light from top to bottom, then the highlight returns to the middle box and stays there.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c07"
+      ]
+    }
+  ]
+}

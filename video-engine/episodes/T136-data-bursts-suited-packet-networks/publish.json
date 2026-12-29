@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "topic_id": "T136",
+  "inputs_hash": "sha256:60d8d37e56c20d20bb71d52a2e9fefbff02426a541e1bd379de8daa94e3baf6c",
+  "titles": [
+    "Why Bursty Web Traffic Suits Packet Networks",
+    "GPRS Explained: Sharing a Channel Between Bursts",
+    "Why GPRS Phones Share a Packet Data Channel"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 GPRS, a packet data channel is normally shared by several phones, and each data flow over the radio is kept only while a transfer lasts. In the ETSI web traffic model, a download can be a bursty sequence of packets and is followed by reading time, so the channel can carry data for others while you read. This is simplified to one reader and one shared channel.\n\nSources: 3GPP TS 22.060 (GPRS service description), GSM 03.64 (GPRS radio interface overall description), and ETSI UMTS 30.03 Annex B (packet traffic model).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 GPRS, a packet data channel is normally shared by several phones. Over the radio, each data flow is kept only while a transfer lasts. So while you read a page, the channel can carry data for others."
+  },
+  "hashtags": [
+    "#GPRS",
+    "#Telecom",
+    "#PacketSwitching",
+    "#MobileNetworks",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Scope: this describes Release 99 GPRS. \"Normally shared\" matters, because in Dual Transfer Mode a packet data channel may be dedicated to one phone. Source: GSM 03.64, clause 6.6.4.",
+  "engagement_question": "How would you explain bursty traffic in an interview, in one sentence?",
+  "references": [
+    "3GPP TS 22.060: GPRS; Service description; Stage 1, clause 4 Main concepts, PDF page 12: https://www.etsi.org/deliver/etsi_ts/122000_122099/122060/03.05.00_60/ts_122060v030500p.pdf",
+    "Selection procedures for the choice of radio transmission technologies of the UMTS (UMTS 30.03), Annex B, packet service traffic model, PDF page 33: https://www.etsi.org/deliver/etsi_tr/101100_101199/101112/03.02.00_60/tr_101112v030200p.pdf",
+    "Self-Similarity in World Wide Web Traffic: Evidence and Possible Causes (Crovella, Bestavros), Conclusion, PDF page 11: https://cs-web.bu.edu/fac/best/res/papers/ton97.pdf",
+    "Self-Similarity in World Wide Web Traffic: Evidence and Possible Causes (Crovella, Bestavros), Introduction, PDF page 1: https://cs-web.bu.edu/fac/best/res/papers/ton97.pdf",
+    "GSM 03.64: GPRS; Overall description of the GPRS radio interface; Stage 2, clause 6.6.4 Model of operation, PDF page 42: https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf",
+    "TELCOM 2720 Slides 10: 2G comparison and evolution (D. Tipper), PDF page 11: https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+    "GSM 03.64: GPRS; Overall description of the GPRS radio interface; Stage 2, clause 6.6.4.2 Temporary Block Flow, PDF page 45: https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf",
+    "TELCOM 2720 Slides 10: 2G comparison and evolution (D. Tipper), PDF page 6: https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T136-data-bursts-suited-packet-networks/20261229T001633Z-06e2c7/cover.png"
+}

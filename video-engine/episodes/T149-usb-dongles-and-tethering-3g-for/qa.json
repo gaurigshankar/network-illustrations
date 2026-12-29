@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "topic_id": "T149",
+  "inputs_hash": "sha256:76e80148a8236d621df03d26303366bfbf8676846e2248ab7fd4b7f0743ad40d",
+  "checks": [
+    {
+      "name": "independent fact-check",
+      "result": "pass",
+      "detail": "2 correction round(s)"
+    },
+    {
+      "name": "frame review",
+      "result": "pass",
+      "detail": "4 minor note(s)"
+    }
+  ],
+  "human_review": {
+    "technical_accuracy": "pending",
+    "final_approval": "pending",
+    "phone_check": "pending",
+    "reviewer_notes": "Made by Hop by Bit studio. Not yet checked by a human telecom expert."
+  }
+}

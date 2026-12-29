@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "topic_id": "T124",
+  "inputs_hash": "sha256:ad965a5bf13359fbef5c7d58118d93531f2d1354fffac148e5f7888f9b88e602",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "DECT is a cordless technology, yet it's on the ITU's 3G list. So is 3G one radio technology?",
+      "framework": "Surprising fact plus question",
+      "payoff_beat": "The last beat answers no: 3G is a family of radio interfaces that includes DECT.",
+      "supporting_claim_ids": [
+        "c02",
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Is 3G one radio technology, or a list of them?",
+      "framework": "Direct question",
+      "payoff_beat": "It is a family of radio interfaces listed by the ITU.",
+      "supporting_claim_ids": [
+        "c02",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "CDMA2000 and a WiMAX-derived interface are both on the ITU's 3G list. What do they share?",
+      "framework": "Unexpected pair",
+      "payoff_beat": "Both are IMT-2000 radio interfaces.",
+      "supporting_claim_ids": [
+        "c02",
+        "c05",
+        "c06",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The ITU's 3G list had five radio interfaces in 2001. In 2020 it had six. What was added?",
+      "framework": "Change over time",
+      "payoff_beat": "The added interface is OFDMA TDD WMAN, which is derived from WiMAX.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04",
+        "c05",
+        "c06",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 3,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "An interviewer asks: what does IMT-2000 mean?",
+      "framework": "Interview scenario",
+      "payoff_beat": "It is the ITU's name for third generation mobile systems, a family of radio interfaces.",
+      "supporting_claim_ids": [
+        "c02",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "DECT on the 3G list is a true and unexpected detail that raises the one question the video answers. The story moves from the name, to the goals, to the list growing from five to six, then answers the hook. The 2 Mbit/s figure is stated as a first-phase goal, and the lists are dated because they changed. UTRA FDD and 'WiMAX-derived' are used so that each name matches the specific listed interface."
+}

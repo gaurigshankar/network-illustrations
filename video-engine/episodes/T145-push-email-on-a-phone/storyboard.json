@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "topic_id": "T145",
+  "inputs_hash": "sha256:0d9d5d2023c22362b2e91625d2addcc59a41728b67537fc3c222af76f97daeea",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about how a client and server exchange messages and what connection state is kept, which is protocol behaviour rather than physical space."
+  },
+  "cover": {
+    "title_text": "New mail: how is your phone notified?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "No fresh poll. How?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            1,
+            2.5
+          ]
+        },
+        {
+          "id": "s",
+          "kind": "server",
+          "label": "Mail server",
+          "at": [
+            1,
+            0.5
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "s",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "s",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "New mail, no refresh",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "server",
+            "label": "Mail server",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "How is the phone notified?",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.8,
+            "node": "s",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "No refresh tapped. What lets the server tell you?",
+      "visual": "A phone and a mail server joined by a dashed line, since the network between them is left out. A new-mail notice travels down to the phone under the question, then a question mark appears on the server.",
+      "animation": "A notice packet moves from server to phone while the banner asks how the phone is notified, then the mark pops up on the server.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "One way: polling",
+        "actors": [
+          "Phone",
+          "Server"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Any changes?",
+            "sub": "poll: selected mailbox"
+          },
+          {
+            "t": 2,
+            "from": 1,
+            "to": 0,
+            "label": "Reply",
+            "sub": "changes, if any"
+          },
+          {
+            "t": 3.5,
+            "from": 0,
+            "to": 1,
+            "label": "Any changes?",
+            "sub": "polls again later"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "One way: the phone polls for changes",
+      "visual": "The phone asks the server for changes, gets a reply, and later asks again.",
+      "animation": "Each message travels along its arrow in turn, showing the repeated ask and reply.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "With the IDLE command",
+        "actors": [
+          "Phone",
+          "Server"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "IDLE",
+            "sub": "ready for updates"
+          },
+          {
+            "t": 1.6,
+            "from": 1,
+            "to": 0,
+            "label": "+ idling",
+            "sub": "server accepts IDLE"
+          },
+          {
+            "t": 3.6,
+            "from": 1,
+            "to": 0,
+            "label": "New mail notice",
+            "sub": "mailbox update, live"
+          },
+          {
+            "t": 5,
+            "from": 1,
+            "to": 0,
+            "label": "Deletion notice",
+            "sub": "no new poll needed"
+          }
+        ],
+        "states": [
+          {
+            "t": 2.6,
+            "actor": 0,
+            "label": "IDLE active"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Say ready, then receive updates while IDLE is active",
+      "visual": "The phone sends IDLE and the server answers '+ idling'. Only then is the phone tagged as IDLE active, and the server sends a new-mail notice and a deletion notice without being polled.",
+      "animation": "The IDLE arrow goes to the server, the '+ idling' arrow comes back, the IDLE active tag appears, then two notice arrows arrive one after the other.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.5,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "What IMAP needs",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "s",
+            "kind": "server",
+            "label": "Server"
+          }
+        ],
+        "links": false,
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "s",
+            "label": "IMAP",
+            "text": "Needs a reliable stream"
+          },
+          {
+            "t": 2.4,
+            "from": "p",
+            "to": "s",
+            "label": "Stream, e.g. TCP",
+            "text": "Wi-Fi or 3G can carry it"
+          }
+        ],
+        "duration": 5.5
+      },
+      "on_screen_text": "IMAP is not tied to one radio",
+      "visual": "Phone and server with two end-to-end bars: IMAP on top and the reliable stream, such as TCP, below it. The note says Wi-Fi or 3G can carry it.",
+      "animation": "The IMAP bar draws first, then the stream bar beneath it with the radio note.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "While idle",
+        "note": "Some mobile networks",
+        "labels": [
+          "Channel",
+          "IP",
+          "TCP"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "The connection goes idle"
+          },
+          {
+            "t": 2,
+            "text": "Radio traffic channel off"
+          },
+          {
+            "t": 3.8,
+            "text": "IP and TCP state kept"
+          }
+        ],
+        "duration": 5.5
+      },
+      "on_screen_text": "Radio traffic channel off, TCP state kept",
+      "visual": "Three status lamps for the radio traffic channel, IP state and TCP state. Only the channel lamp goes dark.",
+      "animation": "All lamps start lit, the channel lamp switches off at about 2 s, and the IP and TCP lamps stay lit.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "IDLE lets updates arrive",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "server",
+            "label": "Mail server",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s",
+            "dashed": true,
+            "label": "IDLE"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "Phone first sends IDLE",
+            "kind": "packet"
+          },
+          {
+            "t": 1.8,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "Updates while IDLE is active",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5.5
+      },
+      "on_screen_text": "IDLE: no polling. Other push methods exist.",
+      "visual": "The opening map returns with the answer, its link labelled IDLE. A plain packet carries the IDLE command up from the phone, with no question mark, and an update then comes down from the server without a fresh poll. The on-screen line notes that other push methods exist.",
+      "animation": "A packet travels from phone to server as the banner says the phone sends IDLE, then an update packet returns to the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c08",
+        "c04"
+      ]
+    }
+  ]
+}

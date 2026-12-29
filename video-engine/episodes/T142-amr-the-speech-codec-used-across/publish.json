@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T142",
+  "inputs_hash": "sha256:b961ae2673d567a4129f85cb78d1bc8e3e3cdb55f3b64fb1a7e789246bbc5e2a",
+  "titles": [
+    "AMR Codec: Who Picks the Speech Rate in GSM?",
+    "AMR Speech Codec Explained: GSM and UMTS",
+    "AMR Mode Control in GSM: Phone or Network?"
+  ],
+  "descriptions": {
+    "youtube": "In Release 98 GSM without tandem-free operation, the phone requests a downlink AMR mode, and the network generally agrees but may override it; on the uplink, the network picks the mode and commands the phone. AMR began in GSM, and in Release 99 UMTS it is the mandatory speech codec. Narrowband AMR has eight speech rates, and AMR wideband is separate. This is simplified: the control steps shown are for that GSM case and should not be read as the UMTS procedure.\n\nSources: 3GPP TS 26.071 (Release 99), RFC 4867, ETSI EN 301 709 (GSM 05.09, Release 1998).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 98 GSM without tandem-free operation, the phone requests a downlink AMR mode, but the network may override it. On the uplink, the network picks the mode and commands the phone. AMR began in GSM, and in Release 99 UMTS it is the mandatory speech codec."
+  },
+  "hashtags": [
+    "#AMR",
+    "#GSM",
+    "#UMTS",
+    "#3G",
+    "#SpeechCodec",
+    "#Telecom",
+    "#TelecomEngineer",
+    "#HopByBit"
+  ],
+  "pinned_comment": "Quick recap for Release 98 GSM without tandem-free operation: on the downlink, the phone requests a mode and the network may override it. On the uplink, the network picks the mode and commands the phone.",
+  "engagement_question": "Before watching, who did you think decided the AMR mode: the phone or the network?",
+  "references": [
+    "3GPP TS 26.071: AMR Speech Codec; General Description, clause 4, PDF page 7: https://www.etsi.org/deliver/etsi_ts/126000_126099/126071/03.00.01_60/ts_126071v030001p.pdf",
+    "TELCOM 2720 slides 12: UMTS (University of Pittsburgh), PDF page 25: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "RFC 4867: RTP Payload Format for AMR and AMR-WB, section 3.1, PDF page 5: https://www.rfc-editor.org/rfc/rfc4867.txt",
+    "3GPP TS 26.103: Speech codec list for GSM and UMTS, clause 5.4, PDF page 8: https://www.etsi.org/deliver/etsi_TS/126100_126199/126103/03.00.00_60/ts_126103v030000p.pdf",
+    "RFC 4867: RTP Payload Format for AMR and AMR-WB, section 3.2, PDF page 6: https://www.rfc-editor.org/rfc/rfc4867.txt",
+    "3GPP TS 26.171: AMR-WB speech codec; General description, clause 4, PDF page 7: https://www.etsi.org/deliver/etsi_ts/126100_126199/126171/18.00.00_60/ts_126171v180000p.pdf",
+    "RFC 4867 (narrowband sampling rate), section 3.1, PDF page 5: https://www.rfc-editor.org/rfc/rfc4867.txt",
+    "ETSI EN 301 709 (GSM 05.09): Link adaptation, clause 3 (high level description), PDF page 6: https://www.etsi.org/deliver/etsi_en/301700_301799/301709/07.02.01_60/en_301709v070201p.pdf",
+    "ETSI EN 301 709 (GSM 05.09): Link adaptation, Clause 3.2.1.1, PDF page 8: https://www.etsi.org/deliver/etsi_en/301700_301799/301709/07.02.01_60/en_301709v070201p.pdf",
+    "ETSI EN 301 709 (GSM 05.09): Link adaptation, Clauses 3.1.1-3.1.2, PDF pages 6-7: https://www.etsi.org/deliver/etsi_en/301700_301799/301709/07.02.01_60/en_301709v070201p.pdf",
+    "3GPP TS 26.071: AMR Speech Codec; General Description, Title page, PDF page 1: https://www.etsi.org/deliver/etsi_ts/126000_126099/126071/03.00.01_60/ts_126071v030001p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T142-amr-the-speech-codec-used-across/20261229T023052Z-71b3d9/cover.png"
+}

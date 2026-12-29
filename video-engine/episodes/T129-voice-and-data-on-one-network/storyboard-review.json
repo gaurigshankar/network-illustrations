@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "topic_id": "T129",
+  "inputs_hash": "sha256:6ec61f5137e8f33ac5cda9432158d19b58f44cb75f571843ee201c4ea59cd1a9",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "10/10"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "This presents all data as using the packet domain. Release 99 UMTS also specified circuit-switched data services. The statement about packets being independently routable is supported.",
+          "fix": "Narration: “Packet data uses the packet side, where each packet can be routed independently.” On-screen title: “Packet data: the PS side”.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This presents the domains as a strict voice-versus-data split. Circuit-switched services can carry data, and voice can also be carried over the packet domain, including as VoIP. The qualified wording in the description does not fully correct the title's implication.",
+          "fix": "How 3G Uses Circuit and Packet Domains: Iu-CS and Iu-PS",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The separate core interfaces alone do not explain simultaneous operation: the shared UTRAN access must also support multiplexing the CS and PS connections. The narration and diagrams omit this key part of the answer to the opening question.",
+          "fix": "UTRAN can multiplex circuit and packet connections over the shared radio access. The RNC connects them to their core domains over Iu-CS and Iu-PS, allowing a suitably capable, attached phone to use both services simultaneously.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This treats voice as exclusively a circuit-domain service. Release 99 also allows voice over the packet domain, for example using VoIP. The cited CS-fallback excerpt establishes that voice can be provided using CS infrastructure; it does not establish that all voice uses it.",
+          "fix": "Conventional 3G circuit-switched voice uses the CS domain; voice can also be carried over the PS domain, for example as VoIP.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "Attachment and phone capability alone do not establish the packet-data connection. To send or receive PS data, the phone must also activate a packet data protocol (PDP) context. The published closing text has the same omission.",
+          "fix": "UTRAN can multiplex both connections, so a capable phone attached to both domains can use packet data during a circuit call when a PDP context is active.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: Change only this wording. b06 narration: 'UTRAN can multiplex both. With an active PDP context, a capable phone attached to both sides can run a call and data together.' Use 'a capable phone attached to both sides' instead of 'a capable, attached phone' in the YouTube description and Instagram caption too. The picture of b06 was set by hand; keep it exactly: a light panel, no route between the circuit and packet cores.",
+          "fix": "Judged on the evidence, because the note says it was written by the assistant and not by the author. The new wording is supported by c07: in PS/CS mode the phone is attached to both the PS and CS domains and can operate both services simultaneously. It is also clearer than 'a capable, attached phone', which did not say what the phone was attached to. Applied word for word in the b06 narration, and the same phrase is used in the YouTube description, the Instagram caption and the matching expert question. One knock-on edit goes beyond the note: the new wording took the narration to 88 words, over the 85-word limit, so the hook now ends 'at once' instead of 'at the same time'. The meaning is the same and the total is 85 words. For the storyboard step: the note asks to keep the b06 picture exactly as it is, a light panel with no route between the circuit and packet cores.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The role labels 'Circuit: MSC' and 'Packet: SGSN' are much smaller than the other node labels and hard to read on a phone, especially when dimmed. 'Data: SGSN' and 'Call: MSC' in b06 are also small, with 'Data: SGSN' the smaller of the two.",
+          "fix": "Set these labels at the same size as 'RNC' and 'GGSN', on two lines if needed (for example 'Circuit' above 'MSC'). Keep the dimmed label bright enough to read.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The GGSN to SGSN gap is so short that the packet envelope touches the 'GGSN' label and hides the link. In b06 the envelope likewise crowds the 'RNC' label on the short RNC to Node B link.",
+          "fix": "Lengthen these two vertical links, or move the node labels beside the nodes, so the envelope travels clear of the text.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The opening asks about a 3G phone but shows only a panel of three lights, with no phone. The final beat answers with a network path and never returns to the 'At once' light, so the visual link between question and answer is weak.",
+          "fix": "Put the same 3G phone icon used later above or inside the b01 panel. At the end of b06, show a small 'Call + Data: at once' indicator lit, matching the b01 lights.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

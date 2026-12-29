@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T141",
+  "inputs_hash": "sha256:7ccbb16b462c262c9ceac274f897d392368ce0bc849d8011a9d995b4aa6f4cea",
+  "titles": [
+    "IMS Voice vs Circuit-Switched Voice in UMTS",
+    "Two Ways to Carry Voice on UMTS",
+    "CS Voice vs IMS Packet Voice in 3G Explained"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 UMTS, a circuit-switched connection gets dedicated network resources at setup, handled by the MSC, and they are released when it ends. From Release 5, IMS can offer equivalents of some circuit-switched services over the packet domain, where each packet can be routed independently and the phone can reserve resources too. This is a simplified comparison of the two ideas, not a full call flow.\n\nSources: 3GPP TS 23.002 (Release 99), 3GPP TS 23.228 (Release 5), 3GPP TS 26.235 (Release 5).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 UMTS, a circuit-switched connection gets dedicated network resources until it ends. From Release 5, IMS can offer equivalents of some circuit-switched services over the packet domain. There, each packet can be routed independently, and the phone can reserve resources too."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#IMS",
+    "#3G",
+    "#Telecom",
+    "#CoreNetwork",
+    "#3GPP",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Scope: the circuit-switched description comes from Release 99 (3GPP TS 23.002), and the IMS description from Release 5 (3GPP TS 23.228). IMS may include equivalents of some circuit-switched services, so support depends on the network.",
+  "engagement_question": "In an interview, how would you explain the difference between circuit-switched voice and IMS voice in one sentence?",
+  "references": [
+    "3GPP TS 23.002: Network architecture, clause 3.3.1, PDF page 11: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "Lecture 14 (circuit switching), course 4550, PDF page 1: https://people.ece.ubc.ca/~edc/4550.jan2014/lectures/lec14.pdf",
+    "3GPP TS 23.002: Network architecture, clause 3.3.2, PDF page 11: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "An Introduction to Computer Networks (Peter Dordal), Introduction, datagram forwarding (general IP, not UMTS-specific): https://intronetworks.cs.luc.edu/current/html/intro.html",
+    "3GPP TS 23.002: Network architecture, clause 4.1.2.1, PDF page 15: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "TELCOM 2720 Slides 11: Intro to 3G and UMTS overview, PDF page 11: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TS 23.228: IP Multimedia Subsystem (IMS); Stage 2, IMS concepts clause, PDF page 12: https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+    "WCDMA for UMTS, Third Edition (Holma and Toskala, eds.), chapter 2, PDF page 50: https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+    "IP Multimedia Subsystem term paper (A. Arora), CSE 6345, PDF page 1: https://crystal.uta.edu/~kumar/cse6345/Alok_Arora.pdf",
+    "3GPP TS 26.235: Packet switched conversational multimedia applications; Default codecs, clauses 6 and 6.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/126200_126299/126235/05.01.00_60/ts_126235v050100p.pdf",
+    "WCDMA for UMTS, Third Edition (Holma and Toskala, eds.), clause 2.2, PDF page 43 (covers AMR voice, wideband AMR voice and video): https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+    "IP Multimedia Subsystem (IMS); Stage 2, clause 5.6.2, step 10, PDF page 72: https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T141-ims-packet-voice-versus-conventional-cs/20261229T022311Z-2e2e4b/cover.png"
+}

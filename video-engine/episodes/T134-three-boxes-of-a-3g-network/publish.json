@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "topic_id": "T134",
+  "inputs_hash": "sha256:b3896a40d167698b8965929a388d331814779da5c516d45743304219b1278936",
+  "titles": [
+    "3G Network Architecture: UE, UTRAN and Core",
+    "UMTS Architecture Explained in Three Boxes",
+    "UE, UTRAN, Core Network: The 3G Map"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99, a 3G UMTS network first splits into the phone, or UE, and the infrastructure, with the Uu radio interface between them. The infrastructure splits again into the radio network, UTRAN, with its RNCs and Node Bs, and the core, which sits across Iu and manages user location, controls services, and switches signalling and user data. This is a simplified map that shows each part as a single box.\n\nSources: 3GPP TS 23.101 and 3GPP TS 25.401 (Release 99).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99, a 3G network sorts into three boxes: phone, radio network and core. Uu is the radio interface between the phone and the infrastructure. The core sits across Iu."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#UTRAN",
+    "#CoreNetwork",
+    "#Telecom",
+    "#NetworkEngineer",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "The Release 99 map: phone (UE), then Uu, then the radio network (UTRAN), then Iu, then the core.",
+  "engagement_question": "Which box would you put the RNC in, and why?",
+  "references": [
+    "3GPP TS 23.101: General UMTS Architecture, clause 5.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/123100_123199/123101/03.01.00_60/ts_123101v030100p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, section 1.5.1, Figure 1, PDF page 7: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 23.101: General UMTS Architecture, clause 5.3, PDF page 9: https://www.etsi.org/deliver/etsi_ts/123100_123199/123101/03.01.00_60/ts_123101v030100p.pdf",
+    "TELCOM 2720 slides 12: UMTS, PDF page 2: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.401: UTRAN Overall Description, clause 6, PDF page 12: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, section 1.5.1, PDF page 9: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 23.101: General UMTS Architecture, clause 5.3.2, PDF page 10: https://www.etsi.org/deliver/etsi_ts/123100_123199/123101/03.01.00_60/ts_123101v030100p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T134-three-boxes-of-a-3g-network/20261229T043344Z-d74945/cover.png"
+}

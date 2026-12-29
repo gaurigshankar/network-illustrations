@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "topic_id": "T139",
+  "inputs_hash": "sha256:d358ef030b7d81a49ec896ff6b3cb751d21db66039040699c57045315cd63e25",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about the order of messages and how a requested QoS is negotiated and mapped onto bearers, not about places or radio paths."
+  },
+  "cover": {
+    "title_text": "You asked for QoS. Do you get it?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Asked QoS. Got it?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "3G phone",
+          "at": [
+            0,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "label": "SGSN",
+          "at": [
+            2,
+            0.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "s",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Asked QoS. Got it?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "The phone asks for a QoS",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.5,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Asked for is not yet received",
+      "visual": "A 3G phone and the SGSN, joined by a dashed link because nodes in between are left out. A request travels up, then a question mark lands on the phone.",
+      "animation": "Nodes appear, the request pulse goes from phone to SGSN, then the question mark pops on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 8.5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Release 99 packet data",
+        "actors": [
+          "Phone",
+          "SGSN"
+        ],
+        "messages": [
+          {
+            "t": 1.8,
+            "from": 0,
+            "to": 1,
+            "label": "PDP request",
+            "sub": "Carries QoS Requested"
+          }
+        ],
+        "states": [
+          {
+            "t": 0.3,
+            "actor": 0,
+            "label": "Wants a QoS"
+          },
+          {
+            "t": 5.2,
+            "actor": 1,
+            "label": "May trim: load"
+          },
+          {
+            "t": 6.9,
+            "actor": 1,
+            "label": "Subscriber cap"
+          }
+        ],
+        "duration": 8.5
+      },
+      "on_screen_text": "SGSN can trim the request: load or subscription",
+      "visual": "Two lifelines, phone and SGSN. The Activate PDP Context Request carries the requested QoS to the SGSN, whose tags show the two reasons to cut it back.",
+      "animation": "The message travels from phone to SGSN, then the SGSN tag changes from load to subscription as each is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Core asks UTRAN",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "UTRAN",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "r",
+            "label": "Iu"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "s",
+              "r"
+            ],
+            "text": "RAB Assignment Request",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4
+      },
+      "on_screen_text": "Core network to UTRAN: RAB Assignment Request",
+      "visual": "The SGSN in the core and UTRAN joined over Iu. The request travels from the core down to UTRAN.",
+      "animation": "One pulse runs from SGSN to UTRAN while the message name shows in the step text.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "UTRAN maps the QoS",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "UTRAN"
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "s",
+            "label": "RAB QoS",
+            "text": "First: support, resources"
+          },
+          {
+            "t": 3.4,
+            "from": "p",
+            "to": "r",
+            "label": "Radio attributes",
+            "text": "For the radio bearer"
+          },
+          {
+            "t": 4.7,
+            "from": "r",
+            "to": "s",
+            "label": "Iu attributes",
+            "text": "For the Iu bearer"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Check first, then split into radio and Iu",
+      "visual": "Phone, UTRAN and SGSN in a row. A RAB bar spans phone to SGSN, then splits below into a radio part (phone to UTRAN) and an Iu part (UTRAN to SGSN).",
+      "animation": "The RAB bar draws first with the admission check, then the radio and Iu bars appear one after the other.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 2.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Radio bearer setup",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              1.75
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "b"
+          },
+          {
+            "from": "b",
+            "to": "p"
+          }
+        ],
+        "zone": {
+          "label": "UTRAN",
+          "ids": [
+            "r",
+            "b"
+          ]
+        },
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "r",
+              "b",
+              "p"
+            ],
+            "text": "RRC: Radio Bearer Setup",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.2,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 2.8
+      },
+      "on_screen_text": "RRC sets up the radio bearer",
+      "visual": "Inside UTRAN, the RNC sends the Radio Bearer Setup message down through the Node B to the phone.",
+      "animation": "A pulse travels downlink from the RNC to the phone, then a tick marks the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Not necessarily",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Requested: class",
+            "detail": "Traffic class asked for"
+          },
+          {
+            "t": 0.8,
+            "label": "Requested: bit rate",
+            "detail": "Maximum bit rate asked for"
+          },
+          {
+            "t": 1.7,
+            "label": "Negotiated: class",
+            "detail": "May differ from the request"
+          },
+          {
+            "t": 2.4,
+            "label": "Negotiated: bit rate",
+            "detail": "May differ from the request"
+          },
+          {
+            "t": 3.5,
+            "label": "RAB fits negotiated",
+            "detail": "Not simply the request"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "The RAB follows negotiated QoS, not just the request",
+      "visual": "Separate cards for two QoS profiles: the requested traffic class and maximum bit rate, then the negotiated ones, each noted as possibly different. A final card says the RAB fits the negotiated profile. No attribute is added to or stacked on another.",
+      "animation": "The requested cards light first, then the negotiated cards, and last the card tying the RAB to the negotiated QoS as it is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c07"
+      ]
+    }
+  ]
+}

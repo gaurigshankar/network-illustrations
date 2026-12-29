@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "topic_id": "T150",
+  "inputs_hash": "sha256:ccf18ab1aa1fdf8a173e90666157fa08fa58890991321bbb5545aa1a849b336a",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script compares ranges, peak rates and data pricing, so its main idea is a comparison of numbers rather than movement or radio paths."
+  },
+  "cover": {
+    "title_text": "Why would an operator push Wi-Fi?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "3G or Wi-Fi?",
+      "nodes": [
+        {
+          "id": "c",
+          "kind": "tower",
+          "label": "3G cell",
+          "at": [
+            0,
+            0.5
+          ]
+        },
+        {
+          "id": "w",
+          "kind": "internet",
+          "label": "Wi-Fi",
+          "at": [
+            2,
+            0.5
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            1,
+            2.5
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "c",
+          "to": "p",
+          "dashed": true
+        },
+        {
+          "from": "w",
+          "to": "p"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Some operators said",
+        "actors": [
+          "Operator",
+          "Subscriber"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Use Wi-Fi",
+            "sub": "for heavy data uses"
+          }
+        ],
+        "states": [
+          {
+            "t": 2.6,
+            "actor": 0,
+            "label": "But why?"
+          }
+        ],
+        "duration": 4.5
+      },
+      "on_screen_text": "Why send your own customers to Wi-Fi?",
+      "visual": "The operator sends a suggestion to its subscriber to use Wi-Fi, then a question tag appears under the operator.",
+      "animation": "The message travels from Operator to Subscriber at 0.4 s; the 'But why?' tag appears at 2.6 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Reach: not to scale",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "3G cell",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "e",
+            "kind": "phone",
+            "label": "Cell edge",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "e",
+            "label": "10 km radius"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "c",
+              "e"
+            ],
+            "text": "One ITU 3G model: rural",
+            "kind": "packet"
+          },
+          {
+            "t": 3,
+            "route": [
+              "c",
+              "e"
+            ],
+            "text": "Assumed radius: 10 km",
+            "kind": "packet"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "One ITU 3G model: 10 km rural radius",
+      "visual": "A 3G cell at the top and a phone at its edge far below, joined by one long link marked as a 10 km radius. The long link stays as the reference for the next beat.",
+      "animation": "The cell and phone appear by 0.4 s; a downlink packet runs the long link at 0.6 s and again at 3.0 s as the radius is named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Reach: not to scale",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "3G cell",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "e",
+            "kind": "phone",
+            "label": "Cell edge",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "w",
+            "kind": "internet",
+            "label": "Wi-Fi",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.5
+          },
+          {
+            "id": "q",
+            "kind": "phone",
+            "label": "In range",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0.9
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "e",
+            "label": "10 km radius"
+          },
+          {
+            "from": "w",
+            "to": "q"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.4,
+            "route": [
+              "w",
+              "q"
+            ],
+            "text": "FCC 2013: 150-250 ft range",
+            "kind": "packet"
+          },
+          {
+            "t": 3.4,
+            "route": [
+              "w",
+              "q"
+            ],
+            "text": "Wi-Fi: about 45 to 75 m",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Not to scale: 10 km against about 75 m",
+      "visual": "The long 3G link stays on the left as a reference; on the right a Wi-Fi network, drawn as a cloud rather than a mast, reaches a phone over a clearly shorter link with nothing covering it. The banner gives the range, 150 to 250 feet, then the metres, and the title says the lengths are not to scale.",
+      "animation": "The 3G reference is there from the start; Wi-Fi and its phone appear at 0.5 to 0.9 s; packets run the short link at 1.4 s with the range in feet in the banner, and at 3.4 s with the metres.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 9.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Selected past examples",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "3G indoors",
+            "detail": "2 Mbit/s (ITU, 2004)"
+          },
+          {
+            "t": 4.6,
+            "label": "3G with HSDPA",
+            "detail": "Up to 10 Mbit/s (same table)"
+          },
+          {
+            "t": 6.2,
+            "label": "Later 3G",
+            "detail": "Up to 42 Mbit/s down (2010)"
+          },
+          {
+            "t": 7.5,
+            "label": "Wi-Fi 802.11g",
+            "detail": "54 Mbit/s radio-link peak"
+          }
+        ],
+        "duration": 9.5
+      },
+      "on_screen_text": "Selected historical peaks, not general limits or user speeds",
+      "visual": "Four stacked cards show selected historical figures: the 3G indoor rate, the HSDPA rate, a later 3G downlink rate and the 802.11g radio-link peak.",
+      "animation": "The 3G indoor card lights at 0.4 s, HSDPA at 4.6 s, later 3G at 6.2 s and Wi-Fi 802.11g at 7.5 s; earlier cards keep their detail.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c08",
+        "c10",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 4.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "US, 2011",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Mobile cell",
+            "at": [
+              1,
+              0.5
+            ]
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Subscriber",
+            "at": [
+              1,
+              2.5
+            ]
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "c",
+              "p"
+            ],
+            "text": "Mobile data, sold in tiers",
+            "kind": "packet"
+          },
+          {
+            "t": 2.3,
+            "route": [
+              "c",
+              "p"
+            ],
+            "text": "Some charged overage fees",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.2,
+            "node": "p",
+            "kind": "bad"
+          }
+        ],
+        "duration": 4.8
+      },
+      "on_screen_text": "Some US operators: extra fees for extra data",
+      "visual": "Mobile data flows down to a subscriber, then a warning mark shows that going over could cost extra.",
+      "animation": "A downlink packet travels from the cell to the phone at 0.3 s; a second one with the fee text follows at 2.3 s and the mark appears at 3.2 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 6.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Why Wi-Fi? Offload",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "3G cell",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "w",
+            "kind": "internet",
+            "label": "Wi-Fi",
+            "at": [
+              2,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              1.5,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "c",
+            "to": "p"
+          },
+          {
+            "from": "w",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.1,
+            "route": [
+              "c",
+              "p"
+            ],
+            "text": "3G: wider reach",
+            "kind": "packet"
+          },
+          {
+            "t": 1.1,
+            "route": [
+              "c",
+              "p"
+            ],
+            "text": "3G: wider reach",
+            "kind": "packet"
+          },
+          {
+            "t": 2.3,
+            "route": [
+              "w",
+              "p"
+            ],
+            "text": "Nearby Wi-Fi: local access",
+            "kind": "packet"
+          },
+          {
+            "t": 4,
+            "route": [
+              "w",
+              "p"
+            ],
+            "text": "Offload: less mobile traffic",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 5.4,
+            "node": "w",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "3G: wider reach. Wi-Fi: increasingly used for offload",
+      "visual": "The 3G cell mast stands far from the phone, at the top left, on a long solid link; the Wi-Fi cloud sits close to the phone on a short link. The long 3G link stays lit for the wider-reach sentence, then dims as the short Wi-Fi path lights and takes the traffic. No speed comparison is made.",
+      "animation": "Packets run the long 3G link at 0.1 s and 1.1 s with '3G: wider reach' in the banner; at 2.3 s, as the Wi-Fi sentence begins, 3G dims and a packet runs from Wi-Fi; the offload packet follows at 4.0 s and Wi-Fi gets a tick at 5.4 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c09"
+      ]
+    }
+  ]
+}

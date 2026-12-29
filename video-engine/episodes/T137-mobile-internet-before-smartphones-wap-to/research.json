@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "topic_id": "T137",
+  "inputs_hash": "sha256:baf1bbfc59380b7189982e4f44285433e3aaacd29e3e8b45bea607d6871b83bc",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "WAP was designed around handheld limits: weaker CPUs, less memory, restricted power, smaller displays and different input such as a phone keypad.",
+      "kind": "fact",
+      "source": {
+        "title": "WAP Architecture Specification (WAP-210)",
+        "publication": "WAP Forum (specification hosted by Open Mobile Alliance)",
+        "type": "standard",
+        "url": "https://www.openmobilealliance.org/tech/affiliates/wap/wap-210-waparch-20010712-a.pdf",
+        "locator": "clause 5.1 Motivation, PDF page 11",
+        "excerpt": "mass-market handheld devices tend to have: • less powerful cpus, • less memory (rom and ram), • restricted power consumption, • smaller displays, and • different input devices (e.g., a phone keypad).",
+        "version": "WAP-210-WAPArch-20010712, 12 July 2001",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4483710a283c9249e5fc44e867a6f8f87f93f743cc8a12ce3be00a43dccbdfc0"
+      },
+      "cross_checks": [
+        {
+          "title": "Mobile Web Best Practices 1.0",
+          "publication": "W3C",
+          "type": "standard",
+          "url": "https://www.w3.org/TR/mobile-bp/",
+          "locator": "clause 5.2.4.2",
+          "excerpt": "because of the linearized arrangement of content, small screen size and lack of pointing device, it is often useful to provide a means to jump entire sections of content.",
+          "version": "W3C Recommendation",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "WAP also assumed a weak network: less bandwidth, more latency, less stable connections and less predictable availability than wired networks.",
+      "kind": "fact",
+      "source": {
+        "title": "WAP Architecture Specification (WAP-210)",
+        "publication": "WAP Forum (specification hosted by Open Mobile Alliance)",
+        "type": "standard",
+        "url": "https://www.openmobilealliance.org/tech/affiliates/wap/wap-210-waparch-20010712-a.pdf",
+        "locator": "clause 5.1 Motivation, PDF page 11",
+        "excerpt": "wireless data networks tend to have: • less bandwidth, • more latency, • less connection stability, and • less predictable availability.",
+        "version": "WAP-210-WAPArch-20010712, 12 July 2001",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4483710a283c9249e5fc44e867a6f8f87f93f743cc8a12ce3be00a43dccbdfc0"
+      },
+      "cross_checks": [
+        {
+          "title": "Mobile Web Best Practices 1.0",
+          "publication": "W3C",
+          "type": "standard",
+          "url": "https://www.w3.org/TR/mobile-bp/",
+          "locator": "clause 5.4.15.1",
+          "excerpt": "limited bandwidth and high latency can reduce the usability of web sites on mobile devices.",
+          "version": "W3C Recommendation",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In WAP 1.x, a gateway between the phone and the web translated requests from the WAP protocol stack into the web's HTTP and TCP/IP.",
+      "kind": "fact",
+      "source": {
+        "title": "WAP Architecture Specification (WAP-210)",
+        "publication": "WAP Forum (specification hosted by Open Mobile Alliance)",
+        "type": "standard",
+        "url": "https://www.openmobilealliance.org/tech/affiliates/wap/wap-210-waparch-20010712-a.pdf",
+        "locator": "WAP proxy functions (Protocol Gateway), PDF page 14",
+        "excerpt": "the protocol gateway translates requests from a wireless protocol stack (e.g., the wap 1.x stack—wsp, wtp, wtls, and wdp) to the www protocols (http and tcp/ip).",
+        "version": "WAP-210-WAPArch-20010712, 12 July 2001",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4483710a283c9249e5fc44e867a6f8f87f93f743cc8a12ce3be00a43dccbdfc0"
+      },
+      "cross_checks": [
+        {
+          "title": "Using Wireless Application Protocol (WAP) with WebLogic Server",
+          "publication": "BEA / Oracle WebLogic Server 5.1 documentation",
+          "type": "vendor",
+          "url": "https://docs.oracle.com/cd/E13222_01/wls/docs51/classdocs/wap.html",
+          "locator": "section: The WAP gateway",
+          "excerpt": "the wap gateway builds a bridge between the telecommunication and computer networks by routing requests from mobile clients to the application servers.",
+          "version": "WebLogic Server 5.1",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The WAP proxy could encode content into a compact format, shrinking it to make better use of the radio link.",
+      "kind": "fact",
+      "source": {
+        "title": "WAP Architecture Specification (WAP-210)",
+        "publication": "WAP Forum (specification hosted by Open Mobile Alliance)",
+        "type": "standard",
+        "url": "https://www.openmobilealliance.org/tech/affiliates/wap/wap-210-waparch-20010712-a.pdf",
+        "locator": "WAP proxy functions (Content Encoders and Decoders), PDF page 14",
+        "excerpt": "the content encoders can be used to translate wap content into a compact format that allows for better utilisation of the underlying link due to its reduced size.",
+        "version": "WAP-210-WAPArch-20010712, 12 July 2001",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4483710a283c9249e5fc44e867a6f8f87f93f743cc8a12ce3be00a43dccbdfc0"
+      },
+      "cross_checks": [
+        {
+          "title": "Lecture 3: Wireless Gateway",
+          "publication": "Philadelphia University (Jordan) lecture notes",
+          "type": "other",
+          "url": "https://www.philadelphia.edu.jo/academics/qhamarsheh/uploads/Lecture%203%20Wireless%20Gateway.pdf",
+          "locator": "item 5, Encoding of WML content, PDF page 3",
+          "excerpt": "encoding of wml content :• this process is known as tokenization, during this process, the gateway checks to verify that the wml content has no errors",
+          "version": "undated",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "WAP 2.0 was a thorough revision that moved toward Internet standards and adopted TCP as its transport protocol.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 3481: TCP over Second (2.5G) and Third (3G) Generation Wireless Networks",
+        "publication": "IETF",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc3481.txt",
+        "locator": "Section 1 Introduction, PDF page 4",
+        "excerpt": "to aim at convergence with internet standards, the wap forum thoroughly revised its specifications. the resultant version 2.0 [31] adopts tcp as its transport protocol,",
+        "version": "RFC 3481 (BCP 71), February 2003",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:8d9e12c698a6ac0da890d21cdbac5d51d5cd8debc82854404289c00b097bbb51"
+      },
+      "cross_checks": [
+        {
+          "title": "WAP 2.0 public review announcement",
+          "publication": "The Cover Pages (OASIS)",
+          "type": "other",
+          "url": "https://xml.coverpages.org/ni2001-08-01-b.html",
+          "locator": "announcement text",
+          "excerpt": "wap 2.0 builds upon the latest internet standards: xhtml, tcp/ip, hypertext transfer protocol (http/1.1), and transport layer security (tls).",
+          "version": "1 August 2001",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "By its 2010 report, the US FCC treated an HTML browser with easy access to the full, open Internet as one distinguishing feature of a smartphone.",
+      "kind": "fact",
+      "source": {
+        "title": "Fourteenth Mobile Wireless Competition Report (FCC 10-81)",
+        "publication": "Federal Communications Commission",
+        "type": "other",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-10-81A1.pdf",
+        "locator": "smartphone definition (footnote 413), PDF page 79",
+        "excerpt": "for purposes of this report, we consider the distinguishing features of a smartphone to be an html browser that allows easy access to the full, open internet;",
+        "version": "FCC 10-81, 2010",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:5454876f05963b16674832b5c02b7b644e387afce7fc65cd67cdf04b3e369748"
+      },
+      "cross_checks": [
+        {
+          "title": "Apple Reinvents the Phone with iPhone",
+          "publication": "Apple",
+          "type": "vendor",
+          "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "locator": "Safari paragraph",
+          "excerpt": "users can see any web page the way it was designed to be seen, and then easily zoom in to expand any section",
+          "version": "press release, 9 January 2007",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In the US, launching a mobile application had required the carrier's approval, with the carrier acting as gatekeeper of its 'walled garden' content.",
+      "kind": "fact",
+      "source": {
+        "title": "Fourteenth Mobile Wireless Competition Report (FCC 10-81)",
+        "publication": "Federal Communications Commission",
+        "type": "other",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-10-81A1.pdf",
+        "locator": "application development discussion, PDF page 176",
+        "excerpt": "the launch of an application required the approval of the wireless service provider, which acted as a gatekeeper for its \"walled garden\" content.",
+        "version": "FCC 10-81, 2010",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:5454876f05963b16674832b5c02b7b644e387afce7fc65cd67cdf04b3e369748"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "'WAP was replaced directly by HTML browsers.' WAP itself moved toward web standards first: WAP 2.0 (2001) adopted XHTML, TCP and HTTP.",
+    "'WAP phones only ever used WML.' The 2001 WAP architecture names both WML and XHTML in its micro-browser environment (WAP-210, PDF page 20).",
+    "'Every WAP connection needs a translating gateway.' That describes the WAP 1.x stack. WAP-210 also shows a WAP HTTP proxy with profiled TCP and HTTP (PDF page 22).",
+    "'WAP is a network or a radio technology.' It is a set of protocols and an application environment that runs over wireless data networks.",
+    "'The iPhone was the first phone with a full HTML browser.' Nothing gathered here proves any first, so do not say it."
+  ],
+  "surprising_facts": [
+    "XHTML was already named in the WAP architecture document dated July 2001, years before the 2007 iPhone announcement.",
+    "The WAP gateway also did the DNS lookups for the server named in the phone's request (WAP-210, PDF page 14).",
+    "As late as its 2010 report, the FCC said there was no industry standard definition of a smartphone."
+  ],
+  "visual_opportunities": [
+    "A tiny handset with a keypad and small screen, a thin slow radio pipe, and a large web server: the three constraints appear as labels (less bandwidth, more latency, small display).",
+    "WAP 1.x relay: phone speaks WSP/WTP/WDP to a gateway, which speaks HTTP over TCP/IP to the web server.",
+    "A bulky page passes through the gateway's encoder and comes out as a smaller compact block before crossing the radio link.",
+    "The stack swaps for WAP 2.0: the WAP-only transport block is replaced by TCP, and HTTP and XHTML labels appear.",
+    "A walled garden fence around a carrier menu opens into an HTML browser reaching the open web. Keep it illustrative: the FCC wall quote is about applications."
+  ]
+}

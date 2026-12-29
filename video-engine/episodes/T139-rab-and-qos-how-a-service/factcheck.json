@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T139",
+  "content_hash": "sha256:e69b796fa56f02218ad630908b6e04bd5e4df8f89e4bcc4340dec1672c9cd712",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06",
+          "severity": "major",
+          "quote": "The full height is the requested QoS, the lower block is the negotiated QoS, and the upper block is what may be cut.",
+          "problem": "The stacked bar presents QoS as one additive quantity that can be cut off. A Release 99 QoS profile contains distinct attributes, including traffic class, bit rate, delay and error ratios; they cannot be represented as portions of one scalar QoS value.",
+          "correction": "Show separate requested and negotiated QoS profiles, with example attributes such as traffic class and maximum bit rate. Indicate that individual attributes may differ, without stacking them as parts of one quantity.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+          "locator": "3GPP TS 23.107 V3.9.0, clause 6.4.3.3, table 2, page 22",
+          "source_quote": "Maximum bitrate X X X X",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "The checker's quote was not verified, but claim excerpts support the core point: c02 speaks of 'requested qos attributes' (plural) and c05 of 'rab service attributes', so QoS is a set of attributes, not one quantity with a slice cut off. This is a picture problem, so the story stays unchanged. For the storyboard: replace the stacked bar in b06 with two separate profiles, 'Requested QoS' and 'Negotiated QoS', show that attributes in the negotiated one may differ, and link the RAB to the negotiated one. Do not show numeric values. Do not name maximum bit rate as an example, because its quote is unverified and no claim covers it; use generic attribute rows instead. Do not show traffic class as the attribute that was cut, because no claim says that."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c03",
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'can trim it for load or subscription' acceptable, given that the SGSN may restrict QoS for capability and load but shall restrict it according to the subscribed profile?",
+    "Is 'RRC then sets up the radio bearer' fair for this flow, given that an existing radio bearer could be reconfigured instead?",
+    "Is 'the RAB fits the negotiated QoS' a fair short form of TS 23.107 clause 6.1.2, which says 'adequate to the negotiated UMTS bearer service'?",
+    "Is it acceptable to leave out that the final negotiated QoS can also be affected by the GGSN and by the outcome of the RAB assignment?"
+  ]
+}

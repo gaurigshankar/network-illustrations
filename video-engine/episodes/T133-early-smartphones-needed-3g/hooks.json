@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T133",
+  "inputs_hash": "sha256:489c3b1ec3614de3f6b5366457e8607d997fedf33346b7daf35f73ee518324b2",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "You're on a call and open a web page. Can the phone do both?",
+      "framework": "Everyday question",
+      "payoff_beat": "Yes, in 3G PS/CS mode; a 2G class B phone runs one at a time.",
+      "supporting_claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your call is active. Why might the web page have to wait?",
+      "framework": "Visible consequence",
+      "payoff_beat": "A 2G class B phone can operate one set of services at a time.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What did 3G offer a smartphone that 2G class B did not?",
+      "framework": "Direct comparison",
+      "payoff_beat": "Calls and packet data together, in PS/CS mode.",
+      "supporting_claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Two phones, both on a call. One can still load a web page. Why?",
+      "framework": "Side-by-side contrast",
+      "payoff_beat": "One is in 3G PS/CS mode; the other is a 2G class B phone.",
+      "supporting_claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A web page asks a server for data. What did 3G specify to help?",
+      "framework": "Need and answer",
+      "payoff_beat": "A higher specified maximum packet rate, and data alongside a call.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one situation, browsing during a call, from question to answer. The 2G limit is tied to class B, and the narration notes that PS/CS mode is like GPRS class A, so it does not claim that all 2G phones lacked the ability. The titles say 3G suited smartphones better, not that they needed it. Rates are described as specified maximums. Email and the bit rates by environment are left out to keep one idea within the word limit."
+}

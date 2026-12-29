@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "topic_id": "T150",
+  "content_hash": "sha256:c42e67787a6d451589fa33341458d107d5be6092590818d9824b4dc796198726",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "On paper, a 2004 ITU report lists 3G at 2 megabits per second indoors. Wi-Fi's 802.11g peaked at up to 54.",
+          "problem": "The comparison presents 2 Mbit/s as the representative 3G peak alongside the 802.11g peak. The same ITU table also lists higher 3G rates with HSDPA enhancements, so the cards and conclusion can leave engineers with the wrong impression that 3G peaked at 2 Mbit/s. The two figures also should not be treated as equivalent measures of delivered user throughput.",
+          "correction": "One 2004 ITU 3G model used 2 Mbit/s indoors; enhanced 3G supported higher rates. The 802.11g radio link peaked at 54 Mbit/s.",
+          "source_url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2039-2004-PDF-E.pdf",
+          "locator": "Table 2, PDF page 3",
+          "source_quote": "Higher data rates up to 10 Mbit/s are supported by technology enhancements (HSDPA)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from the same ITU table shows higher 3G rates, up to 10 Mbit/s with HSDPA, so 2 Mbit/s alone understates 3G. Beat 4 now gives both figures, supported by new claim c08. The storyboard must show both 3G figures and keep the 'peak figures, not typical user speeds' label."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "major",
+          "quote": "Wi-Fi range: tens of metres, not kilometres",
+          "problem": "This states a universal range limit. Ordinary phone-to-access-point coverage is often local, but specialized 802.11 links can span kilometres. The FCC figure is a general description, not a maximum for every Wi-Fi deployment.",
+          "correction": "The FCC described Wi-Fi access-point range as 150–250 feet; actual range depends on the deployment.",
+          "source_url": "https://ieeexplore.ieee.org/abstract/document/5408366",
+          "locator": "Abstract",
+          "source_quote": "up to 100 km in point to point links",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The on-screen line 'tens of metres, not kilometres' reads as a universal limit, and the verified quote shows much longer point-to-point links. This is a picture text problem for the storyboard step: attribute the range to the FCC report, for example 'FCC, 2013: 150 to 250 feet'. The beat 3 narration already attributes the figure to the report and is unchanged."
+        },
+        {
+          "finding": "F3",
+          "where": "b06",
+          "severity": "major",
+          "quote": "3G offered reach; Wi-Fi offered nearby peak speed. Some operators suggested Wi-Fi for streaming video.",
+          "problem": "The opening asks why an operator would encourage Wi-Fi, but the payoff gives peak speed and customer overage charges without explaining the operator’s network incentive. This can imply that the peak-rate comparison explains the recommendation, while the cited FCC report identifies offloading traffic from mobile networks as a use of WLANs.",
+          "correction": "3G offered wide-area coverage; Wi-Fi offered local access. Operators could offload data traffic to Wi-Fi, helping reduce congestion on mobile networks.",
+          "source_url": "https://docs.fcc.gov/public/attachments/FCC-13-34A1.pdf",
+          "locator": "Paragraphs 373 and 380, PDF pages 234 and 237",
+          "source_quote": "WLANs are also increasingly being used to off-load traffic from mobile wireless networks",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The hook asks about the operator, but the ending did not address the operator's network. The verified FCC quote supports saying Wi-Fi was increasingly used to offload mobile traffic, so the takeaway now says so, with new claim c09. The proposed wording about reducing congestion is left out because the verified quote does not state it. The storyboard must replace the streaming video text in beat 6 with offloading."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06; publish",
+          "severity": "major",
+          "quote": "Wi-Fi offered nearby peak speed",
+          "problem": "Together with the preceding 10 Mbit/s versus 54 Mbit/s comparison, this implies Wi-Fi had a general speed advantage over 3G. The figures compare selected versions from different reporting dates; they do not establish which connection was faster in use. Later 3G HSPA+ supported substantially higher peak rates, and actual performance depended on the network and device.",
+          "correction": "Use: “3G offered wider-area coverage. Nearby Wi-Fi could provide a fast connection and offload mobile traffic.” In the rate comparison, identify the figures as selected historical examples, not general limits for 3G or Wi-Fi.",
+          "source_url": "https://www.itu.int/dms_pub/itu-r/opb/rep/r-rep-m.2039-2-2010-pdf-e.pdf#page=20",
+          "locator": "Table 9A, IMT-2000 CDMA Direct Spread, data rates supported",
+          "source_quote": "Higher data rates up to 42 Mbit/s on downlink and 11.5 Mbit/s on uplink are supported by technology enhancements",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified ITU-R M.2039-2 quote shows later 3G enhancements reaching up to 42 Mbit/s on the downlink, so ending on Wi-Fi's 'peak speed' could mislead. The takeaway no longer makes a speed claim, and beat 4 now says later 3G went higher (new claim c10). The suggested wording 'could provide a fast connection' was not used, because no claim shows delivered Wi-Fi speed. For the storyboard: remove the 'Wi-Fi: nearby peak speed' text and any Wi-Fi speed advantage from b06, and mark the b04 rates as selected historical examples, with a note that later 3G went higher."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c05",
+    "c07",
+    "c08",
+    "c09",
+    "c10"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to show the ITU-R M.2039 (2004) 3G figures, 2 Mbit/s indoors and up to 10 Mbit/s with HSDPA, beside the 54 Mbit/s 802.11g peak, now that the script says later 3G went higher (up to 42 Mbit/s downlink in M.2039-2)?",
+    "Is comparing a 10 km rural 3G cell radius from a planning model with a Wi-Fi access point range of 150 to 250 feet acceptable, given that the same ITU model uses a 40 m radius for in-building cells?",
+    "The FCC report says some providers encouraged Wi-Fi and, separately, that Wi-Fi was increasingly used to offload mobile traffic. Does the script avoid presenting offloading as the operators' stated motive?",
+    "Please confirm the publication years of the ITU-R editions used, 2004 for M.2039 and 2010 for M.2039-2; both years were taken from the document URLs."
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "topic_id": "T135",
+  "inputs_hash": "sha256:ddcd27a91e2131c374963a655cbefe1eca6b81d12b4c6a39773608d4bf3c65f8",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "9/9"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The picture applies the hours-long delay to communication between the phone and its mail server. The specification distinguishes that interactive access from server-to-server transfer and proposes a much shorter response for server access.",
+          "fix": "Show delayed store-and-forward delivery between mail servers, and state that the user’s access to the local mail server was expected to be quicker.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The narration and main label omit the figure’s scope: the specification discusses retrieval and viewing of the HTML component, not completion of all images and other page content. The diagram’s smaller HTML label helps but does not qualify the spoken claim.",
+          "fix": "The proposed response was two to four seconds for a page’s HTML component.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The recap presents email and web browsing as having inherently different delay needs. That obscures the specification’s distinction between potentially delayed email delivery and interactive access to a mail server, for which it also proposed a response of seconds.",
+          "fix": "Email delivery could wait, but mail-server access and web browsing needed quicker responses; video calls ran in real time.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The YouTube comparison, repeated in the Instagram text, implies that email access could wait hours while web access needed seconds. The source distinguishes email’s store-and-forward delivery from interactive access to the local mail server.",
+          "fix": "Email delivery could in principle take minutes or hours, while interactive mail-server access and web browsing called for quicker responses.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "Both descriptions present the proposed response as applying to the whole web page, while the cited discussion limits it to retrieving and viewing the HTML component.",
+          "fix": "a proposed response of two to four seconds for a page’s HTML component",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The device labels are very small on a phone: 'Other server' and 'Local server' here, and 'Other party' and 'Video call' in b04. In b01, 'Video call' is also visibly smaller than 'Browsing' and 'Email'.",
+          "fix": "Use one larger label size, matching 'Browsing' and 'Email' in b01, for all device labels. Wrap or widen the label area instead of shrinking the text.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "At 8.76s a banner about hours being acceptable is almost invisible, dark text on the dark background just above the caption. It looks like a rendering ghost while the narration is already on email delivery.",
+          "fix": "Bring the banner in at full contrast quickly, with a short fade and the same box style as 'Mail access: should be quick'.",
+          "status": "open"
+        },
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The 'Email: mail access' card has a much smaller title and subtitle than the 'Email delivery' and 'Video call' cards, so it looks like a lesser sub-item.",
+          "fix": "Set all four card titles and subtitles to the same size. Shorten the title to 'Mail access' if it needs room.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The item travelling on the video-call link is a check mark, which reads as 'done' or 'approved' rather than video or voice data. In b02 the same symbol means a successful reply.",
+          "fix": "Use small video-frame or plain data pulses on the link, shown going in both directions, and keep the check mark for completed replies.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "topic_id": "T123",
+  "inputs_hash": "sha256:808598ad6f8b591f428698a850cc248964b09b7b544650730b9a334ad4a1827a",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about a definition, its goals and a comparison of radio interface families, not about physical places or movement."
+  },
+  "cover": {
+    "title_text": "Was 3G one radio for the whole world?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "One 3G radio?",
+      "nodes": [
+        {
+          "id": "ds",
+          "kind": "tower",
+          "label": "Radio ?",
+          "at": [
+            0,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "mc",
+          "kind": "tower",
+          "label": "Radio ?",
+          "at": [
+            1,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "tdd",
+          "kind": "tower",
+          "label": "Radio ?",
+          "at": [
+            2,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "3G phone",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "One 3G radio?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "ds",
+            "kind": "tower",
+            "label": "Radio ?",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "mc",
+            "kind": "tower",
+            "label": "Radio ?",
+            "at": [
+              1,
+              0
+            ],
+            "t": 1
+          },
+          {
+            "id": "tdd",
+            "kind": "tower",
+            "label": "Radio ?",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 1.7
+          }
+        ],
+        "links": [],
+        "marks": [
+          {
+            "t": 2.4,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4
+      },
+      "on_screen_text": "Did 3G mean one radio for the world?",
+      "visual": "A 3G phone below three unnamed radio towers, with a question mark on the phone.",
+      "animation": "The towers appear one by one, then the question mark lands on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "ITU name: IMT-2000",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "3G = IMT-2000",
+            "detail": "Defined by objectives"
+          },
+          {
+            "t": 2.8,
+            "label": "Worldwide roaming",
+            "detail": "Given particular attention"
+          },
+          {
+            "t": 4.3,
+            "label": "Compatibility",
+            "detail": "Given particular attention"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Objectives: roaming and compatibility",
+      "visual": "The ITU name for 3G, then the two objectives it stressed, as stacked cards.",
+      "animation": "Each card lights as it is named, and earlier cards stay.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 4.4,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Goal: higher data rates",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Phase 1 services",
+            "detail": "The first phase"
+          },
+          {
+            "t": 1.9,
+            "label": "Up to ~2 Mbit/s",
+            "detail": "User bit rates"
+          },
+          {
+            "t": 3.3,
+            "label": "A target",
+            "detail": "Not a typical speed"
+          }
+        ],
+        "duration": 4.4
+      },
+      "on_screen_text": "A target, not a typical speed",
+      "visual": "Cards give the Phase 1 scope, then the user bit rate figure, then that it was a target. No bar that could seem to shrink.",
+      "animation": "Each card lights in turn, the figure as it is spoken, and all of them hold.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99 plans",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "ds",
+            "kind": "tower",
+            "label": "WCDMA FDD",
+            "at": [
+              1,
+              1.7
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "net",
+            "kind": "internet",
+            "label": "Internet",
+            "at": [
+              2,
+              0.3
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "pn",
+            "kind": "phonenet",
+            "label": "Phone net",
+            "at": [
+              0,
+              0.3
+            ],
+            "t": 3.8
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "ds"
+          },
+          {
+            "from": "ds",
+            "to": "net",
+            "dashed": true
+          },
+          {
+            "from": "ds",
+            "to": "pn",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "p",
+              "ds",
+              "net"
+            ],
+            "text": "3GPP goal: internet access",
+            "kind": "packet"
+          },
+          {
+            "t": 3.9,
+            "route": [
+              "p",
+              "ds",
+              "pn"
+            ],
+            "text": "Circuit-switched services",
+            "kind": "packet"
+          },
+          {
+            "t": 5.8,
+            "route": [
+              "p",
+              "ds",
+              "net"
+            ],
+            "text": "Packet services, IP-based",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7.6
+      },
+      "on_screen_text": "WCDMA FDD: circuit and packet",
+      "visual": "A phone connects through a WCDMA FDD Node B to the internet and to a phone network. Dashed links mean nodes in between are left out.",
+      "animation": "A packet goes to the internet first, then the circuit path to the phone network lights, then the packet path again.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 9.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "IMT-2000: one standard",
+        "nodes": [
+          {
+            "id": "ds",
+            "kind": "tower",
+            "label": "CDMA DS",
+            "at": [
+              0.3,
+              1.4
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "tdd",
+            "kind": "tower",
+            "label": "CDMA TDD",
+            "at": [
+              1,
+              2.1
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "mc",
+            "kind": "tower",
+            "label": "cdma2000",
+            "at": [
+              1.7,
+              1.4
+            ],
+            "t": 0.5
+          },
+          {
+            "id": "sc",
+            "kind": "tower",
+            "label": "TDMA SC",
+            "at": [
+              0.5,
+              0
+            ],
+            "t": 3.8
+          },
+          {
+            "id": "ft",
+            "kind": "tower",
+            "label": "FDMA/TDMA",
+            "at": [
+              1.5,
+              0
+            ],
+            "t": 4
+          },
+          {
+            "id": "old",
+            "kind": "tower",
+            "label": "2G IS-95",
+            "at": [
+              1.7,
+              3
+            ],
+            "t": 6.2
+          }
+        ],
+        "links": [
+          {
+            "from": "old",
+            "to": "mc",
+            "dashed": true
+          }
+        ],
+        "zone": {
+          "label": "CDMA group",
+          "ids": [
+            "ds",
+            "tdd",
+            "mc"
+          ]
+        },
+        "steps": [
+          {
+            "t": 6.5,
+            "route": [
+              "old",
+              "mc"
+            ],
+            "text": "CDMA MC cdma2000: from 2G",
+            "kind": "packet"
+          }
+        ],
+        "duration": 9.2
+      },
+      "on_screen_text": "cdma2000: a CDMA member with 2G roots",
+      "visual": "Three CDMA interfaces sit inside a box marked CDMA group, with the two TDMA ones above it. The outer CDMA towers are moved inward, clear of the dashed border. The Multi-Carrier tower carries the short label cdma2000 at the same size as the others, and a dashed lineage line joins it to 2G IS-95 below.",
+      "animation": "The CDMA towers appear for the one standard, the TDMA towers join as the groupings are named, then 2G IS-95 appears and a pulse runs from it to cdma2000 while the step text names it as CDMA MC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Five early radios, 2001",
+        "nodes": [
+          {
+            "id": "ds",
+            "kind": "tower",
+            "label": "CDMA DS",
+            "at": [
+              0.4,
+              0.3
+            ],
+            "t": 0
+          },
+          {
+            "id": "mc",
+            "kind": "tower",
+            "label": "CDMA MC",
+            "at": [
+              1.6,
+              0.3
+            ],
+            "t": 0.1
+          },
+          {
+            "id": "tdd",
+            "kind": "tower",
+            "label": "CDMA TDD",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "sc",
+            "kind": "tower",
+            "label": "TDMA SC",
+            "at": [
+              0.4,
+              2.7
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "ft",
+            "kind": "tower",
+            "label": "FDMA/TDMA",
+            "at": [
+              1.6,
+              2.7
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [],
+        "zone": {
+          "label": "IMT-2000, 2001",
+          "ids": [
+            "ds",
+            "mc",
+            "tdd",
+            "sc",
+            "ft"
+          ]
+        },
+        "marks": [
+          {
+            "t": 2,
+            "node": "ds",
+            "kind": "ok"
+          },
+          {
+            "t": 2.3,
+            "node": "mc",
+            "kind": "ok"
+          },
+          {
+            "t": 2.6,
+            "node": "tdd",
+            "kind": "ok"
+          },
+          {
+            "t": 2.9,
+            "node": "sc",
+            "kind": "ok"
+          },
+          {
+            "t": 3.2,
+            "node": "ft",
+            "kind": "ok"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "3G: shared goals, not one radio",
+      "visual": "The five terrestrial radio interfaces of the 2001 ITU recommendation, each drawn as a tower, grouped and dated as IMT-2000, 2001.",
+      "animation": "The five towers appear inside the dated IMT-2000 group, then each interface is ticked in turn.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c05"
+      ]
+    }
+  ]
+}

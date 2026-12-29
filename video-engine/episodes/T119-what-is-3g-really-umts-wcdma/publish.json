@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T119",
+  "inputs_hash": "sha256:2656b1e1b35ef68d17a38c7fbac96af2ff75c29d2dd55e8350ceb9ec39021500",
+  "titles": [
+    "What Is 3G? UMTS, WCDMA and HSPA Explained",
+    "UMTS vs WCDMA vs HSPA: What Each Name Means",
+    "3G, UMTS, WCDMA, HSPA: Are They the Same?"
+  ],
+  "descriptions": {
+    "youtube": "3G is the everyday label, UMTS is the system whose Release 99 added UTRAN, WCDMA is its FDD radio interface, and HSPA, in Release 7 FDD terms, is the speed upgrade. HSPA combines HSDPA for downlink with Enhanced Uplink. This is simplified to one plain role per name.\n\nSources: ITU-R FAQ on IMT; Recommendation ITU-R M.1457-15; 3GPP Release 1999 page; 3GPP TS 25.308 (Rel-5); 3GPP TR 25.999 (Rel-7).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "3G is the label, UMTS is the system whose Release 99 added UTRAN, WCDMA is its FDD radio, and HSPA, in Release 7 FDD terms, is the speed upgrade. Four names, four different things."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#WCDMA",
+    "#HSPA",
+    "#telecom",
+    "#networkengineer",
+    "#3GPP"
+  ],
+  "pinned_comment": "Quick recap: 3G = everyday label. UMTS = the system. WCDMA = its FDD radio interface. HSPA = the speed upgrade: in Release 7 FDD terms, HSDPA plus Enhanced Uplink.",
+  "engagement_question": "Which of these four names do you hear mixed up most often?",
+  "references": [
+    "ITU-R FAQ on International Mobile Telecommunications (IMT), Question 12, PDF page 7: https://itu.int/en/ITU-R/Documents/FAQ-IMT-2024.pdf",
+    "Microwave and RF Design I: Radio Systems (Steer), 3G: Code Division Multiple Access, Section 5.16: https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.16%3A_3G_Third_Generation-_Code_Division_Multiple_Access_(CDMA)",
+    "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000, Clause 5.1 (IMT-2000 CDMA Direct Spread), PDF page 8: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000, Clause 5.1.1.1, PDF page 8: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "TELCOM 2720 Slides 12: UMTS, PDF page 12: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP Release 1999, Release 1999 page, introduction: https://www.3gpp.org/specifications-technologies/releases/release-1999",
+    "WCDMA / HSPA / HSPA+ Technology, Technology overview: https://www.rohde-schwarz.com/in/_55946.html",
+    "3GPP TS 25.308: UTRA High Speed Downlink Packet Access (HSDPA); Overall description; Stage 2, Clause 4, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+    "TELCOM 2720 Slides 12: UMTS, PDF page 32: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD, Clause 3.1, PDF page 7: https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+    "High Performance Browser Networking: Mobile Networks, Section on 3GPP release history: https://hpbn.co/mobile-networks/"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T119-what-is-3g-really-umts-wcdma/20261228T203838Z-4dc77f/cover.png"
+}

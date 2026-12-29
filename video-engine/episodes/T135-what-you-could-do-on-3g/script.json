@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "topic_id": "T135",
+  "inputs_hash": "sha256:db2614f8da7ad2dbe90987f8703d4bb7be95d216290f0cf57f3af422fec4f1ed",
+  "learning_outcome": "Explain how email delivery, mail server access, web browsing and video calls placed different demands on a Release 99 3G network.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Browsing, email, video calls: what did each one need from an early 3G network?",
+      "claim_ids": [
+        "c01",
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, email delivery could in principle tolerate minutes or even hours of delay. But mail server access should be quick.",
+      "claim_ids": [
+        "c05",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Web browsing too: two to four seconds was proposed for a page's HTML.",
+      "claim_ids": [
+        "c04",
+        "c09"
+      ],
+      "pronunciation": [
+        {
+          "term": "HTML",
+          "say": "H T M L"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "A video call is two-way. It could use a circuit-switched data connection, for example at 64 kilobits per second.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "64",
+          "say": "sixty-four"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "Email delivery could wait. Mail access and pages needed quick responses. Video ran in real time.",
+      "claim_ids": [
+        "c02",
+        "c04",
+        "c05",
+        "c08"
+      ]
+    }
+  ]
+}

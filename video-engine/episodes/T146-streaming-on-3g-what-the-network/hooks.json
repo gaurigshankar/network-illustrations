@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T146",
+  "inputs_hash": "sha256:312d74a4cce5e8e67bc60dae000423c5ef637fac1775f77e89a29064c163f22e",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "On early 3G, a round trip could take a second. So how could a phone stream video?",
+      "framework": "Apparent contradiction",
+      "payoff_beat": "The streaming class does not require low delay; it requires preserved timing, so check delay variation and the bearer provided.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Which matters more to the 3G streaming class: low delay, or steady timing?",
+      "framework": "Interview question",
+      "payoff_beat": "In Release 99, the class must preserve timing and has no low delay requirement.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A phone asks a 3G network for streaming quality. Does it get what it asked for?",
+      "framework": "Open question",
+      "payoff_beat": "Network resources or limits may restrict the bearer provided.",
+      "supporting_claim_ids": [
+        "c04",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The Release 99 streaming class does not ask for low delay. So what does it ask for?",
+      "framework": "Surprising fact",
+      "payoff_beat": "It asks for the timing between packets to be preserved.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Packets reach the phone with uneven delay. How much unevenness can a stream accept?",
+      "framework": "Practical question",
+      "payoff_beat": "It depends on how well the application realigns the stream in time.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One idea: streaming needs preserved timing more than quick response. The hook sets a slow round trip against video playback, and the last beat resolves it. The unicast setup, the guaranteed bit rate limit and the PDP context signalling are left out to keep a single thread."
+}

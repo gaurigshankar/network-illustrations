@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "topic_id": "T121",
+  "inputs_hash": "sha256:6b7b6d54e013aae48311f249307f0643bb7ea3cf3e1b9aa081a9d01efc48965a",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The video compares how time slots are held or shared over time, which is about allocation rather than places or distances."
+  },
+  "cover": {
+    "title_text": "Reading, yet still holding a GSM slot?",
+    "scene_module": "freq-time",
+    "params": {
+      "title": "Held, no page data",
+      "rows": [
+        {
+          "label": "Slot",
+          "group": "Full-rate data call"
+        },
+        {
+          "label": "Web",
+          "group": "Web browsing"
+        }
+      ],
+      "blocks": [
+        {
+          "row": 0,
+          "from": 0,
+          "to": 1,
+          "kind": "down",
+          "label": "Held",
+          "t": 0
+        },
+        {
+          "row": 1,
+          "from": 0,
+          "to": 0.14,
+          "kind": "down",
+          "label": "Page",
+          "t": 0
+        }
+      ],
+      "frequency": false,
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7.3,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Reading a web page",
+        "nodes": [
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "GSM cell",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Your phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "t",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "t"
+            ],
+            "text": "No page data; control runs",
+            "kind": "packet"
+          },
+          {
+            "t": 3.9,
+            "route": [
+              "p",
+              "t"
+            ],
+            "text": "Why hold a full-rate slot?",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.4,
+            "node": "p",
+            "kind": "ok"
+          },
+          {
+            "t": 3.9,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "No page data. Why still hold a slot?",
+      "visual": "A phone with its page already loaded, joined to a GSM cell by a solid link; only control signalling goes up the link, no page data comes down.",
+      "animation": "The phone gets a tick for the loaded page and a small control message goes up to the cell, then a question mark appears as the slot question is asked.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.8,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Release 99 GSM",
+        "rows": [
+          {
+            "label": "Carrier",
+            "group": "Non-hopping example"
+          },
+          {
+            "label": "Call",
+            "group": "Your call: slot 2 only"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.125,
+            "kind": "down",
+            "label": "0",
+            "t": 0.4
+          },
+          {
+            "row": 0,
+            "from": 0.125,
+            "to": 0.25,
+            "kind": "down",
+            "label": "1",
+            "t": 0.6
+          },
+          {
+            "row": 0,
+            "from": 0.25,
+            "to": 0.375,
+            "kind": "down",
+            "label": "2",
+            "t": 0.8
+          },
+          {
+            "row": 0,
+            "from": 0.375,
+            "to": 0.5,
+            "kind": "down",
+            "label": "3",
+            "t": 1
+          },
+          {
+            "row": 0,
+            "from": 0.5,
+            "to": 0.625,
+            "kind": "down",
+            "label": "4",
+            "t": 1.2
+          },
+          {
+            "row": 0,
+            "from": 0.625,
+            "to": 0.75,
+            "kind": "down",
+            "label": "5",
+            "t": 1.4
+          },
+          {
+            "row": 0,
+            "from": 0.75,
+            "to": 0.875,
+            "kind": "down",
+            "label": "6",
+            "t": 1.6
+          },
+          {
+            "row": 0,
+            "from": 0.875,
+            "to": 1,
+            "kind": "down",
+            "label": "7",
+            "t": 1.8
+          },
+          {
+            "row": 1,
+            "from": 0.25,
+            "to": 0.375,
+            "kind": "down",
+            "label": "You",
+            "t": 3.8
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "text": "Circuit-switched data"
+          },
+          {
+            "t": 3.8,
+            "text": "One slot in each TDMA frame"
+          }
+        ],
+        "duration": 6.8,
+        "frequency": false
+      },
+      "on_screen_text": "Non-hopping example: one slot of eight per frame",
+      "visual": "A non-hopping example: one carrier's TDMA frame split into eight slots numbered 0 to 7; below it, the full-rate data call occupies just one slot position.",
+      "animation": "Slots 0 to 7 appear left to right, then the full-rate call's block drops in under slot 2.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Held for the whole call",
+        "note": "Conventional circuit switching",
+        "labels": [
+          "Call",
+          "Slot",
+          "Web data"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.3,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.5,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.8,
+                "color": "green",
+                "blink": true
+              },
+              {
+                "t": 2.8,
+                "color": "off"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Call up: slot held"
+          },
+          {
+            "t": 2.8,
+            "text": "Page data stops: still held"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Data or no data, the slot stays",
+      "visual": "Three lamps for call, slot and web data: the web data lamp goes dark while call and slot stay lit.",
+      "animation": "Call and slot light up and stay on; the web data lamp blinks, then switches off.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 4,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Browsing is bursty",
+        "rows": [
+          {
+            "label": "Web",
+            "group": "Gaps: no page data"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.14,
+            "kind": "down",
+            "label": "Page",
+            "t": 0.3
+          },
+          {
+            "row": 0,
+            "from": 0.56,
+            "to": 0.7,
+            "kind": "down",
+            "label": "Page",
+            "t": 2.8
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "A page downloads"
+          },
+          {
+            "t": 1.5,
+            "text": "You read, no page data"
+          }
+        ],
+        "duration": 4,
+        "frequency": false
+      },
+      "on_screen_text": "A short burst, then a long quiet read",
+      "visual": "One time line with two short solid 'Page' bursts separated by long empty gaps where you read and no page data moves.",
+      "animation": "A short Page block appears, the line stays empty while you read, then a second short Page block appears and another empty gap follows.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.4,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "GPRS: on demand",
+        "rows": [
+          {
+            "label": "Channel",
+            "group": "Packet data channel"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.22,
+            "kind": "down",
+            "label": "Ph A",
+            "t": 0.4
+          },
+          {
+            "row": 0,
+            "from": 0.24,
+            "to": 0.46,
+            "kind": "down",
+            "label": "Ph B",
+            "t": 1.3
+          },
+          {
+            "row": 0,
+            "from": 0.48,
+            "to": 0.7,
+            "kind": "down",
+            "label": "Ph C",
+            "t": 2.2
+          },
+          {
+            "row": 0,
+            "from": 0.72,
+            "to": 0.94,
+            "kind": "down",
+            "label": "Ph A",
+            "t": 3.1
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "text": "Given when packets need it"
+          },
+          {
+            "t": 3.1,
+            "text": "Phones normally share"
+          }
+        ],
+        "duration": 5.4,
+        "frequency": false
+      },
+      "on_screen_text": "GPRS: capacity when needed, normally shared",
+      "visual": "One packet data channel filled in turn by bursts for phones A, B, C and A again.",
+      "animation": "Each phone's block appears only when its packets need the channel.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.8,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Why the slot is held",
+        "rows": [
+          {
+            "label": "Slot",
+            "group": "Full-rate: your slot"
+          },
+          {
+            "label": "Web",
+            "group": "Gaps: no page data"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 1,
+            "kind": "down",
+            "label": "Held",
+            "t": 0.3
+          },
+          {
+            "row": 1,
+            "from": 0,
+            "to": 0.14,
+            "kind": "down",
+            "label": "Page",
+            "t": 0.5
+          },
+          {
+            "row": 1,
+            "from": 0.56,
+            "to": 0.7,
+            "kind": "down",
+            "label": "Page",
+            "t": 3.4
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "The circuit follows the call"
+          },
+          {
+            "t": 2.2,
+            "text": "Reading: held, no page data"
+          }
+        ],
+        "duration": 4.8,
+        "frequency": false
+      },
+      "on_screen_text": "Reading: slot held, no page data",
+      "visual": "Two rows on one time axis: your slot is a single unbroken 'Held' bar, while the web row below has only short solid 'Page' bursts with the same empty gaps as in the browsing beat.",
+      "animation": "The Held bar appears across the whole slot row, a Page burst appears below it, the web row stays empty while you read and the slot stays held, then a second Page burst appears.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c04"
+      ]
+    }
+  ]
+}

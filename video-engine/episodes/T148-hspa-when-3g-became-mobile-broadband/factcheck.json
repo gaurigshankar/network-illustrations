@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "topic_id": "T148",
+  "content_hash": "sha256:59c6c8f490e3dfff624ba411e3fc7954b482c25801c8740cf81b7f3688f4158c",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [],
+  "history": [],
+  "no_independent_cross_check": [
+    "c01",
+    "c04",
+    "c05"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'In Release 7 FDD, HSPA names two upgrades' clear enough that viewers will not think HSDPA or Enhanced Uplink first appeared in Release 7?",
+    "Is 'work alongside cells without it' a fair plain-language version of operating where certain cells are not updated with HSDPA?",
+    "Is it clear that the Node B placement in beat 4 refers to the new HSDPA scheduling and hybrid ARQ functions, not to all 3G scheduling?"
+  ]
+}

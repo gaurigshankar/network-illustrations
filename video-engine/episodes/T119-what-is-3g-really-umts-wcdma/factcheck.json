@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T119",
+  "content_hash": "sha256:f3386aecc83ee3badc9edac7c69bb8e34a0ae8070ede2e2544bbd755c6fccd81",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "HSPA is the speed upgrade: in Release 7 terms, HSDPA for downlink plus Enhanced Uplink, both FDD.",
+          "problem": "“Both FDD,” reinforced by the on-screen text “Both are FDD,” suggests that HSDPA and Enhanced Uplink are inherently FDD-only. The cited HSPA report defines the term for its own FDD scope; Release 7 specifications also describe TDD operation of these features.",
+          "correction": "“For UMTS FDD, HSPA is a speed upgrade: HSDPA for downlink and Enhanced Uplink for uplink.” Change the on-screen text to “FDD example” or “Here: FDD.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125319/07.03.00_60/ts_125319v070300p.pdf#page=10",
+          "locator": "3GPP TS 25.319 Release 7, clause 5.2",
+          "source_quote": "For TDD, it shall be possible to run enhanced uplink in parallel with HS-DSCH",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.319 quote shows enhanced uplink running in parallel with HS-DSCH in TDD, so 'both FDD' can wrongly suggest the features exist only in FDD. c07 supports only that the name HSPA, as used in Release 7, qualifies the FDD mode features. The narration now makes FDD the scope of the name, not a property of the two features, and the descriptions and pinned comment match. Release 7 stays in the wording because c07 is tied to it. For the storyboard: in b05, replace 'Both are FDD' and 'both FDD' with a scope label such as 'Here: FDD'."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to call WCDMA the FDD radio interface of UMTS without mentioning that UMTS also has TDD modes?",
+    "Is \"UMTS is the system\" acceptable wording, given that the Release 1999 excerpt describes the third generation specifications and does not itself name UMTS?",
+    "Is \"speed upgrade\" a fair plain description of HSPA as a whole, including Enhanced Uplink, when the throughput excerpt covers only HSDPA?",
+    "Does \"in Release 7 FDD terms\" make it clear enough that FDD is the scope of this HSPA definition, and that HSDPA and Enhanced Uplink are not limited to FDD?"
+  ]
+}

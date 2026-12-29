@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "topic_id": "T121",
+  "inputs_hash": "sha256:45bf5daa0c957f64a39afc2a0c2c0238c1f4e95c4b3b918a004072cf907e18a5",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "You're reading a web page. Nothing is downloading. Why is your GSM data call still holding a slot?",
+      "framework": "Familiar situation with a real question",
+      "payoff_beat": "The last beat answers it: the circuit follows the call, so the slot stays held during reading time.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The page has loaded and you're reading. What is your circuit-switched data call doing now?",
+      "framework": "What happens next",
+      "payoff_beat": "It is still holding its time slot with no page downloading.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Why was a circuit-switched data call a poor fit for web browsing?",
+      "framework": "Interview question",
+      "payoff_beat": "Browsing comes in bursts, but the slot is kept for the whole call.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "One GSM time slot is taken, but no page is downloading. How can that happen?",
+      "framework": "Visible consequence",
+      "payoff_beat": "A circuit stays allocated to the call through the gaps between downloads.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "A page downloads, then you stop to read. Who gets the radio capacity in between?",
+      "framework": "Contrast question",
+      "payoff_beat": "A circuit keeps its slot, while GPRS can allocate capacity as packets need it.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one user through one pause in browsing. The hook shows a held slot with nothing downloading, the middle explains the circuit and the burst pattern, GPRS gives the contrast, and the last beat answers the hook. The wording says one time slot out of eight for a basic full-rate call, without tying the call to a single carrier, names Release 99 at the first technical fact, and says the slot is held rather than idle."
+}

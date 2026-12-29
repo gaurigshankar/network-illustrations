@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "topic_id": "T138",
+  "content_hash": "sha256:9b1954783e06f169a1726525624581234b978ebf4321330f48efbb6675f7ecde",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [],
+  "history": [],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is \"fits the class\" acceptable wording for email, given that TS 23.107 offers interactive email and background email download as examples rather than fixed mappings?",
+    "Is \"the app's name alone doesn't settle it\" a fair reading of traffic class as the type of application the bearer is optimised for?"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "topic_id": "T128",
+  "content_hash": "sha256:e37a231ed0808aea148060ea375a627763a1437d07cf4964df68e2271b4a7d67",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 4,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "EDGE changes modulation, not the symbol rate",
+          "problem": "This label generalizes the true comparison between GSM GMSK and 8PSK to all EDGE modes. EGPRS2 also specifies higher-symbol-rate modes.",
+          "correction": "GSM 8PSK keeps the normal symbol rate",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/145000_145099/145004/07.02.00_60/ts_145004v070200p.pdf",
+          "locator": "3GPP TS 45.004 Release 7, clauses 3.1 and 5.1, PDF pages 8 and 13",
+          "source_quote": "The modulating symbol rate is the higher symbol rate which is defined as 1/T = 325 ksymb/s",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 45.004 quote shows a higher symbol rate of 325 ksymb/s also exists, so the b02 label is too broad for EDGE as a whole. The storyboard step should change it to 'GSM 8PSK keeps the normal symbol rate' and narrow the scene title 'EDGE: same symbol rate' in the same way. The narration already limits the statement to the 8PSK mode, so it is unchanged. The unused fourth hook had the same over-generalisation and is narrowed to 8PSK."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "This is simplified: it compares carrier widths only.",
+          "problem": "The preceding text compares nominal carrier spacing as well as WCDMA signal bandwidth. Carrier spacing and occupied bandwidth are different quantities; calling both carrier widths teaches an incorrect equivalence.",
+          "correction": "This is simplified: it compares carrier spacing and approximate WCDMA signal bandwidth.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+          "locator": "3GPP TS 25.101 Release 99, clauses 5.4.1 and 6.6.1, PDF pages 13 and 22",
+          "source_quote": "Occupied bandwidth is a measure of the bandwidth containing 99 % of the total integrated power",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The description compares carrier spacing (c02, c04) with the approximate bandwidth WCDMA spreads over (c01), and the verified TS 25.101 quote defines occupied bandwidth as a separate quantity. The simplification sentence now names both quantities instead of calling them carrier widths."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "On the frequency axis, a narrow 200 kHz GSM span opens into the nominal 5 MHz span, measured as 25 × 200 kHz and noted as adjustable.",
+          "problem": "The picture presents the 5 MHz carrier spacing as the width of one WCDMA carrier. Channel spacing is a separation between carrier centre frequencies; it is not the same quantity as the approximate bandwidth of a WCDMA signal. The narration's arithmetic is correct, but the picture conflates the two.",
+          "correction": "Show two WCDMA carrier centre frequencies separated by a nominal 5 MHz, alongside two GSM carrier centres separated by 200 kHz. Label the WCDMA signal bandwidth separately as approximately 5 MHz.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+          "locator": "3GPP TS 25.101 Release 1999, clause 5.4.1, PDF page 13",
+          "source_quote": "The nominal channel spacing is 5 MHz, but this can be adjusted to optimise performance in a particular deployment scenario.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.101 quote (also c04) defines 5 MHz as nominal channel spacing, which is a separation between carriers, not the width of one signal. The b04 picture shows it as one block widening, so it conflates the two. The storyboard step should show two GSM carrier centres 200 kHz apart and two WCDMA carrier centres a nominal 5 MHz apart, with 25 x 200 kHz marking the spacing and 'about 5 MHz' signal bandwidth labelled separately. The b04 narration already speaks only of carrier spacing and its arithmetic is correct, so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "On the frequency axis, one 200 kHz GSM spacing widens into the 5 MHz WCDMA spacing, with the sum of 25 GSM spacings above the band",
+          "problem": "The single widening band presents carrier spacing as though it were the width of one signal. Carrier spacing is a separation between carrier centre frequencies; it is distinct from occupied signal bandwidth, even though WCDMA’s nominal spacing and approximate bandwidth are both about 5 MHz.",
+          "correction": "Show two GSM carrier centres separated by 200 kHz and two WCDMA carrier centres separated by a nominal 5 MHz. Label the latter spacing adjustable. If showing a single WCDMA signal as well, label its approximately 5 MHz bandwidth separately.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+          "locator": "3GPP TS 25.101 Release 1999, clauses 5.4.1 and 6.6.1, PDF pages 13 and 22",
+          "source_quote": "The nominal channel spacing is 5 MHz, but this can be adjusted",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.101 quote (c04) and the TS 45.005 excerpt (c02) both describe carrier spacing, while c01 gives the approximate 5 MHz signal bandwidth. One block widening from 200 kHz to 5 MHz shows spacing as if it were signal width. This is a picture fault, so the storyboard step should fix b04: show two GSM carrier centres 200 kHz apart and two WCDMA carrier centres a nominal 5 MHz apart, with the WCDMA spacing marked adjustable. Any signal width shown should be labelled separately as about 5 MHz. The narration already says 'carrier spacing' and 'GSM spacings', so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: The picture of b04 was set by hand; keep it exactly: three cards, no frequency chart, so nothing shows 200 kHz as wide as 5 MHz or puts a higher frequency lower. Keep the story and the other pictures.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Picture-only note. Keep the b04 picture exactly as set by hand: three cards, no frequency chart. The other pictures and the story stay unchanged. The b04 narration already matches the cards and is supported by c02 and c04."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c03",
+    "c05"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "The supplied claims have no source for refarming, such as WCDMA in 900 MHz. Is 'even in reused spectrum' acceptable as a consequence of the bandwidth WCDMA needs, or should a source for that band be added?",
+    "Is bandwidth a fair single reason why a GSM carrier could not become a WCDMA carrier, given that the multiple access scheme also differs?",
+    "Is the comparison of 5 MHz nominal spacing with twenty-five 200 kHz GSM spacings fair, given that WCDMA spacing can be adjusted?",
+    "TS 45.004 Release 7 also defines a higher symbol rate of 325 ksymb/s. Is 'GSM's 8PSK mode, used by EDGE, keeps the normal symbol rate' narrow enough to exclude those later modes?"
+  ]
+}

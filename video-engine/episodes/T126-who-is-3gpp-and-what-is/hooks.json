@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T126",
+  "inputs_hash": "sha256:03d37807fbba913ccb12580ecdf0a10646322a1ca7815028dcde73c024df856d",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Why does 3GPP jump from Release 99 to Release 4?",
+      "framework": "Real question",
+      "payoff_beat": "Yearly Releases were dropped, and the new numbers follow the major versions of approved specifications: Release 99's 3G specifications used major version 3, so 4 followed.",
+      "supporting_claim_ids": [
+        "c05",
+        "c07",
+        "c08",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "What happened to 3GPP Release 2000?",
+      "framework": "Missing piece",
+      "payoff_beat": "It was split into Release 4 and Release 5.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "After Release 99 comes Release 4. What changed?",
+      "framework": "Visible oddity",
+      "payoff_beat": "3GPP dropped yearly Releases, and Release numbers now follow the major versions of approved specifications.",
+      "supporting_claim_ids": [
+        "c05",
+        "c08",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "In an interview, could you say what a 3GPP Release is?",
+      "framework": "Interview question",
+      "payoff_beat": "A stable platform of features for developers, with new functions added in later Releases.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Seven organizations stand behind 3GPP. What do they release?",
+      "framework": "Who and what",
+      "payoff_beat": "Specifications grouped into Releases that give developers a stable platform.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The odd step from 99 to 4 is something engineers can see in the names, and it gives one thread for explaining 3GPP and Releases. The last beat answers the hook directly with the link between Release numbers and the major versions of approved specifications. Freezing and pre-3GPP history are left out to keep one idea."
+}

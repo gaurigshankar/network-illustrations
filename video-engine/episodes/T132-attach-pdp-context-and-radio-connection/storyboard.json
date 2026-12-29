@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "topic_id": "T132",
+  "inputs_hash": "sha256:91094714e3abaea26c55049a8c3a80707d4fff44df0b638c58fc23b2b349eade",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about separate states and definitions (attach, PDP context, RRC connection), not about places, distance or radio paths."
+  },
+  "cover": {
+    "title_text": "PDP context with no radio link?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "No radio link?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            0,
+            1.5
+          ]
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "RNC",
+          "at": [
+            1,
+            1.5
+          ]
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "label": "SGSN",
+          "at": [
+            2,
+            1.5
+          ]
+        },
+        {
+          "id": "g",
+          "kind": "ggsn",
+          "label": "GGSN",
+          "at": [
+            2,
+            3
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "b",
+          "to": "r"
+        },
+        {
+          "from": "r",
+          "to": "s"
+        },
+        {
+          "from": "s",
+          "to": "g"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "PDP, but no radio?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.6
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0.8
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4
+      },
+      "on_screen_text": "PDP context, but no radio link?",
+      "visual": "The network path runs Node B, RNC, SGSN, GGSN. The phone stands apart with no radio link to the Node B, and a question mark appears on it.",
+      "animation": "Nodes appear in quick succession, then the question mark lands on the phone at 1.8 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99: attach first",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.6,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "GPRS attach",
+            "kind": "ask"
+          },
+          {
+            "t": 3.8,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "Now known to the network",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.8,
+            "node": "s",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "Attach: the network now knows the phone",
+      "visual": "The phone and the SGSN, joined by a dashed line because the radio network nodes are left out. An attach request goes up and the acceptance comes back.",
+      "animation": "The request travels from phone to SGSN, the reply returns, and a tick marks the SGSN.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "To send packet data",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "s",
+            "dashed": true
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.8,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "Activate PDP context request",
+            "kind": "ask"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "s",
+              "g"
+            ],
+            "text": "Create PDP context request",
+            "kind": "ask"
+          },
+          {
+            "t": 4.8,
+            "route": [
+              "g",
+              "s"
+            ],
+            "text": "Create PDP context response",
+            "kind": "ok"
+          },
+          {
+            "t": 6.8,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "Activate PDP context accept",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 6,
+            "node": "g",
+            "kind": "ok"
+          }
+        ],
+        "duration": 9
+      },
+      "on_screen_text": "To send packet data, also activate a PDP context",
+      "visual": "Titled 'To send packet data', so the requirement is limited to packet data. The map reaches the GGSN, the gateway. The phone's activation request ends at the SGSN, which runs its own create exchange with the GGSN before accepting the phone.",
+      "animation": "Four separate messages in turn: phone to SGSN, SGSN to GGSN, GGSN back to SGSN, then SGSN back to phone. A tick marks the GGSN.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.5,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Radio side: separate",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B"
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC"
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN"
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN"
+          }
+        ],
+        "links": false,
+        "spans": [
+          {
+            "t": 1.6,
+            "from": "p",
+            "to": "r",
+            "label": "RRC connection",
+            "text": "Phone to UTRAN: one or none"
+          }
+        ],
+        "traffic": false,
+        "duration": 6.5
+      },
+      "on_screen_text": "RRC connection to UTRAN: one or none",
+      "visual": "The nodes stand in a row with no lines between them. A single bar covers only the stretch from the phone to the radio network, stopping at the RNC.",
+      "animation": "Nodes appear, then the RRC bar grows from the phone to the RNC at 1.6 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Yes: in PMM-IDLE",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Attach",
+            "detail": "Yes: known to the network"
+          },
+          {
+            "t": 1.8,
+            "label": "PDP context",
+            "detail": "May exist without a PS RAB"
+          },
+          {
+            "t": 4.4,
+            "label": "RRC connection",
+            "detail": "May still exist for CS"
+          },
+          {
+            "t": 6.4,
+            "label": "Check all three",
+            "detail": "Each one separately"
+          }
+        ],
+        "duration": 8.5
+      },
+      "on_screen_text": "PMM-IDLE: PDP context may exist without a PS RAB",
+      "visual": "Stacked cards for the three checks, each keeping its own note on screen. Attach says yes. The PDP context says it may exist without a packet-switched radio access bearer (PS RAB). The RRC connection says it may still exist for circuit-switched use. A last card says to check each separately.",
+      "animation": "Attach lights at 0.3 s, PDP context at 1.8 s, RRC connection at 4.4 s and the check card at 6.4 s. Earlier cards keep their notes to the end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

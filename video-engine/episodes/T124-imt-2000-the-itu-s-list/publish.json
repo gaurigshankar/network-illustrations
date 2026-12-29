@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "topic_id": "T124",
+  "inputs_hash": "sha256:7f9259bf6211c68666be5999c33afa3928c1594b6642e17b368ee7da12211ecb",
+  "titles": [
+    "What Is IMT-2000? The ITU's 3G List Explained",
+    "IMT-2000 Explained: Is 3G One Radio Technology?",
+    "3G Is a Family: IMT-2000 Radio Interfaces"
+  ],
+  "descriptions": {
+    "youtube": "IMT-2000 is the ITU's name for third generation mobile systems, and its list had five terrestrial radio interfaces in 2001 and six in 2020. The 1997 objectives stressed worldwide roaming, with a first-phase goal of user rates up to about two megabits per second. So 3G is a family of radio interfaces, including UTRA FDD, CDMA2000 and DECT.\n\nSimplified: the video uses common names for the interfaces instead of the formal ITU titles.\n\nSources: Recommendations ITU-R M.687-2, M.1457-1 and M.1457-15, the ITU IMT newcomer guide, and ITU News (2007).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "IMT-2000 is the ITU's name for third generation mobile systems. Its list had five terrestrial radio interfaces in 2001 and six in 2020. 3G is a family, including UTRA FDD, CDMA2000 and DECT."
+  },
+  "hashtags": [
+    "#IMT2000",
+    "#3G",
+    "#ITU",
+    "#CDMA2000",
+    "#WiMAX",
+    "#DECT",
+    "#telecom",
+    "#HopByBit"
+  ],
+  "pinned_comment": "IMT-2000 is the ITU's name for 3G. The interface counts in this video come from two dated ITU lists: M.1457-1 (2001) with five, and M.1457-15 (2020) with six.",
+  "engagement_question": "Which IMT-2000 radio interface have you worked with: UTRA FDD, CDMA2000, DECT, the WiMAX-derived one or another?",
+  "references": [
+    "Recommendation ITU-R M.687-2: International Mobile Telecommunications-2000 (IMT-2000), Summary, PDF page 1: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.687-2-199702-I!!PDF-E.pdf",
+    "TELCOM 2720 Slides 11: Intro to 3G and UMTS overview, PDF page 4: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000, Clause 1 Introduction, PDF page 4: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "From 2G to 3G - The Evolution of International Cellular Standards, PDF page 20: https://arxiv.org/pdf/cs/0110046",
+    "Recommendation ITU-R M.687-2: International Mobile Telecommunications-2000 (IMT-2000), Clause 1.1.6, PDF page 2: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.687-2-199702-I!!PDF-E.pdf",
+    "Recommendation ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000, Clause 5, PDF page 9: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+    "From 2G to 3G - The Evolution of International Cellular Standards, PDF page 26: https://arxiv.org/pdf/cs/0110046",
+    "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000, Clause 5, PDF page 8: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "What really is a Third Generation (3G) Mobile Technology, PDF page 3: https://www.itu.int/ITU-D/tech/FORMER_PAGE_IMT2000/DocumentsIMT2000/What_really_3G.pdf",
+    "IMT newcomer guide: IMT radio access, Web page, list of radio interfaces (no page number): https://www.itu.int/ITU-D/tech/MobileCommunications/IMT_NewComer/IMT_RadioAccess.html",
+    "Recommendation ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000, Sections 5.1.1.1 and 5.3.1.1, printed pages 9 and 74: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+    "ITU News: Radiocommunication Assembly, Radiocommunication Assembly, paragraph beginning \"Responding to the demands\": https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=assembly&issue=09&lang=en&year=2007"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T124-imt-2000-the-itu-s-list/20261228T214343Z-51e30a/cover.png"
+}

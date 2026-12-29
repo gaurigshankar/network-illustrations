@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "topic_id": "T137",
+  "inputs_hash": "sha256:484ad89dcfe69b0d96d7d7e6a23117c33135e7d29bf9a7225fe0c8380574c059",
+  "learning_outcome": "Explain what the WAP 1.x gateway did between phone and web, and how WAP 2.0 moved toward Internet standards.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Why did early WAP put a translator between phone and web?",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "Handhelds tended to have less memory and smaller screens; wireless networks, less bandwidth.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "In WAP 1.x, a gateway translated requests into the web's HTTP and TCP/IP. It could also shrink content for radio.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "1.x",
+          "say": "one point x"
+        },
+        {
+          "term": "TCP/IP",
+          "say": "T C P I P"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "WAP 2.0 moved toward Internet standards and added support for TCP.",
+      "claim_ids": [
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "2.0",
+          "say": "two point oh"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "By 2010, a US regulator's report tied smartphones to HTML browsers and the open Internet.",
+      "claim_ids": [
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "US",
+          "say": "U S"
+        },
+        {
+          "term": "HTML",
+          "say": "H T M L"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So the translator bridged two protocol stacks and could help the radio link.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

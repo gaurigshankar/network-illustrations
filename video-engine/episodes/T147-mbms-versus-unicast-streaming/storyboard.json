@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "topic_id": "T147",
+  "inputs_hash": "sha256:68be480e905850fb94654f74302c96a4500dbff8f9a985bb65a9f9de9ebae362",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script mainly compares how many bearers and transmissions carry the same data, under a stated selection rule."
+  },
+  "cover": {
+    "title_text": "Same video: once per phone?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Once per phone?",
+      "nodes": [
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p1",
+          "kind": "phone",
+          "label": "Phone 1",
+          "at": [
+            0,
+            2.4
+          ],
+          "t": 0
+        },
+        {
+          "id": "p2",
+          "kind": "phone",
+          "label": "Phone 2",
+          "at": [
+            1,
+            2.7
+          ],
+          "t": 0
+        },
+        {
+          "id": "p3",
+          "kind": "phone",
+          "label": "Phone 3",
+          "at": [
+            2,
+            2.4
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "b",
+          "to": "p1"
+        },
+        {
+          "from": "b",
+          "to": "p2"
+        },
+        {
+          "from": "b",
+          "to": "p3"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p1",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "p2",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "p3",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Same video, one cell",
+        "nodes": [
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p1",
+            "kind": "phone",
+            "label": "Phone 1",
+            "at": [
+              0,
+              2.4
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "p2",
+            "kind": "phone",
+            "label": "Phone 2",
+            "at": [
+              1,
+              2.7
+            ],
+            "t": 0.5
+          },
+          {
+            "id": "p3",
+            "kind": "phone",
+            "label": "Phone 3",
+            "at": [
+              2,
+              2.4
+            ],
+            "t": 0.8
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "p1"
+          },
+          {
+            "from": "b",
+            "to": "p2"
+          },
+          {
+            "from": "b",
+            "to": "p3"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.2,
+            "route": [
+              "b",
+              "p1"
+            ],
+            "text": "All want the same video",
+            "kind": "packet"
+          },
+          {
+            "t": 3.3,
+            "route": [
+              "b",
+              "p2"
+            ],
+            "text": "One send per phone?",
+            "kind": "ask"
+          },
+          {
+            "t": 4.6,
+            "route": [
+              "b",
+              "p3"
+            ],
+            "text": "One send per phone?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.5,
+            "node": "p1",
+            "kind": "ask"
+          },
+          {
+            "t": 4.3,
+            "node": "p2",
+            "kind": "ask"
+          },
+          {
+            "t": 5.4,
+            "node": "p3",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Must it be sent once per phone?",
+      "visual": "A Node B with three phones in its cell, each wanting the same video.",
+      "animation": "Phones appear, a packet goes down to one phone after another, and question marks appear.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 6 UMTS: MBMS",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "server",
+            "label": "One source",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "p1",
+            "kind": "phone",
+            "label": "Phone 1",
+            "at": [
+              0,
+              2.4
+            ],
+            "t": 1.6
+          },
+          {
+            "id": "p2",
+            "kind": "phone",
+            "label": "Phone 2",
+            "at": [
+              1,
+              2.7
+            ],
+            "t": 1.6
+          },
+          {
+            "id": "p3",
+            "kind": "phone",
+            "label": "Phone 3",
+            "at": [
+              2,
+              2.4
+            ],
+            "t": 1.6
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p1",
+            "dashed": true
+          },
+          {
+            "from": "s",
+            "to": "p2",
+            "dashed": true
+          },
+          {
+            "from": "s",
+            "to": "p3",
+            "dashed": true
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.8,
+            "node": "p1",
+            "kind": "ok"
+          },
+          {
+            "t": 3.8,
+            "node": "p2",
+            "kind": "ok"
+          },
+          {
+            "t": 3.8,
+            "node": "p3",
+            "kind": "ok"
+          }
+        ],
+        "zone": {
+          "label": "Same data",
+          "ids": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "duration": 6
+      },
+      "on_screen_text": "MBMS: one source, many recipients",
+      "visual": "One source fans out to three phones, all equally bright, with the phones grouped as receiving the same data; dashed links show that network nodes are left out.",
+      "animation": "The source appears, then all three phones appear together, then all three get the same tick at the same moment; nothing is dimmed.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Core to RNC",
+        "nodes": [
+          {
+            "id": "c",
+            "kind": "sgsn",
+            "label": "Core"
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC"
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B"
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phones"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.5,
+            "from": "c",
+            "to": "r",
+            "label": "One MBMS Iu bearer",
+            "text": "Per service, not per user"
+          }
+        ],
+        "traffic": true,
+        "duration": 5.8
+      },
+      "on_screen_text": "One bearer per service, not per user",
+      "visual": "The path from core to phones, with a single bar covering only the stretch from core to RNC.",
+      "animation": "The Iu bearer bar draws from core to RNC and traffic flows along it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5.6,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Rel-6 MBMS multicast",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Phone 1",
+            "group": "Multicast: p-to-point"
+          },
+          {
+            "label": "Phone 2"
+          },
+          {
+            "label": "Phone 3"
+          },
+          {
+            "label": "Shared",
+            "group": "Multicast: shared"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.05,
+            "to": 0.45,
+            "kind": "down",
+            "label": "Video",
+            "t": 0.4
+          },
+          {
+            "row": 1,
+            "from": 0.05,
+            "to": 0.45,
+            "kind": "down",
+            "label": "Video",
+            "t": 0.7
+          },
+          {
+            "row": 2,
+            "from": 0.05,
+            "to": 0.45,
+            "kind": "down",
+            "label": "Video",
+            "t": 1
+          },
+          {
+            "row": 3,
+            "from": 0.55,
+            "to": 0.95,
+            "kind": "down",
+            "label": "Video",
+            "t": 2.2
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "text": "Option 1: one per phone"
+          },
+          {
+            "t": 2.2,
+            "text": "Option 2: one shared by many"
+          },
+          {
+            "t": 3.8,
+            "text": "Point-to-point or shared"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Multicast: point-to-point or shared",
+      "visual": "For multicast mode, three separate downlink blocks, one per phone, labelled as option 1, set against one shared block as option 2; a closing banner sums up the two choices.",
+      "animation": "The three point-to-point blocks appear first under the option 1 banner, then the single shared block under option 2, then the banner sums up: point-to-point or shared.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.3,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "When to share?",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "Count users",
+            "detail": "Counted MBMS users in a cell"
+          },
+          {
+            "t": 2.2,
+            "label": "Above threshold?",
+            "detail": "Threshold set by the operator"
+          },
+          {
+            "t": 4.2,
+            "label": "RNC may share",
+            "detail": "Point-to-multipoint, that cell"
+          }
+        ],
+        "duration": 6.3
+      },
+      "on_screen_text": "Above the threshold, the RNC may share",
+      "visual": "Three steps: count the users in a cell, compare with the operator's threshold, then the RNC may choose sharing.",
+      "animation": "The cards light one after another in time with the narration.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 4.2,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Not necessarily",
+        "links": false,
+        "nodes": [
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B"
+          },
+          {
+            "id": "p1",
+            "kind": "phone",
+            "label": "Phone 1"
+          },
+          {
+            "id": "p2",
+            "kind": "phone",
+            "label": "Phone 2"
+          },
+          {
+            "id": "p3",
+            "kind": "phone",
+            "label": "Phone 3"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.5,
+            "from": "b",
+            "to": "p3",
+            "label": "One shared send",
+            "text": "Can serve many phones"
+          }
+        ],
+        "traffic": true,
+        "duration": 4.2
+      },
+      "on_screen_text": "One shared transmission can serve many phones",
+      "visual": "The same Node B and three phones, with one bar covering all of them: a single shared transmission.",
+      "animation": "One bar sweeps from the Node B across all three phones, with downlink traffic along it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "topic_id": "T127",
+  "inputs_hash": "sha256:0ee2a3bbaa52e0a006769b89e98e6e642e5651383942ad0ae749dbf9d131bd03",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "6/6"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "Phones are user equipment, outside UTRAN. Grouping them inside UTRAN misstates the network boundary.",
+          "fix": "Show Node Bs and the RNC grouped as UTRAN, with phones outside the group connected to Node Bs over the Uu radio interface.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The frequency/time chart is small and sits high on the screen, leaving a large empty band above the banner. The 'Frequency' axis label is very small for a phone.",
+          "fix": "Scale the chart up, enlarge the axis labels and centre it vertically between the title and the banner.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "When 'Release 7 introduced HSPA plus' is spoken, only the banner text changes. The chart still shows just HSDPA and HSUPA under 'FDD: HSPA is both', so HSPA+ has no picture.",
+          "fix": "Add a visual change at that moment, such as an outlined 'HSPA+ (Release 7)' frame or badge around the two HSPA blocks.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "At 39.33s the caption reads 'six is uplink,' but only the Release 5 card is lit and the Release 6 card is still dimmed. The highlight appears to lag the words.",
+          "fix": "Time each card to light at the onset of its spoken number, checking the Release 6 cue against the caption timing.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

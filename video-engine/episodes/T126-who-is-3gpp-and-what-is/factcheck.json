@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T126",
+  "content_hash": "sha256:28de08924a145b85249eb8e6c37a265ba9ca3a5d1ee388ed11624beaf9c9c5af",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06; publish",
+          "severity": "major",
+          "quote": "That is the jump: Releases went from yearly to content-based.",
+          "problem": "The change away from calendar-year names explains why the next release was not called Release 2000, but it does not explain why it was called Release 4. The answer omits the adopted numbering rule: release names would correspond to specification major-version numbers. Release 99’s 3G specifications used version 3; the next release used version 4. The YouTube and final published descriptions make the same incomplete causal explanation.",
+          "correction": "3GPP moved away from year-based names and aligned release numbers with specification major versions: Release 99’s 3G specifications were version 3, so the next release was Release 4.",
+          "source_url": "https://www.3gpp.org/ftp/PCG/PCG_05/Docs/PCG5_10.pdf#page=5",
+          "locator": "Section 6, Next Releases, page 5; see also 3GPP TR 21.900 v17.1.0, table 4, PDF page 14, for the version mapping.",
+          "source_quote": "a Release should be identified by a number corresponding to the major version number for specifications in that Release.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from PCG#5 document 10 gives the numbering rule, and c07 confirms that 3G Release 99 specifications are version 3. Dropping yearly Releases explains why there was no Release 2000, but not why the next number was 4. The takeaway, descriptions, caption, pinned comment and hook payoffs now give the version-number reason. Beat 3 is slightly shorter to stay within the word limit. The b06 picture title and on-screen text should change from 'yearly to content-based' to the version link: Release 99 = version 3, then Release 4."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06",
+          "severity": "major",
+          "quote": "Release number = spec version: after 3, 4",
+          "problem": "A specification version has multiple fields, such as 4.7.1; the Release number corresponds to the major field, not the entire version. The general rule also applies once a specification is under change control. Draft specifications can have major versions 0, 1 or 2.",
+          "correction": "On-screen: “From Release 4: number = spec’s major version”. Narration: “Release 99’s 3G specs used major version 3. The next Release used major version 4, so it was called Release 4.”",
+          "source_url": "https://www.3gpp.org/specifications-technologies/specifications-by-series/version-numbering-scheme",
+          "locator": "Version Numbering Scheme, major version field",
+          "source_quote": "Once under change control, the major field indicates the Release to which the spec applies.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and c08 both tie the Release number to the major version field, not the whole version. The takeaway now says 'major specification versions'. The on-screen label 'Release number = spec version' and the step 'Number = spec version' should say 'major version' too; that is for the storyboard step. The longer proposed narration is not used because it would break the 85-word limit. The change-control condition is left out of the narration because c08 speaks of specifications already in a Release, so early drafts are not being described."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "numbers followed specification versions",
+          "problem": "This YouTube wording, and the similar Instagram wording “Numbers now follow specification versions,” omit the distinction between a specification’s complete version and its major field. The rule applies to specifications under change control.",
+          "correction": "Use: “From Release 4 onward, the Release number matches the major version of specifications under change control.”",
+          "source_url": "https://www.3gpp.org/specifications-technologies/specifications-by-series/version-numbering-scheme",
+          "locator": "Version Numbering Scheme, major version field",
+          "source_quote": "Once under change control, the major field indicates the Release to which the spec applies.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The YouTube and Instagram texts now say 'major specification versions', as c08 and the verified quote support. The change-control wording is not added: the descriptions may repeat only what the narration says, and the narrowed sentence is true for specifications in a Release, as c08 states it."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Release numbers now follow major specification versions",
+          "problem": "The statement also appears in equivalent form in the YouTube description and the final published text. It omits the condition shown in b06: the major version identifies the Release once a specification is approved and under change control. Draft specifications use major versions 0, 1 or 2, regardless of their intended Release.",
+          "correction": "For specifications under change control, the major version identifies the Release: the Release 99 3G specifications used major version 3, followed by Release 4 specifications with major version 4.",
+          "source_url": "https://www.etsi.org/deliver/etsi_tr/121900_121999/121900/04.00.00_60/tr_121900v040000p.pdf",
+          "locator": "3GPP TR 21.900 V4.0.0, tables 3 and 4, PDF pages 10–11",
+          "source_quote": "approved by TSG and under change control; the value indicates the Release according to table 4.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TR 21.900 quote says the major version indicates the Release for specifications approved by TSG and under change control, so the unqualified wording was too broad. The word 'approved' now limits the statement in the last beat, hook payoffs, description, caption and pinned comment, backed by new claim c09. The longer suggested wording was not used because one word is enough, and draft version numbers are not needed. 'Its' was dropped from beat 2 to stay within 85 words. The b06 picture already shows the condition."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c06",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is \"built on GSM and added a new radio network, UTRAN\" a fair short form of 3GPP's own description of Release 99 as a consolidation of the GSM specifications plus the development of UTRAN?",
+    "Is it clear enough that Release 99 was the first 3G Release, while GSM already had earlier Releases such as 97 and 98?",
+    "TR 21.900 ties the major version to the Release for specifications \"approved by TSG and under change control\". Is \"approved specs\" a fair short form of that condition?"
+  ]
+}

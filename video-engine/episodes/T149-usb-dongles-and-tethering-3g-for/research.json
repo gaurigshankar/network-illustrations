@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "topic_id": "T149",
+  "inputs_hash": "sha256:0fd845ab9cb78e023263b9ba929032f1d79c8feb829cc79d0c7df0eedfc46343",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3GPP splits the setup into terminal equipment (TE, for example a laptop) and the mobile station, whose mobile termination (MT) handles the radio side. TS 27.060 defines how TE and MT work together over the R reference point for packet data.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 27.060: Mobile Station (MS) supporting Packet Switched services",
+        "publication": "ETSI TS 127 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+        "locator": "Clause 1, PDF page 7",
+        "excerpt": "the present document defines the requirements for te-mt interworking over the r-reference point for the packet domain , including the protocols and signalling needed to support packet switched services",
+        "version": "3.8.0 (2003-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4dd11b9c0b2580c016ec1b638f880e497034a62481105043feb160702a0a49e2"
+      },
+      "cross_checks": [
+        {
+          "title": "Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF RFC 3314",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "Section 1.3.1, PDF page 5",
+          "excerpt": "te terminal equipment. for example, a laptop attached through a 3gpp handset.",
+          "version": "September 2002",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In dial-compatibility mode, the mobile termination behaves like an ordinary dial-up modem talking to the computer: it accepts the usual V.250 call commands used to reach a dial-up PPP server.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 27.060: Mobile Station (MS) supporting Packet Switched services",
+        "publication": "ETSI TS 127 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+        "locator": "Clause 12.2.1.1, PDF page 26",
+        "excerpt": "in this mode of operation, the mt behaves like an originating modem and accepts the normal v.250 commands associated with placing and clearing a call to a dial-up ppp server.",
+        "version": "3.8.0 (2003-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4dd11b9c0b2580c016ec1b638f880e497034a62481105043feb160702a0a49e2"
+      },
+      "cross_checks": [
+        {
+          "title": "UC20 PPP Application Note (UMTS/HSPA module series)",
+          "publication": "Quectel (copy hosted by Sixfab)",
+          "type": "vendor",
+          "url": "https://sixfab.com/wp-content/uploads/2018/09/Quectel_UC20_PPP_Application_Note_V1.0.pdf",
+          "locator": "PDF page 8",
+          "excerpt": "module provides a ppp server to application, and application side provides ppp client to module.",
+          "version": "1.0",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The computer starts the mobile data connection by 'dialling' a special string, for example ATD*99#, and the modem answers CONNECT.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 27.060: Mobile Station (MS) supporting Packet Switched services",
+        "publication": "ETSI TS 127 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+        "locator": "Clause 12.2.1.1, PDF page 26",
+        "excerpt": "the te sends a dial command requesting the packet switched service: - te -> mt: atd*99#; - mt -> te connect.",
+        "version": "3.8.0 (2003-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4dd11b9c0b2580c016ec1b638f880e497034a62481105043feb160702a0a49e2"
+      },
+      "cross_checks": [
+        {
+          "title": "UC20 PPP Application Note (UMTS/HSPA module series)",
+          "publication": "Quectel (copy hosted by Sixfab)",
+          "type": "vendor",
+          "url": "https://sixfab.com/wp-content/uploads/2018/09/Quectel_UC20_PPP_Application_Note_V1.0.pdf",
+          "locator": "Clause 3.1, PDF page 9",
+          "excerpt": "you should set apn for ppp by at+cgdcont and start ppp setup by command atd*99#.",
+          "version": "1.0",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In this dial-up flow, the modem, not the computer, talks to the mobile network: it attaches to the packet service if needed and activates the IP (PDP) context, after which IP packets can flow.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 27.060: Mobile Station (MS) supporting Packet Switched services",
+        "publication": "ETSI TS 127 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+        "locator": "Clause 12.2.1.1, PDF page 26",
+        "excerpt": "mt <-> network: mt performs the ps-attach procedure if the mt is not currently attached; - mt <-> network: mt performs the ip context activation procedure;",
+        "version": "3.8.0 (2003-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4dd11b9c0b2580c016ec1b638f880e497034a62481105043feb160702a0a49e2"
+      },
+      "cross_checks": [
+        {
+          "title": "Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF RFC 3314",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "PDF page 12",
+          "excerpt": "each connected handset or laptop will create a primary pdp context for communication on the internet.",
+          "version": "September 2002",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In the IP-over-PPP case, the computer can receive its dynamic IP address from the modem through PPP's IP control protocol.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 27.060: Mobile Station (MS) supporting Packet Switched services",
+        "publication": "ETSI TS 127 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+        "locator": "Clause 9.1.1, PDF page 16",
+        "excerpt": "ncp configure-ack may also carry ip protocol related parameters such as dynamic ip address to the te.",
+        "version": "3.8.0 (2003-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4dd11b9c0b2580c016ec1b638f880e497034a62481105043feb160702a0a49e2"
+      },
+      "cross_checks": [
+        {
+          "title": "The PPP Internet Protocol Control Protocol (IPCP)",
+          "publication": "IETF RFC 1332",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc1332.txt",
+          "locator": "Section 3.3, PDF page 10",
+          "excerpt": "this configuration option provides a way to negotiate the ip address to be used on the local end of the link.",
+          "version": "May 1992",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The physical interfaces TS 27.060 names between computer and modem are V.24/V.28, IrDA and PCMCIA PC-Card. USB is not named in that list, in Rel-99 or still in Rel-17.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 27.060: Mobile Station (MS) supporting Packet Switched services",
+        "publication": "ETSI TS 127 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+        "locator": "Clause 7.2, PDF page 12",
+        "excerpt": "the physical interface between the te and the mt may conform to itu-t v.24/v.28, or to irda irphy physical standard specification, or to pcmcia pc-card electrical specification.",
+        "version": "3.8.0 (2003-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4dd11b9c0b2580c016ec1b638f880e497034a62481105043feb160702a0a49e2"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 27.060, later release (same publisher, so not an independent source)",
+          "publication": "ETSI TS 127 060",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/17.00.00_60/ts_127060v170000p.pdf",
+          "locator": "Clause 7.2, PDF page 12",
+          "excerpt": "the physical interface between the te and the mt may conform to itu-t v.24/v.28, or to irda irphy physical standard specification, or to pcmcia pc-card electrical specification.",
+          "version": "17.0.0",
+          "release": "Rel-17",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In Rel-99 PPP mode, one interface between computer and modem carries only one PPP connection, and that connection carries only one IP session. A multiplexed interface such as a PCMCIA card can offer several virtual ports.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 27.060: Mobile Station (MS) supporting Packet Switched services",
+        "publication": "ETSI TS 127 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+        "locator": "Clause 9.1, PDF page 15",
+        "excerpt": "each interface at the r reference point can support only one ppp connection and each ppp connection can support only one ip session.",
+        "version": "3.8.0 (2003-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4dd11b9c0b2580c016ec1b638f880e497034a62481105043feb160702a0a49e2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'The dongle dials a phone number.' *99# is a service code asking for packet data; no voice-style circuit call is set up to an ISP. The modem activates a PDP context.",
+    "'The laptop's PPP link runs all the way over the radio.' In the IP-over-PPP mode, PPP runs between the computer and the modem. Note that TS 27.060 also has a PPP-based (transparent or relayed) mode where PPP reaches the GGSN, so do not say PPP always stops at the modem.",
+    "'All USB modems work by dial-up PPP.' Later devices can appear as a network interface instead, for example USB MBIM. Present ATD*99# and PPP as the classic 3G-era method, not the only one.",
+    "'3GPP standardised the USB dongle.' TS 27.060 clause 7.2 does not name USB. This does not mean USB was forbidden: the wording is 'may conform to'.",
+    "'Dongles came in with 3G only.' TS 27.060 covers GSM (GPRS) and UMTS packet service alike, so the laptop-plus-modem model is not unique to 3G."
+  ],
+  "surprising_facts": [
+    "To the laptop, the 3G modem can look like an old dial-up modem: it takes a dial command (ATD*99#) and replies CONNECT.",
+    "The 3GPP list of computer-to-modem interfaces names serial (V.24/V.28), infrared (IrDA) and PC-Card, but not USB, even in the Rel-17 version checked.",
+    "A vendor note for a UMTS/HSPA module says PPP can run over UART or USB, and that on USB only the virtual 'modem port' can carry it (Quectel UC20 PPP Application Note, PDF page 8)."
+  ],
+  "visual_opportunities": [
+    "Three blocks in a row: Laptop (TE) | Dongle or handset (MT) | 3G network, with the R reference point marked between the first two.",
+    "A terminal-style bubble: laptop types ATD*99#, dongle replies CONNECT, with an old dial-up modem ghosting behind the dongle.",
+    "Step ladder: ATD*99# then PPP (LCP) then attach and PDP context activation then IP address handed to the laptop then IP packets flow.",
+    "A PPP 'pipe' that ends at the dongle, after which the data continues as a PDP context into the network. Label it as the IP-over-PPP mode.",
+    "An interface line-up: serial plug, infrared beam, PC-Card, then a USB stick with the caption 'not named in clause 7.2'."
+  ]
+}

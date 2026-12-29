@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "topic_id": "T150",
+  "inputs_hash": "sha256:b37cf06cbf7d967bde9850bf2e9d87e484274aa408c0949478e63a3c55316d2e",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3G (IMT-2000 CDMA) data rates depended on how you were moving: 384 kbit/s for pedestrians, 144 kbit/s in vehicles and 2 Mbit/s indoors. These are supported or target peak rates, not typical user speeds.",
+      "kind": "fact",
+      "source": {
+        "title": "Report ITU-R M.2039: Characteristics of terrestrial IMT-2000 systems for frequency sharing/interference analyses",
+        "publication": "2004",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2039-2004-PDF-E.pdf",
+        "locator": "Mobile station characteristics table, PDF page 3",
+        "excerpt": "data rates supported pedestrian: 384 kbit/s, vehicular: 144 kbit/s, indoors: 2 mbit/s",
+        "version": "M.2039-0",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:379784ba51ec4e12dc0ef063463872090bbe7f366288cb5fb293a200f7761b88"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 22.105: Services and service capabilities (ETSI TS 122 105)",
+          "publication": "",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/06.04.00_60/ts_122105v060400p.pdf",
+          "locator": "Peak bit rate requirements, PDF page 14",
+          "excerpt": "at least 384 kbits/s in urban/suburban outdoor radio environments. - greater than 2 mbits/s in urban/suburban outdoor radio environments (note 2 and 3). - at least 2048 kbits/s in indoor/low range outdoor radio environment.",
+          "version": "V6.4.0",
+          "release": "Rel-6",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "3G was planned with cells of very different sizes. ITU's assumed model for a mature network used a 10 km radius for rural, 1,000 m for vehicular, 315 m for pedestrian and 40 m for in-building cells.",
+      "kind": "fact",
+      "source": {
+        "title": "Report ITU-R M.2039: Characteristics of terrestrial IMT-2000 systems for frequency sharing/interference analyses",
+        "publication": "2004",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2039-2004-PDF-E.pdf",
+        "locator": "IMT-2000 assumed traffic model table, PDF page 13",
+        "excerpt": "cell size rural – 10 km radius vehicular – 1 000 m radius pedestrian – 315 m radius in-building – 40 m radius",
+        "version": "M.2039-0",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:379784ba51ec4e12dc0ef063463872090bbe7f366288cb5fb293a200f7761b88"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks (I. Grigorik)",
+          "publication": "2013",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "Heterogeneous networks section (general cellular, not 3G only)",
+          "excerpt": "a single macrocell can cover up to tens of square miles in low-density wireless environments",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Wi-Fi was short range but fast. The FCC's 2013 report gave a range of 150 to 250 feet (about 45 to 75 m) from an access point, with peak rates up to 11 Mbps (802.11b) or 54 Mbps (802.11a/g).",
+      "kind": "fact",
+      "source": {
+        "title": "FCC 16th Mobile Wireless Competition Report (FCC 13-34)",
+        "publication": "2013",
+        "type": "other",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-13-34A1_Rcd.pdf",
+        "locator": "Paragraph 376, PDF page 235",
+        "excerpt": "within a range of 150 to 250 feet from a wireless access point. peak wlan data transfer rates range from speeds of up to 11 mbps for 802.11b, up to 54 mbps for 802.11a and 802.11g",
+        "version": "FCC 13-34",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:89851b5c82ef49478b9adcb1c893f1a23cfc500333e185669dbfb8297f088872"
+      },
+      "cross_checks": [
+        {
+          "title": "Recommendation ITU-R M.1450-3: Characteristics of broadband radio local area networks",
+          "publication": "2008",
+          "type": "standard",
+          "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1450-3-200801-S!!PDF-E.pdf",
+          "locator": "Power spectral density and coverage text, PDF page 7",
+          "excerpt": "power spectral density requirements are based on the basic service area of a single rlan defined by a circle with a radius from 10 to 50 m.",
+          "version": "M.1450-3",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Wi-Fi uses unlicensed devices and spectrum, while operator equipment such as femtocells (small cellular base stations) uses licensed spectrum.",
+      "kind": "fact",
+      "source": {
+        "title": "FCC 16th Mobile Wireless Competition Report (FCC 13-34)",
+        "publication": "2013",
+        "type": "other",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-13-34A1_Rcd.pdf",
+        "locator": "Paragraph 375, PDF page 235",
+        "excerpt": "two small and local wireless network technologies, wireless local area networks (wlans) that use unlicensed devices and femtocells that use licensed spectrum, are discussed below.",
+        "version": "FCC 13-34",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:89851b5c82ef49478b9adcb1c893f1a23cfc500333e185669dbfb8297f088872"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: WiFi (I. Grigorik)",
+          "publication": "2013",
+          "type": "book",
+          "url": "https://hpbn.co/wifi/",
+          "locator": "WiFi chapter, introduction",
+          "excerpt": "wifi operates in the unlicensed ism spectrum; it is trivial to deploy by anyone, anywhere; and the required hardware is simple and cheap.",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "47 CFR 15.5: General conditions of operation (US unlicensed devices)",
+          "publication": "",
+          "type": "other",
+          "url": "https://www.law.cornell.edu/cfr/text/47/15.5",
+          "locator": "Section 15.5(b)",
+          "excerpt": "is subject to the conditions that no harmful interference is caused and that interference must be accepted that may be caused by the operation of an authorized radio station",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Mobile data was often metered or limited. In the US in 2011, Verizon and AT&T used usage tiers with overage charges and T-Mobile used tiers with speed reductions, while Sprint still sold unlimited data.",
+      "kind": "fact",
+      "source": {
+        "title": "FCC 16th Mobile Wireless Competition Report (FCC 13-34)",
+        "publication": "2013",
+        "type": "other",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-13-34A1_Rcd.pdf",
+        "locator": "Paragraph 138, PDF page 98",
+        "excerpt": "three distinct models for smartphone data pricing emerged in 2011: (1) tiered, usage-based data pricing with overage charges (verizon and at&t); (2) tiered, usage-based data pricing with speed reductions instead of overage charges (t-mobile); and (3) unlimited data pricing (sprint).",
+        "version": "FCC 13-34",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:89851b5c82ef49478b9adcb1c893f1a23cfc500333e185669dbfb8297f088872"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Some mobile operators themselves encouraged subscribers to use Wi-Fi whenever possible for heavy data uses such as streaming video.",
+      "kind": "fact",
+      "source": {
+        "title": "FCC 16th Mobile Wireless Competition Report (FCC 13-34)",
+        "publication": "2013",
+        "type": "other",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-13-34A1_Rcd.pdf",
+        "locator": "Paragraph 381, PDF page 237",
+        "excerpt": "some service providers also encourage their subscribers to use wi-fi networks whenever possible for data applications like streaming video,",
+        "version": "FCC 13-34",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:89851b5c82ef49478b9adcb1c893f1a23cfc500333e185669dbfb8297f088872"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: WiFi (I. Grigorik)",
+          "publication": "2013",
+          "type": "book",
+          "url": "https://hpbn.co/wifi/",
+          "locator": "WiFi chapter, performance recommendations",
+          "excerpt": "many mobile carriers recommend \"wi-fi offloading\" as an explicit strategy for data-intensive applications",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Some phone systems chose Wi-Fi automatically when both were available. For example, the default connection policy in Microsoft Windows Mobile preferred WLAN over cellular (other systems behaved differently).",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 6419: Current Practices for Multiple-Interface Hosts",
+        "publication": "November 2011",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc6419.txt",
+        "locator": "Section 3.1.2 (Microsoft Windows Mobile and Windows Phone 7), PDF page 9",
+        "excerpt": "the default connection policy will prefer wired over wireless and wlan over cellular. hence, if an application wants to use cellular 3g as the active interface when wlan is available, the application needs to override the default connection mapping policy.",
+        "version": "RFC 6419 (Informational)",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:22ef64ec624d81737e825d504a6f6c49f23059bbe9b8793f9aa2180e8611325e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "The same ITU table lists higher 3G data rates, up to 10 Mbit/s, supported by the HSDPA enhancement.",
+      "kind": "fact",
+      "source": {
+        "title": "Report ITU-R M.2039: Characteristics of terrestrial IMT-2000 systems for frequency sharing/interference analyses",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2039-2004-PDF-E.pdf",
+        "locator": "Table 2, PDF page 3",
+        "excerpt": "Higher data rates up to 10 Mbit/s are supported by technology enhancements (HSDPA)",
+        "version": "M.2039",
+        "release": "2004",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:379784ba51ec4e12dc0ef063463872090bbe7f366288cb5fb293a200f7761b88"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "The FCC's 2013 report said Wi-Fi networks (WLANs) were increasingly being used to offload traffic from mobile wireless networks.",
+      "kind": "fact",
+      "source": {
+        "title": "FCC 16th Mobile Wireless Competition Report (FCC 13-34)",
+        "publication": "Federal Communications Commission",
+        "type": "other",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-13-34A1.pdf",
+        "locator": "Paragraphs 373 and 380, PDF pages 234 and 237",
+        "excerpt": "WLANs are also increasingly being used to off-load traffic from mobile wireless networks",
+        "version": "FCC 13-34",
+        "release": "2013",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:261dc4c3163fe89eb4bedf945fb3b23a952960f52d5e8ce9366e33baef21ca0f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "A later edition of the ITU report lists higher 3G (IMT-2000 CDMA Direct Spread) data rates, up to 42 Mbit/s on the downlink, supported by technology enhancements.",
+      "kind": "fact",
+      "source": {
+        "title": "Report ITU-R M.2039-2: Characteristics of terrestrial IMT-2000 systems for frequency sharing/interference analyses",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pub/itu-r/opb/rep/r-rep-m.2039-2-2010-pdf-e.pdf",
+        "locator": "Table 9A, IMT-2000 CDMA Direct Spread, data rates supported, PDF page 20",
+        "excerpt": "Higher data rates up to 42 Mbit/s on downlink and 11.5 Mbit/s on uplink are supported by technology enhancements",
+        "version": "M.2039-2",
+        "release": "2010",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:a1167a0cb1e1cc0569183c092afebc813534d8d03becb74c3108124f6850a80f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"3G cells are always far bigger than Wi-Fi.\" ITU's model includes 40 m in-building 3G cells, comparable to Wi-Fi's tens of metres. Show wide-area 3G coverage as a range of cell sizes.",
+    "\"3G meant 2 Mbit/s everywhere.\" 2 Mbit/s was the indoor figure; the vehicular figure was 144 kbit/s. None of these is a guaranteed user speed.",
+    "\"Wi-Fi is always faster.\" The 54 Mbps figure is a radio peak. Wi-Fi is shared and interference can cut throughput, so avoid an unqualified speed race.",
+    "\"Wi-Fi is free.\" The sources show it uses unlicensed spectrum, not that the internet connection behind it costs nothing.",
+    "\"All 3G data was metered.\" In the US in 2011, Sprint still sold unlimited smartphone data.",
+    "\"Every phone switched to Wi-Fi seamlessly.\" RFC 6419 shows behaviour differed by operating system, and apps might have to reconnect when the network changed."
+  ],
+  "surprising_facts": [
+    "ITU's assumed in-building 3G cell (40 m radius) is about as small as a Wi-Fi access point's service area (10 to 50 m radius in ITU-R M.1450-3).",
+    "3GPP wrote a standard to bring Wi-Fi into the operator's system. TS 23.234 V6.10.0 (Rel-6), PDF page 8: \"the intent of 3gpp–wlan interworking is to extend 3gpp services and functionality to the wlan access environment.\" This is operator WLAN interworking, not ordinary home Wi-Fi.",
+    "US unlicensed devices must accept interference from authorized radio stations (47 CFR 15.5(b))."
+  ],
+  "visual_opportunities": [
+    "One phone under a large 3G cell and inside a small Wi-Fi bubble. The bubble is a few tens of metres. Label scales as not to scale.",
+    "3G speed dial that drops as the person goes from indoors (2 Mbit/s) to walking (384 kbit/s) to driving (144 kbit/s).",
+    "Nested 3G circles: 10 km, 1 km, 315 m, 40 m, labelled as ITU model assumptions.",
+    "Two lanes: licensed spectrum (operator) and unlicensed spectrum (anyone's access point, shared).",
+    "A data meter that fills on 3G and pauses on Wi-Fi, captioned for metered plans (US 2011 example).",
+    "Phone leaves home Wi-Fi range and moves to the cellular network. Show a brief reconnect, not a guaranteed seamless handover."
+  ]
+}

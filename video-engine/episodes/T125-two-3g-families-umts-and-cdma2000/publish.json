@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T125",
+  "inputs_hash": "sha256:fafb16422ce978d19c0a2ec085b96b8fbdc567ceebbb200c4fc74c2969d4f04f",
+  "titles": [
+    "UMTS vs CDMA2000: Two Different 3G Families",
+    "WCDMA vs CDMA2000: What Is the Difference?",
+    "3GPP vs 3GPP2: The Partnerships Behind Two 3G Families"
+  ],
+  "descriptions": {
+    "youtube": "UMTS in FDD mode (WCDMA) and CDMA2000 both use CDMA, but they are two different 3G systems, specified in 3GPP and 3GPP2. WCDMA spreads over about 5 MHz at 3.84 Mchip/s, while the CDMA2000 downlink uses 1.25 MHz carriers at 1.2288 Mchip/s. Their core networks normally have different bases: evolved GSM-MAP for UMTS, evolved ANSI-41 and IP for CDMA2000. This is a simplified comparison of the main differences. Source: Recommendation ITU-R M.1457-15, Detailed specifications of the terrestrial radio interfaces of IMT-2000. Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "UMTS in FDD mode (WCDMA) and CDMA2000 both use CDMA, but they are two different 3G systems. One is specified in 3GPP, the other in 3GPP2. Their carriers, chip rates and usual core network bases differ too."
+  },
+  "hashtags": [
+    "#UMTS",
+    "#CDMA2000",
+    "#WCDMA",
+    "#3G",
+    "#3GPP",
+    "#Telecom",
+    "#TelecomEngineer"
+  ],
+  "pinned_comment": "Quick recap: UMTS FDD (WCDMA) is specified in 3GPP and spreads over about 5 MHz at 3.84 Mchip/s. CDMA2000 is specified in 3GPP2, and its downlink uses 1.25 MHz carriers at 1.2288 Mchip/s. Both use CDMA, but they are different systems.",
+  "engagement_question": "Which 3G family did you work on first: UMTS or CDMA2000?",
+  "references": [
+    "Detailed specifications of the terrestrial radio interfaces of IMT-2000, clause 5.1.1.1, note 1, PDF page 8: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "High Performance Browser Networking: Mobile Networks, section Evolution of 3G Technologies: https://hpbn.co/mobile-networks/",
+    "Detailed specifications of the terrestrial radio interfaces of IMT-2000, clause 5.2.1.1.1, note 1, PDF page 688: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "High Performance Browser Networking: Mobile Networks, section 3GPP and 3GPP2 Partnerships: https://hpbn.co/mobile-networks/",
+    "Detailed specifications of the terrestrial radio interfaces of IMT-2000, clause 5.1.1.1, PDF page 8: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "TELCOM 2720 slides 12 (WCDMA/UMTS), WCDMA parameters slide, PDF page 12: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "Detailed specifications of the terrestrial radio interfaces of IMT-2000, clause 5.2.1, downlink spreading and modulation, PDF page 695: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "TELCOM 2720 slides 13: cdma2000, cdma2000 parameters slide, PDF page 22: https://sites.pitt.edu/~dtipper/2720/2720_Slides13.pdf",
+    "Detailed specifications of the terrestrial radio interfaces of IMT-2000, clause 5.2.1.1.1, PDF page 688: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "TELCOM 2720 slides 13: cdma2000, cdma2000 major characteristics slide, PDF page 2: https://sites.pitt.edu/~dtipper/2720/2720_Slides13.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T125-two-3g-families-umts-and-cdma2000/20261229T041142Z-5e204c/cover.png"
+}

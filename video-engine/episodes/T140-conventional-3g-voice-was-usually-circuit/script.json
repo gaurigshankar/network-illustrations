@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "topic_id": "T140",
+  "inputs_hash": "sha256:f102d7410b3bbdfb2ce2942568e79811f30be0a559c08e6ef798a54d6d134e12",
+  "learning_outcome": "Explain what a circuit-switched connection offered a voice call in Release 99 3G, and which packet-side improvements came later.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Release 99 3G had a packet domain. So what could a circuit offer a voice call?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "The radio network had Iu-CS towards circuits and Iu-PS towards packets.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "A circuit-switched connection gets dedicated resources at setup, and holds them until release.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "curiosity",
+      "narration": "Release 99 packet-domain relocation, a handover procedure, was optimised for non-real-time services. Release 4 optimised it for real-time services.",
+      "claim_ids": [
+        "c05",
+        "c08",
+        "c09",
+        "c10"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "IMS, from Release 5, uses the packet domain for signalling and media.",
+      "claim_ids": [
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "IMS",
+          "say": "I M S"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So circuits gave calls dedicated resources. Real-time packet relocation improvements and IMS came later.",
+      "claim_ids": [
+        "c01",
+        "c06",
+        "c09",
+        "c10"
+      ],
+      "pronunciation": [
+        {
+          "term": "IMS",
+          "say": "I M S"
+        }
+      ]
+    }
+  ]
+}

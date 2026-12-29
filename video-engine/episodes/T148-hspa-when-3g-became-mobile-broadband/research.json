@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "topic_id": "T148",
+  "inputs_hash": "sha256:fc7a9b71658013124bcea3d62ebe1dd7015b596ac9248175201fcc4324349391",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "HSPA is an umbrella name for two 3G (UMTS FDD) upgrades: HSDPA for the downlink and Enhanced Uplink for the uplink.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD",
+        "publication": "ETSI TR 125 999",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+        "locator": "Definitions clause, PDF page 7",
+        "excerpt": "the acronym hspa (high speed packet access) is used to qualify the fdd mode features hsdpa (high speed downlink packet access) and enhanced uplink as defined in the release 7 version of the 3gpp specifications.",
+        "version": "7.1.0",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:15dc40308913928a909d0869fa925f98eade38a5fab41310a39a027916cdf40f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The downlink upgrade (HSDPA) was designed to increase throughput, reduce delay and reach high peak rates.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.855: High Speed Downlink Packet Access; Overall UTRAN description",
+        "publication": "3GPP TR 25.855 (draft submitted to TSG RAN, document RP-010345)",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/TSG_RAN/TSG_RAN/TSGR_12/Docs/PDFs/RP-010345.pdf",
+        "locator": "Clause before 5 (introduction/background), PDF page 7",
+        "excerpt": "the work item includes techniques such as adaptive modulation and coding, hybrid arq and fast scheduling with the goal to increase throughput, reduce delay and achieve high peak rates.",
+        "version": "1.0.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bc0a8386990ee8aa232a8328395bb6a7bc44b395272891f39a0bed1f8716cb69"
+      },
+      "cross_checks": [
+        {
+          "title": "1MA82: HSDPA Test and Measurement Requirements",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "the objective of hsdpa is optimization of the umts system with respect to data services support.",
+          "version": "1MA82_0e",
+          "release": "Rel-5",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The uplink upgrade (Enhanced Uplink) was designed to increase capacity and throughput and to reduce delay.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "Clause 4 (Background and introduction), PDF page 8",
+        "excerpt": "the technical objective of the fdd enhanced uplink work item is to improve the performance of uplink dedicated transport channels, i.e. to increase capacity and throughput and reduce delay.",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "1MA94: High Speed Uplink Packet Access (HSUPA)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "a combination of hsdpa and hsupa is especially beneficial, since it will allow optimized packet data transfer in downlink and uplink.",
+          "version": "1MA94_1e",
+          "release": "Rel-6",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "With HSDPA, the new hybrid ARQ and scheduling functions sit in the base station (Node B), in a new entity called MAC-hs.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: UTRA HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "Clause 5.1, PDF page 8",
+        "excerpt": "the new functionalities of hybrid arq and hs-dsch scheduling are included in the mac layer. in the utran these functions are included in a new entity called mac-hs located in node b.",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA for UMTS, chapter 11 (HSDPA), eds. H. Holma and A. Toskala",
+          "publication": "John Wiley & Sons, 2002 (chapter copy hosted at pitt.edu)",
+          "type": "book",
+          "url": "https://sites.pitt.edu/~dtipper/hsdpa.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "this way, retransmissions can be controlled directly by the node b, leading to faster retransmission and thus shorter delay with packet data operation when retransmissions are needed.",
+          "release": "Rel-5",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "HSDPA was designed to work in a network where some cells have not been upgraded, so the Release 99 split between protocol layers was kept as far as possible.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.855: High Speed Downlink Packet Access; Overall UTRAN description",
+        "publication": "3GPP TR 25.855 (draft submitted to TSG RAN, document RP-010345)",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/TSG_RAN/TSG_RAN/TSGR_12/Docs/PDFs/RP-010345.pdf",
+        "locator": "Clause 6.2 (Protocol structure), PDF page 8",
+        "excerpt": "since the hsdpa functionality should be able to operate in an environment where certain cells are not updated with hsdpa functionality there is a need to as far as possible keep the r'99 functional split between layers.",
+        "version": "1.0.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bc0a8386990ee8aa232a8328395bb6a7bc44b395272891f39a0bed1f8716cb69"
+      },
+      "cross_checks": [
+        {
+          "title": "HSDPA: Shifting Gears Into 3.5G",
+          "publication": "Electronic Design",
+          "type": "other",
+          "url": "https://www.electronicdesign.com/home/article/21201005/hsdpa-shifting-gears-into-35g",
+          "locator": "article body",
+          "excerpt": "voice and data applications developed for w-cdma still can be run on the upgraded networks, and the same radio channel will support w-cdma and hsdpa services simultaneously.",
+          "release": "Rel-5",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "HSPA was not a new network or a new generation. It is the combination of HSDPA and Enhanced Uplink on UMTS (c01).",
+    "HSPA did not arrive all at once. The downlink part is Rel-5 and the uplink part is Rel-6, so early HSDPA did not include the faster uplink.",
+    "Do not say all retransmission moved to the base station. Only the HARQ layer and HS-DSCH scheduling are in Node B; the master list notes RLC retransmission stays in the RNC (not quoted here).",
+    "'HSUPA' is the common industry name. The 3GPP spec calls it Enhanced Uplink.",
+    "Do not show peak figures such as 14 Mbit/s as what users got. The R&S note calls it a theoretical rate.",
+    "Mobile broadband subscription growth does not prove that HSPA alone caused it. Price and dongle marketing are also possible factors, and these sources do not separate them."
+  ],
+  "surprising_facts": [
+    "The HSDPA design documents put the focus on streaming, interactive and background services, not voice. TR 25.855 (PDF page 7) says: 'the focus shall be on the streaming, interactive and background services.'",
+    "UMTS already offered data at 384 kbit/s before HSDPA, according to the R&S 1MA82 note (PDF page 3, vendor source only): 'umts already offers fast data services, such as high-quality video transmission at 384 kbit/s.'",
+    "Ireland's regulator counted data cards and USB modems separately from ordinary mobile phone subscriptions in its charts, one with them and one without (ComReg 09/71a, PDF page 8)."
+  ],
+  "visual_opportunities": [
+    "A laptop with a USB dongle, used at home and then on a train. ComReg 09/71a (PDF page 7) says: 'mobile broadband allows users to access the internet both at a fixed location and while on the move by means of a datacard or usb dongle attached to a laptop.'",
+    "The same cell tower before and after the upgrade: an old phone and a new dongle share one radio channel (c05).",
+    "Two arrows lighting up one after the other: downlink (Rel-5), then uplink (Rel-6), then both labelled HSPA.",
+    "A counter rising from 222,330 (June 2008) to 370,424 (June 2009), labelled 'Ireland, mobile broadband subscriptions'.",
+    "A neighbouring cell left un-upgraded while the next one has HSDPA, showing the gradual rollout."
+  ]
+}

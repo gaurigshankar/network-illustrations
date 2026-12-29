@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T143",
+  "inputs_hash": "sha256:332a5a78303d8a20da1aa34b417879bb08bf394ae6e0435d2eb5e427f231824a",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "How can one 3G circuit carry a whole video call?",
+      "framework": "real question",
+      "payoff_beat": "H.223 combines the video, audio, data and control streams into one bitstream each way on the circuit.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Video, audio, data and control: how do they share one 3G circuit?",
+      "framework": "puzzle",
+      "payoff_beat": "The H.223 multiplex joins them and the receiver separates them.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "This 3G video call can run on a 64 kilobit per second circuit. How?",
+      "framework": "surprising number",
+      "payoff_beat": "The streams are combined into one bitstream each way on the circuit bearer.",
+      "supporting_claim_ids": [
+        "c05",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: what is 3G-324M, and which network domain does it use?",
+      "framework": "interview question",
+      "payoff_beat": "It is real-time multimedia over the circuit-switched network.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Was a 3G video call circuit-switched or packet-switched?",
+      "framework": "either-or question",
+      "payoff_beat": "3G-324M is circuit-switched, and Release 5 also covered packet-switched video telephony.",
+      "supporting_claim_ids": [
+        "c01",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one idea: several streams become one bitstream each way on one circuit. The hook asks how, the middle beats show the multiplex and its control messages, and the last beat answers it. Release 99 is named at the first fact, and the closing line keeps 3G-324M from being mistaken for the only video-call model. Codec details are left out to keep to one idea."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T140",
+  "inputs_hash": "sha256:f016f38bf7980a28598d6a77126e54563aab0b50dd4a40e9b0d0d2b02f0170d8",
+  "titles": [
+    "Circuit vs Packet Voice in Release 99 3G",
+    "3G Voice: What Circuits Offered Before IMS",
+    "Circuit-Switched 3G Calls Explained"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 3G, the radio network had Iu-CS towards circuits and Iu-PS towards packets, and a circuit-switched connection held dedicated resources from setup until release. Release 99 packet-domain relocation, a handover procedure, was optimised for non-real-time services; Release 4 optimised it for real-time services, and IMS came from Release 5. This is simplified: it shows the general picture, not the choices of any one operator or vendor. Sources: 3GPP TS 23.002, TS 25.410, TR 25.936 (including draft RP-000452), TP-040131 and TS 23.228. Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 3G, a circuit-switched connection held dedicated resources from setup until release. Packet-domain relocation, a handover procedure, was optimised for non-real-time services. Release 4 optimised it for real-time services, and IMS came from Release 5."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#Telecom",
+    "#IMS",
+    "#CircuitSwitching",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Scope: this describes Release 99 3G. Its packet-domain relocation was optimised for non-real-time services, Release 4 optimised it for real-time services, and IMS was specified from Release 5. Sources are in the description.",
+  "engagement_question": "How would you explain a circuit-switched 3G call in an interview?",
+  "references": [
+    "3GPP TS 23.002: Network architecture, clause 3.3.1 CS domain, PDF page 11: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "TELCOM 2720 slides 11: 3G and UMTS overview, Core network slide, PDF page 11: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TS 25.410: UTRAN Iu interface: general aspects and principles, clause 4.1.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+    "TELCOM 2720 slides 11: 3G and UMTS overview, UMTS network elements slide, PDF page 11: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TR 25.936: Handovers for real-time services from PS domain, clause 1 Scope, PDF page 7: https://www.etsi.org/deliver/etsi_TR/125900_125999/125936/04.00.01_60/tr_125936v040001p.pdf",
+    "3GPP TS 23.228: IP Multimedia Subsystem (IMS); Stage 2, clause 4.1 Relationship to CS and PS domains, PDF page 12: https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+    "3GPP draft TR 25.936: Handovers for real-time services from PS domain, clause 4.2, PDF page 9: https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_09/Docs/PDFs/RP-000452.pdf#page=9",
+    "3GPP TSG-T meeting document TP-040131, Section 5.4, PS-domain handover for real-time services, PDF page 26: https://www.3gpp.org/ftp/tsg_t/TSG_T/TSGT_24/Docs/PDF/TP-040131.pdf#page=26"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T140-conventional-3g-voice-was-usually-circuit/20261229T020907Z-c75270/cover.png"
+}

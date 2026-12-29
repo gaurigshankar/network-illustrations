@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "topic_id": "T144",
+  "inputs_hash": "sha256:d5fb33125b1663adb38fd323a2579a1ea33aaddde39bc8c0f109fa541212cd29",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script explains the order of messages, the protocols on each stretch and the bearer choices, not places or radio paths."
+  },
+  "cover": {
+    "title_text": "Where is your picture message?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Where is the picture?",
+      "nodes": [
+        {
+          "id": "s",
+          "kind": "server",
+          "label": "MMS server",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Your phone",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "s",
+          "to": "p",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "A picture message",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "server",
+            "label": "MMS server",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Your phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 2.4,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "First: only a notice",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.7,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "A notice first. Where is the picture?",
+      "visual": "Your phone and the MMS server, joined by a dashed link because the nodes in between are left out. A notice travels down to the phone, then a question mark appears on the phone.",
+      "animation": "Both nodes appear at once, the notice travels from server to phone at 2.4 s, and the question mark lands at 4.7 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7.3,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Release 4: WAP option",
+        "actors": [
+          "Sender phone",
+          "MMS server"
+        ],
+        "messages": [
+          {
+            "t": 3.8,
+            "from": 0,
+            "to": 1,
+            "label": "M-Send.req",
+            "sub": "WSP/HTTP POST"
+          }
+        ],
+        "states": [
+          {
+            "t": 0.3,
+            "actor": 0,
+            "label": "Has picture"
+          },
+          {
+            "t": 5.6,
+            "actor": 1,
+            "label": "Gets message"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "The sender posts the message to the server",
+      "visual": "Two lifelines, the sender's phone and the MMS server, with the M-Send.req message going up to the server as a POST.",
+      "animation": "Lifelines appear by 0.3 s, the message travels at 3.8 s, and the server's state tag appears at 5.6 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Two stretches",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Sender"
+          },
+          {
+            "id": "w",
+            "kind": "server",
+            "label": "WAP GW"
+          },
+          {
+            "id": "s",
+            "kind": "server",
+            "label": "MMS srv"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "w",
+            "label": "Wireless: e.g. WSP",
+            "text": "Normally: wireless transport"
+          },
+          {
+            "t": 3.2,
+            "from": "w",
+            "to": "s",
+            "label": "HTTP",
+            "text": "Then HTTP to the server"
+          }
+        ],
+        "traffic": true,
+        "duration": 5.8
+      },
+      "on_screen_text": "Wireless transport, then HTTP",
+      "visual": "Sender's phone, WAP gateway and MMS server in a row, with one bar for the wireless transport and a second bar for HTTP.",
+      "animation": "The first span lights at 0.4 s and the second at 3.2 s, with traffic moving along the path.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.2,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Which bearer?",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "GPRS",
+            "detail": "Access point named by APN"
+          },
+          {
+            "t": 3,
+            "label": "Circuit-switched",
+            "detail": "Data call to a phone number"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Not necessarily GPRS",
+      "visual": "Two cards comparing the bearer choices: GPRS with an APN, and circuit-switched data with a phone number.",
+      "animation": "The GPRS card lights at 0.4 s and the circuit-switched card at 3.0 s, with the first still readable.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.9,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Where the picture waits",
+        "nodes": [
+          {
+            "id": "s",
+            "kind": "server",
+            "label": "MMS server",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Your phone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "s",
+            "to": "p",
+            "dashed": true
+          }
+        ],
+        "zone": {
+          "label": "Picture waits",
+          "ids": [
+            "s"
+          ]
+        },
+        "steps": [
+          {
+            "t": 2.8,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "WAP Push: notice only",
+            "kind": "packet"
+          },
+          {
+            "t": 4.2,
+            "route": [
+              "p",
+              "s"
+            ],
+            "text": "Phone fetches: WSP/HTTP GET",
+            "kind": "ask"
+          },
+          {
+            "t": 5.4,
+            "route": [
+              "s",
+              "p"
+            ],
+            "text": "Picture reaches your phone",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 6.4,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.9
+      },
+      "on_screen_text": "The picture waits on the server, then comes to you",
+      "visual": "The same map as the opening, with a frame labelled 'Picture waits' around the MMS server from the start. The notice goes down, the GET goes up, the picture comes down and the phone is ticked. No picture thumbnail is drawn, because core-map has none.",
+      "animation": "The framed server and the phone appear at once, the notice travels at 2.8 s, the fetch request at 4.2 s, the picture comes down at 5.4 s and the phone is ticked at 6.4 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

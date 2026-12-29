@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "topic_id": "T122",
+  "inputs_hash": "sha256:0126e3f1f0c206979d10f97da0c2bdcd1aad748158feb8ac275f035a3e8ff27b",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "GPRS lets a subscriber send and receive data as packets, end to end, without using circuit-switched network resources.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.060: GPRS; Service description; Stage 1",
+        "publication": "ETSI TS 122 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122000_122099/122060/03.05.00_60/ts_122060v030500p.pdf",
+        "locator": "clause 4 (Main concepts), PDF page 12",
+        "excerpt": "the gprs allows the service subscriber to send and receive data in an end-to-end packet transfer mode, without utilizing network resources in circuit switched mode.",
+        "version": "3.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7b2007b316c5a6db26e578b98592536904947f87d24e15a7ce64c57f2fb52e0f"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 10: 2G comparison and evolution",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "provides packet-switched capability to gsm networks • connects gsm networks to ip networks",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "GPRS users share packet channels taken from the cell's common pool of physical channels, which is split dynamically between circuit-switched services and GPRS.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 43.064: Overall description of the GPRS radio interface; Stage 2",
+        "publication": "ETSI TS 143 064",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/143000_143099/143064/04.05.00_60/ts_143064v040500p.pdf",
+        "locator": "clause 6.1.1, PDF page 16",
+        "excerpt": "those physical channels (i.e. pdchs), shared by the gprs mss, are taken from the common pool of physical channels available in the cell. the allocation of physical channels to circuit switched services and gprs is done dynamically",
+        "version": "4.5.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5fc9a2d82d88db8157389287c64a1485b0b2b7595e058b59d571a146c1168374"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 10: 2G comparison and evolution",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "spectrum efficiency– radio resources used only when actually sending or receiving data",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The packet core is built on two network nodes: the Serving GPRS Support Node (SGSN) and the Gateway GPRS Support Node (GGSN).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 5.4 (Logical architecture), PDF page 22",
+        "excerpt": "the packet domain core network functionality is logically implemented on two network nodes, the serving gprs support node and the gateway gprs support node.",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 10: 2G comparison and evolution",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "architecture includes new components in wired part of network – ggsn – gateway gprs support node – sgsn – serving gprs support node",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "For a single packet transfer, one mobile can use several packet data traffic channels in parallel (multislot operation).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 43.064: Overall description of the GPRS radio interface; Stage 2",
+        "publication": "ETSI TS 143 064",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/143000_143099/143064/04.05.00_60/ts_143064v040500p.pdf",
+        "locator": "clause 4.4.1, PDF page 12",
+        "excerpt": "in the multislot operation, one ms may use multiple pdtchs in parallel for individual packet transfer.",
+        "version": "4.5.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5fc9a2d82d88db8157389287c64a1485b0b2b7595e058b59d571a146c1168374"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 10: 2G comparison and evolution",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "uses free tdma slots only if data packets ready to send (e.g., 171 kbps using 8 slots temporarily)",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "EDGE's added 8PSK modulation carries bits in groups of three, one group per symbol.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 45.004: Modulation",
+        "publication": "ETSI TS 145 004",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/145000_145099/145004/04.02.00_60/ts_145004v040200p.pdf",
+        "locator": "clause 3.2, PDF page 8",
+        "excerpt": "the modulating bits are gray mapped in groups of three to 8psk symbols",
+        "version": "4.2.0",
+        "release": "Rel-4 (8PSK introduced in Rel-99)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:9d77e8acccb1f8e677c445f746c138b03b0d4cb661051c16e03a4ad9bc5de4ff"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 10: 2G comparison and evolution",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+          "locator": "PDF page 19",
+          "excerpt": "same tdma frame and 200 khz carrier bandwidth as gsm/gprs • enhanced modulation and coding techniques yield higher data rates",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "NTT DoCoMo launched its commercial 3G (W-CDMA) service, FOMA, in the Tokyo area on 1 October 2001.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU News: IMT-2000 (issue 2001/10)",
+        "publication": "International Telecommunication Union",
+        "type": "standard",
+        "url": "https://www.itu.int/itunews/issue/2001/10/imt2000.html",
+        "locator": "web article, paragraph on the ITU-R meeting",
+        "excerpt": "the inaugural launch on 1 october 2001 in the tokyo area of ntt docomo 3g commercial service branded foma",
+        "version": "2001/10",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:3cb5738e718a39eb0f498f38b565dac739b8f037ec0002b7fb2d37d9a13de0dd"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The first commercial EDGE network was launched in June 2003, after commercial 3G had already started in Japan.",
+      "kind": "fact",
+      "source": {
+        "title": "More than 500 EDGE Networks Worldwide (partner news)",
+        "publication": "3GPP website, partner news citing GSA",
+        "type": "other",
+        "url": "https://3gpp.org/news-events/partner-news/more-than-500-edge-networks-worldwide",
+        "locator": "web article body",
+        "excerpt": "the first commercial edge network was launched in june 2003.",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:a99e6da68de35f83459068a870eddf85827127d6f572220b2b6fbcf39a0b317f"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "section on 2.5G/2.75G",
+          "excerpt": "the first edge networks (2.75g) were launched in the u.s. in 2003.",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "'EDGE came before 3G' is wrong as a launch timeline: commercial W-CDMA 3G started in Japan in October 2001 (c06) and the first commercial EDGE network in June 2003 (c07). Say 'GPRS arrived first; EDGE boosted 2G' or 'the step between 2G and 3G', not 'before 3G'.",
+    "EDGE was not finished in the standards before 3G: it (EGPRS) and 8PSK entered the specs in Release 99, the same release as the first UMTS 3G. The change history of TS 43.064 reads 'r99 ... introduction of enhanced gprs (egprs)'.",
+    "EDGE is not 8PSK only. TS 43.064 (PDF page 29) uses GMSK for MCS-1 to MCS-4 and 8PSK for the higher schemes, up to MCS-9.",
+    "8PSK does not mean every user gets three times the speed. It is three bits per symbol at the raw modulation level; coding and radio conditions reduce the real rate.",
+    "Peak figures such as 171.2 kbit/s (GPRS) and 473.6 kbit/s (EDGE) assume all eight time slots and are not typical user speeds (Pittsburgh slides, PDF page 19).",
+    "GPRS did not replace the voice network. It added packet nodes alongside it and shares the cell's radio channels with circuit-switched calls.",
+    "Do not claim GPRS needed no new hardware. The Pittsburgh slides say no BTS/BSC hardware changes but also list a new packet control unit, and this was not checked in a Tier 1 source."
+  ],
+  "surprising_facts": [
+    "EDGE's commercial debut (June 2003) came about twenty months after commercial 3G in Japan (October 2001).",
+    "EDGE keeps GSM's symbol rate of about 270.833 ksymbol/s. TS 45.004 gives 270.833 kbit/s for GMSK (PDF page 6) and 812.5 kbit/s for 8PSK (PDF page 8) at that same rate.",
+    "The Rel-99 service spec uses the term 'GPRS' for GPRS, EGPRS and the packet domain of 3G: 'the term gprs shall be used in this document to refer to gprs, egprs and the ps domain of the 3g plmn' (TS 22.060, PDF page 7).",
+    "The same SGSN serves both worlds in Rel-99: it connects to the GSM base station system over Gb and/or to the UMTS radio network over Iu (TS 23.060, PDF page 17)."
+  ],
+  "visual_opportunities": [
+    "A row of eight time slots in one carrier: voice calls hold some, and packet bursts fill free ones in another colour, then release them (c02).",
+    "One phone lighting up several slots at once for a download (c04).",
+    "A fork at the base station side: voice goes to the MSC, data goes to SGSN, then GGSN, then the internet (c03).",
+    "Two constellations ticking at the same speed: GMSK drops one bit per tick, 8PSK drops three (c05, with the TS 45.004 symbol rates).",
+    "A timeline: GPRS, then 3G in Japan (Oct 2001), then first EDGE network (June 2003). It corrects the usual straight-line 2G, 2.5G, 2.75G, 3G picture."
+  ]
+}

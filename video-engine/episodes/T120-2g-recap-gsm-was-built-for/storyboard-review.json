@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T120",
+  "inputs_hash": "sha256:6a0c6592bc58248ed8e587d220c6fdee623489d93192883238580fa8941431ca",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Both diagrams draw a direct MSC-to-tower link, omitting the base station controller or a representation of the base station system. This can teach an incorrect GSM network path.",
+          "fix": "Show MSC → BSC → BTS → phone, or represent and label the intervening access network as the BSS.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The arrow runs from Network to Phone, but the label says it carries the phone user’s own voice. The user’s speech travels in the opposite direction; incoming speech is the other party’s voice.",
+          "fix": "Reverse the arrow for “Your voice”, or keep the arrow and label it “Other caller’s voice”.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "Teal means 'TCH: CS data calls' in b03, then 'SACCH: the CS text' in b04, in the same lower-bar position. A viewer may think the text uses the data-call channel. Teal is also used for 'At setup' in b02.",
+          "fix": "Give SACCH its own colour that no other bar uses, and keep that colour for the SACCH text arrow in b05.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The SACCH text arrow and the TCH voice arrow are both blue with yellow titles. This drops the channel colours set up in b04, so the two channels are told apart only by small text.",
+          "fix": "Colour each arrow to match its channel bar in b04, and keep the channel names as labels.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "Once a new bar appears, the earlier bar labels ('Circuit-switched', 'At setup', and 'TCH: speech' or 'TCH: your voice' in b03 and b04) dim to low contrast on the dark background and are hard to read on a phone.",
+          "fix": "Raise the opacity of dimmed bar labels so they stay readable, and dim only the bar fill.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The 'Text received' tag, which is the payoff, uses much smaller text than the other labels and is easy to miss on a phone.",
+          "fix": "Enlarge the tag text to about the size of the 'Network' and 'Phone' labels.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "'Your voice' is a one-way arrow drawn below the text arrow, after 'Text received'. It can read as a later step (the text arrives, then you speak), not a call that was running all along. It also shows voice going only one way.",
+          "fix": "Draw the voice as a two-way TCH band that is already present for the whole beat, with the SACCH text arrow crossing while it stays lit.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

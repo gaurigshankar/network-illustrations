@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "topic_id": "T120",
+  "inputs_hash": "sha256:0a558b071f6b5e2aa223bef16818e79bc754b239cd61cb08c5e3cbb7bd6f0481",
+  "learning_outcome": "Explain why a circuit-switched text can arrive during a Release 99 GSM voice call: speech uses a traffic channel, while the text uses a signalling channel.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "On a GSM voice call, how can a text message still arrive?",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 GSM, a voice call is circuit-switched: network resources are dedicated at setup and held until release.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "On the radio side, a traffic channel carries encoded speech. Circuit-switched data calls also use traffic channels.",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "A circuit-switched text uses a different logical channel. During the call, that is the SACCH, a signalling channel.",
+      "claim_ids": [
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "SACCH",
+          "say": "S A C C H"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So the text can arrive mid-call without using the traffic channel for your voice.",
+      "claim_ids": [
+        "c03",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "topic_id": "T122",
+  "content_hash": "sha256:36c0b99a0012949ff578ab0338dfa447ce0bedf82bcdb6a5ddb597b0ce5e3f3f",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "blocker",
+          "quote": "But commercial 3G started first, in Tokyo, in October 2001.",
+          "problem": "This identifies Tokyo in 2001 as the start of commercial 3G. The cited ITU article also reports an earlier commercial 3G cdma2000 service in South Korea in October 2000. The timeline title “3G started first” is valid relative to EDGE, but the Tokyo card should identify the specific service.",
+          "correction": "NTT DoCoMo launched commercial W-CDMA 3G service in Tokyo in October 2001. The first commercial EDGE network launched in June 2003. Label the first card “October 2001: FOMA 3G.”",
+          "source_url": "https://www.itu.int/itunews/issue/pdf/2001/10.pdf#page=18",
+          "locator": "ITU News 10/2001, page 17, IMT-2000",
+          "source_quote": "In October 2000, SK Telecom of the Republic of Korea had started a 3G commercial service",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified ITU quote reports a commercial 3G service by SK Telecom in October 2000, so Tokyo in 2001 was not the start of commercial 3G. The beat now names NTT DoCoMo's launch (c06) and compares only that launch with EDGE. The storyboard should label the first card as DoCoMo's FOMA 3G service and avoid a title that suggests it was the first 3G."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "blocker",
+          "quote": "Commercial 3G started in Tokyo in October 2001",
+          "problem": "Both the YouTube and Instagram descriptions imply that commercial 3G began in Tokyo. ITU reports an earlier commercial 3G cdma2000 service in South Korea.",
+          "correction": "NTT DoCoMo launched its commercial W-CDMA 3G service in the Tokyo area in October 2001, before the first commercial EDGE network in June 2003.",
+          "source_url": "https://www.itu.int/itunews/issue/pdf/2001/10.pdf#page=18",
+          "locator": "ITU News 10/2001, page 17, IMT-2000",
+          "source_quote": "In October 2000, SK Telecom of the Republic of Korea had started a 3G commercial service",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same evidence as F1. The YouTube description, Instagram caption, pinned comment and hook payoff now name NTT DoCoMo's launch in the Tokyo area."
+        },
+        {
+          "finding": "F3",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Receive packets, end to end",
+          "problem": "The illustrated route starts at the GGSN and ends at the phone, making the gateway appear to be the remote endpoint. The GGSN connects the packet core to external packet-switched networks; it is not generally the originating or destination application endpoint.",
+          "correction": "Add a data-network or remote-endpoint node beyond the GGSN and show the packet route to and from it. Alternatively, label the depicted route “Packets through the GPRS core” and avoid calling that partial route end to end.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.03.00_60/ts_123060v030300p.pdf#page=18",
+          "locator": "3GPP TS 23.060 Release 1999, clause 4, page 17",
+          "source_quote": "The Gateway GPRS Support Node (GGSN) provides interworking with external packet-switched networks",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says the GGSN interworks with external packet-switched networks, so it should not be drawn as the end of an end-to-end route. This is a picture problem: the storyboard should add a data network beyond the GGSN or drop 'end to end' from the partial route. The narration matches c01 and is unchanged."
+        },
+        {
+          "finding": "F4",
+          "where": "b03",
+          "severity": "major",
+          "quote": "The cell splits its channels dynamically between GPRS and circuit-switched services.",
+          "problem": "The unconditional wording and the changing two-part bar imply that the entire channel pool must be dynamically divided. Dynamic sharing is supported, but operators may also dedicate physical resources permanently or temporarily to GPRS.",
+          "correction": "The cell can dynamically share radio resources between GPRS and circuit-switched services. Adjust the bar label to “Radio resources can be shared dynamically.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/143000_143099/143064/04.01.00_60/ts_143064v040100p.pdf#page=17",
+          "locator": "3GPP TS 43.064 Release 4, clause 6.1.1.2, page 16",
+          "source_quote": "The operator can, as well, decide to dedicate permanently or temporarily some physical resources",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says the operator can also dedicate physical resources permanently or temporarily, so the unconditional wording was too strong. The narration now says the cell 'can split' its channels dynamically. The storyboard should soften the bar label in the same way."
+        },
+        {
+          "finding": "F5",
+          "where": "publish",
+          "severity": "major",
+          "quote": "the cell splits its channels dynamically between GPRS and circuit-switched services",
+          "problem": "The YouTube description states dynamic allocation as unconditional, although physical resources can also be dedicated to GPRS.",
+          "correction": "the cell can dynamically share radio resources between GPRS and circuit-switched services",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/143000_143099/143064/04.01.00_60/ts_143064v040100p.pdf#page=17",
+          "locator": "3GPP TS 43.064 Release 4, clause 6.1.1.2, page 16",
+          "source_quote": "The operator can, as well, decide to dedicate permanently or temporarily some physical resources",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same evidence as F4. The YouTube description and the related hook payoff now say 'can split'."
+        },
+        {
+          "finding": "F6",
+          "where": "b06",
+          "severity": "major",
+          "quote": "2G data goes as packets",
+          "problem": "This on-screen statement generalizes packet transfer to all 2G data. GSM also supports circuit-switched data; the packet claim applies to the GPRS service illustrated here.",
+          "correction": "GPRS data goes as packets",
+          "source_url": "https://portal.etsi.org/new3g/tb/cn/cn3/ToR.htm",
+          "locator": "3GPP TSG-CN WG3 Terms of Reference, general responsibilities",
+          "source_quote": "circuit and packet switched (data) services",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "The checker's quote was not verified, but c01 itself supports the correction because it describes packet transfer for GPRS, not for all 2G data. This is an on-screen label: the storyboard should use 'GPRS data goes as packets'. The narration says 2G 'could' carry data as packets, which is already correct."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06",
+          "severity": "major",
+          "quote": "So 2G could carry data as packets on shared channels, not over circuits.",
+          "problem": "“Not over circuits” is broader than the cited claim. GPRS avoids a circuit-switched connection for the subscriber’s packet service, but packet traffic can still travel over reserved transmission channels in the underlying network.",
+          "correction": "So 2G could carry data as packets on shared channels, without a dedicated circuit-switched connection for each user.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/148000_148099/148016/04.02.00_60/ts_148016v040200p.pdf",
+          "locator": "3GPP TS 48.016 Release 4, clause 6.1.2.3, Gb interface bearer channels",
+          "source_quote": "The Frame Relay protocol shall be run across permanently reserved bearer channels on the Gb interface",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The c01 excerpt says GPRS works \"without utilizing network resources in circuit switched mode\", which is narrower than \"not over circuits\", and the verified TS 48.016 quote shows that Frame Relay on the Gb interface runs over permanently reserved bearer channels. The takeaway now says \"without circuit-switched mode\", which follows c01. The checker's wording \"dedicated circuit-switched connection for each user\" was not used because no claim excerpt states it. The hook stays: it asks about the phone's own use of a circuit. For the storyboard: the b06 step text \"Shared channels, no circuit\" should match the new wording, for example \"Shared, not circuit-switched\"."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c06"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it clear enough that three bits per symbol applies when EDGE uses 8PSK, and that EDGE can also use GMSK coding schemes?",
+    "The channel-sharing text is from Release 4 (TS 43.064), while the narration names Release 99 for the packet service. Does the same dynamic sharing hold in Release 99?",
+    "Is June 2003 accepted as the first commercial EDGE launch, and is it fair to compare it with NTT DoCoMo's October 2001 launch in Tokyo?",
+    "Does 'the cell can split its channels dynamically' fairly describe allocation, given that the operator may also dedicate channels to GPRS?"
+  ]
+}

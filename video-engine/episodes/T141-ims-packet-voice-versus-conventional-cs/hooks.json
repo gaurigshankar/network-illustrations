@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "topic_id": "T141",
+  "inputs_hash": "sha256:67cc982ed77bed508205522cc6e0e8e257ae795bd4e076e22c359d234dcf5321",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Does a 3G voice call use a circuit-switched connection, or carry speech in packets?",
+      "framework": "real question",
+      "payoff_beat": "It can be either: a circuit-switched connection with dedicated resources, or speech in packets.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "UMTS can carry voice in two ways. What is the difference?",
+      "framework": "comparison",
+      "payoff_beat": "One uses a circuit-switched connection with dedicated resources; the other carries speech in packets.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "When a circuit-switched call ends, what does the network get back?",
+      "framework": "visible consequence",
+      "payoff_beat": "The dedicated resources allocated at setup are released.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: how does IMS voice differ from circuit-switched voice?",
+      "framework": "interview question",
+      "payoff_beat": "IMS uses the packet domain; a circuit-switched connection gets dedicated resources at setup.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What changes when 3G speech moves from a circuit into packets?",
+      "framework": "before and after",
+      "payoff_beat": "Speech travels in packets that can each be routed independently, and the phone can still reserve resources.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story keeps to one contrast: a circuit-switched connection with dedicated resources versus speech carried in packets. One short sentence says the phone can reserve resources for packet voice too, so the contrast does not suggest otherwise. Codec, gateway and header compression details are left out of the narration. Release scope is spoken where each method first appears, and the last beat answers the hook."
+}

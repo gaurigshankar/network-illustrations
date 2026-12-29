@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "topic_id": "T126",
+  "inputs_hash": "sha256:e23168be3aa548e29a87e3034a5cfa28ebad3a91624132483c3a62d429414cf0",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script explains definitions and the order and naming of Releases, with nothing physical to place or move."
+  },
+  "cover": {
+    "title_text": "Why does Release 4 follow Release 99?",
+    "scene_module": "hop-path",
+    "params": {
+      "title": "99, then 4?",
+      "nodes": [
+        {
+          "id": "r99",
+          "label": "Release 99"
+        },
+        {
+          "id": "r4",
+          "label": "Release 4"
+        }
+      ],
+      "hopTimes": [
+        0,
+        0.4
+      ],
+      "showHop": false,
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 3.8,
+      "scene_module": "hop-path",
+      "params": {
+        "title": "99, then 4?",
+        "nodes": [
+          {
+            "id": "r99",
+            "label": "Release 99"
+          },
+          {
+            "id": "r4",
+            "label": "Release 4"
+          }
+        ],
+        "hopTimes": [
+          0.3,
+          2.4
+        ],
+        "showHop": false,
+        "duration": 3.8
+      },
+      "on_screen_text": "Why the jump from 99 to 4?",
+      "visual": "Two stops, Release 99 and Release 4, with a path between them.",
+      "animation": "A dot leaves Release 99 and lands on Release 4 as the number is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "What is 3GPP?",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "3GPP: a partnership",
+            "detail": "Seven standards organizations"
+          },
+          {
+            "t": 1.9,
+            "label": "ARIB · ATIS · CCSA",
+            "detail": "ETSI · TSDSI · TTA · TTC"
+          },
+          {
+            "t": 4.2,
+            "label": "Specifications",
+            "detail": "Grouped into Releases"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Seven organizations, one partnership",
+      "visual": "Stacked cards: the partnership, its seven member names, then specifications grouped into Releases.",
+      "animation": "Cards light one after another in the order spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 4.6,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Parallel Releases",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Release"
+          },
+          {
+            "label": "Later"
+          },
+          {
+            "label": "Later"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.6,
+            "kind": "down",
+            "label": "Stable",
+            "t": 0.3
+          },
+          {
+            "row": 1,
+            "from": 0.2,
+            "to": 0.8,
+            "kind": "up",
+            "label": "+ New",
+            "t": 2.3
+          },
+          {
+            "row": 2,
+            "from": 0.4,
+            "to": 1,
+            "kind": "up",
+            "label": "+ New",
+            "t": 3
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "A stable platform"
+          },
+          {
+            "t": 2.3,
+            "text": "New functions come later"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "Stable now, new functions later",
+      "visual": "Three overlapping bars over time: one stable Release, then later Releases carrying new functions.",
+      "animation": "The first bar appears, then the later bars appear offset to the right.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "net-map",
+      "params": {
+        "title": "Release 99: first for 3G",
+        "labels": {
+          "towers": "Node B",
+          "rnc": "RNC",
+          "cs": "CS core",
+          "ps": "PS core",
+          "utran": "New: UTRAN"
+        },
+        "reveal": {
+          "cs": 0.3,
+          "ps": 0.3,
+          "phones": 4.1,
+          "uu": 4.3,
+          "towers": 4.3,
+          "iub": 4.6,
+          "rnc": 4.8,
+          "utran": 5,
+          "iucs": 5.4,
+          "iups": 5.4
+        },
+        "focus": [
+          {
+            "t": 2.7,
+            "ids": [
+              "cs",
+              "ps"
+            ]
+          },
+          {
+            "t": 4.3,
+            "ids": [
+              "towers",
+              "iub",
+              "rnc",
+              "utran"
+            ]
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Built on GSM, plus new UTRAN",
+      "visual": "The 3G network map: the core first as the GSM-based part, then the new UTRAN radio network of Node Bs and RNC.",
+      "animation": "The cores appear and light up, then the UTRAN parts build in and take focus.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7.3,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Sept 2000: a split",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Planned"
+          },
+          {
+            "label": "Became"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.05,
+            "to": 0.95,
+            "kind": "down",
+            "label": "R2000",
+            "t": 0.4
+          },
+          {
+            "row": 1,
+            "from": 0.05,
+            "to": 0.48,
+            "kind": "up",
+            "label": "Rel-4",
+            "t": 5
+          },
+          {
+            "row": 1,
+            "from": 0.52,
+            "to": 0.95,
+            "kind": "up",
+            "label": "Rel-5",
+            "t": 6
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Yearly Releases dropped"
+          },
+          {
+            "t": 3.5,
+            "text": "Release 2000 is split"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "Release 2000 became Release 4 and Release 5",
+      "visual": "One planned Release 2000 bar above two bars, Release 4 and Release 5.",
+      "animation": "The Release 2000 bar appears, then Release 4 and Release 5 appear beneath it as each is named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 6,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Change-controlled specs",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "3G specs",
+            "group": "Approved: major.x.y"
+          },
+          {
+            "label": "Release"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 1,
+            "from": 0.05,
+            "to": 0.48,
+            "kind": "down",
+            "label": "Rel-99",
+            "t": 1.9
+          },
+          {
+            "row": 0,
+            "from": 0.05,
+            "to": 0.48,
+            "kind": "down",
+            "label": "3.x.y",
+            "t": 3
+          },
+          {
+            "row": 0,
+            "from": 0.52,
+            "to": 0.95,
+            "kind": "up",
+            "label": "4.x.y",
+            "t": 4.3
+          },
+          {
+            "row": 1,
+            "from": 0.52,
+            "to": 0.95,
+            "kind": "up",
+            "label": "Rel-4",
+            "t": 5
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Approved + change control"
+          },
+          {
+            "t": 1.9,
+            "text": "Release 99 3G: major 3"
+          },
+          {
+            "t": 4.3,
+            "text": "Major 4, so Release 4"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "From Release 4, approved change-controlled specs: major version = Release",
+      "visual": "Two aligned rows for approved specifications under change control, the condition held in the title: spec version written as major.x.y above Release name, with 3.x.y over Release 99 and 4.x.y over Release 4.",
+      "animation": "Release 99 appears, 3.x.y lands above it, then 4.x.y appears and Release 4 fills in beneath it, matching the major field.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c07",
+        "c08",
+        "c09"
+      ]
+    }
+  ]
+}

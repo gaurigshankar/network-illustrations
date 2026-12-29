@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "topic_id": "T144",
+  "inputs_hash": "sha256:f67ace7444f7c276da6d117c439d74d8176aaaca4546a1ce5c79e54ff8a9ca43",
+  "learning_outcome": "The viewer can trace a Release 4 MMS over the WAP option: posted to the MMS server through a WAP gateway, then announced by a notice and fetched by the receiving phone.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Someone sends you a picture message. Your phone first gets a notice. So where is the picture?",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In 3GPP Release 4, WAP is one option for MMS. The sender's phone posts the message to the MMS server.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "It normally takes a wireless transport to a WAP gateway, then HTTP to the server.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "The bearer could be GPRS, using an APN, or circuit-switched data, using a phone number.",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So the picture waits on the server side. After a WAP Push notice, the phone fetches it.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

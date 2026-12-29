@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "topic_id": "T132",
+  "content_hash": "sha256:a84c860b669b1577b1fa7a573663cabdbf503446afd76baf66a8d80bc3303a7b",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 7,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "cover, b01",
+          "severity": "major",
+          "quote": "Node B → SGSN",
+          "problem": "Both maps draw a direct link from the Node B to the SGSN, omitting the RNC. This depicts the wrong UMTS network path.",
+          "correction": "Add an RNC between the Node B and SGSN: Node B → RNC → SGSN.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+          "locator": "3GPP TS 25.401 Release 99, §6, PDF page 12",
+          "source_quote": "A Node B is connected to the RNC through the Iub interface.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.401 quote says a Node B connects to the RNC over Iub, so a direct Node B to SGSN link is wrong. This is a picture fix for the storyboard step: put an RNC between Node B and SGSN on the cover and in b01. Story unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "major",
+          "quote": "The activation travels through the SGSN to the GGSN and the answer returns to the phone.",
+          "problem": "The animation depicts one activation request and its answer passing through the SGSN end to end. The phone’s Activate PDP Context Request terminates at the SGSN; the SGSN sends a separate Create PDP Context Request to the GGSN.",
+          "correction": "Show separate exchanges: phone → SGSN, Activate PDP Context Request; SGSN → GGSN, Create PDP Context Request; then the corresponding responses.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 Release 99, §9.2.2.1, Figure 63 and steps 1 and 3, PDF pages 122–123",
+          "source_quote": "The MS sends an Activate PDP Context Request",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and the cited TS 23.060 procedure support separate exchanges: the phone's Activate PDP Context Request goes to the SGSN, and the SGSN sends its own request to the GGSN. This is a picture fix for the storyboard step in b03. The narration describes no message path, so it is unchanged."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "PMM-IDLE: attached”; “No radio link",
+          "problem": "The panel presents no radio link as a consequence of PMM-IDLE. PMM-IDLE describes the packet domain; an RRC connection can still exist for a circuit-switched service. The cited note about no corresponding radio link does not establish that every PMM-IDLE phone has no RRC connection.",
+          "correction": "Label this as one possible case: “PMM-IDLE; PDP context active; no RRC connection.” The narration can say: “In PMM-IDLE, a PDP context may exist even when there is no RRC connection.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 Release 99, §8.2.4.2, Figure 58 and steps 1 and 3, PDF page 117",
+          "source_quote": "RRC connection for CS service",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "PMM-IDLE is a packet-side state, and the c05 excerpt rules out only the corresponding radio link, not every RRC connection. The narration, description and caption now say no radio link 'for it', meaning for the PDP context. The proposed wording 'no RRC connection' is not used, because the excerpt says 'radio link'. The storyboard step should label the b05 panel as one possible case and not show missing radio as a result of PMM-IDLE."
+        },
+        {
+          "finding": "F4",
+          "where": "publish",
+          "severity": "major",
+          "quote": "One answer does not by itself prove the others.",
+          "problem": "This states that all three checks are independent. In normal operation an active PDP context depends on GPRS attachment; the specification says GPRS detach implicitly deactivates all PDP contexts.",
+          "correction": "“The states are related, but attachment alone does not prove a PDP context is active, and an active PDP context does not prove an RRC connection currently exists.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 Release 99, §9.2.4.1, PDF pages 134–135",
+          "source_quote": "At GPRS detach, all PDP contexts for the MS are implicitly deactivated.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says GPRS detach implicitly deactivates all PDP contexts, so the states are not fully independent and the pinned comment was too broad. It now makes only the two statements supported by c02 and c05."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Yes: attach on, PDP context on, RRC none",
+          "problem": "The example is possible, but the label and the accompanying “Yes: in PMM-IDLE” presentation imply that PMM-IDLE means RRC is absent. PMM-IDLE means there is no radio connection corresponding to the PDP context; an RRC connection may still exist for circuit-switched traffic.",
+          "correction": "Label this as one possible example: “PMM-IDLE example: PDP active, RRC absent.” Add: “RRC may still exist for circuit-switched traffic.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=95",
+          "locator": "3GPP TS 23.060 Release 99, clause 6.12.1, MS Initiated Service Request Procedure, step 1",
+          "source_quote": "The MS establishes an RRC connection, if none exists for CS traffic.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.060 clause 6.12.1 quote shows an RRC connection may already exist for CS traffic, so the picture label 'RRC: none' under 'Yes: in PMM-IDLE' says more than c05 supports. This is a picture and label problem for the storyboard step. Smallest fix in b05: replace 'RRC: none' with wording tied to the PDP context, such as 'Radio link for it: none', in both the bar and the on-screen text, and present the scene as an example ('PMM-IDLE example'). The extra on-screen sentence about circuit-switched traffic is not needed once the label is narrowed. The story is unchanged: the narration already says a PDP context 'may exist with no radio link for it', which matches c05 and does not claim that RRC is absent in PMM-IDLE."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "PDP context = the data session",
+          "problem": "A PDP context contains the routing, mapping and other information used for packet data service; it is not necessarily a one-to-one equivalent of a data session. Release 99 also permits multiple PDP contexts to share the same PDP address and APN.",
+          "correction": "On screen: “PDP context: packet-data setup”. Narration: “To send packet data, the phone must activate a PDP context. It holds information the network uses to route the data.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 V3.17.0, clauses 9.1.2 and 9.2, printed page 118",
+          "source_quote": "The PDP context contains mapping and routeing information",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 23.060 says the PDP context contains mapping and routeing information, and no claim excerpt supports calling it 'the data session'. The narration now says it holds routing information. The same equation is removed from the hook, takeaway, descriptions and engagement question. The proposed wording about how the network uses the information was shortened to what the quote supports. The storyboard step should replace the on-screen text 'PDP context = the data session' and the other 'session' labels in the cover, b01 and b05, for example with 'PDP context: holds routing information'."
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03; publish (YouTube)",
+          "severity": "major",
+          "quote": "To send data, it must also activate a PDP context",
+          "problem": "This is broader than the cited requirement. A PDP context is required for packet-switched user data in this GPRS context, not for all forms of data transmission; for example, attach alone makes the phone available for SMS over the packet-switched domain.",
+          "correction": "To send packet data, it must also activate a PDP context.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=17",
+          "locator": "3GPP TS 23.060 Release 1999, clause 4, printed page 16",
+          "source_quote": "In order to send and receive PS data, the MS shall activate the Packet Data Protocol context that it wants to use.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and the c02 excerpt both limit the requirement to PS data, so 'send data' was too broad. Changed to 'send packet data' in beat 3 and the YouTube description, and in the second hook for consistency."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: The picture of b05 was set by hand; keep it exactly: all three lamps describe packet service, so the dark lamp matches the words. Keep the story and the other pictures.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note asks for the b05 picture to be kept exactly as set by hand, with all three lamps describing packet service, and for the story and other pictures to stay the same. The dark 'PS radio' lamp matches the narration 'no radio link for it' and the c05 excerpt. The story is returned unchanged; the storyboard step should keep the b05 picture and all other pictures as they are."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Lamps: packet service only”; “PS radio”; “Check all three",
+          "problem": "The preceding beat identifies the third check as the UE’s RRC connection, but the final lamp shows packet-service radio status. These are not interchangeable: a UE can be PMM-IDLE with an active PDP context and still have an RRC connection for circuit-switched traffic. The lamp can therefore lead viewers to conclude incorrectly that PMM-IDLE means no RRC connection.",
+          "correction": "Label the third lamp “PS radio bearer” and change the closing text to “An RRC connection may still exist for CS traffic.” If retaining “Check all three,” show RRC connection status separately from the packet-service bearer.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "3GPP TS 23.060 Release 99, clause 6.12.1, printed page 94",
+          "source_quote": "The MS establishes an RRC connection, if none exists for CS traffic.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 23.060 clause 6.12.1 ('if none exists for CS traffic') shows an RRC connection can already exist for circuit-switched traffic, so a dark packet radio lamp must not read as 'no RRC connection'. This is a picture and label problem in b05, for the storyboard step: make the third lamp clearly the radio link for the PDP context, not the RRC connection, and do not let 'Check all three' point at that lamp as if it were the RRC check. Either drop that readout or show RRC status separately, for example as 'may exist for CS traffic'. The label 'PS radio bearer' is optional, because the claim excerpt says 'radio link'. The narration stays unchanged: it says 'no radio link for it', which matches c05 and does not say there is no RRC connection."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "PDP context: May exist, no radio link",
+          "problem": "The card states that no radio link exists at all. PMM-IDLE is a packet-domain state; the phone may still have an RRC connection for circuit-switched service. The same scene acknowledges that possibility, so its unqualified radio-link statement can mislead viewers.",
+          "correction": "PDP context: May exist without a PS radio access bearer. RRC connection: May still exist for CS.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf#page=117",
+          "locator": "3GPP TS 23.060 Release 99, §8.2.4.2, printed page 116; see also §9.1.2, printed page 118.",
+          "source_quote": "The 3G-SGSN receives a PDP PDU or downlink signalling for an MS in PMM Idle state.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The card label 'May exist, no radio link' drops the qualifier that the narration and on-screen text carry ('no radio link for it'). Claim c05 ties the missing radio link to the PDP context, not to the phone as a whole. The storyboard step should change the PDP context card to 'May exist, no radio link for it' and keep the RRC card's 'May still exist for CS'. The proposed 'PS radio access bearer' wording is not needed: it adds a new term that neither the claim excerpts nor the verified quote use. The narration already has the qualifier, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c04",
+    "c05",
+    "c06",
+    "c08"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is 'holds routing information' a fair short description of a PDP context in Release 99 UMTS, given that the specification says 'mapping and routeing information'?",
+    "PMM-IDLE describes the packet side: is 'no radio link for it' clear enough, given that a phone in a circuit-switched call could still have an RRC connection?"
+  ]
+}

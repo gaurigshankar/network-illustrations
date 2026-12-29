@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "topic_id": "T144",
+  "content_hash": "sha256:9f59fb6eb7e1a5c5d39241e7229d4c81ce187f109454da12fe9eb86ee4991d03",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 0,
+  "open": [],
+  "minor": [],
+  "history": [],
+  "no_independent_cross_check": [
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to say 'the MMS server' for both the MMS Relay/Server in TS 23.140 and the MMS Proxy-Relay in the WAP overview?",
+    "Is 'a wireless transport to a WAP gateway, then HTTP to the server' acceptable for Release 4, given that the source is a 2001 WAP Forum overview and names WSP as an example?",
+    "Is 'the picture waits on the server side' accurate for the notify-then-fetch flow, including when sender and receiver use different MMS servers?",
+    "Does 'circuit-switched data, using a phone number' correctly describe the MSISDN address type for CSD in Annex F.1?"
+  ]
+}

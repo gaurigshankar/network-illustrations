@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T130",
+  "inputs_hash": "sha256:620e0de14bd0634286a540b5fefa8497dedc766bf32222a6124a9dd2019de400",
+  "titles": [
+    "What Changed in 3G Release 99? UTRAN Explained",
+    "3G Release 99: UTRAN, CS Domain and PS Domain",
+    "UTRAN and the Two Core Domains in Release 99"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99, 3G gained a new radio network, UTRAN, which connects over the Iu interface to a core that can have a circuit switched and a packet switched domain. Iu-CS goes to the circuit side and Iu-PS to the packet side, but packet nodes were not new, because GPRS had already added two to GSM. This is a simplified, functional view of the architecture. Sources: 3GPP Release 1999 page, 3GPP TS 25.401, TS 23.121, TS 25.410 and ETSI EN 301 344 (GSM 03.60). Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99, 3G gained a new radio network called UTRAN. Iu-CS links it to the circuit side of the core, and Iu-PS to the packet side. Packet nodes weren't new: GPRS had already added two to GSM."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#UTRAN",
+    "#Release99",
+    "#GSM",
+    "#GPRS",
+    "#Telecom",
+    "#TelecomEngineer"
+  ],
+  "pinned_comment": "Release 99 in one line: essentially consolidated GSM specifications, plus a new radio network, UTRAN. Iu-CS goes to the circuit switched domain and Iu-PS to the packet switched domain.",
+  "engagement_question": "If an interviewer asked what was new in Release 99, what would you say first?",
+  "references": [
+    "3GPP Release 1999 page, Release 1999 page, introductory paragraph: https://www.3gpp.org/specifications-technologies/releases/release-1999",
+    "TELCOM 2720 slides 12: UMTS, PDF page 4, Core Network slide: https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+    "3GPP TS 25.401: UTRAN Overall Description, clause 6 (UTRAN architecture), PDF page 12: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "TELCOM 2720 slides 11: Intro to 3G Cellular Systems and UMTS overview, PDF page 10, UTRAN architecture slide: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TS 23.121: Architecture Requirements for release 99, clause 4.11 (Allowed network and terminal configurations), PDF page 51: https://www.etsi.org/deliver/etsi_ts/123100_123199/123121/03.06.00_60/ts_123121v030600p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, section 1.5.1, PDF page 7: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 25.410: UTRAN Iu Interface: General Aspects and Principles, clause 4.1.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+    "3G UMTS Network Architecture Simplified: Node B, RNC, MSC and SGSN, table of main 3G UMTS interfaces: https://commsbrief.com/3g-umts-network-architecture/",
+    "ETSI EN 301 344 (GSM 03.60): GPRS Service description; Stage 2, clause 5.4 (logical architecture), PDF page 18: https://www.etsi.org/deliver/etsi_en/301300_301399/301344/06.06.01_60/en_301344v060601p.pdf",
+    "3G UMTS Network Architecture Simplified: Node B, RNC, MSC and SGSN, section 'The UMTS core network: circuit switched and packet switched': https://commsbrief.com/3g-umts-network-architecture/"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T130-what-changed-in-release-99-utran/20261228T225700Z-af9190/cover.png"
+}

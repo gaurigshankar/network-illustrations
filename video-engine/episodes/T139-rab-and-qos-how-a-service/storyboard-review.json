@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "topic_id": "T139",
+  "inputs_hash": "sha256:1a5c4c2bd11aa3124ba045f1fd08ab4a1390f7fb9c2fcd004ce21c07539c6322",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The stacked bar presents QoS as one additive quantity that can be cut off. A Release 99 QoS profile contains distinct attributes, including traffic class, bit rate, delay and error ratios; they cannot be represented as portions of one scalar QoS value.",
+          "fix": "Show separate requested and negotiated QoS profiles, with example attributes such as traffic class and maximum bit rate. Indicate that individual attributes may differ, without stacking them as parts of one quantity.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "Matching cards use clearly different text sizes: the 'class' titles are much larger than the 'bit rate' and 'RAB fits' titles, and the sublines vary too. This suggests an unintended hierarchy.",
+          "fix": "Use one title size and one subline size on all five cards, set by the longest string.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The SGSN is a purple server icon in b01 and b03, and the phone is a grey handset. In b02 both become identical blue text boxes, so the items change colour and look without a reason.",
+          "fix": "Head the sequence lifelines with the same phone and SGSN icons and colours, or colour the header boxes to match them.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The 'Subscriber cap' tag is shrunk to noticeably smaller text than 'Wants a QoS' and is hard to read on a phone, although it carries the trimming reason being spoken.",
+          "fix": "Widen the tag or shorten its text (for example 'Sub cap' or 'Plan limit') so it renders at the same size as the other tag.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "At 24.85s the dimmed 'Radio attributes' bar and label are dark teal on navy and hard to read, though the narration has just named both radio and Iu attributes.",
+          "fix": "Keep the radio bar and label at full or near-full brightness when the Iu bar appears.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "At 30.8s the caption reads 'The RAB fits the negotiated', but the highlight is on 'Negotiated: class' and the 'RAB fits negotiated' card is still dimmed.",
+          "fix": "Light the negotiated cards earlier so the RAB card lights as 'The RAB fits' begins.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The payoff is a stack of five near-identical text cards. The phone, SGSN and RAB bar from earlier beats are gone, so the opening question (did the phone get what it asked for?) is answered only in text.",
+          "fix": "Show the phone with its requested value beside the negotiated value and the RAB bar sized to the negotiated one, or add the phone and RAB bar to the card layout.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}
