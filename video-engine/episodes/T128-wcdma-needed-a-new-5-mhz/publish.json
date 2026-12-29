@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T128",
+  "inputs_hash": "sha256:f77e7a4a0577b6d9886561b01e38e48ad12e382cd96ff4d3d29e81468eed2777",
+  "titles": [
+    "Why WCDMA Needed a New 5 MHz Carrier",
+    "GSM vs WCDMA: 200 kHz and 5 MHz Carriers Explained",
+    "Why a GSM Carrier Could Not Become WCDMA"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 FDD, the nominal WCDMA carrier spacing is 5 MHz, though it can be adjusted, while GSM carriers sit 200 kHz apart. WCDMA spreads information over about 5 MHz, so one GSM carrier is too narrow and WCDMA needs its own wide carrier, even in reused spectrum. This is simplified: it compares carrier spacing and approximate WCDMA signal bandwidth.\n\nSources: Recommendation ITU-R M.1457-15; 3GPP TS 45.005 (Release 7); 3GPP TS 45.004 (Release 7); 3GPP TS 25.101 (Release 99).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 FDD, nominal WCDMA carrier spacing is 5 MHz, though it can be adjusted. GSM carriers sit 200 kHz apart. So one GSM carrier is too narrow, and WCDMA needs its own wide carrier, even in reused spectrum."
+  },
+  "hashtags": [
+    "#WCDMA",
+    "#GSM",
+    "#UMTS",
+    "#3G",
+    "#Telecom",
+    "#RadioAccess",
+    "#NetworkEngineering",
+    "#HopByBit"
+  ],
+  "pinned_comment": "The key comparison: GSM carriers sit 200 kHz apart, while nominal WCDMA spacing in Release 99 FDD is 5 MHz and can be adjusted. That is twenty-five GSM spacings.",
+  "engagement_question": "If you have planned WCDMA in reused GSM spectrum, how did you make room for the wide carrier?",
+  "references": [
+    "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000, clause 5.1.1.1, PDF page 8: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+    "3GPP TS 25.201: Physical layer - general description (same standards family, not independent), clause 4.2.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+    "Radio interfaces make the difference in 3G cellular systems, web article, WCDMA section: https://spectrum.ieee.org/radio-interfaces-make-the-difference-in-3g-cellular-systems",
+    "3GPP TS 45.005: Radio transmission and reception, clause 2, PDF page 13: https://www.etsi.org/deliver/etsi_ts/145000_145099/145005/07.18.00_60/ts_145005v071800p.pdf",
+    "CEPT Report 40, PDF page 3: https://docdb.cept.org/download/59",
+    "Lecture 9: GSM, PDF page 1: https://people.ece.ubc.ca/edc/563/lectures/lec9.pdf",
+    "3GPP TS 45.004: Modulation, clause 3.1, PDF page 8 (GMSK equivalent: clause 2.1, PDF page 6): https://www.etsi.org/deliver/etsi_ts/145000_145099/145004/07.02.00_60/ts_145004v070200p.pdf",
+    "Lecture 9: GSM (confirms the basic GMSK rate only, not 8PSK), PDF page 1: https://people.ece.ubc.ca/edc/563/lectures/lec9.pdf",
+    "3GPP TS 25.101: UE radio transmission and reception (FDD), clause 5.4.1, PDF page 13: https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+    "Frequency coordination between UMTS and GSM systems at 900 MHz, PDF page 5: https://www.qualcomm.com/media/documents/files/frequency-coordination-between-umts-and-gsm-systems-900-mhz.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T128-wcdma-needed-a-new-5-mhz/20261229T011829Z-666bd1/cover.png"
+}

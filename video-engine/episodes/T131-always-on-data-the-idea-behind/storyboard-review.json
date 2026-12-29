@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "topic_id": "T131",
+  "inputs_hash": "sha256:a77c3a520d01bd6dac41fa18fa096b374993e82e81818c6bc17db8a206568a9b",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The travelling '?' tag and the 'Iu' pill crowd and partly overlap each other on the RNC–SGSN link, so they read as a jumble.",
+          "fix": "Offset the request tag clearly from the link's 'Iu' label, for example by keeping the pill fixed on one side of the line and moving the '?' along the other.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The ticks on Phone, SGSN and GGSN have no label, and 'PDP context' appears nowhere on this final map. The title only says 'it can stay', so with the sound off a viewer cannot tell that the ticks mean the session is still held.",
+          "fix": "Add a short label by the ticks or under the map, such as 'PDP context stays · no radio link'. This also closes the opening 'Session gone too?' question on screen.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

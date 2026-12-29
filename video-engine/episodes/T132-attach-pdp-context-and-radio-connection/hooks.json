@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T132",
+  "inputs_hash": "sha256:c78ca52ffe101762f1536158c8e47e6cdf1ef663119c6afc6a5f0354538e37bd",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Can a phone have a PDP context with no radio link?",
+      "framework": "Real question",
+      "payoff_beat": "Yes: in PMM-IDLE a PDP context may exist with no radio link for it.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "The phone is attached. Why can't it send packet data yet?",
+      "framework": "Visible consequence",
+      "payoff_beat": "It must also activate a PDP context.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Attach, PDP context, RRC connection: are these the same thing?",
+      "framework": "Compare and separate",
+      "payoff_beat": "They are three different things in Release 99 UMTS.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The radio link is down. Is the PDP context gone too?",
+      "framework": "Troubleshooting question",
+      "payoff_beat": "Not necessarily: a PDP context may exist without a radio link for it.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: what does attach not give a 3G phone?",
+      "framework": "Interview question",
+      "payoff_beat": "Attach alone does not let the phone send or receive packet data.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One question carries the story: can a PDP context exist without radio? The middle beats introduce attach, PDP context and radio in turn, and the last beat answers the question from the PMM-IDLE note, limited to the radio link for that PDP context. The PDP context is described by what it holds and is not called a data session, and the need for it is limited to packet data. IP address assignment, context preservation by traffic class and the 4G difference are left out to keep one idea."
+}

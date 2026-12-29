@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "topic_id": "T121",
+  "content_hash": "sha256:6d03296d953024ada24e0f16d50f5f988ae3e44d6d1ed5c74da069ffca3dbdd2",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 4,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "blocker",
+          "quote": "1, 2, 3, 4, 5, 6, 7, 8",
+          "problem": "The diagram numbers GSM time slots from 1 to 8. GSM time-slot numbers run from 0 to 7.",
+          "correction": "Label the eight slots 0, 1, 2, 3, 4, 5, 6 and 7.",
+          "source_url": "https://www.etsi.org/deliver/etsi_en/300900_300999/300908/08.03.01_60/en_300908v080301p.pdf#page=15",
+          "locator": "GSM 05.02 Release 1999, section 4.3.2, PDF page 15",
+          "source_quote": "The timeslots within a TDMA frame shall be numbered from 0 to 7",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified GSM 05.02 quote says timeslots in a TDMA frame are numbered 0 to 7. This is a picture label: in b02, label the eight blocks 0 to 7 and make any description of the slot under the call match. The narration says only 'one of a carrier's eight time slots', which is correct, so the story is unchanged for this finding."
+        },
+        {
+          "finding": "F2",
+          "where": "b06, publish",
+          "severity": "major",
+          "quote": "Reading: slot held but idle",
+          "problem": "The slot can remain reserved without carrying useful web-page data, but calling the slot itself idle implies that nothing is transmitted. GSM traffic-channel organization also includes associated control signalling, so the distinction matters. The published text similarly says the slot sits idle.",
+          "correction": "Use “Reading: slot held, no page data” and, in the published text, “the slot remains reserved even when no page data is being transferred.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/100500_100599/100573/08.04.00_60/ts_100573v080400p.pdf#page=14",
+          "locator": "GSM 05.01 Release 1999, section 5.3 and figure 2, PDF page 14",
+          "source_quote": "T, t: TDMA frame for TCH A, a: TDMA frame for SACCH/T",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "The checker's quote was not verified, so no control-signalling fact is added. The narrowing is still right on the existing claims: c02 supports the slot staying allocated and c04 supports a reading gap between downloads, but no excerpt says the slot itself is idle. 'Idle' is removed from the last beat, one title, the hook payoff and both descriptions, replaced by the slot staying held with no page downloading. The storyboard should change the 'idle' labels in b06, for example to 'Reading: slot held, no page data'."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02; publish",
+          "severity": "major",
+          "quote": "In Release 99 GSM, a basic circuit-switched data call takes one of a carrier's eight time slots.",
+          "problem": "The wording makes one full time slot sound inherent to every basic, single-channel data call. Release 99 also defines half-rate circuit-switched data traffic channels, for which two half-rate channels can share a time-slot position across frames. The same generalization appears in the YouTube text, Instagram text and key point.",
+          "correction": "For example, a single-channel, full-rate GSM data call uses one recurring time-slot position per TDMA frame. Apply the full-rate qualification to the on-screen label and published text as well.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/100500_100599/100573/08.04.00_60/ts_100573v080400p.pdf",
+          "locator": "GSM 05.01 Release 1999, clauses 2 and 5.3, PDF pages 6 and 14",
+          "source_quote": "4,8 kbit/s half rate data TCH (TCH/H4.8)",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows Release 99 GSM defines a half-rate data traffic channel (TCH/H4.8), so 'a basic data call takes one slot' is too broad. Added 'full-rate' in beat 2, the YouTube description, the Instagram caption and the pinned comment. The storyboard step should apply the same qualifier to the beat 2 label (for example 'Full-rate data call'). The TDMA-frame detail was left out because it is not needed to make the line true."
+        },
+        {
+          "finding": "F2",
+          "where": "b01",
+          "severity": "major",
+          "quote": "nothing travels on the link.",
+          "problem": "The absence of a page download does not mean the GSM radio link carries nothing. During dedicated mode, the associated control channel carries signalling, including measurement reports, even when there is no page data.",
+          "correction": "Show no page-data transfer while the slot is held; allow for ongoing control signalling.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/101500_101599/101503/08.15.00_60/ts_101503v081500p.pdf",
+          "locator": "3GPP TS 04.18 Release 1999, clause 3.4.1.1, PDF page 41",
+          "source_quote": "the SACCH is used in signalling layer at least for measurement results transmission from the mobile station.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows the SACCH carries at least measurement results from the mobile, so a picture note saying nothing travels on the link is wrong. This is a picture correction for the storyboard step: show no page data moving, and do not state or imply that the radio link is silent. The narration is unchanged because 'Nothing is downloading' refers to the page and is correct as worded."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: the charts now use frequency: false, so no Frequency axis is drawn, and the second row of b02 is named as slot 2 of the same carrier. Keep the narration and all pictures as they are now.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The note asks for the narration and pictures to stay as they are. The narration already matches the charts: one of a carrier's eight time slots (c01, c08), held for the whole call (c02). No story text was changed."
+        },
+        {
+          "finding": "F2",
+          "where": "AUTHOR",
+          "severity": "major",
+          "quote": "",
+          "problem": "Fix note written by the assistant (Claude), not by the author: The pictures of b02, b04, b05 and b06 were set by hand; keep them exactly. The charts no longer have a Frequency axis (frequency: false), so rows are labelled lines over time and the call is shown only in slot 2 of the same carrier.",
+          "correction": "",
+          "source_url": "",
+          "locator": "",
+          "source_quote": "",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The pictures of b02, b04, b05 and b06 are to be kept exactly as set by hand, with frequency: false and the call shown only in slot 2 of the same carrier. This is a storyboard matter and nothing in the story conflicts with it, so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "In Release 99 GSM, a basic full-rate circuit-switched data call takes one of a carrier's eight time slots.",
+          "problem": "This states the single-carrier arrangement as universal. GSM also permits frequency hopping, where successive slots for the channel use different carrier frequencies. The carrier-row picture is valid as a non-hopping example. The same unqualified wording appears in the YouTube published text.",
+          "correction": "In this non-hopping example, a basic full-rate GSM data call uses one slot position in each TDMA frame. Label the carrier illustration as a non-hopping example and apply the same qualification to the YouTube text.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/100500_100599/100573/08.04.00_60/ts_100573v080400p.pdf",
+          "locator": "GSM 05.01 Release 1999, clause 6, PDF page 15",
+          "source_quote": "The frequency hopping occurs between time slots",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from GSM 05.01 clause 6 shows that frequency hopping takes place between time slots, so a call need not stay on one carrier. The narration and YouTube text now say 'one time slot out of eight' and no longer tie the call to a single carrier. That is true with or without hopping, so the longer 'non-hopping example' and 'TDMA frame' wording is not needed in the narration. The storyboard step should label the b02 single-carrier picture as an example without frequency hopping."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c03",
+    "c06",
+    "c07",
+    "c08"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'a basic full-rate circuit-switched data call takes one time slot out of eight' clear enough to exclude multi-slot (HSCSD) and half-rate cases, and correct with or without frequency hopping?",
+    "The ITU-T excerpt defines circuit transfer mode in general. Is 'normally keeps that slot for the whole call' accurate for a conventional GSM data call, given that a handover can change the actual slot?",
+    "Is 'phones normally share channels' acceptable shorthand for a shared packet data channel, with dual transfer mode as the exception?"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "topic_id": "T130",
+  "content_hash": "sha256:9b5c12f49b2e9d4818291899c10ef1f4f2fb5910da44d43cd41e151463d6e06e",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "The new part is UTRAN: radio network controllers, each with one or more Node Bs.",
+          "problem": "In response to b01’s question about whether everything behind the radio network was new, “the new part” suggests that the core was unchanged. Release 99’s core was based on evolved 2G core nodes, even though its architecture had GSM and GPRS roots.",
+          "correction": "The new radio network is UTRAN: radio network controllers, each with one or more Node Bs. The core built on evolved GSM and GPRS nodes.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123121/03.06.00_60/ts_123121v030600p.pdf",
+          "locator": "3GPP TS 23.121 V3.6.0, clause 4.1, PDF page 8",
+          "source_quote": "a core network based on an evolved 2G MSC and an evolved SGSN",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Accepted in narrowed form. The verified TS 23.121 quote describes the core as based on an evolved 2G MSC and an evolved SGSN, so 'The new part is UTRAN' could wrongly suggest an unchanged core. Beat 2 now says 'The new radio network is UTRAN', which c01 supports and which makes no statement about the core. The suggested extra sentence on evolved core nodes is not added, because the narrower wording already removes the problem without a new fact. For the storyboard: the b02 title 'The new part: UTRAN' should change to match, for example 'New radio network: UTRAN', and the b06 labels should not suggest that the core was unchanged."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b03",
+          "severity": "major",
+          "quote": "Over the Iu interface, it meets a core with two domains: circuit switched and packet switched.",
+          "problem": "This presents both domains as present in every Release 99 network. The cited specification also permits CS-only and PS-only network configurations.",
+          "correction": "Over Iu, UTRAN can connect to a core with two service domains: circuit switched and packet switched. A network can also provide just one.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123121/03.06.00_60/ts_123121v030600p.pdf#page=51",
+          "locator": "3GPP TS 23.121 Release 1999, clause 4.11, PDF page 51",
+          "source_quote": "networks which only provide the functionality of the CS Service Domain;",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote from TS 23.121 clause 4.11 shows that a Release 99 network may provide only the CS Service Domain, so stating both domains as a given is too broad. The smallest fix is to say the core \"can have\" two domains. The suggested extra sentence is left out to stay within the word limit. The learning outcome, third hook and YouTube description are narrowed the same way."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06",
+          "severity": "major",
+          "quote": "\"cs\":\"GSM\", \"ps\":\"GPRS\", \"utran\":\"New\"",
+          "problem": "The diagram labels the circuit-switched domain as GSM and the packet-switched domain as GPRS, implying that GSM means only the circuit side. GPRS was part of the GSM system, and the Release 99 core was based on evolved GSM core nodes. The picture also risks implying that the core required no evolution for UTRAN.",
+          "correction": "Label the clouds “CS” and “PS,” and describe them together as an evolved GSM/GPRS core. Keep UTRAN labeled as the new radio access network.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123121/03.06.00_60/ts_123121v030600p.pdf#page=8",
+          "locator": "3GPP TS 23.121 V3.6.0, clause 4.1, PDF page 8",
+          "source_quote": "a core network based on an evolved 2G MSC and an evolved SGSN",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.121 quote describes the Release 99 core as based on an evolved 2G MSC and an evolved SGSN, and c06 says GPRS was built on GSM, so labelling the CS cloud GSM and the PS cloud GPRS is misleading. Storyboard fix for b06: label the clouds CS and PS and keep UTRAN marked as the new part. Any on-screen wording should refer to consolidated GSM specifications, or an evolved GSM/GPRS core, and not suggest the core was unchanged. The narration speaks of specifications, matches c01, and stays unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c04",
+    "c05",
+    "c06",
+    "c08"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is \"essentially consolidated GSM specifications, plus a new radio network\" a fair spoken summary of Release 99, given that it describes the specifications and does not claim that core equipment was unchanged?",
+    "Is \"packet nodes weren't new\" clear enough as a statement about the SGSN and GGSN roles introduced with GPRS, without implying that the Release 99 versions were identical?"
+  ]
+}

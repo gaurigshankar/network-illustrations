@@ -3388,6 +3388,902 @@
     "complexity": 2,
     "monetization": 3
    }
+  },
+  {
+   "id": "T119",
+   "bucket": "explore",
+   "title": "What is 3G, really? UMTS, WCDMA and HSPA in plain words",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "Separate the marketing label 3G from UMTS (the system), WCDMA (the radio) and HSPA (the speed upgrade).",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T120",
+   "bucket": "explore",
+   "title": "2G recap: GSM was built for circuit-switched voice",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "GSM was optimised for circuit-switched voice; SMS travels over signalling; circuit-switched data reserved a traffic channel.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T121",
+   "bucket": "explore",
+   "title": "Why circuit-switched data was inefficient for bursty traffic",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "A circuit-switched data call held a traffic channel (a time slot, not a whole carrier) for the whole session, while web traffic comes in bursts.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T122",
+   "bucket": "explore",
+   "title": "GPRS and EDGE: the bridge between 2G and 3G",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "Packet data arrived on the 2G network (GPRS) and EDGE sped up the radio before 3G.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T123",
+   "bucket": "explore",
+   "title": "What 3G set out to fix: common goals, not one radio standard",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "Shared goals (packet data, higher rates, internet access) pursued by a family of technologies, not one global air interface.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T124",
+   "bucket": "explore",
+   "title": "IMT-2000: the ITU's list of what counts as 3G",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "IMT-2000 is the ITU's family of requirements; several technologies were accepted. Play this before 01-07.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T125",
+   "bucket": "explore",
+   "title": "Two 3G families: UMTS and CDMA2000",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "Both families are CDMA-based but they are different systems from different bodies; do not imply they interoperate.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T126",
+   "bucket": "explore",
+   "title": "Who is 3GPP, and what is a Release?",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "3GPP writes the specs in numbered Releases. Release 99 is the first 3GPP 3G release (the WCDMA/UTRAN baseline); UMTS work predates the release naming.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T127",
+   "bucket": "explore",
+   "title": "The 3G Release timeline: R99, R5 HSDPA, R6 HSUPA, R7 HSPA+",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "One line each with the exact mapping and no speed hype. Mechanisms are explained in later Shorts (03-16, 04-10, 06-09).",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T128",
+   "bucket": "explore",
+   "title": "Why WCDMA needed a new 5 MHz radio carrier, even when operators refarmed spectrum",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "New 5 MHz carriers could sit in new paired bands or in refarmed bands such as 900 MHz; GSM radio could not simply be upgraded.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T129",
+   "bucket": "explore",
+   "title": "Voice and data on one network: how 3G split them",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "Circuit domain for voice, packet domain for data, side by side.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T130",
+   "bucket": "explore",
+   "title": "What changed in Release 99: UTRAN plus CS and PS core domains",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "The new radio network (UTRAN) joined a circuit-switched and a packet-switched core domain.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T131",
+   "bucket": "explore",
+   "title": "Always-on data: the idea behind a packet session",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "A PDP context is session state in the packet core and can stay active while the phone releases its dedicated radio connection (RRC DCH); always-on does not mean always radio-connected.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T132",
+   "bucket": "explore",
+   "title": "Attach, PDP context and radio connection: three different things",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "Registration, an IP session and a radio link are separate states; set up the vocabulary for Chapter 2.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T133",
+   "bucket": "explore",
+   "title": "Why early smartphones needed 3G",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "What early smartphone apps asked of a mobile network and what Release 99 3G was specified to offer beyond GPRS and EDGE. Useful facts to prove: web browsing as interactive traffic and email download as background traffic (TS 23.107); the bit rates 3G was required to support compared with GPRS and EDGE; using a voice call and packet data at the same time (PS/CS mode, TS 23.060). Open with a person using a phone, for example loading a full web page or browsing during a call. Early smartphones also ran on 2G, so say 3G suited them better, never that they could not work without it. No brand history. Quote speeds only as specification requirements, never as typical speeds. Other videos already ask whether a data session survives without a radio link: do not ask, answer or mention PMM-IDLE here.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T134",
+   "bucket": "explore",
+   "title": "The three boxes of a 3G network: phone, radio network, core",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch1",
+   "hook_seed": "UE, UTRAN and core network: the map for the rest of the series.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T135",
+   "bucket": "explore",
+   "title": "What you could do on 3G: browsing, email, video calls",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "A sourced list of early 3G services and what each needed.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T136",
+   "bucket": "explore",
+   "title": "Why data bursts suited packet networks",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Web traffic is bursty; packet sessions share capacity.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T137",
+   "bucket": "explore",
+   "title": "Mobile internet before smartphones: WAP to full web",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "WAP, then HTML browsers; tie to sourced history only.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T138",
+   "bucket": "explore",
+   "title": "3G QoS classes: four traffic classes, not app categories",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Conversational, streaming, interactive, background are abstractions with attributes; apps do not map one to one.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T139",
+   "bucket": "explore",
+   "title": "RAB and QoS: how a service request becomes a radio bearer",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Service request, QoS attributes, RAB, radio bearer.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T140",
+   "bucket": "explore",
+   "title": "Why conventional 3G voice was usually circuit-switched",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "R99 telephony commonly used the CS domain; later networks could use IMS packet voice.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T141",
+   "bucket": "explore",
+   "title": "IMS packet voice versus conventional CS voice",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Two ways to carry voice on UMTS.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T142",
+   "bucket": "explore",
+   "title": "AMR: the speech codec used across GSM and UMTS",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Not unique to 3G; AMR-WB is separate; mode adaptation is controlled by the network and terminal.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T143",
+   "bucket": "explore",
+   "title": "3G-324M: the circuit-switched video-call model",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "3G-324M is a circuit-switched multimedia framework; packet video calls also existed.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T144",
+   "bucket": "explore",
+   "title": "How MMS typically used the packet-data path to an MMSC",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Typically a WAP/HTTP path over a packet bearer; history varies.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T145",
+   "bucket": "explore",
+   "title": "Push email on a phone",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "How push email differed from checking manually; mention Wi-Fi and 3G both.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T146",
+   "bucket": "explore",
+   "title": "Streaming on 3G: what the network had to deliver",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Unicast streaming and the traffic class it maps to loosely; QoS behaviour varied.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T147",
+   "bucket": "explore",
+   "title": "MBMS versus unicast streaming",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Broadcast in the radio versus one stream per user.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T148",
+   "bucket": "explore",
+   "title": "HSPA: when 3G became mobile broadband",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "What users noticed: HSPA let the same network feel like mobile broadband. Mechanism is 03-16; avoid marketing speeds.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T149",
+   "bucket": "explore",
+   "title": "USB dongles and tethering: 3G for laptops",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Mobile broadband for PCs.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
+  },
+  {
+   "id": "T150",
+   "bucket": "explore",
+   "title": "3G versus Wi-Fi: why phones used both",
+   "series": "Telecom Explained Visually",
+   "framework": "Follow the signal",
+   "asset": "new",
+   "reuse": "none",
+   "primitives": [
+    "net-map"
+   ],
+   "complexity": "M",
+   "author_insight": "optional",
+   "wave": "3g-ch4",
+   "hook_seed": "Different jobs, different coverage and cost; keep neutral and sourced.",
+   "source_leads": "data/sources/master-sources.json",
+   "scores": {
+    "relevance": 4,
+    "demand": null,
+    "educational": 5,
+    "novelty": 3,
+    "visual": 3,
+    "interview": 4,
+    "shareability": 3,
+    "complexity": 2,
+    "monetization": 3
+   }
   }
  ]
 }

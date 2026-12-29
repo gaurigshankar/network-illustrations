@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T137",
+  "inputs_hash": "sha256:6d186ae88e879162b4be3c2a721e9f0090e1474b6fbb6e892cec639b710d0ff2",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Why did early WAP put a translator between phone and web?",
+      "framework": "Real question",
+      "payoff_beat": "The gateway bridged two protocol stacks and could shrink content for the radio link.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In WAP 1.x, a phone's web request went through a translator first. What did it do?",
+      "framework": "Follow the request",
+      "payoff_beat": "It turned WAP stack requests into HTTP and TCP/IP.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Less memory, a smaller screen, less bandwidth. How do you bring the web to that?",
+      "framework": "Constraint puzzle",
+      "payoff_beat": "WAP used a gateway and a compact content format.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "What changed between WAP 1.x and WAP 2.0?",
+      "framework": "Interview question",
+      "payoff_beat": "WAP 2.0 moved toward Internet standards and added support for TCP.",
+      "supporting_claim_ids": [
+        "c03",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Why would a 2010 report care which browser your phone had?",
+      "framework": "Surprising detail",
+      "payoff_beat": "The report treated an HTML browser with easy access to the open Internet as a smartphone feature.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 3,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One idea carries the story: the translator between phone and web. It opens with the question, gives the device and network limits, shows the gateway's job, then moves to WAP 2.0 and the HTML browser. The last beat answers the hook. The walled garden claim is left out because it concerns application approval in the US, which is a separate idea."
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "topic_id": "T137",
+  "inputs_hash": "sha256:2577c86dc63d5b29a1deca257bb132c64473e8f707b39a680d34b6b9b0add5b2",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: The last correction made b04 cite a source entry c08 that does not exist. Cite only entries that are in the research list; if b04 needs a new fact, add it to the list with its source and literal quote first, otherwise word b04 so that c05 supports it.",
+          "fix": "Beat 4 now cites c05 and nothing else, and no c08 appears anywhere in the story. The c05 excerpt (RFC 3481) says the WAP Forum revised its specifications to aim at convergence with Internet standards and that version 2.0 adopts TCP as its transport protocol, which supports the beat as worded. No new fact is needed, so the wording stays and no claim is added.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The title places WAP before smartphones, but early smartphones and WAP overlapped. Ericsson’s R380 was a smartphone with a WAP reader.",
+          "fix": "Mobile Internet Before Modern Smartphones: WAP Explained",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The 'WAP 1.x stack' label and bar, and later 'HTTP + TCP/IP', are dimmed to a dark blue or teal on navy and are hard to read on a phone. The two stacks are the point of the recap.",
+          "fix": "Keep both stack bars and labels at near-full brightness through the end of the beat. Emphasise the compact content bar with an outline or glow instead of dimming the others.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The narration ties smartphones to HTML browsers, but the picture never shows 'HTML' or a browser. It shows only a phone, the web and the label 'Full, open Internet'.",
+          "fix": "Add an 'HTML browser' label or a small browser window on the smartphone, lit as those words are spoken.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "b02 and b04 use the same three-card list layout and look nearly identical. b02 is text only, although the handheld's small screen and the narrow wireless link could be shown.",
+          "fix": "In b02, show a small handset and a thin radio pipe beside or instead of the cards, with memory, screen and bandwidth labels that light as each is spoken.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

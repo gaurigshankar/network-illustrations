@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "topic_id": "T131",
+  "inputs_hash": "sha256:96f82dcabf1daa0fed5b98ee1e75c30d15e7d512f656c32340ff18bd555ce8d3",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A PDP context is state held in the phone (MS), the SGSN and the GGSN, with the mapping and routing information needed to move packets for one PDP (IP) address.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.1.2, PDF page 119",
+        "excerpt": "the pdp context for the pdp address in use is activated in the ms, sgsn and ggsn. the pdp context contains mapping and routeing information for transferring pdp pdus",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "2002-09",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.5.2",
+          "excerpt": "a pdp context is a connection between the ue and the ggsn, over which the packets are transferred.",
+          "version": "RFC 3314",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "A PDP context has to be activated before any data can be sent or received on it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 6.1.1 (sits in the GSM mobility-state text), PDF page 34",
+        "excerpt": "a pdp context shall be activated before data can be transmitted or received for this pdp context.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 6459: IPv6 in 3GPP Evolved Packet System (EPS)",
+          "publication": "2012-01",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc6459.txt",
+          "locator": "section on EPS bearers, page 15",
+          "excerpt": "ues are not automatically connected to a pdn and therefore do not get an ipv4 address and/or ipv6 prefix assigned until they activate their first pdp context",
+          "version": "RFC 6459",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "An active PDP context does not require a radio access bearer: the bearer may or may not be established.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.1.2, PDF page 119",
+        "excerpt": "the iu interface radio access bearer may or may not be established for an active pdp context.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "SGSN Administration Guide, StarOS 21.28: SGSN overview",
+          "publication": "",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+          "locator": "PDP context preservation",
+          "excerpt": "when pdp contexts are preserved, the rabs can be restored on a service request",
+          "version": "StarOS 21.28",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In the PMM-IDLE state a PDP context may exist while neither the Iu connection nor the radio link for it is established.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 6.1.2, note under Figure 17 (PMM state model), PDF page 37",
+        "excerpt": "in pmm-idle state, a pdp context may be established, but neither corresponding connection over the iu interface nor the radio link is established.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The radio network can ask to release the Iu connection, for example because the user is inactive; for background or interactive traffic the SGSN then keeps the PDP context unchanged.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.2.3.4, PDF page 132",
+        "excerpt": "the rnc can request the release of the iu connection (see subclause \"iu release procedure\") e.g., due to a break of the radio connection or due to user inactivity.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 23.060 (same clause, second half: what happens to the context)",
+          "publication": "2006-12",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+          "locator": "clause 9.2.3.4, PDF page 132 (same document, supports the second half of the claim)",
+          "excerpt": "in the sgsn, for a pdp context using background or interactive traffic class, the pdp context is preserved with no modifications.",
+          "version": "V3.17.0",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "SGSN Administration Guide, StarOS 21.28: SGSN overview",
+          "publication": "",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+          "locator": "PDP context preservation, Iu release request",
+          "excerpt": "the ran issues an iu release request to release all rabs of an mn and the iu connection. the retention of the pdp contexts is controlled by configuration at the sgsn.",
+          "version": "StarOS 21.28",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The preservation function keeps active PDP contexts in the core network when their radio access bearers are released, so the bearers can be re-established later.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 9.2, PDF page 120",
+        "excerpt": "the preservation function allows the active pdp contexts associated with the released rabs to be preserved without modification in the cn, and the rabs can then be re-established at a later stage.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "SGSN Administration Guide, StarOS 21.28: SGSN overview",
+          "publication": "",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+          "locator": "PDP context preservation",
+          "excerpt": "the sgsn provides this functionality to facilitate efficient radio resource utilization. this functionality comes into play on the following triggers: rab (radio access bearer) release",
+          "version": "StarOS 21.28",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In the CELL_FACH state the phone has no dedicated physical channel.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "2004-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Annex B.3.2 (informative), PDF page 856",
+        "excerpt": "the cell_fach state is characterised by: - no dedicated physical channel is allocated to the ue.",
+        "version": "V3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "Qian et al., Characterizing Radio Resource Allocation for 3G Networks (IMC 2010)",
+          "publication": "2010-11",
+          "type": "paper",
+          "url": "https://www-users.cse.umn.edu/~fengqian/paper/3g_imc10.pdf",
+          "locator": "section 2, PDF page 3",
+          "excerpt": "the rrc connection is established but there is no dedicated channel allocated to a ue.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "High Performance Browser Networking: Mobile Networks (I. Grigorik)",
+          "publication": "2013",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "UMTS RRC state machine, Cell FACH",
+          "excerpt": "the device does not have dedicated network resources but is nonetheless able to transmit small amounts of user data through a shared low-speed channel",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"Always-on\" means the phone always has a radio channel. It does not: an active PDP context may have no radio access bearer (c03, c04).",
+    "Leaving CELL_DCH means the radio connection is gone. In CELL_FACH the RRC connection still exists (c07 cross-check). CELL_PCH and URA_PCH also have no dedicated channel. So draw 'DCH released' and 'RRC/Iu released' as two different steps.",
+    "Calling DCH an 'RRC connection'. CELL_DCH is an RRC state, and DCH is a dedicated channel. The RRC connection can continue without it.",
+    "Data can flow instantly over a preserved context. In PMM-IDLE the radio and Iu resources must first be set up again (service request, then RAB setup).",
+    "Every PDP context survives radio release unchanged. In Rel-99, streaming and conversational contexts are kept but their maximum bit rate is set to 0 kbit/s when the RAB is released.",
+    "A PDP context is a physical pipe or reserved bandwidth. It is stored session state."
+  ],
+  "surprising_facts": [
+    "The mobility (PMM) state is independent of how many PDP contexts exist and what state they are in (TS 23.060 clause 6.1, PDF page 33).",
+    "A phone can be PMM-CONNECTED with only a signalling connection and no PDP context, and PMM-IDLE while still holding one (note under Figure 17).",
+    "Under Rel-99, background and interactive contexts are preserved even when the radio is lost and RRC re-establishment fails (clause 9.2.3.4 area, PDF page 133). This was seen in the tool output but is not one of the claims.",
+    "SGSN context retention after release is a configuration choice on at least one vendor's product (Cisco StarOS)."
+  ],
+  "visual_opportunities": [
+    "Two layers on screen: the core session (phone, SGSN, GGSN holding matching 'PDP context' cards) stays lit while the radio bearer below fades out and later returns.",
+    "An inactivity timer runs out: the radio bearer and Iu link disappear, and the cards at SGSN and GGSN stay. New data arrives and the bearer is rebuilt.",
+    "A radio state ladder, CELL_DCH to CELL_FACH/PCH to idle, beside an unchanged 'session active' light. Show it as separate from the RAB/Iu release.",
+    "Note for Rel-99 drawings: user data goes RNC to SGSN to GGSN (no Direct Tunnel)."
+  ]
+}

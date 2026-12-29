@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "topic_id": "T130",
+  "inputs_hash": "sha256:620e0de14bd0634286a540b5fefa8497dedc766bf32222a6124a9dd2019de400",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "In response to b01’s question about whether everything behind the radio network was new, “the new part” suggests that the core was unchanged. Release 99’s core was based on evolved 2G core nodes, even though its architecture had GSM and GPRS roots.",
+          "fix": "The new radio network is UTRAN: radio network controllers, each with one or more Node Bs. The core built on evolved GSM and GPRS nodes.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This presents both domains as present in every Release 99 network. The cited specification also permits CS-only and PS-only network configurations.",
+          "fix": "Over Iu, UTRAN can connect to a core with two service domains: circuit switched and packet switched. A network can also provide just one.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The diagram labels the circuit-switched domain as GSM and the packet-switched domain as GPRS, implying that GSM means only the circuit side. GPRS was part of the GSM system, and the Release 99 core was based on evolved GSM core nodes. The picture also risks implying that the core required no evolution for UTRAN.",
+          "fix": "Label the clouds “CS” and “PS,” and describe them together as an evolved GSM/GPRS core. Keep UTRAN labeled as the new radio access network.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The 'CS' and 'PS' labels sit low and to the right inside their clouds, close to the outline, so they look misplaced. This also shows in b02, b03 and b06.",
+          "fix": "Centre each label in the body of its cloud and make it slightly larger.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The circuit side changes from a purple 'CS' cloud in b03 to a teal MSC box, while the packet side stays purple. The RNC also changes its drawing (name inside the box in b03, tree icon with the name below in b04).",
+          "fix": "Keep one colour for both core domains, or introduce teal for CS from b01. Use the same RNC drawing in all beats.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "In b01 to b03 the core is below the RNC, but in b04 the layout flips and the MSC and SGSN are above it. A cold viewer has to work out the map again.",
+          "fix": "Keep the RNC on top and place the MSC bottom left and the SGSN bottom right, matching the CS and PS clouds.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "At 8.1s the Node Bs shown in b01 have vanished. The UTRAN outline is nearly empty and the phones' radio links end in blank space.",
+          "fix": "Keep the Node Bs faintly visible, as dimmed as the RNC, until they light up.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The last tile says 'plus a new radio network' under the title 'Evolved GSM/GPRS core', with the core dimmed. The final picture does not show the whole answer to 'Was it all new?'.",
+          "fix": "End on both parts lit and labelled (core: evolved from GSM/GPRS; UTRAN: new), with a title that answers the opening, such as 'Not all new'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

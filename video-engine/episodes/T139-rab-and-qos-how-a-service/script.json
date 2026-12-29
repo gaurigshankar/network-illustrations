@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "topic_id": "T139",
+  "inputs_hash": "sha256:d44ec21fc8255593b6bb1fc41f72dd4b3ab6da027dd1726add4f58cf95249442",
+  "learning_outcome": "Trace a Release 99 packet data request from the phone's requested QoS, through the SGSN and the RAB assignment, to the radio bearer, and see why the result can be less than was requested.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Your 3G phone asks for a quality of service. Does it get what it asked for?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 packet data, the phone sends its requested QoS to the SGSN, which can trim it for load or subscription.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        },
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The core network then sends UTRAN a RAB Assignment Request.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "UTRAN checks support and resources, then translates the RAB's QoS into radio and Iu bearer attributes.",
+      "claim_ids": [
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "RRC then sets up the radio bearer.",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So, not necessarily. The RAB fits the negotiated QoS, not simply the request.",
+      "claim_ids": [
+        "c02",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        }
+      ]
+    }
+  ]
+}

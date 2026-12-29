@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "topic_id": "T141",
+  "inputs_hash": "sha256:2d8a7a1269efcb73dd2d0cd86a41e97038cf6bb5342148998cef1c5a7404bf88",
+  "learning_outcome": "The viewer can explain the difference between a circuit-switched voice connection in Release 99 UMTS, which gets dedicated resources, and voice over IMS from Release 5, which carries speech in packets and can reserve resources too.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Does a 3G voice call use a circuit-switched connection, or carry speech in packets?",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 UMTS, a circuit-switched connection gets dedicated network resources at setup. They are released when it ends. The MSC handles that side.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "curiosity",
+      "narration": "From Release 5, IMS can offer equivalents of some circuit-switched services over the packet domain.",
+      "claim_ids": [
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "IMS",
+          "say": "I M S"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Now speech travels in packets, and each one can be routed independently. The phone can reserve resources too.",
+      "claim_ids": [
+        "c02",
+        "c04",
+        "c05",
+        "c09"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So, either: a circuit-switched connection with dedicated resources, or speech in packets.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

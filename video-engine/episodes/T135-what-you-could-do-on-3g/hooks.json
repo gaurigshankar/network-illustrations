@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T135",
+  "inputs_hash": "sha256:6a73a119ca78fe5b29390b31e22bf0a1c971f3cb9ed8c20cfa6d12490884af7b",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Browsing, email, video calls: what did each one need from an early 3G network?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers for each service: email delivery could wait, mail access and web pages needed quick responses, video ran in real time.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "In Release 99, email delivery could tolerate hours of delay in principle. What about a web page?",
+      "framework": "Contrast",
+      "payoff_beat": "The proposed target was two to four seconds for a page's HTML.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "How quickly should a web page's HTML appear on Release 99 3G?",
+      "framework": "Specific question",
+      "payoff_beat": "Two to four seconds was proposed.",
+      "supporting_claim_ids": [
+        "c04",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "What kind of connection could carry a 3G video call?",
+      "framework": "Interview question",
+      "payoff_beat": "A circuit-switched data connection, for example at 64 kilobits per second.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Same 3G phone, three services. What did each one need?",
+      "framework": "Everyday situation",
+      "payoff_beat": "Email delivery could wait, mail access and web pages needed quick responses, and video ran in real time.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04",
+        "c05",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one idea, how long each service can wait, from email delivery to real-time video. It separates email delivery from access to the mail server, because the source treats them differently. The bit-rate range, coverage-dependent rates and internet access modes are left out to keep that idea clear. The wording keeps the source's qualifiers: in principle, proposed, for a page's HTML, and for example."
+}

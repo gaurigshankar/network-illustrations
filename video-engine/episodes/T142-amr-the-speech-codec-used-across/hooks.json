@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T142",
+  "inputs_hash": "sha256:b041a986c6dbd4245d13f7fa11ecc20d1f6799a5095fb4c222b3c8faa4608093",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "In Release 98 GSM, the AMR codec can change mode every forty milliseconds. Who decides: phone or network?",
+      "framework": "Visible behaviour plus a real question",
+      "payoff_beat": "Both take part, but without tandem-free operation the network can overrule the phone.",
+      "supporting_claim_ids": [
+        "c01",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your phone can ask for a different speech codec mode. Can the network say no?",
+      "framework": "Yes or no question",
+      "payoff_beat": "In Release 98 GSM without tandem-free operation, the network generally grants the downlink request but may override it.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Is AMR a 3G codec? Its story starts in GSM.",
+      "framework": "Misconception check",
+      "payoff_beat": "AMR was first standardised for GSM, and it is the mandatory speech codec in Release 99 UMTS.",
+      "supporting_claim_ids": [
+        "c02",
+        "c10"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "One speech codec, eight bit rates. Who picks the one used on a GSM call?",
+      "framework": "Number plus question",
+      "payoff_beat": "In Release 98 GSM without tandem-free operation, the phone requests a downlink mode and the network picks the uplink mode.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05",
+        "c06",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: who controls the AMR mode in GSM, the phone or the network?",
+      "framework": "Interview question",
+      "payoff_beat": "In Release 98 GSM without tandem-free operation, both take part, but the network can override the phone's downlink request.",
+      "supporting_claim_ids": [
+        "c05",
+        "c06",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one question: who decides the AMR mode? It places AMR in GSM and UMTS, separates it from AMR wideband, then follows the downlink and uplink control paths in Release 98 GSM without tandem-free operation. The hook uses the GSM limit of one mode change every second speech frame, not the codec's own 20 ms capability. UMTS rate control (c07) is left out because its source covers permitted downlink rates over Iu, which is a different mechanism and would need its own explanation. The takeaway is limited to the GSM case described."
+}

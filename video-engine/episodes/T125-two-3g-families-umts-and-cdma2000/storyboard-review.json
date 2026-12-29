@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "topic_id": "T125",
+  "inputs_hash": "sha256:fafb16422ce978d19c0a2ec085b96b8fbdc567ceebbb200c4fc74c2969d4f04f",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The card presents 1.2288 Mchip/s as the chip rate for CDMA2000 generally. The 3X reverse link uses 3.6864 Mchip/s. The narration correctly limits its comparison to the downlink, but the card drops that condition.",
+          "fix": "Label the card “CDMA2000 downlink chip rate” or “CDMA2000 1X chip rate.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The UMTS chain draws a direct link from the core to the base-station tower, omitting the radio network controller. Presented as a complete chain, it implies the wrong network path.",
+          "fix": "Show the UMTS chain as core network → RNC → Node B → phone, or label the drawing as a simplified conceptual comparison without direct network links.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The UMTS stretch runs directly from a tower to a core-network node, which can imply a direct Node B-to-core path. The logical UMTS radio access network includes an RNC between Node B and the core network. GSM-MAP and ANSI-41 are also core-network protocol bases, not individual network nodes.",
+          "fix": "Use separate comparison cards labeled “UMTS: evolved GSM-MAP-based core” and “CDMA2000: evolved ANSI-41 and IP-based core,” without drawing a path. If showing the UMTS path, include the RNC between Node B and the core.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: The only failure was word timing, and the voice tool has been repaired. Keep the story and all pictures exactly as they are.",
+          "fix": "The note reports only a word-timing failure in the voice tool, now repaired, and asks for no content change. The narration stays within the claim excerpts, so the story is returned unchanged and the pictures should stay exactly as they are.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The comparison presents 1.25 MHz as the width of the CDMA2000 downlink as a whole. CDMA2000 also specifies a multi-carrier 3X downlink, so 1.25 MHz describes an individual nominal carrier, not necessarily the full downlink allocation. The b03 picture likewise labels the entire link “1.25 MHz.”",
+          "fix": "Label the comparison “WCDMA: about 5 MHz | CDMA2000: about 1.25 MHz per carrier,” or explicitly compare WCDMA with CDMA2000 1X. Update both the b03 link label and b05 comparison.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This title identifies 3GPP and 3GPP2 as the two 3G systems. They are partnership projects that develop specifications; UMTS and CDMA2000 are the systems being compared.",
+          "fix": "“3GPP vs 3GPP2: The Partnerships Behind Two 3G Families”",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The detail lines in the recap cards, such as \"GSM-MAP ≠ ANSI-41, normally\" and \"About 5 ≠ 1.25 MHz/carrier\", are much smaller than the card titles and hard to read on a phone, although each card has spare width and there is room below the stack.",
+          "fix": "Enlarge the card detail text to about the size of \"3GPP ≠ 3GPP2\" on the Partnership card, and use that size on all four cards.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "While the caption asks whether the two are the same system, the UMTS pair is dimmed, only CDMA2000 is lit, and the card still reads \"This one uses CDMA too\". The question is about both, but the picture points at one.",
+          "fix": "When the question marks appear, light both pairs equally and remove the card or change it to \"Both use CDMA\".",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "While the narration says \"both use CDMA\", the highlighted card is \"Partnership 3GPP ≠ 3GPP2\", which is a difference, not the shared CDMA.",
+          "fix": "Keep the highlight on the \"Two systems\" card (which says \"both CDMA\") until that phrase ends, then stack the three differences.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The towers and phones disappear and b04 and b05 are both stacks of text cards that look much alike. The core network is never pictured, so the last 12 seconds or so feel like slides.",
+          "fix": "In b04, keep the two tower and phone columns and add a labelled core node above each (\"evolved GSM-MAP\" and \"evolved ANSI-41 + IP\"), lighting each as it is spoken. Keep the card stack for the b05 recap only.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "topic_id": "T143",
+  "inputs_hash": "sha256:e70007476ceada767c83f8dad36960efbef25dffbbf6588173085d0e221237c6",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3G-324M terminals provide real-time video, audio or data over 3GPP circuit-switched radio networks, and are based on ITU-T H.324 with Annex C.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 26.110: Codec for Circuit Switched Multimedia Telephony Service; General Description",
+        "publication": "ETSI TS 126 110",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/126100_126199/126110/03.01.00_60/ts_126110v030100p.pdf",
+        "locator": "Clause 4 General, PDF page 9",
+        "excerpt": "3g-324m terminals provide real-time video, audio, or data, in any combination, including none, over 3gpp circuitswitched, radio networks. they are based on itu-t h.324 with annex c.",
+        "version": "3.1.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:aeb115cc12df18ad3e912411cbb5fdbe1b421dbfed36f5c750de98ababd22b33"
+      },
+      "cross_checks": [
+        {
+          "title": "3G-324M Helps 3G Live Up To Its Potential (Eli Orr)",
+          "publication": "Electronic Design",
+          "type": "other",
+          "url": "https://www.electronicdesign.com/technologies/communications/article/21774206/3g-324m-helps-3g-live-up-to-its-potential",
+          "locator": "Web article, section on protocol background",
+          "excerpt": "for conversational multimedia services in a 3g network, 3g-324m operates on an established circuit-switched channel between source and destination parties.",
+          "version": "2004-03-01",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The H.223 multiplex combines video, audio, data and control streams into one single bitstream, and splits the received bitstream back into the separate streams.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-T H.324: Terminal for low bit-rate multimedia communication",
+        "publication": "ITU-T H.324",
+        "type": "standard",
+        "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-H.324-200904-I!!PDF-E&type=items",
+        "locator": "Clause 1 (summary of system elements), PDF page 10",
+        "excerpt": "the multiplex protocol (itu-t h.223) multiplexes transmitted video, audio, data and control streams into a single bitstream, and demultiplexes a received bitstream into various multimedia streams.",
+        "version": "04/2009",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:c26148dc38210dac914027f7e874bbdc7684c3228399eb41ba34a8dff5693187"
+      },
+      "cross_checks": [
+        {
+          "title": "3G-324M Helps 3G Live Up To Its Potential (Eli Orr)",
+          "publication": "Electronic Design",
+          "type": "other",
+          "url": "https://www.electronicdesign.com/technologies/communications/article/21774206/3g-324m-helps-3g-live-up-to-its-potential",
+          "locator": "Web article, multiplexing section",
+          "excerpt": "the basic function of the multiplexing protocol is to interleave multiple media streams into a single stream. such media streams could include video, speech, user data, and control signals (h.245).",
+          "version": "2004-03-01",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "H.245 is the in-band control protocol: it handles capability exchange and the messages that open and describe the logical channels carried in the multiplex.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-T H.324: Terminal for low bit-rate multimedia communication",
+        "publication": "ITU-T H.324",
+        "type": "standard",
+        "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-H.324-200904-I!!PDF-E&type=items",
+        "locator": "Clause 1 (summary of system elements), PDF page 10",
+        "excerpt": "it provides for capability exchange, signalling of commands and indications, and messages to open and fully describe the content of logical channels.",
+        "version": "04/2009",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:c26148dc38210dac914027f7e874bbdc7684c3228399eb41ba34a8dff5693187"
+      },
+      "cross_checks": [
+        {
+          "title": "3G-324M Helps 3G Live Up To Its Potential (Eli Orr)",
+          "publication": "Electronic Design",
+          "type": "other",
+          "url": "https://www.electronicdesign.com/technologies/communications/article/21774206/3g-324m-helps-3g-live-up-to-its-potential",
+          "locator": "Web article, H.245 section",
+          "excerpt": "after the multiplexing-level synchronization between the communicating parties is completed, the first logical channel opened (channel 0) is h.245 call control.",
+          "version": "2004-03-01",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "A 3G-324M terminal that offers audio must support AMR, and one that offers video must support H.263.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 26.111: Codec for circuit switched multimedia telephony service; Modifications to H.324",
+        "publication": "ETSI TS 126 111",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_TS/126100_126199/126111/03.01.00_60/ts_126111v030100p.pdf",
+        "locator": "Clause 6 (modifications to H.324), PDF page 8",
+        "excerpt": "3g-324m terminals offering audio communication shall support the amr audio codec. support for g.723.1 is not mandatory, but recommended. 3g-324m terminals offering video communication shall support the h.263 video codec.",
+        "version": "3.1.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:c6a425e0a8d836f1fb4fa78d4a4dbc2c60859567678b22428138fd6dad59abec"
+      },
+      "cross_checks": [
+        {
+          "title": "Thesis on video transmission over mobile telephone systems (English abstract)",
+          "publication": "Istanbul Technical University repository (polen.itu.edu.tr)",
+          "type": "paper",
+          "url": "https://polen.itu.edu.tr/entities/publication/b1441e6b-ae33-425d-af65-6dc6cba9f019",
+          "locator": "English abstract on repository page",
+          "excerpt": "the specifications require that, 3g-324m terminal shall support amr voice codec and h.263 baseline codec.",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In Release 99 call setup, the 3G-H.324/M video call can be signalled on a digital (UDI/RDI) transparent circuit bearer at 64 or 56 kbit/s.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 27.001: General on Terminal Adaptation Functions (TAF) for Mobile Stations (MS)",
+        "publication": "ETSI TS 127 001",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127001/03.12.00_60/ts_127001v031200p.pdf",
+        "locator": "Annex B, bearer negotiation table footnote 6, PDF page 42",
+        "excerpt": "this negotiation is possible, if itc=udi or rdi, fnur=64 or 56 kbit/s and ce=t is signalled in the setup message. the ms shall signal 3g-h.324/m",
+        "version": "3.12.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:aa7cbbc83f9d501dfa262d4abaaa61f06aa3fd026cb2aa80dc025333d89bd69a"
+      },
+      "cross_checks": [
+        {
+          "title": "SE.34 operator requirements for video telephony (submitted to 3GPP as SP-030724)",
+          "publication": "GSM Association",
+          "type": "other",
+          "url": "https://3gpp.org/FTP/tsg_sa/TSG_SA/TSGS_22/Docs/PDF/SP-030724.pdf",
+          "locator": "Document history, PDF page 3",
+          "excerpt": "this document describes operator requirements for video telephony services using a 64kbps circuit switched bearer.",
+          "version": "3.0.1 (change history also lists 3.1.0)",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "3GPP also specified packet-switched video telephony: Release 5 TS 26.235 defines default codecs for conversational multimedia within IMS and applies to PS video telephony.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 26.235: Packet switched conversational multimedia applications; Default codecs",
+        "publication": "ETSI TS 126 235",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/126200_126299/126235/05.01.00_60/ts_126235v050100p.pdf",
+        "locator": "Clause 1 Scope, PDF page 6",
+        "excerpt": "3gpp ip multimedia subsystem. visual and sound communication are specifically addressed. the intended applications are assumed to require low-delay, real-time functionality. the present document is applicable, but not limited, to ps video telephony.",
+        "version": "5.1.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bbdcda52dbc18ae6e9e3c0167596ea8516d17a7b8d09f9090ba880aa73fc5bfd"
+      },
+      "cross_checks": [
+        {
+          "title": "Thesis on video transmission over mobile telephone systems (English abstract)",
+          "publication": "Istanbul Technical University repository (polen.itu.edu.tr)",
+          "type": "paper",
+          "url": "https://polen.itu.edu.tr/entities/publication/b1441e6b-ae33-425d-af65-6dc6cba9f019",
+          "locator": "English abstract on repository page",
+          "excerpt": "the packet switching multimedia terminal specifications are under construction, heading towards the ip multimedia subsytem.",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'3G video calls were IP video.' 3G-324M runs over a circuit-switched bearer and multiplexes with H.223, not RTP/UDP/IP.",
+    "'3G had only circuit video calls.' 3GPP also specified packet-switched conversational video (TS 26.235, IMS). Do not show this as a Rel-99 feature: the proof here is Rel-5.",
+    "'3G-324M is exactly H.324.' 3GPP modified H.324 (TS 26.111), and call setup is specified in other 3GPP documents.",
+    "'3G-324M is always exactly 64 kbit/s.' TS 27.001 also lists 56 kbit/s, and TS 26.111 requires terminals to support at least 32 kbit/s at the mux-to-network interface (clause 6, PDF page 8).",
+    "'H.324 was invented for 3G.' It was a low bit-rate terminal standard that already covered telephone modems (V.34). 3G-324M is the 3GPP adaptation."
+  ],
+  "surprising_facts": [
+    "The parent standard, H.324, includes a modem (V.34) for sending the H.223 bitstream over the ordinary telephone network (H.324 PDF page 10).",
+    "The H.245 control messages travel inside the same single bitstream as the voice and video.",
+    "H.263 and AMR are the required codecs; MPEG-4 Simple Profile and H.261 are optional (TS 26.111 PDF page 8)."
+  ],
+  "visual_opportunities": [
+    "Three coloured streams (video, AMR voice, H.245 control) feed an H.223 funnel into one pipe, then split apart at the far phone. Data can be a fourth optional stream.",
+    "A dedicated, continuous pipe labelled 'circuit-switched, 64 kbit/s' held between two phones for the whole call. Avoid implying 64 is the only rate.",
+    "A side-by-side ending: the circuit pipe (3G-324M) and separate IP packets (IMS, labelled Rel-5 spec).",
+    "H.245 channel 0 opens first, then the voice and video channels open."
+  ]
+}

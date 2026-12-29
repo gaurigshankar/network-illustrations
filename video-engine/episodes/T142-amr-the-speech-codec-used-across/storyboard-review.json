@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "T142",
+  "inputs_hash": "sha256:b961ae2673d567a4129f85cb78d1bc8e3e3cdb55f3b64fb1a7e789246bbc5e2a",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "10/10"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The codec can switch on each 20 ms frame, but the subsequent GSM example makes that sound like the GSM link-adaptation rate. Release 98 GSM normally constrains codec-mode changes to every second speech frame, or 40 ms.",
+          "fix": "AMR processes speech in 20 ms frames. In Release 98 GSM, its mode can normally change every 40 ms. Who decides: phone or network?",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "This presents the specification’s procedure for operation without tandem-free operation as the general Release 98 GSM procedure. With tandem-free operation, the mode in one speech direction is coordinated across two radio links, including the receiving phone’s request and both network sides. That can affect the transmitting phone’s commanded uplink mode.",
+          "fix": "In Release 98 GSM without tandem-free operation, the phone requests a downlink mode and the network generally agrees, though it may override it. For the uplink, the network commands the phone’s mode. Apply the same qualification to the illustrations and published recap.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "This implies AMR was mandatory across all 3G systems. The 3G family also included systems outside 3GPP’s UMTS specifications. The cited RFC’s broad wording should be narrowed to the system supported by the 3GPP specification.",
+          "fix": "3GPP made narrowband AMR the mandatory speech codec for UMTS. Change the b02 card and both published descriptions to say UMTS.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The line '8 rates: 4.75 to 12.2 kbit/s' on the Narrowband AMR card is much smaller than all other card text and hard to read on a phone. It carries the eight-rates point being spoken.",
+          "fix": "Enlarge it to match the other card subtitles ('A separate codec'), wrapping to two lines if needed, e.g. '8 rates' / '4.75 to 12.2 kbit/s'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "An 'In control' tag sits under Network while the words are still setting the condition ('tandem-free operation') and before the phone has requested anything. It gives away the answer and reads as if the network alone decides.",
+          "fix": "Hide the network tag until the request has arrived, then show 'Generally agrees', changing to 'May override' on those words.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

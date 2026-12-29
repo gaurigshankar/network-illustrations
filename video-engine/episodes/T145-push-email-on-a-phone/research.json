@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "topic_id": "T145",
+  "inputs_hash": "sha256:14f866df04e9ed3f29638927a513bdbd7654e1c47452da7e89e46d0538bbdfea",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "With the base IMAP4 email protocol, a client has to poll (ask) the server to find out about changes such as new mail.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 2177: IMAP4 IDLE command",
+        "publication": "IETF",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc2177.txt",
+        "locator": "Section 1 Abstract, PDF page 1",
+        "excerpt": "the internet message access protocol [imap4] requires a client to poll the server for changes to the selected mailbox (new mail, deletions).",
+        "version": "RFC 2177 (June 1997)",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:600c02aeddb4dc47618700797b2293115d077404ce1781990fdad1a88597d8d2"
+      },
+      "cross_checks": [
+        {
+          "title": "Optimizing Background Email Sync on Smartphones",
+          "publication": "MobiSys 2013 paper (author copy, William & Mary)",
+          "type": "paper",
+          "url": "https://www.cs.wm.edu/~liqun/paper/mobisys13.pdf",
+          "locator": "Section 2, PDF page 2",
+          "excerpt": "the client can be configured to automatically poll the server periodically (e.g., every 10 minutes), or the user can manually start a polling operation.",
+          "version": "2013",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "Optimizing Background Email Sync on Smartphones",
+          "publication": "MobiSys 2013 paper (author copy, William & Mary)",
+          "type": "paper",
+          "url": "https://www.cs.wm.edu/~liqun/paper/mobisys13.pdf",
+          "locator": "Section 2, PDF page 2",
+          "excerpt": "polling has two disadvantages. first, it wastes energy if a server does not have any new emails, particularly if polling is too frequent.",
+          "version": "2013",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The IMAP IDLE command lets the client tell the server it is ready to receive updates in real time, instead of having to poll for them.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 2177: IMAP4 IDLE command",
+        "publication": "IETF",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc2177.txt",
+        "locator": "Section 1 Abstract, PDF page 1",
+        "excerpt": "this document specifies the syntax of an idle command, which will allow a client to tell the server that it's ready to accept such real-time updates.",
+        "version": "RFC 2177 (June 1997)",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:600c02aeddb4dc47618700797b2293115d077404ce1781990fdad1a88597d8d2"
+      },
+      "cross_checks": [
+        {
+          "title": "What we talk about when we talk about push",
+          "publication": "Fastmail blog",
+          "type": "blog",
+          "url": "https://fastmail.com/blog/what-we-talk-about-when-we-talk-about-push",
+          "locator": "Section IDLE (web page)",
+          "excerpt": "this holds the connection to the server open but lets the client device go to sleep.",
+          "version": "21 December 2016",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "IDLE is not set-and-forget: clients are advised to end it and issue it again at least every 29 minutes to avoid being logged off.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 2177: IMAP4 IDLE command",
+        "publication": "IETF",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc2177.txt",
+        "locator": "Section 3, PDF page 2",
+        "excerpt": "clients using idle are advised to terminate the idle and re-issue it at least every 29 minutes to avoid being logged off.",
+        "version": "RFC 2177 (June 1997)",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:600c02aeddb4dc47618700797b2293115d077404ce1781990fdad1a88597d8d2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "'Push email' is a user experience, not one protocol: it can use an always-on TCP connection, OMA Email Notification, or even a non-standard SMS trigger.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 5550: The Internet Email to Support Diverse Service Environments (Lemonade) Profile",
+        "publication": "IETF",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc5550.txt",
+        "locator": "Section 5.4.2, PDF page 11",
+        "excerpt": "a \"push email\" user experience can be achieved using any number of techniques, ranging from always-on tcp connectivity to the server and the notify extension described above, to oma emn, or even a non- standard trigger message over sms.",
+        "version": "RFC 5550 (August 2009)",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:6576fe340607aac2af38424c4d2a114dd744b9ae3d1e03d3288f0c4888cd6b51"
+      },
+      "cross_checks": [
+        {
+          "title": "What we talk about when we talk about push",
+          "publication": "Fastmail blog",
+          "type": "blog",
+          "url": "https://fastmail.com/blog/what-we-talk-about-when-we-talk-about-push",
+          "locator": "Introduction (web page)",
+          "excerpt": "there are various mechanisms that a mail client can use to inform the user that new mail has arrived, each with pros and cons.",
+          "version": "21 December 2016",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Some mobile networks can shut down the radio traffic channel while the connection is idle, yet keep the IP and TCP state.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 5550: Lemonade Profile",
+        "publication": "IETF",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc5550.txt",
+        "locator": "Section 5.4.2, PDF page 11",
+        "excerpt": "some mobile networks support dormancy, which shuts down the radio traffic channel during idle periods to conserve handset and network resources, while maintaining ip and tcp state.",
+        "version": "RFC 5550 (August 2009)",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:6576fe340607aac2af38424c4d2a114dd744b9ae3d1e03d3288f0c4888cd6b51"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "IMAP4rev1 assumes only a reliable data stream such as TCP; its link-level definition is not tied to a particular radio.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 3501: Internet Message Access Protocol, version 4rev1",
+        "publication": "IETF",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc3501.txt",
+        "locator": "Section 2.1 Link Level, PDF page 6",
+        "excerpt": "the imap4rev1 protocol assumes a reliable data stream such as that provided by tcp. when tcp is used, an imap4rev1 server listens on port 143.",
+        "version": "RFC 3501 (March 2003), since obsoleted by RFC 9051",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:4437974dde85859f2391f32215295e7b20ce157c3bd2adbe7e5b443e990f15cf"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "3GPP Release 6 WLAN interworking provides for access to 3GPP packet-switched services over a wireless LAN, as a level of interworking the operator may choose.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.234: Requirements on 3GPP system to WLAN interworking",
+        "publication": "ETSI TS 122 234",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122200_122299/122234/06.02.00_60/ts_122234v060200p.pdf",
+        "locator": "General requirements on WLAN interworking (clause number not confirmed), PDF page 10",
+        "excerpt": "it is an operator decision as to the level of interworking supported. this can be broadly grouped as: - 3gpp based access control and charging only. (scenario 2 of tr 22.934 [2]) - access to 3gpp ps based services",
+        "version": "V6.2.0 (2004-09)",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:390b595e514ef58b90f8583251e00e9f6fe79b96964540eceb88344b2dc02dd9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c08",
+      "text": "Without the IDLE command, an IMAP client would need to poll the server for changes to the selected mailbox.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 9051: Internet Message Access Protocol (IMAP) - Version 4rev2",
+        "publication": "IETF RFC 9051",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc9051.html#section-6.3.13",
+        "locator": "Section 6.3.13",
+        "excerpt": "Without the IDLE command, a client would need to poll the server for changes to the selected mailbox",
+        "version": "IMAP4rev2",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:f86ae6c51f08e419e35ebb21cc170a7afbedf85d8453006732a14371a5a70e31"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Push' means the server opens a connection to the phone whenever mail arrives. With IMAP IDLE the client sets up the connection first and the server sends updates on it.",
+    "Push email is one standard protocol. RFC 5550 lists several techniques, including a non-standard SMS trigger.",
+    "IDLE stays open forever with no traffic. RFC 2177 advises re-issuing it at least every 29 minutes.",
+    "An idle push connection must hold a 3G radio channel the whole time. RFC 5550 says some mobile networks support dormancy, keeping IP and TCP state without the radio traffic channel.",
+    "Push always saves battery. The MobiSys 2013 paper says only that it saves energy in some cases.",
+    "3G and Wi-Fi need different kinds of push email. No source read here says so, and none compares them for push."
+  ],
+  "surprising_facts": [
+    "With IDLE, the client still has to 'check in', but only at about half-hour intervals (RFC 2177).",
+    "A push experience could be triggered by a plain, non-standard SMS (RFC 5550).",
+    "The radio channel can be shut down while the TCP connection state survives (RFC 5550, 'some mobile networks').",
+    "Paper source only: phones are often behind NAT or a firewall, so the server cannot start a connection to them. Push needs a persistent TCP connection that the phone opened (MobiSys 2013, page 2-3)."
+  ],
+  "visual_opportunities": [
+    "Split screen: on the left, a phone repeatedly asks 'any mail?' and mostly gets 'no'. On the right, the phone says 'IDLE' once, waits, and the server sends the new mail notice.",
+    "A timeline where manual checking leaves mail waiting on the server until the next check, while push delivers the notice on arrival.",
+    "A connection drawn as a thin line that stays in place while the radio channel icon switches off (label it 'some mobile networks').",
+    "A 29-minute timer that resets the IDLE command.",
+    "One phone with two interchangeable paths, Wi-Fi and 3G, carrying the same TCP connection. Treat this as illustrative: do not imply that the connection survives switching from one to the other."
+  ]
+}

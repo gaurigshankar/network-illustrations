@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T144",
+  "inputs_hash": "sha256:52587cee7e7c666f4cc549ee0e3129f1e1ebb2898d2b44304cf3497ba4e05d9c",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Someone sends you a picture message. Your phone first gets a notice. So where is the picture?",
+      "framework": "Visible consequence plus question",
+      "payoff_beat": "The picture waits on the server side until the phone fetches it after the WAP Push notice.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "How does a picture message get from one phone to the MMS server?",
+      "framework": "Direct question",
+      "payoff_beat": "The phone posts it, normally through a WAP gateway and then over HTTP.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Why would a phone sending picture messages need a WAP gateway?",
+      "framework": "Why question",
+      "payoff_beat": "In the WAP option, the gateway sits between the wireless transport and HTTP to the server.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A notice says a picture message is waiting. What does the phone do next?",
+      "framework": "Next step question",
+      "payoff_beat": "The phone fetches the message from the address it was given.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Did picture messages have to use GPRS?",
+      "framework": "Assumption check",
+      "payoff_beat": "No. Release 4 access point settings also allowed for circuit-switched data.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook starts from something a phone user can see, a notice before the picture, and the last beat answers it directly. The middle beats follow the message from sender to server and note that GPRS was one possible bearer. Release 4 and the optional status of WAP are spoken as soon as the technology is named."
+}

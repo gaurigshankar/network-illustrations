@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "topic_id": "T140",
+  "inputs_hash": "sha256:5a8e63c10cbe85fa2d207db395f4edc955702bb60b6ae1e6ddc511fdf62d4182",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A circuit-switched (CS) connection is one where dedicated network resources are allocated when the connection is set up and released only when it ends.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 3.3.1 CS domain, PDF page 11",
+        "excerpt": "a \"cs type of connection\" is a connection for which dedicated network resources are allocated at the connection establishment and released at the connection release.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "Core network slide, PDF page 11",
+          "excerpt": "circuit switched domain (csd) – circuit switched service including signaling – resource reservation at connection setup",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In Release 99 the radio network has separate interfaces into the core: Iu-PS towards the packet-switched domain and Iu-CS towards the circuit-switched domain.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.410: UTRAN Iu interface: general aspects and principles",
+        "publication": "ETSI TS 125 410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+        "locator": "clause 4.1.1, PDF page 9",
+        "excerpt": "the iu interface towards the ps-domain of the core network is called iu-ps, and the iu interface towards the cs-domain is called iu-cs.",
+        "version": "V3.8.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:233bf59b2bdae820f8be851bc79620c7e855c39be2fc8ee052a889e849737819"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "UMTS network elements slide, PDF page 11",
+          "excerpt": "3g msc / vlr • switch and database that serves the ue in its current location for circuit switched (cs) services.",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "For UMTS Phase 1 (Release 99), the UMTS core network meant an evolved GSM core network, or any new UMTS core infrastructure, integrating circuit and packet switched traffic.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.100: UMTS phase 1",
+        "publication": "ETSI TS 122 100",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122100/03.07.00_60/ts_122100v030700p.pdf",
+        "locator": "Definitions clause, PDF page 7",
+        "excerpt": "umts core network: refers in the present document to an evolved gsm core network infrastructure or any new umts core network infrastructures, integrating circuit and packet switched traffic",
+        "version": "V3.7.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:f39bc58d90761705e63eb32fb672bba29f16bd990ebc944aeb014bbb530764db"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "Core network slide, PDF page 11",
+          "excerpt": "general approach of building on gsm/gprs infrastructure ,helps to saves $ and faster deployment",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Release 99 QoS puts telephony speech (as in GSM) in the conversational class, and also names voice over IP as a new application that will need that class. The class does not by itself mean circuit switching.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.3.1 Conversational class, PDF page 16",
+        "excerpt": "the most well known use of this scheme is telephony speech (e.g. gsm). but with internet and multimedia a number of new applications will require this scheme, for example voice over ip and video conferencing tools.",
+        "version": "V3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Defining the relocation (handover) procedure for real-time services in the packet-switched domain, such as voice over IP, was a work task for Release 2000, after Release 99.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.936: Handovers for real-time services from PS domain",
+        "publication": "ETSI TR 125 936",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_TR/125900_125999/125936/04.00.01_60/tr_125936v040001p.pdf",
+        "locator": "clause 1 Scope, PDF page 7",
+        "excerpt": "the purpose of this r00 work task is to define the relocation procedure to be used when real time services are supported in the ps domain.",
+        "version": "V4.0.1",
+        "release": "Rel-4 (work task labelled R00)",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:0282505e70c506074fb626b87c8facd7fd670014ae94ef43e145560cb71c9325"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "The IP Multimedia Subsystem (IMS), specified from Release 5, uses the packet-switched domain to carry both multimedia signalling and bearer traffic.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.228: IP Multimedia Subsystem (IMS); Stage 2",
+        "publication": "ETSI TS 123 228",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+        "locator": "clause 4.1 Relationship to CS and PS domains, PDF page 12",
+        "excerpt": "the ip multimedia subsystem utilizes the ps domain to transport multimedia signalling and bearer traffic. the ps domain maintains the service while the terminal moves and hides these moves from the ip multimedia subsystem.",
+        "version": "V5.15.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1db00cd295dd460bd837ab561825483397039a5942993b95b34a9bba9127d153"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Packet voice carries heavy headers: with IPv6 the IP/UDP/RTP headers total 60 octets, while the speech payload may be as small as 15-20 octets.",
+      "kind": "fact",
+      "source": {
+        "title": "RFC 3095: RObust Header Compression (ROHC)",
+        "publication": "IETF RFC 3095",
+        "type": "rfc",
+        "url": "https://www.rfc-editor.org/rfc/rfc3095.txt",
+        "locator": "clause 1 Introduction, page 8 as reported by the text tool",
+        "excerpt": "the ip header is 40 octets for a total of 60 octets. the size of the payload depends on the speech coding and frame sizes being used and may be as low as 15-20 octets.",
+        "version": "July 2001",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:53fb0eee9981bb38393771cf0f1245f130a8558a388ad7446422dd2d30909309"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "The Release 99 packet-domain relocation mechanism was originally designed for non-real-time services.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP draft TR 25.936: Handovers for real-time services from PS domain",
+        "publication": "3GPP TSG RAN meeting 9, document RP-000452",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_09/Docs/PDFs/RP-000452.pdf#page=9",
+        "locator": "clause 4.2, PDF page 9",
+        "excerpt": "The R99 mechanism was originally designed for non-real-time services.",
+        "version": "draft",
+        "release": "Rel-4 (work task labelled R00)",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1da90b4c5cd597d63386bd3ef49db29b803a3639502e09248ab1c08144f795fb"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "In Release 99, relocation for packet-domain services was only optimised for non-real-time services.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TSG-T meeting document TP-040131",
+        "publication": "3GPP TSG_T, TSGT_24",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/tsg_t/TSG_T/TSGT_24/Docs/PDF/TP-040131.pdf#page=26",
+        "locator": "Section 5.4, PS-domain handover for real-time services, PDF page 26",
+        "excerpt": "In Release 99, Relocation for services from PS domain is only optimised for non-real-time services.",
+        "version": "TP-040131",
+        "release": "Describes Rel-99 and Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:dbf979100303c6172803e8eb92e04c631bb8bd962b7ed6b4990e56449335ce99"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "Release 4 optimised packet-domain relocation, in work on PS-domain handover for real-time services.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TSG-T meeting document TP-040131",
+        "publication": "3GPP TSG_T, TSGT_24",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/tsg_t/TSG_T/TSGT_24/Docs/PDF/TP-040131.pdf#page=26",
+        "locator": "Section 5.4, PS-domain handover for real-time services, PDF page 26",
+        "excerpt": "In Release 4 the relocation is optimised by utilising a N-PDU duplication mechanism",
+        "version": "TP-040131",
+        "release": "Describes Rel-99 and Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:dbf979100303c6172803e8eb92e04c631bb8bd962b7ed6b4990e56449335ce99"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"3G could not carry voice over packets.\" Not proven, and too strong. Release 99 QoS text (c04) names voice over IP as a conversational-class application. Say voice was commonly or usually carried on CS.",
+    "\"3G voice was always circuit-switched.\" Later networks could carry packet voice through IMS (c06), so keep the word 'usually' or 'conventional'.",
+    "\"IMS was part of the first 3G release.\" The IMS specification cited here is Release 5, not Release 99.",
+    "\"Conversational class means circuit-switched.\" QoS classes are about delay sensitivity, not which domain carries the traffic.",
+    "\"IMS needs the circuit-switched core.\" TS 23.228 says it is not necessary to deploy a CS domain to support an IMS-based network.",
+    "\"CS means a dedicated physical wire or a permanently reserved radio channel.\" The spec says dedicated network resources for the life of the connection, nothing more."
+  ],
+  "surprising_facts": [
+    "With IPv6, the headers on a voice packet (60 octets) can be three to four times the size of the speech inside (15-20 octets) before header compression (RFC 3095, c07).",
+    "IMS does not need the CS domain at all: TS 23.228 clause 4.1 says it is not necessary to deploy a CS domain to support an IMS-based network.",
+    "The Release 99 text that classes GSM-style telephony as conversational already anticipated voice over IP (c04)."
+  ],
+  "visual_opportunities": [
+    "The radio network forks into two doors: Iu-CS to the MSC (voice) and Iu-PS to the SGSN (data).",
+    "A CS call shown as a reserved lane that lights up at call setup, stays held even during silence, and is freed at hang-up. The 'during silence' detail is an inference from 'dedicated until release', so keep it visual and do not caption it as a quoted fact.",
+    "A GSM core block carried over into the 3G picture, with a new radio network attached in front.",
+    "A voice packet drawn to scale: a 60-octet header block next to a 15-20 octet speech block, labelled IPv6.",
+    "A release timeline: R99 (voice usually CS), R00/Rel-4 work on real-time PS handover, Rel-5 IMS over PS."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "topic_id": "T147",
+  "inputs_hash": "sha256:0b1c1a43bdee681da3abb22d7d3acdce23869e5e40487862b17b4a4d1b8754d3",
+  "learning_outcome": "Explain how Release 6 MBMS avoids one stream per user, and why its radio leg can still be point-to-point in multicast mode.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Many phones in one cell want the same video. Must the network send it once per phone?",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 6 UMTS, MBMS sends the same data from one source to many recipients.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "MBMS",
+          "say": "M B M S"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "From core network to RNC, that needs one bearer per service, not per user.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "curiosity",
+      "narration": "In multicast mode, the radio leg can be point-to-point or shared across many phones.",
+      "claim_ids": [
+        "c04",
+        "c08"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "If counted users in a cell pass an operator-set threshold, the RNC may choose sharing.",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "Not necessarily: one shared transmission can serve many phones.",
+      "claim_ids": [
+        "c01",
+        "c04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "topic_id": "T133",
+  "inputs_hash": "sha256:30050382ee79c979f96e411e32913eb2c059cfe9ef0fdb08b95a10416ea4b994",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Release 99 3G names web browsing as an example of the interactive traffic class: a person or machine online requests data from a remote server.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS Concept and Architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.3.3, PDF page 17",
+        "excerpt": "when the end-user, that is either a machine or a human, is on line requesting data from remote equipment (e.g. a server), this scheme applies. examples of human interaction with the remote equipment are: web browsing,",
+        "version": "V3.9.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA for UMTS, Third Edition (Holma, Toskala)",
+          "publication": "John Wiley & Sons (copy hosted at West Virginia University)",
+          "type": "book",
+          "url": "https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+          "locator": "clause on UMTS QoS classes, PDF page 63",
+          "excerpt": "the interactive class is characterised by the request response pattern of the end user. at the message destination there is an entity expecting the message (response) within a certain time.",
+          "version": "3rd edition, 2004",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "3GPP QoS Model for Networks Using 3GPP QoS Classes (draft-jeong-nsis-3gpp-qosm-01)",
+          "publication": "IETF Internet-Draft (individual draft, not an RFC; restates TS 23.107)",
+          "type": "other",
+          "url": "https://datatracker.ietf.org/doc/html/draft-jeong-nsis-3gpp-qosm-01",
+          "locator": "introductory description of the QoS classes",
+          "excerpt": "interactive class is mainly used by interactive applications, e.g., interactive e-mail or interactive web browsing, while background class is meant for background traffic, e.g., background download of e-mail or background file downloading.",
+          "version": "-01, July 2005",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Release 99 3G gives background download of email as an example of the background traffic class.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS Concept and Architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.3, PDF page 16",
+        "excerpt": "while background class is meant for background traffic, e.g. background download of emails or background file downloading.",
+        "version": "V3.9.0 (2002-09)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP QoS Model for Networks Using 3GPP QoS Classes (draft-jeong-nsis-3gpp-qosm-01)",
+          "publication": "IETF Internet-Draft (individual draft, not an RFC; restates TS 23.107)",
+          "type": "other",
+          "url": "https://datatracker.ietf.org/doc/html/draft-jeong-nsis-3gpp-qosm-01",
+          "locator": "introductory description of the QoS classes",
+          "excerpt": "background class is meant for background traffic, e.g., background download of e-mail or background file downloading. traffic in the interactive class has higher priority in scheduling than background class traffic,",
+          "version": "-01, July 2005",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "WCDMA for UMTS, Third Edition (Holma, Toskala)",
+          "publication": "John Wiley & Sons (copy hosted at West Virginia University)",
+          "type": "book",
+          "url": "https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+          "locator": "clause on UMTS QoS classes, PDF page 63",
+          "excerpt": "the background class assumes that the destination is not expecting the data within a certain time.",
+          "version": "3rd edition, 2004",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Release 99 service requirements set bit rates by radio environment: at least 144 kbit/s rural outdoor, 384 kbit/s urban/suburban outdoor and 2048 kbit/s indoor/low-range outdoor. These are specification requirements, not typical speeds.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.105: Services and service capabilities",
+        "publication": "ETSI TS 122 105",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.09.00_60/ts_122105v030900p.pdf",
+        "locator": "clause 5.3 Supported bit rates, PDF page 14",
+        "excerpt": "at least 144 kbits/s in rural outdoor radio environment. - at least 384 kbits/s in urban/suburban outdoor radio environments. - at least 2048 kbits/s in indoor/low range outdoor radio environment.",
+        "version": "V3.9.0 (2000-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bf447e685b9f50a3b9a145e3dea6659e66d2cebbd26a2b043e1b37adf52f2ebf"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA for UMTS, Third Edition (Holma, Toskala)",
+          "publication": "John Wiley & Sons (copy hosted at West Virginia University)",
+          "type": "book",
+          "url": "https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+          "locator": "PDF page 42 (supports the 2 Mbit/s figure only)",
+          "excerpt": "high bit rates theoretically up to 2 mbps in 3gpp release '99, and beyond 10 mbps in 3gpp release 5. practical bit rates are up to 384 kbps initially,",
+          "version": "3rd edition, 2004",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Release 99 states a maximum packet data rate in the order of 384 kbit/s for GPRS over GERAN (the GSM/EDGE radio network), against the order of 2 Mbit/s over UTRAN (the 3G radio network).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.105: Services and service capabilities",
+        "publication": "ETSI TS 122 105",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.09.00_60/ts_122105v030900p.pdf",
+        "locator": "clause 10 Access dependent services and features, PDF page 24",
+        "excerpt": "packet switched traffic using gprs over geran will have a maximum rate in the order of 384kb/sec. - packet switched traffic using utran will have a maximum rate in the order of 2mb/sec.",
+        "version": "V3.9.0 (2000-06)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bf447e685b9f50a3b9a145e3dea6659e66d2cebbd26a2b043e1b37adf52f2ebf"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co (O'Reilly, Ilya Grigorik)",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "section on 2G/EDGE history",
+          "excerpt": "these networks were enhanced by edge (enhanced data rates for gsm evolution), which increased the peak data rates to 384 kbit/s.",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "What is UMTS / WCDMA",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://www.electronics-notes.com/articles/connectivity/3g-umts/what-is-umts-wcdma-tutorial.php",
+          "locator": "section 3G UMTS capabilities",
+          "excerpt": "it has the capacity to carry over 100 simultaneous voice calls, or it is able to carry data at speeds up to 2 mbps in its original format.",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The Release 99 GPRS description gives radio coding schemes allowing bit rates from 9 to more than 150 kbit/s per user; EGPRS (EDGE) is an enhancement allowing higher rates.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "general GPRS overview, PDF page 17",
+        "excerpt": "various radio channel coding schemes are specified to allow bit rates from 9 to more than 150 kbit/s per user. egprs is an enhancement of gsm allowing higher bit rates on the radio interface.",
+        "version": "V3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "In 3G PS/CS mode the phone is attached to both the packet and circuit domains and can run packet and circuit services (such as a voice call) at the same time. The spec calls this equivalent to GPRS class A.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 5.4.6 Mobile stations (UMTS only), PDF page 25",
+        "excerpt": "attached to both the ps domain and cs domain, and the ms is capable of simultaneously operating ps services and cs services. this mode of operation is equivalent to the gsm gprs class-a mode of operation.",
+        "version": "V3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA for UMTS, Third Edition (Holma, Toskala)",
+          "publication": "John Wiley & Sons (copy hosted at West Virginia University)",
+          "type": "book",
+          "url": "https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+          "locator": "UE radio access capability classes, PDF page 71",
+          "excerpt": "64 kbps class. this is intended to provide a speech and data service, with simultaneous data and amr speech capability.",
+          "version": "3rd edition, 2004",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In 2G GPRS, a class B phone is attached to both GPRS and other GSM services but can operate only one set at a time.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "clause 5.4.5 Mobile stations (GSM only), PDF page 24",
+        "excerpt": "class-b mode of operation: the ms is attached to both gprs and other gsm services, but the ms can only operate one set of services at a time.",
+        "version": "V3.17.0 (2006-12)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "What happens to an incoming voice call during a GPRS data session?",
+          "publication": "Samsung support",
+          "type": "vendor",
+          "url": "https://www.samsung.com/africa_en/support/mobile-devices/what-happens-to-an-incoming-voice-call-during-a-gprs-data-session/",
+          "locator": "answer text",
+          "excerpt": "gprs class b mobiles can be attached to both the gprs and gsm networks,but they cannot transmit or receive on both simultaneously.",
+          "version": "updated 2020-10-09",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "GPRS - Mobile Station Classes",
+          "publication": "Tutorialspoint",
+          "type": "other",
+          "url": "https://ftp.tutorialspoint.com/gprs/gprs_ms_classes.htm",
+          "locator": "section Class B",
+          "excerpt": "class b terminals do not play the same role like class a. these terminals can manage either packet data or voice at a time.",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"2G could never do a call and data together\" is wrong: GPRS defined class A, which runs both at once (TS 23.060 clause 5.4.5). Say a class B 2G phone did one at a time, and that 3G PS/CS mode allows both.",
+    "Do not say every 3G phone did voice and data at once in every case. The spec defines PS/CS as a mode of operation, and there is also a PS-only mode.",
+    "144/384/2048 kbit/s are requirements by radio environment, not speeds users typically got. 2 Mbit/s is an indoor/low-range figure, not a street figure.",
+    "3G was not faster everywhere on paper: the rural outdoor minimum (144 kbit/s) is below the roughly 384 kbit/s maximum stated for GPRS over GERAN. These are different kinds of figure (a minimum to support versus a maximum), so do not present them as a head-to-head speed test.",
+    "The traffic classes are not proof that web or email only worked on 3G. They are a quality-of-service model, and GPRS also carried Internet Protocol data.",
+    "The GPRS '9 to more than 150 kbit/s' and the GERAN 'order of 384 kbit/s' figures describe different things (basic GPRS coding schemes versus the GSM/EDGE radio network). Do not show 150 as the EDGE figure."
+  ],
+  "surprising_facts": [
+    "The Release 99 rural outdoor requirement (at least 144 kbit/s) is lower than the maximum of about 384 kbit/s stated for GPRS over GERAN.",
+    "Release 99 ranks a web page above an email download: interactive traffic has higher scheduling priority than background traffic, so background downloads use resources only when interactive applications do not need them (TS 23.107 clause 6.3, PDF page 16).",
+    "2G GPRS already defined a mode (class A) for a call and data at the same time."
+  ],
+  "visual_opportunities": [
+    "Opening: a person loads a full web page and a call arrives. A class B 2G phone handles one set of services at a time, while a 3G phone in PS/CS mode shows two lanes, CS (voice) and PS (data), both active.",
+    "Two queues at the radio: the web page request (interactive, someone waiting) goes first, and the email download (background) fills the gaps.",
+    "Three scenes with 'required: at least' labels: countryside 144 kbit/s, city 384 kbit/s, indoors 2048 kbit/s.",
+    "Two bars labelled 'specified maximum, order of': GPRS over GERAN 384 kbit/s and UTRAN 2 Mbit/s."
+  ]
+}

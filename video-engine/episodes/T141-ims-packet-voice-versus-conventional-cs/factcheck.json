@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "topic_id": "T141",
+  "content_hash": "sha256:77cb0f0f347c5a2339b3ef87deef4b09e3520f3f54e4cf48101a992d9756769b",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b01",
+          "severity": "major",
+          "quote": "Does a 3G voice call hold its own resources, or travel as packets?",
+          "problem": "The question presents resource reservation and packet transport as alternatives. An IMS packet voice session can also reserve QoS resources.",
+          "correction": "Does a 3G voice call use a circuit-switched connection or carry speech in packets?",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+          "locator": "3GPP TS 23.228 Release 5, clause 5.6.1, PDF page 72, step 10",
+          "source_quote": "UE initiates resource reservation for the offered media.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified Release 5 quote shows the UE reserving resources for IMS media, so 'hold its own resources, or travel as packets' is a false choice. The hook now contrasts a circuit-switched connection with speech in packets."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "major",
+          "quote": "A row from phone through RNC, SGSN and GGSN to IMS, with one bar for the packet domain and a longer one for IMS services.",
+          "problem": "The traffic shown ending at a single IMS server can imply that voice media flows through the IMS signalling functions. In a direct IMS-to-IMS call, the media can travel between endpoints outside those functions; other configurations may involve media functions.",
+          "correction": "Show IMS session signalling as a labelled branch to IMS control functions, and show the voice media path continuing through the packet network toward the other endpoint.",
+          "source_url": "https://atisorg.s3.amazonaws.com/archive/3gpp-documents/Rel99-14/ATIS.3GPP.26.114.V1010-2012.pdf",
+          "locator": "3GPP TS 26.114 Release 10, clause 4.1 and figure 4.1",
+          "source_quote": "it is routed directly between the GGSNs outside the IMS.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote supports media being routed directly between GGSNs outside the IMS. This is a picture problem: the storyboard step should separate IMS signalling from the voice media path. Story wording is unchanged for it, because the narration does not say media passes through IMS functions."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "So, either: resources held until the connection ends, or packets that can each be routed separately.",
+          "problem": "The either/or framing implies packet voice cannot also have reserved resources. Release 5 IMS procedures include resource reservation for media.",
+          "correction": "A CS connection has dedicated resources; IMS carries speech in packets and can also reserve resources for quality of service.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+          "locator": "3GPP TS 23.228 Release 5, clause 5.6.1, PDF page 72, step 10",
+          "source_quote": "UE initiates resource reservation for the offered media.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The either/or wording implied that packet voice has no reserved resources, which the verified Release 5 quote contradicts. The takeaway now contrasts connection types, and one short sentence backed by new claim c08 says the phone can reserve resources too."
+        },
+        {
+          "finding": "F4",
+          "where": "b05",
+          "severity": "major",
+          "quote": "The opening map, now with the packet branch running through SGSN and GGSN to IMS.",
+          "problem": "The animated packet route ends at an IMS server, implying that the speech media necessarily passes through or terminates at IMS control functions. A direct call can carry media outside those functions.",
+          "correction": "Separate the labelled IMS signalling branch from the media path, and extend the media path toward the other endpoint.",
+          "source_url": "https://atisorg.s3.amazonaws.com/archive/3gpp-documents/Rel99-14/ATIS.3GPP.26.114.V1010-2012.pdf",
+          "locator": "3GPP TS 26.114 Release 10, clause 4.1 and figure 4.1",
+          "source_quote": "it is routed directly between the GGSNs outside the IMS.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same evidence as F2. This is a picture problem for the storyboard step: the media path should continue toward the other endpoint, with IMS signalling as a separate labelled branch. No narration change is needed for it."
+        },
+        {
+          "finding": "F5",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Or packets, routed apart",
+          "problem": "This says the packets are routed apart, although independent routing does not mean successive packets must take different paths.",
+          "correction": "Speech in packets; routes may differ",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+          "locator": "3GPP TS 23.002 Release 1999, clause 3.3.2, PDF page 11",
+          "source_quote": "each packet can be routed independently from the previous one.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The excerpt says each packet can be routed independently, not that packets take different paths. This is an on-screen label for the storyboard step to correct, for example 'Speech in packets; routes may differ'. The narration already says 'can be'."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "cover, b01, b03, b05",
+          "severity": "major",
+          "quote": "A phone reaches the RNC, which branches to the MSC on one side and the SGSN on the other.",
+          "problem": "The maps draw a direct phone-to-RNC link, omitting the Node B and implying that the phone connects by radio directly to the RNC. The same shortcut appears in the cover and later maps.",
+          "correction": "Show the path as phone → Node B → RNC before it branches to the MSC or SGSN. Alternatively, replace the RNC node with a clearly labelled UTRAN access-network abstraction that includes both Node B and RNC.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/04.05.00_60/ts_125401v040500p.pdf#page=12",
+          "locator": "3GPP TS 25.401 Release 4, clause 5, UTRAN architecture",
+          "source_quote": "A Node B is connected to the RNC through the Iub interface.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 25.401 quote says a Node B connects to the RNC over Iub, so a direct phone-to-RNC link skips a real node. This is a picture problem for the storyboard step: on the cover, b01, b03 and b05, show phone, Node B, RNC and then the branch, or replace the RNC node with one labelled UTRAN. The narration never mentions the radio path, so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Speech pkt 1 → Speech pkt 2 → Reserve",
+          "problem": "The sequence diagram shows resource reservation after speech packets have already been sent. In the cited Release 5 session-setup example, the UE initiates reservation during setup, before the media flow starts. The diagram could be read as the opposite procedure.",
+          "correction": "Show the phone initiating resource reservation during session setup, followed by the speech packets. Label it as an example procedure rather than a universal sequence.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+          "locator": "3GPP TS 23.228 Release 5, clause 5.6.2, steps 10 and 30; PDF page 72",
+          "source_quote": "UE initiates resource reservation for the offered media.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote is a step inside the session setup procedure, so a diagram showing Reserve after two speech packets suggests the wrong order. This is a picture problem: the storyboard should show the phone starting resource reservation during session setup first, then the speech packets, marked as an example procedure. The narration says only that the phone can reserve resources too and states no order, so it is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b04",
+          "severity": "minor",
+          "quote": "IP Multimedia Subsystem (IMS); Stage 2 Rel-5 clause 5.6.1, PDF page 72, step 10",
+          "problem": "The quoted sentence in claim c08 is on PDF page 72 under clause 5.6.2, not clause 5.6.1. Clause 5.6.1 describes a related roaming procedure with different wording.",
+          "correction": "Change the c08 locator to “3GPP TS 23.228 Release 5, clause 5.6.2, step 10, PDF page 72.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+          "locator": "Clause 5.6.2, step 10; PDF page 72",
+          "source_quote": "UE initiates resource reservation for the offered media.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The quote is verified, and the finding places it in clause 5.6.2, step 10, on PDF page 72, the same page and step c08 already gives. Claim c09 carries the same statement with the corrected clause and replaces c08 in the story. The expert question that named clause 5.6.1 now names 5.6.2. No spoken words change."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to present IMS voice as an alternative to circuit-switched voice on UMTS from Release 5, given that the specification says IMS services may include equivalents of some circuit-switched services?",
+    "Is 'each one can be routed independently' acceptable for IMS voice on UMTS, where packets normally pass through the same GPRS tunnel and gateway during a session?",
+    "Does 'The MSC handles that side' stay accurate enough for a viewer who knows the Release 4 split into MSC server and media gateway, given the spoken Release 99 scope?",
+    "Is 'The phone can reserve resources too' a fair short summary of the UE-initiated resource reservation step in TS 23.228 Release 5, clause 5.6.2, step 10?"
+  ]
+}

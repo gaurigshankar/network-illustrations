@@ -1,0 +1,594 @@
+{
+  "schema_version": 1,
+  "topic_id": "T133",
+  "inputs_hash": "sha256:7e5b96979d38fe7fcaff808a1740d4f545d5c58bddc75bd74c8f61d22280eeb0",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about service modes, what can run at the same time and a comparison of data rates, not about places or distances."
+  },
+  "cover": {
+    "title_text": "On a call: can you still browse?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Call and web at once?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "t",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "RNC",
+          "at": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "m",
+          "kind": "msc",
+          "label": "MSC: calls",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "label": "SGSN: data",
+          "at": [
+            2,
+            0
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "t"
+        },
+        {
+          "from": "t",
+          "to": "r"
+        },
+        {
+          "from": "r",
+          "to": "m"
+        },
+        {
+          "from": "r",
+          "to": "s"
+        }
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "route": [
+            "p",
+            "t",
+            "r",
+            "m"
+          ],
+          "text": "Voice and web together?",
+          "kind": "packet",
+          "also": {
+            "route": [
+              "p",
+              "t",
+              "r",
+              "s"
+            ],
+            "kind": "ask"
+          }
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "On a call, then the web",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "Network",
+            "at": [
+              1,
+              1.7
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "c",
+            "kind": "phonenet",
+            "label": "Phone call",
+            "at": [
+              0,
+              0.3
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "w",
+            "kind": "server",
+            "label": "Web server",
+            "at": [
+              2,
+              0.3
+            ],
+            "t": 1.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "t"
+          },
+          {
+            "from": "t",
+            "to": "c",
+            "dashed": true
+          },
+          {
+            "from": "t",
+            "to": "w",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "t",
+              "c"
+            ],
+            "text": "You're on a call",
+            "kind": "packet"
+          },
+          {
+            "t": 1.8,
+            "route": [
+              "p",
+              "t",
+              "w"
+            ],
+            "text": "You open a web page",
+            "kind": "ask"
+          },
+          {
+            "t": 3.4,
+            "route": [
+              "p",
+              "t",
+              "c"
+            ],
+            "text": "Can the phone do both?",
+            "kind": "packet",
+            "also": {
+              "route": [
+                "p",
+                "t",
+                "w"
+              ],
+              "kind": "ask"
+            }
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.5,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "A call and a web page: both?",
+      "visual": "A phone in a call sends a web request through the network; a question mark appears on the phone.",
+      "animation": "The call message travels first, then the web request, then both are sent together as the question mark lands on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Release 99: web browsing",
+        "actors": [
+          "Phone",
+          "Server"
+        ],
+        "messages": [
+          {
+            "t": 0.5,
+            "from": 0,
+            "to": 1,
+            "label": "Request page",
+            "sub": "you ask for data"
+          },
+          {
+            "t": 3.3,
+            "from": 1,
+            "to": 0,
+            "label": "Page data",
+            "sub": "from the remote server"
+          }
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 0,
+            "label": "Interactive"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "Browsing: interactive traffic",
+      "visual": "The phone requests a page from a server and the data comes back, tagged as interactive traffic.",
+      "animation": "The request arrow travels to the server, then the data arrow returns to the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "2G GPRS class B",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Call",
+            "group": "Attached to both"
+          },
+          {
+            "label": "Data"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.04,
+            "to": 0.48,
+            "kind": "up",
+            "label": "Call",
+            "t": 0.5
+          },
+          {
+            "row": 1,
+            "from": 0.54,
+            "to": 0.96,
+            "kind": "down",
+            "label": "Data",
+            "t": 2.4
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "text": "Calls or data"
+          },
+          {
+            "t": 3,
+            "text": "Only one at a time"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "One service set at a time",
+      "visual": "Two time lines for a class B phone: the call block and the data block never overlap.",
+      "animation": "The call block appears, then the data block starts only after the call block ends.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99: PS/CS mode",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0.1
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              1
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "m",
+            "kind": "msc",
+            "label": "MSC: calls",
+            "at": [
+              0,
+              0
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN: data",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "t"
+          },
+          {
+            "from": "t",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "m"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "m"
+            ],
+            "text": "Attached to CS and PS",
+            "kind": "packet",
+            "also": {
+              "route": [
+                "p",
+                "t",
+                "r",
+                "s"
+              ],
+              "kind": "ask"
+            }
+          },
+          {
+            "t": 2.2,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "m"
+            ],
+            "text": "Call and data together",
+            "kind": "packet",
+            "also": {
+              "route": [
+                "p",
+                "t",
+                "r",
+                "s"
+              ],
+              "kind": "ask"
+            }
+          },
+          {
+            "t": 4.4,
+            "route": [
+              "p",
+              "t",
+              "r",
+              "m"
+            ],
+            "text": "Like GPRS class A",
+            "kind": "packet",
+            "also": {
+              "route": [
+                "p",
+                "t",
+                "r",
+                "s"
+              ],
+              "kind": "ask"
+            }
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "3G PS/CS mode: both together",
+      "visual": "A 3G phone reaches the MSC for the call and the SGSN for data through the same Node B and RNC.",
+      "animation": "Call and data messages travel side by side and split at the RNC.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Release 99 specified max",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "3G radio (UTRAN)",
+            "detail": "Order of 2 Mbit/s"
+          },
+          {
+            "t": 4.8,
+            "label": "GSM/EDGE (GERAN)",
+            "detail": "GPRS: order of 384 kbit/s"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "About 2 Mbit/s vs 384 kbit/s",
+      "visual": "Two stacked cards compare the Release 99 specified maximum packet rate of the 3G radio network with that of GSM/EDGE.",
+      "animation": "The 3G card lights, then the GSM/EDGE card lights as the comparison is spoken and stays lit to the end of the beat.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "So yes, 3G can",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Call",
+            "group": "3G PS/CS mode"
+          },
+          {
+            "label": "Data"
+          },
+          {
+            "label": "Call",
+            "group": "2G class B"
+          },
+          {
+            "label": "Data"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.04,
+            "to": 0.96,
+            "kind": "up",
+            "label": "Call",
+            "t": 0.3
+          },
+          {
+            "row": 1,
+            "from": 0.04,
+            "to": 0.96,
+            "kind": "down",
+            "label": "Data",
+            "t": 0.5
+          },
+          {
+            "row": 2,
+            "from": 0.04,
+            "to": 0.48,
+            "kind": "up",
+            "label": "Call",
+            "t": 1.7
+          },
+          {
+            "row": 3,
+            "from": 0.54,
+            "to": 0.96,
+            "kind": "down",
+            "label": "Data",
+            "t": 2.1
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "3G: both at once"
+          },
+          {
+            "t": 1.7,
+            "text": "2G class B: one at a time"
+          },
+          {
+            "t": 3.1,
+            "text": "3G suited smartphones better"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Yes: 3G runs call and data together",
+      "visual": "3G call and data blocks overlap in time, while the 2G class B blocks follow one after the other.",
+      "animation": "The overlapping 3G blocks appear first, then the sequential 2G class B blocks, then the closing line.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

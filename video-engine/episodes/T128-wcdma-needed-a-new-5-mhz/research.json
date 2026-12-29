@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "topic_id": "T128",
+  "inputs_hash": "sha256:5db3538666e18b4e61169d3a4f41497840a5219f9bd4e7f507eaeb49ea5530e0",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "WCDMA (UTRA) uses direct-sequence CDMA, spreading information over about 5 MHz at a chip rate of 3.84 Mchip/s.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "ITU-R, 2020-10",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "clause 5.1.1.1, PDF page 8",
+        "excerpt": "the radio-access scheme is direct-sequence cdma (ds-cdma) with information spread over approximately 5 mhz bandwidth using a chip rate of 3.84 mchip/s.",
+        "version": "M.1457-15",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 25.201: Physical layer - general description (same standards family, not independent)",
+          "publication": "ETSI, 2002-06",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/03.04.00_60/ts_125201v030400p.pdf",
+          "locator": "clause 4.2.1, PDF page 9",
+          "excerpt": "the access scheme is direct-sequence code division multiple access (ds-cdma) with information spread over approximately 5 mhz bandwidth, thus also often denoted as wideband cdma (wcdma) due that nature.",
+          "version": "3.4.0",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Radio interfaces make the difference in 3G cellular systems",
+          "publication": "IEEE Spectrum",
+          "type": "other",
+          "url": "https://spectrum.ieee.org/radio-interfaces-make-the-difference-in-3g-cellular-systems",
+          "locator": "web article, WCDMA section",
+          "excerpt": "the maximum wcdma chip rate is 3.84 megachips per second (mch/s) and yields a modulated carrier about 5 mhz wide.",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "GSM radio carriers are spaced 200 kHz apart.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 45.005: Radio transmission and reception",
+        "publication": "ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/145000_145099/145005/07.18.00_60/ts_145005v071800p.pdf",
+        "locator": "clause 2, PDF page 13",
+        "excerpt": "the carrier spacing is 200 khz. the carrier frequency is designated by the absolute radio frequency channel number (arfcn).",
+        "version": "7.18.0",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0108bf9f7f6b0ee2e2bb2aa7d73c8fa1e01d46fb058b5e57087f06c619ed3f58"
+      },
+      "cross_checks": [
+        {
+          "title": "CEPT Report 40",
+          "publication": "CEPT/ECC",
+          "type": "other",
+          "url": "https://docdb.cept.org/download/59",
+          "locator": "PDF page 3",
+          "excerpt": "this approach is straight-forward for both gsm and umts as those technologies have fixed carrier separations of 200 khz and 5 mhz respectively.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Lecture 9: GSM",
+          "publication": "University of British Columbia, ELEC 563 lecture notes",
+          "type": "other",
+          "url": "https://people.ece.ubc.ca/edc/563/lectures/lec9.pdf",
+          "locator": "PDF page 1",
+          "excerpt": "the rf channel (arfcn : absolute radio frequency channel numbers) separation is 200 khz, 125 rf channels total",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "GSM's 8PSK mode (used by EDGE) raised the bit rate but kept the same normal symbol rate, about 270.833 ksymbols/s, as ordinary GSM.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 45.004: Modulation",
+        "publication": "ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/145000_145099/145004/07.02.00_60/ts_145004v070200p.pdf",
+        "locator": "clause 3.1, PDF page 8 (GMSK equivalent: clause 2.1, PDF page 6)",
+        "excerpt": "3 modulation format for 8psk 3.1 modulating symbol rate the modulating symbol rate is the normal symbol rate which is defined as 1/t = 1 625/6 ksymb/s (i.e. approximately 270.833 ksymb/s)",
+        "version": "7.2.0",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:e820223e0b7b3fda16816eaa725ef7479b35cb9b01467b8a061ad377d3aa6fc3"
+      },
+      "cross_checks": [
+        {
+          "title": "Lecture 9: GSM (confirms the basic GMSK rate only, not 8PSK)",
+          "publication": "University of British Columbia, ELEC 563 lecture notes",
+          "type": "other",
+          "url": "https://people.ece.ubc.ca/edc/563/lectures/lec9.pdf",
+          "locator": "PDF page 1",
+          "excerpt": "data is transmitted using bt=0.3 gmsk at 270.833 kb/s",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The nominal WCDMA carrier spacing is 5 MHz, but it can be adjusted to suit a particular deployment.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI, 2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+        "locator": "clause 5.4.1, PDF page 13",
+        "excerpt": "the nominal channel spacing is 5 mhz, but this can be adjusted to optimise performance in a particular deployment scenario.",
+        "version": "3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:96a9a512d64b8cebd6ec7280c13b2bdfc08c08732afc87fc1b0ac5a63951a9a9"
+      },
+      "cross_checks": [
+        {
+          "title": "Frequency coordination between UMTS and GSM systems at 900 MHz",
+          "publication": "Qualcomm",
+          "type": "vendor",
+          "url": "https://www.qualcomm.com/media/documents/files/frequency-coordination-between-umts-and-gsm-systems-900-mhz.pdf",
+          "locator": "PDF page 5",
+          "excerpt": "when the operator can tolerate slight capacity and coverage loss (i.e. umts900 carrier is allocated 4.2 mhz).",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In Release 99, UTRA FDD was designed for two paired bands, 1920-1980/2110-2170 MHz and 1850-1910/1930-1990 MHz (the latter in Region 2), with other bands not precluded.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.101: UE radio transmission and reception (FDD)",
+        "publication": "ETSI, 2006-12",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125100_125199/125101/03.19.00_60/ts_125101v031900p.pdf",
+        "locator": "clause 5.2, PDF page 13",
+        "excerpt": "(a) 1920 - 1980 mhz: 2110 - 2170 mhz: up-link (ue transmit, node b receive) down-link (node b transmit, ue receive) (b)* 1850 - 1910 mhz: 1930 - 1990 mhz:",
+        "version": "3.19.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:96a9a512d64b8cebd6ec7280c13b2bdfc08c08732afc87fc1b0ac5a63951a9a9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'GSM radio could not be upgraded' is wrong as stated. GPRS and EDGE did upgrade GSM radio; 8PSK kept the 270.833 ksymb/s rate (c03). Safer wording: WCDMA is a different radio interface that does not fit inside a 200 kHz GSM carrier.",
+    "Do not say GSM could never use a higher symbol rate. The Rel-7 TS 45.004 contents also list a 'higher symbol rate' mode, so c03 covers only the normal symbol rate with GMSK and 8PSK.",
+    "'WCDMA always occupies exactly 5 MHz' is too strong. 5 MHz is the nominal spacing; the chip rate is 3.84 Mchip/s, and UMTS900 deployments were studied with 4.2 MHz allocated.",
+    "Refarming does not mean converting GSM carriers one for one. A block of GSM spectrum has to be cleared to make room for a single wideband carrier.",
+    "Band VIII (900 MHz) is not in the Release 99 version of TS 25.101 checked here. It appears in the Rel-7 band table, so do not imply 900 MHz WCDMA existed in Rel-99.",
+    "3.84 Mchip/s is a chip rate, not a bit rate or a user data rate."
+  ],
+  "surprising_facts": [
+    "One 5 MHz WCDMA channel is as wide as 25 GSM channels (University of Pittsburgh Telcom 2720 slides, PDF page 7, https://sites.pitt.edu/~dtipper/2700/2700_Slides11.pdf: '5-mhz channel (25 gsm channels)').",
+    "The WCDMA channel raster is 200 kHz, the same step as GSM carrier spacing, so the wide carrier's centre can be moved in GSM-sized steps (TS 25.101 Rel-99 clause 5.4.2: 'the channel raster is 200 khz').",
+    "Qualcomm's study found UMTS900 could be allocated 4.2 MHz, less than 5 MHz, if the operator accepts slight capacity and coverage loss."
+  ],
+  "visual_opportunities": [
+    "A spectrum ruler: 25 thin 200 kHz GSM slices being cleared to make one 5 MHz block.",
+    "A width comparison: a 200 kHz GSM carrier next to a WCDMA carrier 25 times wider.",
+    "A GSM symbol clock that stays at 270.833 ksymb/s as GMSK changes to 8PSK: more bits per symbol, same carrier. Beside it, WCDMA at 3.84 Mchip/s.",
+    "A two-path map: new paired bands (1920-1980 / 2110-2170 MHz) versus refarmed 900 MHz (880-915 / 925-960 MHz).",
+    "A 5 MHz block squeezed toward 4.2 MHz, with GSM neighbours 2.8 MHz from its centre (label these as different conditions: a Qualcomm study and the EU between-network rule)."
+  ]
+}

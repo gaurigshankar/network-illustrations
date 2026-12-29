@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T138",
+  "inputs_hash": "sha256:bdbccc5ec90d0392d97e72385d84871b0529f32670024b6d7237ae663ba060a8",
+  "titles": [
+    "3G QoS Classes Explained: Why Email Fits Two",
+    "UMTS Traffic Classes Are Not App Categories",
+    "The Four UMTS QoS Classes in 30 Seconds"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 UMTS, there are four traffic classes, and they differ mainly in delay sensitivity. Interactive email fits the interactive class, while downloading email in the background fits the background class. Traffic class is a bearer attribute, so the app's name alone doesn't settle it. This is simplified: email stands in as one example of how an application can relate to the classes. Source: 3GPP TS 23.107, Release 99, clauses 6.3 and 6.4.3.1. Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 UMTS, email can fall into two different QoS classes. Interactive email fits the interactive class, and downloading email in the background fits the background class. Traffic class is a bearer attribute, so the app's name alone doesn't settle it."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#QoS",
+    "#Telecom",
+    "#3GPP",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "In Release 99 UMTS, traffic class is an attribute of the bearer: the type of application it is optimised for. Source: 3GPP TS 23.107, clauses 6.3 and 6.4.3.1.",
+  "engagement_question": "Before this, which 3G QoS class would you have picked for email, and why?",
+  "references": [
+    "3GPP TS 23.107: Quality of Service (QoS) concept and architecture, clause 6.3, PDF page 16: https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+    "UMTS Services and Applications (Salonen, Toskala, Holma), clause 2.3, PDF page 3: https://www3.diism.unisi.it/~giambene/reti_di_telecomunicazioni_materiale/materiale_didattico/Vecchio_Ordinamento_e_Specialistica/UMTS_Services.pdf",
+    "3GPP TS 23.107: Quality of Service (QoS) concept and architecture, clause 6.4.3.1, PDF page 18: https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+    "UMTS Services and Applications (Salonen, Toskala, Holma), chapter 2 introduction, PDF page 1: https://www3.diism.unisi.it/~giambene/reti_di_telecomunicazioni_materiale/materiale_didattico/Vecchio_Ordinamento_e_Specialistica/UMTS_Services.pdf",
+    "UMTS Services and Applications (Salonen, Toskala, Holma), clause 2.3.4, PDF page 11: https://www3.diism.unisi.it/~giambene/reti_di_telecomunicazioni_materiale/materiale_didattico/Vecchio_Ordinamento_e_Specialistica/UMTS_Services.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T138-3g-qos-classes-four-traffic-classes/20261229T002933Z-f017cf/cover.png"
+}

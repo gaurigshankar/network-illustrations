@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "topic_id": "T121",
+  "inputs_hash": "sha256:f3448919c24e8ca48f758eaddbb2c6f1e9f8fd152da39dd6a557c44326d4528c",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In GSM, one radio carrier is time-divided into eight basic physical channels (time slots), so one circuit-switched connection on one slot does not take the whole carrier.",
+      "kind": "fact",
+      "source": {
+        "title": "GSM 05.01: Physical layer on the radio path; General description",
+        "publication": "ETSI TS 100 573",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/100500_100599/100573/08.04.00_60/ts_100573v080400p.pdf",
+        "locator": "multiple access and timeslot structure clause, PDF page 11",
+        "excerpt": "the access scheme is time division multiple access (tdma) with eight basic physical channels per carrier. the carrier separation is 200 khz.",
+        "version": "8.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b5c0ad9b6fdcb1d2aeae422aa58589525eedb23f835c8fcbb6455813b3781402"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 10: 2G comparison and evolution",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+          "locator": "PDF page 19",
+          "excerpt": "two values are given for each radio technology, one for a single time slot and one for the sum of all eight time slots.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In circuit transfer mode, channels or bandwidth are permanently allocated to the connection. In conventional GSM, a user keeps the physical channel for the whole call, whether or not data is being sent.",
+      "kind": "fact",
+      "source": {
+        "title": "Vocabulary of terms for broadband aspects of ISDN",
+        "publication": "ITU-T Recommendation I.113",
+        "type": "standard",
+        "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-I.113-199706-I!!PDF-E&type=items",
+        "locator": "term 206 circuit transfer mode, PDF page 11",
+        "excerpt": "a transfer mode in which transmission and switching functions are achieved by permanent allocation of channels/bandwidth between the connections.",
+        "version": "06/97",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:00f3003fe67dd8efadc4daf0e1596b8247fb6fb8fe8699f01da618f9df1de766"
+      },
+      "cross_checks": [
+        {
+          "title": "GPRS performance modelling paper (file KiVS01.pdf)",
+          "publication": "TU Dortmund, Computer Science",
+          "type": "paper",
+          "url": "https://ls4-www.cs.tu-dortmund.de/home/thummler/papers/KiVS01.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "in conventional gsm, a physical channel is permanently allocated for a particular user during the entire call period (whether data is transmitted or not).",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Bursty data means intermittent, non-periodic transmissions where the gap between them is far longer than the average transfer delay. GPRS was specified to use network resources efficiently for such traffic.",
+      "kind": "fact",
+      "source": {
+        "title": "General Packet Radio Service (GPRS); Service description; Stage 1",
+        "publication": "3GPP TS 22.060 (ETSI TS 122 060)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122000_122099/122060/03.05.00_60/ts_122060v030500p.pdf",
+        "locator": "clause 4 Main concepts, PDF page 12",
+        "excerpt": "intermittent, non-periodic (i.e., bursty) data transmissions, where the time between successive transmissions greatly exceeds the average transfer delay;",
+        "version": "3.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:7b2007b316c5a6db26e578b98592536904947f87d24e15a7ce64c57f2fb52e0f"
+      },
+      "cross_checks": [
+        {
+          "title": "GPRS performance modelling paper (file KiVS01.pdf)",
+          "publication": "TU Dortmund, Computer Science",
+          "type": "paper",
+          "url": "https://ls4-www.cs.tu-dortmund.de/home/thummler/papers/KiVS01.pdf",
+          "locator": "PDF page 1",
+          "excerpt": "packet-switched networks make more efficient use of the resources for bursty data applications and provide more flexibility in general.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Web browsing is modelled as bursts: a document downloads (a 'packet call'), then the user spends a 'reading time' studying it before requesting more.",
+      "kind": "fact",
+      "source": {
+        "title": "Selection procedures for the choice of radio transmission technologies of the UMTS (UMTS 30.03)",
+        "publication": "ETSI TR 101 112",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_tr/101100_101199/101112/03.02.00_60/tr_101112v030200p.pdf",
+        "locator": "traffic model for packet services, PDF page 33",
+        "excerpt": "in a www browsing session a packet call corresponds the downloading of a www document. after the document is entirely arrived to the terminal, the user is consuming certain amount of time for studying the information. this time interval is called reading time.",
+        "version": "3.2.0",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:1f858b2ec43aa5c59d216452b229bb0e6aca823534c30294e09f6367f21373bc"
+      },
+      "cross_checks": [
+        {
+          "title": "Some Internet Architectural Guidelines and Philosophy",
+          "publication": "IETF RFC 3439",
+          "type": "rfc",
+          "url": "https://datatracker.ietf.org/doc/html/rfc3439",
+          "locator": "packet versus circuit switching discussion (web page, no PDF page)",
+          "excerpt": "internet traffic is extremely asymmetric and bursty, but links are symmetric and of fixed capacity",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "GPRS does not need permanently allocated packet data channels: capacity can be allocated according to the actual need to transfer packets ('capacity on demand').",
+      "kind": "fact",
+      "source": {
+        "title": "GSM 03.64: GPRS; Overall description of the GPRS radio interface; Stage 2",
+        "publication": "ETSI TS 101 350",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf",
+        "locator": "clause 6.1.1.2 Capacity on demand concept, PDF page 16",
+        "excerpt": "the gprs does not require permanently allocated pdchs. the allocation of capacity for gprs can be based on the needs for actual packet transfers",
+        "version": "8.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:75a34bb6a1a21de7fc37ccbfee68ffb17854a87818a3c6c2c70fbd8a08e4176f"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 10: 2G comparison and evolution",
+          "publication": "University of Pittsburgh",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+          "locator": "PDF page 6",
+          "excerpt": "spectrum efficiency– radio resources used only when actually sending or receiving data",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "A GPRS packet data channel is normally shared between multiple mobiles; the exception is dual transfer mode, where it may be dedicated to one mobile.",
+      "kind": "fact",
+      "source": {
+        "title": "GSM 03.64: GPRS; Overall description of the GPRS radio interface; Stage 2",
+        "publication": "ETSI TS 101 350",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf",
+        "locator": "RLC/MAC model of operation, PDF page 42",
+        "excerpt": "each pdch is a shared medium between multiple mss and the network except in dual transfer mode, in which a pdch may be dedicated to one ms.",
+        "version": "8.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:75a34bb6a1a21de7fc37ccbfee68ffb17854a87818a3c6c2c70fbd8a08e4176f"
+      },
+      "cross_checks": [
+        {
+          "title": "GPRS performance modelling paper (file KiVS01.pdf)",
+          "publication": "TU Dortmund, Computer Science",
+          "type": "paper",
+          "url": "https://ls4-www.cs.tu-dortmund.de/home/thummler/papers/KiVS01.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "for bursty traffic this results in a much more efficient usage of the scarce radio resource. with this principle, multiple users can share one physical channel.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In GPRS, the temporary block flow that carries data over the radio is kept only while the data is being transferred.",
+      "kind": "fact",
+      "source": {
+        "title": "GSM 03.64: GPRS; Overall description of the GPRS radio interface; Stage 2",
+        "publication": "ETSI TS 101 350",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf",
+        "locator": "clause 6.6.4.2 Temporary Block Flow, PDF page 45",
+        "excerpt": "a tbf is temporary and is maintained only for the duration of the data transfer.",
+        "version": "8.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:75a34bb6a1a21de7fc37ccbfee68ffb17854a87818a3c6c2c70fbd8a08e4176f"
+      },
+      "cross_checks": [
+        {
+          "title": "GPRS performance modelling paper (file KiVS01.pdf)",
+          "publication": "TU Dortmund, Computer Science",
+          "type": "paper",
+          "url": "https://ls4-www.cs.tu-dortmund.de/home/thummler/papers/KiVS01.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "gprs allocates channels only when data packets are sent or received, and they are released after the transmission.",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "Release 99 GSM also defines a half-rate data traffic channel, so the statement that a data call takes one time slot is limited here to a basic full-rate call.",
+      "kind": "fact",
+      "source": {
+        "title": "GSM 05.01: Physical layer on the radio path; General description",
+        "publication": "ETSI TS 100 573",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/100500_100599/100573/08.04.00_60/ts_100573v080400p.pdf",
+        "locator": "clauses 2 and 5.3, PDF pages 6 and 14",
+        "excerpt": "4,8 kbit/s half rate data TCH (TCH/H4.8)",
+        "version": "8.4.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b5c0ad9b6fdcb1d2aeae422aa58589525eedb23f835c8fcbb6455813b3781402"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "A circuit-switched data call does not take a whole GSM carrier. A basic call uses one of eight time slots; HSCSD can combine several full-rate traffic channels (TS 23.034).",
+    "Circuit switching is not wasteful for every kind of traffic. The problem shown here is bursty data, where the held channel sits unused in the gaps.",
+    "GPRS does not give each user a private slot that switches off when idle. The packet data channel is shared, apart from the dual transfer mode exception.",
+    "GPRS does not need a permanently reserved packet channel, but an operator may still dedicate some PDCHs to GPRS, permanently or temporarily (TS 101 350 6.1.1.2).",
+    "This is mainly a GSM/GPRS (2G, '2.5G') story, although the topic is filed under 3G basics. Do not draw it as a UMTS radio interface with time slots."
+  ],
+  "surprising_facts": [
+    "GPRS can give one mobile up to eight time slots, and can also let several mobiles share one slot (TS 101 350, PDF pages 14 and 42).",
+    "HSCSD made circuit-switched data faster by combining several traffic channels (TS 23.034, PDF page 7).",
+    "The 1990s-era UMTS evaluation model (TR 101 112) treats web browsing as downloads separated by 'reading time'."
+  ],
+  "visual_opportunities": [
+    "An 8-slot TDMA frame repeating: one slot stays lit in a single user's colour for the whole session, while the data blocks inside it flash only during page downloads and the rest stays visibly empty.",
+    "A timeline with two rows: traffic (short download burst, long reading gap, burst) above channel held (one solid bar).",
+    "Split screen: circuit mode with a slot locked to user A while user B waits or needs another slot, versus GPRS with A's and B's blocks interleaved in one shared slot.",
+    "Show the radio resource appearing when a transfer starts and disappearing when it ends (the temporary block flow). Block interleaving is illustrative and not to scale.",
+    "Label the carrier '200 kHz, 8 time slots' so viewers see that only one slot is held."
+  ]
+}

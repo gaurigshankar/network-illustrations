@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "topic_id": "T147",
+  "inputs_hash": "sha256:967521a4f8c69eb322b80eb62d92c95d17957f0564dc8450c50469b7b9429d5a",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "This presents both radio modes as options for MBMS generally. In Release 6 UTRAN, point-to-point transmission is restricted to MBMS multicast mode and services in the MBMS Selected Services list; point-to-multipoint is used for broadcast or multicast mode.",
+          "fix": "For MBMS multicast, the radio leg can be point-to-point or shared; MBMS broadcast uses point-to-multipoint. Apply the same qualification to the on-screen comparison.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The scope text, YouTube description, and Instagram description present point-to-point as an unrestricted MBMS radio option. Release 6 restricts it to multicast mode and selected services.",
+          "fix": "In Release 6 UTRAN, MBMS multicast can use point-to-point or point-to-multipoint radio transmission; MBMS broadcast uses point-to-multipoint.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "At 4.72s Phone 3 has two question marks: the round badge and a small yellow square '?' just above it, on the blue link. The square looks like a stray duplicate or a glitched packet.",
+          "fix": "Draw the travelling packet as a video or data packet without a '?', or fade it out on arrival before the question badges appear.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "In the second b04 tile the shared 'Video' block sits much later on the Time axis than the three point-to-point blocks. This reads as a sequence (first one per phone, then a shared send afterwards), but the words and banner present them as alternatives.",
+          "fix": "Start the shared block at the same time position as the three point-to-point blocks, so the two options compare side by side.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

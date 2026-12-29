@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T147",
+  "inputs_hash": "sha256:967521a4f8c69eb322b80eb62d92c95d17957f0564dc8450c50469b7b9429d5a",
+  "titles": [
+    "MBMS vs Unicast Streaming in 3G UMTS",
+    "MBMS Explained: One Stream for Many Phones",
+    "How MBMS Shares One Transmission in a Cell"
+  ],
+  "descriptions": {
+    "youtube": "In Release 6 UMTS, MBMS sends the same data from one source to many recipients, with one bearer per service, not per user, from the core network to the RNC. In multicast mode, the radio leg can be point-to-point or shared across many phones, and the RNC may choose sharing if counted users in a cell pass an operator-set threshold. This is simplified: it shows one cell and one service.\n\nSources: 3GPP TS 23.246 and TS 25.346 (Release 6).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 6 UMTS, MBMS sends the same data from one source to many recipients. In multicast mode, the radio leg can be point-to-point or shared across many phones. If counted users in a cell pass an operator-set threshold, the RNC may choose sharing."
+  },
+  "hashtags": [
+    "#MBMS",
+    "#UMTS",
+    "#3G",
+    "#Telecom",
+    "#RAN",
+    "#3GPP",
+    "#HopByBit"
+  ],
+  "pinned_comment": "Scope: this describes MBMS in Release 6 UMTS. In multicast mode, the radio leg can be point-to-point or point-to-multipoint, so using MBMS does not by itself prove that a cell is using a shared transmission.",
+  "engagement_question": "If you worked on MBMS, how did you choose the user threshold for switching to point-to-multipoint?",
+  "references": [
+    "3GPP TS 23.246: MBMS; Architecture and functional description, clause 4.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/123200_123299/123246/06.12.00_60/ts_123246v061200p.pdf",
+    "MBMS performance improvement mechanism for UMTS (Rehman, Lee, Kwon), PDF page 1: https://mmlab.snu.ac.kr/~jhlee/MBMS_obaid.pdf",
+    "3GPP TS 25.346: Introduction of MBMS in the Radio Access Network (RAN); Stage 2, clause 5.1.3, NOTE 4, PDF page 12: https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf",
+    "Balancing between Power Optimization and Iub Efficiency in MBMS enabled UMTS Networks (Alexiou, Bouras, Kokkinos). Covers the next hop, Iub, not Iu, PDF page 5: https://dl.ifip.org/db/conf/wmnc/wmnc2008/AlexiouBK08.pdf",
+    "3GPP TS 25.346: Introduction of MBMS in the Radio Access Network (RAN); Stage 2, clause 6, PDF page 24: https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf",
+    "Balancing between Power Optimization and Iub Efficiency in MBMS enabled UMTS Networks (Alexiou, Bouras, Kokkinos), PDF page 1: https://dl.ifip.org/db/conf/wmnc/wmnc2008/AlexiouBK08.pdf",
+    "3GPP TS 25.346: Introduction of MBMS in the Radio Access Network (RAN); Stage 2, clause 5.1.5, NOTE 1, PDF page 12: https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf",
+    "MBMS performance improvement mechanism for UMTS (Rehman, Lee, Kwon), PDF page 1, abstract: https://mmlab.snu.ac.kr/~jhlee/MBMS_obaid.pdf",
+    "3GPP TS 25.346: Introduction of MBMS in the Radio Access Network (RAN); Stage 2, clauses 6.1-6.2, PDF page 24: https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T147-mbms-versus-unicast-streaming/20261229T032053Z-08c46c/cover.png"
+}

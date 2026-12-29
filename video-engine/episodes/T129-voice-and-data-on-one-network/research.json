@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "topic_id": "T129",
+  "inputs_hash": "sha256:068c2580e76b7acc508374b5b06fec7118002c22911d32d147aded40a0566a37",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The circuit-switched (CS) type of connection reserves dedicated network resources when the connection is set up and holds them until it is released.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "CS domain definition, PDF page 11",
+        "excerpt": "a \"cs type of connection\" is a connection for which dedicated network resources are allocated at the connection establishment and released at the connection release.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "Core network slide, PDF page 11",
+          "excerpt": "circuit switched domain (csd) – circuit switched service including signaling – resource reservation at connection setup",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The packet-switched (PS) type of connection carries user information in packets, and each packet can be routed independently of the previous one.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "PS domain definition, PDF page 11",
+        "excerpt": "a \"ps type of connection\" transports the user information using autonomous concatenation of bits called packets: each packet can be routed independently from the previous one.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Voice is a CS-domain service: it is provided using the circuit-switched infrastructure. (The Tier 1 wording found is from the Rel-8 CS fallback spec, speaking about reusing that CS infrastructure.)",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.272: Circuit Switched (CS) fallback in Evolved Packet System (EPS); Stage 2",
+        "publication": "ETSI TS 123 272",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123272/08.12.00_60/ts_123272v081200p.pdf",
+        "locator": "Clause 4.1, PDF page 10",
+        "excerpt": "the cs fallback in eps enables the provisioning of voice and other cs-domain services (e.g. cs udi video/ lcs/ ussd) by reuse of cs infrastructure",
+        "version": "V8.12.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:afeaf89b797da93604c65d0f278c3b0dd0dd5d4bfc82feb1995b692bacd6767d"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "2.5G bullet, PDF page 2",
+          "excerpt": "basically overlay network of data service on 2g networks (voice still circuit switched)",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The packet domain has its own core nodes, the SGSN and the GGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "PS domain definition, PDF page 11",
+        "excerpt": "the entities specific to the ps domain are the gprs specific entities, i.e. sgsn and ggsn.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "Core network slide, PDF page 11",
+          "excerpt": "packet switched domain (psd) – handles all packet data services – 3g versions of gprs components (sgsn, ggsn)",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in Third Generation Partnership Project (3GPP) Standards",
+          "publication": "IETF",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "Section 1.5.1, page 7",
+          "excerpt": "the umts architecture can be divided into two main domains -- the packet switched (ps) domain, and the circuit switched (cs) domain.",
+          "version": "RFC 3314",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "Only the MSC, GMSC and VLR are specific to the circuit domain; core entities that are not specific to either domain (for example the HLR) are common to both.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "CS domain definition, PDF page 11",
+        "excerpt": "cs domain are: msc, gmsc, vlr. all the other cn entities defined in clause \"4 the basic entities of the mobile system\" and not defined as ps domain specific entities (see following subclause) are common",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "HLR bullet, PDF page 11",
+          "excerpt": "the hlr also stores the ue location on the level of msc and sgsn",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The radio network controller (RNC) connects to the two domains over separate logical interfaces: Iu-CS towards the circuit domain and Iu-PS towards the packet domain.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.410: UTRAN Iu interface: General aspects and principles",
+        "publication": "ETSI TS 125 410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+        "locator": "Clause 4.1.1, PDF page 9",
+        "excerpt": "the iu interface towards the ps-domain of the core network is called iu-ps, and the iu interface towards the cs-domain is called iu-cs.",
+        "version": "V3.8.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:233bf59b2bdae820f8be851bc79620c7e855c39be2fc8ee052a889e849737819"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "Core network slide, PDF page 11",
+          "excerpt": "the core network (cn) and the interface iu are separated into two logical domains:",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "A phone in PS/CS mode is attached to both domains and can use packet and circuit services at the same time (subject to the phone's capability).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "UMTS MS modes of operation, PDF page 25",
+        "excerpt": "ps/cs mode of operation: the ms is attached to both the ps domain and cs domain, and the ms is capable of simultaneously operating ps services and cs services.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "UTRAN can have the capability to multiplex circuit-switched and packet-switched connections, which matters for using both kinds of service at the same time.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 5.4.6, PDF page 25",
+        "excerpt": "the capabilities of UTRAN to multiplex CS and PS connections",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "In Release 99, voice is not exclusive to the circuit domain: CS-like services, for example VoIP, may also be offered over the packet domain.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 5.4.6, printed page 24",
+        "excerpt": "this does not prevent CS-like services to be offered over the PS domain (e.g., VoIP).",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c10",
+      "text": "In Release 99, to send and receive packet-switched data, the phone must activate the Packet Data Protocol (PDP) context it wants to use.",
+      "kind": "fact",
+      "source": {
+        "title": "General Packet Radio Service (GPRS); Service description; Stage 2",
+        "publication": "3GPP TS 23.060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 4, printed page 16",
+        "excerpt": "In order to send and receive PS data, the MS shall activate the Packet Data Protocol context that it wants to use.",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'3G invented the voice/data split.' GPRS (2.5G) had already added a packet network alongside circuit-switched GSM. UMTS Rel-99 carried that two-domain design forward. The title should say 3G 'kept' or 'built in' the split, or the script should mention GPRS.",
+    "'Circuit domain = voice only.' The circuit domain also offered other services, such as CS video (c03 excerpt).",
+    "'Two completely separate networks.' The radio network (RNC) is shared, and core entities specific to neither domain are common to both.",
+    "'The two domains must be two physically separate boxes.' TS 25.410 clause 4.1.1 also allows a combined core network architecture, with separate user-plane connections to the CS and PS domains.",
+    "'CS vs PS means two different radio systems.' The split shown here is in the core network and the Iu interface."
+  ],
+  "surprising_facts": [
+    "The Iu interface has a third exit in the Rel-99 spec: Iu-BC, towards a broadcast domain (TS 25.410 clause 4.1.1).",
+    "TS 23.060 says a PS-only phone can still be offered 'CS-like' services over the packet domain, for example VoIP.",
+    "The circuit side was still being reused for voice in the 4G era through CS fallback (TS 23.272, Rel-8)."
+  ],
+  "visual_opportunities": [
+    "One phone and one RNC, then the path forks into two lanes: Iu-CS to MSC/GMSC and Iu-PS to SGSN/GGSN.",
+    "Circuit lane: a whole pipe lights up and stays reserved from setup to release, even during silence (the silence detail is an illustration, not a quoted claim).",
+    "Packet lane: separate packets hop along, each routed on its own.",
+    "The HLR sits between the two lanes, linked to both.",
+    "The phone shows a call and a data session active at once, one in each lane."
+  ]
+}

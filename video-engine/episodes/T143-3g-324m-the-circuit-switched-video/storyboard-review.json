@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T143",
+  "inputs_hash": "sha256:ea832ce1c23dca30f6613752e716525ee2f895c3dc8347ebb67b3f7b7a210962",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "6/6"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "This describes the whole two-way call as a single bitstream. H.223 multiplexes the transmitted streams into a bitstream and separately demultiplexes a received bitstream. The diagram shows neither direction, so it reinforces the impression that both parties share one bitstream.",
+          "fix": "Say and show: “One circuit carries a multiplexed bitstream in each direction.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The pictures depict a fixed, equal quarter of the bitstream for each category. H.223 multiplex allocations can change during a session, and H.245 bandwidth is allocated as needed. The pictures also make a separate data stream look compulsory.",
+          "fix": "Show uneven, varying interleaved segments with room for framing; label data as optional. Avoid implying fixed bandwidth shares.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "“Added” implies that 3GPP packet-switched video telephony was first covered in Release 5. Release 4 TS 26.235 already applied to PS video telephony. The narration’s “Release 5 also covered” does not make that first-introduction claim.",
+          "fix": "Change the on-screen text to: “Release 5 also covered packet video.”",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The 'Receive' row label is much smaller than 'Send' and 'IMS' beside it, and is hard to read on a phone. The 'Inputs', 'One way' and 'Outputs' labels in b03 are similarly small.",
+          "fix": "Set all row labels to one larger size, at least as large as 'Send'. Widen the label column or shorten the words if needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The Release 5 packet row sits on the same time axis as the Send and Receive rows. It can look like a third stream running alongside the circuit call. Its row label, 'IMS', is also never spoken or explained.",
+          "fix": "Separate the Release 5 row from the circuit timing diagram with a divider or gap below the Time axis, so it reads as a different option. Label it 'Packet (IMS)'.",
+          "status": "open"
+        },
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "'3G-324M video call' and '64 kbit/s circuit' are drawn as two separate parallel bars between the same phones. This can read as two separate links, when the call uses the circuit.",
+          "fix": "Nest the call bar inside the circuit bar, or move the call traffic down into the 64 kbit/s bar when it appears, keeping both labels.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

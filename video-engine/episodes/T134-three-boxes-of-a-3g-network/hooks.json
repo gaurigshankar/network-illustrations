@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T134",
+  "inputs_hash": "sha256:f1a65829d3e40051b82962db41baebfe5702c86f3d7810d71f5aacaaea166ef2",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "A 3G network diagram looks crowded. Can you sort it into three boxes?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat gives the three-box map: phone, radio network, core.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Interview question: what sits between a 3G phone and the core network?",
+      "framework": "Interview question",
+      "payoff_beat": "The radio network, UTRAN, sits between them.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Node B, RNC, core: which of these talks directly to your 3G phone?",
+      "framework": "Sorting challenge",
+      "payoff_beat": "The access network is the part in direct contact with the phone.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Why does a 3G network keep its radio part separate from its core?",
+      "framework": "Why question",
+      "payoff_beat": "Radio-specific functions sit roughly in the access network, apart from the core.",
+      "supporting_claim_ids": [
+        "c02",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Two interfaces, Uu and Iu. Where do they sit on the 3G map?",
+      "framework": "Locate it",
+      "payoff_beat": "Uu is between phone and infrastructure; Iu is between UTRAN and core.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows the order of the specification: split phone from infrastructure, then split infrastructure into radio network and core. The hook asks viewers to sort a crowded diagram and the last beat answers it. The ME and USIM split, and the PS and CS domains, are left out to keep one idea."
+}

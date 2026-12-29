@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "topic_id": "T149",
+  "inputs_hash": "sha256:76e80148a8236d621df03d26303366bfbf8676846e2248ab7fd4b7f0743ad40d",
+  "titles": [
+    "Why 3G Laptop Modems Dial *99#",
+    "How a Laptop Gets 3G Data Through a Modem",
+    "ATD*99# Explained: Laptop, Modem and 3G Data"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 dial-compatibility mode, a mobile modem acts like a dial-up modem, so a laptop can send a dial command such as *99# to request packet service. The modem answers CONNECT, and on the network side it attaches if needed and activates the IP context. This is simplified: the exchange is shortened to its main steps. Source: 3GPP TS 27.060 Release 99, clauses 1 and 12.2.1.1. Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 dial-compatibility mode, a laptop can dial *99# to request packet service. The modem answers CONNECT. On the network side, the modem attaches if needed and activates the IP context."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#Telecom",
+    "#MobileBroadband",
+    "#3GPP",
+    "#NetworkEngineering"
+  ],
+  "pinned_comment": "In Release 99 dial-compatibility mode, the laptop sends the dial command and the modem activates the IP context with the network. Source: 3GPP TS 27.060, clause 12.2.1.1.",
+  "engagement_question": "Have you ever had to troubleshoot a laptop modem that dialled *99#?",
+  "references": [
+    "3GPP TS 27.060: Mobile Station (MS) supporting Packet Switched services, Clause 1, PDF page 7: https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+    "Recommendations for IPv6 in 3GPP Standards, Section 1.3.1, PDF page 5: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 27.060: Mobile Station (MS) supporting Packet Switched services, Clause 12.2.1.1, PDF page 26: https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+    "UC20 PPP Application Note (UMTS/HSPA module series), PDF page 8: https://sixfab.com/wp-content/uploads/2018/09/Quectel_UC20_PPP_Application_Note_V1.0.pdf",
+    "UC20 PPP Application Note (UMTS/HSPA module series), Clause 3.1, PDF page 9: https://sixfab.com/wp-content/uploads/2018/09/Quectel_UC20_PPP_Application_Note_V1.0.pdf",
+    "Recommendations for IPv6 in 3GPP Standards, PDF page 12: https://www.rfc-editor.org/rfc/rfc3314.txt"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T149-usb-dongles-and-tethering-3g-for/20261229T033848Z-a5913e/cover.png"
+}

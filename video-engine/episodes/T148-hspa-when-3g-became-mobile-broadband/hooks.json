@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T148",
+  "inputs_hash": "sha256:77cfb9bbfb2d62ed0d46fdba482710044d417caf40e7b33c86e4e01419c30879",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "How could a 3G network get faster data without upgrading every cell at once?",
+      "framework": "Real engineering question",
+      "payoff_beat": "The last beat answers it: HSDPA was designed to work alongside cells without it, keeping the Release 99 layer split where possible.",
+      "supporting_claim_ids": [
+        "c02",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Some 3G cells had HSDPA and some did not. How could both work in one network?",
+      "framework": "Visible situation",
+      "payoff_beat": "HSDPA was designed for that mixed environment.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "HSPA is one name for two 3G upgrades. What does each one improve?",
+      "framework": "Interview question",
+      "payoff_beat": "HSDPA targets the downlink and Enhanced Uplink targets the uplink.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "When HSDPA arrived in 3G, which node got the new scheduling job?",
+      "framework": "Quiz question",
+      "payoff_beat": "The new functions sit in the Node B.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What were the HSPA upgrades meant to fix besides throughput?",
+      "framework": "Overlooked goal",
+      "payoff_beat": "Both upgrades also aimed to reduce delay.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one idea: 3G data was improved in both directions, and the downlink upgrade was designed for a partly upgraded network. The claims give design goals, not measured user experience, so the script does not say what users noticed, does not call HSPA mobile broadband, and gives no speeds. The mixed-network point is stated for HSDPA only, because its source covers only HSDPA."
+}

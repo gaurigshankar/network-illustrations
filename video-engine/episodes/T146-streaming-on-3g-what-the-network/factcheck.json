@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "topic_id": "T146",
+  "content_hash": "sha256:0babb3569490decda31094418cbe6915c5df3d73ec15c68e7f79cdb86a6eb174",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b01",
+          "severity": "major",
+          "quote": "Round trip up to a second. Video?",
+          "problem": "“Up to a second” implies that one second was an upper limit. The cited RFC gives it as the upper end of a typical range and says delay spikes could be several times the typical RTT.",
+          "correction": "Round trip could take a second. Video?",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc3481.txt",
+          "locator": "Sections 2.1 and 2.3",
+          "source_quote": "delay spikes exceeding the typical RTT by several times",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "RFC 3481 gives one second as the top of a typical range (c07), and the verified quote says delay spikes can exceed the typical RTT several times, so 'up to a second' wrongly reads as a ceiling. This is an on-screen label for the storyboard step to fix: use 'Round trip could take a second. Video?'. The narration already says 'could take a second', so the story is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Late is OK, uneven is not; Packet spacing is kept",
+          "problem": "Together, these labels imply that packet spacing must be exact at arrival and that uneven arrival is unacceptable. The specification allows delay variation within the receiving application’s time-alignment capability; b03 correctly illustrates uneven arrivals being realigned.",
+          "correction": "Low delay is not required; delay variation must be limited.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+          "locator": "3GPP TS 23.107 V3.9.0, section 6.3.2, printed page 15",
+          "source_quote": "The delay variation of the end-to-end flow shall be limited",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says delay variation 'shall be limited', and c03 says the acceptable variation depends on the application's time alignment ability. 'Uneven is not' OK and 'Packet spacing is kept' therefore overstate the rule and clash with b03. This is for the storyboard step to fix: replace the b02 title and step label with wording such as 'Low delay not required' and 'Delay variation must be limited', and avoid implying that spacing on arrival must be identical. The narration follows the c02 excerpt and the next beat explains realignment, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it fair to shorten 'the capability of the time alignment function of the application' to how well the phone realigns the stream?",
+    "Is 'a round trip could take a second' a fair short form of the RFC 3481 range, a few hundred milliseconds to one second, which covers both 2.5G and 3G?",
+    "Is it acceptable to say the phone can request streaming quality without stating that the signalling shown in TS 26.233 is one Release 4 example?"
+  ]
+}

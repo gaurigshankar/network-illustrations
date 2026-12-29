@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "topic_id": "T136",
+  "inputs_hash": "sha256:e6728162ae31a1bc0725951e47d70106c34cdaa107484291af8b769ace4cea1b",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about how phones take turns on one shared channel over time, which is a matter of definitions and timing rather than places or radio paths."
+  },
+  "cover": {
+    "title_text": "You're reading. Who uses the channel?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "While you read",
+      "nodes": [
+        {
+          "id": "t",
+          "kind": "tower",
+          "label": "GPRS cell",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "a",
+          "kind": "phone",
+          "label": "You",
+          "at": [
+            0,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "phone",
+          "label": "Phone B",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "c",
+          "kind": "phone",
+          "label": "Phone C",
+          "at": [
+            2,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "t",
+          "to": "a"
+        },
+        {
+          "from": "t",
+          "to": "b"
+        },
+        {
+          "from": "t",
+          "to": "c"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "a",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7.7,
+      "scene_module": "core-map",
+      "params": {
+        "title": "You read. And then?",
+        "nodes": [
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "GPRS cell",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "You",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "t",
+            "to": "a"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "a",
+              "t"
+            ],
+            "text": "You open a web page",
+            "kind": "ask"
+          },
+          {
+            "t": 2,
+            "route": [
+              "t",
+              "a"
+            ],
+            "text": "The page arrives",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.6,
+            "node": "t",
+            "kind": "ask"
+          }
+        ],
+        "duration": 7.7
+      },
+      "on_screen_text": "What happens to the radio channel meanwhile?",
+      "visual": "A phone asks for a page through a GPRS cell, the page comes down, then a question mark appears on the cell.",
+      "animation": "Request travels up, page travels down, question mark pops on the cell while the phone is read.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 8.1,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "ETSI web traffic model",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Web",
+            "group": "Example: one user"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.12,
+            "kind": "down",
+            "label": "Pkts",
+            "t": 0.3
+          },
+          {
+            "row": 0,
+            "from": 0.16,
+            "to": 0.28,
+            "kind": "down",
+            "label": "Pkts",
+            "t": 0.6
+          },
+          {
+            "row": 0,
+            "from": 0.34,
+            "to": 0.46,
+            "kind": "down",
+            "label": "Pkts",
+            "t": 0.9
+          },
+          {
+            "row": 0,
+            "from": 0.86,
+            "to": 0.98,
+            "kind": "down",
+            "label": "Next",
+            "t": 2.2
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "The pause: reading time"
+          },
+          {
+            "t": 4,
+            "text": "A download can come in bursts"
+          }
+        ],
+        "duration": 8.1
+      },
+      "on_screen_text": "ETSI model: a download can contain packet bursts, then reading",
+      "visual": "An example time line from the ETSI model: one download made of a few packet bursts, a long reading pause, then the next download.",
+      "animation": "The bursts of one download appear one by one, then the next download lands far to the right, leaving the reading time visible.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Packet data channel",
+        "nodes": [
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "GPRS cell",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "phone",
+            "label": "You",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "phone",
+            "label": "Phone B",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "c",
+            "kind": "phone",
+            "label": "Phone C",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0.6
+          }
+        ],
+        "links": [
+          {
+            "from": "t",
+            "to": "a"
+          },
+          {
+            "from": "t",
+            "to": "b"
+          },
+          {
+            "from": "t",
+            "to": "c"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1,
+            "route": [
+              "t",
+              "a"
+            ],
+            "text": "Release 99 GPRS",
+            "kind": "packet"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "t",
+              "b"
+            ],
+            "text": "One channel (PDCH)",
+            "kind": "packet"
+          },
+          {
+            "t": 3.8,
+            "route": [
+              "t",
+              "c"
+            ],
+            "text": "Normally shared",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Release 99 GPRS: one channel, normally several phones",
+      "visual": "One GPRS cell serving three phones on the same packet data channel.",
+      "animation": "Phones appear, then packets go down to each in turn.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 4.6,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Temporary data flows",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "You",
+            "group": "Radio flows (TBF)"
+          },
+          {
+            "label": "Phone B"
+          },
+          {
+            "label": "Phone C"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.25,
+            "kind": "down",
+            "label": "DL TBF",
+            "t": 0.3
+          },
+          {
+            "row": 1,
+            "from": 0.3,
+            "to": 0.55,
+            "kind": "up",
+            "label": "UL TBF",
+            "t": 1.3
+          },
+          {
+            "row": 2,
+            "from": 0.6,
+            "to": 0.85,
+            "kind": "down",
+            "label": "DL TBF",
+            "t": 2.3
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Each TBF: one direction"
+          },
+          {
+            "t": 2.3,
+            "text": "Kept only during a transfer"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "A radio data flow (TBF): one direction, temporary",
+      "visual": "Example timing for three phones: separate one-direction radio flows, downlink or uplink, each starting and ending with a radio transfer.",
+      "animation": "Each flow block appears in turn and stops, leaving the rest of its row empty.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.2,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "The channel moves on",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "PDCH",
+            "group": "One shared channel"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.22,
+            "kind": "down",
+            "label": "You",
+            "t": 0.3
+          },
+          {
+            "row": 0,
+            "from": 0.26,
+            "to": 0.48,
+            "kind": "down",
+            "label": "B",
+            "t": 1.3
+          },
+          {
+            "row": 0,
+            "from": 0.52,
+            "to": 0.74,
+            "kind": "down",
+            "label": "C",
+            "t": 2.2
+          },
+          {
+            "row": 0,
+            "from": 0.78,
+            "to": 1,
+            "kind": "down",
+            "label": "You",
+            "t": 3.4
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Your page arrives"
+          },
+          {
+            "t": 1.3,
+            "text": "You read: others get data"
+          },
+          {
+            "t": 4,
+            "text": "Sharing suits bursty traffic"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "While you read, others can use the channel",
+      "visual": "One channel row: your page, then other phones' data filling your reading gap, then your next page.",
+      "animation": "Your block lands, B and C fill the gap, then your next block arrives.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "topic_id": "T137",
+  "inputs_hash": "sha256:2577c86dc63d5b29a1deca257bb132c64473e8f707b39a680d34b6b9b0add5b2",
+  "titles": [
+    "WAP Explained: Mobile Internet Through a Gateway",
+    "What Did the WAP Gateway Do?",
+    "From WAP to HTML Browsers on Mobile Phones"
+  ],
+  "descriptions": {
+    "youtube": "In WAP 1.x, a gateway translated phone requests into the web's HTTP and TCP/IP, and could shrink content for the radio link. WAP 2.0 moved toward Internet standards and added support for TCP, and by 2010 a US regulator's report tied smartphones to HTML browsers and the open Internet. This is a simplified view of the history, not a full timeline. Sources: WAP Architecture Specification (WAP-210), RFC 3481, and the FCC Fourteenth Mobile Wireless Competition Report (FCC 10-81). Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In WAP 1.x, a gateway translated phone requests into the web's HTTP and TCP/IP. It could also shrink content for radio. WAP 2.0 then moved toward Internet standards, adding support for TCP."
+  },
+  "hashtags": [
+    "#WAP",
+    "#MobileInternet",
+    "#Telecom",
+    "#Networking",
+    "#TelecomHistory",
+    "#HopByBit"
+  ],
+  "pinned_comment": "The gateway translation shown here is the WAP 1.x case. WAP 2.0 moved toward Internet standards and added support for TCP. Sources: WAP-210, RFC 3481 and FCC 10-81.",
+  "engagement_question": "Did you ever use or support a WAP gateway? What do you remember about it?",
+  "references": [
+    "WAP Architecture Specification (WAP-210), clause 5.1 Motivation, PDF page 11: https://www.openmobilealliance.org/tech/affiliates/wap/wap-210-waparch-20010712-a.pdf",
+    "Mobile Web Best Practices 1.0, clause 5.2.4.2: https://www.w3.org/TR/mobile-bp/",
+    "Mobile Web Best Practices 1.0, clause 5.4.15.1: https://www.w3.org/TR/mobile-bp/",
+    "WAP Architecture Specification (WAP-210), WAP proxy functions (Protocol Gateway), PDF page 14: https://www.openmobilealliance.org/tech/affiliates/wap/wap-210-waparch-20010712-a.pdf",
+    "Using Wireless Application Protocol (WAP) with WebLogic Server, section: The WAP gateway: https://docs.oracle.com/cd/E13222_01/wls/docs51/classdocs/wap.html",
+    "WAP Architecture Specification (WAP-210), WAP proxy functions (Content Encoders and Decoders), PDF page 14: https://www.openmobilealliance.org/tech/affiliates/wap/wap-210-waparch-20010712-a.pdf",
+    "Lecture 3: Wireless Gateway, item 5, Encoding of WML content, PDF page 3: https://www.philadelphia.edu.jo/academics/qhamarsheh/uploads/Lecture%203%20Wireless%20Gateway.pdf",
+    "RFC 3481: TCP over Second (2.5G) and Third (3G) Generation Wireless Networks, Section 1 Introduction, PDF page 4: https://www.rfc-editor.org/rfc/rfc3481.txt",
+    "WAP 2.0 public review announcement, announcement text: https://xml.coverpages.org/ni2001-08-01-b.html",
+    "Fourteenth Mobile Wireless Competition Report (FCC 10-81), smartphone definition (footnote 413), PDF page 79: https://docs.fcc.gov/public/attachments/FCC-10-81A1.pdf",
+    "Apple Reinvents the Phone with iPhone, Safari paragraph: https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T137-mobile-internet-before-smartphones-wap-to/20261229T043957Z-dcf965/cover.png"
+}

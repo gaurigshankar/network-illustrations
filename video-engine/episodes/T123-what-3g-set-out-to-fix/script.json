@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "topic_id": "T123",
+  "inputs_hash": "sha256:b07aea3bed818a705da597dd3016af7eae552e6ff31472c8d8ad9f7ebaab353f",
+  "learning_outcome": "Explain that 3G was a shared set of goals, such as roaming, higher bit rates and internet access, pursued through several radio interfaces.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Did 3G mean one radio technology for the whole world?",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "The ITU called 3G IMT-2000. Its objectives stressed worldwide roaming and compatibility.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "ITU",
+          "say": "I T U"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "IMT-2000",
+          "say": "I M T two thousand"
+        },
+        {
+          "term": "IMT",
+          "say": "I M T"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Phase one covered services up to about two megabits per second.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In Release 99, 3GPP planned optimised internet access. WCDMA FDD was built for circuit and packet services.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "The ITU framed one terrestrial standard, but it covered CDMA and TDMA groupings. One member, cdma2000, evolved a 2G family.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "ITU",
+          "say": "I T U"
+        },
+        {
+          "term": "CDMA",
+          "say": "C D M A"
+        },
+        {
+          "term": "TDMA",
+          "say": "T D M A"
+        },
+        {
+          "term": "cdma2000",
+          "say": "C D M A two thousand"
+        },
+        {
+          "term": "2G",
+          "say": "two G"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So 3G meant shared goals, pursued through several radio interfaces.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    }
+  ]
+}

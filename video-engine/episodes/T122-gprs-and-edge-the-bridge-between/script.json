@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T122",
+  "inputs_hash": "sha256:ee715e70f43b3d2e8dbd7ea41a32be07c99e8bc39b9402bd314d5a400b0d6a66",
+  "learning_outcome": "Explain how GPRS carried packet data on 2G using shared channels, what 8PSK gave EDGE, and how the first commercial EDGE launch compares in time with NTT DoCoMo's 3G launch.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "How could a 2G phone send data without using a circuit?",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "2G",
+          "say": "two G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, GPRS lets it send and receive data as packets, end to end.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "GPRS phones share packet channels. The cell can split its channels dynamically between GPRS and circuit-switched services.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "EDGE's 8PSK modulation carries three bits in each symbol.",
+      "claim_ids": [
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "EDGE",
+          "say": "edge"
+        },
+        {
+          "term": "8PSK",
+          "say": "eight P S K"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "NTT DoCoMo launched commercial 3G in Tokyo in October 2001. The first commercial EDGE network came later, in June 2003.",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "NTT",
+          "say": "N T T"
+        },
+        {
+          "term": "DoCoMo",
+          "say": "doh koh moh"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "EDGE",
+          "say": "edge"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So 2G could carry data as packets on shared channels, without circuit-switched mode.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "2G",
+          "say": "two G"
+        }
+      ]
+    }
+  ]
+}

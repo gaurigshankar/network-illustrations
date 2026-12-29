@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T132",
+  "inputs_hash": "sha256:07db80351f1f6a91d4cb3a22987c77e200cb6249a1fe48331fa4f6c0becd23e2",
+  "titles": [
+    "Attach vs PDP Context vs RRC Connection in 3G",
+    "GPRS Attach, PDP Context and RRC: What Differs?",
+    "Can a PDP Context Exist Without a Radio Link?"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 UMTS, a phone first attaches, which makes it known to the network, and must also activate a PDP context, which holds routing information, to send packet data. The RRC connection to UTRAN is separate, and in PMM-IDLE a PDP context may exist with no radio link for it. This is simplified: it shows three states, not the full signalling. Sources: 3GPP TS 23.060 and TS 25.401 (Release 99). Narration is synthetic (text-to-speech). Hop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 UMTS, attach, PDP context and RRC connection are three different things. In PMM-IDLE, a PDP context may exist with no radio link for it. Check all three separately."
+  },
+  "hashtags": [
+    "#telecom",
+    "#UMTS",
+    "#3G",
+    "#GPRS",
+    "#PDPcontext",
+    "#RRC",
+    "#3GPP",
+    "#networkengineer"
+  ],
+  "pinned_comment": "Release 99 UMTS in three checks: is the phone attached, is a PDP context active, is there an RRC connection? Being attached does not by itself prove a PDP context is active, and a PDP context does not by itself prove a radio link is set up for it. Sources: 3GPP TS 23.060 and TS 25.401.",
+  "engagement_question": "Which of the three do you check first when a phone has no packet data: attach, PDP context or radio?",
+  "references": [
+    "3GPP TS 23.060: GPRS Service description, Stage 2, Clause 4, PDF page 17: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "Wireless and Mobile All-IP Networks, chapter 2 slides (Lin and Pang), Section 2.1.8, PDF page 37: https://people.cs.nycu.edu.tw/~jcc/book/ch2-1in1.pdf",
+    "Wireless and Mobile All-IP Networks, chapter 2 slides (Lin and Pang), Section 2.1.9, PDF page 38: https://people.cs.nycu.edu.tw/~jcc/book/ch2-1in1.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, Section 1.5.2, page 10: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "3GPP TS 25.401: UTRAN Overall Description, Clause 3.1, PDF page 8: https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+    "Managing Smartphones Signalling Load in UMTS Networks: A Practical Analysis, PDF page 4: https://arxiv.org/pdf/1810.02972",
+    "3GPP TS 23.060: GPRS Service description, Stage 2, Clause 6.1.2, note under Figure 17 (PMM state model), PDF page 37: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "GPRS Service description, Stage 2, Clauses 9.1.2 and 9.2, printed page 118: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T132-attach-pdp-context-and-radio-connection/20261229T013753Z-9cfe1b/cover.png"
+}

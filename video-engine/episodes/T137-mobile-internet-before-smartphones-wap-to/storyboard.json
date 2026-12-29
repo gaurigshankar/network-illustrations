@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "topic_id": "T137",
+  "inputs_hash": "sha256:b65a11696f9748bef72941e5f2da3002127d516cf2e567c9f00aae6c3f526de5",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script explains protocol stacks, translation between them and a change of standards, not places or radio paths."
+  },
+  "cover": {
+    "title_text": "What did the WAP gateway do?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Phone, translator, web",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            1,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "g",
+          "kind": "server",
+          "label": "Gateway",
+          "at": [
+            1,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "w",
+          "kind": "internet",
+          "label": "Web",
+          "at": [
+            1,
+            0
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "g",
+          "dashed": true
+        },
+        {
+          "from": "g",
+          "to": "w",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "g",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "A translator in between",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "server",
+            "label": "Gateway",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 1.2
+          },
+          {
+            "id": "w",
+            "kind": "internet",
+            "label": "Web",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "g",
+            "dashed": true
+          },
+          {
+            "from": "g",
+            "to": "w",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.6,
+            "route": [
+              "p",
+              "g",
+              "w"
+            ],
+            "text": "Early WAP: via a gateway",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.9,
+            "node": "g",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "Why a translator between phone and web?",
+      "visual": "Phone at the bottom, web at the top, and a gateway appearing between them with a question mark.",
+      "animation": "A request travels from the phone through the gateway to the web, then the question mark lands on the gateway.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Tight limits",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Less memory",
+            "detail": "On handhelds"
+          },
+          {
+            "t": 1.9,
+            "label": "Smaller screens",
+            "detail": "On handhelds"
+          },
+          {
+            "t": 3.5,
+            "label": "Less bandwidth",
+            "detail": "On wireless networks"
+          }
+        ],
+        "duration": 5.5
+      },
+      "on_screen_text": "Limited handhelds, limited wireless networks",
+      "visual": "Three stacked cards: two handheld limits and one network limit.",
+      "animation": "Each card lights as its limit is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "WAP 1.x gateway",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "server",
+            "label": "Gateway",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "w",
+            "kind": "internet",
+            "label": "Web",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "g",
+            "dashed": true
+          },
+          {
+            "from": "g",
+            "to": "w",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "g"
+            ],
+            "text": "Request on the WAP stack",
+            "kind": "packet"
+          },
+          {
+            "t": 2.5,
+            "route": [
+              "g",
+              "w"
+            ],
+            "text": "Sent on as HTTP and TCP/IP",
+            "kind": "packet"
+          },
+          {
+            "t": 5,
+            "route": [
+              "w",
+              "g"
+            ],
+            "text": "Content comes back",
+            "kind": "packet"
+          },
+          {
+            "t": 6.4,
+            "route": [
+              "g",
+              "p"
+            ],
+            "text": "Could shrink it for radio",
+            "kind": "ok"
+          }
+        ],
+        "duration": 8.5
+      },
+      "on_screen_text": "Translate the request; optionally shrink the content",
+      "visual": "The same three nodes, with the request crossing the gateway upward and content returning downward.",
+      "animation": "Request goes phone to gateway, then gateway to web; content returns to the gateway and down to the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 4.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "WAP 2.0 changes course",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "WAP 2.0",
+            "detail": "A thorough revision"
+          },
+          {
+            "t": 1.3,
+            "label": "Internet standards",
+            "detail": "WAP moved toward them"
+          },
+          {
+            "t": 2.9,
+            "label": "Added TCP support",
+            "detail": "New in WAP 2.0"
+          }
+        ],
+        "duration": 4.5
+      },
+      "on_screen_text": "WAP 2.0 added support for TCP",
+      "visual": "Cards showing the WAP 2.0 revision, its move toward Internet standards and its added TCP support.",
+      "animation": "Cards light in order, ending on TCP.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "US FCC report, 2010",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Smartphone",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "w",
+            "kind": "internet",
+            "label": "Web",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "w",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 2.4,
+            "route": [
+              "p",
+              "w"
+            ],
+            "text": "HTML browser",
+            "kind": "packet"
+          },
+          {
+            "t": 4.2,
+            "route": [
+              "w",
+              "p"
+            ],
+            "text": "Full, open Internet",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 5.4,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "FCC 2010: smartphones tied to HTML browsers, open Internet",
+      "visual": "A smartphone and the web joined by a dashed path, with no translator drawn.",
+      "animation": "A request goes up from the smartphone and a page comes back down, then a tick on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.2,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Two stacks, one bridge",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "g",
+            "kind": "server",
+            "label": "Gateway"
+          },
+          {
+            "id": "w",
+            "kind": "internet",
+            "label": "Web"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "g",
+            "label": "WAP 1.x stack",
+            "text": "Phone side"
+          },
+          {
+            "t": 1.6,
+            "from": "g",
+            "to": "w",
+            "label": "HTTP + TCP/IP",
+            "text": "Web side"
+          },
+          {
+            "t": 3.1,
+            "from": "p",
+            "to": "g",
+            "label": "Compact content",
+            "text": "Could help the radio link"
+          }
+        ],
+        "traffic": true,
+        "duration": 5.2
+      },
+      "on_screen_text": "Bridge two stacks, and help the radio link",
+      "visual": "Phone, gateway and web in a row, with bars showing each protocol stack and the compact content on the phone side.",
+      "animation": "The WAP bar draws first, then the web bar, then the compact content bar on the phone side.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "topic_id": "T138",
+  "inputs_hash": "sha256:61c016d7413c13757332c2cb4d77c7674fd0cf0778f8579f24c000909720100b",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "What mainly separates the UMTS QoS classes is how delay-sensitive the traffic is. Conversational is for very delay-sensitive traffic, and Background is the most delay-insensitive.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: Quality of Service (QoS) concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.3, PDF page 16",
+        "excerpt": "the main distinguishing factor between these qos classes is how delay sensitive the traffic is: conversational class is meant for traffic which is very delay sensitive while background class is the most delay insensitive traffic class.",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS Services and Applications (Salonen, Toskala, Holma)",
+          "publication": "Book chapter hosted by University of Siena",
+          "type": "book",
+          "url": "https://www3.diism.unisi.it/~giambene/reti_di_telecomunicazioni_materiale/materiale_didattico/Vecchio_Ordinamento_e_Specialistica/UMTS_Services.pdf",
+          "locator": "clause 2.3, PDF page 3",
+          "excerpt": "in umts four traffic classes have been identified: — — — — conversational, streaming, interactive, and background classes. the main distinguishing factor between these classes is how delay-sensitive the traffic is",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Traffic class (conversational, streaming, interactive, background) is itself an attribute of the UMTS bearer service. It states the type of application the bearer is optimised for.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: Quality of Service (QoS) concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.4.3.1, PDF page 18",
+        "excerpt": "traffic class ('conversational', 'streaming', 'interactive', 'background') definition: type of application for which the umts bearer service is optimised",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS Services and Applications (Salonen, Toskala, Holma)",
+          "publication": "Book chapter hosted by University of Siena",
+          "type": "book",
+          "url": "https://www3.diism.unisi.it/~giambene/reti_di_telecomunicazioni_materiale/materiale_didattico/Vecchio_Ordinamento_e_Specialistica/UMTS_Services.pdf",
+          "locator": "chapter 2 introduction, PDF page 1",
+          "excerpt": "attributes that define the characteristics of the transfer may include throughput, transfer delay and data error rate.",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "One kind of application can fall in two classes: interactive e-mail is an example for the Interactive class, while background download of e-mails is an example for the Background class.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: Quality of Service (QoS) concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.3, PDF page 16",
+        "excerpt": "interactive class is mainly used by interactive applications, e.g. interactive email or interactive web browsing, while background class is meant for background traffic, e.g. background download of emails or background file downloading.",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS Services and Applications (Salonen, Toskala, Holma)",
+          "publication": "Book chapter hosted by University of Siena",
+          "type": "book",
+          "url": "https://www3.diism.unisi.it/~giambene/reti_di_telecomunicazioni_materiale/materiale_didattico/Vecchio_Ordinamento_e_Specialistica/UMTS_Services.pdf",
+          "locator": "clause 2.3.4, PDF page 11",
+          "excerpt": "data traffic of applications such as e-mail delivery, sms, downloading of databases and reception of measurement records can be delivered background since such applications do not require immediate action.",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The classes carry different kinds of promise. An Interactive bearer is handled by relative priority and gives no quality guarantees; its actual quality depends on system load.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: Quality of Service (QoS) concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "clause 6.4.3, traffic handling priority, PDF page 21",
+        "excerpt": "it is principally impossible to combine this relative approach with attributes specifying delay, bitrate, packet loss etc, so an interactive bearer gives no quality guarantees, and the actual bearer quality will depend on the load of the system",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "One streaming app can need more than one kind of bearer. In 3GPP's example for the packet-switched streaming service, RTSP control and HTTP use an interactive bearer, while RTP/RTCP media and control traffic is carried over other bearers.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 26.937: Transparent end-to-end packet switched streaming service (PSS); RTP usage model",
+        "publication": "ETSI TR 126 937",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/126900_126999/126937/17.00.00_60/tr_126937v170000p.pdf",
+        "locator": "clause 6.4.1.3, PDF page 25",
+        "excerpt": "rtsp and http traffic would need for example an interactive bearer at 8/16/32 kbps for downlink and uplink. rtp and rtcp traffic would be, for example, carried over bearers of 16/32/64/128 kbps in downlink and 8/16 kbps in uplink.",
+        "version": "17.0.0",
+        "release": "Rel-17",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:a3af111f96a7ddb07298a8ee29c9fc7dbba9ba8ffefaa730723d6f66f1805981"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c06",
+      "text": "Telnet appears in TS 22.105's table of conversational / real-time end-user performance expectations, although TS 23.107 lists Telnet among the applications mainly meant for the Interactive and Background classes (same page as c03).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.105: Services and service capabilities",
+        "publication": "ETSI TS 122 105",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+        "locator": "Table 1, PDF page 16",
+        "excerpt": "table 1: end-user performance expectations - conversational / real-time services medium audio degree of symmetry data rate conversational voice two-way 4-25 kb/s video videophone two-way 32-384 kb/s data telemetry - two-way control interactive games telnet two-way <28.8 kb/s",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:64b36b7f269cc0048bad834638fb106c557340a38a978f6f5522b4e611510d18"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "A category name does not fix the requirement: what interactive games need depends heavily on the specific game, and demanding ones require very short delays.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.105: Services and service capabilities",
+        "publication": "ETSI TS 122 105",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+        "locator": "Annex B.2.1, interactive games, PDF page 28",
+        "excerpt": "requirements for interactive games are obviously very dependent on the specific game, but it is clear that demanding applications will require very short delays",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:64b36b7f269cc0048bad834638fb106c557340a38a978f6f5522b4e611510d18"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS Services and Applications (Salonen, Toskala, Holma)",
+          "publication": "Book chapter hosted by University of Siena",
+          "type": "book",
+          "url": "https://www3.diism.unisi.it/~giambene/reti_di_telecomunicazioni_materiale/materiale_didattico/Vecchio_Ordinamento_e_Specialistica/UMTS_Services.pdf",
+          "locator": "clause 2.3.3.1, PDF page 11",
+          "excerpt": "depending on the nature of a game, i.e. how intensive data transfer is, it may rather belong to the conversational class due to high requirements for the maximum allowed end-to-end delay.",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"Each app has one fixed class.\" E-mail appears under both Interactive and Background (c03), and a streaming app's control and media traffic can use different bearers (c05).",
+    "\"The classes are app categories such as voice, video, web and mail.\" The spec separates them mainly by delay sensitivity (c01). The apps named are examples.",
+    "Overcorrecting to \"classes have nothing to do with apps\" is also wrong. TS 23.107 defines the class attribute by type of application, and says conversational real-time services such as video telephony should be carried in Conversational class.",
+    "\"Interactive is a guaranteed fast lane.\" It has relative priority but no quality guarantees (c04).",
+    "\"Streaming class is for anything called video.\" Video telephony is the spec's example for Conversational, not Streaming (TS 23.107 clause 6.3, PDF page 16)."
+  ],
+  "surprising_facts": [
+    "Telnet sits in TS 22.105's conversational / real-time performance table but among TS 23.107's traditional Internet apps for Interactive and Background (c06).",
+    "A textbook by Holma and co-authors says a game may belong to Interactive or to Conversational, depending on how intensive its data transfer is (c07 cross-check).",
+    "An Interactive bearer, the one used for web browsing, gets no quality guarantees at all in Rel-99 (c04)."
+  ],
+  "visual_opportunities": [
+    "Four lanes ordered on one delay-sensitivity axis: Conversational, Streaming, Interactive, Background. Label them as bearer classes, not app icons.",
+    "An envelope (e-mail) splits into two paths: reading it live goes to Interactive, a background download goes to Background.",
+    "A single streaming phone with two pipes: a thin RTSP control pipe marked Interactive and a media pipe for RTP. Do not label the media pipe as 'guaranteed' from c05 alone.",
+    "A game icon sliding between Interactive and Conversational as the required delay tightens, shown as 'depends on the game'.",
+    "A bearer drawn as a tag card with attributes, the first line being 'Traffic class'."
+  ]
+}

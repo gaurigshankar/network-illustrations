@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "topic_id": "T122",
+  "inputs_hash": "sha256:ff08f6b6d8fc497ad6f8f1e165602614629595df8f1e9627b899df17aea3dada",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "blocker",
+          "beat_id": "b05",
+          "issue": "This identifies Tokyo in 2001 as the start of commercial 3G. The cited ITU article also reports an earlier commercial 3G cdma2000 service in South Korea in October 2000. The timeline title “3G started first” is valid relative to EDGE, but the Tokyo card should identify the specific service.",
+          "fix": "NTT DoCoMo launched commercial W-CDMA 3G service in Tokyo in October 2001. The first commercial EDGE network launched in June 2003. Label the first card “October 2001: FOMA 3G.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "blocker",
+          "beat_id": "b01",
+          "issue": "Both the YouTube and Instagram descriptions imply that commercial 3G began in Tokyo. ITU reports an earlier commercial 3G cdma2000 service in South Korea.",
+          "fix": "NTT DoCoMo launched its commercial W-CDMA 3G service in the Tokyo area in October 2001, before the first commercial EDGE network in June 2003.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The illustrated route starts at the GGSN and ends at the phone, making the gateway appear to be the remote endpoint. The GGSN connects the packet core to external packet-switched networks; it is not generally the originating or destination application endpoint.",
+          "fix": "Add a data-network or remote-endpoint node beyond the GGSN and show the packet route to and from it. Alternatively, label the depicted route “Packets through the GPRS core” and avoid calling that partial route end to end.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The unconditional wording and the changing two-part bar imply that the entire channel pool must be dynamically divided. Dynamic sharing is supported, but operators may also dedicate physical resources permanently or temporarily to GPRS.",
+          "fix": "The cell can dynamically share radio resources between GPRS and circuit-switched services. Adjust the bar label to “Radio resources can be shared dynamically.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The YouTube description states dynamic allocation as unconditional, although physical resources can also be dedicated to GPRS.",
+          "fix": "the cell can dynamically share radio resources between GPRS and circuit-switched services",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "This on-screen statement generalizes packet transfer to all 2G data. GSM also supports circuit-switched data; the packet claim applies to the GPRS service illustrated here.",
+          "fix": "GPRS data goes as packets",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "“Not over circuits” is broader than the cited claim. GPRS avoids a circuit-switched connection for the subscriber’s packet service, but packet traffic can still travel over reserved transmission channels in the underlying network.",
+          "fix": "So 2G could carry data as packets on shared channels, without a dedicated circuit-switched connection for each user.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The 'Circuit' label under the larger share is tiny, about half the size of 'GPRS', and is hard to read on a phone. The 'Data network' label (b02) and 'Our 2G GPRS' label (b06) are similarly small next to their neighbouring labels.",
+          "fix": "Set 'Circuit' to the same size as 'GPRS'. Enlarge 'Data network' and 'Our 2G GPRS' to match the other node labels, wrapping onto two lines if needed.",
+          "status": "open"
+        },
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The circuit side is drawn in teal in b01, but in b03 teal is the GPRS share and the circuit share is blue, the colour used for the packet path in b01, b02 and b06. The same colour swaps meaning between beats.",
+          "fix": "Keep one colour for circuit and one for packet/GPRS across b01 and b03: circuit share in the circuit-side teal, GPRS share in the packet blue.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f10",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "In the second b06 tile the tick sits on the 2G cell, although it is meant to land on our phone. It reads as approving the cell, and it does not mirror the question mark on the phone in b01 that it should answer.",
+          "fix": "Anchor the tick to 'Our 2G GPRS' phone, in the same position as the question mark in b01.",
+          "status": "open"
+        },
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The words say 'shared channels', but each phone has its own separate line to the cell, and ours is lit while the other is dim. This can look like a dedicated line per phone.",
+          "fix": "Draw one common channel segment from the cell that both phones branch into, and send both packets along that same segment.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

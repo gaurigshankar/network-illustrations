@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T136",
+  "inputs_hash": "sha256:9dd2758bd35179e52163d1bb3959ee75dfa18ec9d6ef156db874d7f3f1bd23d0",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "You open a web page on a GPRS phone, then read it. What happens to the radio channel meanwhile?",
+      "framework": "Everyday situation with a real question",
+      "payoff_beat": "While you read, the shared channel can carry data for others.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your page has loaded and you are reading. Who can use the radio channel now?",
+      "framework": "Direct question",
+      "payoff_beat": "Other phones sharing the packet data channel can use it.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Web browsing can come in bursts, with pauses for reading. How can a radio network use those pauses?",
+      "framework": "Problem and question",
+      "payoff_beat": "Several phones normally share the channel, and each data flow is temporary.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Several phones, one packet data channel. Why does that suit web browsing?",
+      "framework": "Contrast and question",
+      "payoff_beat": "Web traffic can be bursty, so others can use the channel during the gaps.",
+      "supporting_claim_ids": [
+        "c02",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: why was GPRS a good fit for bursty data?",
+      "framework": "Interview question",
+      "payoff_beat": "Phones normally share the channel, and a data flow is kept only while a transfer lasts.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one reader's pause from question to answer. The burst and reading time set up the problem and are attributed to the ETSI model, the shared channel and temporary flow explain it, and the last beat answers the hook. The Release 99 scope is spoken with the channel fact, and 'normally' covers the Dual Transfer Mode exception. The flow is tied to a transfer, not to a whole web page. The 3G shared channel claim (c06) is left out to keep one idea."
+}

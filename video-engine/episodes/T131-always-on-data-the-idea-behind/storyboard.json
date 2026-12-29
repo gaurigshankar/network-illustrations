@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "topic_id": "T131",
+  "inputs_hash": "sha256:9396ae0ed4696b15df83604837f3f1a4b611c9adb4804bbf880fb4f79fa76b8d",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about which state is kept and which connections are released, not about places or radio paths."
+  },
+  "cover": {
+    "title_text": "Radio released. Is the data session gone?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Session gone too?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            0,
+            2.5
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            0,
+            0.5
+          ]
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "at": [
+            2,
+            0.5
+          ]
+        },
+        {
+          "id": "g",
+          "kind": "ggsn",
+          "at": [
+            2,
+            2.5
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "s",
+          "to": "g"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "s",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "g",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.6,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "Session gone too?",
+        "labels": [
+          "Phone",
+          "Radio",
+          "Session"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 1.5,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 2.5,
+                "color": "amber",
+                "blink": true
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Radio link up"
+          },
+          {
+            "t": 1.5,
+            "text": "Radio link released"
+          },
+          {
+            "t": 2.7,
+            "text": "Data session: ?"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "Radio link released. Data session gone?",
+      "visual": "Status lamps for the phone, its radio link and its data session.",
+      "animation": "The radio lamp goes dark at 1.5 s, then the session lamp starts blinking amber as an open question.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 8.1,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Release 99 UMTS",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN"
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN"
+          }
+        ],
+        "links": false,
+        "spans": [
+          {
+            "t": 2.4,
+            "from": "p",
+            "to": "g",
+            "label": "PDP context",
+            "text": "State for routing packets"
+          }
+        ],
+        "traffic": false,
+        "duration": 8.1
+      },
+      "on_screen_text": "The data session is a PDP context",
+      "visual": "Phone, SGSN and GGSN in a row, with one bar marked PDP context covering them.",
+      "animation": "The three holders appear first, then the PDP context bar stretches from the phone to the GGSN.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "User goes quiet",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "s",
+            "label": "Iu"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.8,
+            "route": [
+              "r",
+              "s"
+            ],
+            "text": "RNC can ask: release Iu",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "The RNC can ask to release Iu",
+      "visual": "The path from phone through Node B and RNC to the SGSN and GGSN, with the Iu link between RNC and SGSN.",
+      "animation": "The map sits quiet, then a request travels from the RNC to the SGSN.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "What is released?",
+        "note": "Background or interactive traffic",
+        "labels": [
+          "Iu",
+          "RAB",
+          "PDP ctx"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 0.5,
+                "color": "off"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              },
+              {
+                "t": 1.1,
+                "color": "off"
+              },
+              {
+                "t": 5.6,
+                "color": "amber",
+                "blink": true
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "green"
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.3,
+            "text": "Radio access bearers go"
+          },
+          {
+            "t": 2.4,
+            "text": "Core can keep the context"
+          },
+          {
+            "t": 4.4,
+            "text": "Context unchanged"
+          },
+          {
+            "t": 5.6,
+            "text": "Bearers can return later"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Bearers go. The context can stay.",
+      "visual": "Lamps for the Iu connection, the radio access bearer and the PDP context.",
+      "animation": "The Iu and RAB lamps go dark while the context lamp stays green, then the RAB lamp blinks amber to show it can return.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99: it can stay",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.3,
+            "node": "p",
+            "kind": "ok"
+          },
+          {
+            "t": 2.7,
+            "node": "s",
+            "kind": "ok"
+          },
+          {
+            "t": 3.1,
+            "node": "g",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "Not necessarily: the session can stay",
+      "visual": "The same map with no radio link and no Iu connection, and ticks on the phone, SGSN and GGSN that hold the context.",
+      "animation": "Ticks land one by one on the phone, SGSN and GGSN, while the radio and Iu links stay absent.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    }
+  ]
+}

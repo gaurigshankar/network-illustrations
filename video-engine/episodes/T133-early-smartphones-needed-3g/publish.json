@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T133",
+  "inputs_hash": "sha256:fbc93532bd3ffab832f5256a8c2ae9dea0952ebde8372780b6fc722ab021c83c",
+  "titles": [
+    "Why 3G Suited Early Smartphones Better Than 2G",
+    "3G vs 2G: Browsing During a Phone Call",
+    "3G PS/CS Mode: Calls and Data at the Same Time"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 3G, a phone in PS/CS mode can run a call and packet data together, like GPRS class A, while a 2G class B phone handles one at a time. The specified maximum packet rate is also higher: about 2 megabits per second, against about 384 kilobits per second on GSM EDGE. 2G worked too, but 3G suited smartphones better.\n\nThis is simplified: the rates are specification figures, not typical speeds.\n\nSources: 3GPP TS 23.107, TS 22.105 and TS 23.060 (Release 99).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 3G, a phone in PS/CS mode can run a call and packet data together. A 2G class B phone handles one at a time. 2G worked too, but 3G suited smartphones better."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#GPRS",
+    "#Telecom",
+    "#3GPP",
+    "#MobileNetworks",
+    "#NetworkEngineer",
+    "#HopByBit"
+  ],
+  "pinned_comment": "Scope note: this covers Release 99. The 2G limit shown is for a class B phone; the spec calls 3G PS/CS mode equivalent to GPRS class A. The rates are maximums stated in the specification, not typical speeds.",
+  "engagement_question": "How would you explain the difference between GPRS class A and class B in an interview?",
+  "references": [
+    "3GPP TS 23.107: QoS Concept and Architecture, clause 6.3.3, PDF page 17: https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+    "WCDMA for UMTS, Third Edition (Holma, Toskala), clause on UMTS QoS classes, PDF page 63: https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+    "3GPP QoS Model for Networks Using 3GPP QoS Classes (draft-jeong-nsis-3gpp-qosm-01), introductory description of the QoS classes: https://datatracker.ietf.org/doc/html/draft-jeong-nsis-3gpp-qosm-01",
+    "3GPP TS 22.105: Services and service capabilities, clause 10 Access dependent services and features, PDF page 24: https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.09.00_60/ts_122105v030900p.pdf",
+    "High Performance Browser Networking: Mobile Networks, section on 2G/EDGE history: https://hpbn.co/mobile-networks/",
+    "What is UMTS / WCDMA, section 3G UMTS capabilities: https://www.electronics-notes.com/articles/connectivity/3g-umts/what-is-umts-wcdma-tutorial.php",
+    "3GPP TS 23.060: GPRS Service description, Stage 2, clause 5.4.6 Mobile stations (UMTS only), PDF page 25: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "WCDMA for UMTS, Third Edition (Holma, Toskala), UE radio access capability classes, PDF page 71: https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+    "3GPP TS 23.060: GPRS Service description, Stage 2, clause 5.4.5 Mobile stations (GSM only), PDF page 24: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "What happens to an incoming voice call during a GPRS data session?, answer text: https://www.samsung.com/africa_en/support/mobile-devices/what-happens-to-an-incoming-voice-call-during-a-gprs-data-session/",
+    "GPRS - Mobile Station Classes, section Class B: https://ftp.tutorialspoint.com/gprs/gprs_ms_classes.htm"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T133-early-smartphones-needed-3g/20261229T064249Z-8450a8/cover.png"
+}

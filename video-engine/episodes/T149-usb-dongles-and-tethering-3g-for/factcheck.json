@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "topic_id": "T149",
+  "content_hash": "sha256:3b76203a83ad538901f7d71470ba3b0d081a3ab8a6394911bc9a43ea5e04226a",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 2,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "The modem, not the laptop, talks to the network",
+          "problem": "This implies the laptop does not communicate with the network. The modem handles packet-service attachment and PDP context activation, but the laptop can exchange IP traffic with the network through the modem once the context is active.",
+          "correction": "The modem handles mobile-network setup; the laptop sends data through it.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+          "locator": "3GPP TS 27.060 V3.8.0, clause 12.2.1.1, printed page 25, PDF page 26",
+          "source_quote": "IP-based sessions, for example the File Transfer Protocol (FTP), may be initiated from either end once the context is active.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says IP-based sessions may be initiated from either end once the context is active, so the b05 on-screen text 'The modem, not the laptop, talks to the network' is too broad. c04 supports it for the setup steps only. This is a picture label, so the storyboard step should narrow it, for example to 'The modem handles the network setup'. The second half of the proposed correction (laptop sends data through it) is not needed on screen. The narration already limits itself to attach and context activation, so the story is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "The modem, not the laptop, talks to the network",
+          "problem": "The modem handles packet-service attach and PDP context activation, but the laptop can exchange IP packets with network destinations through the modem. The wording incorrectly excludes the laptop from communicating with the network.",
+          "correction": "The modem handles attach and PDP context activation with the mobile network.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+          "locator": "3GPP TS 27.060 V3.8.0, clause 12.2.1.1, PDF page 26",
+          "source_quote": "TE <-> MT <-> network: IP packets may now be transferred.",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "This is a picture text problem in b05, not a narration problem. The checker's quote was not verified, so the decision rests on the c04 excerpt, which shows only that the MT performs the PS-attach and IP context activation with the network. It does not support a blanket statement that the laptop does not talk to the network. The storyboard step should replace the on-screen text with wording limited to setup, such as 'The modem handles attach and context activation'. The narration already says only this, so the story is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b06",
+          "severity": "minor",
+          "quote": "Attach",
+          "problem": "The timeline presents attach as a step in every connection, although the modem performs it only if it is not already attached. The preceding beat states the condition, but the recap drops it.",
+          "correction": "Attach if needed",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/127000_127099/127060/03.08.00_60/ts_127060v030800p.pdf",
+          "locator": "3GPP TS 27.060 V3.8.0, clause 12.2.1.1, PDF page 26",
+          "source_quote": "MT performs the PS-attach procedure if the MT is not currently attached",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and the c04 excerpt both make attach conditional on the MT not being currently attached. The b06 block labelled 'Attach' drops that condition. The storyboard step should label it 'Attach if needed' or remove the block. The b05 narration already says 'attaches if needed' and the b06 narration does not mention attach, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c03",
+    "c06",
+    "c07"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it acceptable to call the mobile termination (MT) a 'mobile modem' throughout?",
+    "CONNECT is returned to the computer in reply to the dial command. Does the wording avoid implying that the IP context is already active at that point?",
+    "The topic mentions USB dongles, but TS 27.060 does not name USB in its interface list. Should the visuals show a generic modem, or is a USB dongle acceptable as an illustration?"
+  ]
+}

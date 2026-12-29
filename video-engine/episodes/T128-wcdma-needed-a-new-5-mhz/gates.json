@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "topic_id": "T128",
+  "slug": "wcdma-needed-a-new-5-mhz",
+  "gates": {
+    "script": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "topic_id": "T148",
+  "inputs_hash": "sha256:bee9c5aff839d058beb0085a0cae9818d1233b132b265672e450490ab4c05779",
+  "learning_outcome": "Explain that HSPA names two 3G FDD upgrades, one per direction, and that HSDPA was designed to work in networks where some cells had not been upgraded.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "How could a 3G network get faster data without upgrading every cell at once?",
+      "claim_ids": [
+        "c02",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 7 FDD, HSPA names two upgrades: HSDPA for downlink, and Enhanced Uplink.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "HSPA",
+          "say": "H S P A"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "HSDPA aimed for higher throughput, less delay and high peak rates. Enhanced Uplink aimed for more capacity and throughput, with less delay.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "With HSDPA, new scheduling and hybrid ARQ functions sit in the base station, the Node B.",
+      "claim_ids": [
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "ARQ",
+          "say": "A R Q"
+        },
+        {
+          "term": "Node B",
+          "say": "node B"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "HSDPA was designed to work alongside cells without it, keeping the Release 99 layer split where possible.",
+      "claim_ids": [
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    }
+  ]
+}

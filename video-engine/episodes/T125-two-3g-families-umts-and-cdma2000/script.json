@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "topic_id": "T125",
+  "inputs_hash": "sha256:41f1eedb470ceed94bb5b78dc81ef018ab1cc3b4be752685e25d53f6dab72160",
+  "learning_outcome": "Explain that UMTS and CDMA2000 both use CDMA but are different 3G systems, with different specification bodies, carrier widths, chip rates and core network bases.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Two 3G families both use CDMA. So are they the same system?",
+      "claim_ids": [
+        "c03",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "CDMA",
+          "say": "C D M A"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "UMTS is one family. Its FDD radio, WCDMA, is specified in 3GPP. CDMA2000 comes from another partnership, 3GPP2.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "CDMA2000",
+          "say": "C D M A two thousand"
+        },
+        {
+          "term": "3GPP2",
+          "say": "three G P P two"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "WCDMA spreads over about 5 megahertz, at 3.84 megachips per second. The CDMA2000 downlink uses 1.25 megahertz carriers, at 1.2288 megachips per second.",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "CDMA2000",
+          "say": "C D M A two thousand"
+        },
+        {
+          "term": "3.84",
+          "say": "three point eight four"
+        },
+        {
+          "term": "1.25",
+          "say": "one point two five"
+        },
+        {
+          "term": "1.2288",
+          "say": "one point two two eight eight"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "The core networks normally have different bases: evolved GSM-MAP for UMTS, evolved ANSI-41 and IP for CDMA2000.",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "GSM-MAP",
+          "say": "G S M map"
+        },
+        {
+          "term": "MAP",
+          "say": "map"
+        },
+        {
+          "term": "ANSI-41",
+          "say": "an-see forty-one"
+        },
+        {
+          "term": "ANSI",
+          "say": "an-see"
+        },
+        {
+          "term": "CDMA2000",
+          "say": "C D M A two thousand"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So no: both use CDMA, but they are two different systems.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "CDMA",
+          "say": "C D M A"
+        }
+      ]
+    }
+  ]
+}

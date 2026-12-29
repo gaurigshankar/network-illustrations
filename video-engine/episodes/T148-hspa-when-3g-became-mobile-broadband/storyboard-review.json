@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "T148",
+  "inputs_hash": "sha256:cf145f772a25ad92c9bc4ed893e055f6d690d9fc0ba54f8b8c760aed357a5d34",
+  "round": 1,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "5/5"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The goal lines in cards 1 and 3 are very small, while those in cards 2 and 4 are much larger. The fourth card's title is also smaller than the other titles. The goals are the content of this beat and are hard to read on a phone.",
+          "fix": "Use one title size and one larger goal size on all four cards, wrapping the longer goal lines onto two lines.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The 'New: MAC-hs' label sits on the dashed box border, leaving a stray dash fragment at its left. The RNC link runs into the box just beside it, so the label looks cramped.",
+          "fix": "Move the label fully above the dashed box with a small gap, and end the RNC link outside the label area.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The 'HSDPA cell' label is noticeably smaller than the two 'No HSDPA' labels, so the upgraded cell, which is the focus, has the weakest label.",
+          "fix": "Set all three cell labels to the same size, wrapping 'HSDPA cell' onto two lines if needed.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "At 4.53s the lit path, with a '?' packet, runs from Cell C to its phone while Cell A is dimmed. The motion list has data going down from Cell A, then question marks on B and C. A viewer may read C as the cell that already gets data.",
+          "fix": "Keep Cell A and its phone lit as the upgraded example. Put only the '?' badges on B and C, with no active data link or packet under C.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The beat is a stack of four text cards titled 'HSDPA also' and 'Enhanced Uplink too', joined by a connector line that suggests a sequence of steps. The narration only compares two sets of goals.",
+          "fix": "Use two cards, one per upgrade with a downlink or uplink arrow, and light each goal chip as it is spoken. Remove the connector line.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

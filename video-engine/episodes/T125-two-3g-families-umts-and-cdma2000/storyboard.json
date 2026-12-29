@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "topic_id": "T125",
+  "inputs_hash": "sha256:7cd20a86e35f13f3bca8d3df82e17e7ece0ae0918660ae6695c7954f1bd6f51f",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script compares two systems by their specification bodies, bandwidths, chip rates and core network bases."
+  },
+  "cover": {
+    "title_text": "Both use CDMA. Same system?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Same 3G system?",
+      "nodes": [
+        {
+          "id": "tu",
+          "kind": "tower",
+          "label": "UMTS",
+          "at": [
+            0.5,
+            0.8
+          ],
+          "t": 0
+        },
+        {
+          "id": "tc",
+          "kind": "tower",
+          "label": "CDMA2000",
+          "at": [
+            1.5,
+            0.8
+          ],
+          "t": 0
+        },
+        {
+          "id": "pu",
+          "kind": "phone",
+          "label": "CDMA",
+          "at": [
+            0.5,
+            2.4
+          ],
+          "t": 0
+        },
+        {
+          "id": "pc",
+          "kind": "phone",
+          "label": "CDMA",
+          "at": [
+            1.5,
+            2.4
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "tu",
+          "to": "pu"
+        },
+        {
+          "from": "tc",
+          "to": "pc"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "tu",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "tc",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Two 3G families",
+        "nodes": [
+          {
+            "id": "tu",
+            "kind": "tower",
+            "label": "UMTS",
+            "at": [
+              0.5,
+              0.8
+            ],
+            "t": 0
+          },
+          {
+            "id": "tc",
+            "kind": "tower",
+            "label": "CDMA2000",
+            "at": [
+              1.5,
+              0.8
+            ],
+            "t": 0
+          },
+          {
+            "id": "pu",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0.5,
+              2.4
+            ],
+            "t": 0
+          },
+          {
+            "id": "pc",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1.5,
+              2.4
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "tu",
+            "to": "pu"
+          },
+          {
+            "from": "tc",
+            "to": "pc"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "tu",
+              "pu"
+            ],
+            "text": "This one uses CDMA",
+            "kind": "packet"
+          },
+          {
+            "t": 1.8,
+            "route": [
+              "tc",
+              "pc"
+            ],
+            "text": "This one uses CDMA too",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3,
+            "node": "tu",
+            "kind": "ask"
+          },
+          {
+            "t": 3,
+            "node": "tc",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "Both use CDMA. Same system?",
+      "visual": "Two separate base stations, UMTS and CDMA2000, each serving its own phone, then question marks on both.",
+      "animation": "A downlink pulse runs on each pair in turn, then both towers get a question mark.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Who specifies each",
+        "nodes": [
+          {
+            "id": "tu",
+            "kind": "tower",
+            "label": "UMTS",
+            "at": [
+              0.5,
+              0.8
+            ],
+            "t": 0
+          },
+          {
+            "id": "tc",
+            "kind": "tower",
+            "label": "CDMA2000",
+            "at": [
+              1.5,
+              0.8
+            ],
+            "t": 0
+          },
+          {
+            "id": "pu",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0.5,
+              2.4
+            ],
+            "t": 0
+          },
+          {
+            "id": "pc",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1.5,
+              2.4
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "tu",
+            "to": "pu"
+          },
+          {
+            "from": "tc",
+            "to": "pc"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "tu",
+              "pu"
+            ],
+            "text": "UMTS is one family",
+            "kind": "packet"
+          },
+          {
+            "t": 2.2,
+            "route": [
+              "tu",
+              "pu"
+            ],
+            "text": "FDD radio WCDMA: 3GPP",
+            "kind": "packet"
+          },
+          {
+            "t": 4.9,
+            "route": [
+              "tc",
+              "pc"
+            ],
+            "text": "CDMA2000: 3GPP2",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7.6
+      },
+      "on_screen_text": "Two partnerships: 3GPP and 3GPP2",
+      "visual": "The same two radio systems side by side, with the banner naming which partnership specifies the one that is lit.",
+      "animation": "The UMTS pair lights for UMTS and its WCDMA radio in 3GPP, then the CDMA2000 pair lights for 3GPP2.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 11,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Width and chip rate",
+        "nodes": [
+          {
+            "id": "tu",
+            "kind": "tower",
+            "label": "UMTS",
+            "at": [
+              0.5,
+              0.8
+            ],
+            "t": 0
+          },
+          {
+            "id": "tc",
+            "kind": "tower",
+            "label": "CDMA2000",
+            "at": [
+              1.5,
+              0.8
+            ],
+            "t": 0
+          },
+          {
+            "id": "pu",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0.5,
+              2.4
+            ],
+            "t": 0
+          },
+          {
+            "id": "pc",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              1.5,
+              2.4
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "tu",
+            "to": "pu",
+            "label": "about 5 MHz"
+          },
+          {
+            "from": "tc",
+            "to": "pc",
+            "label": "1.25 MHz"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "tu",
+              "pu"
+            ],
+            "text": "WCDMA: about 5 MHz",
+            "kind": "packet"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "tu",
+              "pu"
+            ],
+            "text": "WCDMA: 3.84 Mchip/s",
+            "kind": "packet"
+          },
+          {
+            "t": 5.2,
+            "route": [
+              "tc",
+              "pc"
+            ],
+            "text": "DL: 1.25 MHz per carrier",
+            "kind": "packet"
+          },
+          {
+            "t": 8,
+            "route": [
+              "tc",
+              "pc"
+            ],
+            "text": "CDMA2000 DL: 1.2288 Mchip/s",
+            "kind": "packet"
+          }
+        ],
+        "duration": 11
+      },
+      "on_screen_text": "Different widths, different chip rates",
+      "visual": "The two systems side by side, the radio links labelled about 5 MHz for WCDMA and 1.25 MHz for CDMA2000, with the banner saying the latter is per carrier and giving each chip rate.",
+      "animation": "Downlink pulses run on the UMTS link for its width and chip rate, then on the CDMA2000 link for its per-carrier downlink width and chip rate.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 9.6,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Core network bases",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "Core networks",
+            "detail": "Normally different bases"
+          },
+          {
+            "t": 3.2,
+            "label": "UMTS",
+            "detail": "Evolved GSM-MAP-based core"
+          },
+          {
+            "t": 5.8,
+            "label": "CDMA2000",
+            "detail": "Evolved ANSI-41 and IP core"
+          }
+        ],
+        "duration": 9.6
+      },
+      "on_screen_text": "Normally different core network bases",
+      "visual": "Comparison cards: UMTS with an evolved GSM-MAP-based core, CDMA2000 with an evolved ANSI-41 and IP-based core, with no nodes or paths drawn.",
+      "animation": "The heading card appears first, then the UMTS card and the CDMA2000 card light as each is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 4.6,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "No: not the same system",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Two systems",
+            "detail": "UMTS ≠ CDMA2000, both CDMA"
+          },
+          {
+            "t": 0.9,
+            "label": "Partnership",
+            "detail": "3GPP ≠ 3GPP2"
+          },
+          {
+            "t": 1.6,
+            "label": "Radio width",
+            "detail": "About 5 ≠ 1.25 MHz/carrier"
+          },
+          {
+            "t": 2.3,
+            "label": "Core base",
+            "detail": "GSM-MAP ≠ ANSI-41, normally"
+          }
+        ],
+        "focus": [
+          {
+            "t": 3.4,
+            "card": 0
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "No: shared CDMA, two different systems",
+      "visual": "Stacked cards with short headlines that sit well inside their borders: two systems (UMTS ≠ CDMA2000), then partnership, radio width and core base, each listing UMTS first and CDMA2000 second.",
+      "animation": "The verdict card appears, the three differences stack quickly beneath it, then the highlight returns to the Two systems card.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c07"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "topic_id": "T140",
+  "inputs_hash": "sha256:f88c97c8d5358fc82383c86fbc7204ac7abd9c30d371d3da1da5719817dcdf0e",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script explains core domains, resource allocation and which release brought what, not places or radio paths."
+  },
+  "cover": {
+    "title_text": "3G had packets. What did circuits give?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Voice on circuits?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "3G phone",
+          "at": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "u",
+          "kind": "rnc",
+          "label": "UTRAN",
+          "at": [
+            1,
+            1.9
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "msc",
+          "label": "MSC (CS)",
+          "at": [
+            0,
+            0.8
+          ]
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "label": "SGSN (PS)",
+          "at": [
+            2,
+            0.8
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "u"
+        },
+        {
+          "from": "u",
+          "to": "c"
+        },
+        {
+          "from": "u",
+          "to": "s"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "c",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "What can a circuit offer?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "u",
+            "kind": "rnc",
+            "label": "UTRAN",
+            "at": [
+              1,
+              1.9
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "MSC (CS)",
+            "at": [
+              0,
+              0.8
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN (PS)",
+            "at": [
+              2,
+              0.8
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "u"
+          },
+          {
+            "from": "u",
+            "to": "c"
+          },
+          {
+            "from": "u",
+            "to": "s"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "u",
+              "s"
+            ],
+            "text": "Release 99 had packet domain",
+            "kind": "packet"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "p",
+              "u",
+              "c"
+            ],
+            "text": "And a circuit for voice?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "s",
+            "kind": "ok"
+          },
+          {
+            "t": 4.2,
+            "node": "c",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Packets were there. What could a circuit offer?",
+      "visual": "A 3G phone connects through UTRAN to two core nodes: the MSC for circuits and the SGSN for packets.",
+      "animation": "The packet side is reached through UTRAN and ticked, then the path to the MSC lights and gets a question mark.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.6,
+      "scene_module": "net-map",
+      "params": {
+        "title": "CS and PS interfaces",
+        "labels": {
+          "towers": "Node B",
+          "rnc": "RNC",
+          "uu": "Uu",
+          "iub": "Iub",
+          "iucs": "Iu-CS",
+          "iups": "Iu-PS",
+          "cs": "CS core",
+          "ps": "PS core",
+          "utran": "UTRAN"
+        },
+        "reveal": {
+          "phones": 0,
+          "uu": 0,
+          "towers": 0,
+          "iub": 0,
+          "rnc": 0,
+          "utran": 0,
+          "iucs": 0,
+          "iups": 0,
+          "cs": 0,
+          "ps": 0
+        },
+        "focus": [
+          {
+            "t": 0.4,
+            "ids": [
+              "utran",
+              "rnc"
+            ]
+          },
+          {
+            "t": 2.8,
+            "ids": [
+              "rnc",
+              "iucs",
+              "cs"
+            ]
+          },
+          {
+            "t": 4.2,
+            "ids": [
+              "rnc",
+              "iups",
+              "ps"
+            ]
+          }
+        ],
+        "duration": 5.6
+      },
+      "on_screen_text": "Iu-CS to circuits, Iu-PS to packets",
+      "visual": "The 3G radio network with the RNC connected to the CS core and the PS core.",
+      "animation": "The radio network lights first, then the Iu-CS path, then the Iu-PS path.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 5.8,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "A circuit is held",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "CS call",
+            "group": "Dedicated resources"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.08,
+            "to": 0.3,
+            "kind": "down",
+            "label": "Setup",
+            "t": 0.4
+          },
+          {
+            "row": 0,
+            "from": 0.3,
+            "to": 0.52,
+            "kind": "down",
+            "label": "Held",
+            "t": 2.2
+          },
+          {
+            "row": 0,
+            "from": 0.52,
+            "to": 0.74,
+            "kind": "down",
+            "label": "Held",
+            "t": 3.2
+          },
+          {
+            "row": 0,
+            "from": 0.74,
+            "to": 0.92,
+            "kind": "down",
+            "label": "End",
+            "t": 4.4
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "text": "Allocated at setup"
+          },
+          {
+            "t": 2.2,
+            "text": "Held for the connection"
+          },
+          {
+            "t": 4.4,
+            "text": "Freed only at release"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "Reserved at setup, held until release",
+      "visual": "One line of time for a circuit-switched connection, filling with reserved blocks from setup to release.",
+      "animation": "Blocks appear one after another from setup to the end with no gap.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.7,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "PS-domain relocation",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "Release 99",
+            "detail": "Optimised for non-real-time"
+          },
+          {
+            "t": 5.2,
+            "label": "Release 4",
+            "detail": "Optimised for real-time"
+          }
+        ],
+        "duration": 7.7
+      },
+      "on_screen_text": "PS relocation: real-time optimisation came in Release 4",
+      "visual": "Two stacked cards about packet-domain relocation, a handover procedure: Release 99 optimised for non-real-time services, Release 4 optimised for real-time services.",
+      "animation": "The Release 99 card lights first, then the Release 4 card lights below it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c08",
+        "c09",
+        "c10"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 5.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "IMS, from Release 5",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "u",
+            "kind": "rnc",
+            "label": "UTRAN",
+            "at": [
+              0,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "server",
+            "label": "IMS",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "x",
+            "kind": "internet",
+            "label": "IP endpoint",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "u"
+          },
+          {
+            "from": "u",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          },
+          {
+            "from": "g",
+            "to": "i"
+          },
+          {
+            "from": "g",
+            "to": "x",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "p",
+              "u",
+              "s",
+              "g",
+              "i"
+            ],
+            "text": "Signalling over PS domain",
+            "kind": "ask"
+          },
+          {
+            "t": 3.4,
+            "route": [
+              "p",
+              "u",
+              "s",
+              "g",
+              "x"
+            ],
+            "text": "Example media path: over PS",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5.8
+      },
+      "on_screen_text": "From Release 5: IMS over packets",
+      "visual": "IMS signalling runs from the phone through UTRAN, SGSN and GGSN to IMS. A separate media path can run through the packet domain to the other IP endpoint without passing through the IMS signalling functions. This is one example: some services use IMS media functions.",
+      "animation": "A signalling message travels through the packet domain to IMS, then, as an example, media travels on a separate path through the packet domain to the other IP endpoint.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 6.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Then and later",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "u",
+            "kind": "rnc",
+            "label": "UTRAN",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "MSC (CS)",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN (PS)",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "i",
+            "kind": "server",
+            "label": "IMS",
+            "at": [
+              0.5,
+              0
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "u"
+          },
+          {
+            "from": "u",
+            "to": "c"
+          },
+          {
+            "from": "u",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          },
+          {
+            "from": "g",
+            "to": "i"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "u",
+              "c"
+            ],
+            "text": "Circuit: dedicated resources",
+            "kind": "ok"
+          },
+          {
+            "t": 3,
+            "route": [
+              "p",
+              "u",
+              "s"
+            ],
+            "text": "Real-time optimised later",
+            "kind": "packet"
+          },
+          {
+            "t": 4.8,
+            "route": [
+              "p",
+              "u",
+              "s",
+              "g",
+              "i"
+            ],
+            "text": "IMS: later, from Release 5",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.8,
+            "node": "c",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "Circuits: dedicated. Later: real-time PS relocation optimisation, IMS",
+      "visual": "The opening map with GGSN and IMS added: the circuit path is marked as the one with dedicated resources, then the packet side shows what came later.",
+      "animation": "The circuit path to the MSC is travelled and ticked, then the packet side for the later real-time relocation optimisation, then the path through SGSN and GGSN to IMS.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c06",
+        "c09",
+        "c10"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "topic_id": "T121",
+  "inputs_hash": "sha256:df17b3d28cb2bfe04ebba38400a15394c26b21b318ac0825d2699e51de51cd0b",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "blocker",
+          "beat_id": "b02",
+          "issue": "The diagram numbers GSM time slots from 1 to 8. GSM time-slot numbers run from 0 to 7.",
+          "fix": "Label the eight slots 0, 1, 2, 3, 4, 5, 6 and 7.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The slot can remain reserved without carrying useful web-page data, but calling the slot itself idle implies that nothing is transmitted. GSM traffic-channel organization also includes associated control signalling, so the distinction matters. The published text similarly says the slot sits idle.",
+          "fix": "Use “Reading: slot held, no page data” and, in the published text, “the slot remains reserved even when no page data is being transferred.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "The wording makes one full time slot sound inherent to every basic, single-channel data call. Release 99 also defines half-rate circuit-switched data traffic channels, for which two half-rate channels can share a time-slot position across frames. The same generalization appears in the YouTube text, Instagram text and key point.",
+          "fix": "For example, a single-channel, full-rate GSM data call uses one recurring time-slot position per TDMA frame. Apply the full-rate qualification to the on-screen label and published text as well.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The absence of a page download does not mean the GSM radio link carries nothing. During dedicated mode, the associated control channel carries signalling, including measurement reports, even when there is no page data.",
+          "fix": "Show no page-data transfer while the slot is held; allow for ongoing control signalling.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: the charts now use frequency: false, so no Frequency axis is drawn, and the second row of b02 is named as slot 2 of the same carrier. Keep the narration and all pictures as they are now.",
+          "fix": "The note asks for the narration and pictures to stay as they are. The narration already matches the charts: one of a carrier's eight time slots (c01, c08), held for the whole call (c02). No story text was changed.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: The pictures of b02, b04, b05 and b06 were set by hand; keep them exactly. The charts no longer have a Frequency axis (frequency: false), so rows are labelled lines over time and the call is shown only in slot 2 of the same carrier.",
+          "fix": "The pictures of b02, b04, b05 and b06 are to be kept exactly as set by hand, with frequency: false and the call shown only in slot 2 of the same carrier. This is a storyboard matter and nothing in the story conflicts with it, so the story is unchanged.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "This states the single-carrier arrangement as universal. GSM also permits frequency hopping, where successive slots for the channel use different carrier frequencies. The carrier-row picture is valid as a non-hopping example. The same unqualified wording appears in the YouTube published text.",
+          "fix": "In this non-hopping example, a basic full-rate GSM data call uses one slot position in each TDMA frame. Label the carrier illustration as a non-hopping example and apply the same qualification to the YouTube text.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f8",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The row labels 'Carrier' (b02) and 'Channel' (b05) are much smaller than the 'Call', 'Web' and 'Slot' labels, and are hard to read on a phone. The 'Page' text inside the burst blocks (b04, b06) is also small.",
+          "fix": "Set 'Carrier' and 'Channel' at the same size as the other row labels, narrowing the track if needed. Enlarge the 'Page' text, or widen the blocks to fit it.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f9",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The chip 'No page data; control runs' is cryptic. A cold viewer will not know what 'control runs' means, and it sits beside a moving envelope while the narration says nothing is downloading.",
+          "fix": "Reword the chip in plain words, for example 'Page loaded: only control messages'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

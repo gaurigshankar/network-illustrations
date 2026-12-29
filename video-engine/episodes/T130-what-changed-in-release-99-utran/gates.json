@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "topic_id": "T130",
+  "slug": "what-changed-in-release-99-utran",
+  "gates": {
+    "script": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

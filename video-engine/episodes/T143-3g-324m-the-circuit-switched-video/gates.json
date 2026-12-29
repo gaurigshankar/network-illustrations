@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "topic_id": "T143",
+  "slug": "3g-324m-the-circuit-switched-video",
+  "gates": {
+    "script": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "draft_render": {
+      "status": "pending"
+    },
+    "final_video": {
+      "status": "pending"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "topic_id": "T131",
+  "inputs_hash": "sha256:a77c3a520d01bd6dac41fa18fa096b374993e82e81818c6bc17db8a206568a9b",
+  "titles": [
+    "Always-On Data: What a PDP Context Keeps",
+    "PDP Context vs Radio Link in Release 99 UMTS",
+    "Can a PDP Context Stay Active Without a Radio Link?"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 UMTS, a data session is a PDP context: state in the phone, the SGSN and the GGSN for routing packets. When the user goes quiet, the RNC can ask to release the Iu connection, and the core can preserve the active context unchanged so that bearers can return later. This is simplified: it treats the data session and the PDP context as the same thing and follows one release case.\n\nSource: 3GPP TS 23.060 (Release 99).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 UMTS, a phone's data session is a PDP context, with state in the phone, the SGSN and the GGSN. The radio access bearers can be released while the core preserves that context. Always-on means the session can stay, even without a radio link."
+  },
+  "hashtags": [
+    "#telecom",
+    "#UMTS",
+    "#3G",
+    "#PDPcontext",
+    "#packetcore",
+    "#networkengineer",
+    "#telecominterview"
+  ],
+  "pinned_comment": "Scope: this describes Release 99 UMTS, based on 3GPP TS 23.060. An active PDP context may or may not have a radio access bearer established, so a missing bearer does not by itself prove the session is gone.",
+  "engagement_question": "How would you check whether a PDP context is still active after the radio link is released?",
+  "references": [
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 9.1.2, PDF page 119: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "RFC 3314: Recommendations for IPv6 in 3GPP Standards, section 1.5.2: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "SGSN Administration Guide, StarOS 21.28: SGSN overview, PDP context preservation: https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 6.1.2, note under Figure 17 (PMM state model), PDF page 37: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 9.2.3.4, PDF page 132: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "3GPP TS 23.060 (same clause, second half: what happens to the context), clause 9.2.3.4, PDF page 132 (same document, supports the second half of the claim): https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "SGSN Administration Guide, StarOS 21.28: SGSN overview, PDP context preservation, Iu release request: https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-28/sgsn-admin/21-28-sgsn-admin/m_sgsnoview.html",
+    "3GPP TS 23.060: GPRS; Service description; Stage 2, clause 9.2, PDF page 120: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T131-always-on-data-the-idea-behind/20261228T230235Z-bedeb2/cover.png"
+}

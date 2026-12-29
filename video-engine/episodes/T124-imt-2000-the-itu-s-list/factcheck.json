@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "topic_id": "T124",
+  "content_hash": "sha256:82e3f4181b3b4ce8c53d99630282b61370ca67e897784df7ba4b9fe91f16df25",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04, b05",
+          "severity": "major",
+          "quote": "UTRA",
+          "problem": "The diagrams show UTRA and UTRA TDD as separate interfaces, but UTRA is the broader name. The direct-spread interface is UTRA FDD; leaving off FDD makes the two labels overlap and obscures the distinction between the listed interfaces.",
+          "correction": "Replace the UTRA node label with “UTRA FDD” in both diagrams. Where the narration names this specific interface, say “UTRA FDD.”",
+          "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+          "locator": "Sections 5.1.1.1 and 5.3.1.1, printed pages 9 and 74",
+          "source_quote": "This interface is called the universal terrestrial radio access (UTRA) FDD or wideband CDMA (WCDMA).",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified M.1457-1 quote names the direct-spread interface UTRA FDD, or WCDMA. Plain 'UTRA' overlaps with UTRA TDD, which is a separate entry. The takeaway, description, caption and engagement question now say UTRA FDD. The storyboard should relabel the UTRA node 'UTRA FDD' in b04 and b05."
+        },
+        {
+          "finding": "F2",
+          "where": "b04, b05",
+          "severity": "major",
+          "quote": "The 2020 list has six, including WiMAX.",
+          "problem": "The narration and diagrams identify WiMAX as a whole as the sixth interface. The ITU recognized a specific WiMAX-derived technology, IMT-2000 OFDMA TDD WMAN; other WiMAX technologies are not necessarily that IMT-2000 interface.",
+          "correction": "Say “The 2020 list has six, including a WiMAX-derived interface.” Label the corresponding diagram node “WiMAX-derived” or “OFDMA TDD WMAN.”",
+          "source_url": "https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=assembly&issue=09&lang=en&year=2007",
+          "locator": "Radiocommunication Assembly, paragraph beginning “Responding to the demands”",
+          "source_quote": "the Assembly formally recognized a WiMAX-derived technology as the sixth terrestrial IMT-2000 radio interface",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified ITU News quote says a 'WiMAX-derived technology' was recognised as the sixth interface, which is narrower than WiMAX as a whole. The proof beat, the two alternative hooks that relied on WiMAX and the engagement question are narrowed to match. The storyboard should relabel the WiMAX node 'WiMAX-derived' or 'OFDMA TDD WMAN' in b04 and b05, and adjust the b04 on-screen text."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to call the M.1457 list of IMT-2000 terrestrial radio interfaces 'the ITU's 3G list' in plain speech?",
+    "Is the short name DECT accurate enough for the IMT-2000 FDMA/TDMA interface, given that the common names come from an ITU guide as of WRC-07?",
+    "Is 'a WiMAX-derived interface' an accurate plain description of IMT-2000 OFDMA TDD WMAN in the 2020 list?",
+    "Is 'first-phase goal' a fair reading of the M.687-2 text on services supported by user bit rates up to approximately 2 Mbit/s?"
+  ]
+}

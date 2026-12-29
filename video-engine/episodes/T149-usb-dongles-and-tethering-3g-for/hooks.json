@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T149",
+  "inputs_hash": "sha256:b115ee128dc331a5ccc8d0c23c67d3c5d95001121cd479eb48564daafe9ae77d",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Why would a laptop dial star ninety-nine hash to get mobile data?",
+      "framework": "real question",
+      "payoff_beat": "The dial command goes to the modem and requests packet service; the modem sets up mobile data with the network.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "This laptop wants mobile data. So why is it sending a dial command?",
+      "framework": "visible contradiction",
+      "payoff_beat": "In dial-compatibility mode, the modem accepts normal call commands, and this one requests packet service.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "A mobile modem can behave like a dial-up modem. Why?",
+      "framework": "unexpected behaviour",
+      "payoff_beat": "It lets the computer use normal call commands to request packet service.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The laptop dials. So who activates the IP context: the laptop or the modem?",
+      "framework": "interview question",
+      "payoff_beat": "In this flow, the modem performs the activation with the network.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h5",
+      "text": "The laptop sends a dial command, and the modem answers: connect. What was requested?",
+      "framework": "trace the exchange",
+      "payoff_beat": "The dial command requests the packet switched service.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one idea: the laptop dials, and the modem does the network setup. The opening question is answered by the last beat. The Release 99 scope and dial-compatibility mode are both spoken. USB is left out of the narration because the supplied interface list does not name it."
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "topic_id": "T132",
+  "inputs_hash": "sha256:07db80351f1f6a91d4cb3a22987c77e200cb6249a1fe48331fa4f6c0becd23e2",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Both maps draw a direct link from the Node B to the SGSN, omitting the RNC. This depicts the wrong UMTS network path.",
+          "fix": "Add an RNC between the Node B and SGSN: Node B → RNC → SGSN.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The animation depicts one activation request and its answer passing through the SGSN end to end. The phone’s Activate PDP Context Request terminates at the SGSN; the SGSN sends a separate Create PDP Context Request to the GGSN.",
+          "fix": "Show separate exchanges: phone → SGSN, Activate PDP Context Request; SGSN → GGSN, Create PDP Context Request; then the corresponding responses.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The panel presents no radio link as a consequence of PMM-IDLE. PMM-IDLE describes the packet domain; an RRC connection can still exist for a circuit-switched service. The cited note about no corresponding radio link does not establish that every PMM-IDLE phone has no RRC connection.",
+          "fix": "Label this as one possible case: “PMM-IDLE; PDP context active; no RRC connection.” The narration can say: “In PMM-IDLE, a PDP context may exist even when there is no RRC connection.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "This states that all three checks are independent. In normal operation an active PDP context depends on GPRS attachment; the specification says GPRS detach implicitly deactivates all PDP contexts.",
+          "fix": "“The states are related, but attachment alone does not prove a PDP context is active, and an active PDP context does not prove an RRC connection currently exists.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The example is possible, but the label and the accompanying “Yes: in PMM-IDLE” presentation imply that PMM-IDLE means RRC is absent. PMM-IDLE means there is no radio connection corresponding to the PDP context; an RRC connection may still exist for circuit-switched traffic.",
+          "fix": "Label this as one possible example: “PMM-IDLE example: PDP active, RRC absent.” Add: “RRC may still exist for circuit-switched traffic.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "A PDP context contains the routing, mapping and other information used for packet data service; it is not necessarily a one-to-one equivalent of a data session. Release 99 also permits multiple PDP contexts to share the same PDP address and APN.",
+          "fix": "On screen: “PDP context: packet-data setup”. Narration: “To send packet data, the phone must activate a PDP context. It holds information the network uses to route the data.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "This is broader than the cited requirement. A PDP context is required for packet-switched user data in this GPRS context, not for all forms of data transmission; for example, attach alone makes the phone available for SMS over the packet-switched domain.",
+          "fix": "To send packet data, it must also activate a PDP context.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: The picture of b05 was set by hand; keep it exactly: all three lamps describe packet service, so the dark lamp matches the words. Keep the story and the other pictures.",
+          "fix": "The note asks for the b05 picture to be kept exactly as set by hand, with all three lamps describing packet service, and for the story and other pictures to stay the same. The dark 'PS radio' lamp matches the narration 'no radio link for it' and the c05 excerpt. The story is returned unchanged; the storyboard step should keep the b05 picture and all other pictures as they are.",
+          "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The preceding beat identifies the third check as the UE’s RRC connection, but the final lamp shows packet-service radio status. These are not interchangeable: a UE can be PMM-IDLE with an active PDP context and still have an RRC connection for circuit-switched traffic. The lamp can therefore lead viewers to conclude incorrectly that PMM-IDLE means no RRC connection.",
+          "fix": "Label the third lamp “PS radio bearer” and change the closing text to “An RRC connection may still exist for CS traffic.” If retaining “Check all three,” show RRC connection status separately from the packet-service bearer.",
+          "status": "fixed"
+        },
+        {
+          "id": "f10",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "The card states that no radio link exists at all. PMM-IDLE is a packet-domain state; the phone may still have an RRC connection for circuit-switched service. The same scene acknowledges that possibility, so its unqualified radio-link statement can mislead viewers.",
+          "fix": "PDP context: May exist without a PS radio access bearer. RRC connection: May still exist for CS.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "At 20.07s the caption says \"in the GGSN,\" but the GGSN, its icon and label, is heavily dimmed while the phone and SGSN link are lit. Only its tick stays bright, so the eye goes away from the node being named.",
+          "fix": "Keep the GGSN at full brightness after its tick, at least until the words \"the gateway\" have been spoken, even while the accept message travels back to the phone.",
+          "status": "open"
+        },
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The PDP context card says \"May exist without a PS RAB\", while the narration and opening question say \"no radio link\". PS RAB is never introduced, so a viewer may not connect the card with the answer.",
+          "fix": "Word the card note to match the narration, for example \"May exist with no radio link (PS RAB)\".",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "topic_id": "T129",
+  "inputs_hash": "sha256:22f8ea7112d80c0c7c3d38e700c9341d35753aacf3d41d1e11dbdb58321b7fd1",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "How can a 3G phone hold a call and move data at once?",
+      "framework": "real question",
+      "payoff_beat": "UTRAN can multiplex circuit and packet connections, and a capable phone attached to both domains, with an active PDP context, can use both together.",
+      "supporting_claim_ids": [
+        "c07",
+        "c03",
+        "c08",
+        "c10"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "One 3G phone, one call, one download. Which core network is doing the work?",
+      "framework": "visible situation",
+      "payoff_beat": "Both sides of the core can be: normally circuit for the call, packet for packet data.",
+      "supporting_claim_ids": [
+        "c03",
+        "c07",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Why does the RNC have two different interfaces towards the core network?",
+      "framework": "interview question",
+      "payoff_beat": "Iu-CS goes to the circuit domain and Iu-PS goes to the packet domain.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "A circuit voice call reserves resources. Packet data works differently. How did 3G carry both?",
+      "framework": "contrast",
+      "payoff_beat": "The core has a circuit side and a packet side, next to each other.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Your 3G call and your packet data normally leave the RNC on different interfaces. Where do they go?",
+      "framework": "follow the path",
+      "payoff_beat": "The call normally goes to the circuit domain and packet data goes to the packet domain.",
+      "supporting_claim_ids": [
+        "c03",
+        "c06",
+        "c09"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The hook asks about something a user can see, a call and data together. The beats follow the split from the core to the RNC, and the last beat answers the question with UTRAN multiplexing plus a capable phone attached to both sides that has an active PDP context, because Release 99 requires that context for packet data. The voice beat says \"normally\" because Release 99 does not prevent CS-like services such as VoIP over the packet domain. The packet beat says \"packet data\" because Release 99 also specified circuit-switched data services. Node names are left out to keep one idea."
+}

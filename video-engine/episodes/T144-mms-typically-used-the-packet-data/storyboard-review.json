@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "topic_id": "T144",
+  "inputs_hash": "sha256:7967717785fbbb0f9d57afc9681ffa9920b9afebcd7e782851de14e1dbc0f803",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The dashed frame round the server is too tight. The 'MMS server' label touches or crosses its side borders, and the 'Picture waits' tag sits across the top border, breaking the frame's corner. This shows in both b05 tiles.",
+          "fix": "Widen and heighten the frame so the server label has clear padding, and centre the 'Picture waits' tag above the frame or fully inside it.",
+          "status": "open"
+        },
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "'Sender phone' is set noticeably smaller than 'MMS server' in the matching box and is hard to read on a phone.",
+          "fix": "Widen the header boxes or wrap the label so both use the same, larger text size.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "schema_version": 1,
+  "topic_id": "T122",
+  "inputs_hash": "sha256:ea085a32e4b3a0b0c20f71fc2a4d1120e295bb59318baa34778d9b8d32f27e0e",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script explains packet versus circuit transfer, how channels are shared, bits per symbol and two launch dates, none of which depends on physical position."
+  },
+  "cover": {
+    "title_text": "2G data without a circuit?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "2G data, no circuit?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "2G phone",
+          "at": [
+            0,
+            2.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "t",
+          "kind": "tower",
+          "label": "2G cell",
+          "at": [
+            0,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "c",
+          "kind": "msc",
+          "label": "Circuit side",
+          "at": [
+            2,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "d",
+          "kind": "server",
+          "label": "Data",
+          "at": [
+            2,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "t"
+        },
+        {
+          "from": "t",
+          "to": "c",
+          "dashed": true
+        },
+        {
+          "from": "t",
+          "to": "d",
+          "dashed": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "c",
+          "kind": "bad"
+        },
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Data, but no circuit?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "2G phone",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "2G cell",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "msc",
+            "label": "Circuit side",
+            "at": [
+              2,
+              0.5
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "d",
+            "kind": "server",
+            "label": "Data",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "t"
+          },
+          {
+            "from": "t",
+            "to": "c",
+            "dashed": true
+          },
+          {
+            "from": "t",
+            "to": "d",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "t"
+            ],
+            "text": "A 2G phone has data",
+            "kind": "packet"
+          },
+          {
+            "t": 2.3,
+            "route": [
+              "p",
+              "t"
+            ],
+            "text": "Which way, if no circuit?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.5,
+            "node": "c",
+            "kind": "bad"
+          },
+          {
+            "t": 3,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.2
+      },
+      "on_screen_text": "2G data without a circuit?",
+      "visual": "A 2G phone and its cell, with a circuit side and a data destination shown by dashed links. The circuit side is crossed out and the phone gets a question mark.",
+      "animation": "Phone sends data up to the cell, then asks which way; the cross lands on the circuit side and the question mark appears on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "GPRS, Release 99",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "2G phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "2G cell",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "n",
+            "kind": "internet",
+            "label": "Data network",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "t"
+          },
+          {
+            "from": "t",
+            "to": "s",
+            "dashed": true
+          },
+          {
+            "from": "s",
+            "to": "g"
+          },
+          {
+            "from": "g",
+            "to": "n"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "p",
+              "t",
+              "s",
+              "g",
+              "n"
+            ],
+            "text": "Send data as packets",
+            "kind": "packet"
+          },
+          {
+            "t": 3,
+            "route": [
+              "n",
+              "g",
+              "s",
+              "t",
+              "p"
+            ],
+            "text": "Receive packets, end to end",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 5.1,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "GPRS: packets, end to end",
+      "visual": "The phone and cell connect through SGSN and GGSN to an external data network. The dashed stretch stands for nodes left out.",
+      "animation": "Packets travel from the phone through the GPRS core to the data network, then back to the phone, and a tick lands on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.5,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "Dynamic sharing",
+        "view": "share",
+        "total": "Shareable resources",
+        "names": [
+          "Circuit",
+          "GPRS"
+        ],
+        "stages": [
+          {
+            "t": 0.4,
+            "shares": [
+              0.6,
+              0.4
+            ],
+            "text": "GPRS phones share channels"
+          },
+          {
+            "t": 2.8,
+            "shares": [
+              0.35,
+              0.65
+            ],
+            "text": "The cell can shift the split"
+          },
+          {
+            "t": 4.8,
+            "shares": [
+              0.7,
+              0.3
+            ],
+            "text": "GPRS and circuit services"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Radio resources can be shared dynamically",
+      "visual": "A single bar for the radio resources that can be shared, divided between circuit-switched services and GPRS.",
+      "animation": "The boundary between the two shares slides one way and then the other while the bar's total stays fixed.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 4,
+      "scene_module": "radio-band",
+      "params": {
+        "title": "EDGE: 8PSK",
+        "view": "share",
+        "total": "One 8PSK symbol",
+        "names": [
+          "Bit 1",
+          "Bit 2",
+          "Bit 3"
+        ],
+        "stages": [
+          {
+            "t": 0.4,
+            "shares": [
+              0.34,
+              0.33,
+              0.33
+            ],
+            "text": "Bits go in groups of three"
+          },
+          {
+            "t": 2.2,
+            "shares": [
+              0.34,
+              0.33,
+              0.33
+            ],
+            "text": "One group per symbol"
+          }
+        ],
+        "duration": 4
+      },
+      "on_screen_text": "8PSK: three bits per symbol",
+      "visual": "One symbol drawn as a bar holding three equal bits.",
+      "animation": "The symbol bar appears with its three bits, and the caption changes to one group per symbol.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "3G started first",
+        "states": [
+          {
+            "t": 0.4,
+            "label": "Oct 2001: FOMA 3G",
+            "detail": "NTT DoCoMo W-CDMA, Tokyo"
+          },
+          {
+            "t": 4.6,
+            "label": "June 2003: EDGE",
+            "detail": "First commercial EDGE network"
+          }
+        ],
+        "duration": 8
+      },
+      "on_screen_text": "FOMA 3G in 2001, EDGE in 2003",
+      "visual": "Two dated cards in time order: NTT DoCoMo's FOMA W-CDMA service in Tokyo, then the first commercial EDGE network.",
+      "animation": "The FOMA card lights first, then the EDGE card lights below it while the first keeps its detail.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "2G data as packets",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Our 2G GPRS",
+            "at": [
+              0,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "q",
+            "kind": "phone",
+            "label": "Other GPRS",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "2G cell",
+            "at": [
+              0,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              2,
+              2.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "t"
+          },
+          {
+            "from": "q",
+            "to": "t"
+          },
+          {
+            "from": "t",
+            "to": "s",
+            "dashed": true
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "t",
+              "s"
+            ],
+            "text": "Our phone sends packets",
+            "kind": "packet"
+          },
+          {
+            "t": 1.9,
+            "route": [
+              "q",
+              "t",
+              "s"
+            ],
+            "text": "On shared packet channels",
+            "kind": "packet"
+          },
+          {
+            "t": 3.6,
+            "route": [
+              "p",
+              "t",
+              "s"
+            ],
+            "text": "No dedicated user circuit",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 2.4,
+            "node": "t",
+            "kind": "ok"
+          },
+          {
+            "t": 4.4,
+            "node": "p",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Shared packet channels, no dedicated user circuit",
+      "visual": "The opening 2G phone, marked as ours and using GPRS, shares the cell with another GPRS phone. Both send packets the same way toward the packet core's SGSN, with no circuit drawn for either.",
+      "animation": "Our phone's packet travels through the cell to the SGSN, the other GPRS phone's packet follows the same way, then ours goes again as the banner states that no dedicated circuit is used, and a tick lands on our phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    }
+  ]
+}

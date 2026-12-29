@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "topic_id": "T145",
+  "content_hash": "sha256:f2188b125510105cc4f64afeab86c07c027af2fbc6c526913971fa46b3a8f2d6",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 5,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02, publish",
+          "severity": "major",
+          "quote": "With basic IMAP, the phone must poll: it asks the server for changes.",
+          "problem": "“Basic IMAP” is ambiguous: IDLE is part of the IMAP4rev2 base specification, which obsoletes the cited IMAP4rev1 specification. The published descriptions and recap repeat the same claim.",
+          "correction": "Without IDLE, the phone polls the server for changes to the selected mailbox. With IDLE, it can receive updates between polls.",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc9051.html#section-6.3.13",
+          "locator": "RFC 9051, Section 6.3.13",
+          "source_quote": "Without the IDLE command, a client would need to poll the server for changes to the selected mailbox",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified RFC 9051 quote ties polling to the absence of IDLE, so 'basic IMAP' is ambiguous now that IDLE is in the IMAP4rev2 specification. Beat 2, both descriptions and the pinned comment now say 'without the IDLE command'. The suggested 'between polls' wording was not used because the quote does not support it. Storyboard: the b02 scene title 'Basic IMAP: polling' should also change, for example to 'Without IDLE: polling'."
+        },
+        {
+          "finding": "F2",
+          "where": "b05",
+          "severity": "major",
+          "quote": "labels: [\"Radio\", \"IP\", \"TCP\"]",
+          "problem": "Turning off the lamp labeled “Radio” implies the entire radio is off. The cited dormancy example says the radio traffic channel is shut down; it does not say that all radio functions are switched off.",
+          "correction": "Label the first lamp “Traffic channel” and retain the existing readout “Radio traffic channel off.”",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc5550.html#section-5.4.2",
+          "locator": "RFC 5550, Section 5.4.2",
+          "source_quote": "which shuts down the radio traffic channel during idle periods",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified RFC 5550 quote says only the radio traffic channel is shut down. This is a picture label problem, so the storyboard step should relabel the b05 lamp 'Traffic channel' and keep the readout 'Radio traffic channel off'. The narration already says 'radio channel', not the whole radio, so it is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "Without IMAP's IDLE command, the phone must poll: it asks the server for changes.",
+          "problem": "Polling is the usual base-IMAP fallback, but it is not the only alternative to IDLE. The IMAP NOTIFY extension can arrange unsolicited updates between commands without IDLE.",
+          "correction": "With base IMAP and no IDLE, the phone polls the server for changes.",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc5465.html#section-1",
+          "locator": "RFC 5465, Section 1",
+          "source_quote": "permits and requires the server to send information about updates between commands",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified RFC 5465 quote shows another IMAP extension can deliver updates between commands, so 'must poll' without IDLE is too broad. Beat 2 now says 'With base IMAP and no IDLE command, the phone polls', which c01 and c08 support."
+        },
+        {
+          "finding": "F2",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Without IMAP's IDLE command, a phone must poll the mail server for changes",
+          "problem": "The YouTube description states an unconditional requirement that excludes alternatives such as IMAP NOTIFY. The Instagram description and quick recap repeat the same issue.",
+          "correction": "With base IMAP and no IDLE, a phone polls the server for changes. Apply the same qualification to the Instagram description and quick recap.",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc5465.html#section-1",
+          "locator": "RFC 5465, Section 1",
+          "source_quote": "permits and requires the server to send information about updates between commands",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Same overstatement as F1. The base IMAP qualifier is now in the YouTube description, Instagram caption and pinned comment."
+        },
+        {
+          "finding": "F3",
+          "where": "b01",
+          "severity": "major",
+          "quote": "New mail travels down to the phone",
+          "problem": "The picture implies that IDLE itself sends the new message to the phone. A basic IDLE update can instead report that the mailbox count changed; the client then ends IDLE and fetches the message.",
+          "correction": "Show a new-mail notification travelling to the phone, followed by a phone-initiated fetch if the actual message is shown arriving.",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc9051.html#section-6.3.13",
+          "locator": "RFC 9051, Section 6.3.13, example",
+          "source_quote": "S: * 4 EXISTS",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified RFC 9051 example shows the server reporting a changed message count, not sending the message itself. This is a picture problem: the storyboard should show a new-mail notification in b01, or add a phone-initiated fetch if the message itself arrives. The narration only says the server can send updates, so it is unchanged."
+        },
+        {
+          "finding": "F4",
+          "where": "b03",
+          "severity": "major",
+          "quote": "Say ready once, then receive updates",
+          "problem": "“Once” implies that one IDLE command suffices indefinitely. Clients are advised to end and reissue IDLE to avoid inactivity timeouts, and must end it before sending another command such as FETCH.",
+          "correction": "Say ready, then receive updates while IDLE is active.",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc9051.html#section-6.3.13",
+          "locator": "RFC 9051, Section 6.3.13",
+          "source_quote": "clients using IDLE are advised to terminate IDLE and reissue it at least every 29 minutes",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "c03 and the verified RFC 9051 quote both say clients are advised to end and reissue IDLE at least every 29 minutes, so 'once' misleads. This is an on-screen label and visual description problem: the storyboard should use 'Say ready, then receive updates while IDLE is active'. The narration does not say 'once', so it is unchanged."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06",
+          "severity": "major",
+          "quote": "So with IDLE, the phone spoke first.",
+          "problem": "The phone sends IDLE before the depicted mailbox update, but it does not speak first in the IMAP session: the server sends a greeting when the connection starts. The cover, b01, b06 and the published title frame this as an unrestricted question about who spoke first.",
+          "correction": "Frame the question and answer around the notification: “What lets the server send updates without a fresh poll?” and “The phone first sends IDLE; the server can then send updates while IDLE is active.” Update the matching on-screen text and title.",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc9051.html#section-3",
+          "locator": "RFC 9051, Section 3, State and Flow Diagram",
+          "source_quote": "The initial state is identified in the server greeting.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified RFC 9051 quote shows the server greeting sets the initial session state, so an unrestricted \"the phone spoke first\" is wrong for IMAP. The hook, takeaway, first hook payoff, third title, rationale and the related expert question now ask what lets the server send updates without polling, and answer IDLE. The greeting itself is not added to the story. The storyboard step should replace the \"who spoke first\" wording on the cover, b01 and b06, including the b06 title \"phone first\"."
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02; publish",
+          "severity": "major",
+          "quote": "With base IMAP and no IDLE command, the phone polls",
+          "problem": "This wording and the accompanying contrast imply that IDLE is separate from base IMAP in general. That is true for IMAP4rev1, but IMAP4rev2 incorporates IDLE into its base specification. The same wording appears in the published descriptions and recap.",
+          "correction": "Without using IDLE, the phone polls the server for changes to the selected mailbox. With IDLE, the server can send updates while the command is active.",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc9051.html#appendix-E",
+          "locator": "Appendix E, item 2",
+          "source_quote": "Folded in IMAP NAMESPACE [RFC2342], UNSELECT [RFC3691], UIDPLUS [RFC4315], ESEARCH [RFC4731], SEARCHRES [RFC5182], ENABLE [RFC5161], IDLE [RFC2177]",
+          "quote_verified": false,
+          "action": "accepted",
+          "reason": "The checker's Appendix E quote was not verified, so it is not relied on. Claim c08 is enough: its source is the IMAP4rev2 specification (RFC 9051), which defines IDLE in its own section 6.3.13 and says a client would need to poll 'without the IDLE command'. Calling the no-IDLE case 'base IMAP' therefore fits only the older version. 'Base' is removed from beat 2, both descriptions, the pinned comment and the expert question, using c08's wording. The proposed extra phrases 'selected mailbox' and 'while the command is active' are not added to the narration because the shorter fix is already true. The storyboard should also drop 'Base IMAP' from the beat 2 title, on-screen text and visual description, for example 'IMAP without IDLE'."
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "cover",
+          "severity": "major",
+          "quote": "New mail: what lets the server send it?",
+          "problem": "The title implies that IDLE itself sends the email. The example explains an unsolicited mailbox update; a client typically uses FETCH to retrieve message data.",
+          "correction": "New mail: how does the server notify your phone?",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc9051.html#section-6.4.5",
+          "locator": "RFC 9051, section 6.4.5, FETCH Command",
+          "source_quote": "The FETCH command retrieves data associated with a message in the mailbox.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified RFC 9051 quote says FETCH retrieves message data, so a cover asking what lets the server 'send it' (the mail) overstates IDLE, which c02 describes as delivering real-time updates. This is a cover text problem for the storyboard step: use 'New mail: how does the server notify your phone?' or a shorter equivalent. The narration already says 'tell your phone' and 'send updates', not send the mail, so the story is unchanged."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "major",
+          "quote": "The phone sends IDLE and is tagged as IDLE active. While it is, the server sends a new-mail notice and a deletion notice without being polled.",
+          "problem": "The sequence diagram skips the server's continuation response between the IDLE command and the active state. An engineer could read the diagram as showing that the client enters the IDLE exchange without the server accepting it.",
+          "correction": "Show the server responding “+ idling” after the phone sends IDLE, then mark IDLE active and show the unsolicited updates.",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc9051.html#section-6.3.13",
+          "locator": "RFC 9051, section 6.3.13, IDLE Command",
+          "source_quote": "The server requests a response to the IDLE command using the continuation (\"+\") response.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified RFC 9051 quote says the server requests a response to IDLE using the continuation ('+') response, so the b03 diagram should show that reply before the 'IDLE active' tag. This is for the storyboard step: add a server-to-phone '+' continuation arrow after IDLE, then the active tag, then the updates. The narration does not say IDLE starts without a server reply and stays true as a simplification, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "The sources say IMAP assumes a reliable stream such as TCP, but do not name Wi-Fi or 3G as carriers. Is \"Wi-Fi or 3G can carry it\" acceptable as a plain inference?",
+    "RFC 5550 describes dormancy on \"some mobile networks\" without naming 3G. Is it clear enough that the narration does not claim this for every 3G network?",
+    "Is \"IDLE lets the server send updates without polling\" a fair short description of the client issuing IDLE and the server then sending updates?",
+    "RFC 2177 says \"real-time updates\". Is \"live\" a fair plain-language substitute?",
+    "RFC 9051 says that without the IDLE command a client would need to poll. Is \"In IMAP, a phone can poll\" acceptable, given that other IMAP extensions may also deliver updates?"
+  ]
+}

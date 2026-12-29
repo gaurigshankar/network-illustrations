@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T150",
+  "inputs_hash": "sha256:e93c36bcf294e839510fd3f6c14310db26c5a2e13acf889b3d047463aef04452",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Why would a mobile operator encourage its own subscribers to use Wi-Fi?",
+      "framework": "Surprising question",
+      "payoff_beat": "The last beat contrasts 3G's wider reach with nearby Wi-Fi, and says Wi-Fi was increasingly used to offload mobile traffic.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 5,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Your phone already had 3G. So why use Wi-Fi as well?",
+      "framework": "Everyday question",
+      "payoff_beat": "The two networks differed in reach, listed peak rates and data cost.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "With 3G and Wi-Fi both available, which one did Windows Mobile prefer?",
+      "framework": "Specific quiz",
+      "payoff_beat": "Its default connection policy preferred Wi-Fi over cellular.",
+      "supporting_claim_ids": [
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 3,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h4",
+      "text": "One network was planned in kilometres. The other was measured in feet.",
+      "framework": "Contrast",
+      "payoff_beat": "The reach of a rural 3G cell is set against the range of a Wi-Fi access point.",
+      "supporting_claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Streaming video on your phone: 3G or Wi-Fi?",
+      "framework": "Practical choice",
+      "payoff_beat": "Some operators encouraged Wi-Fi for uses like streaming video.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The hook uses a sourced and slightly surprising fact. The story then compares reach, selected peak rates and cost, one at a time, and ends on the FCC's observation that Wi-Fi was increasingly used to offload mobile traffic. The 3G rate is given both without and with HSDPA, and the script says later 3G went higher, so the 2004 figures are not mistaken for the 3G ceiling. The takeaway makes no speed claim for either network, and the script does not claim that offloading was the operators' stated motive."
+}

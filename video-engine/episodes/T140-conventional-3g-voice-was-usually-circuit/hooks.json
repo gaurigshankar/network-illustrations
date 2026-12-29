@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "topic_id": "T140",
+  "inputs_hash": "sha256:d5c08aecc5fd7f86f589f7b055fd90f0f773eb21ce3b1553de6d63970370dbef",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Release 99 3G had a packet domain. So what could a circuit offer a voice call?",
+      "framework": "Apparent contradiction",
+      "payoff_beat": "Dedicated resources from setup to release, while real-time packet relocation improvements and IMS came later.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Release 99 3G had a circuit domain and a packet domain. What did circuits offer?",
+      "framework": "Direct question",
+      "payoff_beat": "Dedicated resources, held until release.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Interview question: what does circuit-switched mean for a Release 99 3G call?",
+      "framework": "Interview prompt",
+      "payoff_beat": "Dedicated resources are allocated at setup and freed at release.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Release 99 already named voice over IP. So what came later on the packet side?",
+      "framework": "Unexpected fact",
+      "payoff_beat": "Packet-domain relocation optimised for real-time services in Release 4, and IMS from Release 5.",
+      "supporting_claim_ids": [
+        "c04",
+        "c06",
+        "c10"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What does a circuit-switched call hold on to until it ends?",
+      "framework": "Concrete question",
+      "payoff_beat": "Dedicated network resources, allocated at setup and freed at release.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The hook asks what a circuit could offer a voice call when a packet domain also existed, and the last beat answers it. The sources support the two domains, dedicated circuit resources, Release 99 packet-domain relocation being optimised for non-real-time services, and the later Release 4 and IMS work. They do not state how commonly voice used circuits or why operators chose them, so the story makes neither claim and leaves both for expert review."
+}

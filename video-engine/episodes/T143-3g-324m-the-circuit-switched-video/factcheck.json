@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "topic_id": "T143",
+  "content_hash": "sha256:2eef0390aa556eef5ba35030ffa2c8374f2454d2739b3a4634f349d16251935e",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "So one circuit carries the call as one bitstream. / One circuit, one bitstream.",
+          "problem": "This describes the whole two-way call as a single bitstream. H.223 multiplexes the transmitted streams into a bitstream and separately demultiplexes a received bitstream. The diagram shows neither direction, so it reinforces the impression that both parties share one bitstream.",
+          "correction": "Say and show: “One circuit carries a multiplexed bitstream in each direction.”",
+          "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-H.324-200904-I!!PDF-E&type=items",
+          "locator": "Clause 1, system elements, PDF page 10",
+          "source_quote": "multiplexes transmitted video, audio, data and control streams into a single bitstream, and demultiplexes a received bitstream",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified H.324 quote describes a transmitted bitstream and a separate received bitstream, so calling the whole two-way call one bitstream is misleading. The takeaway now says one circuit carries the call with one bitstream each way, and the descriptions, pinned comment, learning outcome, rationale and hook payoffs match. The storyboard should show both directions in b05 and correct its on-screen text."
+        },
+        {
+          "finding": "F2",
+          "where": "cover, b03, b05",
+          "severity": "major",
+          "quote": "Video | Audio | Data | Ctrl — four equal-width blocks in the circuit bitstream",
+          "problem": "The pictures depict a fixed, equal quarter of the bitstream for each category. H.223 multiplex allocations can change during a session, and H.245 bandwidth is allocated as needed. The pictures also make a separate data stream look compulsory.",
+          "correction": "Show uneven, varying interleaved segments with room for framing; label data as optional. Avoid implying fixed bandwidth shares.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/126100_126199/126110/03.01.00_60/ts_126110v030100p.pdf",
+          "locator": "Annex A.9–A.10, PDF page 14",
+          "source_quote": "bandwidth for H.245 messages is allocated on an as-needed basis",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture problem, so the story is unchanged for it. The verified quote says H.245 bandwidth is allocated as needed, so four equal fixed blocks mislead. The storyboard should use uneven, interleaved segments in the cover, b03 and b05 that do not suggest fixed shares. Data can be marked optional, because c01 says video, audio or data in any combination."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "Release 5 added packet video coverage.",
+          "problem": "“Added” implies that 3GPP packet-switched video telephony was first covered in Release 5. Release 4 TS 26.235 already applied to PS video telephony. The narration’s “Release 5 also covered” does not make that first-introduction claim.",
+          "correction": "Change the on-screen text to: “Release 5 also covered packet video.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/126200_126299/126235/04.00.00_60/ts_126235v040000p.pdf",
+          "locator": "Release 4, clause 1, Scope, PDF page 7",
+          "source_quote": "The present document is applicable, but not limited, to PS video telephony.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is an on-screen text problem, so the story is unchanged for it. The verified Release 4 scope already applies to PS video telephony, so 'added' is wrong. The storyboard should use 'Release 5 also covered packet video.' The narration already says 'also covered' and makes no first-introduction claim."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is it fair to say the Release 99 call can use a 64 kbit/s digital circuit, given that the TS 27.001 footnote allows 64 or 56 kbit/s with UDI or RDI and a transparent connection element?",
+    "Is it accurate for 3G-324M to say H.245 messages travel inside the H.223 bitstream, as the H.324 control stream?",
+    "The H.223 and H.245 descriptions come from the 2009 edition of H.324. Do they hold unchanged for the edition referenced by Release 99?"
+  ]
+}

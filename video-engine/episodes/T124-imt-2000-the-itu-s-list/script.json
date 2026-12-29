@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "topic_id": "T124",
+  "inputs_hash": "sha256:30f10e59bc40f8f355a517defc11e0a9aa22bd5952744e1762273f94c2ba8e06",
+  "learning_outcome": "The viewer can explain that IMT-2000 is the ITU's name for 3G and covers a family of radio interfaces, not one technology.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "DECT is a cordless technology, yet it's on the ITU's 3G list. So is 3G one radio technology?",
+      "claim_ids": [
+        "c02",
+        "c05",
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "DECT",
+          "say": "dekt"
+        },
+        {
+          "term": "ITU",
+          "say": "I T U"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "IMT-2000 is the ITU's name for third generation mobile systems. Service started around the year 2000.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "IMT-2000",
+          "say": "I M T two thousand"
+        },
+        {
+          "term": "IMT",
+          "say": "I M T"
+        },
+        {
+          "term": "ITU",
+          "say": "I T U"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Its 1997 objectives stressed worldwide roaming. The first-phase goal was user rates up to about two megabits per second.",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "The ITU's 2001 list had five terrestrial radio interfaces. The 2020 list has six, including a WiMAX-derived interface.",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06",
+        "c08"
+      ],
+      "pronunciation": [
+        {
+          "term": "ITU",
+          "say": "I T U"
+        },
+        {
+          "term": "WiMAX",
+          "say": "why max"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "No, 3G is a family of radio interfaces, including UTRA FDD, CDMA2000 and DECT.",
+      "claim_ids": [
+        "c02",
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "UTRA",
+          "say": "you tra"
+        },
+        {
+          "term": "FDD",
+          "say": "F D D"
+        },
+        {
+          "term": "CDMA2000",
+          "say": "C D M A two thousand"
+        },
+        {
+          "term": "DECT",
+          "say": "dekt"
+        }
+      ]
+    }
+  ]
+}

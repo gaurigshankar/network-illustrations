@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T139",
+  "inputs_hash": "sha256:b78bd63621b665ab2051b05cac3318be9c2dd807627b031ea2d8c70e5eba710f",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your 3G phone asks for a quality of service. Does it get what it asked for?",
+      "framework": "real question",
+      "payoff_beat": "Not necessarily: the RAB fits the negotiated QoS, not simply the request.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "A phone asks for one QoS. The network can grant less. Where does it get cut?",
+      "framework": "visible consequence",
+      "payoff_beat": "The SGSN can trim the request for load or subscription.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "How does a phone's service request turn into a 3G radio bearer?",
+      "framework": "how it works",
+      "payoff_beat": "The request passes the SGSN, becomes a RAB assignment, and is translated by UTRAN.",
+      "supporting_claim_ids": [
+        "c01",
+        "c04",
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: is a RAB the same thing as a radio bearer?",
+      "framework": "interview question",
+      "payoff_beat": "No: the RAB reaches the core network edge, and UTRAN translates it into radio and Iu bearer attributes.",
+      "supporting_claim_ids": [
+        "c05",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "What does UTRAN check before it turns a RAB into a radio bearer?",
+      "framework": "specific question",
+      "payoff_beat": "It checks that the service is supported and the resources are available.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one request through the network, so the terms appear as steps instead of definitions. The hook asks whether the phone gets what it requested, and the last beat answers it. The four traffic classes (c03) are left out to keep one idea. Release 99 packet data is named at the first technical statement because the sources are Release 99 texts."
+}

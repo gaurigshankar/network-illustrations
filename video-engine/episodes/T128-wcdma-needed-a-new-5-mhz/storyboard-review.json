@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "topic_id": "T128",
+  "inputs_hash": "sha256:f77e7a4a0577b6d9886561b01e38e48ad12e382cd96ff4d3d29e81468eed2777",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "5/5"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "This label generalizes the true comparison between GSM GMSK and 8PSK to all EDGE modes. EGPRS2 also specifies higher-symbol-rate modes.",
+          "fix": "GSM 8PSK keeps the normal symbol rate",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The preceding text compares nominal carrier spacing as well as WCDMA signal bandwidth. Carrier spacing and occupied bandwidth are different quantities; calling both carrier widths teaches an incorrect equivalence.",
+          "fix": "This is simplified: it compares carrier spacing and approximate WCDMA signal bandwidth.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The picture presents the 5 MHz carrier spacing as the width of one WCDMA carrier. Channel spacing is a separation between carrier centre frequencies; it is not the same quantity as the approximate bandwidth of a WCDMA signal. The narration's arithmetic is correct, but the picture conflates the two.",
+          "fix": "Show two WCDMA carrier centre frequencies separated by a nominal 5 MHz, alongside two GSM carrier centres separated by 200 kHz. Label the WCDMA signal bandwidth separately as approximately 5 MHz.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "The single widening band presents carrier spacing as though it were the width of one signal. Carrier spacing is a separation between carrier centre frequencies; it is distinct from occupied signal bandwidth, even though WCDMA’s nominal spacing and approximate bandwidth are both about 5 MHz.",
+          "fix": "Show two GSM carrier centres separated by 200 kHz and two WCDMA carrier centres separated by a nominal 5 MHz. Label the latter spacing adjustable. If showing a single WCDMA signal as well, label its approximately 5 MHz bandwidth separately.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "Fix note written by the assistant (Claude), not by the author: The picture of b04 was set by hand; keep it exactly: three cards, no frequency chart, so nothing shows 200 kHz as wide as 5 MHz or puts a higher frequency lower. Keep the story and the other pictures.",
+          "fix": "Picture-only note. Keep the b04 picture exactly as set by hand: three cards, no frequency chart. The other pictures and the story stay unchanged. The b04 narration already matches the cards and is supported by c02 and c04.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The key comparison (5 MHz equals 25 GSM spacings) appears only as a stack of text cards. It looks almost the same as b02 and drops the frequency-axis picture used in b01, b03 and b05.",
+          "fix": "Show a 5 MHz span on the frequency axis being filled by 25 narrow 200 kHz slots, with the labels '5 MHz nominal, adjustable' and '25 × 200 kHz'.",
+          "status": "open"
+        },
+        {
+          "id": "f7",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The 200 kHz carrier spacing is shown only as text in a card, so the viewer gets no visual sense of the narrow spacing to compare with the wide WCDMA band.",
+          "fix": "Add a small frequency-axis sketch of adjacent narrow GSM carriers with a '200 kHz' bracket above the two symbol-rate cards.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

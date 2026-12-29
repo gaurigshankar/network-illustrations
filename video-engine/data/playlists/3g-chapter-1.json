@@ -1,0 +1,138 @@
+{
+ "schema_version": 1,
+ "playlist_id": "3g-chapter-1-3g-basics",
+ "series": "3G (WCDMA) series, chapter 1",
+ "title": "3G basics explained: from 2G to UMTS, WCDMA and HSPA",
+ "description": "What 3G is and why it was needed, one short at a time: what 2G was built for, GPRS and EDGE, what 3G set out to fix, the ITU's IMT-2000 family, UMTS and CDMA2000, 3GPP releases, the 5 MHz carrier, voice and data side by side, and what \"always-on\" data means. Each video is about 30 seconds. Watch in order.\n\nSimplified for learners; telecom engineers, please correct us. Narration is synthetic (text-to-speech). Sources are listed in each video's description.\n\nHop by Bit: networking and telecom, one hop at a time.",
+ "note": "Written 2026-12-28. The author creates the playlist. Leave out any video the author has not approved.",
+ "videos": [
+  {
+   "position": 1,
+   "id": "T119",
+   "folder": "T119-what-is-3g-really-umts-wcdma",
+   "title": "What Is 3G? UMTS, WCDMA and HSPA Explained",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 2,
+   "id": "T120",
+   "folder": "T120-2g-recap-gsm-was-built-for",
+   "title": "How a GSM Text Arrives During a Voice Call",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 3,
+   "id": "T121",
+   "folder": "T121-circuit-switched-data-was-inefficient-for",
+   "title": "Why Circuit-Switched Data Wasted GSM Time Slots",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 4,
+   "id": "T122",
+   "folder": "T122-gprs-and-edge-the-bridge-between",
+   "title": "GPRS and EDGE Explained: Packet Data on 2G",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 5,
+   "id": "T123",
+   "folder": "T123-what-3g-set-out-to-fix",
+   "title": "What Was 3G Meant to Fix? IMT-2000 Goals Explained",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 6,
+   "id": "T124",
+   "folder": "T124-imt-2000-the-itu-s-list",
+   "title": "What Is IMT-2000? The ITU's 3G List Explained",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 7,
+   "id": "T125",
+   "folder": "T125-two-3g-families-umts-and-cdma2000",
+   "title": "UMTS vs CDMA2000: Two Different 3G Families",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 8,
+   "id": "T126",
+   "folder": "T126-who-is-3gpp-and-what-is",
+   "title": "What Is a 3GPP Release? Why 4 Follows 99",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 9,
+   "id": "T127",
+   "folder": "T127-3g-release-timeline-r99-r5-hsdpa",
+   "title": "3G Release Timeline: R99, HSDPA, HSUPA, HSPA+",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 10,
+   "id": "T128",
+   "folder": "T128-wcdma-needed-a-new-5-mhz",
+   "title": "Why WCDMA Needed a New 5 MHz Carrier",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 11,
+   "id": "T129",
+   "folder": "T129-voice-and-data-on-one-network",
+   "title": "3G Circuit and Packet Domains Explained",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 12,
+   "id": "T130",
+   "folder": "T130-what-changed-in-release-99-utran",
+   "title": "What Changed in 3G Release 99? UTRAN Explained",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 13,
+   "id": "T131",
+   "folder": "T131-always-on-data-the-idea-behind",
+   "title": "Always-On Data: What a PDP Context Keeps",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 14,
+   "id": "T132",
+   "folder": "T132-attach-pdp-context-and-radio-connection",
+   "title": "Attach vs PDP Context vs RRC Connection in 3G",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 15,
+   "id": "T133",
+   "folder": "T133-early-smartphones-needed-3g",
+   "title": "Why 3G Suited Early Smartphones Better Than 2G",
+   "gates": "pending author review",
+   "uploaded": false
+  },
+  {
+   "position": 16,
+   "id": "T134",
+   "folder": "T134-three-boxes-of-a-3g-network",
+   "title": "3G Network Architecture: UE, UTRAN and Core",
+   "gates": "pending author review",
+   "uploaded": false
+  }
+ ]
+}

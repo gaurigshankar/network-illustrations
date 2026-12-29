@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T121",
+  "inputs_hash": "sha256:df17b3d28cb2bfe04ebba38400a15394c26b21b318ac0825d2699e51de51cd0b",
+  "titles": [
+    "Why Circuit-Switched Data Wasted GSM Time Slots",
+    "Circuit-Switched Data vs GPRS for Bursty Traffic",
+    "GSM Data Calls: Why Web Browsing Was a Poor Fit"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 GSM, a basic full-rate circuit-switched data call takes one time slot out of eight and normally keeps it for the whole call. Browsing is bursty: a page downloads, then you read, and the slot stays held even when no page is downloading. GPRS can allocate capacity as packets need it, and phones normally share channels.\n\nThis is simplified to one basic full-rate call on one slot and one reader.\n\nSources: ETSI GSM 05.01 (TS 100 573), ETSI GSM 03.64 (TS 101 350), ETSI GPRS Stage 1 (TS 122 060), ETSI UMTS 30.03 (TR 101 112), ITU-T I.113.\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 GSM, a basic full-rate circuit-switched data call normally keeps its time slot for the whole call. Browsing is bursty, so the slot stays held even while you read. GPRS can allocate capacity as packets need it."
+  },
+  "hashtags": [
+    "#GSM",
+    "#GPRS",
+    "#Telecom",
+    "#CircuitSwitching",
+    "#PacketSwitching",
+    "#NetworkEngineering",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "The key point: in Release 99 GSM, a basic full-rate circuit-switched data call holds one time slot, not the whole carrier. It normally keeps that slot for the whole call, even while you are reading.",
+  "engagement_question": "How would you explain circuit-switched data versus GPRS in one sentence in an interview?",
+  "references": [
+    "GSM 05.01: Physical layer on the radio path; General description, multiple access and timeslot structure clause, PDF page 11: https://www.etsi.org/deliver/etsi_ts/100500_100599/100573/08.04.00_60/ts_100573v080400p.pdf",
+    "TELCOM 2720 slides 10: 2G comparison and evolution, PDF page 19: https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+    "Vocabulary of terms for broadband aspects of ISDN, term 206 circuit transfer mode, PDF page 11: https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-I.113-199706-I!!PDF-E&type=items",
+    "GPRS performance modelling paper (file KiVS01.pdf), PDF page 3: https://ls4-www.cs.tu-dortmund.de/home/thummler/papers/KiVS01.pdf",
+    "General Packet Radio Service (GPRS); Service description; Stage 1, clause 4 Main concepts, PDF page 12: https://www.etsi.org/deliver/etsi_ts/122000_122099/122060/03.05.00_60/ts_122060v030500p.pdf",
+    "GPRS performance modelling paper (file KiVS01.pdf), PDF page 1: https://ls4-www.cs.tu-dortmund.de/home/thummler/papers/KiVS01.pdf",
+    "Selection procedures for the choice of radio transmission technologies of the UMTS (UMTS 30.03), traffic model for packet services, PDF page 33: https://www.etsi.org/deliver/etsi_tr/101100_101199/101112/03.02.00_60/tr_101112v030200p.pdf",
+    "Some Internet Architectural Guidelines and Philosophy, packet versus circuit switching discussion (web page, no PDF page): https://datatracker.ietf.org/doc/html/rfc3439",
+    "GSM 03.64: GPRS; Overall description of the GPRS radio interface; Stage 2, clause 6.1.1.2 Capacity on demand concept, PDF page 16: https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf",
+    "TELCOM 2720 slides 10: 2G comparison and evolution, PDF page 6: https://sites.pitt.edu/~dtipper/2720/2720_Slides10.pdf",
+    "GSM 03.64: GPRS; Overall description of the GPRS radio interface; Stage 2, RLC/MAC model of operation, PDF page 42: https://www.etsi.org/deliver/etsi_ts/101300_101399/101350/08.05.00_60/ts_101350v080500p.pdf",
+    "GSM 05.01: Physical layer on the radio path; General description, clauses 2 and 5.3, PDF pages 6 and 14: https://www.etsi.org/deliver/etsi_ts/100500_100599/100573/08.04.00_60/ts_100573v080400p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T121-circuit-switched-data-was-inefficient-for/20261229T011516Z-464467/cover.png"
+}

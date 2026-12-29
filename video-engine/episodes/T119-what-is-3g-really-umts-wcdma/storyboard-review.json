@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "topic_id": "T119",
+  "inputs_hash": "sha256:2656b1e1b35ef68d17a38c7fbac96af2ff75c29d2dd55e8350ceb9ec39021500",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "“Both FDD,” reinforced by the on-screen text “Both are FDD,” suggests that HSDPA and Enhanced Uplink are inherently FDD-only. The cited HSPA report defines the term for its own FDD scope; Release 7 specifications also describe TDD operation of these features.",
+          "fix": "“For UMTS FDD, HSPA is a speed upgrade: HSDPA for downlink and Enhanced Uplink for uplink.” Change the on-screen text to “FDD example” or “Here: FDD.”",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f2",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "The HSPA chart is squeezed into the upper part of the frame, with a large empty area below it. The 'Frequency' axis label crowds the title, and 'Downlink' is noticeably smaller than 'Uplink' and hard to read on a phone.",
+          "fix": "Make the chart taller and move it down towards the centre. Set 'Downlink' at the same size as 'Uplink' or larger, widening the left axis margin if needed.",
+          "status": "open"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "The 'CS core' and 'PS core' labels sit off-centre in their clouds and run up to or over the right-hand outline.",
+          "fix": "Centre each label in its cloud, or enlarge the clouds so the text has padding.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b03",
+          "issue": "While the voice says Release 99 consolidated GSM specifications, the picture shows only phones and the CS and PS core clouds. Nothing on screen refers to GSM.",
+          "fix": "Add a small 'from GSM' tag by the core clouds while that phrase is spoken.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The lamps differ between 'yes' and 'no' only by green or red. The 'ITU def.' lamp relies on the line below to show that red means there is no definition.",
+          "fix": "Put a cross inside the red 'ITU def.' lamp and ticks inside the green lamps.",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}

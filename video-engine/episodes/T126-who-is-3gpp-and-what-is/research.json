@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "topic_id": "T126",
+  "inputs_hash": "sha256:5030a75b0f916e22f2b667888383d4e04f01b5dd11ce8e7de808adab17600c83",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "3GPP is a partnership that unites seven telecommunications standards development organizations: ARIB, ATIS, CCSA, ETSI, TSDSI, TTA and TTC.",
+      "kind": "fact",
+      "source": {
+        "title": "Introducing 3GPP",
+        "publication": "3GPP",
+        "type": "standard",
+        "url": "https://www.3gpp.org/about-us/introducing-3gpp",
+        "locator": "web page, opening paragraph",
+        "excerpt": "the 3rd generation partnership project (3gpp) unites seven telecommunications standard development organizations (arib, atis, ccsa, etsi, tsdsi, tta, ttc), known as \"organizational partners\"",
+        "version": "web page, read 2026-12-28",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:fea9838f1a01ecf648e8fa0fc1c84cd696c5ef511b037bb91c04808680c1758c"
+      },
+      "cross_checks": [
+        {
+          "title": "ATIS 3GPP",
+          "publication": "ATIS (itself one of the seven partners)",
+          "type": "other",
+          "url": "https://atis.org/international-partnerships/3gpp/",
+          "locator": "web page, opening paragraph",
+          "excerpt": "the 3rd generation partnership project (3gpp) unites seven regional standards development organizations (arib, atis, ccsa, etsi, tsdsi, tta, ttc)",
+          "version": "web page, read 2026-12-28",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "3GPP uses parallel Releases: each gives developers a stable platform of features, and new functionality is added in later Releases.",
+      "kind": "fact",
+      "source": {
+        "title": "The 3GPP's System of Parallel Releases",
+        "publication": "3GPP",
+        "type": "standard",
+        "url": "https://www.3gpp.org/specifications-technologies/releases",
+        "locator": "web page, introduction",
+        "excerpt": "3gpp uses a system of parallel \"releases\" which provide developers with a stable platform for the implementation of features at a given point and then allow for the addition of new functionality in subsequent releases.",
+        "version": "web page, read 2026-12-28",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:a3f0ab048f416c2bfc9442455b4556522144d5af74be3f6c912135f4c5781045"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "A Release is normally frozen once 3GPP's specification groups decide its functionality is stable, meaning all its new features have been defined. Frozen does not mean unchangeable: essential corrections are still allowed.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 21.900: Technical Specification Group working methods",
+        "publication": "ETSI TR 121 900",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/121900_121999/121900/17.01.00_60/tr_121900v170100p.pdf",
+        "locator": "clause 4.7, PDF page 21 (essential-corrections rule in the same clause; 'frozen' is also defined on PDF page 8)",
+        "excerpt": "normally, all specifications of a release will be frozen when the tsgs decide that the functionality of the release is stable – i.e that all new features to be included in the release have been defined",
+        "version": "V17.1.0 (2022-05)",
+        "release": "Rel-17",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:fd9e9e3941bcb10baebe42652345f3daa54811816afc821e74924879c2382666"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Release 1999 (Release 99) was the first release of the 3G specifications: essentially a consolidation of the underlying GSM specifications plus the development of the new UTRAN radio access network.",
+      "kind": "fact",
+      "source": {
+        "title": "Release 1999",
+        "publication": "3GPP",
+        "type": "standard",
+        "url": "https://www.3gpp.org/specifications-technologies/releases/release-1999",
+        "locator": "web page, Release 1999 description",
+        "excerpt": "the first release of the third generation specifications was essentially a consolidation of the underlying gsm specifications and the development of the new utran radio access network.",
+        "version": "web page, read 2026-12-28",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b8af5aef650c31212feedd07034c73efe46c69e4508280bcc2272b1e76283e23"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP Specification Release Numbers",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://www.electronics-notes.com/articles/connectivity/3gpp/standards-releases.php",
+          "locator": "web page, 3GPP release topics",
+          "excerpt": "3gpp release 99 was the first release of the umts / wcdma standard",
+          "version": "web page, read 2026-12-28",
+          "release": "Rel-99",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "Table 7-4, 3GPP release history",
+          "excerpt": "99 1999 first release of the umts standard 4 2001 introduced an all-ip core network",
+          "version": "2013",
+          "release": "Rel-99",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In September 2000 3GPP dropped yearly releases in favour of content-based ones: the planned 'Release 2000' was split into Release 4 and Release 5. That is why Release 4 follows Release 99.",
+      "kind": "fact",
+      "source": {
+        "title": "PCG#5 document 08 (3GPP/PCG#5(00)08) on the release and version numbering scheme",
+        "publication": "3GPP Project Coordination Group",
+        "type": "3gpp",
+        "url": "https://3gpp.org/ftp/pcg/PCG_05/Docs/PCG5_08.pdf",
+        "locator": "note below the version table, PDF page 3",
+        "excerpt": "following a decision formally taken at the tsg meetings in hawaii, september 2000, the concept of yearly releases was abandoned in favour of contentbased releases offering defined added functionality. \"release 2000\" was split into \"release 4\" and \"release 5\"",
+        "version": "PCG#5(00)08",
+        "release": "Rel-99 to Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:9fe01109a368749bcf6620a8b3cfd8a27e2cf942ea04ec70279c011608ec9580"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP Specification Release Numbers",
+          "publication": "Electronics Notes",
+          "type": "other",
+          "url": "https://www.electronics-notes.com/articles/connectivity/3gpp/standards-releases.php",
+          "locator": "web page, introduction to releases",
+          "excerpt": "after this the releases were given the year of the anticipated releases, but after release 99, they reverted to specific release numbers.",
+          "version": "web page, read 2026-12-28",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Both UMTS work and release naming are older than 3GPP: GSM already had Release 97 and 98, and the basic parameters of UMTS, including UTRA, were decided before 3GPP was created and took over the UMTS work.",
+      "kind": "fact",
+      "source": {
+        "title": "Milestones of the GSM/UMTS Development (source: F. Hillebrand), 20 Years of GSM workshop",
+        "publication": "3GPP workshop presentation (not a specification)",
+        "type": "other",
+        "url": "https://www.3gpp.org/FTP/workshop/2007-03-14_20%20Years%20of%20GSM/Presentation/07_GSM_UMTS_milestones_070311.pdf",
+        "locator": "timeline, PDF page 2",
+        "excerpt": "freezing of gsm release 97 (phase 2+) decision on the basic parameters of umts including utra freezing of gsm release 98 (phase 2+) creation of 3gpp, transfer of umts work",
+        "version": "file dated 2007-03-11",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:6ce0fcd1d2e6e76f3261bc8fe6b60baddd4509b577bda9490a728a85ab79ea8b"
+      },
+      "cross_checks": [
+        {
+          "title": "The history of UMTS and 3G development",
+          "publication": "UMTS World",
+          "type": "other",
+          "url": "http://www.umtsworld.com/news/history.htm",
+          "locator": "timeline, January 1998",
+          "excerpt": "january 1998 etsi smg meeting in paris both w-cdma and td-cdma proposals were combined to umts air interface specification.",
+          "version": "web page, read 2026-12-28",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    },
+    {
+      "id": "c07",
+      "text": "The Release shows in the specification's version number: 3G Release 99 specifications are version 3 (for example TS 25.401 V3.10.0).",
+      "kind": "fact",
+      "source": {
+        "title": "Release 1999",
+        "publication": "3GPP",
+        "type": "standard",
+        "url": "https://www.3gpp.org/specifications-technologies/releases/release-1999",
+        "locator": "web page, Release 1999 description",
+        "excerpt": "3g release 99 - see version 3 of 'technical specifications and technical reports for a utran-based 3gpp system', tr 21.101",
+        "version": "web page, read 2026-12-28",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b8af5aef650c31212feedd07034c73efe46c69e4508280bcc2272b1e76283e23"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "Under the numbering approach set out in 3GPP PCG#5 document 10, a Release should be identified by a number corresponding to the major version number of the specifications in that Release.",
+      "kind": "fact",
+      "source": {
+        "title": "PCG#5 document 10 (3GPP/PCG#5(00)10), section on next Releases",
+        "publication": "3GPP",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/PCG/PCG_05/Docs/PCG5_10.pdf#page=5",
+        "locator": "Section 6, Next Releases, page 5",
+        "excerpt": "a Release should be identified by a number corresponding to the major version number for specifications in that Release.",
+        "version": "PCG#5 document 10",
+        "release": "Release 99 to Release 5 naming",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:2df468d92d3b3e0455e670b3244671bae7906e61f212cba55caf6d16a2a72318"
+      },
+      "cross_checks": [
+        {
+          "title": "Release 1999",
+          "publication": "3GPP",
+          "type": "3gpp",
+          "url": "https://www.3gpp.org/specifications-technologies/releases/release-1999",
+          "locator": "Release 1999 description",
+          "excerpt": "3g release 99 - see version 3 of 'technical specifications and technical reports for a utran-based 3gpp system', tr 21.101",
+          "version": "web page",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "For a specification approved by TSG and under change control, the major version number indicates the Release.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 21.900: Technical Specification Group working methods",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/121900_121999/121900/04.00.00_60/tr_121900v040000p.pdf",
+        "locator": "Tables 3 and 4, PDF pages 10-11",
+        "excerpt": "approved by TSG and under change control; the value indicates the Release according to table 4.",
+        "version": "V4.0.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:e5af614a5e17ff72989f78b4882f5d7ce9199a8021d43df6af49d2c1397243d9"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "The brief's idea that 'UMTS work predates the release naming' is wrong as worded. GSM already had Releases 96, 97 and 98 (c06). Say instead: UMTS work started before 3GPP existed.",
+    "'3GPP invented UMTS from scratch': the basic UMTS radio parameters were decided in ETSI before the work moved to 3GPP (c06).",
+    "'Release 99 means 3G was finished in 1999': the name is the year label. Electronics Notes dates Release 99 to Q1 2000, which is Tier 2 only, so do not put a completion date on screen.",
+    "'Release 99 is WCDMA only': UTRA has both an FDD (W-CDMA) and a TDD mode. The script should not equate UTRAN with WCDMA alone.",
+    "'A frozen Release never changes': essential corrections are still made (c03).",
+    "'A new Release replaces the old one': Releases run in parallel (c02)."
+  ],
+  "surprising_facts": [
+    "The number after 99 is 4, not 100: yearly names were dropped and 'Release 2000' became Release 4 and Release 5 (c05).",
+    "Release 99 specs carry version 3.x.y, so the Release 99 label and the version number look unrelated (c07).",
+    "Release 99 was completed jointly by ETSI SMG and 3GPP, according to the 3GPP workshop timeline (c06 source, PDF pages 1-2)."
+  ],
+  "visual_opportunities": [
+    "Seven partner badges (ARIB, ATIS, CCSA, ETSI, TSDSI, TTA, TTC) converging into one 3GPP hub. These are today's seven. TSDSI was not a founder, so do not show all seven at the 1998 creation.",
+    "A timeline ruler: GSM Release 96, 97, 98, then 99, then a fork where the 'Release 2000' label breaks into 4 and 5.",
+    "Parallel lanes, one per Release, each gaining a lock icon when frozen while small 'correction' patches still drop in.",
+    "A spec ID card: TS 25.401, version 3.10.0, with the '3' highlighted and linked to 'Release 99'.",
+    "A Release 99 box built from two blocks: consolidated GSM specs plus the new UTRAN radio access network."
+  ]
+}

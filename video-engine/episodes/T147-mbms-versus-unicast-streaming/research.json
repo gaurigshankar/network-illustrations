@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "topic_id": "T147",
+  "inputs_hash": "sha256:a6e0b6a63545d61f1f71d5a6dfa852b6e1be7f6acc6e08f564aa1e66d383bbba",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "MBMS is point-to-multipoint: one source sends data to many recipients, which lets network resources be shared.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.246: MBMS; Architecture and functional description",
+        "publication": "ETSI TS 123 246",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123246/06.12.00_60/ts_123246v061200p.pdf",
+        "locator": "clause 4.1, PDF page 8",
+        "excerpt": "mbms is a point-to-multipoint service in which data is transmitted from a single source entity to multiple recipients. transmitting the same data to multiple recipients allows network resources to be shared.",
+        "version": "6.12.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:f37d85a9e14dca5e220a433e9575c218723d06b6c7d17c6a8c43722eb0d97b9f"
+      },
+      "cross_checks": [
+        {
+          "title": "MBMS performance improvement mechanism for UMTS (Rehman, Lee, Kwon)",
+          "publication": "Seoul National University",
+          "type": "paper",
+          "url": "https://mmlab.snu.ac.kr/~jhlee/MBMS_obaid.pdf",
+          "locator": "PDF page 1",
+          "excerpt": "a point-to-multipoint service in which data is transmitted from a single source entity to multiple destinations, allowing networks resources to be shared",
+          "release": "Rel-6",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In MBMS broadcast mode, data goes one way from a single source to all users in the broadcast service area, with the intent of using resources efficiently, for example over a common radio channel.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.146: Multimedia Broadcast/Multicast Service; Stage 1",
+        "publication": "ETSI TS 122 146",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122146/06.07.00_60/ts_122146v060700p.pdf",
+        "locator": "clause 4.1, PDF page 8",
+        "excerpt": "the broadcast mode is a unidirectional point-to-multipoint transmission of multimedia data (e.g. text, audio, picture, video) from a single source entity to all users in a broadcast service area. the broadcast mode is intended to efficiently use radio/network resources",
+        "version": "6.7.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:c49a28d3cc12f4aadca65ba47616ac52edc5f34c9952937d8506cd95434ad766"
+      },
+      "cross_checks": [
+        {
+          "title": "Balancing between Power Optimization and Iub Efficiency in MBMS enabled UMTS Networks (Alexiou, Bouras, Kokkinos)",
+          "publication": "IFIP WMNC 2008",
+          "type": "paper",
+          "url": "https://dl.ifip.org/db/conf/wmnc/wmnc2008/AlexiouBK08.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "fach is a ptm channel and must be received by all users throughout the part of the cell that the users are found.",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Between the core network and the RNC (Iu), one MBMS bearer is set up per service, not one per user.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.346: Introduction of MBMS in the Radio Access Network (RAN); Stage 2",
+        "publication": "ETSI TS 125 346",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf",
+        "locator": "clause 5.1.3, NOTE 4, PDF page 12",
+        "excerpt": "the mbms iu bearer on iu is established per mbms service and not per ue individually.",
+        "version": "6.9.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bc9f249f0b6afcfdfee2dd04dc817317b8bd0ab1f41bc4812312034cb2f88ed5"
+      },
+      "cross_checks": [
+        {
+          "title": "Balancing between Power Optimization and Iub Efficiency in MBMS enabled UMTS Networks (Alexiou, Bouras, Kokkinos). Covers the next hop, Iub, not Iu",
+          "publication": "IFIP WMNC 2008",
+          "type": "paper",
+          "url": "https://dl.ifip.org/db/conf/wmnc/wmnc2008/AlexiouBK08.pdf",
+          "locator": "PDF page 5",
+          "excerpt": "when fach is employed as transport channel, each multicast packet is sent once over the iub interface and then the packet is transmitted to the ues that are served by the corresponding node b",
+          "release": "Rel-7",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "MBMS in UTRAN has two radio transmission modes: point-to-point (to one UE) and point-to-multipoint (to several UEs). So MBMS over the air is not always a shared broadcast.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.346: Introduction of MBMS in the Radio Access Network (RAN); Stage 2",
+        "publication": "ETSI TS 125 346",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf",
+        "locator": "clause 6, PDF page 24",
+        "excerpt": "there exists two transmission modes to provide the mbms service: - point-to-point transmission (p-t-p) - point-to-multipoint transmission (p-t-m)",
+        "version": "6.9.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bc9f249f0b6afcfdfee2dd04dc817317b8bd0ab1f41bc4812312034cb2f88ed5"
+      },
+      "cross_checks": [
+        {
+          "title": "Balancing between Power Optimization and Iub Efficiency in MBMS enabled UMTS Networks (Alexiou, Bouras, Kokkinos)",
+          "publication": "IFIP WMNC 2008",
+          "type": "paper",
+          "url": "https://dl.ifip.org/db/conf/wmnc/wmnc2008/AlexiouBK08.pdf",
+          "locator": "PDF page 1",
+          "excerpt": "current approaches indicate that mbms traffic can be provided in each cell by either multiple point-to-point (ptp) channels or by a single point-to-multipoint (ptm) channel.",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The controlling RNC may choose point-to-multipoint for a cell when the number of counted MBMS users there exceeds an operator-defined threshold.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.346: Introduction of MBMS in the Radio Access Network (RAN); Stage 2",
+        "publication": "ETSI TS 125 346",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf",
+        "locator": "clause 5.1.5, NOTE 1, PDF page 12",
+        "excerpt": "the mbms control function in the crnc may decide to establish a p-t-m connection, if the number of counted mbms users in a cell exceeds a certain operator-defined threshold",
+        "version": "6.9.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bc9f249f0b6afcfdfee2dd04dc817317b8bd0ab1f41bc4812312034cb2f88ed5"
+      },
+      "cross_checks": [
+        {
+          "title": "MBMS performance improvement mechanism for UMTS (Rehman, Lee, Kwon)",
+          "publication": "Seoul National University",
+          "type": "paper",
+          "url": "https://mmlab.snu.ac.kr/~jhlee/MBMS_obaid.pdf",
+          "locator": "PDF page 1, abstract",
+          "excerpt": "utran counts the number of multicast users in cells to decide whether to transmit the multicast data in ptp mode or ptm mode.",
+          "release": "Rel-6",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Unlike a downlink dedicated physical channel, a common control physical channel (CCPCH) is not inner-loop (fast) power controlled.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.211: Physical channels and mapping of transport channels onto physical channels (FDD)",
+        "publication": "ETSI TS 125 211",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/06.07.00_60/ts_125211v060700p.pdf",
+        "locator": "clause 5.3.3.4 (clause number not verified), PDF page 33",
+        "excerpt": "downlink dedicated physical channel is that a ccpch is not inner-loop power controlled.",
+        "version": "6.7.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:5676f0551aa8fb149ae35e4bb917e619acf63b7a47b90104ed582035720fecc4"
+      },
+      "cross_checks": [
+        {
+          "title": "Balancing between Power Optimization and Iub Efficiency in MBMS enabled UMTS Networks (Alexiou, Bouras, Kokkinos)",
+          "publication": "IFIP WMNC 2008",
+          "type": "paper",
+          "url": "https://dl.ifip.org/db/conf/wmnc/wmnc2008/AlexiouBK08.pdf",
+          "locator": "PDF page 7",
+          "excerpt": "depending on the distance between the user with the worst path loss and the node b, the rnc adjusts the fach transmission power in one of the ten levels",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "Reception in MBMS broadcast mode is not guaranteed.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.146: Multimedia Broadcast/Multicast Service; Stage 1",
+        "publication": "ETSI TS 122 146",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122146/06.07.00_60/ts_122146v060700p.pdf",
+        "locator": "clause 4.1, PDF page 9",
+        "excerpt": "the reception of the traffic in the broadcast mode is not guaranteed. the receiver may be able to recognize data loss.",
+        "version": "6.7.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:c49a28d3cc12f4aadca65ba47616ac52edc5f34c9952937d8506cd95434ad766"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 6 UTRAN, point-to-point radio transmission is tied to the multicast mode of MBMS, so the choice between point-to-point and point-to-multipoint should be described for multicast mode.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.346: Introduction of MBMS in the Radio Access Network (RAN); Stage 2",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125346/06.09.00_60/ts_125346v060900p.pdf",
+        "locator": "clauses 6.1-6.2, PDF page 24",
+        "excerpt": "It is used only for the multicast mode of MBMS",
+        "version": "6.9.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bc9f249f0b6afcfdfee2dd04dc817317b8bd0ab1f41bc4812312034cb2f88ed5"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "medium"
+    }
+  ],
+  "misconceptions": [
+    "'MBMS always means one shared radio transmission.' In Rel-6 UTRAN it can also use point-to-point channels, one per UE. TS 25.346 says point-to-point is used only for multicast mode, so broadcast mode is point-to-multipoint.",
+    "'Broadcast mode and multicast mode are the same thing.' Multicast requires subscription and joining the group (TS 22.146 clause 3). Broadcast reaches users who enabled the service locally and are in the area.",
+    "'The network switches to the shared channel at a fixed user count.' The threshold is operator-defined, and TS 25.346 also lists other criteria, such as expected congestion and session duration.",
+    "'Shared is always cheaper.' A common channel has no fast power control and has to reach the worst-placed user, so with few users separate dedicated channels can need less power (IFIP 2008 paper).",
+    "'MBMS was widely deployed.' It is a Rel-6 standard with few launches per the topic list, so the video should describe the standard, not deployment."
+  ],
+  "surprising_facts": [
+    "MBMS can deliver over point-to-point channels, so a 'broadcast' service may still go out as one link per user in a quiet cell (multicast mode).",
+    "One study's table for a 64 kbps MBMS service on FACH gives 1.4 W to cover 10% of the cell and 12.0 W to cover 100% (IFIP WMNC 2008, Table 1, PDF page 8; no STTD, a specific model, not a 3GPP requirement).",
+    "To count users, idle UEs answer by setting up an RRC connection, and a probability factor limits how many respond at once (TS 25.346 clause 5.2; not included as a claim).",
+    "If data is lost, an MBMS user service may retransmit it over a point-to-point PDP context (TS 23.246 clause 6, PDF page 24; not included as a claim)."
+  ],
+  "visual_opportunities": [
+    "Split screen: unicast shows one beam or pipe per phone, with the load meter rising with each new user. MBMS point-to-multipoint shows one wide transmission that many phones receive, with a flat meter.",
+    "Core side: one bearer from SGSN to RNC for the service, fanning out only at the radio edge (c03). Do not draw a single copy all the way to the phones in point-to-point mode.",
+    "A counter in a cell ticks up, passes an operator-set threshold (no number shown), and the separate links merge into one common channel (c05). Use 'may', not 'will'.",
+    "Common-channel coverage circle that must stretch to the farthest phone, while dedicated links each adjust their own power (c06). Show power rising with distance without quoting watts unless labelled as one study's model.",
+    "A packet dropped on the broadcast with no automatic resend, shown as a small gap on one phone (c07)."
+  ]
+}

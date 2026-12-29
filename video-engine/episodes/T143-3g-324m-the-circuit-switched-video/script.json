@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "topic_id": "T143",
+  "inputs_hash": "sha256:afaa74b5019b10033464baf749b50abe9f37c6855c3d95a9fb930bd2c9ee5c15",
+  "learning_outcome": "Explain how a Release 99 3G-324M video call fits video, audio, data and control into one bitstream each way on one circuit, and know that packet-switched video telephony was also specified.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "How can one 3G circuit carry a whole video call?",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, 3G-324M terminals handle real-time video and audio over circuit-switched networks. The call can use a 64 kilobit per second digital circuit.",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G-324M",
+          "say": "three G, three two four M"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "H.223 combines video, audio, data and control into one bitstream. The far end splits them apart again.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "H.223",
+          "say": "H two two three"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Inside it, H.245 messages exchange capabilities and open the logical channels.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "H.245",
+          "say": "H two four five"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So one circuit carries the call, with one bitstream each way. Release 5 also covered packet-switched video telephony.",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T131",
+  "inputs_hash": "sha256:f4119678843cc9e54276654c402e55e56a85ec51ba5a5f35ce707b637f48d14a",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Your phone's radio link is released. Is its data session gone too?",
+      "framework": "Real question",
+      "payoff_beat": "Not necessarily: the PDP context can stay even without a radio link.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Can a data session be active with no radio link at all?",
+      "framework": "Counterintuitive question",
+      "payoff_beat": "Yes, a PDP context may exist while no radio link is established.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "Always-on data: does the radio have to stay on too?",
+      "framework": "Misconception check",
+      "payoff_beat": "No, an active PDP context may have no radio access bearer.",
+      "supporting_claim_ids": [
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h4",
+      "text": "The bearers are released, but the PDP context is still active. Is that a fault?",
+      "framework": "Troubleshooting scenario",
+      "payoff_beat": "Not by itself: the core can preserve the context after the bearers are released.",
+      "supporting_claim_ids": [
+        "c03",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 3,
+        "relevance": 5,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: what can stay when the radio bearers are released?",
+      "framework": "Interview question",
+      "payoff_beat": "The active PDP context can be preserved in the core network.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "One question carries the story: the radio link goes, so does the session go too? The middle beats show where the session state sits, what can trigger the release and what the core can preserve. The last beat answers the hook. CELL_FACH is left out to keep one idea. The traffic-class condition in c05 is not narrated because its excerpt does not show it."
+}

@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "topic_id": "T124",
+  "inputs_hash": "sha256:2f434d31e0fdf62b72a8dae4a962f3ea9fac6894ff4a066cceeae2b3ecaeed83",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "ITU-R M.687 sets out the objectives that IMT-2000 is to meet, with particular attention to worldwide roaming and compatibility.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R M.687-2: International Mobile Telecommunications-2000 (IMT-2000)",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.687-2-199702-I!!PDF-E.pdf",
+        "locator": "Summary, PDF page 1",
+        "excerpt": "this recommendation defines the objectives to be met by imt-2000 and provides the overall imt-2000 concepts with particular consideration to achieving worldwide roaming and compatibility.",
+        "version": "M.687-2 (1997)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:d2282ac0241243fdcae74891856188afd4b71a777da13fc7a648a66cba371cd5"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 11: Intro to 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "imt-2000 vision of 3g – 1 global standard in 1 global frequency band to support wireless data service",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "IMT-2000 is the ITU's name for third generation (3G) mobile systems, which started service around the year 2000.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "Clause 1 Introduction, PDF page 4",
+        "excerpt": "imt-2000, third generation mobile systems started service around the year 2000, and provide access by means of one or more radio links to a wide range of telecommunications services",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "From 2G to 3G - The Evolution of International Cellular Standards",
+          "publication": "arXiv cs/0110046",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/cs/0110046",
+          "locator": "PDF page 20",
+          "excerpt": "which is part of the itu's 'imt-2000' vision of a global family of 'third-generation' (3g) mobile communications systems.",
+          "version": "2001",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The 1997 objectives put IMT-2000 phase 1 at user bit rates of up to approximately 2 Mbit/s. This was a goal, not a measured network speed.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R M.687-2: International Mobile Telecommunications-2000 (IMT-2000)",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.687-2-199702-I!!PDF-E.pdf",
+        "locator": "Clause 1.1.6, PDF page 2",
+        "excerpt": "the first phase (phase 1) includes those services supported by user bit rates up to approximately 2 mbit/s.",
+        "version": "M.687-2 (1997)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:d2282ac0241243fdcae74891856188afd4b71a777da13fc7a648a66cba371cd5"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 11: Intro to 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "target data rates for 3g – vehicular: 144 kbps – pedestrian: 384 kbps – indoor office: 2.048 mbps",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In the 2001 revision of M.1457, IMT-2000 had five terrestrial radio interfaces: CDMA Direct Spread, CDMA Multi-Carrier, CDMA TDD, TDMA Single-Carrier and FDMA/TDMA.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+        "locator": "Clause 5, PDF page 9",
+        "excerpt": "the terrestrial radio interface sections are identified as: – imt-2000 cdma direct spread – imt-2000 cdma multi-carrier – imt-2000 cdma tdd – imt-2000 tdma single-carrier – imt-2000 fdma/tdma.",
+        "version": "M.1457-1 (2001)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:a8c2a3d379505297a675ce9a6bb774ed0328774975aee3a78ed133879f22a52d"
+      },
+      "cross_checks": [
+        {
+          "title": "From 2G to 3G - The Evolution of International Cellular Standards",
+          "publication": "arXiv cs/0110046",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/cs/0110046",
+          "locator": "PDF page 26",
+          "excerpt": "the imt-2000 standard accommodates five possible radio interfaces (or flavours) based on three access technologies (fdma, tdma, and cdma).",
+          "version": "2001",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "M.1457-15 (10/2020) lists six IMT-2000 terrestrial radio interfaces: the original five families plus OFDMA TDD WMAN.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "Clause 5, PDF page 8",
+        "excerpt": "the terrestrial radio interface sections are identified as: – imt-2000 cdma direct spread. – imt-2000 cdma multi-carrier. – imt-2000 cdma tdd. – imt-2000 tdma single-carrier. – imt-2000 fdma/tdma. – imt-2000 ofdma tdd wman.",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "What really is a Third Generation (3G) Mobile Technology",
+          "publication": "ITU-D website (author not checked)",
+          "type": "other",
+          "url": "https://www.itu.int/ITU-D/tech/FORMER_PAGE_IMT2000/DocumentsIMT2000/What_really_3G.pdf",
+          "locator": "PDF page 3",
+          "excerpt": "a version of this standard was, however, recently accepted by the itu as an addition to the imt-2000 family",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Common names for the interfaces (list as of WRC-07): UTRA, CDMA2000, UTRA TDD, UWC-136, DECT and WiMAX.",
+      "kind": "fact",
+      "source": {
+        "title": "IMT newcomer guide: IMT radio access",
+        "publication": "ITU-D",
+        "type": "standard",
+        "url": "https://www.itu.int/ITU-D/tech/MobileCommunications/IMT_NewComer/IMT_RadioAccess.html",
+        "locator": "Web page, list of radio interfaces (no page number)",
+        "excerpt": "cdma-direct spread (universal terrestrial radio access-utra) � cdma-multi carrier (cdma2000) � cdma tdd (utra tdd) � tdma single carrier (uwc (universal wireless communication)-136) � fdma/tdma (digital enhanced cordless communications-dect) � ofdma tdd wman (wimax)",
+        "version": "cites M.1457-9 (May 2010)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:fa4491bc6404a230232565a944fcd641ddd0e5e96ce5907ab3572d4d7ea8417e"
+      },
+      "cross_checks": [
+        {
+          "title": "From 2G to 3G - The Evolution of International Cellular Standards",
+          "publication": "arXiv cs/0110046",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/cs/0110046",
+          "locator": "PDF page 26",
+          "excerpt": "the two main interfaces fall under the 'wideband–cdma', and the us-supported 'cdma2000' categories.",
+          "version": "2001",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "The IMT-2000 CDMA Direct Spread interface is called UTRA FDD, or wideband CDMA (WCDMA).",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+        "locator": "Sections 5.1.1.1 and 5.3.1.1, printed pages 9 and 74",
+        "excerpt": "This interface is called the universal terrestrial radio access (UTRA) FDD or wideband CDMA (WCDMA).",
+        "version": "M.1457-1",
+        "release": "2001",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:a8c2a3d379505297a675ce9a6bb774ed0328774975aee3a78ed133879f22a52d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In 2007 the ITU Radiocommunication Assembly recognised a WiMAX-derived technology as the sixth terrestrial IMT-2000 radio interface.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU News: Radiocommunication Assembly",
+        "publication": "ITU News",
+        "type": "other",
+        "url": "https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=assembly&issue=09&lang=en&year=2007",
+        "locator": "Radiocommunication Assembly, paragraph beginning \"Responding to the demands\"",
+        "excerpt": "the Assembly formally recognized a WiMAX-derived technology as the sixth terrestrial IMT-2000 radio interface",
+        "version": "Issue 09, 2007",
+        "release": "2007",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:91c5fc5235ed2d6bd262dc0981535cb836017b459c09768279765554c779bfd2"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"3G means UMTS/W-CDMA\" (or \"3G means CDMA\"): W-CDMA is only part of one of the IMT-2000 interface families. EDGE (TDMA) and DECT (FDMA/TDMA) are on the list too.",
+    "\"IMT-2000 is one technology or one air interface\": it is a set of objectives plus several accepted radio interfaces. The early vision of a single global standard did not happen.",
+    "\"2000 kbit/s is what 3G delivered\": the 'up to approximately 2 Mbit/s' figure is a 1997 phase 1 goal. Do not show it as a measured or typical speed. Also do not claim the name '2000' comes from the data rate; no source for that was checked.",
+    "\"The ITU list is fixed at five\": it was five in the 2001 revision and six in the 2020 revision."
+  ],
+  "surprising_facts": [
+    "DECT, the cordless home-phone technology, is on the ITU's 3G list (c06).",
+    "WiMAX (OFDMA TDD WMAN) was added at the 2007 Radiocommunication Assembly, and China did not agree. M.1457-15 PDF page 3: \"the administration of china did not agree to the approval of the revision of this recommendation for inclusion of ofdma tdd wman during the radiocommunication assembly (geneva, 2007) (ra-07).\"",
+    "An ITU-hosted paper says EDGE (IMT-SC) is left out of most 3G statistics even though it is in the family. PDF page 2 of What_really_3G.pdf: \"in particular imt-sc (edge) is excluded from most 3g mobile statistics.\"",
+    "The ITU-D common-names table (2011) also lists E-UTRAN, the LTE radio network, under the IMT-2000 CDMA Direct Spread and CDMA TDD rows. Treat with care: this was not confirmed in the M.1457 text."
+  ],
+  "visual_opportunities": [
+    "An 'IMT-2000' umbrella or guest list, with five interface cards dropping in and a sixth (WiMAX) arriving later, stamped 2007.",
+    "Each card flips from the ITU name to the common name: CDMA Direct Spread to UTRA/W-CDMA, CDMA Multi-Carrier to CDMA2000, TDMA Single-Carrier to EDGE, FDMA/TDMA to DECT.",
+    "A 'one global standard' vision splitting into several branches, to lead into episodes 01-07.",
+    "A cordless home phone appearing unexpectedly at the 3G table.",
+    "A timeline: 1997 objectives, around 2000 service starts, 2001 five interfaces, 2007 WiMAX added."
+  ]
+}

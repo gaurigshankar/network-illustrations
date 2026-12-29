@@ -1,0 +1,800 @@
+{
+  "schema_version": 1,
+  "topic_id": "T129",
+  "inputs_hash": "sha256:0b35e10545ee781064a4184d027b43dd06bb4bb16c049571ecfdd000371df650",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The answer lies in how circuit and packet connections share the radio access and reach two core domains over separate interfaces, not in any physical place or distance."
+  },
+  "cover": {
+    "title_text": "3G circuit and packet: both at once?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Circuit + packet: how?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "3G phone",
+          "at": [
+            0,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "Node B",
+          "at": [
+            1,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "r",
+          "kind": "rnc",
+          "label": "RNC",
+          "at": [
+            1,
+            2
+          ],
+          "t": 0
+        },
+        {
+          "id": "m",
+          "kind": "msc",
+          "label": "MSC",
+          "at": [
+            0,
+            1
+          ],
+          "t": 0
+        },
+        {
+          "id": "s",
+          "kind": "sgsn",
+          "label": "SGSN",
+          "at": [
+            2,
+            1
+          ],
+          "t": 0
+        },
+        {
+          "id": "g",
+          "kind": "ggsn",
+          "label": "GGSN",
+          "at": [
+            2,
+            0
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "b"
+        },
+        {
+          "from": "b",
+          "to": "r"
+        },
+        {
+          "from": "r",
+          "to": "m",
+          "label": "Iu-CS"
+        },
+        {
+          "from": "r",
+          "to": "s",
+          "label": "Iu-PS"
+        },
+        {
+          "from": "s",
+          "to": "g"
+        }
+      ],
+      "zone": {
+        "label": "UTRAN",
+        "ids": [
+          "b",
+          "r"
+        ]
+      },
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "led-panel",
+      "params": {
+        "title": "One 3G phone, two jobs",
+        "labels": [
+          "Call",
+          "Data",
+          "At once"
+        ],
+        "leds": [
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 0.4,
+                "color": "green"
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 2.4,
+                "color": "green",
+                "blink": true
+              }
+            ]
+          },
+          {
+            "steps": [
+              {
+                "t": 0,
+                "color": "off"
+              },
+              {
+                "t": 3.8,
+                "color": "amber",
+                "blink": true
+              }
+            ]
+          }
+        ],
+        "readout": [
+          {
+            "t": 0.4,
+            "text": "A call is held"
+          },
+          {
+            "t": 2.4,
+            "text": "Data is moving too"
+          },
+          {
+            "t": 3.8,
+            "text": "How at the same time?"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "A call and data together: how?",
+      "visual": "A status window where the call light comes on, then the data light, then a blinking question light for both at once.",
+      "animation": "Call turns green at 0.4 s, data blinks green at 2.4 s, the third light blinks amber at 3.8 s as the readout asks how.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c07",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 4.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Release 99 core: two sides",
+        "nodes": [
+          {
+            "id": "m",
+            "kind": "msc",
+            "label": "Circuit: MSC",
+            "at": [
+              0,
+              1
+            ],
+            "t": 1.4
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "Packet: SGSN",
+            "at": [
+              2,
+              1
+            ],
+            "t": 2.7
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              0
+            ],
+            "t": 2.9
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "m"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "steps": [
+          {
+            "t": 1.6,
+            "route": [
+              "r",
+              "m"
+            ],
+            "text": "Circuit side: MSC",
+            "kind": "ok"
+          },
+          {
+            "t": 3.1,
+            "route": [
+              "r",
+              "s",
+              "g"
+            ],
+            "text": "Packet side: SGSN and GGSN",
+            "kind": "packet"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "Two sides: circuit and packet",
+      "visual": "Core map with the RNC below, the MSC marked as the circuit side and the SGSN with the GGSN as the packet side.",
+      "animation": "The RNC appears first, then the MSC with its path lit, then the SGSN and GGSN with the packet path lit.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Voice: normally circuit",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "msc",
+            "label": "MSC",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "m"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "b",
+              "r",
+              "m"
+            ],
+            "text": "Voice normally: circuit",
+            "kind": "ok"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "p",
+              "b",
+              "r",
+              "m"
+            ],
+            "text": "Circuit: reserved at setup",
+            "kind": "ok"
+          },
+          {
+            "t": 4.4,
+            "route": [
+              "p",
+              "b",
+              "r",
+              "m"
+            ],
+            "text": "Held until release",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "Voice: circuit side, reserved until release",
+      "visual": "The usual voice path runs from the phone through Node B and RNC to the MSC and is the only path that lights. The packet side stays quiet, its nodes named SGSN and GGSN like the other nodes.",
+      "animation": "The circuit path lights from 0.4 s through the whole first sentence, then stays the lit route for reserved at setup at 2.8 s and held until release at 4.4 s. The packet path never lights.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Packet data: the PS side",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0.2
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "b",
+              "r",
+              "s",
+              "g"
+            ],
+            "text": "Packet data: the PS side",
+            "kind": "packet"
+          },
+          {
+            "t": 2,
+            "route": [
+              "p",
+              "b",
+              "r",
+              "s",
+              "g"
+            ],
+            "text": "Packet 1: routed",
+            "kind": "packet"
+          },
+          {
+            "t": 3.4,
+            "route": [
+              "p",
+              "b",
+              "r",
+              "s",
+              "g"
+            ],
+            "text": "Packet 2: routed on its own",
+            "kind": "packet"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Each packet can be routed independently",
+      "visual": "Under the title Packet data: the PS side, uplink packets travel one after another from the phone through Node B, RNC and SGSN to the GGSN.",
+      "animation": "Three packet pulses run along the packet path, with the banner naming the PS side and then showing each packet routed on its own.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "core-map",
+      "params": {
+        "title": "One RNC, two interfaces",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "m",
+            "kind": "msc",
+            "label": "MSC",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0.5
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "SGSN",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0.5
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "m",
+            "label": "Iu-CS"
+          },
+          {
+            "from": "r",
+            "to": "s",
+            "label": "Iu-PS"
+          }
+        ],
+        "steps": [
+          {
+            "t": 2.8,
+            "route": [
+              "r",
+              "m"
+            ],
+            "text": "Iu-CS: circuit",
+            "kind": "ok"
+          },
+          {
+            "t": 4.9,
+            "route": [
+              "r",
+              "s"
+            ],
+            "text": "Iu-PS: packet",
+            "kind": "packet"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Iu-CS for circuit, Iu-PS for packet",
+      "visual": "The RNC with two separate links, Iu-CS up to the MSC on the circuit side and Iu-PS up to the SGSN on the packet side, each core node in the same colour as earlier.",
+      "animation": "The three nodes appear, then the Iu-CS link to the MSC lights at 2.8 s without a packet envelope, and the Iu-PS link to the SGSN carries a packet at 4.9 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 7.5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Call and data at once",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "r",
+            "kind": "rnc",
+            "label": "RNC",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "m",
+            "kind": "msc",
+            "label": "Call: MSC",
+            "at": [
+              0,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "s",
+            "kind": "sgsn",
+            "label": "Data: SGSN",
+            "at": [
+              2,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "g",
+            "kind": "ggsn",
+            "label": "GGSN",
+            "at": [
+              2,
+              0
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "b"
+          },
+          {
+            "from": "b",
+            "to": "r"
+          },
+          {
+            "from": "r",
+            "to": "m"
+          },
+          {
+            "from": "r",
+            "to": "s"
+          },
+          {
+            "from": "s",
+            "to": "g"
+          }
+        ],
+        "zone": {
+          "label": "UTRAN",
+          "ids": [
+            "b",
+            "r"
+          ]
+        },
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "b",
+              "r"
+            ],
+            "text": "UTRAN can multiplex both",
+            "kind": "packet"
+          },
+          {
+            "t": 1.9,
+            "route": [
+              "p",
+              "b",
+              "r",
+              "s",
+              "g"
+            ],
+            "text": "PDP context active",
+            "kind": "packet"
+          },
+          {
+            "t": 3.7,
+            "route": [
+              "p",
+              "b",
+              "r",
+              "s",
+              "g"
+            ],
+            "text": "Attached to both: both run",
+            "kind": "packet",
+            "also": {
+              "route": [
+                "p",
+                "b",
+                "r",
+                "m"
+              ],
+              "kind": "ok"
+            }
+          }
+        ],
+        "marks": [
+          {
+            "t": 5.6,
+            "node": "m",
+            "kind": "ok"
+          },
+          {
+            "t": 5.6,
+            "node": "g",
+            "kind": "ok"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "PDP context active: a call and data together",
+      "visual": "The full map: one phone, UTRAN, and two paths lit side by side, green for the call to the MSC and blue for data to the GGSN.",
+      "animation": "The data path lights for the PDP context; from 3.7 s the call and data run at the same time on parallel lines, and both stay lit to the end with both far ends ticked.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c08",
+        "c07",
+        "c03",
+        "c10"
+      ]
+    }
+  ]
+}

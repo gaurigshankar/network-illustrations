@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "topic_id": "T119",
+  "inputs_hash": "sha256:cbf8f2e640518a094e85673fabbade9d5040f5e33bec1eed192f384659a43c10",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "ITU has no definition of \"3G\". It takes no position on which technologies may be marketed with that label.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU-R FAQ on International Mobile Telecommunications (IMT)",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://itu.int/en/ITU-R/Documents/FAQ-IMT-2024.pdf",
+        "locator": "Question 12, PDF page 7",
+        "excerpt": "itu does not have a definition for 3g, 4g, 5g or 6g and itu cannot hold a position on whether or not a given technology is labelled with any of these terms for marketing purposes.",
+        "version": "Updated 30 Sep 2024",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:1d3b7d15aefb9fc9a873eba2522687b790240d81c5a3db4710a7936bcc3ea60e"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "What people commonly call \"3G\" is ITU's IMT-2000.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU-R FAQ on International Mobile Telecommunications (IMT)",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://itu.int/en/ITU-R/Documents/FAQ-IMT-2024.pdf",
+        "locator": "Question 12, PDF page 7",
+        "excerpt": "imt-2000, in use for over two decades since 2000, has been widely deployed and is commonly referred to as \"3g\".",
+        "version": "Updated 30 Sep 2024",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:1d3b7d15aefb9fc9a873eba2522687b790240d81c5a3db4710a7936bcc3ea60e"
+      },
+      "cross_checks": [
+        {
+          "title": "Microwave and RF Design I: Radio Systems (Steer), 3G: Code Division Multiple Access",
+          "publication": "LibreTexts",
+          "type": "book",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.16%3A_3G_Third_Generation-_Code_Division_Multiple_Access_(CDMA)",
+          "locator": "Section 5.16",
+          "excerpt": "in 1999 the itu adopted five radio interfaces for imt-2000: imt-ds direct-sequence cdma, more commonly known as wcdma;",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "WCDMA is a radio interface, also called UTRA FDD. It is one of the IMT-2000 radio technologies.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "Clause 5.1 (IMT-2000 CDMA Direct Spread), PDF page 8",
+        "excerpt": "this radio interface is called universal terrestrial radio access (utra) fdd or wideband cdma (wcdma).",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "Microwave and RF Design I: Radio Systems (Steer), 3G: Code Division Multiple Access",
+          "publication": "LibreTexts",
+          "type": "book",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.16%3A_3G_Third_Generation-_Code_Division_Multiple_Access_(CDMA)",
+          "locator": "Section 5.16",
+          "excerpt": "imt-ds direct-sequence cdma, more commonly known as wcdma; imt-mc multi-carrier cdma, more commonly known as cdma2000",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "WCDMA (FDD) spreads information over about 5 MHz of bandwidth using a chip rate of 3.84 Mchip/s.",
+      "kind": "fact",
+      "source": {
+        "title": "Recommendation ITU-R M.1457-15: Detailed specifications of the terrestrial radio interfaces of IMT-2000",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-15-202010-I!!PDF-E.pdf",
+        "locator": "Clause 5.1.1.1, PDF page 8",
+        "excerpt": "the radio-access scheme is direct-sequence cdma (ds-cdma) with information spread over approximately 5 mhz bandwidth using a chip rate of 3.84 mchip/s.",
+        "version": "M.1457-15 (10/2020)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:0afcbb858b853e6b7864b5e1b6c2f650ed85c421ad1a797064000c8baa3d1875"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 12",
+          "excerpt": "wcdma parameters channel bandwidth 5.mhz downlink rf channel structure direct spread spectrum qpsk modulation chip rate 3.84 mcps",
+          "release": "Rel-99/Rel-5",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The first 3G release of 3GPP (the UMTS system) essentially consolidated the GSM specifications and added a new radio access network, UTRAN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP Release 1999",
+        "publication": "3GPP",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/specifications-technologies/releases/release-1999",
+        "locator": "Release 1999 page, introduction",
+        "excerpt": "the first release of the third generation specifications was essentially a consolidation of the underlying gsm specifications and the development of the new utran radio access network.",
+        "version": "web page",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b8af5aef650c31212feedd07034c73efe46c69e4508280bcc2272b1e76283e23"
+      },
+      "cross_checks": [
+        {
+          "title": "Microwave and RF Design I: Radio Systems (Steer), 3G: Code Division Multiple Access",
+          "publication": "LibreTexts",
+          "type": "book",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05%3A_RF_Systems/5.16%3A_3G_Third_Generation-_Code_Division_Multiple_Access_(CDMA)",
+          "locator": "Section 5.16",
+          "excerpt": "umts is the 3g successor of the gsm standard, with the air interface now using wcdma.",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "WCDMA / HSPA / HSPA+ Technology",
+          "publication": "Rohde & Schwarz",
+          "type": "vendor",
+          "url": "https://www.rohde-schwarz.com/in/_55946.html",
+          "locator": "Technology overview",
+          "excerpt": "universal mobile telecommunication system (umts) networks based on wideband code division multiple access (wcdma) have been deployed worldwide as 3rd generation mobile communications systems.",
+          "version": "web page",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "HSDPA, the downlink speed upgrade, uses adaptive modulation and hybrid ARQ on a new transport channel, HS-DSCH, which terminates in the Node B (base station).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: UTRA High Speed Downlink Packet Access (HSDPA); Overall description; Stage 2",
+        "publication": "ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "Clause 4, PDF page 8",
+        "excerpt": "adaptive modulation and hybrid arq to achieve high throughput, reduce delay and achieve high peak rates. it relies on a new type of transport channel, the hs-dsch, which is terminated in the node b.",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 32",
+          "excerpt": "fast link adaptation: adaptive modulation and coding –fast channel-aware scheduling: centered at the node b –fast hybrid arq on downlink",
+          "release": "Rel-5",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "HSPA is the name for two FDD features taken together: HSDPA (downlink) and Enhanced Uplink, often called HSUPA.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD",
+        "publication": "ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+        "locator": "Clause 3.1, PDF page 7",
+        "excerpt": "the acronym hspa (high speed packet access) is used to qualify the fdd mode features hsdpa (high speed downlink packet access) and enhanced uplink as defined in the release 7 version of the 3gpp specifications.",
+        "version": "7.1.0",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:15dc40308913928a909d0869fa925f98eade38a5fab41310a39a027916cdf40f"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA / HSPA / HSPA+ Technology",
+          "publication": "Rohde & Schwarz",
+          "type": "vendor",
+          "url": "https://www.rohde-schwarz.com/in/_55946.html",
+          "locator": "Technology overview",
+          "excerpt": "hspa refers to the combination of high-speed downlink packet access (hsdpa) and high-speed uplink packet access (hsupa).",
+          "version": "web page",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co (O'Reilly)",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "Section on 3GPP release history",
+          "excerpt": "the combination of hsdpa and hsupa releases is often known and marketed as a high-speed packet access (hspa) network.",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"3G\", UMTS, WCDMA and HSPA are not synonyms: 3G is a market label, UMTS is the system, WCDMA is its radio interface and HSPA is a later speed upgrade.",
+    "\"3G means UMTS\" is wrong. IMT-2000 also includes other radio technologies, such as CDMA2000.",
+    "WCDMA is not the whole network. It is the radio side only.",
+    "HSPA is not a separate network or generation. It is a set of features added within UMTS/WCDMA.",
+    "Do not say ITU defines 3G by a minimum speed. ITU's FAQ says it has no definition of 3G, although some textbooks quote a 2 Mbit/s rule.",
+    "The 3.84 Mchip/s chip rate is not a bit rate. Do not draw it as Mbit/s.",
+    "WCDMA's 5 MHz and 3.84 Mchip/s describe FDD (and one TDD option). UTRA TDD also has 1.28 and 7.68 Mchip/s options."
+  ],
+  "surprising_facts": [
+    "ITU, whose IMT-2000 is what everyone calls 3G, says it has no definition of \"3G\" at all (c01).",
+    "The first 3G release kept essentially the GSM specifications and added a new radio access network, UTRAN (c05).",
+    "HSDPA's new channel ends at the Node B, so the fast work moved out toward the base station (c06).",
+    "The same ITU FAQ notes that some operators applied \"4G\" to HSPA+ (PDF page 7). This is outside the claims above."
+  ],
+  "visual_opportunities": [
+    "Peel-the-label: a \"3G\" sticker lifts off to show \"IMT-2000\", with UMTS as one system under it and CDMA2000 beside it.",
+    "Whole network drawing: phone, UTRAN, GSM-derived core. The full picture lights up as UMTS, then only the air link lights up as WCDMA.",
+    "A 5 MHz wide block with several users' coded signals overlapping in it, tagged 3.84 Mchip/s.",
+    "HSPA as two arrows added to the same radio link: down (HSDPA) and up (Enhanced Uplink / HSUPA).",
+    "Scheduler icon sitting in the Node B to show where HSDPA's HS-DSCH terminates."
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "topic_id": "T124",
+  "inputs_hash": "sha256:960435255562c755b5210930803ee4dc6535ebd040eb3e07e7bd7513ade732a5",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about a definition, design objectives and a list of radio interfaces, not about places, distance or radio paths."
+  },
+  "cover": {
+    "title_text": "DECT cordless is on the 3G list?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "A 3G technology?",
+      "nodes": [
+        {
+          "id": "dect",
+          "kind": "tower",
+          "label": "DECT",
+          "at": [
+            1,
+            0.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Cordless",
+          "at": [
+            1,
+            2.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "dect",
+          "to": "p"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "dect",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7.3,
+      "scene_module": "core-map",
+      "params": {
+        "title": "A cordless 3G?",
+        "nodes": [
+          {
+            "id": "dect",
+            "kind": "tower",
+            "label": "DECT",
+            "at": [
+              1,
+              0.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Cordless",
+            "at": [
+              1,
+              2.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "dect",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.5,
+            "route": [
+              "dect",
+              "p"
+            ],
+            "text": "A cordless technology",
+            "kind": "packet"
+          },
+          {
+            "t": 2.5,
+            "route": [
+              "dect",
+              "p"
+            ],
+            "text": "Yet on the ITU's 3G list",
+            "kind": "packet"
+          },
+          {
+            "t": 4.8,
+            "route": [
+              "dect",
+              "p"
+            ],
+            "text": "Is 3G one radio technology?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 5,
+            "node": "dect",
+            "kind": "ask"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "Cordless, yet on the 3G list?",
+      "visual": "A DECT base station sends to a cordless handset; a question mark then lands on the DECT base.",
+      "animation": "Base and handset appear, downlink pulses run as the banner changes, and the question mark pops at 5 s.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "The ITU's name for 3G",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "IMT-2000",
+            "detail": "The ITU's name"
+          },
+          {
+            "t": 2.2,
+            "label": "= 3G",
+            "detail": "Third generation mobile"
+          },
+          {
+            "t": 4.4,
+            "label": "Around 2000",
+            "detail": "Service started"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "IMT-2000 = the ITU's 3G",
+      "visual": "Three cards link the name IMT-2000 to 3G and to the start of service.",
+      "animation": "Cards light one after another as each fact is spoken.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 7.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "1997 objectives",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Worldwide roaming",
+            "detail": "Stressed in the objectives"
+          },
+          {
+            "t": 3,
+            "label": "Up to about 2 Mbit/s",
+            "detail": "Phase 1 goal, not measured"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "Goal: user rates up to about 2 Mbit/s",
+      "visual": "Two large cards: worldwide roaming, then the phase 1 goal of up to about 2 Mbit/s, marked underneath as not measured.",
+      "animation": "The roaming card lights first; the 2 Mbit/s card lights as the second sentence starts and stays to the end.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.3,
+      "scene_module": "core-map",
+      "params": {
+        "title": "2001: five. 2020: six",
+        "nodes": [
+          {
+            "id": "dect",
+            "kind": "tower",
+            "label": "DECT",
+            "at": [
+              0.5,
+              0
+            ],
+            "t": 0.3
+          },
+          {
+            "id": "utra",
+            "kind": "tower",
+            "label": "UTRA FDD",
+            "at": [
+              1.5,
+              0
+            ],
+            "t": 0.7
+          },
+          {
+            "id": "c2k",
+            "kind": "tower",
+            "label": "CDMA2000",
+            "at": [
+              0.5,
+              1.5
+            ],
+            "t": 1.1
+          },
+          {
+            "id": "tdd",
+            "kind": "tower",
+            "label": "UTRA TDD",
+            "at": [
+              1.5,
+              1.5
+            ],
+            "t": 1.5
+          },
+          {
+            "id": "uwc",
+            "kind": "tower",
+            "label": "UWC-136",
+            "at": [
+              0.5,
+              3
+            ],
+            "t": 1.9
+          },
+          {
+            "id": "wimax",
+            "kind": "tower",
+            "label": "WiMAX-based",
+            "at": [
+              1.5,
+              3
+            ],
+            "t": 4.8
+          }
+        ],
+        "links": [],
+        "marks": [
+          {
+            "t": 5.4,
+            "node": "wimax",
+            "kind": "ok"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "2001: five interfaces. 2020: six, one WiMAX-derived",
+      "visual": "Five radio interfaces appear as separate masts, including UTRA FDD and UTRA TDD, then a WiMAX-based interface joins as the sixth.",
+      "animation": "Five masts appear one by one; the WiMAX-based one arrives late and gets a tick.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c05",
+        "c06",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "No: 3G is a family",
+        "nodes": [
+          {
+            "id": "dect",
+            "kind": "tower",
+            "label": "DECT",
+            "at": [
+              0.5,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "utra",
+            "kind": "tower",
+            "label": "UTRA FDD",
+            "at": [
+              1.5,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "c2k",
+            "kind": "tower",
+            "label": "CDMA2000",
+            "at": [
+              0.5,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "tdd",
+            "kind": "tower",
+            "label": "UTRA TDD",
+            "at": [
+              1.5,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "uwc",
+            "kind": "tower",
+            "label": "UWC-136",
+            "at": [
+              0.5,
+              3
+            ],
+            "t": 0
+          },
+          {
+            "id": "wimax",
+            "kind": "tower",
+            "label": "WiMAX-based",
+            "at": [
+              1.5,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [],
+        "marks": [
+          {
+            "t": 3.1,
+            "node": "utra",
+            "kind": "ok"
+          },
+          {
+            "t": 4.2,
+            "node": "c2k",
+            "kind": "ok"
+          },
+          {
+            "t": 5.1,
+            "node": "dect",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6
+      },
+      "on_screen_text": "No: 3G is a family of radio interfaces",
+      "visual": "The six interfaces stand together with no enclosing box, and UTRA FDD, CDMA2000 and DECT are ticked as named.",
+      "animation": "All six masts are shown from the start under the family title, then ticks land on UTRA FDD, CDMA2000 and DECT in spoken order.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c05",
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

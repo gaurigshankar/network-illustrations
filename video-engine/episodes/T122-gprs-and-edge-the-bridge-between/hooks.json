@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T122",
+  "inputs_hash": "sha256:87fda72992c17429a7f50d99ff25dfa504d55e8cda78f1aba330df43be0b9479",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "How could a 2G phone send data without using a circuit?",
+      "framework": "real question",
+      "payoff_beat": "The last beat answers it: data went as packets on shared channels, without circuit-switched mode.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "Did EDGE really arrive before 3G? Check the launch dates.",
+      "framework": "myth check",
+      "payoff_beat": "NTT DoCoMo launched commercial 3G in the Tokyo area in October 2001; the first commercial EDGE network launched in June 2003.",
+      "supporting_claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 5,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "In a 2G cell, circuit services and GPRS data draw on one pool of channels.",
+      "framework": "visible situation",
+      "payoff_beat": "The cell can split that pool dynamically.",
+      "supporting_claim_ids": [
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "What did EDGE change on the 2G radio?",
+      "framework": "interview question",
+      "payoff_beat": "Its 8PSK modulation carries three bits in each symbol.",
+      "supporting_claim_ids": [
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Can one 2G phone use several data channels at once?",
+      "framework": "real question",
+      "payoff_beat": "In multislot operation, one phone may use several packet data channels in parallel.",
+      "supporting_claim_ids": [
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 3
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The story follows one question: how 2G carried data without circuit-switched mode. It moves from packets to shared channels to EDGE's modulation, then compares two launch dates to correct the common assumption that EDGE reached the market before 3G. The 3G date is tied to NTT DoCoMo by name, because the claims do not show it was the earliest commercial 3G service. The core nodes and multislot operation are left out to keep one idea. The supplied idea says EDGE came before 3G, but c06 and c07 do not support that as a market order, so the script does not say it."
+}

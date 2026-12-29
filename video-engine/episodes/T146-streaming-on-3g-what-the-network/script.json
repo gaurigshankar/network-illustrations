@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "topic_id": "T146",
+  "inputs_hash": "sha256:b3495bf04a0cef19fac4800a4b88be424af756f8c9a06be208427e76b726ea87",
+  "learning_outcome": "Explain why the Release 99 streaming class cares about preserved packet timing rather than low delay, and why the requested bearer may not be the one provided.",
+  "approx_duration_s": 33,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "On early 3G, a round trip could take a second. So how could a phone stream video?",
+      "claim_ids": [
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, the streaming class does not require low delay. It must preserve the timing between packets.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "The phone normally realigns the stream. How well it does that sets the acceptable delay variation.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "The phone can request streaming quality, but limited network resources may restrict the bearer it gets.",
+      "claim_ids": [
+        "c04",
+        "c06"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So slow response alone does not rule out streaming. Check delay variation and the bearer provided.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

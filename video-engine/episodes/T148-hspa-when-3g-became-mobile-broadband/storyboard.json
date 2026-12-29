@@ -1,0 +1,572 @@
+{
+  "schema_version": 1,
+  "topic_id": "T148",
+  "inputs_hash": "sha256:41ef975ff155f967fd3760ec1659c7986ce1de3f77a280490dd87373178c6a83",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is mainly about definitions, design goals, where protocol functions sit and keeping the layer split."
+  },
+  "cover": {
+    "title_text": "Faster 3G, without every cell at once",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Upgrade every cell?",
+      "nodes": [
+        {
+          "id": "r",
+          "kind": "rnc",
+          "at": [
+            1,
+            0
+          ],
+          "t": 0
+        },
+        {
+          "id": "a",
+          "kind": "tower",
+          "label": "HSDPA cell",
+          "at": [
+            0,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "b",
+          "kind": "tower",
+          "label": "No HSDPA",
+          "at": [
+            1,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "c",
+          "kind": "tower",
+          "label": "No HSDPA",
+          "at": [
+            2,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "at": [
+            0,
+            3
+          ],
+          "t": 0
+        },
+        {
+          "id": "q",
+          "kind": "phone",
+          "at": [
+            2,
+            3
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "r",
+          "to": "a"
+        },
+        {
+          "from": "r",
+          "to": "b"
+        },
+        {
+          "from": "r",
+          "to": "c"
+        },
+        {
+          "from": "a",
+          "to": "p"
+        },
+        {
+          "from": "c",
+          "to": "q"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "a",
+          "kind": "ok"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 5.4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Upgrade every cell?",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Cell A",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "Cell B",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "Cell C",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.4
+          },
+          {
+            "id": "q",
+            "kind": "phone",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0.4
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "a"
+          },
+          {
+            "from": "r",
+            "to": "b"
+          },
+          {
+            "from": "r",
+            "to": "c"
+          },
+          {
+            "from": "a",
+            "to": "p"
+          },
+          {
+            "from": "c",
+            "to": "q"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.6,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "Faster 3G data?",
+            "kind": "packet"
+          },
+          {
+            "t": 2.8,
+            "route": [
+              "c",
+              "q"
+            ],
+            "text": "Every cell at once?",
+            "kind": "ask"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.2,
+            "node": "b",
+            "kind": "ask"
+          },
+          {
+            "t": 3.6,
+            "node": "c",
+            "kind": "ask"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "Faster data, but not every cell upgraded at once?",
+      "visual": "An RNC with three 3G cells, two of them serving phones. Question marks appear on the other cells.",
+      "animation": "Cells appear, data goes down from Cell A to its phone, then question marks land on Cells B and C.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 6.2,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "HSPA: two upgrades",
+        "rows": [
+          {
+            "label": "DL freq",
+            "group": "3G FDD, Release 7"
+          },
+          {
+            "label": "UL freq"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.04,
+            "to": 0.96,
+            "kind": "down",
+            "label": "HSDPA",
+            "t": 2.6
+          },
+          {
+            "row": 1,
+            "from": 0.04,
+            "to": 0.96,
+            "kind": "up",
+            "label": "E-UL",
+            "t": 4.4
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Release 7 FDD: HSPA"
+          },
+          {
+            "t": 2.6,
+            "text": "Downlink: HSDPA"
+          },
+          {
+            "t": 4.4,
+            "text": "Uplink: Enhanced Uplink"
+          }
+        ],
+        "duration": 6.2
+      },
+      "on_screen_text": "HSPA = HSDPA + Enhanced Uplink",
+      "visual": "Two FDD frequency rows: HSDPA fills the downlink row, Enhanced Uplink (E-UL) the uplink row.",
+      "animation": "The rows appear first, then the downlink block, then the uplink block as each is named.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 8.8,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "What each aimed for",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "HSDPA: downlink",
+            "detail": "More throughput, less delay"
+          },
+          {
+            "t": 2.8,
+            "label": "HSDPA also",
+            "detail": "High peak rates"
+          },
+          {
+            "t": 4.5,
+            "label": "Enhanced Uplink",
+            "detail": "More capacity and throughput"
+          },
+          {
+            "t": 7.3,
+            "label": "Enhanced Uplink too",
+            "detail": "Less delay"
+          }
+        ],
+        "duration": 8.8
+      },
+      "on_screen_text": "Design goals, downlink and uplink",
+      "visual": "Four stacked cards: two for the HSDPA goals, two for the Enhanced Uplink goals.",
+      "animation": "Each card lights as its goals are spoken, and earlier cards stay readable for comparison.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "HSDPA: new functions",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "Node B",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.2
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "a"
+          },
+          {
+            "from": "a",
+            "to": "p"
+          }
+        ],
+        "zone": {
+          "label": "New: MAC-hs",
+          "ids": [
+            "a"
+          ]
+        },
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "HSDPA downlink",
+            "kind": "packet"
+          },
+          {
+            "t": 2.2,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "Scheduling: in the Node B",
+            "kind": "packet"
+          },
+          {
+            "t": 3.8,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "Hybrid ARQ: in the Node B",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 4.8,
+            "node": "a",
+            "kind": "ok"
+          }
+        ],
+        "duration": 6.6
+      },
+      "on_screen_text": "Scheduling and hybrid ARQ sit in the Node B",
+      "visual": "RNC, Node B and phone, with a zone marked MAC-hs around the Node B only.",
+      "animation": "Downlink data travels from Node B to phone while the step text names each new function, then the Node B is ticked.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7.2,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Upgrade cell by cell",
+        "nodes": [
+          {
+            "id": "r",
+            "kind": "rnc",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "a",
+            "kind": "tower",
+            "label": "HSDPA cell",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "tower",
+            "label": "No HSDPA",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "c",
+            "kind": "tower",
+            "label": "No HSDPA",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "at": [
+              0,
+              3
+            ],
+            "t": 0.2
+          },
+          {
+            "id": "q",
+            "kind": "phone",
+            "at": [
+              2,
+              3
+            ],
+            "t": 0.2
+          }
+        ],
+        "links": [
+          {
+            "from": "r",
+            "to": "a"
+          },
+          {
+            "from": "r",
+            "to": "b"
+          },
+          {
+            "from": "r",
+            "to": "c"
+          },
+          {
+            "from": "a",
+            "to": "p"
+          },
+          {
+            "from": "c",
+            "to": "q"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "a",
+              "p"
+            ],
+            "text": "HSDPA in upgraded cells",
+            "kind": "packet"
+          },
+          {
+            "t": 2.4,
+            "route": [
+              "c",
+              "q"
+            ],
+            "text": "Alongside cells without it",
+            "kind": "packet"
+          },
+          {
+            "t": 4.6,
+            "route": [
+              "r",
+              "a"
+            ],
+            "text": "Keep R99 layers if possible",
+            "kind": "ok"
+          }
+        ],
+        "marks": [
+          {
+            "t": 1.4,
+            "node": "a",
+            "kind": "ok"
+          },
+          {
+            "t": 3.4,
+            "node": "c",
+            "kind": "ok"
+          }
+        ],
+        "duration": 7.2
+      },
+      "on_screen_text": "HSDPA works alongside cells without it",
+      "visual": "The same three cells: one with HSDPA, two without, both kinds serving phones under one RNC.",
+      "animation": "Data flows in the HSDPA cell, then in a cell without it, then the RNC-to-Node B path lights for the Release 99 layer split.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    }
+  ]
+}

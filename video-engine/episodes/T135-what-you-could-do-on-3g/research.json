@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "topic_id": "T135",
+  "inputs_hash": "sha256:75088a7d596a37035200618eac82fba510fc8306ecbbd87284dc0f8e338be861",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In the Release 1999 service requirements, a videophone is a two-way conversational video service, with an expected data rate of 32 to 384 kbit/s.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.105: Services and Service Capabilities",
+        "publication": "ETSI TS 122 105",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+        "locator": "clause 5.5, Table 1, PDF page 16",
+        "excerpt": "conversational voice two-way 4-25 kb/s video videophone two-way 32-384 kb/s",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64b36b7f269cc0048bad834638fb106c557340a38a978f6f5522b4e611510d18"
+      },
+      "cross_checks": [
+        {
+          "title": "ITU-T G.1010: End-user multimedia QoS categories",
+          "publication": "ITU-T Recommendation G.1010",
+          "type": "standard",
+          "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-G.1010-200111-I!!PDF-E&type=items",
+          "locator": "Appendix I table, PDF page 14 (confirms two-way; gives a wider range, 16-384 kbit/s)",
+          "excerpt": "videophone two-way 16-384 kbit/s < 10 s (note 3) < 150 ms preferred (note 4) < 1% plr lipsynch: < 80 ms",
+          "version": "11/2001",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "3G video calls used 3G-324M terminals, which carry real-time video and audio over 3GPP circuit-switched radio networks and are based on ITU-T H.324.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 26.110: Codec for Circuit Switched Multimedia Telephony Service; General Description",
+        "publication": "ETSI TS 126 110",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/126100_126199/126110/03.01.00_60/ts_126110v030100p.pdf",
+        "locator": "clause 4, PDF page 9",
+        "excerpt": "3g-324m terminals provide real-time video, audio, or data, in any combination, including none, over 3gpp circuitswitched, radio networks. they are based on itu-t h.324 with annex c.",
+        "version": "3.1.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:aeb115cc12df18ad3e912411cbb5fdbe1b421dbfed36f5c750de98ababd22b33"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "A 3G H.324 video call runs over a transparent circuit-switched data connection, for example at 64 kbit/s (32 and 56 kbit/s are also listed).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 29.007: General requirements on interworking between the PLMN and the ISDN or PSTN",
+        "publication": "ETSI TS 129 007",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129007/03.13.00_60/ts_129007v031300p.pdf",
+        "locator": "clause 10.4, PDF page 68",
+        "excerpt": "3g-h.324/m calls provide udi/rdi(e.g. 32 kbit/s transparent data, 56 kbit/s transparent data or 64 kbit/s transparent data).",
+        "version": "3.13.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:4787a3c0589fb1fa4d16d71d1fa7f5403cdd8be74dc8dd22b2cbb5b6e6c24a2d"
+      },
+      "cross_checks": [
+        {
+          "title": "Impact of Soft Handover and Pilot Pollution on Video Telephony in a Commercial Network",
+          "publication": "University of Technology Sydney repository (OPUS)",
+          "type": "paper",
+          "url": "https://opus.lib.uts.edu.au/bitstream/10453/16521/1/2010001156.pdf",
+          "locator": "measured service section, PDF page 3",
+          "excerpt": "in wcdma, the typical cs vt traffic is transferred on a symmetric-bidirectional dedicated channel (dch) with 64kbps fixed bit rate",
+          "version": "2010",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Recent developments in 3G in Japan (Hiroshi Nakamura, DoCoMo Europe, 6 September 2001)",
+          "publication": "ITU-T workshop presentation, Rio",
+          "type": "vendor",
+          "url": "https://itu.int/itudoc/itu-t/workshop/rio/s4p1.pdf",
+          "locator": "PDF page 11",
+          "excerpt": "64kbps n circuit switched videophone service n 64kbps",
+          "version": "2001-09-06",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "Web browsing needed a quick page response: Release 1999 proposed 2 to 4 seconds per page (for the HTML part of the page).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.105: Services and Service Capabilities",
+        "publication": "ETSI TS 122 105",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+        "locator": "Annex B.2.2, Web-browsing, PDF page 29",
+        "excerpt": "from the user point of view, the main performance factor is how fast a page appears after it has been requested. a value of 2-4 seconds per page is proposed",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64b36b7f269cc0048bad834638fb106c557340a38a978f6f5522b4e611510d18"
+      },
+      "cross_checks": [
+        {
+          "title": "ITU-T G.1010: End-user multimedia QoS categories",
+          "publication": "ITU-T Recommendation G.1010",
+          "type": "standard",
+          "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-G.1010-200111-I!!PDF-E&type=items",
+          "locator": "Table I.2, PDF page 15",
+          "excerpt": "one-way delay (note) delay variation information loss preferred < 2 s /page n.a. zero n.a. zero n.a. zero acceptable < 4 s /page",
+          "version": "11/2001",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "E-mail is a store-and-forward service that in principle can tolerate delays of minutes or even hours.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.105: Services and Service Capabilities",
+        "publication": "ETSI TS 122 105",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+        "locator": "Annex B.2.2, E-mail (server access), PDF page 30",
+        "excerpt": "e-mail is generally thought to be a store and forward service which in principle can tolerate delays of several minutes or even hours.",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64b36b7f269cc0048bad834638fb106c557340a38a978f6f5522b4e611510d18"
+      },
+      "cross_checks": [
+        {
+          "title": "ITU-T G.1010: End-user multimedia QoS categories",
+          "publication": "ITU-T Recommendation G.1010",
+          "type": "standard",
+          "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-G.1010-200111-I!!PDF-E&type=items",
+          "locator": "clause 5.3.8, PDF page 10",
+          "excerpt": "e-mail is generally thought to be a store and forward service which, in principle, can tolerate delays of several minutes or even hours.",
+          "version": "11/2001",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "Release 1999 set minimum bit-rate requirements that depend on where you are: at least 144 kbit/s rural outdoors, 384 kbit/s urban or suburban outdoors, and 2048 kbit/s indoors or at short range outdoors.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.105: Services and Service Capabilities",
+        "publication": "ETSI TS 122 105",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+        "locator": "clause 5, PDF page 14",
+        "excerpt": "at least 144 kbits/s in rural outdoor radio environment. • at least 384 kbits/s in urban/suburban outdoor radio environments. • at least 2048 kbits/s in indoor/low range outdoor radio environment.",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64b36b7f269cc0048bad834638fb106c557340a38a978f6f5522b4e611510d18"
+      },
+      "cross_checks": [
+        {
+          "title": "Report ITU-R M.2039: Characteristics of terrestrial IMT-2000 systems for frequency sharing/interference analyses",
+          "publication": "ITU-R Report M.2039",
+          "type": "standard",
+          "url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-M.2039-2004-PDF-E.pdf",
+          "locator": "technical characteristics table, PDF page 3",
+          "excerpt": "data rates supported pedestrian: 384 kbit/s, vehicular: 144 kbit/s, indoors: 2 mbit/s",
+          "version": "2004",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "For internet services, the 3G packet domain could give a phone either direct (transparent) access to the internet or non-transparent access to an intranet or ISP.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 29.061: Interworking between the PLMN supporting packet based services and Packet Data Networks",
+        "publication": "ETSI TS 129 061",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129061/03.14.01_60/ts_129061v031401p.pdf",
+        "locator": "clause 11.2.1, PDF page 14",
+        "excerpt": "for this purpose the packet domain may offer: - either direct transparent access to the internet; or - a non transparent access to the intranet/isp.",
+        "version": "3.14.1",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:dea1e643d6086f8fb697e8a168a511511bac66d081bbc395b5b166113dd3dd89"
+      },
+      "cross_checks": [
+        {
+          "title": "Cisco GGSN Gateway GPRS Support Node data sheet",
+          "publication": "Cisco",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/asr-5000-series/data_sheet_c78-607120.html",
+          "locator": "product overview (web page)",
+          "excerpt": "cisco's ggsn acts as the gateway between the packet core and the external packet- or ip-based network, such as the internet.",
+          "version": "updated June 25, 2010",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 1999, a user's communication with the local mail server was expected to be quite rapid, unlike store-and-forward email delivery.",
+      "kind": "fact",
+      "source": {
+        "title": "Services and Service Capabilities",
+        "publication": "3GPP TS 22.105",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.07.00_60/ts_122105v030700p.pdf#page=31",
+        "locator": "Annex B.2.2, E-mail (server access), PDF page 31",
+        "excerpt": "When the user communicates with the local mail server, there is an expectation that the mail will be transferred quite rapidly",
+        "version": "3.7.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:e89e3866a53c50db672b62cdf07d06d67697b0df8c4eb11260fc370ccc2c24c5"
+      },
+      "cross_checks": [
+        {
+          "title": "Services and Service Capabilities",
+          "publication": "3GPP TS 22.105",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.07.00_60/ts_122105v030700p.pdf#page=31",
+          "locator": "Annex B.2.2, E-mail (server access), PDF page 31",
+          "excerpt": "a requirement of 2-4 seconds is proposed.",
+          "version": "3.7.0",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "The Release 1999 web-browsing discussion concerns retrieving and viewing the HTML component of a web page.",
+      "kind": "fact",
+      "source": {
+        "title": "Services and Service Capabilities",
+        "publication": "3GPP TS 22.105 (in SP-99442)",
+        "type": "3gpp",
+        "url": "https://www.3gpp.org/ftp/tsg_sa/TSG_SA/TSGS_05/Docs/PDF/SP-99442.PDF#page=80",
+        "locator": "Annex B.2.2, Web-browsing, PDF page 80",
+        "excerpt": "retrieving and viewing the HTML component of a Web page",
+        "version": "3.5.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:b6b784b37214af15e0462067f64982be836892f931eea96b6da66b67a236e92d"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"3G gave everyone 2 Mbit/s.\" The 2048 kbit/s figure applies only to indoor or short-range outdoor conditions. TS 22.105 also notes it is a peak bit rate that may only be achieved in a nomadic operating mode. These are requirements, not measured user speeds.",
+    "\"3G video calls were internet (IP) video calls.\" The original 3G-324M video call was circuit-switched, not carried over the packet/internet side.",
+    "\"Email and web browsing did not exist on phones before 3G.\" DoCoMo's history page says i-mode, a mobile internet service, launched in February 1999, before 3G FOMA in October 2001.",
+    "The delay figures (such as 2-4 s per page) are user-experience targets in the specification, not guaranteed network performance.",
+    "TS 22.105 lists applications and their needs. It does not say every early 3G network or handset offered all of them."
+  ],
+  "surprising_facts": [
+    "A 3G video call was set up like a circuit call, typically on a fixed 64 kbit/s channel (UTS paper), not as internet traffic (c02, c03).",
+    "The same spec that asks for fast web pages (2-4 s) says e-mail can in principle wait minutes or hours. However, TS 22.105 also expects mail to move quite rapidly when the user talks to the local mail server, so do not show e-mail as simply 'slow is fine' (c04, c05).",
+    "DoCoMo's history page dates the commercial FOMA 3G launch to October 2001. RCR Wireless (1 November 2001) reports it was delayed from 30 May to 1 October, and the videophone handset sold out on the first day. These are not Tier 1 sources."
+  ],
+  "visual_opportunities": [
+    "A phone with two doors: a 'circuit' lane (a reserved pipe, labelled 64 kbit/s, for the video call) and a 'packet' lane leading to a gateway and the internet (web, e-mail).",
+    "Three service cards showing what each needed: video call = two-way, steady, lips in sync; web page = appears in 2-4 s; e-mail = can wait in a mailbox.",
+    "Three scenes with their required rates: countryside 144, city street 384, indoors 2048 kbit/s. Label them 'required at least' rather than 'you got'.",
+    "A stopwatch on a loading web page next to a letter resting in a mailbox."
+  ]
+}

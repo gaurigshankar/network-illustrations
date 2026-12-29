@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T135",
+  "inputs_hash": "sha256:ddcd27a91e2131c374963a655cbefe1eca6b81d12b4c6a39773608d4bf3c65f8",
+  "titles": [
+    "3G Services Explained: Browsing, Email, Video Calls",
+    "What Early 3G Services Needed From the Network",
+    "3G Video Calls, Web and Email in Release 99"
+  ],
+  "descriptions": {
+    "youtube": "In 3GPP Release 99, email delivery could in principle tolerate minutes or even hours of delay, while mail server access was meant to be quick and two to four seconds was proposed for a web page's HTML. A video call is two-way and could use a circuit-switched data connection, for example at 64 kilobits per second. This is simplified: it compares three services by what they needed and does not show the full signalling or every option.\n\nSources: 3GPP TS 22.105, TS 26.110 and TS 29.007 (Release 99).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In 3GPP Release 99, email delivery could in principle take minutes or even hours, but mail server access was meant to be quick. Two to four seconds was proposed for a web page's HTML. A video call could use a circuit-switched data connection, for example at 64 kilobits per second."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#Telecom",
+    "#3GPP",
+    "#NetworkEngineer",
+    "#TelecomInterview",
+    "#HopByBit"
+  ],
+  "pinned_comment": "The Release 99 figures here come from 3GPP TS 22.105 (email delivery delay, mail server access and the target for a web page's HTML) and TS 29.007 (64 kilobits per second as one example rate for a video call).",
+  "engagement_question": "Which did you use first on a 3G phone: browsing, email or a video call?",
+  "references": [
+    "3GPP TS 22.105: Services and Service Capabilities, clause 5.5, Table 1, PDF page 16: https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+    "ITU-T G.1010: End-user multimedia QoS categories, Appendix I table, PDF page 14 (confirms two-way; gives a wider range, 16-384 kbit/s): https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-G.1010-200111-I!!PDF-E&type=items",
+    "3GPP TS 26.110: Codec for Circuit Switched Multimedia Telephony Service; General Description, clause 4, PDF page 9: https://www.etsi.org/deliver/etsi_ts/126100_126199/126110/03.01.00_60/ts_126110v030100p.pdf",
+    "3GPP TS 29.007: General requirements on interworking between the PLMN and the ISDN or PSTN, clause 10.4, PDF page 68: https://www.etsi.org/deliver/etsi_ts/129000_129099/129007/03.13.00_60/ts_129007v031300p.pdf",
+    "Impact of Soft Handover and Pilot Pollution on Video Telephony in a Commercial Network, measured service section, PDF page 3: https://opus.lib.uts.edu.au/bitstream/10453/16521/1/2010001156.pdf",
+    "Recent developments in 3G in Japan (Hiroshi Nakamura, DoCoMo Europe, 6 September 2001), PDF page 11: https://itu.int/itudoc/itu-t/workshop/rio/s4p1.pdf",
+    "3GPP TS 22.105: Services and Service Capabilities, Annex B.2.2, Web-browsing, PDF page 29: https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+    "ITU-T G.1010: End-user multimedia QoS categories, Table I.2, PDF page 15: https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-G.1010-200111-I!!PDF-E&type=items",
+    "3GPP TS 22.105: Services and Service Capabilities, Annex B.2.2, E-mail (server access), PDF page 30: https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+    "ITU-T G.1010: End-user multimedia QoS categories, clause 5.3.8, PDF page 10: https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-G.1010-200111-I!!PDF-E&type=items",
+    "Services and Service Capabilities, Annex B.2.2, E-mail (server access), PDF page 31: https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.07.00_60/ts_122105v030700p.pdf#page=31",
+    "Services and Service Capabilities, Annex B.2.2, Web-browsing, PDF page 80: https://www.3gpp.org/ftp/tsg_sa/TSG_SA/TSGS_05/Docs/PDF/SP-99442.PDF#page=80"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T135-what-you-could-do-on-3g/20261229T001003Z-099bf2/cover.png"
+}

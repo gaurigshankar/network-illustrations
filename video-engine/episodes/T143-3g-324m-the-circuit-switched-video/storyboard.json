@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "topic_id": "T143",
+  "inputs_hash": "sha256:2ff483bbc591321ca7452db3ba16cac90d2e4b2eaf56d5fd83f8aca2e580943b",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script explains how streams and control messages share one circuit, which is about protocol layers and message order, not physical space."
+  },
+  "cover": {
+    "title_text": "One 3G circuit, a whole video call",
+    "scene_module": "freq-time",
+    "params": {
+      "title": "One circuit",
+      "frequency": false,
+      "rows": [
+        {
+          "label": "Streams",
+          "group": "Inputs (data optional)"
+        },
+        {
+          "label": "One way",
+          "group": "Multiplexed bitstream"
+        }
+      ],
+      "blocks": [
+        {
+          "row": 0,
+          "from": 0,
+          "to": 0.31,
+          "kind": "up",
+          "label": "Video",
+          "t": 0
+        },
+        {
+          "row": 0,
+          "from": 0.33,
+          "to": 0.54,
+          "kind": "up",
+          "label": "Audio",
+          "t": 0
+        },
+        {
+          "row": 0,
+          "from": 0.56,
+          "to": 0.77,
+          "kind": "up",
+          "label": "Data",
+          "t": 0
+        },
+        {
+          "row": 0,
+          "from": 0.79,
+          "to": 1,
+          "kind": "up",
+          "label": "Ctrl",
+          "t": 0
+        },
+        {
+          "row": 1,
+          "from": 0,
+          "to": 0.21,
+          "kind": "up",
+          "label": "Audio",
+          "t": 0
+        },
+        {
+          "row": 1,
+          "from": 0.23,
+          "to": 0.54,
+          "kind": "up",
+          "label": "Video",
+          "t": 0
+        },
+        {
+          "row": 1,
+          "from": 0.56,
+          "to": 0.77,
+          "kind": "up",
+          "label": "Ctrl",
+          "t": 0
+        },
+        {
+          "row": 1,
+          "from": 0.79,
+          "to": 1,
+          "kind": "up",
+          "label": "Video",
+          "t": 0
+        }
+      ],
+      "duration": 2
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4,
+      "scene_module": "core-map",
+      "params": {
+        "title": "A whole video call?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "phonenet",
+            "label": "CS network",
+            "at": [
+              1,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "f",
+            "kind": "phone",
+            "label": "Far end",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "n"
+          },
+          {
+            "from": "n",
+            "to": "f"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "n",
+              "f"
+            ],
+            "text": "Video and audio to carry",
+            "kind": "packet"
+          },
+          {
+            "t": 2.1,
+            "route": [
+              "p",
+              "n",
+              "f"
+            ],
+            "text": "All on one circuit?",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4
+      },
+      "on_screen_text": "One circuit, a whole video call?",
+      "visual": "A 3G phone and the far end joined through the circuit-switched network.",
+      "animation": "Traffic travels from the phone to the far end, then a question pulse follows the same path.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 10,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Release 99: circuit call",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "3G phone"
+          },
+          {
+            "id": "n",
+            "kind": "phonenet",
+            "label": "CS net"
+          },
+          {
+            "id": "f",
+            "kind": "phone",
+            "label": "Far end"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "f",
+            "label": "3G-324M video call",
+            "text": "Real-time video and audio"
+          },
+          {
+            "t": 6,
+            "from": "p",
+            "to": "f",
+            "label": "64 kbit/s circuit",
+            "text": "A digital circuit it can use"
+          }
+        ],
+        "traffic": true,
+        "duration": 10
+      },
+      "on_screen_text": "3G-324M: real-time video over circuit-switched networks",
+      "visual": "The terminals and the circuit-switched network, with bars for the video call and its 64 kbit/s digital circuit.",
+      "animation": "The call bar appears first, then the 64 kbit/s circuit bar as it is spoken, with traffic moving along the path.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.8,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "H.223 multiplex",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Inputs",
+            "group": "Inputs (data optional)"
+          },
+          {
+            "label": "One way",
+            "group": "Multiplexed bitstream"
+          },
+          {
+            "label": "Outputs",
+            "group": "Far end: split again"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.31,
+            "kind": "up",
+            "label": "Video",
+            "t": 0.3
+          },
+          {
+            "row": 0,
+            "from": 0.33,
+            "to": 0.54,
+            "kind": "up",
+            "label": "Audio",
+            "t": 0.6
+          },
+          {
+            "row": 0,
+            "from": 0.56,
+            "to": 0.77,
+            "kind": "up",
+            "label": "Data",
+            "t": 0.9
+          },
+          {
+            "row": 0,
+            "from": 0.79,
+            "to": 1,
+            "kind": "up",
+            "label": "Ctrl",
+            "t": 1.2
+          },
+          {
+            "row": 1,
+            "from": 0,
+            "to": 0.31,
+            "kind": "up",
+            "label": "Video",
+            "t": 2
+          },
+          {
+            "row": 1,
+            "from": 0.33,
+            "to": 0.54,
+            "kind": "up",
+            "label": "Ctrl",
+            "t": 2.4
+          },
+          {
+            "row": 1,
+            "from": 0.56,
+            "to": 0.77,
+            "kind": "up",
+            "label": "Audio",
+            "t": 2.8
+          },
+          {
+            "row": 1,
+            "from": 0.79,
+            "to": 1,
+            "kind": "up",
+            "label": "Data",
+            "t": 3.2
+          },
+          {
+            "row": 2,
+            "from": 0,
+            "to": 0.31,
+            "kind": "up",
+            "label": "Video",
+            "t": 4.6
+          },
+          {
+            "row": 2,
+            "from": 0.33,
+            "to": 0.54,
+            "kind": "up",
+            "label": "Audio",
+            "t": 4.9
+          },
+          {
+            "row": 2,
+            "from": 0.56,
+            "to": 0.77,
+            "kind": "up",
+            "label": "Data",
+            "t": 5.2
+          },
+          {
+            "row": 2,
+            "from": 0.79,
+            "to": 1,
+            "kind": "up",
+            "label": "Ctrl",
+            "t": 5.5
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "Video, audio, data, control"
+          },
+          {
+            "t": 2,
+            "text": "Mixed; shares can vary"
+          },
+          {
+            "t": 4.6,
+            "text": "Far end splits them apart"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "H.223: separate streams, one multiplexed bitstream",
+      "visual": "Separate streams, with data optional, then uneven interleaved segments with gaps in one direction's bitstream, then the streams separated again at the far end.",
+      "animation": "Input blocks appear, uneven segments fill the bitstream row one by one, then the streams reappear separated in the far-end row.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 4.8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "H.245: in-band control",
+        "actors": [
+          "3G phone",
+          "Far end"
+        ],
+        "messages": [
+          {
+            "t": 0.3,
+            "from": 0,
+            "to": 1,
+            "label": "H.245 capabilities",
+            "sub": "inside the bitstream"
+          },
+          {
+            "t": 1.4,
+            "from": 1,
+            "to": 0,
+            "label": "H.245 capabilities",
+            "sub": "exchanged both ways"
+          },
+          {
+            "t": 2.9,
+            "from": 0,
+            "to": 1,
+            "label": "H.245 open channel",
+            "sub": "a logical channel"
+          }
+        ],
+        "duration": 4.8
+      },
+      "on_screen_text": "H.245 exchanges capabilities and opens logical channels",
+      "visual": "H.245 messages between the phone and the far end.",
+      "animation": "Capability messages travel in both directions, then the open-channel message is sent.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.8,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "One bitstream each way",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Send",
+            "group": "One circuit, both ways"
+          },
+          {
+            "label": "Receive"
+          },
+          {
+            "label": "IMS",
+            "group": "Release 5: packet video"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0,
+            "to": 0.31,
+            "kind": "up",
+            "label": "Video",
+            "t": 0.3
+          },
+          {
+            "row": 0,
+            "from": 0.33,
+            "to": 0.54,
+            "kind": "up",
+            "label": "Audio",
+            "t": 0.6
+          },
+          {
+            "row": 0,
+            "from": 0.56,
+            "to": 0.77,
+            "kind": "up",
+            "label": "Video",
+            "t": 0.9
+          },
+          {
+            "row": 0,
+            "from": 0.79,
+            "to": 1,
+            "kind": "up",
+            "label": "Ctrl",
+            "t": 1.2
+          },
+          {
+            "row": 1,
+            "from": 0,
+            "to": 0.21,
+            "kind": "down",
+            "label": "Audio",
+            "t": 1.8
+          },
+          {
+            "row": 1,
+            "from": 0.23,
+            "to": 0.44,
+            "kind": "down",
+            "label": "Ctrl",
+            "t": 2.1
+          },
+          {
+            "row": 1,
+            "from": 0.46,
+            "to": 0.67,
+            "kind": "down",
+            "label": "Data",
+            "t": 2.4
+          },
+          {
+            "row": 1,
+            "from": 0.69,
+            "to": 1,
+            "kind": "down",
+            "label": "Video",
+            "t": 2.7
+          },
+          {
+            "row": 2,
+            "from": 0.05,
+            "to": 0.27,
+            "kind": "up",
+            "label": "Packet",
+            "t": 4
+          },
+          {
+            "row": 2,
+            "from": 0.39,
+            "to": 0.61,
+            "kind": "up",
+            "label": "Packet",
+            "t": 4.4
+          },
+          {
+            "row": 2,
+            "from": 0.73,
+            "to": 0.95,
+            "kind": "up",
+            "label": "Packet",
+            "t": 4.8
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "text": "One circuit carries the call"
+          },
+          {
+            "t": 1.8,
+            "text": "A bitstream each way"
+          },
+          {
+            "t": 3.9,
+            "text": "Release 5: PS video too"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "Release 5 also covered packet video.",
+      "visual": "The answer: one circuit carries a multiplexed bitstream in each direction, with uneven segments that differ between the two; Release 5 packet video is shown separately below.",
+      "animation": "The send bitstream fills along its row, then the receive bitstream fills with a different mix, then packet blocks appear in the Release 5 row.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02",
+        "c06"
+      ]
+    }
+  ]
+}

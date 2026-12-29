@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "topic_id": "T144",
+  "inputs_hash": "sha256:37de5d3667b36c88986947a452a0dc08c542d9fb80bd9423c492e8d3b36fc8bf",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In 3GPP Release 4, WAP was a documented option for carrying MMS between the phone and the MMS Relay/Server (interface MM1). Applications based on MExE were also allowed for.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.140: Multimedia Messaging Service (MMS); Functional description; Stage 2",
+        "publication": "ETSI TS 123 140",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+        "locator": "clause 7.2, PDF page 31",
+        "excerpt": "details for implementation of the mm1 transfer protocol using wap [3] or applications conforming to mexe [4] (e.g. java and tcp/ip) are elaborated within the present document. the wap implementation option is described in annex b.1.",
+        "version": "V4.10.0 (2003-06)",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:90578fe4aba40d56c15385de1cb52155309b4ad6d204fb75a8fb4dd1def5436d"
+      },
+      "cross_checks": [
+        {
+          "title": "WAP MMS Architecture Overview",
+          "publication": "WAP Forum WAP-205",
+          "type": "standard",
+          "url": "https://www.openmobilealliance.org/tech/affiliates/wap/wap-205-mmsarchoverview-20010425-a.pdf",
+          "locator": "section 1, PDF page 5",
+          "excerpt": "the service is described in terms of actions taken by the wap mms client and its service partner, the mms proxy -relay, a device which operates as a wap origin server for this specialised service.",
+          "version": "25-Apr-2001",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "In the WAP implementation, messages normally travel by a wireless transport such as WSP to a WAP gateway, then by HTTP from the gateway to the MMS Proxy-Relay (the MMSC side).",
+      "kind": "fact",
+      "source": {
+        "title": "WAP MMS Architecture Overview",
+        "publication": "WAP Forum WAP-205",
+        "type": "standard",
+        "url": "https://www.openmobilealliance.org/tech/affiliates/wap/wap-205-mmsarchoverview-20010425-a.pdf",
+        "locator": "section 7, PDF page 15",
+        "excerpt": "the messages that transit between the two components are normally transferred using a wireless transport such as wsp between the wsp client and the wap gateway, and then transit over http from the wap gateway to the mms proxy -relay.",
+        "version": "25-Apr-2001",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1ec925cfe155b745807828ac0e2ddea259fab25fce4d672c6a3d0ed96ddb4c28"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 23.140: MMS; Stage 2",
+          "publication": "ETSI TS 123 140",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+          "locator": "Annex B.1.2, PDF page 67",
+          "excerpt": "the second link connects the wap gateway and the mms relay/server. in the wap architecture the mms relay/server is considered an origin server. these entities are connected over an ip network such as the internet or a local intranet.",
+          "version": "V4.10.0 (2003-06)",
+          "release": "Rel-4",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In the WAP flow, the phone sends an MMS by passing the message (M-Send.req) to the MMS Relay/Server with a WSP/HTTP POST.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.140: Multimedia Messaging Service (MMS); Functional description; Stage 2",
+        "publication": "ETSI TS 123 140",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+        "locator": "Annex B.1.3, PDF page 68",
+        "excerpt": "for example, the mms user agent originates an mm by sending a m-send.req to the mms relay/server by use of a wsp/http post method.",
+        "version": "V4.10.0 (2003-06)",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:90578fe4aba40d56c15385de1cb52155309b4ad6d204fb75a8fb4dd1def5436d"
+      },
+      "cross_checks": [
+        {
+          "title": "WAP MMS Client Transactions",
+          "publication": "WAP Forum WAP-206",
+          "type": "standard",
+          "url": "https://www.openmobilealliance.org/tech/affiliates/wap/wap-206-mmsctr-20020115-a.pdf",
+          "locator": "clause 7.1.1, PDF page 14",
+          "excerpt": "the mms client that wishes to send an mm message shall invoke a wsp/http post operation with the m send.req message embedded as the content body.",
+          "version": "15-Jan-2002",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "How MMS Works",
+          "publication": "NowSMS",
+          "type": "vendor",
+          "url": "https://nowsms.com/howmmsworks.htm",
+          "locator": "MMS message flow section",
+          "excerpt": "the sending phone performs an http post to an mmsc of the mms message encoding in the mms encapsulation format, as defined by the open mobile alliance",
+          "version": "web page",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "In the WAP flow, the recipient first gets a notification (M-Notification.ind), sent by the MMS Relay/Server using WAP Push, to say a message is waiting.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.140: Multimedia Messaging Service (MMS); Functional description; Stage 2",
+        "publication": "ETSI TS 123 140",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+        "locator": "Annex B.1.3, PDF page 68",
+        "excerpt": "the mms relay/server uses wap push technology to send the m-notification.ind to the mms user agent. this is how the mms user agent is informed of mms available for retrieval.",
+        "version": "V4.10.0 (2003-06)",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:90578fe4aba40d56c15385de1cb52155309b4ad6d204fb75a8fb4dd1def5436d"
+      },
+      "cross_checks": [
+        {
+          "title": "WAP MMS Client Transactions",
+          "publication": "WAP Forum WAP-206",
+          "type": "standard",
+          "url": "https://www.openmobilealliance.org/tech/affiliates/wap/wap-206-mmsctr-20020115-a.pdf",
+          "locator": "clause 7.2.1, PDF page 15",
+          "excerpt": "the m - notification.ind message shall be sent by the mms proxy -relay to the mms client using the wap push framework [pusharch].",
+          "version": "15-Jan-2002",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The phone then fetches the actual message with a WSP/HTTP GET on the address (URI) it was given.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.140: Multimedia Messaging Service (MMS); Functional description; Stage 2",
+        "publication": "ETSI TS 123 140",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+        "locator": "Annex B.1.3, PDF page 68",
+        "excerpt": "the retrieval activity is performed by the mms user agent using the wsp/http get method on the uri provided. the fetch of the uri returns the m-retrieve.conf which contains the actual mm",
+        "version": "V4.10.0 (2003-06)",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:90578fe4aba40d56c15385de1cb52155309b4ad6d204fb75a8fb4dd1def5436d"
+      },
+      "cross_checks": [
+        {
+          "title": "WAP MMS Client Transactions",
+          "publication": "WAP Forum WAP-206",
+          "type": "standard",
+          "url": "https://www.openmobilealliance.org/tech/affiliates/wap/wap-206-mmsctr-20020115-a.pdf",
+          "locator": "clause 7.3.1, PDF page 16",
+          "excerpt": "the mms client shall initiate the retrieval activity by utilizing the uri that was delivered to it in the m-notification.ind message using the connection oriented mode of the normal wsp/http get method operation.",
+          "version": "15-Jan-2002",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "How MMS Works",
+          "publication": "NowSMS",
+          "type": "vendor",
+          "url": "https://nowsms.com/howmmsworks.htm",
+          "locator": "MMS message flow section",
+          "excerpt": "the recipient phone performs an http (or wsp) get to retrieve the mms message content url from the mmsc.",
+          "version": "web page",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The bearer was not necessarily GPRS: a phone's MMS access point settings could be for circuit-switched data (addressed by a phone number) or for GPRS (addressed by an APN).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.140: Multimedia Messaging Service (MMS); Functional description; Stage 2",
+        "publication": "ETSI TS 123 140",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+        "locator": "Annex F.1, PDF page 77",
+        "excerpt": "type of address: indicates the type (e.g. msisdn for csd, apn for gprs) of the \"address\" of the access point",
+        "version": "V4.10.0 (2003-06)",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:90578fe4aba40d56c15385de1cb52155309b4ad6d204fb75a8fb4dd1def5436d"
+      },
+      "cross_checks": [
+        {
+          "title": "ECC Report 62",
+          "publication": "Electronic Communications Committee (ECC) of CEPT",
+          "type": "other",
+          "url": "https://docdb.cept.org/download/353",
+          "locator": "PDF page 8",
+          "excerpt": "mms is based on the wireless application protocol (wap), which runs over either: packet switched data (gprs/3gpp) or circuit switched data (csd) bearers.",
+          "version": "Report 62",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "SMS could be used as the bearer for the MMS notification.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.140: Multimedia Messaging Service (MMS); Functional description; Stage 2",
+        "publication": "ETSI TS 123 140",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+        "locator": "clause 7.6, PDF page 32",
+        "excerpt": "in case of using sms as the bearer for notification this reference point is not necessary.",
+        "version": "V4.10.0 (2003-06)",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:90578fe4aba40d56c15385de1cb52155309b4ad6d204fb75a8fb4dd1def5436d"
+      },
+      "cross_checks": [
+        {
+          "title": "ECC Report 62",
+          "publication": "Electronic Communications Committee (ECC) of CEPT",
+          "type": "other",
+          "url": "https://docdb.cept.org/download/353",
+          "locator": "PDF page 8",
+          "excerpt": "in order to allow a mobile also to receive mms, the network sends a sms indicating a new mms to the mobile. the mobile then activates a grps context and receives the mms.",
+          "version": "Report 62",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "How MMS Works",
+          "publication": "NowSMS",
+          "type": "vendor",
+          "url": "https://nowsms.com/howmmsworks.htm",
+          "locator": "MMS message flow section",
+          "excerpt": "when a mobile phone receives an mms message, what it is actually receiving is an mms notification message which it receives over sms (wap push).",
+          "version": "web page",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'MMS travels like SMS over signalling.' The content is fetched over a data path (WSP/HTTP). SMS could still carry the notification (c07).",
+    "'MMS always used GPRS.' Circuit-switched data was also a possible bearer (c06).",
+    "'The picture is pushed straight to the phone.' A notification comes first, then the phone fetches the message with GET (c04, c05).",
+    "'The phone always speaks plain HTTP to the MMSC.' In the WAP model it typically spoke WSP to a WAP gateway, which spoke HTTP to the MMSC. Do not present one stack as universal.",
+    "'3GPP mandated WAP for MMS.' In Rel-4, WAP is described as an implementation option."
+  ],
+  "surprising_facts": [
+    "Receiving a picture message could involve two bearers: an SMS to announce it, then a data session to fetch it (c07 with its cross-checks).",
+    "The same Rel-4 spec lists circuit-switched data, addressed by a phone number, alongside GPRS in MMS connectivity settings (c06)."
+  ],
+  "visual_opportunities": [
+    "Path diagram: phone, then WSP to the WAP gateway, then HTTP over IP to the MMSC. Label it 'typical WAP setup'.",
+    "Send, then receive: POST goes up to the MMSC; a small notification envelope reaches the other phone; a GET goes up and the picture comes down.",
+    "Bearer switch graphic with two options, 'CSD (phone number)' and 'GPRS (APN)', to show that history varied.",
+    "On-screen badge 'Typical, not universal' on the SMS-notification and GPRS steps.",
+    "Keep the GPRS core generic; no claim here proves the SGSN or GGSN part of the path."
+  ]
+}

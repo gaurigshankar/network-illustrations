@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "topic_id": "T139",
+  "inputs_hash": "sha256:130f382bf1522e7aee529e75ad064578a0c9b9e8184ecf4e9345ab178f383c24",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "In the 3G packet domain, the request starts at the phone: it sends an Activate PDP Context Request to the SGSN, and that message carries the QoS it is asking for ('QoS Requested').",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "PDP Context Activation Procedure for UMTS, step 1 (Figure 63), PDF page 122",
+        "excerpt": "the ms sends an activate pdp context request (nsapi, ti, pdp type, pdp address, access point name, qos requested, pdp configuration options) message to the sgsn.",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Quality of Service (QoS) Management for SGSN",
+          "publication": "Cisco ASR 5000 SGSN Administration Guide",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-25/SGSN-Admin/21-25-sgsn-admin/21-17-SGSN-Admin_chapter_0100110.pdf",
+          "locator": "QoS negotiation during an activation procedure, PDF page 4",
+          "excerpt": "when the ms sends an activate pdp context request, it may set all the qos values to \"0\", this implies that the ms is requesting the sgsn to take qos values from the subscription.",
+          "version": "21.25",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "The requested QoS is not guaranteed to be granted: the SGSN may cut it back because of its capability and load, and must cut it back to what the subscription allows.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS; Service description; Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "PDP Context Activation Procedure, PDF page 123",
+        "excerpt": "the sgsn may restrict the requested qos attributes given its capabilities and the current load, and it shall restrict the requested qos attributes according to the subscribed qos profile.",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Quality of Service (QoS) Management for SGSN",
+          "publication": "Cisco ASR 5000 SGSN Administration Guide",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-25/SGSN-Admin/21-25-sgsn-admin/21-17-SGSN-Admin_chapter_0100110.pdf",
+          "locator": "QoS negotiation, PDF page 3",
+          "excerpt": "during an activation procedure the ms requested qos is negotiated with the subscribed qos. higher values are not valid",
+          "version": "21.25",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "UMTS QoS has four traffic classes (conversational, streaming, interactive, background), told apart mainly by how delay-sensitive the traffic is.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "UMTS QoS classes (clause 6.3), PDF page 16",
+        "excerpt": "the main distinguishing factor between these qos classes is how delay sensitive the traffic is: conversational class is meant for traffic which is very delay sensitive while background class is the most delay insensitive traffic class.",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "UMTS Services and Applications (Salonen, Toskala, Holma)",
+          "publication": "Book chapter hosted by University of Siena",
+          "type": "book",
+          "url": "https://www3.diism.unisi.it/~giambene/reti_di_telecomunicazioni_materiale/materiale_didattico/Vecchio_Ordinamento_e_Specialistica/UMTS_Services.pdf",
+          "locator": "Section 2.3 UMTS QoS classes, PDF page 3",
+          "excerpt": "in umts four traffic classes have been identified: — — — — conversational, streaming, interactive, and background classes. the main distinguishing factor between these classes is how delay-sensitive the traffic is",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The core network asks the radio access network (UTRAN) for the bearer: it sends a RAB Assignment Request, which can establish, modify or release one or several RABs.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.413: UTRAN Iu interface RANAP signalling",
+        "publication": "ETSI TS 125 413",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125413/03.14.00_60/ts_125413v031400p.pdf",
+        "locator": "Clause 8.2.2, PDF page 18",
+        "excerpt": "the cn shall initiate the procedure by sending a rab assignment request message. when sending the rab assignment request message, the cn shall start the t rabassgt timer. the cn may request utran to: - establish, - modify, - release one or several rabs",
+        "version": "3.14.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1cab45b70c39e9f702b8ecdbdcde536e20d24fe8dff56f6bc618f7bcd7098371"
+      },
+      "cross_checks": [
+        {
+          "title": "Quality of Service (QoS) Management for SGSN",
+          "publication": "Cisco ASR 5000 SGSN Administration Guide",
+          "type": "vendor",
+          "url": "https://www.cisco.com/c/en/us/td/docs/wireless/asr_5000/21-25/SGSN-Admin/21-25-sgsn-admin/21-17-SGSN-Admin_chapter_0100110.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "in a umts access scenario, the negotiated qos is sent to rnc in rab assignment request.",
+          "version": "21.25",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In the RNC side of the network (UTRAN), the RAB manager first checks that the service is supported and resources are available (admission control), then translates the RAB QoS attributes into radio bearer attributes and Iu bearer attributes.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "QoS management functions in the network, PDF page 14",
+        "excerpt": "the rab manager verifies with its admission/capability control whether the utran supports the specific requested service and whether the required resources are available. it translates the rab service attributes into radio bearer service and iu bearer service attributes",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 25.401: UTRAN overall description (same standards body, so not independent)",
+          "publication": "ETSI TS 125 401",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+          "locator": "Clause 7.2.1.1, PDF page 21",
+          "excerpt": "the purpose of the admission control is to admit or deny new users, new radio access bearers or new radio links (for example due to handover).",
+          "version": "3.10.0",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "End to End Quality of Service in UMTS Systems (Wei Zhuang)",
+          "publication": "IntechOpen",
+          "type": "book",
+          "url": "https://cdn.intechopen.com/pdfs/33207.pdf",
+          "locator": "Section 2.1.1, PDF page 3",
+          "excerpt": "the radio access bearer service is realised by a radio bearer service and an iu-bearer service. the role of the radio bearer service is to cover all the aspects of the radio interface transport.",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "On the air interface, the network establishes the new radio bearer(s) with the RRC radio bearer establishment procedure (a Radio Bearer Setup message to the phone).",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.331: Radio Resource Control (RRC) protocol specification",
+        "publication": "ETSI TS 125 331",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/03.21.00_60/ts_125331v032100p.pdf",
+        "locator": "Clause 8.2.2.1, PDF page 110",
+        "excerpt": "the radio bearer establishment procedure is used to establish new radio bearer(s). the radio bearer reconfiguration procedure is used to reconfigure parameters for a radio bearer.",
+        "version": "3.21.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:554e52b575182da0925d4556e69bcfe462e5c72ddd90f4283352e26598552a6f"
+      },
+      "cross_checks": [
+        {
+          "title": "2G&3G: 6.4 Radio Resource Management Procedures",
+          "publication": "2g3g.blogspot.com",
+          "type": "blog",
+          "url": "http://2g3g.blogspot.com/2013/11/64-radio-resource-management-procedures.html",
+          "locator": "RAB setup procedure",
+          "excerpt": "the srnc sends the rrc radio bearer setup message to the ue. ø after executing the rb setup, the ue sends the radio bearer setup complete message to the srnc.",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "A RAB is not only the radio link: it carries signalling and user data all the way from the mobile terminal to the core network's Iu edge node, with QoS matched to the negotiated UMTS bearer service.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.107: QoS concept and architecture",
+        "publication": "ETSI TS 123 107",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/03.09.00_60/ts_123107v030900p.pdf",
+        "locator": "Clause 6.1.2, PDF page 12",
+        "excerpt": "the radio access bearer service provides confidential transport of signalling and user data between mt and cn iu edge node with the qos adequate to the negotiated umts bearer service or with the default qos for signalling.",
+        "version": "3.9.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:95f77e8645f7b6e966749dc2f80d22566a1e7559a5fe9f2aef5149e577f726d2"
+      },
+      "cross_checks": [
+        {
+          "title": "End to End Quality of Service in UMTS Systems (Wei Zhuang)",
+          "publication": "IntechOpen (text closely follows TS 23.107)",
+          "type": "book",
+          "url": "https://cdn.intechopen.com/pdfs/33207.pdf",
+          "locator": "Section 2.1, PDF page 2",
+          "excerpt": "the radio access bearer service provides conﬁdential transport of signalling and user data between mt and cn iu edge node with the qos adequate to the negotiated umts bearer service",
+          "release": "Rel-99",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "RAB and radio bearer are not the same thing. The radio bearer covers only the radio interface; the RAB also includes the Iu bearer to the core network (c05, c07).",
+    "The phone does not set up the RAB itself. It asks for a PDP context with a QoS; the core network then asks UTRAN for the RAB (c01, c04).",
+    "Requested QoS is not necessarily granted. It can be cut back by the SGSN, and per Cisco the RNC can also downgrade it (c02).",
+    "Traffic classes are defined by delay sensitivity, not by app names. Do not show them as fixed app categories.",
+    "Caution, not proven here: 'service request' in the topic is the generic idea. 3GPP also has a specific NAS 'Service Request' message with a different job, so the video should label the message 'Activate PDP Context Request'."
+  ],
+  "surprising_facts": [
+    "In the Rel-99 activation figure, the SGSN contacts the GGSN (Create PDP Context Request and Response, steps 3-4) before the radio access bearer is set up (step 5). The phone gets 'Accept' only at the end (TS 23.060 v3.17.0, PDF page 122). Some secondary summaries show the reverse order.",
+    "The QoS can be negotiated down more than once: at the SGSN, and, per Cisco's guide, again by the RNC in the RAB Assignment Response.",
+    "Per Cisco's guide, a phone may send all QoS values as 0, meaning 'use my subscription values'."
+  ],
+  "visual_opportunities": [
+    "Ladder: phone to SGSN 'Activate PDP Context Request (QoS Requested)', then SGSN to GGSN, then SGSN to RNC 'RAB Assignment Request', then RNC to phone 'Radio Bearer Setup', then 'Accept' back to the phone.",
+    "A QoS tag that visibly shrinks as it passes the SGSN (subscription and load limits).",
+    "One long RAB pipe from phone to core edge that splits into two segments: radio bearer (phone to RNC) and Iu bearer (RNC to core).",
+    "An admission gate at the RNC: resources checked before the bearer is built.",
+    "Four lanes ordered by delay sensitivity: conversational, streaming, interactive, background.",
+    "Scope label on screen: '3G UMTS, Release 99, packet-switched example'."
+  ]
+}

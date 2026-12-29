@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "topic_id": "T129",
+  "inputs_hash": "sha256:244806b8949f40ea472dfa71aecff6a17b9d41e3abe716ccb4045406c1cf9779",
+  "learning_outcome": "Explain how the Release 99 3G core has a circuit side, normally used for voice, and a packet side for packet data, and how UTRAN multiplexing lets a capable phone attached to both sides, with an active PDP context, use both at once.",
+  "approx_duration_s": 35,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "How can a 3G phone hold a call and move data at once?",
+      "claim_ids": [
+        "c07",
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99, the core has two sides: circuit and packet.",
+      "claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Voice normally uses the circuit side. Resources are reserved from setup until release.",
+      "claim_ids": [
+        "c01",
+        "c03",
+        "c09"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Packet data uses the packet side. Each packet can be routed independently.",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "The RNC reaches each over its own interface: Iu-CS for circuit, Iu-PS for packet.",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "UTRAN can multiplex both. With an active PDP context, a capable phone attached to both sides can run a call and data together.",
+      "claim_ids": [
+        "c08",
+        "c07",
+        "c03",
+        "c10"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "topic_id": "T146",
+  "inputs_hash": "sha256:4459c937e9518b9e9db1b4cd1b5a74bdb4f4196edbf4988dc7f9d29b21942168",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "7/7"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "“Up to a second” implies that one second was an upper limit. The cited RFC gives it as the upper end of a typical range and says delay spikes could be several times the typical RTT.",
+          "fix": "Round trip could take a second. Video?",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "Together, these labels imply that packet spacing must be exact at arrival and that uneven arrival is unacceptable. The specification allows delay variation within the receiving application’s time-alignment capability; b03 correctly illustrates uneven arrivals being realigned.",
+          "fix": "Low delay is not required; delay variation must be limited.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The row label 'Arrives' is much smaller than 'Sent' beside it and is hard to read on a phone. In b03 both 'Arrives' and 'Played' are also small.",
+          "fix": "Set all row labels to the same size as 'Sent', widening the label column or narrowing the tracks if needed.",
+          "status": "open"
+        },
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The travelling dot and the end dots sit on the pipe's border: a blue dot spills over the left end, and at the far end of the trip the yellow dot overlaps the right wall next to 'Server'. It looks misaligned.",
+          "fix": "Inset the dot positions and the travel path by at least one dot radius inside the pipe at both ends.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "The narration asks how a phone could stream video, but the picture shows only 'You', a pipe and 'Server', with no phone or video.",
+          "fix": "Draw the left endpoint as a phone and add a small video or play icon on it or on the server.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

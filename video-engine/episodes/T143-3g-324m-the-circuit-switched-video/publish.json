@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topic_id": "T143",
+  "inputs_hash": "sha256:ea832ce1c23dca30f6613752e716525ee2f895c3dc8347ebb67b3f7b7a210962",
+  "titles": [
+    "3G-324M Explained: Video Calls over a 3G Circuit",
+    "How a Circuit-Switched 3G Video Call Works",
+    "3G-324M, H.223 and H.245 in One Video Call"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99, 3G-324M terminals handle real-time video and audio over circuit-switched networks, and the call can use a 64 kilobit per second digital circuit. H.223 combines video, audio, data and control into one bitstream each way, while H.245 messages exchange capabilities and open the logical channels. Release 5 also covered packet-switched video telephony.\n\nThis is a simplified view of the call, showing the main streams and not every step of call setup.\n\nSources: 3GPP TS 26.110 (Release 99), 3GPP TS 27.001 (Release 99), ITU-T H.324, 3GPP TS 26.235 (Release 5).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99, 3G-324M terminals handle real-time video and audio over circuit-switched networks. H.223 combines video, audio, data and control into one bitstream each way, and the far end splits them apart again. Release 5 also covered packet-switched video telephony."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#3G324M",
+    "#Telecom",
+    "#VideoCall",
+    "#CircuitSwitched",
+    "#NetworkEngineering"
+  ],
+  "pinned_comment": "Quick recap: in Release 99, 3G-324M is the circuit-switched video-call model. H.223 makes one bitstream each way, and H.245 messages exchange capabilities and open the logical channels. Release 5 also covered packet-switched video telephony.",
+  "engagement_question": "Have you ever traced a 3G-324M call? What did you check first?",
+  "references": [
+    "3GPP TS 26.110: Codec for Circuit Switched Multimedia Telephony Service; General Description, Clause 4 General, PDF page 9: https://www.etsi.org/deliver/etsi_ts/126100_126199/126110/03.01.00_60/ts_126110v030100p.pdf",
+    "3G-324M Helps 3G Live Up To Its Potential (Eli Orr), Web article, section on protocol background: https://www.electronicdesign.com/technologies/communications/article/21774206/3g-324m-helps-3g-live-up-to-its-potential",
+    "Recommendation ITU-T H.324: Terminal for low bit-rate multimedia communication, Clause 1 (summary of system elements), PDF page 10: https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-H.324-200904-I!!PDF-E&type=items",
+    "3G-324M Helps 3G Live Up To Its Potential (Eli Orr), Web article, multiplexing section: https://www.electronicdesign.com/technologies/communications/article/21774206/3g-324m-helps-3g-live-up-to-its-potential",
+    "3G-324M Helps 3G Live Up To Its Potential (Eli Orr), Web article, H.245 section: https://www.electronicdesign.com/technologies/communications/article/21774206/3g-324m-helps-3g-live-up-to-its-potential",
+    "3GPP TS 27.001: General on Terminal Adaptation Functions (TAF) for Mobile Stations (MS), Annex B, bearer negotiation table footnote 6, PDF page 42: https://www.etsi.org/deliver/etsi_ts/127000_127099/127001/03.12.00_60/ts_127001v031200p.pdf",
+    "SE.34 operator requirements for video telephony (submitted to 3GPP as SP-030724), Document history, PDF page 3: https://3gpp.org/FTP/tsg_sa/TSG_SA/TSGS_22/Docs/PDF/SP-030724.pdf",
+    "3GPP TS 26.235: Packet switched conversational multimedia applications; Default codecs, Clause 1 Scope, PDF page 6: https://www.etsi.org/deliver/etsi_ts/126200_126299/126235/05.01.00_60/ts_126235v050100p.pdf",
+    "Thesis on video transmission over mobile telephone systems (English abstract), English abstract on repository page: https://polen.itu.edu.tr/entities/publication/b1441e6b-ae33-425d-af65-6dc6cba9f019"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T143-3g-324m-the-circuit-switched-video/20261229T023939Z-109776/cover.png"
+}

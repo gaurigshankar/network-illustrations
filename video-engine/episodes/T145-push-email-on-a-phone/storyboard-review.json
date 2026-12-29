@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "topic_id": "T145",
+  "inputs_hash": "sha256:0d44a11e95ceebe5a9982c3257e0f10fe5a003dd584133e9c940a4cb4ef2aa7e",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "8/8"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "“Basic IMAP” is ambiguous: IDLE is part of the IMAP4rev2 base specification, which obsoletes the cited IMAP4rev1 specification. The published descriptions and recap repeat the same claim.",
+          "fix": "Without IDLE, the phone polls the server for changes to the selected mailbox. With IDLE, it can receive updates between polls.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b05",
+          "issue": "Turning off the lamp labeled “Radio” implies the entire radio is off. The cited dormancy example says the radio traffic channel is shut down; it does not say that all radio functions are switched off.",
+          "fix": "Label the first lamp “Traffic channel” and retain the existing readout “Radio traffic channel off.”",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "Polling is the usual base-IMAP fallback, but it is not the only alternative to IDLE. The IMAP NOTIFY extension can arrange unsolicited updates between commands without IDLE.",
+          "fix": "With base IMAP and no IDLE, the phone polls the server for changes.",
+          "status": "fixed"
+        },
+        {
+          "id": "f4",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The YouTube description states an unconditional requirement that excludes alternatives such as IMAP NOTIFY. The Instagram description and quick recap repeat the same issue.",
+          "fix": "With base IMAP and no IDLE, a phone polls the server for changes. Apply the same qualification to the Instagram description and quick recap.",
+          "status": "fixed"
+        },
+        {
+          "id": "f5",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The picture implies that IDLE itself sends the new message to the phone. A basic IDLE update can instead report that the mailbox count changed; the client then ends IDLE and fetches the message.",
+          "fix": "Show a new-mail notification travelling to the phone, followed by a phone-initiated fetch if the actual message is shown arriving.",
+          "status": "fixed"
+        },
+        {
+          "id": "f6",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "“Once” implies that one IDLE command suffices indefinitely. Clients are advised to end and reissue IDLE to avoid inactivity timeouts, and must end it before sending another command such as FETCH.",
+          "fix": "Say ready, then receive updates while IDLE is active.",
+          "status": "fixed"
+        },
+        {
+          "id": "f7",
+          "severity": "major",
+          "beat_id": "b06",
+          "issue": "The phone sends IDLE before the depicted mailbox update, but it does not speak first in the IMAP session: the server sends a greeting when the connection starts. The cover, b01, b06 and the published title frame this as an unrestricted question about who spoke first.",
+          "fix": "Frame the question and answer around the notification: “What lets the server send updates without a fresh poll?” and “The phone first sends IDLE; the server can then send updates while IDLE is active.” Update the matching on-screen text and title.",
+          "status": "fixed"
+        },
+        {
+          "id": "f8",
+          "severity": "major",
+          "beat_id": "b02",
+          "issue": "This wording and the accompanying contrast imply that IDLE is separate from base IMAP in general. That is true for IMAP4rev1, but IMAP4rev2 incorporates IDLE into its base specification. The same wording appears in the published descriptions and recap.",
+          "fix": "Without using IDLE, the phone polls the server for changes to the selected mailbox. With IDLE, the server can send updates while the command is active.",
+          "status": "fixed"
+        },
+        {
+          "id": "f9",
+          "severity": "major",
+          "beat_id": "b01",
+          "issue": "The title implies that IDLE itself sends the email. The example explains an unsolicited mailbox update; a client typically uses FETCH to retrieve message data.",
+          "fix": "New mail: how does the server notify your phone?",
+          "status": "fixed"
+        },
+        {
+          "id": "f10",
+          "severity": "major",
+          "beat_id": "b03",
+          "issue": "The sequence diagram skips the server's continuation response between the IDLE command and the active state. An engineer could read the diagram as showing that the client enters the IDLE exchange without the server accepting it.",
+          "fix": "Show the server responding “+ idling” after the phone sends IDLE, then mark IDLE active and show the unsolicited updates.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f11",
+          "severity": "minor",
+          "beat_id": "b05",
+          "issue": "When the Channel lamp goes off, nothing in words says it was dropped. The only text below reads 'IP and TCP state kept', so the dropped channel shows only as a dim lamp with its ring gone.",
+          "fix": "When the lamp switches off, change its label to 'Channel off' or add a small 'dropped' tag under it.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f12",
+          "severity": "minor",
+          "beat_id": "b06",
+          "issue": "The IDLE command travels from phone to server as the same yellow envelope that means new mail in b01 and the update in b06. At 27.82s an envelope is heading to the server while the words say the server sends updates, so it can read as the phone sending mail.",
+          "fix": "Draw the IDLE command as a different packet, such as a small 'IDLE' tag moving up the line. Keep the envelope only for the server-to-phone update.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

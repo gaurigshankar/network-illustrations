@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T144",
+  "inputs_hash": "sha256:7967717785fbbb0f9d57afc9681ffa9920b9afebcd7e782851de14e1dbc0f803",
+  "titles": [
+    "How MMS Worked Over WAP: Post, Notify, Fetch",
+    "MMS Over WAP and GPRS Explained",
+    "How a Picture Message Reached Your Phone Over WAP"
+  ],
+  "descriptions": {
+    "youtube": "In 3GPP Release 4, WAP is one option for MMS: the sender's phone posts the message to the MMS server, normally through a WAP gateway and then over HTTP. The bearer could be GPRS or circuit-switched data. After a WAP Push notice, the receiving phone fetches the picture from the server side. This is a simplified view of one implementation option, and the server side is shown as a single MMS server.\n\nSources: 3GPP TS 23.140 (Release 4), Multimedia Messaging Service, Stage 2; WAP Forum, WAP MMS Architecture Overview (WAP-205).\n\nNarration is synthetic (text-to-speech).\n\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In 3GPP Release 4, WAP is one option for MMS, and the sender's phone posts the message to the MMS server. The picture waits on the server side. After a WAP Push notice, the receiving phone fetches it."
+  },
+  "hashtags": [
+    "#MMS",
+    "#WAP",
+    "#GPRS",
+    "#Telecom",
+    "#3GPP",
+    "#MobileNetworks",
+    "#NetworkEngineering"
+  ],
+  "pinned_comment": "The order to remember for the Release 4 WAP option: the sender posts, the server side notifies, the receiver fetches. The bearer could be GPRS or circuit-switched data.",
+  "engagement_question": "Have you worked with MMS access point settings, and did they use GPRS or circuit-switched data?",
+  "references": [
+    "3GPP TS 23.140: Multimedia Messaging Service (MMS); Functional description; Stage 2, clause 7.2, PDF page 31: https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+    "WAP MMS Architecture Overview, section 1, PDF page 5: https://www.openmobilealliance.org/tech/affiliates/wap/wap-205-mmsarchoverview-20010425-a.pdf",
+    "WAP MMS Architecture Overview, section 7, PDF page 15: https://www.openmobilealliance.org/tech/affiliates/wap/wap-205-mmsarchoverview-20010425-a.pdf",
+    "3GPP TS 23.140: MMS; Stage 2, Annex B.1.2, PDF page 67: https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+    "3GPP TS 23.140: Multimedia Messaging Service (MMS); Functional description; Stage 2, Annex B.1.3, PDF page 68: https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+    "WAP MMS Client Transactions, clause 7.1.1, PDF page 14: https://www.openmobilealliance.org/tech/affiliates/wap/wap-206-mmsctr-20020115-a.pdf",
+    "How MMS Works, MMS message flow section: https://nowsms.com/howmmsworks.htm",
+    "WAP MMS Client Transactions, clause 7.2.1, PDF page 15: https://www.openmobilealliance.org/tech/affiliates/wap/wap-206-mmsctr-20020115-a.pdf",
+    "WAP MMS Client Transactions, clause 7.3.1, PDF page 16: https://www.openmobilealliance.org/tech/affiliates/wap/wap-206-mmsctr-20020115-a.pdf",
+    "3GPP TS 23.140: Multimedia Messaging Service (MMS); Functional description; Stage 2, Annex F.1, PDF page 77: https://www.etsi.org/deliver/etsi_ts/123100_123199/123140/04.10.00_60/ts_123140v041000p.pdf",
+    "ECC Report 62, PDF page 8: https://docdb.cept.org/download/353"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T144-mms-typically-used-the-packet-data/20261229T024805Z-f788a9/cover.png"
+}

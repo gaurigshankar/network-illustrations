@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "topic_id": "T132",
+  "inputs_hash": "sha256:767f5e692d11620c00f5b3186a0c96819b35aea71a80cf2ce24db26dd5b51f98",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "GPRS attach is registration: before a phone can use packet-switched services, it must first make its presence known to the network.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 4, PDF page 17",
+        "excerpt": "in order to access the ps services, an ms shall first make its presence known to the network by performing a gprs attach.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Wireless and Mobile All-IP Networks, chapter 2 slides (Lin and Pang)",
+          "publication": "John Wiley & Sons; hosted at National Yang Ming Chiao Tung University",
+          "type": "book",
+          "url": "https://people.cs.nycu.edu.tw/~jcc/book/ch2-1in1.pdf",
+          "locator": "Section 2.1.8, PDF page 37",
+          "excerpt": "a mobile registers with sgsn. a mobile provides its identity and service requirements to the sgsn and will be authenticated and authorized by the sgsn.",
+          "version": "2004",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "Attach is not enough to send or receive packet data. The phone must also activate a PDP context, which makes it known in the GGSN, the gateway to outside networks.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 4, PDF page 17",
+        "excerpt": "in order to send and receive ps data, the ms shall activate the packet data protocol context that it wants to use. this operation makes the ms known in the corresponding ggsn,",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "Wireless and Mobile All-IP Networks, chapter 2 slides (Lin and Pang)",
+          "publication": "John Wiley & Sons; hosted at National Yang Ming Chiao Tung University",
+          "type": "book",
+          "url": "https://people.cs.nycu.edu.tw/~jcc/book/ch2-1in1.pdf",
+          "locator": "Section 2.1.9, PDF page 38",
+          "excerpt": "a mobile can request the network to establish and activate a pdp context for its pdp address after the mobile has performed gprs attach successfully.",
+          "version": "2004",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "Section 1.5.2, page 10",
+          "excerpt": "a pdp context is a connection between the ue and the ggsn, over which the packets are transferred.",
+          "version": "September 2002",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "In GPRS/UMTS the phone's IP address belongs to the PDP context, not to attach. A dynamic address is assigned when the PDP context is activated.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 9.2.1, PDF page 120",
+        "excerpt": "the hplmn operator assigns a pdp address to the ms when a pdp context is activated (dynamic hplmn pdp address);",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 6459: IPv6 in 3GPP Evolved Packet System (EPS)",
+          "publication": "IETF",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc6459.txt",
+          "locator": "Page 15",
+          "excerpt": "this is different from gprs, where ues are not automatically connected to a pdn and therefore do not get an ipv4 address and/or ipv6 prefix assigned until they activate their first pdp context",
+          "version": "January 2012",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The radio-side link is the RRC connection, between the phone and UTRAN (the radio network). A phone has either none or exactly one.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "Clause 3.1, PDF page 8",
+        "excerpt": "rrc connection: point-to-point bi-directional connection between rrc peer entities on the ue and the utran sides, respectively. an ue has either zero or one rrc connection",
+        "version": "V3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "Managing Smartphones Signalling Load in UMTS Networks: A Practical Analysis",
+          "publication": "arXiv:1810.02972",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/1810.02972",
+          "locator": "PDF page 4",
+          "excerpt": "in the rrc connected mode, the ue and the utran have at most one rrc connection regardless of how many signaling connections exist between the ue and the core network.",
+          "version": "2018",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "The states are separate: an attached phone that is PS-idle (PMM-IDLE) can still hold a PDP context, with no Iu connection and no radio link set up for it.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 6.1.2, note under Figure 17 (PMM state model), PDF page 37",
+        "excerpt": "in pmm-idle state, a pdp context may be established, but neither corresponding connection over the iu interface nor the radio link is established.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "When the Iu connection is released (for example after a radio break or user inactivity), a background or interactive PDP context is kept unchanged in the SGSN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.060: GPRS Service description, Stage 2",
+        "publication": "ETSI TS 123 060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clause 9.2, preservation procedures (Iu release), PDF page 132; the 'radio break or inactivity' examples are in the preceding sentence on the same page",
+        "excerpt": "after iu release the pdp contexts are modified as follows: - in the sgsn, for a pdp context using background or interactive traffic class, the pdp context is preserved with no modifications.",
+        "version": "V3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "4G differs: in EPS, attaching also sets up a default bearer, which gives always-on IP connectivity. The 3G attach-then-activate split does not carry over unchanged.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.401: GPRS enhancements for E-UTRAN access",
+        "publication": "ETSI TS 123 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/08.18.00_60/ts_123401v081800p.pdf",
+        "locator": "Clause 5.3.2.1, PDF page 56",
+        "excerpt": "the always-on ip connectivity for ue/users of the eps is enabled by establishing a default eps bearer during network attachment.",
+        "version": "V8.18.0",
+        "release": "Rel-8",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:ac94006ce945b415580b41e71e47a758ea93b7a26b7caf9c3a2398268af87dec"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 6459: IPv6 in 3GPP Evolved Packet System (EPS)",
+          "publication": "IETF",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc6459.txt",
+          "locator": "Page 15",
+          "excerpt": "a default bearer will be provided at the time of startup, and an ipv4 address and/or ipv6 prefix gets assigned to the ue",
+          "version": "January 2012",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In Release 99, a PDP context contains mapping and routing information.",
+      "kind": "fact",
+      "source": {
+        "title": "GPRS Service description, Stage 2",
+        "publication": "3GPP TS 23.060",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+        "locator": "Clauses 9.1.2 and 9.2, printed page 118",
+        "excerpt": "The PDP context contains mapping and routeing information",
+        "version": "3.17.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:86bf8bd0508ec4c85da08a20303bad1dc4f6e82425b03ebe16f984260a544710"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Attached means I have an IP address.' Not in GPRS/UMTS: the address comes with the PDP context (c03). In 4G, attach and the default bearer happen together (c07), so engineers may carry the 4G picture back to 3G.",
+    "'No radio link means the data session is gone.' A PDP context can exist in PMM-IDLE (c05). Do not say every context survives untouched: for streaming and conversational classes the max bit rate is downgraded to 0 kbit/s (TS 23.060, PDF page 132).",
+    "'The three states are fully independent.' They are separate but not unrelated: a PDP context is activated after attach (c02 cross-check). Avoid drawing three switches that can be flipped in any order.",
+    "'PMM-IDLE means no RRC connection at all.' PMM is the packet-switched view only. A phone could hold an RRC connection for a circuit-switched call. The script should say 'no radio link for the data session', not 'the radio is off'. This caveat is my inference from c04 and c05, not separately quoted.",
+    "'RRC connected means a dedicated channel is carrying data.' UMTS has several RRC connected states (for example CELL_FACH and CELL_PCH), so do not equate the RRC connection with an active data channel. Not quoted here.",
+    "The IP address is not always dynamic: TS 23.060 also allows a static PDP address (PDF page 120).",
+    "Caution on a source: Figure 2.8 in the Lin and Pang slides (PDF page 33) appears to say a PDP context becomes inactive when the state changes to PMM-IDLE. This conflicts with TS 23.060 (c05, c06). Do not use that figure."
+  ],
+  "surprising_facts": [
+    "A phone can hold a PDP context, and so keep its data session, while there is no radio link or Iu connection for it (c05).",
+    "In 3G a phone can be attached, reachable for SMS over PS and paging, without any PDP context (TS 23.060 clause 4, PDF page 17, and the note on page 37).",
+    "A phone has at most one RRC connection, however many signalling connections it has to the core network (c04).",
+    "4G changed the model: attach brings an IP connection with it (c07)."
+  ],
+  "visual_opportunities": [
+    "Three stacked indicator lamps: ATTACHED (phone to SGSN), PDP CONTEXT (phone to GGSN, with an IP address tag), RRC CONNECTION (phone to UTRAN). Each spans a different distance across the network, which shows they are different things.",
+    "Build up in order: attach (SGSN learns the phone), then activate PDP context (IP tag appears, line reaches the GGSN), with the radio link in place to carry the data.",
+    "Key moment: the radio link and Iu segment fade out on inactivity, while the ATTACHED lamp and the IP tag stay lit (PMM-IDLE with PDP context).",
+    "Closing vocabulary card: Attach = 'network knows you'; PDP context = 'data session with an address'; RRC connection = 'radio-side link'. These short glosses are simplifications, not quotes.",
+    "Optional 4G footnote card: attach plus default bearer happen together.",
+    "Draw the Rel-99 user path as RNC to SGSN to GGSN (no Direct Tunnel)."
+  ]
+}

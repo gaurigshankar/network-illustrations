@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "topic_id": "T125",
+  "inputs_hash": "sha256:caaba865c3cde6a5cfdb8f229defca41bf601b4c9033f4086b217cb0687d9881",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Two 3G families both use CDMA. So are they the same system?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers no: both use CDMA, but they are two different systems.",
+      "supporting_claim_ids": [
+        "c03",
+        "c07"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "WCDMA and CDMA2000 sound alike. What is actually different?",
+      "framework": "Similar names",
+      "payoff_beat": "Different specification bodies, carriers, chip rates and core network bases.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "3GPP and 3GPP2: one digit apart, but which 3G does each specify?",
+      "framework": "Small detail, real difference",
+      "payoff_beat": "3GPP specifies WCDMA for UMTS, and 3GPP2 specifies CDMA2000.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "One 3G signal spreads over about 5 megahertz. Another uses 1.25 megahertz carriers. Why?",
+      "framework": "Visible contrast",
+      "payoff_beat": "They belong to two different systems with their own specifications.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 3
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: is CDMA2000 just another name for WCDMA?",
+      "framework": "Interview question",
+      "payoff_beat": "No: they are different radio interfaces, specified by different partnerships.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The shared word CDMA invites confusion, so the story asks one question and answers it with three contrasts: who specifies each family, what the radio carriers look like, and what the core network is based on. The wording is limited to UMTS FDD and to the CDMA2000 downlink, where the excerpts give the figures. It makes no claim about interoperation."
+}

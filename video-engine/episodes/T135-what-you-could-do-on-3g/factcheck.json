@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "topic_id": "T135",
+  "content_hash": "sha256:3899adab3fe1ae7399a400b7e18f82b6f29311d785bb4a3fd768e918c5dbbad6",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b02",
+          "severity": "major",
+          "quote": "The email phone and a mail server joined by a dashed link, since the network in between is left out. / In principle: hours is OK",
+          "problem": "The picture applies the hours-long delay to communication between the phone and its mail server. The specification distinguishes that interactive access from server-to-server transfer and proposes a much shorter response for server access.",
+          "correction": "Show delayed store-and-forward delivery between mail servers, and state that the user’s access to the local mail server was expected to be quicker.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.07.00_60/ts_122105v030700p.pdf#page=31",
+          "locator": "Annex B.2.2, E-mail (server access), PDF page 31",
+          "source_quote": "When the user communicates with the local mail server, there is an expectation that the mail will be transferred quite rapidly",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows access to the local mail server was expected to be quick, so an hours-long delay must not be drawn between phone and mail server. Beat 2 now separates email delivery from mail server access. The storyboard should show the long delay between mail servers and a quick phone-to-server exchange."
+        },
+        {
+          "finding": "F2",
+          "where": "b03",
+          "severity": "minor",
+          "quote": "The proposed target was two to four seconds per page. / Proposed: 2 to 4 seconds per page",
+          "problem": "The narration and main label omit the figure’s scope: the specification discusses retrieval and viewing of the HTML component, not completion of all images and other page content. The diagram’s smaller HTML label helps but does not qualify the spoken claim.",
+          "correction": "The proposed response was two to four seconds for a page’s HTML component.",
+          "source_url": "https://www.3gpp.org/ftp/tsg_sa/TSG_SA/TSGS_05/Docs/PDF/SP-99442.PDF#page=80",
+          "locator": "TS 22.105 Release 1999 v3.5.0, Annex B.2.2, Web-browsing, PDF page 80",
+          "source_quote": "retrieving and viewing the HTML component of a Web page",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote and claim c04 both limit the figure to the HTML part of the page. Beat 3 now says the target was proposed for a page's HTML. The on-screen label should say the same."
+        },
+        {
+          "finding": "F3",
+          "where": "b05",
+          "severity": "major",
+          "quote": "So email could wait, pages needed quick responses, and video ran in real time. / Email waits. Pages respond quickly. Video is real time.",
+          "problem": "The recap presents email and web browsing as having inherently different delay needs. That obscures the specification’s distinction between potentially delayed email delivery and interactive access to a mail server, for which it also proposed a response of seconds.",
+          "correction": "Email delivery could wait, but mail-server access and web browsing needed quicker responses; video calls ran in real time.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.07.00_60/ts_122105v030700p.pdf#page=31",
+          "locator": "Annex B.2.2, E-mail (server access), PDF page 31",
+          "source_quote": "a requirement of 2-4 seconds is proposed.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote proposes 2-4 seconds for mail server access, so 'email could wait' was too broad. The recap now says email delivery could wait, while mail access and web pages needed quick responses."
+        },
+        {
+          "finding": "F4",
+          "where": "publish",
+          "severity": "major",
+          "quote": "email could in principle tolerate minutes or even hours of delay, while web browsing had a proposed target of two to four seconds per page",
+          "problem": "The YouTube comparison, repeated in the Instagram text, implies that email access could wait hours while web access needed seconds. The source distinguishes email’s store-and-forward delivery from interactive access to the local mail server.",
+          "correction": "Email delivery could in principle take minutes or hours, while interactive mail-server access and web browsing called for quicker responses.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.07.00_60/ts_122105v030700p.pdf#page=31",
+          "locator": "Annex B.2.2, E-mail (server access), PDF page 31",
+          "source_quote": "a requirement of 2-4 seconds is proposed.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Both descriptions had the same over-broad email statement. They now separate email delivery from mail server access."
+        },
+        {
+          "finding": "F5",
+          "where": "publish",
+          "severity": "minor",
+          "quote": "two to four seconds per page / web pages had a proposed target of two to four seconds",
+          "problem": "Both descriptions present the proposed response as applying to the whole web page, while the cited discussion limits it to retrieving and viewing the HTML component.",
+          "correction": "a proposed response of two to four seconds for a page’s HTML component",
+          "source_url": "https://www.3gpp.org/ftp/tsg_sa/TSG_SA/TSGS_05/Docs/PDF/SP-99442.PDF#page=80",
+          "locator": "TS 22.105 Release 1999 v3.5.0, Annex B.2.2, Web-browsing, PDF page 80",
+          "source_quote": "retrieving and viewing the HTML component of a Web page",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "Both descriptions now limit the two to four second figure to a page's HTML, as the verified quote does."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c02",
+    "c08",
+    "c09"
+  ],
+  "risk": "low",
+  "expert_questions": [
+    "Is 'could use a circuit-switched data connection, for example at 64 kilobits per second' a fair description of a Release 99 3G-324M video call?",
+    "Is it clear enough that the hours of delay refer to store-and-forward email delivery, while the quick response refers to a user reaching the local mail server?"
+  ]
+}

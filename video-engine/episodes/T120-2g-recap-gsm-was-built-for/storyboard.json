@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "topic_id": "T120",
+  "inputs_hash": "sha256:94123b54effc50e22c70c2a5b81e4755c2a7dd51b28ad7b01998379469628d24",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The main idea is which logical channel carries speech and which carries a text during a call, a comparison of channels rather than anything physical."
+  },
+  "cover": {
+    "title_text": "How does a text arrive mid-call?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Text during a call?",
+      "nodes": [
+        {
+          "id": "m",
+          "kind": "msc",
+          "at": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "rnc",
+          "label": "BSC",
+          "at": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "t",
+          "kind": "tower",
+          "label": "BTS",
+          "at": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "On a call",
+          "at": [
+            1,
+            3
+          ]
+        }
+      ],
+      "links": [
+        {
+          "from": "m",
+          "to": "b"
+        },
+        {
+          "from": "b",
+          "to": "t"
+        },
+        {
+          "from": "t",
+          "to": "p"
+        }
+      ],
+      "steps": [
+        {
+          "t": 0,
+          "route": [
+            "m",
+            "b",
+            "t",
+            "p"
+          ],
+          "text": "A text is on its way",
+          "kind": "packet"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 4.6,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Text during a call?",
+        "nodes": [
+          {
+            "id": "m",
+            "kind": "msc",
+            "at": [
+              1,
+              0
+            ],
+            "t": 0
+          },
+          {
+            "id": "b",
+            "kind": "rnc",
+            "label": "BSC",
+            "at": [
+              1,
+              1
+            ],
+            "t": 0
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "BTS",
+            "at": [
+              1,
+              2
+            ],
+            "t": 0
+          },
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "On a call",
+            "at": [
+              1,
+              3
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "m",
+            "to": "b"
+          },
+          {
+            "from": "b",
+            "to": "t"
+          },
+          {
+            "from": "t",
+            "to": "p"
+          }
+        ],
+        "steps": [
+          {
+            "t": 2.1,
+            "route": [
+              "m",
+              "b",
+              "t",
+              "p"
+            ],
+            "text": "Now a text heads your way",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.7,
+            "node": "p",
+            "kind": "ask"
+          }
+        ],
+        "duration": 4.6
+      },
+      "on_screen_text": "Voice call on. A text arrives. How?",
+      "visual": "MSC, BSC, BTS and a phone labelled On a call in one chain; no message is shown until the text starts from the MSC down to the phone.",
+      "animation": "The chain appears first; at 2.1 s the text envelope leaves the MSC and travels through BSC and BTS to the phone; a question mark lands on the phone.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7.3,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "Release 99 GSM: voice",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "BTS"
+          },
+          {
+            "id": "b",
+            "kind": "rnc",
+            "label": "BSC"
+          },
+          {
+            "id": "m",
+            "kind": "msc",
+            "label": "MSC"
+          }
+        ],
+        "links": false,
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "m",
+            "label": "Circuit-switched",
+            "text": "The voice call"
+          },
+          {
+            "t": 2.8,
+            "from": "p",
+            "to": "m",
+            "label": "At setup",
+            "text": "Resources are dedicated"
+          },
+          {
+            "t": 5,
+            "from": "p",
+            "to": "m",
+            "label": "Until release",
+            "text": "Resources stay held"
+          }
+        ],
+        "duration": 7.3
+      },
+      "on_screen_text": "Circuit-switched: resources held for the whole call",
+      "visual": "Phone, BTS, BSC and MSC in a row, with bars below covering the call from phone to MSC: circuit-switched, dedicated at setup, held until release.",
+      "animation": "Three bars appear one after another in step with the narration.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.5,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "On the radio side",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "BTS"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "t",
+            "label": "TCH: speech",
+            "text": "TCH carries encoded speech"
+          },
+          {
+            "t": 3.1,
+            "from": "p",
+            "to": "t",
+            "label": "TCH: CS data calls",
+            "text": "Data calls use TCH too"
+          }
+        ],
+        "traffic": false,
+        "duration": 6.5
+      },
+      "on_screen_text": "TCH: the traffic channel",
+      "visual": "Phone and BTS with two separate bars below them: traffic channel for speech, and traffic channel for circuit-switched data calls. No message envelope.",
+      "animation": "The speech bar appears first, then a distinct data-call bar appears beneath it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 7.5,
+      "scene_module": "path-spans",
+      "params": {
+        "title": "During the call",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone"
+          },
+          {
+            "id": "t",
+            "kind": "tower",
+            "label": "BTS"
+          }
+        ],
+        "spans": [
+          {
+            "t": 0.4,
+            "from": "p",
+            "to": "t",
+            "label": "TCH: your voice",
+            "text": "Traffic channel"
+          },
+          {
+            "t": 2.3,
+            "from": "p",
+            "to": "t",
+            "label": "SACCH: the CS text",
+            "text": "A signalling channel"
+          }
+        ],
+        "duration": 7.5
+      },
+      "on_screen_text": "The text uses SACCH, not the voice channel",
+      "visual": "Two separate bars between phone and BTS: TCH for voice and SACCH for the circuit-switched text.",
+      "animation": "The voice bar appears first, then the SACCH bar lights beneath it as a distinct channel.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 6.5,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Text arrives mid-call",
+        "actors": [
+          "Network",
+          "Phone"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Text message",
+            "sub": "on SACCH, mid-call"
+          },
+          {
+            "t": 3,
+            "from": 1,
+            "to": 0,
+            "label": "Your voice",
+            "sub": "on its own TCH"
+          }
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 1,
+            "label": "On a call"
+          },
+          {
+            "t": 1.8,
+            "actor": 1,
+            "label": "Text received"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Text on SACCH, voice on TCH",
+      "visual": "Network sends the text down to the phone on SACCH during the call, while your voice goes up from the phone on its own TCH.",
+      "animation": "The text message travels down to the phone first, then your voice on TCH travels from the phone to the network.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03",
+        "c04",
+        "c05"
+      ]
+    }
+  ]
+}

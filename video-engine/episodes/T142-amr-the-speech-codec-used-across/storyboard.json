@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "topic_id": "T142",
+  "inputs_hash": "sha256:f06df27d9b160eff80f15e881c9d23ce7ce4fb67a9d3e7042baa4eaec549cb74",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about who sends a mode request or command and who has the final say, plus a few definitions, which is message order rather than anything physical."
+  },
+  "cover": {
+    "title_text": "AMR bit rate: phone or network?",
+    "scene_module": "core-map",
+    "params": {
+      "title": "Who picks the bit rate?",
+      "nodes": [
+        {
+          "id": "p",
+          "kind": "phone",
+          "label": "Phone",
+          "at": [
+            0,
+            1.5
+          ],
+          "t": 0
+        },
+        {
+          "id": "n",
+          "kind": "tower",
+          "label": "Network",
+          "at": [
+            2,
+            1.5
+          ],
+          "t": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "p",
+          "to": "n"
+        }
+      ],
+      "marks": [
+        {
+          "t": 0,
+          "node": "p",
+          "kind": "ask"
+        },
+        {
+          "t": 0,
+          "node": "n",
+          "kind": "ask"
+        }
+      ],
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 7,
+      "scene_module": "core-map",
+      "params": {
+        "title": "Who picks the bit rate?",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Network",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0.3
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "n"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "p",
+              "n"
+            ],
+            "text": "GSM Release 98: AMR speech",
+            "kind": "packet"
+          },
+          {
+            "t": 2.6,
+            "route": [
+              "n",
+              "p"
+            ],
+            "text": "New mode possible each 40 ms",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 5,
+            "node": "p",
+            "kind": "ask"
+          },
+          {
+            "t": 5.8,
+            "node": "n",
+            "kind": "ask"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "GSM mode can change every 40 ms. Who decides?",
+      "visual": "A phone and the network joined by a radio link, with speech going each way and then question marks over both.",
+      "animation": "Speech pulses travel up and then down while the banner states the 40 ms mode changes in Release 98 GSM, then question marks land on the phone and the network.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c08"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 5.4,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Where AMR came from",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "First: GSM",
+            "detail": "Developed by ETSI"
+          },
+          {
+            "t": 2,
+            "label": "UMTS, Release 99",
+            "detail": "Mandatory speech codec"
+          }
+        ],
+        "duration": 5.4
+      },
+      "on_screen_text": "AMR: from GSM to UMTS",
+      "visual": "Two stacked cards in time order: GSM first, then UMTS Release 99, where AMR is the mandatory speech codec.",
+      "animation": "The GSM card lights first, then the UMTS Release 99 card lights below it.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c10"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 4.5,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Two different codecs",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Narrowband AMR",
+            "detail": "8 rates: 4.75 to 12.2 kbit/s"
+          },
+          {
+            "t": 2.5,
+            "label": "AMR wideband",
+            "detail": "A separate codec"
+          }
+        ],
+        "duration": 4.5
+      },
+      "on_screen_text": "Narrowband: eight speech rates",
+      "visual": "A narrowband card with its rate range, then a separate wideband card.",
+      "animation": "The narrowband card lights with its eight rates, then the wideband card lights as its own item.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c01",
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 8.8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "GSM Rel 98, no tandem-free",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
+          {
+            "t": 3.4,
+            "from": 0,
+            "to": 1,
+            "label": "Mode request",
+            "sub": "asks for a downlink mode"
+          },
+          {
+            "t": 5.6,
+            "from": 1,
+            "to": 0,
+            "label": "Downlink speech",
+            "sub": "usually in the asked mode"
+          }
+        ],
+        "states": [
+          {
+            "t": 0,
+            "actor": 1,
+            "label": "In control"
+          },
+          {
+            "t": 5.5,
+            "actor": 1,
+            "label": "Usually agrees"
+          },
+          {
+            "t": 7.2,
+            "actor": 1,
+            "label": "May override"
+          }
+        ],
+        "duration": 8.8
+      },
+      "on_screen_text": "No tandem-free: phone asks, network may override",
+      "visual": "For Release 98 GSM without tandem-free operation, the phone sends a mode request to the network, downlink speech comes back, and the network's right to override is tagged.",
+      "animation": "The title sets the no tandem-free limit, the request travels from phone to network, speech travels back, then the network's tag changes to 'May override'.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c09"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 4.8,
+      "scene_module": "core-map",
+      "params": {
+        "title": "GSM Rel 98, no tandem-free",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Network",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "n"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "route": [
+              "n",
+              "p"
+            ],
+            "text": "Network picks: mode command",
+            "kind": "packet"
+          },
+          {
+            "t": 2.7,
+            "route": [
+              "p",
+              "n"
+            ],
+            "text": "Phone uses it on uplink",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 0.5,
+            "node": "n",
+            "kind": "ok"
+          }
+        ],
+        "duration": 4.8
+      },
+      "on_screen_text": "Uplink: the network commands the mode",
+      "visual": "Still without tandem-free operation, the network is marked as the decider and sends a command to the phone, which then sends uplink speech in that mode.",
+      "animation": "A mark lands on the network, a command pulse travels to the phone, then an uplink pulse travels back.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "duration_hint_s": 5,
+      "scene_module": "core-map",
+      "params": {
+        "title": "GSM Rel 98, no tandem-free",
+        "nodes": [
+          {
+            "id": "p",
+            "kind": "phone",
+            "label": "Phone",
+            "at": [
+              0,
+              1.5
+            ],
+            "t": 0
+          },
+          {
+            "id": "n",
+            "kind": "tower",
+            "label": "Network",
+            "at": [
+              2,
+              1.5
+            ],
+            "t": 0
+          }
+        ],
+        "links": [
+          {
+            "from": "p",
+            "to": "n"
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.3,
+            "route": [
+              "p",
+              "n"
+            ],
+            "text": "Phone: requests downlink",
+            "kind": "ask"
+          },
+          {
+            "t": 1.7,
+            "route": [
+              "n",
+              "p"
+            ],
+            "text": "Network: commands uplink",
+            "kind": "packet"
+          },
+          {
+            "t": 3.2,
+            "route": [
+              "n",
+              "p"
+            ],
+            "text": "Network can overrule",
+            "kind": "packet"
+          }
+        ],
+        "marks": [
+          {
+            "t": 3.4,
+            "node": "n",
+            "kind": "ok"
+          }
+        ],
+        "duration": 5
+      },
+      "on_screen_text": "Both take part; the network can overrule",
+      "visual": "Under the same no tandem-free limit, the phone's request and the network's command play in turn, then the network is marked as having the final say.",
+      "animation": "A request pulse goes from phone to network, a command pulse goes from network to phone, then a tick lands on the network.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c05",
+        "c06"
+      ]
+    }
+  ]
+}

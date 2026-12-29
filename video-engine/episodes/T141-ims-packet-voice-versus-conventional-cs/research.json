@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "topic_id": "T141",
+  "inputs_hash": "sha256:b4622eed06ac01d96f2b77228bbf02a302956b5c9886f5d1279aa1b08f229a3a",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "A circuit-switched (CS) connection in UMTS gets dedicated network resources, allocated when the connection is set up and released when it ends.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 3.3.1, PDF page 11",
+        "excerpt": "a \"cs type of connection\" is a connection for which dedicated network resources are allocated at the connection establishment and released at the connection release.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "Lecture 14 (circuit switching), course 4550",
+          "publication": "University of British Columbia, ECE lecture notes",
+          "type": "other",
+          "url": "https://people.ece.ubc.ca/~edc/4550.jan2014/lectures/lec14.pdf",
+          "locator": "PDF page 1",
+          "excerpt": "each transmission link, or time slot if a tdm link, is allocated to one call for the duration of that call.",
+          "version": "January 2014",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "A packet-switched (PS) connection carries user information in packets, and each packet can be routed independently of the previous one.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 3.3.2, PDF page 11",
+        "excerpt": "a \"ps type of connection\" transports the user information using autonomous concatenation of bits called packets: each packet can be routed independently from the previous one.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "An Introduction to Computer Networks (Peter Dordal)",
+          "publication": "Loyola University Chicago, online textbook",
+          "type": "book",
+          "url": "https://intronetworks.cs.luc.edu/current/html/intro.html",
+          "locator": "Introduction, datagram forwarding (general IP, not UMTS-specific)",
+          "excerpt": "gateways are designed to be stateless, forwarding each ip datagram independently of other datagrams.",
+          "version": "current edition",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The Mobile-services Switching Centre (MSC) is the core network node that handles circuit-switched services to and from mobiles.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 4.1.2.1, PDF page 15",
+        "excerpt": "the msc performs all necessary functions in order to handle the circuit switched services to and from the mobile stations.",
+        "version": "V3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 Slides 11: Intro to 3G and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "PDF page 11",
+          "excerpt": "switch and database that serves the ue in its current location for circuit switched (cs) services. the msc function is used to switch the cs transactions",
+          "version": "course slides",
+          "tier": 2,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "From Release 5, the IP Multimedia Subsystem (IMS) provides IP multimedia services using IETF-defined session control and the packet-switched domain, and these may include equivalents of some circuit-switched services.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.228: IP Multimedia Subsystem (IMS); Stage 2",
+        "publication": "ETSI TS 123 228 (2006-06)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+        "locator": "IMS concepts clause, PDF page 12",
+        "excerpt": "ip multimedia services are based on an ietf defined session control capability which, along with multimedia bearers, utilises the ps domain (this may include an equivalent set of services to the relevant subset of cs services).",
+        "version": "V5.15.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1db00cd295dd460bd837ab561825483397039a5942993b95b34a9bba9127d153"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA for UMTS, Third Edition (Holma and Toskala, eds.)",
+          "publication": "Wiley (copy hosted by West Virginia University)",
+          "type": "book",
+          "url": "https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+          "locator": "chapter 2, PDF page 50",
+          "excerpt": "from a technical perspective, the peer-to-peer connections are in the packet switched domain set up by using the ims system and by utilising the session initiation protocol (sip)",
+          "version": "3rd edition",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "IP Multimedia Subsystem term paper (A. Arora), CSE 6345",
+          "publication": "University of Texas at Arlington",
+          "type": "other",
+          "url": "https://crystal.uta.edu/~kumar/cse6345/Alok_Arora.pdf",
+          "locator": "PDF page 1",
+          "excerpt": "ims is established to provide ip multimedia services on ps domain.",
+          "version": "student term paper",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In Release 5, packet-switched 3G multimedia terminals offering audio must support the AMR narrowband speech codec, with codecs chosen to match those of circuit-switched multimedia telephony (3G-324M) for interoperability.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 26.235: Packet switched conversational multimedia applications; Default codecs",
+        "publication": "ETSI TS 126 235 (2002-03)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/126200_126299/126235/05.01.00_60/ts_126235v050100p.pdf",
+        "locator": "clauses 6 and 6.1, PDF page 8",
+        "excerpt": "the same audio and video codecs applied in 3g-324m [8]. this will ensure the interoperability with 3g circuit switched multimedia telephony. 6.1 audio 3g ps multimedia terminals offering audio communication shall support amr narrowband speech codec",
+        "version": "V5.1.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:bbdcda52dbc18ae6e9e3c0167596ea8516d17a7b8d09f9090ba880aa73fc5bfd"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA for UMTS, Third Edition (Holma and Toskala, eds.)",
+          "publication": "Wiley (copy hosted by West Virginia University)",
+          "type": "book",
+          "url": "https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+          "locator": "clause 2.2, PDF page 43 (covers AMR voice, wideband AMR voice and video)",
+          "excerpt": "these services are initially provided through the circuit switched core network in wcdma, but they can later be provided also through the packet switched core network.",
+          "version": "3rd edition",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "IMS can interwork with circuit-switched networks (PSTN, ISDN, a mobile CS domain) by transcoding AMR to G.711 in the IMS media gateway.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.228: IP Multimedia Subsystem (IMS); Stage 2",
+        "publication": "ETSI TS 123 228 (2006-06)",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+        "locator": "codec and interworking clause, PDF page 47",
+        "excerpt": "the im cn subsystem is also able to interwork with the cs networks (e.g. pstn, isdn, cs domain of some plmn) by supporting amr to g.711 [17] transcoding in the ims mgw element.",
+        "version": "V5.15.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1db00cd295dd460bd837ab561825483397039a5942993b95b34a9bba9127d153"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "On the UMTS radio side, the PDCP layer compresses the headers of IP data streams, including the RTP/UDP/IP headers that packet voice uses.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.323: Packet Data Convergence Protocol (PDCP) specification",
+        "publication": "ETSI TS 125 323",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125323/04.06.00_60/ts_125323v040600p.pdf",
+        "locator": "clause 5 (Functions), PDF page 9",
+        "excerpt": "header compression and decompression of ip data streams (e.g., tcp/ip and rtp/udp/ip headers for ipv4 and ipv6) at the transmitting and receiving entity, respectively.",
+        "version": "V4.6.0",
+        "release": "Rel-4",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:be2eceddac9ba179b85690034fac415728ccaa9acd05923666309cd2176b07a4"
+      },
+      "cross_checks": [
+        {
+          "title": "WCDMA for UMTS, Third Edition (Holma and Toskala, eds.)",
+          "publication": "Wiley (copy hosted by West Virginia University)",
+          "type": "book",
+          "url": "https://community.wvu.edu/~mcvalenti/documents/Holma%20-%20WCDMA%20for%20UMTS.pdf",
+          "locator": "PDF page 103",
+          "excerpt": "release 4 speciﬁcations contain robust ip header compression suitable for cellular transmission to enable an efﬁcient voice over ip (voip) service.",
+          "version": "3rd edition",
+          "release": "Rel-4",
+          "tier": 3,
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "In a Release 5 IMS session setup procedure, the UE initiates resource reservation for the offered media.",
+      "kind": "fact",
+      "source": {
+        "title": "IP Multimedia Subsystem (IMS); Stage 2",
+        "publication": "3GPP TS 23.228",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+        "locator": "clause 5.6.1, PDF page 72, step 10",
+        "excerpt": "UE initiates resource reservation for the offered media.",
+        "version": "5.15.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1db00cd295dd460bd837ab561825483397039a5942993b95b34a9bba9127d153"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c09",
+      "text": "In a Release 5 IMS session setup procedure, the UE initiates resource reservation for the offered media.",
+      "kind": "fact",
+      "source": {
+        "title": "IP Multimedia Subsystem (IMS); Stage 2",
+        "publication": "3GPP TS 23.228",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+        "locator": "clause 5.6.2, step 10, PDF page 72",
+        "excerpt": "UE initiates resource reservation for the offered media.",
+        "version": "5.15.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-29",
+        "content_hash": "sha256:1db00cd295dd460bd837ab561825483397039a5942993b95b34a9bba9127d153"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "\"UMTS always had packet voice over IMS.\" IMS arrives in Rel-5. The Rel-99 network has CS and PS domains, but the video must not show IMS in Rel-99.",
+    "\"IMS replaced circuit-switched voice in UMTS.\" The spec says IMS may include equivalents of a subset of CS services, and it interworks with CS networks. Show the two paths side by side, not one replacing the other.",
+    "\"Any VoIP app on 3G is IMS voice.\" IMS is the 3GPP operator subsystem with IETF-based session control. An over-the-top app using the PS domain is not the same thing.",
+    "\"Packet voice uses a different speech codec.\" Rel-5 PS terminals offering audio must also support AMR narrowband.",
+    "\"IMS carries the voice packets through its call control servers.\" IMS provides session control, while media goes over PS-domain bearers. Do not draw the speech passing through the SIP servers. The media routing detail is not quoted above.",
+    "\"Circuit switched means a physical copper wire end to end.\" It means dedicated network resources held for the connection."
+  ],
+  "surprising_facts": [
+    "The speech codec can be the same on both paths: AMR narrowband. The difference is mainly how the speech is carried and controlled.",
+    "A UMTS IMS voice call reaching the PSTN is transcoded from AMR to G.711 in the IMS media gateway.",
+    "Packet voice needs header compression on the radio link: PDCP compresses RTP/UDP/IP headers, and Holma ties Rel-4 robust header compression to efficient VoIP."
+  ],
+  "visual_opportunities": [
+    "One phone, two lanes. The top lane goes through the radio network to the MSC (CS). The bottom lane goes through the packet core to IMS (Rel-5 label).",
+    "CS lane: a reserved pipe lights up at call setup, stays lit even during silence, and disappears on release. Treat the silence detail as illustrative only, since no source here covers it.",
+    "PS lane: speech is chopped into packets, each labelled with a header. A squeezing step at PDCP shrinks the RTP/UDP/IP header.",
+    "The same 'AMR' speech tile enters both lanes, to show the shared codec.",
+    "Draw the SIP signalling as a separate thin line to the IMS, apart from the thick packet media line.",
+    "At the far right, the IMS media gateway turns an AMR tile into a G.711 tile to reach an ordinary phone network."
+  ]
+}

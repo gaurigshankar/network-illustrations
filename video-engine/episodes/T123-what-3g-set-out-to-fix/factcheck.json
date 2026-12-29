@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "topic_id": "T123",
+  "content_hash": "sha256:302558acfe0746c0745985c66147908f6ec18606c2687ddb5718ea5ebd486104",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-28",
+  "correction_rounds": 1,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b06",
+          "severity": "major",
+          "quote": "Five radio interfaces, each drawn as a tower, grouped under IMT-2000.",
+          "problem": "The closing picture presents the five interfaces in the cited 2001 recommendation as the IMT-2000 family without a date or indication that the list is historical. ITU later recognized a WiMAX-derived technology as a sixth terrestrial interface.",
+          "correction": "Label the picture “Initial terrestrial interfaces, 2000” or “Five early terrestrial interfaces,” or add the later OFDMA TDD WMAN interface with an appropriate date.",
+          "source_url": "https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=assembly&issue=09&lang=en&year=2007",
+          "locator": "Radiocommunication Assembly, 2007; IMT-2000 section",
+          "source_quote": "the Assembly formally recognized a WiMAX-derived technology as the sixth terrestrial IMT-2000 radio interface",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified ITU quote shows a sixth terrestrial IMT-2000 interface was recognised in 2007, so the five towers in b06 are an early list, not the whole family. This is a picture fix for the storyboard step: label the group as early, for example 'Five early terrestrial interfaces' or 'IMT-2000, 2001 list' (the cited M.1457-1 is dated August 2001). Do not use 'Initial, 2000', since no given excerpt supports that date. The sixth interface does not need to be drawn. The story is unchanged: it gives no count of interfaces, says 'several', and uses the past tense for the CDMA and TDMA groupings."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c01",
+    "c03",
+    "c05"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "Is it fair to say the ITU framed one terrestrial standard that covered CDMA and TDMA groupings, given the M.1457-1 wording?",
+    "Is 'Phase one covered services up to about two megabits per second' clear enough as a scope of services, not an achieved speed?",
+    "Is 'cdma2000 evolved a 2G family' an acceptable short form for the 3G evolution of the TIA/EIA-95-B family?",
+    "Is it acceptable to place the WCDMA FDD circuit and packet statement under Release 99, as M.1457-1 describes it?"
+  ]
+}

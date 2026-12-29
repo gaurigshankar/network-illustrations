@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "topic_id": "T123",
+  "inputs_hash": "sha256:791b2c8305c6e8fe126670d37e663e3756df0b4f058402ff62769f3ff9d469a9",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Did 3G mean one radio technology for the whole world?",
+      "framework": "Real question",
+      "payoff_beat": "The last beat answers: shared goals, pursued through several radio interfaces.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "3G had one ITU name, but how many radio groupings sat under it?",
+      "framework": "Name versus reality",
+      "payoff_beat": "The ITU standard covered both CDMA and TDMA groupings.",
+      "supporting_claim_ids": [
+        "c01",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h3",
+      "text": "What was 3G actually set up to achieve?",
+      "framework": "Purpose question",
+      "payoff_beat": "Roaming, compatibility, higher bit rates and internet access.",
+      "supporting_claim_ids": [
+        "c01",
+        "c02",
+        "c03"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 4,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Interview question: is 3G the same thing as WCDMA?",
+      "framework": "Interview question",
+      "payoff_beat": "WCDMA is one member of a wider IMT-2000 family.",
+      "supporting_claim_ids": [
+        "c04",
+        "c05"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Why could two 3G networks use different radio interfaces?",
+      "framework": "Visible consequence",
+      "payoff_beat": "The ITU standard covered more than one radio grouping.",
+      "supporting_claim_ids": [
+        "c05",
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 4
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The question sets up a common assumption, the middle beats show the shared goals, and the ending answers it. The narration keeps the ITU wording of a single terrestrial standard, so it does not claim that 3G was several unrelated standards. The two megabit figure is tied to phase one services, not to achieved speed."
+}

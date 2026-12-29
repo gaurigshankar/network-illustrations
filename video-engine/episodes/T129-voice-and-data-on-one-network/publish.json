@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "topic_id": "T129",
+  "inputs_hash": "sha256:6ec61f5137e8f33ac5cda9432158d19b58f44cb75f571843ee201c4ea59cd1a9",
+  "titles": [
+    "3G Circuit and Packet Domains Explained",
+    "How 3G Uses Circuit and Packet Domains: Iu-CS and Iu-PS",
+    "Voice and Data at the Same Time in 3G"
+  ],
+  "descriptions": {
+    "youtube": "In Release 99 3G, the core has a circuit side, normally used for voice, and a packet side, used for packet data. The RNC reaches them over Iu-CS and Iu-PS. UTRAN can multiplex both connections, and with an active PDP context, a capable phone attached to both sides can run a call and data together. This is a simplified view of the two sides of the core.\n\nSources: 3GPP TS 23.002, TS 25.410 and TS 23.060 (Release 99); 3GPP TS 23.272 (Release 8).\nNarration is synthetic (text-to-speech).\nHop by Bit: networking and telecom, one hop at a time.",
+    "instagram": "In Release 99 3G, the core has two sides: circuit, normally for voice, and packet, for packet data. The RNC reaches each over its own interface, Iu-CS or Iu-PS. UTRAN can multiplex both connections, and with an active PDP context, a capable phone attached to both sides can run a call and data together."
+  },
+  "hashtags": [
+    "#3G",
+    "#UMTS",
+    "#Telecom",
+    "#CoreNetwork",
+    "#RNC",
+    "#NetworkEngineer",
+    "#TelecomInterview"
+  ],
+  "pinned_comment": "Release 99 3G in short: the RNC uses Iu-CS towards the circuit side and Iu-PS towards the packet side. UTRAN can multiplex both connections. With an active PDP context, a capable phone attached to both sides can run a call and data together.",
+  "engagement_question": "If calls work but packet data does not, which of the two interfaces would you check first?",
+  "references": [
+    "3GPP TS 23.002: Network architecture, CS domain definition, PDF page 11: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "TELCOM 2720 slides 11: Intro to 3G and UMTS overview, Core network slide, PDF page 11: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TS 23.002: Network architecture, PS domain definition, PDF page 11: https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+    "3GPP TS 23.272: Circuit Switched (CS) fallback in Evolved Packet System (EPS); Stage 2, Clause 4.1, PDF page 10: https://www.etsi.org/deliver/etsi_ts/123200_123299/123272/08.12.00_60/ts_123272v081200p.pdf",
+    "TELCOM 2720 slides 11: Intro to 3G and UMTS overview, 2.5G bullet, PDF page 2: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "RFC 3314: Recommendations for IPv6 in Third Generation Partnership Project (3GPP) Standards, Section 1.5.1, page 7: https://www.rfc-editor.org/rfc/rfc3314.txt",
+    "TELCOM 2720 slides 11: Intro to 3G and UMTS overview, HLR bullet, PDF page 11: https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+    "3GPP TS 25.410: UTRAN Iu interface: General aspects and principles, Clause 4.1.1, PDF page 9: https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+    "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2, UMTS MS modes of operation, PDF page 25: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2, Clause 5.4.6, PDF page 25: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "3GPP TS 23.060: General Packet Radio Service (GPRS); Service description; Stage 2, Clause 5.4.6, printed page 24: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf",
+    "General Packet Radio Service (GPRS); Service description; Stage 2, Clause 4, printed page 16: https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/03.17.00_60/ts_123060v031700p.pdf"
+  ],
+  "disclosures": {
+    "synthetic_voice": true,
+    "altered_content_label": true
+  },
+  "cover_file": "renders/T129-voice-and-data-on-one-network/20261229T062835Z-2967e4/cover.png"
+}

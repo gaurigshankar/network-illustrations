@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "topic_id": "T130",
+  "inputs_hash": "sha256:711a8562cb16684d333e3ad312ff86e4d70236e92d4b929f12572d1c1c623d0b",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "The first 3G release (Release 99) was essentially a consolidation of the GSM specifications plus the development of a new radio access network, UTRAN.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP Release 1999 page",
+        "publication": "3GPP",
+        "type": "standard",
+        "url": "https://www.3gpp.org/specifications-technologies/releases/release-1999",
+        "locator": "Release 1999 page, introductory paragraph",
+        "excerpt": "the first release of the third generation specifications was essentially a consolidation of the underlying gsm specifications and the development of the new utran radio access network.",
+        "version": "web page",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b8af5aef650c31212feedd07034c73efe46c69e4508280bcc2272b1e76283e23"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 4, Core Network slide",
+          "excerpt": "general approach of building on gsm/gprs infrastructure ,helps to saves $ and faster deployment",
+          "release": "Rel-99",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "UTRAN is a set of Radio Network Subsystems connected to the core network through the Iu interface; each subsystem is one Radio Network Controller (RNC) and one or more Node Bs.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.401: UTRAN Overall Description",
+        "publication": "ETSI TS 125 401",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/03.10.00_60/ts_125401v031000p.pdf",
+        "locator": "clause 6 (UTRAN architecture), PDF page 12",
+        "excerpt": "the utran consists of a set of radio network subsystems connected to the core network through the iu. a rns consists of a radio network controller and one or more node bs.",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:20d35f8cb0b273a407a92baf8ff93dac7831e240c3546b4d976450e8c2115aee"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G Cellular Systems and UMTS overview",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "PDF page 10, UTRAN architecture slide",
+          "excerpt": "utran contains several rnss • node b can support fdd or tdd or both iu • rnc is responsible for handover decisions requiring signalingto the ue",
+          "release": "Rel-99",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "The UMTS core network is functionally divided into a packet switched (PS) domain and a circuit switched (CS) domain, and connects to the radio access network over the Iu reference point.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.121: Architecture Requirements for release 99",
+        "publication": "ETSI TS 123 121",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123121/03.06.00_60/ts_123121v030600p.pdf",
+        "locator": "clause 4.11 (Allowed network and terminal configurations), PDF page 51",
+        "excerpt": "a umts network is divided into a radio access network and a core network, which are connected via an open interface over the iu reference point. furthermore, the core network is from a functional point of view divided into a packet switched service domain and a circuit switched service domain.",
+        "version": "3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:19e3608eb592364799788cf111b28f6a838a2233ce6535f7ad3c1a27c6afcb94"
+      },
+      "cross_checks": [
+        {
+          "title": "RFC 3314: Recommendations for IPv6 in 3GPP Standards",
+          "publication": "IETF",
+          "type": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc3314.txt",
+          "locator": "section 1.5.1, PDF page 7",
+          "excerpt": "the umts architecture can be divided into two main domains -- the packet switched (ps) domain, and the circuit switched (cs) domain.",
+          "version": "September 2002, Informational",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The Iu interface towards the packet switched domain is called Iu-PS, and towards the circuit switched domain Iu-CS.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.410: UTRAN Iu Interface: General Aspects and Principles",
+        "publication": "ETSI TS 125 410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+        "locator": "clause 4.1.1, PDF page 9",
+        "excerpt": "the iu interface towards the ps-domain of the core network is called iu-ps, and the iu interface towards the cs-domain is called iu-cs.",
+        "version": "3.8.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:233bf59b2bdae820f8be851bc79620c7e855c39be2fc8ee052a889e849737819"
+      },
+      "cross_checks": [
+        {
+          "title": "3G UMTS Network Architecture Simplified: Node B, RNC, MSC and SGSN",
+          "publication": "Commsbrief",
+          "type": "blog",
+          "url": "https://commsbrief.com/3g-umts-network-architecture/",
+          "locator": "table of main 3G UMTS interfaces",
+          "excerpt": "iu-cs rnc and msc voice calls and sms (circuit switched) iu-ps rnc and sgsn mobile data (packet switched)",
+          "version": "web page",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "In Release 99 the two sides carry user data differently: AAL2 (an ATM adaptation layer) towards the CS domain, and GTP-U tunnels towards the PS domain.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.410: UTRAN Iu Interface: General Aspects and Principles",
+        "publication": "ETSI TS 125 410",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf",
+        "locator": "clauses 4.5.2.1 and 4.5.2.2, PDF page 14",
+        "excerpt": "aal2 is used as the user data bearer towards the cs domain. q.2630.1 is used as the protocol for dynamically setup aal-2 connections over iu towards the cs domain. 4.5.2.2 use of gtp-u gtp-u is used as the user data bearer towards the ps domain.",
+        "version": "3.8.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:233bf59b2bdae820f8be851bc79620c7e855c39be2fc8ee052a889e849737819"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "The packet side was not new in 3G: GPRS had already added two packet nodes, the SGSN and GGSN, to the GSM network (Release 1997).",
+      "kind": "fact",
+      "source": {
+        "title": "ETSI EN 301 344 (GSM 03.60): GPRS Service description; Stage 2",
+        "publication": "ETSI EN 301 344",
+        "type": "standard",
+        "url": "https://www.etsi.org/deliver/etsi_en/301300_301399/301344/06.06.01_60/en_301344v060601p.pdf",
+        "locator": "clause 5.4 (logical architecture), PDF page 18",
+        "excerpt": "gprs is logically implemented on the gsm structure through the addition of two network nodes, the serving gprs support node and the gateway gprs support node.",
+        "version": "6.6.1",
+        "release": "Release 1997",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:569238fa7f96dd63a58e7030d7b332b708496226faa5499429c69cc77080563b"
+      },
+      "cross_checks": [
+        {
+          "title": "3G UMTS Network Architecture Simplified: Node B, RNC, MSC and SGSN",
+          "publication": "Commsbrief",
+          "type": "blog",
+          "url": "https://commsbrief.com/3g-umts-network-architecture/",
+          "locator": "section 'The UMTS core network: circuit switched and packet switched'",
+          "excerpt": "just like in a gsm network with the gprs enhancement, the 3g umts core network has an msc and an sgsn.",
+          "version": "web page",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c07",
+      "text": "In Release 99 the nodes specific to the circuit switched domain are the MSC, GMSC and VLR.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.002: Network architecture",
+        "publication": "ETSI TS 123 002",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/03.06.00_60/ts_123002v030600p.pdf",
+        "locator": "clause 3.3.1 (CS domain), PDF page 11",
+        "excerpt": "the entities specific to the cs domain are: msc, gmsc, vlr.",
+        "version": "3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5a9645f8ee9b6ca595ad9c6fcceb3fd734f4467488e35d2924a6e8025bd1505a"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 12: UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides12.pdf",
+          "locator": "PDF page 4, Core Network slide",
+          "excerpt": "3g versions of gsm components (msc, gmsc, vlr, hlr) – iucs",
+          "release": "Rel-99",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c08",
+      "text": "Release 99 also allows networks that provide only the CS service domain, so a given network does not have to include both domains.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 23.121: Architecture Requirements for release 99",
+        "publication": "3GPP / ETSI",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123121/03.06.00_60/ts_123121v030600p.pdf",
+        "locator": "clause 4.11 (Allowed network and terminal configurations), PDF page 51",
+        "excerpt": "networks which only provide the functionality of the CS Service Domain;",
+        "version": "3.6.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:19e3608eb592364799788cf111b28f6a838a2233ce6535f7ad3c1a27c6afcb94"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'Release 99 introduced packet switching to mobile networks.' Wrong: GPRS had already added SGSN and GGSN to GSM (Release 1997, see c06). The big new part was the radio network, UTRAN.",
+    "'The whole 3G network was new.' The core evolved from GSM/GPRS. Do not overstate this as 'the core was unchanged': the SGSN and MSC needed Iu support and were evolved.",
+    "'The HLR belongs to the circuit side.' In TS 23.002 the HLR is common to both domains; only MSC, GMSC and VLR are CS-specific, and only SGSN and GGSN are PS-specific. The Pitt slide lists HLR with the CS components, so follow the spec.",
+    "'Every UMTS network must have both domains.' TS 23.121 clause 4.11 and TS 23.002 allow a network with only one of them.",
+    "'The two domains must be separate boxes.' TS 25.410 also describes a combined architecture; the domains are logical.",
+    "'Voice is carried over IP on Iu-CS in Rel-99.' In Rel-99 user data towards the CS domain uses AAL2 over ATM.",
+    "'Iu has only two sides.' TS 25.410 also defines Iu-BC towards a broadcast domain. 'Two core domains' is right for CS and PS, but avoid saying Iu has only two branches."
+  ],
+  "surprising_facts": [
+    "One RNC has at most one Iu-CS and one Iu-PS interface towards the core (TS 25.410 clause 4.1.1, PDF page 9; excerpt read: 'there shall not be more than one iu interface (iu-cs) towards the cs domain and one iu interface (iu-ps) towards the ps-domain from any one rnc'). This is the basic Rel-99 rule.",
+    "The same 3G radio network has two different transports on its core side: AAL2 for CS and GTP-U for PS.",
+    "A Rel-99 network could legitimately be packet-only or circuit-only (TS 23.121 clause 4.11).",
+    "There is a third Iu branch, Iu-BC, for broadcast."
+  ],
+  "visual_opportunities": [
+    "One UTRAN block (Node Bs feeding an RNC) with two pipes forking out: Iu-CS up to MSC/VLR and GMSC to the phone network, and Iu-PS down to SGSN and GGSN to the internet.",
+    "Before and after: GSM radio network with its CS core and GPRS PS core, then the radio part swaps to UTRAN while the two core lanes stay, labelled 'evolved'.",
+    "CS lane drawn as one reserved continuous line (AAL2); PS lane as separate packets inside a tunnel (GTP-U).",
+    "HLR drawn between the two lanes as a shared database."
+  ]
+}

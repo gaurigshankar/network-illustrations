@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "topic_id": "T133",
+  "inputs_hash": "sha256:5c3aa5c691c151964a30bc23b178fa430ca9160ed328b8f08b1cfe3c4f1e6ebd",
+  "learning_outcome": "Explain two ways Release 99 3G suited smartphone use better than 2G: packet data during a call in PS/CS mode, and a higher specified maximum packet rate.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "You're on a call and open a web page. Can the phone do both?",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 3G, browsing is interactive traffic: you request data from a server.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "curiosity",
+      "narration": "A 2G class B phone handles calls or data, one at a time.",
+      "claim_ids": [
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "2G",
+          "say": "two G"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "In 3G PS/CS mode, a phone can run both together, like GPRS class A.",
+      "claim_ids": [
+        "c06"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "PS/CS",
+          "say": "P S C S"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "Its specified maximum is higher: about 2 megabits per second, against 384 kilobits on GSM EDGE.",
+      "claim_ids": [
+        "c04"
+      ],
+      "pronunciation": [
+        {
+          "term": "EDGE",
+          "say": "edge"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So yes, 3G can. 2G worked too, but 3G suited smartphones better.",
+      "claim_ids": [
+        "c04",
+        "c06",
+        "c07"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "2G",
+          "say": "two G"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "topic_id": "T146",
+  "inputs_hash": "sha256:c335621e170740b44159b00fdec2dbdaffd206804b1f611d2449bb46ed6aa007",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "look": {
+    "style": "2d",
+    "reason": "The script is about packet timing, a traffic class definition and a bearer request, not about places or radio paths."
+  },
+  "cover": {
+    "title_text": "Slow 3G, so how did video stream?",
+    "scene_module": "pipe-trip",
+    "params": {
+      "title": "Slow to respond",
+      "stages": [
+        {
+          "t": 0,
+          "view": "pipe"
+        }
+      ],
+      "labelPipe": "early 3G",
+      "labelTrip": "could be 1 s",
+      "duration": 3
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "b01",
+      "duration_hint_s": 6.5,
+      "scene_module": "pipe-trip",
+      "params": {
+        "title": "Early 3G: slow reply",
+        "stages": [
+          {
+            "t": 0,
+            "view": "pipe"
+          }
+        ],
+        "labelPipe": "early 3G",
+        "labelTrip": "could be 1 s",
+        "duration": 6.5
+      },
+      "on_screen_text": "Round trip could take a second. Video?",
+      "visual": "A pipe between the user and a server, with a note that the round trip could be a second.",
+      "animation": "The pipe appears at once and the trip travels slowly there and back while the video question is asked.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c07"
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "duration_hint_s": 7,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Late OK, variation limited",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Sent",
+            "group": "Release 99: streaming"
+          },
+          {
+            "label": "Arrives"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.02,
+            "to": 0.14,
+            "kind": "down",
+            "label": "P1",
+            "t": 0.4
+          },
+          {
+            "row": 0,
+            "from": 0.18,
+            "to": 0.3,
+            "kind": "down",
+            "label": "P2",
+            "t": 0.7
+          },
+          {
+            "row": 0,
+            "from": 0.34,
+            "to": 0.46,
+            "kind": "down",
+            "label": "P3",
+            "t": 1
+          },
+          {
+            "row": 1,
+            "from": 0.52,
+            "to": 0.64,
+            "kind": "down",
+            "label": "P1",
+            "t": 2.6
+          },
+          {
+            "row": 1,
+            "from": 0.7,
+            "to": 0.82,
+            "kind": "down",
+            "label": "P2",
+            "t": 4.6
+          },
+          {
+            "row": 1,
+            "from": 0.85,
+            "to": 0.97,
+            "kind": "down",
+            "label": "P3",
+            "t": 5.1
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "text": "Streaming class"
+          },
+          {
+            "t": 2.2,
+            "text": "Low delay not required"
+          },
+          {
+            "t": 4.4,
+            "text": "Delay variation is limited"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Low delay is not required; delay variation must be limited.",
+      "visual": "Two time lines: three packets sent, then the same three arriving much later, with gaps that differ only slightly from those sent.",
+      "animation": "Sent packets appear first, the first arrival lands late, then the others follow with slightly uneven gaps.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02"
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "duration_hint_s": 6.5,
+      "scene_module": "freq-time",
+      "params": {
+        "title": "Phone realigns timing",
+        "frequency": false,
+        "rows": [
+          {
+            "label": "Arrives",
+            "group": "Inside the phone"
+          },
+          {
+            "label": "Played"
+          }
+        ],
+        "blocks": [
+          {
+            "row": 0,
+            "from": 0.02,
+            "to": 0.14,
+            "kind": "down",
+            "label": "P1",
+            "t": 0.4
+          },
+          {
+            "row": 0,
+            "from": 0.18,
+            "to": 0.3,
+            "kind": "down",
+            "label": "P2",
+            "t": 0.7
+          },
+          {
+            "row": 0,
+            "from": 0.5,
+            "to": 0.62,
+            "kind": "down",
+            "label": "P3",
+            "t": 1
+          },
+          {
+            "row": 0,
+            "from": 0.66,
+            "to": 0.78,
+            "kind": "down",
+            "label": "P4",
+            "t": 1.3
+          },
+          {
+            "row": 1,
+            "from": 0.26,
+            "to": 0.38,
+            "kind": "down",
+            "label": "P1",
+            "t": 2.2
+          },
+          {
+            "row": 1,
+            "from": 0.44,
+            "to": 0.56,
+            "kind": "down",
+            "label": "P2",
+            "t": 2.6
+          },
+          {
+            "row": 1,
+            "from": 0.62,
+            "to": 0.74,
+            "kind": "down",
+            "label": "P3",
+            "t": 3
+          },
+          {
+            "row": 1,
+            "from": 0.8,
+            "to": 0.92,
+            "kind": "down",
+            "label": "P4",
+            "t": 3.4
+          }
+        ],
+        "steps": [
+          {
+            "t": 0.4,
+            "text": "Packets arrive unevenly"
+          },
+          {
+            "t": 2.2,
+            "text": "Phone normally realigns"
+          },
+          {
+            "t": 4.3,
+            "text": "Its ability sets the limit"
+          }
+        ],
+        "duration": 6.5
+      },
+      "on_screen_text": "Better realigning tolerates more delay variation",
+      "visual": "Packets arrive with uneven gaps on the top line and are played with even gaps on the line below.",
+      "animation": "Uneven arrivals appear, then evenly spaced playback blocks build one by one, each after its packet has arrived.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "duration_hint_s": 6.8,
+      "scene_module": "sequence-diagram",
+      "params": {
+        "title": "Asked is not granted",
+        "actors": [
+          "Phone",
+          "Network"
+        ],
+        "messages": [
+          {
+            "t": 0.4,
+            "from": 0,
+            "to": 1,
+            "label": "Ask: streaming",
+            "sub": "e.g. PDP context"
+          },
+          {
+            "t": 3.2,
+            "from": 1,
+            "to": 0,
+            "label": "May be less",
+            "sub": "limited network resources"
+          }
+        ],
+        "duration": 6.8
+      },
+      "on_screen_text": "The network may restrict the bearer",
+      "visual": "The phone requests streaming quality, and the reply shows the bearer may be less, with limited network resources written on the reply arrow as the cause.",
+      "animation": "The request travels to the network, then the reply returns to the phone carrying both the result and its cause.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c04",
+        "c06"
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "duration_hint_s": 7,
+      "scene_module": "state-timeline",
+      "params": {
+        "title": "Can it still stream?",
+        "states": [
+          {
+            "t": 0.3,
+            "label": "Slow response",
+            "detail": "Alone, does not rule it out"
+          },
+          {
+            "t": 3.4,
+            "label": "Delay variation",
+            "detail": "Check: can phone realign it?"
+          },
+          {
+            "t": 5,
+            "label": "Bearer provided",
+            "detail": "Check: may be less than asked"
+          }
+        ],
+        "duration": 7
+      },
+      "on_screen_text": "Slow alone is not a no",
+      "visual": "Three stacked cards give the answer: slow response is not enough to rule streaming out, then the two things to check.",
+      "animation": "Each card lights as it is spoken: slow response, delay variation, then bearer provided.",
+      "caption_style": "default",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c06",
+        "c07"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "topic_id": "T130",
+  "inputs_hash": "sha256:8b5150c95a2bf87753df9bad9da69c3b6a2ec2f1c8b4acb9586ea117e732582d",
+  "learning_outcome": "Explain that Release 99 added a new radio access network, UTRAN, connected over Iu to a core that can have circuit switched and packet switched domains, while building on GSM specifications.",
+  "approx_duration_s": 34,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Release 99 gave 3G a new radio network. Was everything behind it new too?",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "Release ninety-nine"
+        },
+        {
+          "term": "3G",
+          "say": "three G"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "The new radio network is UTRAN: radio network controllers, each with one or more Node Bs.",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "Node Bs",
+          "say": "Node Bees"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "Over the Iu interface, it meets a core that can have two domains: circuit switched and packet switched.",
+      "claim_ids": [
+        "c02",
+        "c03",
+        "c08"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "explanation",
+      "narration": "Iu-CS goes to the circuit side. Iu-PS goes to the packet side.",
+      "claim_ids": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "proof",
+      "narration": "But packet nodes weren't new. GPRS had already added two to GSM.",
+      "claim_ids": [
+        "c06"
+      ]
+    },
+    {
+      "id": "b06",
+      "role": "takeaway",
+      "narration": "So Release 99 was essentially consolidated GSM specifications, plus a new radio network.",
+      "claim_ids": [
+        "c01"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "Release ninety-nine"
+        }
+      ]
+    }
+  ]
+}

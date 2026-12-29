@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "topic_id": "T140",
+  "content_hash": "sha256:7e7357be85aab7a4cf2110471ee09064f8cb0bab92f077b70b0fef9e03660688",
+  "checker": "codex, live web search",
+  "checked_on": "2026-12-29",
+  "correction_rounds": 3,
+  "open": [],
+  "minor": [],
+  "history": [
+    {
+      "round": 1,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04, b06, publish",
+          "severity": "major",
+          "quote": "But defining handover for real-time packet services came later.",
+          "problem": "The narration and closing text imply that packet-domain handover did not exist in Release 99. Release 99 already specified PS-domain relocation, but its buffering-based mechanism was designed for non-real-time services and could interrupt real-time traffic for too long. Later work targeted that limitation.",
+          "correction": "Release 99 already had packet-domain relocation, but it was designed for non-real-time traffic. Later work targeted handover for real-time packet services. Apply the same distinction to b04’s cards, b06, and both published descriptions.",
+          "source_url": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_09/Docs/PDFs/RP-000452.pdf#page=9",
+          "locator": "3GPP draft TR 25.936, clause 4.2",
+          "source_quote": "The R99 mechanism was originally designed for non-real-time services.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote shows Release 99 already had a packet-domain mechanism, originally designed for non-real-time services. Beat 4, the hooks and the published text now say so before stating that real-time handover came later. The b04 cards and b06 labels need the same distinction in the storyboard step."
+        },
+        {
+          "finding": "F2",
+          "where": "cover, b01, b05, b06",
+          "severity": "major",
+          "quote": "A 3G phone below two core nodes: the MSC for circuits and the SGSN for packets.",
+          "problem": "The diagrams animate routes directly from a phone to an MSC or SGSN, omitting UTRAN. In b05, the route also goes directly from a GGSN to the other phone, omitting that phone’s access network and serving packet core. These appear as actual network paths, rather than labelled abstractions.",
+          "correction": "Show each mobile phone connecting through UTRAN before its serving core node. For the b05 media example, show the other phone’s GGSN, SGSN and radio access network, or replace that phone with a clearly labelled external IP network and endpoint.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/126100_126199/126114/09.09.00_60/ts_126114v090900p.pdf#page=17",
+          "locator": "3GPP TS 26.114 Release 9, clause 4.1 and figure 4.1",
+          "source_quote": "In the example in figure 4.1, it is routed directly between the GGSNs outside the IMS.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture problem, so the story is unchanged for it. The storyboard should put UTRAN between each phone and its core node, and in b05 replace the second phone with a labelled external IP endpoint or show its full access and core path."
+        },
+        {
+          "finding": "F3",
+          "where": "b06",
+          "severity": "major",
+          "quote": "\"route\":[\"p\",\"s\",\"i\"],\"text\":\"IMS: later, from Release 5\"",
+          "problem": "The animated path connects the SGSN directly to IMS, omitting the GGSN. Unlike a simple omission of internal detail, this places IMS directly adjacent to the wrong packet-core node.",
+          "correction": "Show the signalling path as phone → UTRAN → SGSN → GGSN → IMS, labelled as a simplified signalling path.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/126100_126199/126114/09.09.00_60/ts_126114v090900p.pdf#page=17",
+          "locator": "3GPP TS 26.114 Release 9, clause 4.1 and figure 4.1",
+          "source_quote": "A Multimedia Telephony Service for IMS call uses the Call Session Control Function (CSCF) mechanisms to route control-plane signalling",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture problem, so the story is unchanged for it. The b06 route to IMS should pass through UTRAN, SGSN and GGSN, as b05 already does for the SGSN and GGSN, and be labelled as simplified."
+        },
+        {
+          "finding": "F4",
+          "where": "b01, b06, publish",
+          "severity": "major",
+          "quote": "So circuits gave early 3G voice dedicated resources, while IMS and real-time packet handover came later.",
+          "problem": "The package presents resource allocation and the later IMS and handover work as the answer to why voice normally used circuits. The cited excerpts establish architecture and standards chronology, but do not establish how commonly operators used CS voice or that these facts caused their choice. The timeline alone does not prove the historical explanation.",
+          "correction": "Support the prevalence and causal explanation with a primary source, or narrow the payoff: “Release 99 supported CS voice and packet data. Its existing packet relocation was designed for non-real-time services; later releases developed real-time packet handover and IMS.” Adjust the title and published text to match the supported scope.",
+          "source_url": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_09/Docs/PDFs/RP-000452.pdf#page=9",
+          "locator": "3GPP draft TR 25.936, clause 4.2",
+          "source_quote": "Data buffering is not adapted to real-time services",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "No excerpt states how commonly voice used circuits, or that dedicated resources and the later packet work caused that choice. The hook now asks what a circuit could offer a voice call, which c01 can answer. The 'normally used circuits' wording is removed from the narration, titles and published text. The takeaway states only the resource behaviour and the order of the standards work."
+        },
+        {
+          "finding": "F5",
+          "where": "b02",
+          "severity": "minor",
+          "quote": "Release 99 radio networks had two core interfaces: Iu-CS for circuits, Iu-PS for packets.",
+          "problem": "Read as an exhaustive count of core interfaces, this overlooks Iu-BC toward the broadcast domain, which the cited Release 99 specification also identifies.",
+          "correction": "“Release 99 UTRAN had Iu-CS toward the circuit domain and Iu-PS toward the packet domain.” Change the on-screen title “Release 99: two interfaces” to “CS and PS interfaces.”",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125410/03.08.00_60/ts_125410v030800p.pdf#page=9",
+          "locator": "3GPP TS 25.410 Release 99, clause 4.1.1",
+          "source_quote": "The Iu interface to the Broadcast domain is called Iu-BC.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote identifies Iu-BC as a further Iu interface, so 'two core interfaces' reads as a wrong count. Beat 2 now names Iu-CS and Iu-PS without counting. The b02 title 'Release 99: two interfaces' should become 'CS and PS interfaces' in the storyboard step."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b04",
+          "severity": "major",
+          "quote": "Release 99 packet handover was originally designed for non-real-time services. Handover for real-time services came later.",
+          "problem": "The cited finding concerns PS-domain serving-RNC relocation, not every kind of packet handover. The second sentence also implies that real-time packet services could not undergo handover in Release 99; the source instead says relocation was optimized later for real-time services.",
+          "correction": "Release 99 PS-domain serving-RNC relocation was designed for non-real-time services. Release 4 optimized relocation for real-time services.",
+          "source_url": "https://www.3gpp.org/ftp/tsg_t/TSG_T/TSGT_24/Docs/PDF/TP-040131.pdf#page=26",
+          "locator": "Section 5.4, PS-domain handover for real-time services",
+          "source_quote": "In Release 99, Relocation for services from PS domain is only optimised for non-real-time services.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote says Release 99 relocation for PS-domain services was only optimised for non-real-time services, so 'handover for real-time services came later' overstated the gap. The beat now names packet-domain relocation and says Release 4 optimised it for real-time services. 'Serving-RNC' is left out because the quotes do not state it. The storyboard should match: the b04 title, cards and on-screen text should say packet-domain relocation, with Release 99 optimised for non-real-time and Release 4 optimised for real-time."
+        },
+        {
+          "finding": "F2",
+          "where": "b06",
+          "severity": "major",
+          "quote": "real-time packet handover and IMS came later",
+          "problem": "This repeats the implication that handover for real-time packet services was absent from Release 99. The source describes a later optimization of PS-domain relocation for real-time services.",
+          "correction": "real-time PS relocation optimizations and IMS came later",
+          "source_url": "https://www.3gpp.org/ftp/tsg_t/TSG_T/TSGT_24/Docs/PDF/TP-040131.pdf#page=26",
+          "locator": "Section 5.4, PS-domain handover for real-time services",
+          "source_quote": "In Release 4 the relocation is optimised by utilising a N-PDU duplication mechanism",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified quote describes a Release 4 optimisation, not the first real-time packet handover. The takeaway now says real-time packet relocation improvements and IMS came later. The storyboard should change the b06 step 'Real-time PS handover: later' and its on-screen text to match."
+        },
+        {
+          "finding": "F3",
+          "where": "publish",
+          "severity": "major",
+          "quote": "Release 99 packet handover was originally designed for non-real-time services; handover for real-time services, and IMS from Release 5, came later.",
+          "problem": "The YouTube description generalizes a finding about PS-domain relocation to packet handover as a whole and implies that handover for real-time packet services did not exist in Release 99. The Instagram text and scope note repeat the same overly broad characterization.",
+          "correction": "Release 99 PS-domain serving-RNC relocation was originally designed for non-real-time services; Release 4 optimized relocation for real-time services, and IMS was specified from Release 5.",
+          "source_url": "https://www.3gpp.org/ftp/tsg_t/TSG_T/TSGT_24/Docs/PDF/TP-040131.pdf#page=26",
+          "locator": "Section 5.4, PS-domain handover for real-time services",
+          "source_quote": "In Release 99, Relocation for services from PS domain is only optimised for non-real-time services.",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The same overstatement appeared in the YouTube description, Instagram caption, pinned comment, learning outcome and hook payoffs. All now refer to packet-domain relocation and its Release 4 optimisation for real-time services."
+        },
+        {
+          "finding": "F4",
+          "where": "b05",
+          "severity": "minor",
+          "quote": "A phone connects through UTRAN, SGSN and GGSN to IMS, and onward to an external IP endpoint.",
+          "problem": "The description implies that media travels through the IMS node to the endpoint. The supplied scene parameters instead show separate signalling and media routes, which is a valid simplified depiction.",
+          "correction": "Show IMS signalling through UTRAN, SGSN and GGSN to IMS, and a separate media path through the packet domain to the other IP endpoint.",
+          "source_url": "https://www.3gpp.org/ftp/tsg_sa/tsg_sa/TSGS_21/Docs/PDF/SP-030526.pdf#page=26",
+          "locator": "Section 10.2, Overview of IMS architecture",
+          "source_quote": "other PS-domain bearers are established between the UE and the other end-party",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "This is a picture description problem only, so the story is unchanged for it. The scene parameters already show separate signalling and media routes. The storyboard should reword the b05 visual so signalling goes to IMS and media takes a separate path through the packet domain to the IP endpoint, not through the IMS node."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "decisions": [
+        {
+          "finding": "F1",
+          "where": "b05",
+          "severity": "major",
+          "quote": "A separate media path runs through the packet domain to the other IP endpoint, not through IMS.",
+          "problem": "The depicted endpoint-to-endpoint path is a valid example, but the description presents it as universal. IMS also includes media functions that can process or terminate media, such as the Multimedia Resource Function Processor used for conferencing and announcements.",
+          "correction": "A separate media path can run through the packet domain to the other IP endpoint without passing through the IMS signalling functions. Some services use IMS media functions.",
+          "source_url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/05.15.00_60/ts_123228v051500p.pdf",
+          "locator": "3GPP TS 23.228 Release 5, clause 4.7, PDF page 30",
+          "source_quote": "Mixing of incoming media streams (e.g. for multiple parties).",
+          "quote_verified": true,
+          "action": "accepted",
+          "reason": "The verified TS 23.228 clause 4.7 quote shows IMS includes functions that mix media streams, so 'not through IMS' is too general as a description. This is a picture-description problem only: the storyboard should present the endpoint-to-endpoint media path as one example (media 'can' run through the packet domain without passing through the IMS signalling functions). The narration says only that IMS uses the packet domain for signalling and media, which c06 supports, so the story is unchanged."
+        }
+      ]
+    }
+  ],
+  "no_independent_cross_check": [
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10"
+  ],
+  "risk": "medium",
+  "expert_questions": [
+    "The sources do not state how commonly Release 99 voice used the CS domain, or why operators chose it. Is there a primary source that does?",
+    "Is it fair to contrast dedicated circuit resources with the later Release 4 relocation optimisation and IMS, without naming GSM core reuse?",
+    "Is 'a handover procedure' an acceptable plain description of PS-domain relocation, without naming the serving RNC?",
+    "Is 'dedicated resources' acceptable for Release 99 CS voice, given that parts of the core transport may use ATM?",
+    "Is 'media' an acceptable plain word for IMS bearer traffic in TS 23.228?"
+  ]
+}

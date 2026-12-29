@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "topic_id": "T127",
+  "inputs_hash": "sha256:a8583a00a12abf5a321e3df2ad4aa5a8ce7a36fd90feee7e58fb094a16beddd1",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "Release 99, the first 3G release, mainly consolidated the underlying GSM specifications and developed the new UTRAN radio access network.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP Release 1999",
+        "publication": "3GPP",
+        "type": "standard",
+        "url": "https://www.3gpp.org/specifications-technologies/releases/release-1999",
+        "locator": "web page, Release 1999 description",
+        "excerpt": "the first release of the third generation specifications was essentially a consolidation of the underlying gsm specifications and the development of the new utran radio access network.",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b8af5aef650c31212feedd07034c73efe46c69e4508280bcc2272b1e76283e23"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "HSDPA (High Speed Downlink Packet Access), the downlink step, is a Release 5 feature.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: UTRA High Speed Downlink Packet Access (HSDPA); Overall description; Stage 2",
+        "publication": "ETSI TS 125 308",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "Title page, PDF page 1",
+        "excerpt": "utra high speed downlink packet access (hsdpa); overall description; stage 2 (3gpp ts 25.308 version 5.7.0 release 5)",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "1MA111: UMTS Long Term Evolution (LTE) Technology Introduction",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+          "locator": "Section 1, PDF page 5",
+          "excerpt": "while hsdpa was introduced as a 3gpp release 5 feature, hsupa is an important feature of 3gpp release 6.",
+          "version": "1MA111_4E",
+          "release": "Rel-5",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "HSUPA, the uplink step, is a Release 6 feature. 3GPP's specification calls it FDD Enhanced Uplink.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.309: FDD enhanced uplink; Overall description; Stage 2",
+        "publication": "ETSI TS 125 309",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125309/06.06.00_60/ts_125309v060600p.pdf",
+        "locator": "Title page, PDF page 1",
+        "excerpt": "fdd enhanced uplink; overall description; stage 2 (3gpp ts 25.309 version 6.6.0 release 6)",
+        "version": "6.6.0",
+        "release": "Rel-6",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:b533ebb600d31b0295b816d87f1c4d89a6a7cf060982ba91fcfb3e5e663fb721"
+      },
+      "cross_checks": [
+        {
+          "title": "1MA94: High Speed Uplink Packet Access (HSUPA)",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma94/1MA94_1e_HSUPA.pdf",
+          "locator": "Abstract, PDF page 1",
+          "excerpt": "high speed uplink packet access (hsupa) is a 3gpp release 6 feature for wcdma.",
+          "version": "1MA94",
+          "release": "Rel-6",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "HSPA+, the evolution of HSPA, arrives with Release 7 (and continues to be enhanced in later releases).",
+      "kind": "fact",
+      "source": {
+        "title": "ITU regional forum presentation on IMT (I. Ben Chaabane), Tunis, May 2013",
+        "publication": "ITU-D (presentation hosted by ITU, not an ITU Recommendation)",
+        "type": "other",
+        "url": "https://www.itu.int/en/ITU-D/Technology/Documents/Events2013/RegionalForumIMT_ARB_Tunis_May2013/Presentations/RegForumIMT_2013_ARB_Tunis_May13_Presentation_IBenChaabane.pdf",
+        "locator": "PDF page 5 (French)",
+        "excerpt": "release 7 : introduction du hspa+ mimo",
+        "version": "May 2013",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:98f1bc60e7a29f3694545ed23969cf6916a67946b3f13d14b051475059aaeaba"
+      },
+      "cross_checks": [
+        {
+          "title": "1MA111: UMTS Long Term Evolution (LTE) Technology Introduction",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma111/1MA111_4E_LTE_technology_introduction.pdf",
+          "locator": "Section 1, PDF page 5",
+          "excerpt": "hspa+ is a significant enhancement in 3gpp release 7, 8, 9 and even 10.",
+          "version": "1MA111_4E",
+          "release": "Rel-7 onward",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Trends in Mobile communications",
+          "publication": "ITU-R workshop presentation, Seychelles",
+          "type": "other",
+          "url": "https://www.itu.int/en/ITU-R/terrestrial/workshops/assistSeychelles/Documents/Presentations/Trends_in_mobile_communications_NV_for_presentation.pdf",
+          "locator": "PDF page 9",
+          "excerpt": "hspa+ (evolution of hspa = r7= 3.75g)",
+          "release": "Rel-7",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "HSPA is the umbrella name for the two FDD features together: HSDPA (downlink) and Enhanced Uplink.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TR 25.999: High Speed Packet Access (HSPA) evolution; FDD",
+        "publication": "ETSI TR 125 999",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_tr/125900_125999/125999/07.01.00_60/tr_125999v070100p.pdf",
+        "locator": "Clause 3.1, PDF page 7",
+        "excerpt": "the acronym hspa (high speed packet access) is used to qualify the fdd mode features hsdpa (high speed downlink packet access) and enhanced uplink",
+        "version": "7.1.0",
+        "release": "Rel-7",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:15dc40308913928a909d0869fa925f98eade38a5fab41310a39a027916cdf40f"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "In Release 5, HSDPA's new scheduling and hybrid ARQ functions sit in the Node B, in a new entity called MAC-hs.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 25.308: HSDPA; Overall description; Stage 2",
+        "publication": "ETSI TS 125 308",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125308/05.07.00_60/ts_125308v050700p.pdf",
+        "locator": "Clause 5.1, PDF page 8",
+        "excerpt": "the new functionalities of hybrid arq and hs-dsch scheduling are included in the mac layer. in the utran these functions are included in a new entity called mac-hs located in node b.",
+        "version": "5.7.0",
+        "release": "Rel-5",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:5c904b8bec897af8cff06b62af722b545fc6746fe98dc079f0b6176e179551e8"
+      },
+      "cross_checks": [
+        {
+          "title": "1MA82: HSDPA Test and Measurement Requirements",
+          "publication": "Rohde & Schwarz application note",
+          "type": "vendor",
+          "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/1ma82/1MA82_0e_HSDPA.pdf",
+          "locator": "PDF page 9",
+          "excerpt": "compared to umts release 99, significant functionality has been moved to the node b in release 5.",
+          "version": "1MA82_0e",
+          "release": "Rel-5",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'TR 25.999 proves HSPA+ is Release 7.' It does not. It is a Release 7 document, but its scope is HSPA evolution 'beyond release 7'. Do not show it as the proof of HSPA+ = R7.",
+    "'HSUPA is the official 3GPP spec name.' The Release 6 specification is titled FDD Enhanced Uplink. HSUPA is the common name.",
+    "'HSPA+ is a single Release 7 feature that was finished there.' Rohde & Schwarz describes it as spanning Releases 7, 8, 9 and 10, so label it 'from R7'.",
+    "'HSDPA, HSUPA and HSPA+ are each a new 3G replacing the last.' They are enhancements within UMTS; HSPA is HSDPA plus Enhanced Uplink.",
+    "Release 99 is a release name, not a speed or a technology. Peak rates quoted for later releases are theoretical and should be left out."
+  ],
+  "surprising_facts": [
+    "HSDPA and HSUPA did not arrive together: downlink came in Release 5, uplink one release later in Release 6.",
+    "The Release 6 specification for what everyone calls HSUPA is titled 'FDD enhanced uplink'. A text search of its Release 7 successor, TS 25.319 v7.8.0, found no 'HSUPA'.",
+    "3GPP describes its first 3G release as essentially a consolidation of the underlying GSM specifications, plus the new UTRAN radio network."
+  ],
+  "visual_opportunities": [
+    "Four-stop timeline: R99 (3G base, UTRAN), R5 (HSDPA, down arrow), R6 (HSUPA, up arrow), R7 (HSPA+, plus sign with an open-ended tail for later releases).",
+    "A bracket joining the R5 down arrow and R6 up arrow labelled HSPA.",
+    "For R5, a small 'scheduler' chip appearing inside the Node B tower (MAC-hs). Leave the mechanism to the later Shorts.",
+    "Under R6, a small caption: spec name 'Enhanced Uplink'."
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "topic_id": "T130",
+  "inputs_hash": "sha256:014abe9fb5552487ce19a0aacc92026d4a7ae8f9e5ca62d4f38f7da85cae81a9",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Release 99 gave 3G a new radio network. Was everything behind it new too?",
+      "framework": "Real question",
+      "payoff_beat": "No: the release was essentially consolidated GSM specifications plus the new UTRAN.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h2",
+      "text": "What was really new in the first 3G release, and what came from GSM?",
+      "framework": "Old versus new",
+      "payoff_beat": "UTRAN was the new radio network; the release was otherwise essentially a consolidation of GSM specifications.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 4,
+        "payoff": 5
+      }
+    },
+    {
+      "id": "h3",
+      "text": "In Release 99, one radio network can face two core domains. Which link goes where?",
+      "framework": "Visible structure",
+      "payoff_beat": "Iu-CS goes to the circuit switched domain and Iu-PS to the packet switched domain.",
+      "supporting_claim_ids": [
+        "c03",
+        "c04",
+        "c08"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 4,
+        "relevance": 5,
+        "novelty": 3,
+        "credibility": 5,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h4",
+      "text": "Did 3G invent the packet core? Look at what GSM already had.",
+      "framework": "Misconception check",
+      "payoff_beat": "GPRS had already added two packet nodes to GSM.",
+      "supporting_claim_ids": [
+        "c06"
+      ],
+      "scores": {
+        "curiosity": 4,
+        "clarity": 4,
+        "relevance": 4,
+        "novelty": 4,
+        "credibility": 4,
+        "payoff": 4
+      }
+    },
+    {
+      "id": "h5",
+      "text": "Interview question: what did Release 99 change compared with GSM?",
+      "framework": "Interview prompt",
+      "payoff_beat": "It consolidated the GSM specifications and added the UTRAN radio network.",
+      "supporting_claim_ids": [
+        "c01"
+      ],
+      "scores": {
+        "curiosity": 3,
+        "clarity": 5,
+        "relevance": 5,
+        "novelty": 2,
+        "credibility": 5,
+        "payoff": 5
+      }
+    }
+  ],
+  "selected_id": "h1",
+  "rationale": "The first hook asks what was new, and the last beat answers it directly. The story moves from the new radio network, across Iu, to the two domains a core can have, then shows that packet nodes came before 3G. Transport details and the full node list are left out to keep one idea."
+}

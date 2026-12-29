@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "topic_id": "T136",
+  "inputs_hash": "sha256:60d8d37e56c20d20bb71d52a2e9fefbff02426a541e1bd379de8daa94e3baf6c",
+  "round": 2,
+  "mechanical": [
+    {
+      "name": "npm run check",
+      "result": "pass"
+    },
+    {
+      "name": "quotes found in sources",
+      "result": "pass",
+      "detail": "6/6"
+    }
+  ],
+  "lenses": [
+    {
+      "lens": "accuracy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f1",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The ETSI model allows a packet call to contain several packets, but does not require every download to be a bursty sequence. It also allows a single-packet case.",
+          "fix": "In the ETSI model, a download can itself contain a bursty sequence of packets.",
+          "status": "fixed"
+        },
+        {
+          "id": "f2",
+          "severity": "major",
+          "beat_id": "b04",
+          "issue": "In the context of a page download, this can imply that one temporary block flow (TBF) corresponds exactly to the whole page transfer. A TBF is a unidirectional radio connection carrying one or more LLC PDUs; the cited specification does not establish a one-to-one mapping to a web page or its download.",
+          "fix": "For a radio transfer, GPRS uses a temporary block flow, or TBF, which carries data in one direction.",
+          "status": "fixed"
+        },
+        {
+          "id": "f3",
+          "severity": "minor",
+          "beat_id": "b01",
+          "issue": "This presents the ETSI traffic model as a rule for every web download. The model describes a reading interval between packet calls and allows packet calls with different packet counts.",
+          "fix": "In the ETSI web traffic model, a download can contain bursts of packets and be followed by reading time.",
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "lens": "visual_clarity",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f4",
+          "severity": "minor",
+          "beat_id": "b04",
+          "issue": "The row labels 'Phone B' and 'Phone C' are much smaller than 'You' and hard to read on a phone screen.",
+          "fix": "Set all three row labels at the same size as 'You', widening the label column or shortening them to 'B' and 'C' to match b05.",
+          "status": "open"
+        },
+        {
+          "id": "f5",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The 'Pkts' and 'Next' text inside the narrow blocks is very small. The timeline also sits high, leaving a large empty area above the bottom card.",
+          "fix": "Make the timeline row taller and move it towards the vertical centre. Enlarge the block text, or drop 'Pkts' and use a single 'Packets' label above the burst group.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "pedagogy_cold_viewer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "id": "f6",
+          "severity": "minor",
+          "beat_id": "b02",
+          "issue": "The long empty stretch before 'Next' is the reading time the narration names, but nothing on the timeline marks it. Only the card further down says what the pause is.",
+          "fix": "Add a bracket or a 'Reading time' label over the gap between the third burst and 'Next', timed to the words 'reading time'.",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "lens": "hook_retention_payoff",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "lens": "originality_accessibility",
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}

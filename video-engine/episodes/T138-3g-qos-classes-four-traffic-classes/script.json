@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "topic_id": "T138",
+  "inputs_hash": "sha256:bae207c383083a11937d96d20667f6a805b4dc8a933ab9700c9e2ea805e95c34",
+  "learning_outcome": "Explain that a Release 99 UMTS traffic class is a bearer attribute, separated mainly by delay sensitivity, and that one kind of application can fall into two classes.",
+  "approx_duration_s": 32,
+  "beats": [
+    {
+      "id": "b01",
+      "role": "hook",
+      "narration": "Email can fall into two different 3G QoS classes. So what does a class really describe?",
+      "claim_ids": [
+        "c03"
+      ],
+      "pronunciation": [
+        {
+          "term": "3G",
+          "say": "three G"
+        },
+        {
+          "term": "QoS",
+          "say": "Q O S"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "role": "context",
+      "narration": "In Release 99 UMTS, there are four traffic classes: conversational, streaming, interactive and background.",
+      "claim_ids": [
+        "c02"
+      ],
+      "pronunciation": [
+        {
+          "term": "Release 99",
+          "say": "release ninety-nine"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "role": "explanation",
+      "narration": "They differ mainly in delay sensitivity. Conversational is very sensitive. Background is the least.",
+      "claim_ids": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b04",
+      "role": "proof",
+      "narration": "Interactive email fits the interactive class. Downloading email in the background fits the background class.",
+      "claim_ids": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b05",
+      "role": "takeaway",
+      "narration": "So traffic class is a bearer attribute: the type of application it's optimised for. The app's name alone doesn't settle it.",
+      "claim_ids": [
+        "c02",
+        "c03"
+      ]
+    }
+  ]
+}

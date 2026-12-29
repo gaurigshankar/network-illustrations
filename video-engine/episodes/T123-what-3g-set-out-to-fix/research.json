@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "topic_id": "T123",
+  "inputs_hash": "sha256:926557e74e2760a6fafa1e1e92db1a46db85077ec0558e33b608e89e21c89240",
+  "claims": [
+    {
+      "id": "c01",
+      "text": "ITU defined IMT-2000, its name for 3G, through a set of objectives, with particular attention to worldwide roaming and compatibility.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU-R M.687-2: International Mobile Telecommunications-2000 (IMT-2000)",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.687-2-199702-I!!PDF-E.pdf",
+        "locator": "Summary, PDF page 1",
+        "excerpt": "this recommendation defines the objectives to be met by imt-2000 and provides the overall imt-2000 concepts with particular consideration to achieving worldwide roaming and compatibility.",
+        "version": "M.687-2 (1997)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:d2282ac0241243fdcae74891856188afd4b71a777da13fc7a648a66cba371cd5"
+      },
+      "cross_checks": [
+        {
+          "title": "From 2G to 3G: The Evolution of International Cellular Standards",
+          "publication": "arXiv cs/0110046",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/cs/0110046",
+          "locator": "Section 3.2, PDF page 25",
+          "excerpt": "the vision of imt-2000 (3g) networks is defined by a single standard comprised of a 'family of technologies' intended to provide users with the ability to communicate anywhere, at any time, with anyone.",
+          "version": "2001",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c02",
+      "text": "One stated goal was higher data rates: a first phase covering services with user bit rates up to about 2 Mbit/s. This was a target, not a typical achieved speed.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU-R M.687-2: International Mobile Telecommunications-2000 (IMT-2000)",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.687-2-199702-I!!PDF-E.pdf",
+        "locator": "Clause 1.1.6, PDF page 2",
+        "excerpt": "the first phase (phase 1) includes those services supported by user bit rates up to approximately 2 mbit/s.",
+        "version": "M.687-2 (1997)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:d2282ac0241243fdcae74891856188afd4b71a777da13fc7a648a66cba371cd5"
+      },
+      "cross_checks": [
+        {
+          "title": "3GPP TS 22.105: Services and service capabilities",
+          "publication": "ETSI / 3GPP",
+          "type": "3gpp",
+          "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+          "locator": "Peak bit rate requirements per radio environment, PDF page 14",
+          "excerpt": "at least 144 kbits/s in rural outdoor radio environment. • at least 384 kbits/s in urban/suburban outdoor radio environments. • at least 2048 kbits/s in indoor/low range outdoor radio environment.",
+          "version": "3.10.0",
+          "release": "Rel-99",
+          "tier": 1,
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G and UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "target data rates for 3g – vehicular: 144 kbps – pedestrian: 384 kbps – indoor office: 2.048 mbps",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c03",
+      "text": "Internet access was an explicit 3GPP goal for 3G: the internet was seen as the most important external network, and optimised access to it was to be part of the specifications.",
+      "kind": "fact",
+      "source": {
+        "title": "3GPP TS 22.105: Services and service capabilities",
+        "publication": "ETSI / 3GPP",
+        "type": "3gpp",
+        "url": "https://www.etsi.org/deliver/etsi_ts/122100_122199/122105/03.10.00_60/ts_122105v031000p.pdf",
+        "locator": "Clause 6.5 Internet access, PDF page 21",
+        "excerpt": "the internet is seen as the most important interworked-with network, therefore the specification of an optimised access to internet will be part of the 3gpp specifications.",
+        "version": "3.10.0",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:64b36b7f269cc0048bad834638fb106c557340a38a978f6f5522b4e611510d18"
+      },
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c04",
+      "text": "The W-CDMA (UTRA FDD) radio interface was designed to support both circuit-switched services and packet-switched, IP-based services. Packet data did not replace circuit switching.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+        "locator": "Clause 5.1.1.1, PDF page 10",
+        "excerpt": "the radio interface is defined to carry a wide range of services to efficiently support both circuit-switched services (e.g. pstn- and isdn-based networks) as well as packet-switched services (e.g. ip-based networks).",
+        "version": "M.1457-1 (2001)",
+        "release": "Rel-99",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:a8c2a3d379505297a675ce9a6bb774ed0328774975aee3a78ed133879f22a52d"
+      },
+      "cross_checks": [
+        {
+          "title": "TELCOM 2720 slides 11: Intro to 3G and UMTS",
+          "publication": "University of Pittsburgh (D. Tipper)",
+          "type": "other",
+          "url": "https://sites.pitt.edu/~dtipper/2720/2720_Slides11.pdf",
+          "locator": "PDF page 4",
+          "excerpt": "support for packet switching and asymmetric data rates • target data rates for 3g",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c05",
+      "text": "IMT-2000 was not one air interface. ITU called it a single terrestrial standard that encompasses CDMA and TDMA groupings: CDMA Direct Spread, CDMA Multi-Carrier, CDMA TDD, TDMA Single-Carrier and FDMA/TDMA.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+        "locator": "Clause 5, PDF page 9",
+        "excerpt": "imt-2000 should comprise a single terrestrial standard encompassing two highlevel groupings: cdma, tdma, or a combination thereof. the cdma grouping accommodates fdd direct spread, fdd multi-carrier and tdd.",
+        "version": "M.1457-1 (2001)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:a8c2a3d379505297a675ce9a6bb774ed0328774975aee3a78ed133879f22a52d"
+      },
+      "cross_checks": [
+        {
+          "title": "From 2G to 3G: The Evolution of International Cellular Standards",
+          "publication": "arXiv cs/0110046",
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/cs/0110046",
+          "locator": "Figure 3.3 caption, PDF page 27",
+          "excerpt": "on the basis of one single standard accommodating five possible radio interfaces based on three technologies",
+          "version": "2001",
+          "tier": 3,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    },
+    {
+      "id": "c06",
+      "text": "One family member, cdma2000, was built as the 3G evolution of the 2G TIA/EIA-95-B (IS-95) family, so it carried an existing 2G lineage forward.",
+      "kind": "fact",
+      "source": {
+        "title": "ITU-R M.1457-1: Detailed specifications of the radio interfaces of IMT-2000",
+        "publication": "ITU-R",
+        "type": "standard",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1457-1-200108-S!!PDF-E.pdf",
+        "locator": "Clause 5.2.1.1, PDF page 55",
+        "excerpt": "utilizes cdma technology in order to meet the needs of the 3g wireless communication systems and to meet the requirements for the 3g evolution of the current 2g tia/eia-95-b family of standards.",
+        "version": "M.1457-1 (2001)",
+        "tier": 1,
+        "retrieved": "2026-12-28",
+        "content_hash": "sha256:a8c2a3d379505297a675ce9a6bb774ed0328774975aee3a78ed133879f22a52d"
+      },
+      "cross_checks": [
+        {
+          "title": "High Performance Browser Networking: Mobile Networks",
+          "publication": "hpbn.co (I. Grigorik)",
+          "type": "book",
+          "url": "https://hpbn.co/mobile-networks/",
+          "locator": "Section 'Evolution of 3G Technologies'",
+          "excerpt": "we have two dominant and competing standards: umts and cdma-based networks, which are developed by 3gpp and 3gpp2, respectively.",
+          "version": "2013",
+          "tier": 2,
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "verification": "excerpt_checked",
+      "confidence": "high"
+    }
+  ],
+  "misconceptions": [
+    "'3G is one global radio standard.' IMT-2000 is one umbrella with several radio interfaces (five terrestrial ones in the 2001 version of M.1457).",
+    "'3G means W-CDMA/UMTS.' cdma2000 (3GPP2) and TDMA-based interfaces are also IMT-2000 members.",
+    "'There are exactly five IMT-2000 interfaces.' True of the early versions only. The 2007 table of contents (M.1457-7) also lists a sixth, OFDMA TDD WMAN. Say 'five at the start' or avoid a number.",
+    "'3G guaranteed 2 Mbit/s everywhere.' The 2048 kbit/s requirement is a peak rate for indoor/low-range use. Wide-area figures are 384 and 144 kbit/s.",
+    "'The 1997 ITU objectives named the internet.' A search of M.687-2 for 'internet' found no match. The explicit internet-access goal here comes from 3GPP TS 22.105, so do not attribute it to ITU's 1997 goals.",
+    "'3G was the first mobile packet data.' GPRS (TS 22.060) already added IP packet service to GSM, and M.1457-1 says TIA/EIA-95-B already offered packet data up to 64 kbit/s. 3G raised the targets.",
+    "'3G was all-packet.' Circuit-switched service remained alongside packet service."
+  ],
+  "surprising_facts": [
+    "ITU still described the result as 'a single terrestrial standard', although it contains CDMA and TDMA groupings with five different radio interfaces.",
+    "The 1997 objectives already said 'plural air interfaces should be allowed', in the context of different coverage areas and traffic conditions (M.687-2, PDF page 7). This was about deployment conditions, not rival vendors, so do not present it as a political compromise.",
+    "ITU's 1997 list also includes using IMT-2000 as a substitute for fixed networks where fixed facilities are limited (M.687-2 clause 2.1.5).",
+    "The 2 Mbit/s figure was only 'phase 1'. ITU already foresaw a phase 2 that might need higher bit rates."
+  ],
+  "visual_opportunities": [
+    "One umbrella labelled IMT-2000 (shared goals) with five radio interfaces hanging under it.",
+    "A shared goal board (roaming, higher rates, packet and internet access) with several different roads leading to it.",
+    "Three speed bars labelled 'target': 144 kbit/s rural, 384 kbit/s urban, 2048 kbit/s indoor.",
+    "Two lineages: GSM core evolving toward W-CDMA, IS-95 evolving toward cdma2000. The GSM-MAP core basis for W-CDMA is stated in M.1457-1 clause 5.1.1.1, PDF page 10, but is not one of the claims above.",
+    "Circuit and packet lanes running side by side over one W-CDMA radio link."
+  ]
+}
