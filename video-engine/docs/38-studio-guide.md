@@ -5,10 +5,12 @@ Started 2026-12-25, from the accepted proposal in `docs/35`. Uploading and publi
 ## For the author
 Run these in your own terminal, inside `video-engine/`:
 1. `npm run studio -- status` shows what is built, uploaded or waiting for you.
+   `npm run studio -- plan 3G-06-11 3G-06-12` checks topics before you make them: the brief, the risk, and earlier videos they may repeat. It is free.
 2. `npm run studio -- make 3G-02-09` makes a video. Use a series number or a T number; several at once are made one after another.
 3. `npm run studio -- review` prints a local web address and a 6-digit code. Watch, read the words and sources, then approve each gate with the code. You can also send a video back with a note; run `make` again and your note is acted on.
 4. `npm run studio -- pack` gathers approved videos that are not uploaded yet into a new folder for the uploader.
 5. `npm run studio -- sync-uploads` records what the uploader has published.
+6. `npm run studio -- reel-links` lists which Instagram Reel to link to which.
 
 If `make` says **NEEDS YOU**, it could not settle something. Add guidance with `npm run studio -- note T064 "your note"`, then run `make` again. If it says **STOPPED**, just run `make` again; finished steps are not repeated or paid for twice.
 
@@ -17,7 +19,9 @@ If `make` says **NEEDS YOU**, it could not settle something. Add guidance with `
 To replace a video you already approved, add `--remake`. The old approval ends once the new version is written, and the live video stays up until you replace it.
 
 ## What happens inside
-Research (Sonnet), quote check (code), story (Opus), storyboard (Sonnet), independent fact-check on the live web (Codex), judging and correction (Opus, at most 2 rounds), voice and render and checks (code), frame review (Sonnet).
+Research (Sonnet), quote check (code), story (Opus), early check of the words against their quotes (Opus), storyboard (Sonnet), preview of still pictures (Sonnet), independent fact-check on the live web (Codex), judging and correction (Opus, up to the limit in `config/studio.json`), voice and render and checks (code), frame review (Sonnet).
+
+The early checks are explained in `docs/42-shift-left.md`.
 
 The storyboard is made before the fact-check, unlike the order in docs/35, because labels and pictures have been wrong before (T063). This way one check covers every word and picture the viewer gets. Any later text change forces a new fact-check (`factcheck_current`).
 

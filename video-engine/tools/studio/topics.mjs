@@ -8,7 +8,7 @@ export function findTopic(key, { create = true } = {}) {
   const c = readJson(CAND), T = /^T\d{3,}$/.test(key), s = seriesItem((x) => (T ? x.topic_id === key : x.id === key)); if (!T && !s) throw new Error(`unknown topic ${key}`);
   let t = c.topics.find((x) => x.id === (T ? key : s.hit.topic_id)); if (!t && T) throw new Error(`unknown topic ${key}`);
   if (!t) {
-    if (!create) return { title: s.hit.title, series_id: s.hit.id };
+    if (!create) return { title: s.hit.title, series_id: s.hit.id, idea: s.hit.idea, accuracy_risk: s.hit.accuracy_risk };
     const id = 'T' + String(Math.max(...c.topics.map((x) => Number(x.id.slice(1)))) + 1).padStart(3, '0');
     t = { id, bucket: 'explore', title: s.hit.title, series: 'Telecom Explained Visually', framework: 'Follow the signal', asset: 'new', reuse: 'none', primitives: ['net-map'], complexity: 'M', author_insight: 'optional', wave: s.hit.id.slice(0, 5).toLowerCase().replace('-0', '-ch'), hook_seed: s.hit.idea, source_leads: 'data/sources/master-sources.json', scores: { relevance: 4, demand: null, educational: 5, novelty: 3, visual: 3, interview: 4, shareability: 3, complexity: 2, monetization: 3 } };
     c.topics.push(t); put(CAND, c, 1); s.hit.topic_id = id; if (s.hit.status === 'not_started') s.hit.status = 'topic_added'; put(s.p, s.d, s.indent);
