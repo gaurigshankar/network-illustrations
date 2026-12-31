@@ -26,7 +26,15 @@ export async function scan(directory: string, pack = false): Promise<Manifest> {
   const entries: Entry[] = [];
   const playlistMap = new Map<string, NonNullable<Entry['playlist']>>();
   if (pack) {
-    const playlistDir = join(await realpath(directory), '../../data/playlists');
+    let ancestor = await realpath(directory);
+    let playlistDir = '';
+    while (true) {
+      const candidate = join(ancestor, 'data/playlists');
+      if (await stat(candidate).then(s => s.isDirectory()).catch(() => false)) { playlistDir = candidate; break; }
+      const parent = dirname(ancestor);
+      if (parent === ancestor) throw new Error('Cannot find data/playlists in an upload pack ancestor');
+      ancestor = parent;
+    }
     for (const name of await readdir(playlistDir)) {
       if (!name.endsWith('.json')) continue;
       const definition = JSON.parse(await readFile(join(playlistDir, name), 'utf8')) as {

@@ -1,9 +1,17 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, writeFile, rm } from 'node:fs/promises';
+import { mkdtemp, writeFile, rm, mkdir } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { scan, validate } from '../src/manifest.js';
+import { instagramWaitMs } from '../src/instagram.js';
+
+test('Instagram pacing enforces five minutes and rejects invalid clocks', () => {
+  assert.equal(instagramWaitMs(1000, 1000), 300000);
+  assert.equal(instagramWaitMs(1000, 301000), 0);
+  assert.equal(instagramWaitMs(1000, 61000), 240000);
+  assert.throws(() => instagramWaitMs(1001, 1000));
+});
 import { load, save, runBatch, eligible, UploadFailure, type State } from '../src/state.js';
 import { uploadVideo } from '../src/upload.js';
 import { Writable } from 'node:stream';
@@ -337,4 +345,19 @@ test('Facebook detects equivalent scheduled times and holds incomplete staging',
     await validateFacebook({version:1,posts:[failed]},dir,false);
     await assert.rejects(validateFacebook({version:1,posts:[failed]},dir),/ENOENT/);
   } finally { await rm(dir,{recursive:true,force:true}); }
+});
+
+test('nested upload packs find playlist definitions in the project ancestor', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'youtube-pack-'));
+  try {
+    const defs = join(dir, 'data/playlists');
+    const pack = join(dir, 'renders/upload-packs/2026-12-29/01-T099');
+    await mkdir(defs, {recursive:true}); await mkdir(pack, {recursive:true});
+    await writeFile(join(defs, 'chapter.json'), JSON.stringify({title:'Chapter',videos:[{id:'T099',position:5}]}));
+    await writeFile(join(pack,'T099.mp4'), Buffer.alloc(8));
+    for (const f of ['title','description','pinned','instagram']) await writeFile(join(pack,f+'.txt'), f);
+    const entry = (await scan(join(dir, 'renders/upload-packs/2026-12-29'), true)).entries[0];
+    assert.deepEqual(entry.playlist, {title:'Chapter',order:5});
+    assert.equal(entry.ready, false); assert.equal(entry.instagram?.ready, false);
+  } finally { await rm(dir, {recursive:true,force:true}); }
 });

@@ -24,6 +24,11 @@ type Record = {
 type State = { [id: string]: Record };
 type Quota = { data: { quota_usage: number; config: { quota_total: number; quota_duration: number } }[] };
 
+export function instagramWaitMs(lastAttempt: number, now: number): number {
+  if (!Number.isFinite(lastAttempt) || !Number.isFinite(now) || lastAttempt > now) throw new Error('Invalid Instagram pacing time.');
+  return Math.max(0, lastAttempt + 300_000 - now);
+}
+
 function apiClient(token: string): Api {
   return async <T>(path: string, options: RequestInit = {}) => {
     const url = path.startsWith('https://') ? path : graph + path;
@@ -276,6 +281,8 @@ export async function instagramCLI(command: string, path: string | undefined, dr
       }
       return;
     }
+    if (command === 'instagram-publish' && Object.values(state).some(r => r.accountId === a.id && ['publishing','uncertain'].includes(r.status)))
+      throw new Error('An Instagram publication is uncertain; reconcile it before publishing more Reels.');
     const candidates = selected.filter(e => command === 'instagram-recover' ? ['uploading','failed','expired'].includes(state[e.id]?.status) || (state[e.id]?.status === 'processing' && state[e.id]?.publishAttempted === false && !!state[e.id]?.error) : command === 'instagram-publish' ? state[e.id]?.status === 'prepared' :
       !state[e.id] || ['creating','uploading','processing','prepared'].includes(state[e.id].status));
     await preflightInstagram(candidates, state, a);
@@ -283,8 +290,19 @@ export async function instagramCLI(command: string, path: string | undefined, dr
     if (!candidates.length || !await confirm(`${command === 'instagram-publish' ? 'PUBLISH publicly' : command === 'instagram-recover' ? 'Recreate verified unpublished containers for' : 'Prepare unpublished containers for'} ${candidates.length} Reels on @${a.username}?`)) return;
     for (const e of candidates) {
       if (command === 'instagram-recover') await recoverInstagram(api,a,e,state,()=>save(statePath,state));
-      else if (command === 'instagram-publish') await publish(api,a,e,state[e.id],()=>save(statePath,state));
-      else await prepare(api,a,e,state,()=>save(statePath,state));
+      else if (command === 'instagram-publish') {
+        const pacingPath = resolve(root,'.local/instagram-pacing.json');
+        let pacing: { accountId: string; attemptedAt: number } | undefined;
+        try { pacing = JSON.parse(await readFile(pacingPath,'utf8')); }
+        catch (error) { if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error; }
+        if (pacing && (pacing.accountId !== a.id || !Number.isFinite(pacing.attemptedAt))) throw new Error('Invalid Instagram pacing state.');
+        const wait = pacing ? instagramWaitMs(pacing.attemptedAt, Date.now()) : 0;
+        if (wait) { console.log(`Waiting ${Math.ceil(wait / 1000)} seconds before the next Reel.`); await new Promise(resolve => setTimeout(resolve, wait)); }
+        await save(pacingPath,{accountId:a.id,attemptedAt:Date.now()});
+        await publish(api,a,e,state[e.id],()=>save(statePath,state));
+        if (state[e.id].status !== 'published') throw new Error('Reel was not published; stopping the batch.');
+        await save(pacingPath,{accountId:a.id,attemptedAt:Date.now()});
+      } else await prepare(api,a,e,state,()=>save(statePath,state));
       console.log(`${e.id}: ${state[e.id]?.status}`);
     }
   } finally { await rmdir(lock); }
