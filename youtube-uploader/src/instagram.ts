@@ -19,6 +19,7 @@ type Record = {
   mediaId?: string;
   error?: string;
   publishAttempted?: boolean;
+  publishedAt?: number;
   abandonedContainerIds?: string[];
 };
 type State = { [id: string]: Record };
@@ -209,6 +210,7 @@ export async function publish(api: Api, a: Account, e: Entry, record: Record, pe
     if (!/^\d+$/.test(result.id ?? '')) throw new Error('No published media ID returned.');
     record.mediaId = result.id;
     record.status = 'published';
+    record.publishedAt = Date.now();
     record.error = result.config_issue ? 'Published with a configuration issue; review in Instagram.' : undefined;
     await persist();
   } catch (error) {
@@ -296,7 +298,10 @@ export async function instagramCLI(command: string, path: string | undefined, dr
         try { pacing = JSON.parse(await readFile(pacingPath,'utf8')); }
         catch (error) { if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error; }
         if (pacing && (pacing.accountId !== a.id || !Number.isFinite(pacing.attemptedAt))) throw new Error('Invalid Instagram pacing state.');
-        const wait = pacing ? instagramWaitMs(pacing.attemptedAt, Date.now()) : 0;
+        const lastPublished = Object.values(state).filter(r => r.accountId === a.id && r.publishedAt != null).map(r => r.publishedAt!);
+        if (lastPublished.some(t => !Number.isFinite(t))) throw new Error('Invalid Instagram publication time.');
+        const last = Math.max(pacing?.attemptedAt ?? 0, ...lastPublished);
+        const wait = last ? instagramWaitMs(last, Date.now()) : 0;
         if (wait) { console.log(`Waiting ${Math.ceil(wait / 1000)} seconds before the next Reel.`); await new Promise(resolve => setTimeout(resolve, wait)); }
         await save(pacingPath,{accountId:a.id,attemptedAt:Date.now()});
         await publish(api,a,e,state[e.id],()=>save(statePath,state));

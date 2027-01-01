@@ -169,6 +169,7 @@ test('Instagram prepare uses direct upload and cannot publish; explicit publish 
     assert.equal(calls.some(p => p.endsWith('/media_publish')), false);
     await publish(api, account, entry, state[entry.id], async () => {});
     assert.equal(state[entry.id].status, 'published');
+    assert.ok(Number.isFinite(state[entry.id].publishedAt));
     assert.equal(state[entry.id].mediaId, '56789');
     await publish(api, account, entry, state[entry.id], async () => {});
     assert.equal(calls.filter(p => p.endsWith('/media_publish')).length, 1);
